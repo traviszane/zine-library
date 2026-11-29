@@ -51,15 +51,22 @@ def main(argv: list[str] | None = None) -> int:
 
         print(json.dumps(site.build(include_held=args.preview), indent=2, ensure_ascii=False))
     elif args.cmd == "serve":
-        import functools
         import http.server
 
         from .config import load_config
 
         root = load_config().path("site_out")
-        handler = functools.partial(http.server.SimpleHTTPRequestHandler, directory=str(root))
+
+        class NoCacheHandler(http.server.SimpleHTTPRequestHandler):
+            def __init__(self, *a, **kw):
+                super().__init__(*a, directory=str(root), **kw)
+
+            def end_headers(self):
+                self.send_header("Cache-Control", "no-store")
+                super().end_headers()
+
         print(f"Serving {root} at http://localhost:{args.port}/")
-        http.server.ThreadingHTTPServer(("127.0.0.1", args.port), handler).serve_forever()
+        http.server.ThreadingHTTPServer(("127.0.0.1", args.port), NoCacheHandler).serve_forever()
     return 0
 
 
