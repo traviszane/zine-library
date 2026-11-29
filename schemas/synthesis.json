@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Synthesis",
+  "type": "object",
+  "properties": {
+    "is_zine": {
+      "type": "object",
+      "properties": {
+        "verdict": {"type": "string", "enum": ["zine", "not_zine", "unsure"]},
+        "reason": {"type": "string"}
+      },
+      "required": ["verdict", "reason"]
+    },
+    "topics": {"type": "array", "items": {"type": "string"}},
+    "vibes": {"type": "array", "items": {"type": "string"}},
+    "origin": {
+      "type": "object",
+      "properties": {
+        "publisher": {"type": "string"},
+        "collective": {"type": "string"},
+        "city": {"type": "string"},
+        "country": {"type": "string"},
+        "year": {"type": "string"},
+        "evidence": {"type": "array", "items": {"type": "string"}}
+      },
+      "required": ["publisher", "collective", "city", "country", "year", "evidence"]
+    },
+    "original_language": {"type": "string"},
+    "description_en": {"type": "string", "minLength": 1},
+    "about_en": {"type": "string", "minLength": 1},
+    "description_original": {"type": "string"},
+    "about_original": {"type": "string"}
+  },
+  "required": ["is_zine", "topics", "vibes", "origin", "original_language", "description_en", "about_en", "description_original", "about_original"]
+}

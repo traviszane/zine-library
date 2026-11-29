@@ -1,6 +1,6 @@
 import os
 
-from app.config import load_config
+from zines.config import load_config
 
 from conftest import REPO
 
@@ -10,15 +10,16 @@ def test_loads_repo_config():
     assert config.model.startswith("gemini-")
     assert config.ai["provider"] == "fake"
     assert 0 <= config.temperature <= 2
-    assert config.batch_size > 0
+    assert config.section("budget")["daily_requests"] == 100
+    assert len(config.section("languages")["targets"]) == 10
     assert config.path("prompts") == REPO / "prompts"
 
 
 def test_app_config_env_and_relative_paths(project):
     config = load_config()
     assert config.root == project
-    assert config.path("output") == project / "data" / "output"
-    assert config.batch_size == 2
+    assert config.path("library") == project / "library" / "zines"
+    assert config.max_output_tokens == 65536
 
 
 def test_app_provider_env_overrides(project, monkeypatch):

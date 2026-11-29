@@ -1,26 +1,185 @@
 import json
 from datetime import date
 
-from app import daily
+import pytest
+
+from zines import daily
+from zines.config import load_config
+
+from conftest import FakeIA, candidate, ia_client, manifest, write_candidates, write_config
+
+DAY = date(2026, 11, 29)
 
 
-def test_daily_writes_dated_file(project):
-    items = [{"text": f"note {i}"} for i in range(5)]
-    (project / "data" / "input" / "items.jsonl").write_text(
-        "\n".join(json.dumps(i) for i in items) + "\n"
-    )
-    out = daily.run(today=date(2026, 1, 2))
-
-    assert out == project / "data" / "output" / "2026-01-02.json"
-    payload = json.loads(out.read_text())
-    assert payload["date"] == "2026-01-02"
-    assert payload["provider"] == "fake"
-    assert payload["item_count"] == 5
-    assert len(payload["batches"]) == 3  # batch_size = 2 in the test config
-    assert payload["batches"][0]["sentiment"] == "neutral"
+def setup_zines(project, *entries):
+    write_candidates(project, list(entries))
+    return FakeIA({}, {e["id"]: manifest(e["id"], e["page_count"]) for e in entries})
 
 
-def test_daily_with_no_input_still_writes(project):
-    payload = json.loads(daily.run(today=date(2026, 1, 3)).read_text())
-    assert payload["item_count"] == 0
-    assert payload["batches"] == []
+def run(fake_ia, today=DAY):
+    return daily.run(today=today, ia=ia_client(fake_ia), log=lambda *a: None)
+
+
+def record(project, zid):
+    return json.loads((project / "library/zines" / f"{zid}.json").read_text())
+
+
+def test_full_zine_pages_topics_vibes_about_translations(project, gemini):
+    ia = setup_zines(project, candidate("z1", pages=12))
+    report = run(ia)
+    z = record(project, "z1")
+    # 12 pages / 5 per batch = 3 reading requests, 1 synthesis, 9 translations (Spanish skipped)
+    names = [n for n, _ in gemini.calls]
+    assert names.count("read_pages") == 3 and names.count("synthesize") == 1 and names.count("translate") == 9
+    assert [n for n, imgs in gemini.calls if n == "read_pages"] and [imgs for n, imgs in gemini.calls if n == "read_pages"] == [5, 5, 2]
+    assert report["requests_this_run"] == 13 == z["processing"]["requests_used"]
+    assert z["text"]["es"][0].startswith("p1: ") and len(z["text"]["es"]) == 12
+    assert set(z["text"]) == {"es", "en", "pt", "fr", "de", "it", "ja", "zh", "ko", "ar"}
+    assert z["text"]["ja"][3].startswith("[Japanese] p4:")
+    assert z["topics"] == ["Music & Punk"]  # unknown topics dropped
+    assert z["vibes"] == ["gritty", "urgent", "nostalgic"]  # max 3, curated only
+    assert z["about"]["en"].startswith("Made in Rosario") and z["about"]["es"] == "Hecho en Rosario en 1999."
+    assert z["about"]["fr"] == "[French] about" and z["description"]["ko"] == "[Korean] description"
+    assert z["city"] == "Rosario" and z["year"] == "1999"
+    assert z["flags"] == [] and z["review"]["approved"] is True
+    assert z["languages"] == sorted(["es", "en", "pt", "fr", "de", "it", "ja", "zh", "ko", "ar"])
+    # one language per translate request
+    translate_prompts = [p for p in gemini.prompts if p.startswith("Translate")]
+    assert len({p.split(" into ")[1].split(".")[0] for p in translate_prompts}) == 9
+
+
+def test_grounding_blanks_guessed_fields(project, gemini):
+    gemini.synth_origin = {"publisher": "Punk Press Ltd", "collective": "Los Inventados", "city": "Berlin",
+                           "country": "Argentina", "year": "1987"}
+    ia = setup_zines(project, candidate("z1", pages=4))
+    run(ia)
+    z = record(project, "z1")
+    assert z["collective"] == "" and z["year"] == "1999"  # 1987 is not in the sources; metadata year kept
+    assert z["city"] == ""  # Berlin appears nowhere
+    assert z["country"] == "Argentina"  # in the metadata
+    assert z["publisher"] == ""
+    dropped = z["processing"]["ungrounded_dropped"]
+    assert any("Berlin" in d for d in dropped) and any("1987" in d for d in dropped)
+
+
+def test_grounding_unit():
+    origin, dropped = daily.ground_origin({"publisher": "", "collective": "", "city": "Córdoba", "country": "", "year": "2001"},
+                                          daily._norm("hecho en cordoba capital"))
+    assert origin["city"] == "Córdoba" and origin["year"] == "" and dropped == ["year='2001'"]
+
+
+def test_digitizing_lab_is_not_the_publisher(project, gemini):
+    gemini.synth_origin = {"publisher": "HD LAB - CONICET", "collective": "", "city": "", "country": "", "year": ""}
+    ia = setup_zines(project, candidate("z1", pages=4, publisher="HD LAB - CONICET"))
+    run(ia)
+    z = record(project, "z1")
+    assert z["publisher"] == "" and z["digitized_by"] == "HD LAB - CONICET"
+
+
+def test_about_with_unverified_year_is_flagged(project, gemini):
+    gemini.about = "Founded in 1977, this zine came out of Rosario."
+    ia = setup_zines(project, candidate("z1", pages=4))
+    run(ia)
+    z = record(project, "z1")
+    assert any("1977" in f for f in z["flags"]) and z["review"]["approved"] is False
+
+
+def test_content_flag_holds_zine_for_review(project, gemini):
+    gemini.content = {"personal_info": True, "notes": "page 2 prints a home phone number"}
+    ia = setup_zines(project, candidate("z1", pages=4))
+    run(ia)
+    z = record(project, "z1")
+    assert any("personal info" in f and "phone" in f for f in z["flags"])
+    assert z["review"]["approved"] is False
+
+
+def test_not_a_zine_is_rejected_before_translation(project, gemini):
+    gemini.verdict = "not_zine"
+    ia = setup_zines(project, candidate("z1", pages=4))
+    report = run(ia)
+    assert report["zines"][0]["status"] == "rejected"
+    assert not (project / "library/zines/z1.json").exists()
+    assert "translate" not in [n for n, _ in gemini.calls]
+
+
+def test_long_zine_is_split_to_fit_output_limit(project, gemini, monkeypatch):
+    write_config(project, provider="scripted", max_output_tokens=2000)  # ~2500 chars per part
+    gemini.page_text = "x" * 900
+    ia = setup_zines(project, candidate("long", pages=20))
+    run(ia)
+    w = json.loads((project / "data/work/long.json").read_text())
+    parts = w["translations"]["en"]["parts"]
+    assert len(parts) > 1 and sorted(p for part in parts for p in part) == list(range(1, 21))
+    z = record(project, "long")
+    assert all(t.startswith("[English]") for t in z["text"]["en"]) and len(z["text"]["en"]) == 20
+    # About/description only sent once per language (in part 1)
+    fr = [p for p in gemini.prompts if " into French." in p]
+    assert len(fr) == len(parts) and "about: Made" in fr[0] and all("about: \n" in p for p in fr[1:])
+
+
+def test_plan_parts_single_part_when_small(project):
+    pages = [{"page": i, "text": "hola"} for i in range(1, 9)]
+    assert daily.plan_parts(pages, load_config()) == [list(range(1, 9))]
+
+
+def test_daily_cap_stops_and_queues_then_resumes(project, gemini):
+    write_config(project, provider="scripted", cap=8)
+    ia = setup_zines(project, candidate("z1", pages=12))
+    first = run(ia)
+    assert first["requests_this_run"] == 8 and "cap" in first["stopped"]
+    assert first["queued"] == ["z1"]
+    assert not (project / "library/zines/z1.json").exists()
+    # Same day: nothing left in the allowance.
+    again = run(ia)
+    assert again["requests_this_run"] == 0
+    # Next day: resumes where it stopped (no re-reading), finishes.
+    nxt = run(ia, date(2026, 11, 30))
+    assert nxt["requests_this_run"] == 5
+    assert record(project, "z1")["processing"]["requests_used"] == 13
+    usage = json.loads((project / "data/usage/requests.json").read_text())
+    assert usage == {"2026-11-29": 8, "2026-11-30": 5}
+    runs = (project / "data/usage/runs.jsonl").read_text().splitlines()
+    assert len(runs) == 3 and json.loads(runs[0])["requests_this_run"] == 8
+
+
+def test_retries_count_toward_the_cap(project, gemini, monkeypatch):
+    from zines import ai
+    from zines.providers import PROVIDERS, RateLimitError
+
+    write_config(project, provider="flaky", cap=3, max_retries=5, base_delay=0, max_delay=0)
+    monkeypatch.setattr(ai, "_sleep", lambda s: None)
+
+    def flaky(prompt, **kw):
+        raise RateLimitError("429")
+
+    monkeypatch.setitem(PROVIDERS, "flaky", flaky)
+    monkeypatch.setenv("APP_PROVIDER", "flaky")
+    ia = setup_zines(project, candidate("z1", pages=4))
+    report = run(ia)
+    assert report["requests_this_run"] == 3 and "cap" in report["stopped"]
+
+
+def test_invalid_output_is_retried_next_run_then_marked_failed(project, gemini):
+    gemini.fail_prompts = {"synthesize"}
+    ia = setup_zines(project, candidate("z1", pages=4))
+    for day in (29, 30):
+        run(ia, date(2026, 11, day))
+    w = json.loads((project / "data/work/z1.json").read_text())
+    assert w["status"] == "translating" or len(w["errors"]["synthesize"]) == 2
+    run(ia, date(2026, 12, 1))
+    w = json.loads((project / "data/work/z1.json").read_text())
+    assert w["status"] == "failed" and len(w["errors"]["synthesize"]) == 3
+
+
+def test_max_two_zines_per_run(project, gemini):
+    ia = setup_zines(project, *[candidate(f"z{i}", pages=4) for i in range(4)])
+    report = run(ia)
+    assert len(report["zines"]) == 2
+    assert len(list((project / "library/zines").glob("*.json"))) == 2
+
+
+def test_fake_provider_is_a_dry_run(project):
+    write_candidates(project, [candidate("z1")])
+    report = daily.run(today=DAY, ia=ia_client(FakeIA({}, {})), log=lambda *a: None)
+    assert "dry run" in report["note"]
+    assert not (project / "data/work").exists()

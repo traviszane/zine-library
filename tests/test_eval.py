@@ -7,18 +7,21 @@ spec = importlib.util.spec_from_file_location("run_eval", REPO / "evals" / "run_
 run_eval = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(run_eval)
 
+TR = {"source_language": "Spanish", "target_language": "English", "title": "t", "part": 1, "parts": 1,
+      "pages": [], "description": "", "about": ""}
+
 
 def test_score_one():
-    assert run_eval.score_one({"sentiment": "neutral", "x": 1}, {"sentiment": "neutral"})
-    assert not run_eval.score_one({"sentiment": "positive"}, {"sentiment": "neutral"})
+    assert run_eval.score_one({"about": "a", "x": 1}, {"about": "a"})
+    assert not run_eval.score_one({"about": "b"}, {"about": "a"})
     assert run_eval.score_one("hi", {"text": "hi"})
 
 
 def test_eval_runner_scores_examples(project, tmp_path):
     examples = tmp_path / "ex.jsonl"
     rows = [
-        {"prompt": "summarize", "schema": "summary", "inputs": {"items": "a"}, "expected": {"sentiment": "neutral"}},
-        {"prompt": "summarize", "schema": "summary", "inputs": {"items": "b"}, "expected": {"sentiment": "positive"}},
+        {"prompt": "translate", "schema": "translation", "inputs": TR, "expected": {"description": "A photocopied punk fanzine from Rosario."}},
+        {"prompt": "translate", "schema": "translation", "inputs": TR, "expected": {"description": "nope"}},
         {"prompt": "missing_prompt", "inputs": {}, "expected": {"text": "x"}},
     ]
     examples.write_text("\n".join(json.dumps(r) for r in rows))

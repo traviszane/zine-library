@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PageBatch",
+  "type": "object",
+  "properties": {
+    "pages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {"page": {"type": "integer"}, "text": {"type": "string"}},
+        "required": ["page", "text"]
+      }
+    },
+    "language": {"type": "string"},
+    "is_zine": {
+      "type": "object",
+      "properties": {
+        "verdict": {"type": "string", "enum": ["zine", "not_zine", "unsure"]},
+        "reason": {"type": "string"}
+      },
+      "required": ["verdict", "reason"]
+    },
+    "topics": {"type": "array", "items": {"type": "string"}},
+    "vibes": {"type": "array", "items": {"type": "string"}},
+    "origin": {
+      "type": "object",
+      "properties": {
+        "publisher": {"type": "string"},
+        "collective": {"type": "string"},
+        "city": {"type": "string"},
+        "country": {"type": "string"},
+        "year": {"type": "string"},
+        "evidence": {"type": "array", "items": {"type": "string"}}
+      },
+      "required": ["publisher", "collective", "city", "country", "year", "evidence"]
+    },
+    "facts": {"type": "array", "items": {"type": "string"}},
+    "content": {
+      "type": "object",
+      "properties": {
+        "explicit": {"type": "boolean"},
+        "hateful": {"type": "boolean"},
+        "personal_info": {"type": "boolean"},
+        "notes": {"type": "string"}
+      },
+      "required": ["explicit", "hateful", "personal_info", "notes"]
+    }
+  },
+  "required": ["pages", "language", "is_zine", "topics", "vibes", "origin", "facts", "content"]
+}

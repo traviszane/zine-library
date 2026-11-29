@@ -2,7 +2,7 @@ PYTHON ?= python3
 VENV   := .venv
 PY     := $(VENV)/bin/python
 
-.PHONY: setup test daily mcp eval clean
+.PHONY: setup test collect daily summary build serve mcp eval clean
 
 setup: ## Create .venv, install the project and dev tools, enable the pre-commit test hook
 	@$(PYTHON) -c 'import sys; sys.exit(0 if sys.version_info >= (3, 11) else "Python 3.11+ required")'
@@ -15,14 +15,26 @@ setup: ## Create .venv, install the project and dev tools, enable the pre-commit
 test: ## Run all tests (offline)
 	$(PY) -m pytest
 
-daily: ## Run the daily job (provider from config.toml or APP_PROVIDER)
-	$(PY) -m app.daily
+collect: ## Find and catalog zines on the Internet Archive (incremental)
+	$(PY) -m zines.cli collect
+
+daily: ## Read + translate 1-2 zines (provider from config.toml or APP_PROVIDER)
+	$(PY) -m zines.cli daily
+
+summary: ## Print the weekly pull request body (zines not yet on origin/main)
+	$(PY) -m zines.cli summary --base origin/main
+
+build: ## Build the site and JSON feed into _site/
+	$(PY) -m zines.cli build
+
+serve: build ## Build, then serve _site/ at http://localhost:8000
+	$(PY) -m zines.cli serve
 
 mcp: ## Start the MCP server on stdio
-	$(PY) -m app.mcp_server
+	$(PY) -m zines.mcp_server
 
 eval: ## Score outputs against evals/examples.jsonl
 	$(PY) evals/run_eval.py
 
 clean:
-	rm -rf $(VENV) .pytest_cache src/*.egg-info
+	rm -rf $(VENV) .pytest_cache src/*.egg-info _site

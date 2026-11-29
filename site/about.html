@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About · The Zine Back Room</title>
+<meta name="description" content="What the Zine Back Room is, how zines are chosen and licensed, and how to suggest one.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="./"><span class="brand-mark" aria-hidden="true"></span><span>The Zine Back Room</span></a>
+  <nav><a href="./">Shuffle a zine</a></nav>
+</header>
+<main>
+<article class="paper prose">
+  <h1>About the back room</h1>
+  <p>This is a hidden library of independent zines from anywhere in the world. You choose a
+  language and, if you like, a topic or a vibe. It hands you one zine at random, the way you
+  might find one in a shop in a country you've never visited.</p>
+  <p>By "zine" we mean independent, self-published or small-press work: DIY, art, music, poetry,
+  politics, comics and scene zines. Research papers, academic journals and institutional
+  newsletters don't belong here.</p>
+
+  <h2>Where the zines come from</h2>
+  <p>Every zine is a scan held by the <a href="https://archive.org/">Internet Archive</a>. Page
+  images load straight from the Archive's IIIF image service. Only pages you're looking at, plus
+  the next spread, are requested. Nothing is copied here except the catalog details and the
+  translations.</p>
+  <p><strong>Thank you to the Internet Archive</strong> and to everyone who scanned, uploaded
+  and described these zines. Without them none of this would exist.</p>
+
+  <h2>Licensing rules</h2>
+  <ul>
+    <li>We only include zines whose uploader declared a license that allows translation:
+      CC0, public domain, CC BY, CC BY-SA, CC BY-NC or CC BY-NC-SA.</li>
+    <li>Zines under any "NoDerivatives" (ND) license, or with an unknown or missing license, are
+      skipped.</li>
+    <li>Licenses are entered by Internet Archive uploaders, so we show the license link exactly
+      as it was stated. Anything unclear is held for human review before it appears here.</li>
+    <li>Every zine carries a credit line: the maker or publisher, the license (linked), the
+      Internet Archive link, and a note that it was translated by AI. Translations of share-alike
+      zines are shared under the same license.</li>
+  </ul>
+
+  <h2>How a zine gets here</h2>
+  <p>An AI model (Google Gemini) reads each page, writes a short "About this zine" note using only
+  facts printed in the zine or in its Archive record, and translates it into ten languages. When
+  a fact like the city, year or publisher isn't printed anywhere, the field stays blank; it is never
+  guessed. A person reviews every new batch before it's published. Translations are made by AI and
+  may contain errors.</p>
+
+  <h2>Suggest a zine</h2>
+  <p>Know a zine that belongs here? Upload it to the Internet Archive (or find it there) with a
+  Creative Commons license that allows derivatives and the subject <code>zine</code>, then
+  <a href="https://github.com/traviszane/zine-library/issues/new?title=Zine+suggestion">open an issue</a>
+  with the link. If you made a zine that's here and want it changed or removed, open an issue too.</p>
+
+  <h2>No tracking</h2>
+  <p>This site has no ads, no analytics, no cookies and no tracking. It's non-commercial. Your
+  browser remembers your language and reading mode locally, and that's all. The library is
+  also published as open JSON (<a href="data/catalog.json">catalog</a>,
+  <a href="data/README.md">docs</a>), so anyone can build another front end for it.</p>
+</article>
+</main>
+<footer class="foot"><p>Scans from the Internet Archive. Translations by AI; may contain errors.</p></footer>
+</body>
+</html>

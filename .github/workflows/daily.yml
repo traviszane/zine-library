@@ -1,5 +1,7 @@
 name: daily
 
+# Reads and translates 1-2 zines per day on the `review` branch. Nothing is published here:
+# finished zines reach main (and the site) only when a human merges the weekly pull request.
 on:
   schedule:
     - cron: "0 13 * * *" # 13:00 UTC every day
@@ -9,7 +11,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: daily
+  group: review-branch
   cancel-in-progress: false
 
 jobs:
@@ -17,25 +19,39 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Switch to the review branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin review >/dev/null; then
+            git checkout -B review origin/review
+            git merge --no-edit origin/main
+          else
+            git checkout -b review
+          fi
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: make setup
       - run: make test
-      - name: Run daily job
+      - name: Collect new catalog entries (Internet Archive, incremental)
+        run: make collect
+      - name: Read and translate (Gemini, capped per day in config.toml)
+        if: ${{ env.GEMINI_API_KEY != '' }}
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          # Real Gemini calls when the secret exists, otherwise the free offline fake provider.
-          APP_PROVIDER: ${{ secrets.GEMINI_API_KEY != '' && 'gemini' || 'fake' }}
+          APP_PROVIDER: gemini
         run: make daily
-      - name: Commit new data
+      - name: Commit to the review branch
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/
+          git add data/ library/
           if git diff --cached --quiet; then
-            echo "No new data."
+            echo "Nothing new."
           else
             git commit -m "daily: $(date -u +%Y-%m-%d)"
-            git push
           fi
+          git push origin review
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

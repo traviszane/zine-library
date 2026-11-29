@@ -1,0 +1,44 @@
+name: weekly-review
+
+# Every Sunday: open (or refresh) ONE pull request from `review` into `main` listing the
+# zines finished this week. Merging it publishes them. Nothing publishes without that merge.
+on:
+  schedule:
+    - cron: "0 16 * * 0" # Sundays 16:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pull-requests: write
+
+concurrency:
+  group: review-branch
+  cancel-in-progress: false
+
+jobs:
+  pr:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: review
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: make setup
+      - name: Open or update the weekly pull request
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if git diff --quiet origin/main...HEAD -- library/; then
+            echo "No new zines this week."; exit 0
+          fi
+          .venv/bin/zines summary --base origin/main --out body.md
+          title="Zines for review: week of $(date -u +%Y-%m-%d)"
+          pr=$(gh pr list --head review --base main --state open --json number --jq '.[0].number')
+          if [ -n "$pr" ]; then
+            gh pr edit "$pr" --title "$title" --body-file body.md
+          else
+            gh pr create --head review --base main --title "$title" --body-file body.md
+          fi

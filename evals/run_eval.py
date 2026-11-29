@@ -16,8 +16,8 @@ import json
 import sys
 from pathlib import Path
 
-from app.ai import ask
-from app.config import load_config
+from zines.ai import ask
+from zines.config import load_config
 
 
 def score_one(output: dict | str, expected: dict) -> bool:

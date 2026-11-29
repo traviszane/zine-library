@@ -10,7 +10,14 @@ from .errors import RateLimitError
 RETRYABLE_CODES = {429, 500, 503}
 
 
-def complete(prompt: str, *, config: Any, prompt_name: str, schema: dict | None = None) -> str:
+def complete(
+    prompt: str,
+    *,
+    config: Any,
+    prompt_name: str,
+    schema: dict | None = None,
+    images: list[tuple[bytes, str]] | None = None,
+) -> str:
     from google import genai  # imported lazily so the fake provider needs no SDK setup
     from google.genai import errors, types
 
@@ -18,7 +25,10 @@ def complete(prompt: str, *, config: Any, prompt_name: str, schema: dict | None 
     if not api_key:
         raise RuntimeError("GEMINI_API_KEY is not set. Copy .env.example to .env and add your key.")
 
-    settings: dict[str, Any] = {"temperature": config.temperature}
+    settings: dict[str, Any] = {
+        "temperature": config.temperature,
+        "max_output_tokens": config.max_output_tokens,
+    }
     if schema is not None:
         settings["response_mime_type"] = "application/json"
         # Gemini accepts a JSON Schema subset; drop meta keys it doesn't need.
@@ -26,11 +36,14 @@ def complete(prompt: str, *, config: Any, prompt_name: str, schema: dict | None 
             k: v for k, v in schema.items() if k not in ("$schema", "$id", "title")
         }
 
+    contents: list[Any] = [types.Part.from_bytes(data=data, mime_type=mime) for data, mime in images or []]
+    contents.append(prompt)
+
     client = genai.Client(api_key=api_key)
     try:
         response = client.models.generate_content(
             model=config.model,
-            contents=prompt,
+            contents=contents,
             config=types.GenerateContentConfig(**settings),
         )
     except errors.APIError as exc:

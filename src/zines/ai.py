@@ -3,7 +3,7 @@
     ask("summarize", {"items": "..."}, "summary")  -> dict validated against schemas/summary.json
     ask("summarize", {"items": "..."})             -> str
 
-Run from the command line:  python -m app.ai <prompt_name> '<json inputs>' [schema_name]
+Run from the command line:  python -m zines.ai <prompt_name> '<json inputs>' [schema_name]
 """
 
 from __future__ import annotations
@@ -16,6 +16,7 @@ from pathlib import Path
 
 import jsonschema
 
+from .budget import Budget
 from .config import Config, load_config
 from .providers import RateLimitError, get_provider
 
@@ -23,16 +24,34 @@ _PLACEHOLDER = re.compile(r"\{([A-Za-z_][A-Za-z0-9_]*)\}")
 _sleep = time.sleep  # replaced in tests
 
 
-def ask(prompt_name: str, inputs: dict, schema_name: str | None = None) -> dict | str:
+def ask(
+    prompt_name: str,
+    inputs: dict,
+    schema_name: str | None = None,
+    *,
+    images: list[tuple[bytes, str]] | None = None,
+    budget: Budget | None = None,
+) -> dict | str:
+    """Fill a prompt, call the provider, validate JSON output.
+
+    images: optional (bytes, mime_type) pairs sent with the prompt (e.g. zine page scans).
+    budget: optional daily cap; every provider attempt, retries included, takes one request.
+    """
     config = load_config()
     prompt = _fill(_read(config.path("prompts") / f"{prompt_name}.md"), inputs)
     schema = (
         json.loads(_read(config.path("schemas") / f"{schema_name}.json")) if schema_name else None
     )
     adapter = get_provider(config.provider)
-    text = _with_retries(
-        lambda: adapter(prompt, config=config, prompt_name=prompt_name, schema=schema), config
-    )
+
+    def call() -> str:
+        if budget is not None:
+            budget.take()  # raises CapReached; never retried
+        return adapter(
+            prompt, config=config, prompt_name=prompt_name, schema=schema, images=images or []
+        )
+
+    text = _with_retries(call, config)
     if schema is None:
         return text
     data = json.loads(_strip_fences(text))
@@ -82,6 +101,6 @@ def _strip_fences(text: str) -> str:
 
 if __name__ == "__main__":
     if len(sys.argv) < 3:
-        sys.exit("usage: python -m app.ai <prompt_name> '<json inputs>' [schema_name]")
+        sys.exit("usage: python -m zines.ai <prompt_name> '<json inputs>' [schema_name]")
     result = ask(sys.argv[1], json.loads(sys.argv[2]), sys.argv[3] if len(sys.argv) > 3 else None)
     print(json.dumps(result, indent=2) if isinstance(result, dict) else result)

@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "feed_zine.json",
+  "title": "One zine (data/zines/<id>.json)",
+  "type": "object",
+  "properties": {
+    "feed_version": {"const": 1},
+    "id": {"type": "string"},
+    "title": {"type": "string"},
+    "maker": {"type": "string"},
+    "publisher": {"type": "string"},
+    "collective": {"type": "string"},
+    "digitized_by": {"type": "string", "description": "Archive or lab that scanned it, when known."},
+    "city": {"type": "string"},
+    "country": {"type": "string"},
+    "year": {"type": "string"},
+    "original_language": {"type": "string"},
+    "languages": {"type": "array", "items": {"type": "string"}},
+    "topics": {"type": "array", "items": {"type": "string"}},
+    "vibes": {"type": "array", "items": {"type": "string"}},
+    "description": {"type": "object", "additionalProperties": {"type": "string"}},
+    "about": {"type": "object", "additionalProperties": {"type": "string"}, "description": "'About this zine' note per language code."},
+    "license": {
+      "type": "object",
+      "properties": {"code": {"type": "string"}, "name": {"type": "string"}, "url": {"type": "string"}, "share_alike": {"type": "boolean"}},
+      "required": ["code", "name", "url", "share_alike"]
+    },
+    "source_url": {"type": "string"},
+    "manifest_url": {"type": "string"},
+    "page_count": {"type": "integer"},
+    "pages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "n": {"type": "integer"},
+          "label": {"type": "string"},
+          "image": {"type": "string", "description": "IIIF Image API service base. Request {image}/full/{size}/0/default.jpg."},
+          "width": {"type": ["integer", "null"]},
+          "height": {"type": ["integer", "null"]}
+        },
+        "required": ["n", "label", "image"]
+      }
+    },
+    "text": {
+      "type": "object",
+      "description": "Page texts per language code; each array has one string per page, in order. The original language key holds the transcription.",
+      "additionalProperties": {"type": "array", "items": {"type": "string"}}
+    },
+    "credit": {
+      "type": "object",
+      "properties": {
+        "by": {"type": "string"}, "license_name": {"type": "string"}, "license_url": {"type": "string"},
+        "source_url": {"type": "string"}, "source_name": {"type": "string"}, "ai_notice": {"type": "string"}, "text": {"type": "string"}
+      },
+      "required": ["by", "license_name", "license_url", "source_url", "ai_notice", "text"]
+    }
+  },
+  "required": ["feed_version", "id", "title", "original_language", "languages", "topics", "vibes", "description",
+               "about", "license", "source_url", "manifest_url", "page_count", "pages", "text", "credit"]
+}

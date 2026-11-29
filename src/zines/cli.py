@@ -1,0 +1,66 @@
+"""Command line: zines <command>.
+
+  zines collect            find and catalog zines on the Internet Archive
+  zines daily              read + translate 1-2 zines (Gemini, capped per day)
+  zines summary [--base B] weekly pull request body for zines not yet on branch B
+  zines build              build the static site + JSON feed into _site/
+  zines serve [--port N]   serve _site/ locally
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(prog="zines")
+    sub = parser.add_subparsers(dest="cmd", required=True)
+    sub.add_parser("collect")
+    sub.add_parser("daily")
+    s = sub.add_parser("summary")
+    s.add_argument("--base", default="origin/main")
+    s.add_argument("--out")
+    sub.add_parser("build")
+    v = sub.add_parser("serve")
+    v.add_argument("--port", type=int, default=8000)
+    args = parser.parse_args(argv)
+
+    if args.cmd == "collect":
+        from . import collect
+
+        result = collect.run()
+        print(json.dumps({k: v for k, v in result.items() if k != "flagged_for_review"}, indent=2, ensure_ascii=False))
+        print(f"flagged for review: {len(result['flagged_for_review'])}")
+    elif args.cmd == "daily":
+        from . import daily
+
+        print(json.dumps(daily.run(), indent=2, ensure_ascii=False))
+    elif args.cmd == "summary":
+        from . import weekly
+
+        body = weekly.summary_from_git(args.base)
+        if args.out:
+            open(args.out, "w").write(body)
+        else:
+            print(body)
+    elif args.cmd == "build":
+        from . import site
+
+        print(json.dumps(site.build(), indent=2, ensure_ascii=False))
+    elif args.cmd == "serve":
+        import functools
+        import http.server
+
+        from .config import load_config
+
+        root = load_config().path("site_out")
+        handler = functools.partial(http.server.SimpleHTTPRequestHandler, directory=str(root))
+        print(f"Serving {root} at http://localhost:{args.port}/")
+        http.server.ThreadingHTTPServer(("127.0.0.1", args.port), handler).serve_forever()
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

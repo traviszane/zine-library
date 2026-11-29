@@ -7,20 +7,109 @@
 # The APP_PROVIDER environment variable overrides this value.
 provider = "fake"
 # Gemini free tier. Checked 2026-11-28 at https://ai.google.dev/gemini-api/docs/models
+# (gemini-3.5-flash-lite: image input, 1,048,576 input tokens, 65,536 output tokens).
 model = "gemini-3.5-flash-lite"
 temperature = 0.2
-batch_size = 10
+max_output_tokens = 65536
 
 [ai.retry]
-max_retries = 5        # extra attempts after the first, on rate limits only
-base_delay = 2.0       # seconds; doubles each retry
+max_retries = 3        # extra attempts after the first, on rate limits only (each counts toward the cap)
+base_delay = 4.0       # seconds; doubles each retry
 max_delay = 60.0
+
+[budget]
+# Hard cap on Gemini requests per UTC day for this project (the free allowance is shared
+# with other projects). Every attempt counts, retries included.
+daily_requests = 100
+# Seconds between requests (free-tier RPM courtesy).
+min_interval = 4.0
+
+[daily]
+max_zines_per_run = 2      # in-progress zines count; new ones start only below this
+pages_per_batch = 5        # page images per reading request (4-6)
+image_size = "!1400,1400"  # IIIF size used when reading pages
+max_step_failures = 3      # a zine is marked failed after this many errors on one step
+# Output size planning for translations: estimated output tokens = chars / chars_per_token.
+# A part is sized to use at most output_fill of max_output_tokens.
+chars_per_token = 2.5
+output_fill = 0.5
+
+[languages]
+# Target languages (ISO 639-1). The reader offers exactly these.
+targets = ["en", "es", "pt", "fr", "de", "it", "ja", "zh", "ko", "ar"]
+
+[catalog]
+# Curated lists. The model must choose from these; anything else is dropped.
+topics = [
+    "Art & Comics", "Music & Punk", "Poetry & Lit", "Queer & Feminist", "Sci-Fi & Weird",
+    "Politics & DIY", "Photography", "Food & Culture", "Personal & Diary", "Skate & Sport",
+]
+vibes = [
+    "gritty", "dreamy", "funny", "urgent", "nostalgic", "tender", "angry", "weird",
+    "hopeful", "melancholy", "chaotic", "playful", "earnest", "spooky", "cozy", "defiant",
+]
+
+[collect]
+# Internet Archive search queries (Lucene syntax). Each is ANDed with `filter`.
+queries = [
+    "collection:zines",
+    "subject:zine",
+    "subject:zines",
+    "subject:fanzine",
+    "subject:fanzines",
+    "subject:\"self-published\" AND subject:zine",
+]
+filter = "mediatype:texts AND licenseurl:*"
+min_pages = 4
+max_pages = 80
+rows_per_page = 500
+# Seconds between Internet Archive requests; 429/503 responses honor Retry-After.
+delay = 1.0
+# Stop after checking this many new items in one run (0 = no limit). Keeps the daily
+# GitHub Actions run short; the catalog grows a little every day.
+max_checks_per_run = 400
+# Non-zine filters (case-insensitive, whole words/phrases), checked against title, subjects,
+# collections, creator and publisher before any IIIF request. The reading step double-checks.
+exclude_terms = [
+    "thesis", "dissertation", "doctoral", "master's thesis", "proceedings", "conference paper",
+    "journal of", "peer-reviewed", "peer reviewed", "academic journal", "research paper",
+    "scholarly", "annual report", "government document", "government publication",
+    "congressional", "federal register", "census", "yearbook", "catalogue raisonné",
+    "course catalog", "syllabus", "lecture notes", "patent", "technical report", "white paper",
+]
+exclude_collections = [
+    "governmentpublications", "usgovernmentdocuments", "fedlink", "us_government_documents",
+    "theses", "dissertations", "journals", "scholarly", "ucla_library", "university_publications",
+    "biodiversity",
+]
+# "newsletter" items are skipped only when the maker or publisher looks institutional.
+institution_terms = [
+    "university", "universidad", "universität", "université", "college", "school of",
+    "department", "ministry", "ministerio", "council", "institute", "instituto", "agency",
+    "government", "chamber of commerce", "corporation", "inc.", "ltd", "association of",
+    "society of", "federal", "county", "municipal", "church of", "diocese",
+]
+# Archives and labs that digitized zines. IA uploaders often put them in "publisher"; they are
+# recorded as `digitized_by` instead, never as the zine's publisher.
+digitizers = ["HD LAB - CONICET", "HD LAB", "Internet Archive"]
+user_agent = "zine-library-collector/0.1 (+https://github.com/traviszane/zine-library; gemini-3.5-flash-lite)"
+
+[site]
+url = "https://traviszane.github.io/zine-library/"
+title = "The Zine Back Room"
 
 [paths]
 prompts = "prompts"
 schemas = "schemas"
 fake_responses = "prompts/fake"
 data = "data"
-input = "data/input/items.jsonl"
-output = "data/output"
+candidates = "data/catalog/candidates.jsonl"
+rejected = "data/catalog/rejected.jsonl"
+collect_report = "data/catalog/collect_report.json"
+work = "data/work"
+usage = "data/usage/requests.json"
+runs = "data/usage/runs.jsonl"
+library = "library/zines"
+site_src = "site"
+site_out = "_site"
 evals = "evals/examples.jsonl"

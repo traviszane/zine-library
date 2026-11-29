@@ -3,8 +3,8 @@ import json
 import jsonschema
 import pytest
 
-from app import ai
-from app.providers import PROVIDERS, RateLimitError
+from zines import ai
+from zines.providers import PROVIDERS, RateLimitError
 
 from conftest import write_config
 
@@ -36,10 +36,27 @@ def test_fake_provider_text(project):
     assert ai.ask("hello", {"name": "world"}).strip() == "Hello from the fake provider!"
 
 
+TR = {"source_language": "Spanish", "target_language": "English", "title": "t", "part": 1, "parts": 1,
+      "pages": [], "description": "", "about": ""}
+
+
 def test_fake_provider_json_validated(project):
-    result = ai.ask("summarize", {"items": "- one"}, "summary")
-    assert result["sentiment"] == "neutral"
-    assert isinstance(result["topics"], list)
+    result = ai.ask("translate", TR, "translation")
+    assert result["description"].startswith("A photocopied")
+    assert isinstance(result["pages"], list)
+
+
+def test_images_and_budget_reach_the_provider(project, monkeypatch):
+    from zines.budget import Budget, CapReached
+
+    seen = {}
+    monkeypatch.setitem(PROVIDERS, "spy", lambda prompt, **kw: seen.update(kw) or "ok")
+    monkeypatch.setenv("APP_PROVIDER", "spy")
+    budget = Budget(cap=1)
+    assert ai.ask("hello", {"name": "x"}, images=[(b"jpg", "image/jpeg")], budget=budget) == "ok"
+    assert seen["images"] == [(b"jpg", "image/jpeg")] and budget.used == 1
+    with pytest.raises(CapReached):
+        ai.ask("hello", {"name": "x"}, budget=budget)
 
 
 def test_unknown_provider(project, monkeypatch):
@@ -59,35 +76,47 @@ def reply(monkeypatch):
     return box
 
 
+GOOD = {"pages": [{"page": 1, "text": "hi"}], "description": "d", "about": "a"}
+
+
 def test_valid_json_passes(project, reply):
-    reply["text"] = json.dumps({"summary": "ok", "topics": ["a"], "sentiment": "positive"})
-    assert ai.ask("summarize", {"items": ""}, "summary")["sentiment"] == "positive"
+    reply["text"] = json.dumps(GOOD)
+    assert ai.ask("translate", TR, "translation")["about"] == "a"
 
 
 def test_json_in_code_fence_is_accepted(project, reply):
-    reply["text"] = '```json\n{"summary": "ok", "topics": [], "sentiment": "mixed"}\n```'
-    assert ai.ask("summarize", {"items": ""}, "summary")["sentiment"] == "mixed"
+    reply["text"] = "```json\n" + json.dumps(GOOD) + "\n```"
+    assert ai.ask("translate", TR, "translation")["description"] == "d"
 
 
 @pytest.mark.parametrize(
     "bad",
     [
-        {"summary": "ok", "topics": []},  # missing field
-        {"summary": "ok", "topics": [], "sentiment": "angry"},  # not in enum
-        {"summary": "ok", "topics": "a", "sentiment": "neutral"},  # wrong type
-        {"summary": "ok", "topics": [], "sentiment": "neutral", "extra": 1},  # extra field
+        {"pages": [], "description": "d"},  # missing field
+        {"pages": "x", "description": "d", "about": "a"},  # wrong type
+        {"pages": [{"page": "one", "text": "t"}], "description": "d", "about": "a"},  # wrong nested type
     ],
 )
 def test_invalid_json_rejected(project, reply, bad):
     reply["text"] = json.dumps(bad)
     with pytest.raises(jsonschema.ValidationError):
-        ai.ask("summarize", {"items": ""}, "summary")
+        ai.ask("translate", TR, "translation")
+
+
+def test_synthesis_enum_enforced(project, reply):
+    bad = {"is_zine": {"verdict": "maybe", "reason": ""}, "topics": [], "vibes": [],
+           "origin": {"publisher": "", "collective": "", "city": "", "country": "", "year": "", "evidence": []},
+           "original_language": "es", "description_en": "x", "about_en": "y", "description_original": "", "about_original": ""}
+    reply["text"] = json.dumps(bad)
+    inputs = {"metadata": {}, "batches": [], "text": "", "topics": [], "vibes": [], "original_language_hint": "Spanish"}
+    with pytest.raises(jsonschema.ValidationError):
+        ai.ask("synthesize", inputs, "synthesis")
 
 
 def test_non_json_rejected(project, reply):
     reply["text"] = "Sure! Here is a summary."
     with pytest.raises(json.JSONDecodeError):
-        ai.ask("summarize", {"items": ""}, "summary")
+        ai.ask("translate", TR, "translation")
 
 
 # --- retries ----------------------------------------------------------------

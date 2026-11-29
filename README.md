@@ -1,44 +1,57 @@
-# agent-project-template
+# The Zine Back Room
 
-A starter template for small AI projects that run for $0 and work in any coding agent.
+A hidden library that hands you a random independent zine from anywhere in the world, in your
+language. It's like finding a zine in a shop in a country you've never visited.
 
-- **One function for AI:** `app.ai.ask(prompt_name, inputs, schema_name)` loads a prompt from
-  `prompts/`, calls Gemini (free tier) or an offline fake, retries on rate limits, and validates
-  JSON output against `schemas/`.
-- **Local MCP server** with an example read-only tool.
-- **Daily job** run by GitHub Actions that commits its output to `data/`.
-- **Evals:** labeled examples plus a scoring script.
-- **Agent-neutral:** instructions in `AGENTS.md`, skills in `.agents/skills/`.
+- **Live site:** https://traviszane.github.io/zine-library/ (later at zines.traviszane.com)
+- **JSON feed:** [`data/catalog.json`](https://traviszane.github.io/zine-library/data/catalog.json) and
+  `data/zines/<id>.json`, documented in [docs/feed.md](docs/feed.md)
 
-## Quick start
+Pick a language (each one shows how many zines you can read in it), optionally a topic or a vibe,
+and pull one out. Every zine gets a short "About this zine" note, which is the backstory a shop clerk
+would give you. It opens in a booklet reader: two-page spreads on desktop, swipeable pages on phones,
+arrow keys, and the original scan, the translation, side by side or overlaid.
+
+## How it works
+
+1. **Collect** (`make collect`): searches the Internet Archive for zines and fanzines. It keeps only
+   licenses that allow translation (CC0, public domain, CC BY, BY-SA, BY-NC, BY-NC-SA) and skips ND,
+   unknown and missing licenses. It drops theses, journals and institutional newsletters, keeps
+   4-80 pages, and checks that IIIF page images load. Only metadata is stored.
+2. **Read and translate** (`make daily`, GitHub Actions daily): Gemini reads the page images in
+   batches, checks the item is really an independent zine, picks topics and vibes, and writes an
+   About note from facts in the zine and its metadata only. It then translates the zine into English,
+   Spanish, Portuguese, French, German, Italian, Japanese, Chinese, Korean and Arabic, one language per
+   request. A hard cap of 100 Gemini requests per day applies, and unfinished work waits for the next run.
+3. **Review** (Sundays): finished zines collect on the `review` branch and arrive as one pull request
+   per week with a summary. Merging it publishes them. Anything flagged (explicit, hateful or personal
+   content, unclear licenses, doubtful zine checks, ungrounded facts) stays hidden until approved.
+4. **Publish**: GitHub Pages builds the static site and JSON feed from `main`.
+
+Scans are never copied. The reader loads them from the Internet Archive's IIIF service. It requests
+only the pages on screen plus the next spread, at screen-sized resolutions, and lets the browser cache
+them. No ads, no analytics, no tracking.
+
+## Run it
 
 ```bash
-git clone https://github.com/<you>/<new-project>.git && cd <new-project>
-make setup
-make test
-cp .env.example .env   # then paste your GEMINI_API_KEY into .env
+make setup && make test
+cp .env.example .env            # add GEMINI_API_KEY (free: https://aistudio.google.com/apikey)
+make collect
 APP_PROVIDER=gemini make daily
+make serve                      # http://localhost:8000
 ```
 
-Without a key, `make daily` uses the offline fake provider. Get a free key at
-https://aistudio.google.com/apikey.
+Agents and contributors: read [AGENTS.md](AGENTS.md) first.
 
-## Open this in any coding agent
+## To do once the site is live
 
-All agent instructions live in [AGENTS.md](AGENTS.md).
-
-- **Claude Code:** open the folder (`claude` in it). `CLAUDE.md` imports `AGENTS.md`, and
-  `.claude/skills` points to `.agents/skills`.
-- **Google Antigravity:** open the folder as a workspace. It reads `AGENTS.md` and
-  `.agents/skills/`.
-- **Anything else** (Gemini CLI, Codex, Cursor, ...): open the folder, tell the agent to read
-  `AGENTS.md`, then run `make test`.
-
-## Start a new project from this template
-
-See [.agents/skills/start-new-project/SKILL.md](.agents/skills/start-new-project/SKILL.md), or ask
-your agent to "start a new project from this template".
+- **Email the Internet Archive** (info@archive.org) to tell them about the project. Say how it uses
+  their IIIF image service (lazy, screen-sized, cached, credited) and offer a contact for any concerns.
+- Point `zines.traviszane.com` at GitHub Pages (add a `site/CNAME` file and a DNS CNAME record),
+  then update `[site].url` in `config.toml`.
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+Code: MIT, see [LICENSE](LICENSE). Each zine keeps its own license, linked on its page. Translations of
+share-alike zines are shared under the same license.

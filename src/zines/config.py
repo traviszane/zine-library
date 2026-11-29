@@ -45,12 +45,15 @@ class Config:
         return float(self.ai.get("temperature", 0.2))
 
     @property
-    def batch_size(self) -> int:
-        return int(self.ai.get("batch_size", 10))
+    def max_output_tokens(self) -> int:
+        return int(self.ai.get("max_output_tokens", 8192))
 
     @property
     def retry(self) -> dict[str, float]:
         return {"max_retries": 5, "base_delay": 2.0, "max_delay": 60.0, **self.ai.get("retry", {})}
+
+    def section(self, name: str) -> dict[str, Any]:
+        return self.raw.get(name, {})
 
     def path(self, key: str) -> Path:
         """Resolve a [paths] entry relative to the config file's folder."""

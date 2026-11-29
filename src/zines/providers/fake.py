@@ -9,7 +9,7 @@ import json
 from typing import Any
 
 
-def complete(prompt: str, *, config: Any, prompt_name: str, schema: dict | None = None) -> str:
+def complete(prompt: str, *, config: Any, prompt_name: str, schema: dict | None = None, images: list | None = None) -> str:
     folder = config.path("fake_responses")
     for suffix in (".json", ".txt"):
         file = folder / f"{prompt_name}{suffix}"

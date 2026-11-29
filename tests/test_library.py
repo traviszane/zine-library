@@ -1,0 +1,107 @@
+import json
+import random
+
+import jsonschema
+
+from zines import library, site
+from zines.config import load_config
+
+from conftest import REPO
+
+TARGETS = ["en", "es", "pt", "fr", "de", "it", "ja", "zh", "ko", "ar"]
+
+
+def zine(zid, original="es", languages=None, topics=("Music & Punk",), vibes=("gritty",), flags=(), approved=None, **kw):
+    langs = languages if languages is not None else TARGETS
+    z = {
+        "id": zid, "title": f"Zine {zid}", "maker": "", "publisher": "Ediciones Mugre", "collective": "",
+        "city": "Rosario", "country": "Argentina", "year": "1999", "original_language": original,
+        "languages": sorted(langs), "topics": list(topics), "vibes": list(vibes),
+        "description": {"en": "d"}, "about": {"en": "a"},
+        "license": {"code": "by-sa", "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/", "share_alike": True},
+        "source_url": f"https://archive.org/details/{zid}", "manifest_url": "m", "page_count": 1,
+        "subjects": ["zines", "anarchism"],
+        "pages": [{"n": 1, "label": "0", "image": "https://iiif.test/image/x", "width": 10, "height": 14}],
+        "text": {lang: ["t"] for lang in langs}, "flags": list(flags),
+        "review": {"approved": (not flags) if approved is None else approved, "notes": ""},
+    }
+    z.update(kw)
+    return z
+
+
+def put(project, *zines):
+    d = project / "library" / "zines"
+    d.mkdir(parents=True, exist_ok=True)
+    for z in zines:
+        (d / f"{z['id']}.json").write_text(json.dumps(z))
+
+
+def test_language_counts_originals_plus_translations():
+    zines = [zine("a", "es"), zine("b", "en"), zine("c", "nl", languages=["en", "es"]), zine("d", "ja", languages=["ja"])]
+    rows = {r["code"]: r for r in library.language_counts(zines, TARGETS)}
+    assert (rows["es"]["count"], rows["es"]["originals"], rows["es"]["translations"]) == (3, 1, 2)
+    assert (rows["en"]["count"], rows["en"]["originals"]) == (3, 1)
+    assert (rows["ja"]["count"], rows["ja"]["originals"], rows["ja"]["translations"]) == (3, 1, 2)
+    assert rows["ko"]["count"] == 2 and rows["es"]["name"] == "Español"
+
+
+def test_shuffle_filters_by_language_topic_and_vibe():
+    zines = [zine("punk", topics=["Music & Punk"], vibes=["gritty"]),
+             zine("poems", topics=["Poetry & Lit"], vibes=["dreamy"]),
+             zine("ja-only", "ja", languages=["ja"], topics=["Poetry & Lit"], vibes=["dreamy"])]
+    rng = random.Random(1)
+    for _ in range(30):
+        assert library.shuffle(zines, "es", "Poetry & Lit", rng=rng)["id"] == "poems"
+        assert library.shuffle(zines, "ja", vibe="DREAMY", rng=rng)["id"] in {"poems", "ja-only"}
+        assert library.shuffle(zines, "fr", "Music & Punk", "gritty", rng=rng)["id"] == "punk"
+    assert library.shuffle(zines, "fr", "Music & Punk", "dreamy") is None
+    assert library.shuffle([zine("x", "nl", languages=["en"])], "es") is None
+
+
+def test_flagged_zines_are_not_published_until_approved(project):
+    put(project, zine("ok"), zine("held", flags=["content: explicit"]), zine("cleared", flags=["license: ported"], approved=True))
+    assert sorted(z["id"] for z in library.published(load_config())) == ["cleared", "ok"]
+
+
+def test_search_by_fields():
+    zines = [zine("a", city="Rosario", year="1999"), zine("b", "en", city="Leeds", country="United Kingdom", year="2004",
+                                                       topics=["Poetry & Lit"], vibes=["tender"], publisher="Leeds Poets")]
+    ids = lambda q: [z["id"] for z in library.search(zines, q)]
+    assert ids("rosario") == ["a"]
+    assert ids("Argentina 1999") == ["a"]
+    assert ids("united kingdom") == ["b"]
+    assert ids("spanish") == ["a"] and ids("es") == ["a"]
+    assert ids("poetry tender") == ["b"]
+    assert ids("leeds poets") == ["b"]
+    assert ids("anarchism") == ["a", "b"]
+    assert ids("2004 rosario") == []
+
+
+def test_build_writes_valid_feed_and_site(project):
+    put(project, zine("ok"), zine("held", flags=["content: hateful"]))
+    result = site.build(load_config())
+    out = project / "_site"
+    catalog = json.loads((out / "data/catalog.json").read_text())
+    jsonschema.validate(catalog, json.loads((REPO / "schemas/feed_catalog.json").read_text()))
+    assert result["zines"] == 1 and [z["id"] for z in catalog["zines"]] == ["ok"]
+    assert catalog["zines"][0]["path"] == "data/zines/ok.json"
+    assert {r["code"]: r["count"] for r in catalog["languages"]}["es"] == 1
+    one = json.loads((out / "data/zines/ok.json").read_text())
+    jsonschema.validate(one, json.loads((REPO / "schemas/feed_zine.json").read_text()))
+    assert "Translated by AI; may contain errors." in one["credit"]["text"]
+    assert "same license" in one["credit"]["text"]  # share-alike
+    assert one["credit"]["source_url"] == "https://archive.org/details/ok"
+    assert "flags" not in one and "review" not in one and "processing" not in one
+    assert not (out / "data/zines/held.json").exists()
+    for f in ("index.html", "about.html", "app.js", "styles.css", "i18n.js", "data/schema/feed_zine.json"):
+        assert (out / f).is_file(), f
+
+
+def test_site_has_no_tracking_and_credits_ia():
+    html = "".join((REPO / "site" / f).read_text() for f in ("index.html", "about.html", "app.js"))
+    for bad in ("google-analytics", "gtag(", "googletagmanager", "plausible", "fonts.googleapis", "<iframe"):
+        assert bad not in html
+    about = (REPO / "site/about.html").read_text()
+    assert "Thank you to the Internet Archive" in about
+    js = (REPO / "site/app.js").read_text()
+    assert "view_page_ia" in js and "prefetchNext" in js and "onerror" in js
