@@ -193,6 +193,7 @@ class ScriptedGemini:
         self.page_text = page_text
         self.about = about
         self.fail_prompts = set(fail_prompts)
+        self.untranslated_notes: set[str] = set()
         self.calls: list[tuple[str, int]] = []  # (prompt_name, n_images)
         self.prompts: list[str] = []
 
@@ -222,14 +223,22 @@ class ScriptedGemini:
             })
         if prompt_name == "translate":
             target = re.search(r"into (.+?)\.\n", prompt).group(1)
-            pages_json = prompt.split("Pages (JSON):\n", 1)[1].split("\n\nAlso translate", 1)[0]
+            pages_json = prompt.split("Pages (JSON):\n", 1)[1].split("\n\nReturn JSON", 1)[0]
             pages = json.loads(pages_json)
-            has_about = bool(re.search(r"^about: \S", prompt, re.M))
-            return json.dumps({
-                "pages": [{"page": p["page"], "text": f"[{target}] {p['text'][:20]}"} for p in pages],
-                "description": f"[{target}] description" if has_about else "",
-                "about": f"[{target}] about" if has_about else "",
-            })
+            return json.dumps({"pages": [{"page": p["page"], "text": f"[{target}] {p['text'][:20]}"} for p in pages]})
+        if prompt_name == "translate_notes":
+            langs = json.loads(prompt.split("Languages (code and name): ", 1)[1].split("\n", 1)[0])
+            script = {"ja": ("日本語の説明", "日本語の紹介"), "zh": ("中文说明", "中文介绍"),
+                      "ko": ("한국어 설명", "한국어 소개"), "ar": ("وصف عربي", "نبذة عربية")}
+            notes = []
+            for l in langs:
+                if l["code"] in self.untranslated_notes:
+                    notes.append({"language": l["code"], "description": "A punk fanzine from Rosario.", "about": self.about})
+                else:
+                    tag = f"[{l['name']}]"
+                    desc, about = script.get(l["code"], (f"{tag} description", f"{tag} about"))
+                    notes.append({"language": l["code"], "description": desc, "about": about})
+            return json.dumps({"notes": notes})
         raise AssertionError(prompt_name)
 
 

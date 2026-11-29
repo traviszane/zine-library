@@ -159,3 +159,4 @@ a:hover { color: var(--pink); }
   .shuffle { width: 100%; }
   .hint { display: none; }
 }
+.held { padding: 10px 14px; margin: 0 0 16px; font: 13px/1.5 var(--mono); border-left: 6px solid var(--pink); }

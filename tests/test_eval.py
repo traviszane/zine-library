@@ -7,8 +7,7 @@ spec = importlib.util.spec_from_file_location("run_eval", REPO / "evals" / "run_
 run_eval = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(run_eval)
 
-TR = {"source_language": "Spanish", "target_language": "English", "title": "t", "part": 1, "parts": 1,
-      "pages": [], "description": "", "about": ""}
+TR = {"description": "d", "about": "a", "languages": [{"code": "es", "name": "Spanish"}]}
 
 
 def test_score_one():
@@ -20,8 +19,8 @@ def test_score_one():
 def test_eval_runner_scores_examples(project, tmp_path):
     examples = tmp_path / "ex.jsonl"
     rows = [
-        {"prompt": "translate", "schema": "translation", "inputs": TR, "expected": {"description": "A photocopied punk fanzine from Rosario."}},
-        {"prompt": "translate", "schema": "translation", "inputs": TR, "expected": {"description": "nope"}},
+        {"prompt": "translate_notes", "schema": "notes", "inputs": TR, "expected": {"notes": [{"language": "es", "description": "Un fanzine punk fotocopiado de Rosario.", "about": "Hecho en Rosario en 1999, este fanzine pide que lo copies y lo pases."}]}},
+        {"prompt": "translate_notes", "schema": "notes", "inputs": TR, "expected": {"notes": []}},
         {"prompt": "missing_prompt", "inputs": {}, "expected": {"text": "x"}},
     ]
     examples.write_text("\n".join(json.dumps(r) for r in rows))

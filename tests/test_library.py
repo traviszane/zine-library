@@ -105,3 +105,11 @@ def test_site_has_no_tracking_and_credits_ia():
     assert "Thank you to the Internet Archive" in about
     js = (REPO / "site/app.js").read_text()
     assert "view_page_ia" in js and "prefetchNext" in js and "onerror" in js
+
+
+def test_preview_build_includes_held_zines_marked(project):
+    put(project, zine("ok"), zine("held", flags=["content: hateful"]))
+    site.build(load_config(), include_held=True)
+    held = json.loads((project / "_site/data/zines/held.json").read_text())
+    assert held["held"]["flags"] == ["content: hateful"]
+    assert "held" not in json.loads((project / "_site/data/zines/ok.json").read_text())

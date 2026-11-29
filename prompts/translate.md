@@ -11,9 +11,4 @@ already in {target_language}, keep it as is.
 Pages (JSON):
 {pages}
 
-Also translate these two texts from English into {target_language} (return "" for empty ones):
-description: {description}
-about: {about}
-
-Return JSON only: "pages" (each with the same "page" number and the translated "text"),
-"description" and "about".
+Return JSON only: "pages", each with the same "page" number and the translated "text".

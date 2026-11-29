@@ -183,7 +183,8 @@ def report(config: Config) -> dict:
     """Totals over the whole catalog, by license, country and language."""
     cands = read_jsonl(config.path("candidates"))
     rejected = read_jsonl(config.path("rejected"))
-    reasons = Counter(r["reason"].split(" (")[0].split(" '")[0] for r in rejected)
+    reasons = Counter(re.sub(r"page count \d+ outside", "page count outside", r["reason"].split(" (")[0].split(" '")[0])
+                      for r in rejected)
     return {
         "qualified": len(cands),
         "rejected": len(rejected),

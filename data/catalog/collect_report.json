@@ -1,0 +1,59 @@
+{
+  "qualified": 215,
+  "rejected": 319,
+  "by_license": {
+    "CC0 1.0 (public domain dedication)": 101,
+    "Public Domain Mark": 69,
+    "CC BY-NC-SA 4.0": 16,
+    "CC BY-NC 4.0": 10,
+    "CC BY-SA 4.0": 7,
+    "CC BY-NC-SA 3.0": 5,
+    "CC BY-NC 3.0": 3,
+    "CC BY 4.0": 2,
+    "CC BY-SA 3.0": 1,
+    "CC BY 2.0": 1
+  },
+  "by_country": {
+    "(unknown)": 136,
+    "Argentina": 75,
+    "United States": 4
+  },
+  "by_language": {
+    "English": 88,
+    "Spanish": 81,
+    "(unknown)": 19,
+    "Portuguese": 7,
+    "Finnish": 7,
+    "Turkish": 3,
+    "Italian": 3,
+    "Arabic": 2,
+    "Indonesian": 2,
+    "Tibetan": 1,
+    "Chinese (Simplified)": 1,
+    "Polish": 1
+  },
+  "flagged_for_review": [
+    {
+      "id": "AKinderGentlerNation",
+      "title": "A kinder, gentler nation?",
+      "flags": [
+        "license: jurisdiction-ported license (us); check its terms"
+      ]
+    },
+    {
+      "id": "AmazingZine1shitNoiseUk",
+      "title": "AMAZING ZINE 1 {Shit Noise UK)",
+      "flags": [
+        "license: jurisdiction-ported license (uk); check its terms"
+      ]
+    }
+  ],
+  "rejection_reasons": {
+    "NoDerivatives license": 208,
+    "page count outside 4-80": 53,
+    "non-zine term": 40,
+    "no IIIF manifest": 16,
+    "IIIF page image did not load": 1,
+    "unknown Creative Commons license type": 1
+  }
+}

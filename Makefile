@@ -2,7 +2,7 @@ PYTHON ?= python3
 VENV   := .venv
 PY     := $(VENV)/bin/python
 
-.PHONY: setup test collect daily summary build serve mcp eval clean
+.PHONY: setup test collect daily summary build serve preview mcp eval clean
 
 setup: ## Create .venv, install the project and dev tools, enable the pre-commit test hook
 	@$(PYTHON) -c 'import sys; sys.exit(0 if sys.version_info >= (3, 11) else "Python 3.11+ required")'
@@ -28,6 +28,10 @@ build: ## Build the site and JSON feed into _site/
 	$(PY) -m zines.cli build
 
 serve: build ## Build, then serve _site/ at http://localhost:8000
+	$(PY) -m zines.cli serve
+
+preview: ## Local review: build including held zines (marked), serve at http://localhost:8000
+	$(PY) -m zines.cli build --preview
 	$(PY) -m zines.cli serve
 
 mcp: ## Start the MCP server on stdio

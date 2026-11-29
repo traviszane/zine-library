@@ -71,6 +71,22 @@ def ungrounded_years(text: str, sources: str) -> list[str]:
     return [y for y in re.findall(r"\b(1[89]\d\d|20\d\d)\b", text or "") if y not in sources]
 
 
+NON_LATIN = {"ja", "zh", "ko", "ar"}
+
+
+def translated(text: str, english: str, lang: str) -> bool:
+    """A translation must exist, differ from the English source and, for non-Latin scripts,
+    be mostly written in that script."""
+    text = (text or "").strip()
+    if not text or text == english.strip():
+        return False
+    if lang in NON_LATIN:
+        letters = [c for c in text if c.isalpha()]
+        if letters and sum(c.isascii() for c in letters) / len(letters) > 0.5:
+            return False
+    return True
+
+
 # --- helpers -----------------------------------------------------------------------------------
 
 def _pick(values: list[str], allowed: list[str], limit: int) -> list[str]:
@@ -236,8 +252,33 @@ class Job:
             w["status"] = "translating"
             self.save(w)
 
-        # 3. translation, one language per request
         syn = w["synthesis"]
+
+        # 3a. description + About note into every non-English target, in one small request
+        notes = w.setdefault("notes", {})
+        missing = [l for l in self.targets if l != "en" and l not in notes]
+        if missing:
+            result = self.call(w, "notes", "translate_notes", {
+                "description": syn["description_en"], "about": syn["about_en"],
+                "languages": [{"code": l, "name": geo.language_name(l)} for l in missing],
+            }, "notes")
+            if result is None:
+                return w["status"]
+            for n in result["notes"]:
+                lang = geo.language_code(n.get("language", "")) or n.get("language", "")
+                if lang in missing and translated(n["about"], syn["about_en"], lang) \
+                        and translated(n["description"], syn["description_en"], lang):
+                    notes[lang] = {"description": n["description"].strip(), "about": n["about"].strip()}
+            still = [l for l in missing if l not in notes]
+            if still:
+                w.setdefault("errors", {}).setdefault("notes", []).append(f"{_now()} untranslated notes for {still}")
+                if len(w["errors"]["notes"]) >= int(self.d.get("max_step_failures", 3)):
+                    w["status"] = "failed"
+                self.save(w)
+                return w["status"]
+            self.save(w)
+
+        # 3b. page translation, one language per request
         orig = self.original_language(w)
         page_list = [{"page": i, "text": t} for i, t in enumerate(texts, 1)]
         for lang in self.targets:
@@ -249,15 +290,11 @@ class Job:
             for i, part in enumerate(tr["parts"]):
                 if str(i) in tr["done"]:
                     continue
-                first = i == 0
-                english = lang == "en"
                 result = self.call(w, f"translate:{lang}:{i}", "translate", {
                     "source_language": geo.language_name(orig) if orig else "the original language",
                     "target_language": geo.language_name(lang), "title": w["entry"]["title"],
                     "part": i + 1, "parts": len(tr["parts"]),
                     "pages": [p for p in page_list if p["page"] in part],
-                    "description": syn["description_en"] if first and not english else "",
-                    "about": syn["about_en"] if first and not english else "",
                 }, "translation")
                 if result is None:
                     return w["status"]
@@ -267,8 +304,7 @@ class Job:
                     w.setdefault("errors", {}).setdefault(f"translate:{lang}:{i}", []).append(str(exc))
                     self.save(w)
                     return w["status"]
-                tr["done"][str(i)] = {"texts": {str(k): v for k, v in mapped.items()},
-                                      "description": result["description"], "about": result["about"]}
+                tr["done"][str(i)] = {"texts": {str(k): v for k, v in mapped.items()}}
                 self.save(w)
 
         self.finish(w)
@@ -318,18 +354,17 @@ class Job:
         text = {orig or "und": texts}
         description = {"en": syn["description_en"]}
         about = {"en": syn["about_en"]}
-        if orig and orig != "en" and orig in self.targets:
+        for lang, note in w.get("notes", {}).items():
+            description[lang] = note["description"]
+            about[lang] = note["about"]
+        if orig and orig != "en" and orig in self.targets and orig not in about and syn.get("about_original"):
             description[orig] = syn.get("description_original") or ""
-            about[orig] = syn.get("about_original") or ""
+            about[orig] = syn["about_original"]
         for lang, tr in w["translations"].items():
             merged: dict[int, str] = {}
             for part in tr["done"].values():
                 merged.update({int(k): v for k, v in part["texts"].items()})
             text[lang] = [merged.get(i, "") for i in range(1, len(texts) + 1)]
-            first = tr["done"].get("0", {})
-            if lang != "en":
-                description[lang] = first.get("description", "")
-                about[lang] = first.get("about", "")
         origin = dict(syn["origin"])
         digitizers = {d.lower() for d in self.config.section("collect").get("digitizers", [])}
         if origin["publisher"].strip().lower() in digitizers:

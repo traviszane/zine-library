@@ -27,6 +27,7 @@ make daily    # read + translate 1-2 zines (needs APP_PROVIDER=gemini; fake = dr
 make summary  # weekly pull request body for zines not yet on origin/main
 make build    # site + JSON feed -> _site/
 make serve    # build, then serve _site/ at http://localhost:8000
+make preview  # local review: also shows held zines, marked
 make mcp      # start the MCP server on stdio
 make eval     # score prompts against evals/examples.jsonl (use APP_PROVIDER=gemini)
 ```

@@ -22,7 +22,8 @@ def main(argv: list[str] | None = None) -> int:
     s = sub.add_parser("summary")
     s.add_argument("--base", default="origin/main")
     s.add_argument("--out")
-    sub.add_parser("build")
+    b = sub.add_parser("build")
+    b.add_argument("--preview", action="store_true", help="local review only: include held zines")
     v = sub.add_parser("serve")
     v.add_argument("--port", type=int, default=8000)
     args = parser.parse_args(argv)
@@ -48,7 +49,7 @@ def main(argv: list[str] | None = None) -> int:
     elif args.cmd == "build":
         from . import site
 
-        print(json.dumps(site.build(), indent=2, ensure_ascii=False))
+        print(json.dumps(site.build(include_held=args.preview), indent=2, ensure_ascii=False))
     elif args.cmd == "serve":
         import functools
         import http.server

@@ -10,9 +10,7 @@
         "properties": {"page": {"type": "integer"}, "text": {"type": "string"}},
         "required": ["page", "text"]
       }
-    },
-    "description": {"type": "string"},
-    "about": {"type": "string"}
+    }
   },
-  "required": ["pages", "description", "about"]
+  "required": ["pages"]
 }

@@ -64,11 +64,13 @@ def catalog_entry(z: dict) -> dict:
     }
 
 
-def build(config: Config | None = None) -> dict:
+def build(config: Config | None = None, include_held: bool = False) -> dict:
+    """include_held=True is for local review only (make preview): held zines are included and
+    marked `held`. GitHub Pages always builds without it."""
     config = config or load_config()
     src, out = config.path("site_src"), config.path("site_out")
     schemas = config.path("schemas")
-    zines = library.published(config)
+    zines = library.load_all(config.path("library")) if include_held else library.published(config)
     targets = config.section("languages")["targets"]
     cat = config.section("catalog")
 
@@ -81,6 +83,8 @@ def build(config: Config | None = None) -> dict:
     zine_schema = json.loads((schemas / "feed_zine.json").read_text())
     for z in zines:
         doc = zine_feed(z)
+        if include_held and not library.publishable(z):
+            doc["held"] = {"flags": z.get("flags", [])}
         jsonschema.validate(doc, zine_schema)
         (out / "data" / "zines" / f"{z['id']}.json").write_text(json.dumps(doc, ensure_ascii=False, separators=(",", ":")))
 

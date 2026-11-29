@@ -36,14 +36,12 @@ def test_fake_provider_text(project):
     assert ai.ask("hello", {"name": "world"}).strip() == "Hello from the fake provider!"
 
 
-TR = {"source_language": "Spanish", "target_language": "English", "title": "t", "part": 1, "parts": 1,
-      "pages": [], "description": "", "about": ""}
+TR = {"source_language": "Spanish", "target_language": "English", "title": "t", "part": 1, "parts": 1, "pages": []}
 
 
 def test_fake_provider_json_validated(project):
     result = ai.ask("translate", TR, "translation")
-    assert result["description"].startswith("A photocopied")
-    assert isinstance(result["pages"], list)
+    assert result["pages"][1]["text"].startswith("Made in Rosario")
 
 
 def test_images_and_budget_reach_the_provider(project, monkeypatch):
@@ -76,25 +74,26 @@ def reply(monkeypatch):
     return box
 
 
-GOOD = {"pages": [{"page": 1, "text": "hi"}], "description": "d", "about": "a"}
+GOOD = {"pages": [{"page": 1, "text": "hi"}]}
 
 
 def test_valid_json_passes(project, reply):
     reply["text"] = json.dumps(GOOD)
-    assert ai.ask("translate", TR, "translation")["about"] == "a"
+    assert ai.ask("translate", TR, "translation")["pages"][0]["text"] == "hi"
 
 
 def test_json_in_code_fence_is_accepted(project, reply):
     reply["text"] = "```json\n" + json.dumps(GOOD) + "\n```"
-    assert ai.ask("translate", TR, "translation")["description"] == "d"
+    assert ai.ask("translate", TR, "translation")["pages"][0]["page"] == 1
 
 
 @pytest.mark.parametrize(
     "bad",
     [
-        {"pages": [], "description": "d"},  # missing field
-        {"pages": "x", "description": "d", "about": "a"},  # wrong type
-        {"pages": [{"page": "one", "text": "t"}], "description": "d", "about": "a"},  # wrong nested type
+        {"page": []},  # missing field
+        {"pages": "x"},  # wrong type
+        {"pages": [{"page": "one", "text": "t"}]},  # wrong nested type
+        {"pages": [{"page": 1}]},  # missing nested field
     ],
 )
 def test_invalid_json_rejected(project, reply, bad):

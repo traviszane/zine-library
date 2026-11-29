@@ -180,7 +180,9 @@
       el("button", { class: "btn", onclick: () => { const n = shuffle(z.id); if (n) go(n.id); } }, "✦ ", t("again")));
 
     const stage = el("div", { class: "reader" });
-    view.replaceChildren(el("article", { class: "zine" }, nav, header, aboutCard, stage, credit));
+    const held = z.held ? el("p", { class: "held paper" }, el("strong", {}, "Local preview: held for review. "),
+      z.held.flags.join(" · ")) : null;
+    view.replaceChildren(el("article", { class: "zine" }, nav, held, header, aboutCard, stage, credit));
     startReader(stage, z, { textLang, hasText, isOriginal });
     window.scrollTo({ top: 0 });
   }
