@@ -49,8 +49,8 @@ Agents and contributors: read [AGENTS.md](AGENTS.md) first.
 - **Email the Internet Archive** (info@archive.org) to tell them about the project. Say how it uses
   their IIIF image service (lazy, screen-sized, cached, credited) and offer a contact for any concerns.
 - Custom domain: `site/CNAME` holds `zineroom.traviszane.com`; DNS needs a CNAME record
-  `zineroom` → `traviszane.github.io`. Turn on "Enforce HTTPS" in the repo's Pages settings once
-  the certificate is issued.
+  `zineroom` → `traviszane.github.io`. HTTPS is enforced in the repo's
+  Pages settings.
 
 ## License
 
