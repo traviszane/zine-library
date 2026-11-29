@@ -1,6 +1,6 @@
 name: daily
 
-# Reads and translates 1-2 zines per day on the `review` branch. Nothing is published here:
+# Reads and translates up to 4 zines per day on the `review` branch. Nothing is published here:
 # finished zines reach main (and the site) only when a human merges the weekly pull request.
 on:
   schedule:

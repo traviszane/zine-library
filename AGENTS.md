@@ -23,7 +23,7 @@ Python 3.11+ and `make`.
 make setup    # create .venv, install, enable pre-commit test hook
 make test     # all tests, offline
 make collect  # search the Internet Archive -> data/catalog/ (incremental, polite)
-make daily    # read + translate 1-2 zines (needs APP_PROVIDER=gemini; fake = dry run)
+make daily    # read + translate up to 4 zines (needs APP_PROVIDER=gemini; fake = dry run)
 make summary  # weekly pull request body for zines not yet on origin/main
 make build    # site + JSON feed -> _site/
 make serve    # build, then serve _site/ at http://localhost:8000
@@ -130,7 +130,7 @@ retryable errors, register it in `PROVIDERS` in `src/zines/providers/__init__.py
 ## The daily pipeline
 
 Per zine, with state in `data/work/<id>.json`:
-1. **Reading** (`read_pages`): about 5 page images per request (IIIF `!1400,1400`). Each request
+1. **Reading** (`read_pages`): up to 6 page images per request (IIIF `!1400,1400`). Each request
    returns page text with [bracketed layout notes], a zine/not-zine verdict, topics, vibes, origin
    with evidence, facts and content flags.
 2. **Synthesis** (`synthesize`, text only): the final verdict, 1-2 topics, 2-3 vibes, origin,
@@ -142,7 +142,7 @@ Per zine, with state in `data/work/<id>.json`:
    `output_fill × max_output_tokens`.
 4. The result goes to `library/zines/<id>.json`, with `flags` and `review.approved` (false when flagged).
 
-A typical 20-page zine uses 4 + 1 + 9 = 14 requests.
+A typical 20-page zine uses 4 + 1 + 1 + 9 = 15 requests (reading + synthesis + notes + 9 translations).
 
 ## Branches and publishing
 

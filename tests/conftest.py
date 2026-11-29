@@ -17,7 +17,7 @@ REPO = Path(__file__).resolve().parents[1]
 
 
 def write_config(folder: Path, provider: str = "fake", *, cap: int = 100, max_output_tokens: int = 65536,
-                 max_zines: int = 2, **retry: float) -> Path:
+                 max_zines: int = 4, **retry: float) -> Path:
     retry_lines = "\n".join(f"{k} = {v}" for k, v in retry.items())
     config = folder / "config.toml"
     config.write_text(
@@ -37,11 +37,11 @@ min_interval = 0
 
 [daily]
 max_zines_per_run = {max_zines}
-pages_per_batch = 5
+pages_per_batch = 6
 image_size = "!100,100"
 max_step_failures = 3
 chars_per_token = 2.5
-output_fill = 0.5
+output_fill = 0.75
 
 [languages]
 targets = ["en", "es", "pt", "fr", "de", "it", "ja", "zh", "ko", "ar"]

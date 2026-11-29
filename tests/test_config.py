@@ -11,6 +11,10 @@ def test_loads_repo_config():
     assert config.ai["provider"] == "fake"
     assert 0 <= config.temperature <= 2
     assert config.section("budget")["daily_requests"] == 100
+    daily = config.section("daily")
+    assert daily["max_zines_per_run"] == 4
+    assert daily["pages_per_batch"] == 6
+    assert daily["output_fill"] == 0.75
     assert len(config.section("languages")["targets"]) == 10
     assert config.path("prompts") == REPO / "prompts"
 

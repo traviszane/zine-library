@@ -18,7 +18,7 @@ test: ## Run all tests (offline)
 collect: ## Find and catalog zines on the Internet Archive (incremental)
 	$(PY) -m zines.cli collect
 
-daily: ## Read + translate 1-2 zines (provider from config.toml or APP_PROVIDER)
+daily: ## Read + translate up to 4 zines (provider from config.toml or APP_PROVIDER)
 	$(PY) -m zines.cli daily
 
 summary: ## Print the weekly pull request body (zines not yet on origin/main)

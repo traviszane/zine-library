@@ -1,9 +1,9 @@
-"""Daily job: read and translate 1-2 zines from the catalog with Gemini, under a daily cap.
+"""Daily job: read and translate up to 4 zines from the catalog with Gemini, under a daily cap.
 
 Run: zines daily   (or: make daily). GitHub Actions runs it on the `review` branch.
 
 Per zine (state in data/work/<id>.json, so unfinished work resumes on the next run):
-  1. reading     - page images in batches of ~5 -> page text, zine check, topics, vibes,
+  1. reading     - page images in batches of up to 6 -> page text, zine check, topics, vibes,
                    origin, facts, content flags  (prompt: read_pages)
   2. synthesis   - About note, one-line description, final origin  (prompt: synthesize)
                    then the grounding rule: origin values not found in the metadata or the
@@ -112,7 +112,7 @@ def _map_pages(requested: list[int], returned: list[dict]) -> dict[int, str]:
 def plan_parts(pages: list[dict], config: Config) -> list[list[int]]:
     """Split pages so each part's estimated output fits the model's output limit."""
     d = config.section("daily")
-    budget_tokens = config.max_output_tokens * float(d.get("output_fill", 0.5))
+    budget_tokens = config.max_output_tokens * float(d.get("output_fill", 0.75))
     cpt = float(d.get("chars_per_token", 2.5))
     parts, current, size = [], [], 0.0
     for p in pages:
@@ -195,7 +195,7 @@ class Job:
             w["pages"] = manifest_pages(self.ia.manifest(w["id"]))
             self.save(w)
         pages = w["pages"]
-        size = int(self.d.get("pages_per_batch", 5))
+        size = int(self.d.get("pages_per_batch", 6))
         meta = {k: entry.get(k) for k in ("title", "maker", "publisher", "city", "country", "coverage_raw",
                                           "language_raw", "year", "date_raw", "subjects", "description_raw")}
 
@@ -420,7 +420,7 @@ def run(today: date | None = None, ia: IAClient | None = None, config: Config | 
     ledger = Ledger(config.path("usage"))
     budget = Budget(int(b.get("daily_requests", 100)), ledger.used(day), float(b.get("min_interval", 0)))
     job = Job(config, budget, ia or IAClient.from_config(config), log)
-    limit = int(job.d.get("max_zines_per_run", 2))
+    limit = int(job.d.get("max_zines_per_run", 4))
 
     in_progress = []
     if job.work_dir.is_dir():

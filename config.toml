@@ -25,14 +25,14 @@ daily_requests = 100
 min_interval = 4.0
 
 [daily]
-max_zines_per_run = 2      # in-progress zines count; new ones start only below this
-pages_per_batch = 5        # page images per reading request (4-6)
+max_zines_per_run = 4      # in-progress zines count; new ones start only below this
+pages_per_batch = 6        # page images per reading request (4-6)
 image_size = "!1400,1400"  # IIIF size used when reading pages
 max_step_failures = 3      # a zine is marked failed after this many errors on one step
 # Output size planning for translations: estimated output tokens = chars / chars_per_token.
 # A part is sized to use at most output_fill of max_output_tokens.
 chars_per_token = 2.5
-output_fill = 0.5
+output_fill = 0.75
 
 [languages]
 # Target languages (ISO 639-1). The reader offers exactly these.

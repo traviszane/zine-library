@@ -1,7 +1,7 @@
 """Command line: zines <command>.
 
   zines collect            find and catalog zines on the Internet Archive
-  zines daily              read + translate 1-2 zines (Gemini, capped per day)
+  zines daily              read + translate up to 4 zines (Gemini, capped per day)
   zines summary [--base B] weekly pull request body for zines not yet on branch B
   zines build              build the static site + JSON feed into _site/
   zines serve [--port N]   serve _site/ locally

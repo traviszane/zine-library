@@ -25,16 +25,16 @@ def record(project, zid):
 
 
 def test_full_zine_pages_topics_vibes_about_translations(project, gemini):
-    ia = setup_zines(project, candidate("z1", pages=12))
+    ia = setup_zines(project, candidate("z1", pages=14))
     report = run(ia)
     z = record(project, "z1")
-    # 12 pages / 5 per batch = 3 reading requests, 1 synthesis, 1 notes, 9 translations (Spanish skipped)
+    # 14 pages / 6 per batch = 3 reading requests, 1 synthesis, 1 notes, 9 translations (Spanish skipped)
     names = [n for n, _ in gemini.calls]
     assert names.count("read_pages") == 3 and names.count("synthesize") == 1 and names.count("translate") == 9
     assert names.count("translate_notes") == 1
-    assert [n for n, imgs in gemini.calls if n == "read_pages"] and [imgs for n, imgs in gemini.calls if n == "read_pages"] == [5, 5, 2]
+    assert [imgs for n, imgs in gemini.calls if n == "read_pages"] == [6, 6, 2]
     assert report["requests_this_run"] == 14 == z["processing"]["requests_used"]
-    assert z["text"]["es"][0].startswith("p1: ") and len(z["text"]["es"]) == 12
+    assert z["text"]["es"][0].startswith("p1: ") and len(z["text"]["es"]) == 14
     assert set(z["text"]) == {"es", "en", "pt", "fr", "de", "it", "ja", "zh", "ko", "ar"}
     assert z["text"]["ja"][3].startswith("[Japanese] p4:")
     assert z["topics"] == ["Music & Punk"]  # unknown topics dropped
@@ -145,6 +145,13 @@ def test_plan_parts_single_part_when_small(project):
     assert daily.plan_parts(pages, load_config()) == [list(range(1, 9))]
 
 
+def test_plan_parts_uses_output_fill(project):
+    write_config(project, provider="scripted", max_output_tokens=1000)
+    # 4 * (400 + 40) / 2.5 = 704 tokens: fits under output_fill = 0.75 (750 tokens)
+    pages = [{"page": i, "text": "x" * 400} for i in range(1, 5)]
+    assert daily.plan_parts(pages, load_config()) == [[1, 2, 3, 4]]
+
+
 def test_daily_cap_stops_and_queues_then_resumes(project, gemini):
     write_config(project, provider="scripted", cap=8)
     ia = setup_zines(project, candidate("z1", pages=12))
@@ -155,12 +162,12 @@ def test_daily_cap_stops_and_queues_then_resumes(project, gemini):
     # Same day: nothing left in the allowance.
     again = run(ia)
     assert again["requests_this_run"] == 0
-    # Next day: resumes where it stopped (no re-reading), finishes.
+    # Next day: resumes where it stopped (no re-reading), finishes (2 read + 1 synth + 1 notes + 9 translate = 13).
     nxt = run(ia, date(2026, 11, 30))
-    assert nxt["requests_this_run"] == 6
-    assert record(project, "z1")["processing"]["requests_used"] == 14
+    assert nxt["requests_this_run"] == 5
+    assert record(project, "z1")["processing"]["requests_used"] == 13
     usage = json.loads((project / "data/usage/requests.json").read_text())
-    assert usage == {"2026-11-29": 8, "2026-11-30": 6}
+    assert usage == {"2026-11-29": 8, "2026-11-30": 5}
     runs = (project / "data/usage/runs.jsonl").read_text().splitlines()
     assert len(runs) == 3 and json.loads(runs[0])["requests_this_run"] == 8
 
@@ -194,11 +201,11 @@ def test_invalid_output_is_retried_next_run_then_marked_failed(project, gemini):
     assert w["status"] == "failed" and len(w["errors"]["synthesize"]) == 3
 
 
-def test_max_two_zines_per_run(project, gemini):
-    ia = setup_zines(project, *[candidate(f"z{i}", pages=4) for i in range(4)])
+def test_max_four_zines_per_run(project, gemini):
+    ia = setup_zines(project, *[candidate(f"z{i}", pages=4) for i in range(6)])
     report = run(ia)
-    assert len(report["zines"]) == 2
-    assert len(list((project / "library/zines").glob("*.json"))) == 2
+    assert len(report["zines"]) == 4
+    assert len(list((project / "library/zines").glob("*.json"))) == 4
 
 
 def test_fake_provider_is_a_dry_run(project):
