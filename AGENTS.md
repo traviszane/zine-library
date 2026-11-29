@@ -5,7 +5,7 @@ Gemini CLI, Codex, Cursor, etc.). `CLAUDE.md` only imports this file. Keep this 
 
 ## What this project is
 
-**The Zine Back Room** is a hidden library that hands visitors a random independent zine from
+**Zine Room** (https://zineroom.traviszane.com) is a hidden library that hands visitors a random independent zine from
 anywhere in the world, in their language. A collector finds openly licensed zines on the Internet
 Archive and catalogs their metadata. A daily job has Gemini read the page scans, check that each item
 really is an independent zine, pick topics and vibes, write a grounded "About this zine" note, and

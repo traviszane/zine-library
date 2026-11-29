@@ -1,10 +1,10 @@
-# The Zine Back Room
+# Zine Room
 
 A hidden library that hands you a random independent zine from anywhere in the world, in your
 language. It's like finding a zine in a shop in a country you've never visited.
 
-- **Live site:** https://traviszane.github.io/zine-library/ (later at zines.traviszane.com)
-- **JSON feed:** [`data/catalog.json`](https://traviszane.github.io/zine-library/data/catalog.json) and
+- **Live site:** https://zineroom.traviszane.com/
+- **JSON feed:** [`data/catalog.json`](https://zineroom.traviszane.com/data/catalog.json) and
   `data/zines/<id>.json`, documented in [docs/feed.md](docs/feed.md)
 
 Pick a language (each one shows how many zines you can read in it), optionally a topic or a vibe,
@@ -48,8 +48,9 @@ Agents and contributors: read [AGENTS.md](AGENTS.md) first.
 
 - **Email the Internet Archive** (info@archive.org) to tell them about the project. Say how it uses
   their IIIF image service (lazy, screen-sized, cached, credited) and offer a contact for any concerns.
-- Point `zines.traviszane.com` at GitHub Pages (add a `site/CNAME` file and a DNS CNAME record),
-  then update `[site].url` in `config.toml`.
+- Custom domain: `site/CNAME` holds `zineroom.traviszane.com`; DNS needs a CNAME record
+  `zineroom` → `traviszane.github.io`. Turn on "Enforce HTTPS" in the repo's Pages settings once
+  the certificate is issued.
 
 ## License
 

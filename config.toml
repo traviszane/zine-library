@@ -95,8 +95,8 @@ digitizers = ["HD LAB - CONICET", "HD LAB", "Internet Archive"]
 user_agent = "zine-library-collector/0.1 (+https://github.com/traviszane/zine-library; gemini-3.5-flash-lite)"
 
 [site]
-url = "https://traviszane.github.io/zine-library/"
-title = "The Zine Back Room"
+url = "https://zineroom.traviszane.com/"
+title = "Zine Room"
 
 [paths]
 prompts = "prompts"

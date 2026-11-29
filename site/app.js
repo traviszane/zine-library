@@ -1,4 +1,4 @@
-/* The Zine Back Room: a tiny, dependency-free reader for data/catalog.json + data/zines/<id>.json.
+/* Zine Room: a tiny, dependency-free reader for data/catalog.json + data/zines/<id>.json.
    No tracking, no cookies. localStorage only remembers your language and reading mode.
    Courtesy to the Internet Archive: only the pages on screen and the next spread are requested,
    at screen-sized IIIF resolutions (smaller on phones), and the browser caches them. */
