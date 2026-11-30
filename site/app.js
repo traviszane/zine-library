@@ -99,7 +99,7 @@
         class: "lang" + (row.code === lang ? " on" : ""), role: "radio", "aria-checked": String(row.code === lang),
         lang: row.code, dir: row.code === "ar" ? "rtl" : "ltr",
         onclick: () => { setLang(row.code); renderHome(); },
-      }, el("span", { class: "lang-name" }, row.name), el("span", { class: "lang-count" }, ` · ${row.count} zines`))));
+      }, el("span", { class: "lang-name" }, row.name), el("span", { class: "lang-count" }, ` · ${row.count} ${row.count === 1 ? "zine" : "zines"}`))));
 
     const counts = (key) => {
       const c = {};
