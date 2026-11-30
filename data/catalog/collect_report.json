@@ -1,43 +1,44 @@
 {
-  "qualified": 336,
-  "rejected": 598,
+  "qualified": 489,
+  "rejected": 845,
   "by_license": {
-    "CC0 1.0 (public domain dedication)": 129,
-    "Public Domain Mark": 93,
-    "CC BY-NC-SA 4.0": 37,
-    "CC BY-NC 4.0": 34,
-    "CC BY 3.0": 12,
-    "CC BY-SA 4.0": 11,
-    "CC BY-NC-SA 3.0": 7,
-    "CC BY-NC 3.0": 7,
-    "CC BY 4.0": 3,
+    "CC0 1.0 (public domain dedication)": 140,
+    "Public Domain Mark": 140,
+    "CC BY-NC-SA 4.0": 75,
+    "CC BY-NC 4.0": 44,
+    "CC BY-SA 4.0": 32,
+    "CC BY 4.0": 19,
+    "CC BY 3.0": 13,
+    "CC BY-NC 3.0": 11,
+    "CC BY-NC-SA 3.0": 10,
     "CC BY-SA 3.0": 2,
-    "CC BY 2.0": 1
+    "CC BY 2.0": 2,
+    "CC BY-NC-SA 2.5": 1
   },
   "by_country": {
-    "(unknown)": 257,
+    "(unknown)": 410,
     "Argentina": 75,
     "United States": 4
   },
   "by_language": {
-    "English": 174,
-    "Spanish": 87,
-    "(unknown)": 28,
-    "Portuguese": 8,
+    "English": 257,
+    "Spanish": 97,
+    "(unknown)": 38,
+    "Catalan": 32,
+    "Indonesian": 15,
+    "Portuguese": 10,
+    "German": 10,
     "Finnish": 7,
-    "German": 7,
-    "Indonesian": 6,
-    "Italian": 4,
+    "Italian": 6,
     "Turkish": 3,
+    "French": 3,
     "Arabic": 2,
+    "Russian": 2,
     "Tibetan": 1,
     "Chinese (Simplified)": 1,
     "Polish": 1,
     "Modern Greek (1453-)": 1,
-    "Russian": 1,
-    "French": 1,
     "Basque": 1,
-    "Catalan": 1,
     "Japanese": 1,
     "Danish": 1
   },
@@ -62,32 +63,58 @@
       "flags": [
         "license: jurisdiction-ported license (us); check its terms"
       ]
+    },
+    {
+      "id": "ColumbusIsDead",
+      "title": "Columbus is Dead",
+      "flags": [
+        "license: jurisdiction-ported license (us); check its terms"
+      ]
+    },
+    {
+      "id": "CounterCultureEdinburghFringe2009Special",
+      "title": "Counter Culture Edinburgh Fringe 2009 Special",
+      "flags": [
+        "license: jurisdiction-ported license (uk); check its terms"
+      ]
     }
   ],
   "rejection_reasons": {
-    "NoDerivatives license": 409,
-    "page count outside 4-80": 110,
+    "NoDerivatives license": 604,
+    "page count outside 4-80": 149,
+    "no IIIF manifest": 46,
     "non-zine term": 40,
-    "no IIIF manifest": 35,
-    "unknown Creative Commons license type": 3,
-    "IIIF page image did not load": 1
+    "unknown Creative Commons license type": 4,
+    "IIIF page image did not load": 2
   },
   "this_run": {
-    "rejected: no IIIF manifest": 19,
-    "accepted": 121,
-    "rejected: page count 3 outside 4-80": 1,
-    "rejected: page count 88 outside 4-80": 1,
-    "rejected: NoDerivatives license": 201,
-    "rejected: unknown Creative Commons license type": 2,
-    "rejected: page count 2 outside 4-80": 37,
+    "accepted": 153,
+    "rejected: page count 2 outside 4-80": 4,
+    "rejected: NoDerivatives license": 195,
     "rejected: page count 1 outside 4-80": 11,
-    "rejected: page count 101 outside 4-80": 1,
-    "rejected: page count 92 outside 4-80": 2,
-    "rejected: page count 218 outside 4-80": 1,
-    "rejected: page count 84 outside 4-80": 1,
-    "rejected: page count 86 outside 4-80": 1,
-    "rejected: page count 276 outside 4-80": 1
+    "rejected: IIIF page image did not load": 1,
+    "rejected: page count 103 outside 4-80": 1,
+    "rejected: page count 96 outside 4-80": 1,
+    "rejected: page count 92 outside 4-80": 5,
+    "rejected: page count 100 outside 4-80": 1,
+    "rejected: page count 88 outside 4-80": 1,
+    "rejected: page count 84 outside 4-80": 2,
+    "rejected: no IIIF manifest": 11,
+    "rejected: page count 250 outside 4-80": 1,
+    "rejected: page count 3 outside 4-80": 1,
+    "rejected: page count 112 outside 4-80": 1,
+    "rejected: unknown Creative Commons license type": 1,
+    "rejected: page count 292 outside 4-80": 1,
+    "rejected: page count 276 outside 4-80": 1,
+    "rejected: page count 85 outside 4-80": 1,
+    "rejected: page count 102 outside 4-80": 1,
+    "rejected: page count 126 outside 4-80": 1,
+    "rejected: page count 121 outside 4-80": 1,
+    "rejected: page count 95 outside 4-80": 1,
+    "rejected: page count 98 outside 4-80": 1,
+    "rejected: page count 198 outside 4-80": 1,
+    "rejected: page count 110 outside 4-80": 1
   },
-  "ia_requests_this_run": 396,
-  "generated_at": "2026-11-29T21:51:25+00:00"
+  "ia_requests_this_run": 405,
+  "generated_at": "2026-11-30T17:09:55+00:00"
 }
