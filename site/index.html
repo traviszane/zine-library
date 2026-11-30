@@ -7,14 +7,16 @@
 <meta name="description" content="A hidden library that hands you a random independent zine from anywhere in the world, in your language.">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="icon" href="favicon.ico" sizes="any">
-<link rel="stylesheet" href="styles.css">
+<meta name="color-scheme" content="dark light">
+<link rel="stylesheet" href="styles.css?v=3">
+<script src="theme.js?v=3"></script>
 <link rel="preload" href="data/catalog.json" as="fetch" crossorigin>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <a class="brand" href="#/"><span class="brand-mark" aria-hidden="true"></span><span data-i18n="title">Zine Room</span></a>
-  <nav><a href="about.html" data-i18n="about_link">About</a></nav>
+  <nav><a href="about.html" data-i18n="about_link">About</a><button class="theme-toggle" type="button" aria-label="Switch mode">☾</button></nav>
 </header>
 <main id="main" tabindex="-1">
   <noscript><p class="card paper">This little library needs JavaScript to shuffle zines. The raw catalog is at <a href="data/catalog.json">data/catalog.json</a>.</p></noscript>
@@ -23,6 +25,7 @@
 <footer class="foot">
   <p><span data-i18n="footer">Scans from the Internet Archive. Translations by AI; may contain errors.</span>
   · <a href="about.html" data-i18n="about_link">About</a> · <a href="data/README.md">JSON feed</a></p>
+  <p><a class="family" href="https://traviszane.com/"><i></i>a project by <b>Travis Zane</b></a></p>
 </footer>
 <script src="i18n.js"></script>
 <script src="app.js?v=2"></script>

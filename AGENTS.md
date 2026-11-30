@@ -55,7 +55,7 @@ Real AI calls: `cp .env.example .env`, add `GEMINI_API_KEY`, then prefix a comma
 | `src/zines/cli.py` | The `zines` command |
 | `prompts/` | `read_pages.md`, `synthesize.md`, `translate.md` (+ `hello.md` demo); `prompts/fake/` canned replies |
 | `schemas/` | AI output schemas (`page_batch`, `synthesis`, `translation`) and feed schemas (`feed_catalog`, `feed_zine`) |
-| `site/` | Front end: `index.html`, `about.html`, `app.js`, `i18n.js`, `styles.css` (no build step, no dependencies) |
+| `site/` | Front end: `index.html`, `about.html`, `app.js`, `i18n.js`, `theme.js` (light/dark toggle), `styles.css`, `fonts/` (self-hosted Anton, OFL), `favicon.ico` (same as traviszane.com), `CNAME` (no build step, no dependencies) |
 | `docs/feed.md` | JSON feed documentation (copied to `_site/data/README.md`) |
 | `data/catalog/` | `candidates.jsonl` (accepted metadata), `rejected.jsonl` (ids + reasons), `collect_report.json` |
 | `data/work/` | Per-zine processing state; the queue for unfinished work |
@@ -104,6 +104,10 @@ Real AI calls: `cp .env.example .env`, add `GEMINI_API_KEY`, then prefix a comma
     screen-sized images, show a "view this page on the Internet Archive" link when an image fails,
     and keep the credit line and IA link on every zine.
 16. **Site:** non-commercial, no ads, no analytics, no tracking, no third-party fonts or scripts.
+17. **Branding:** Zine Room keeps its own riso back-room look, with ties to traviszane.com: the
+    shared favicon, The Writer green (`--writer`) as a riso ink, Anton for the wordmark only, and an
+    "a project by Travis Zane" footer link. Colors are tokens in `site/styles.css`; light mode
+    redefines them (system setting by default, ☀/☾ toggle saved in localStorage).
 
 ## How `ask()` works
 
