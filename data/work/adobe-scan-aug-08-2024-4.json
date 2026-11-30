@@ -1,0 +1,388 @@
+{
+ "id": "adobe-scan-aug-08-2024-4",
+ "status": "done",
+ "started_at": "2026-11-29T21:51:25+00:00",
+ "entry": {
+  "id": "adobe-scan-aug-08-2024-4",
+  "title": "The Fandom #8",
+  "maker": "u/RandomtheRandomFox",
+  "publisher": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "en",
+  "language_raw": "eng",
+  "year": "2023",
+  "date_raw": "2023-12-28T00:00:00Z",
+  "license": {
+   "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "code": "pd",
+   "name": "Public Domain Mark",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/adobe-scan-aug-08-2024-4",
+  "manifest_url": "https://iiif.archive.org/iiif/3/adobe-scan-aug-08-2024-4/manifest.json",
+  "page_count": 5,
+  "subjects": [
+   "zine",
+   "sonic"
+  ],
+  "collections": [
+   "zines_inbox",
+   "zines"
+  ],
+  "description_raw": "Featuring Tails.",
+  "flags": [],
+  "collected_at": "2026-11-29T06:50:01+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/adobe-scan-aug-08-2024-4%2FAdobe%20Scan%20Aug%2008%2C%202024%20(4)_jp2.zip%2FAdobe%20Scan%20Aug%2008%2C%202024%20(4)_jp2%2FAdobe%20Scan%20Aug%2008%2C%202024%20(4)_0000.jp2",
+   "width": 2324,
+   "height": 3301
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/adobe-scan-aug-08-2024-4%2FAdobe%20Scan%20Aug%2008%2C%202024%20(4)_jp2.zip%2FAdobe%20Scan%20Aug%2008%2C%202024%20(4)_jp2%2FAdobe%20Scan%20Aug%2008%2C%202024%20(4)_0001.jp2",
+   "width": 2324,
+   "height": 3301
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/adobe-scan-aug-08-2024-4%2FAdobe%20Scan%20Aug%2008%2C%202024%20(4)_jp2.zip%2FAdobe%20Scan%20Aug%2008%2C%202024%20(4)_jp2%2FAdobe%20Scan%20Aug%2008%2C%202024%20(4)_0002.jp2",
+   "width": 2324,
+   "height": 3301
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/adobe-scan-aug-08-2024-4%2FAdobe%20Scan%20Aug%2008%2C%202024%20(4)_jp2.zip%2FAdobe%20Scan%20Aug%2008%2C%202024%20(4)_jp2%2FAdobe%20Scan%20Aug%2008%2C%202024%20(4)_0003.jp2",
+   "width": 2324,
+   "height": 3301
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/adobe-scan-aug-08-2024-4%2FAdobe%20Scan%20Aug%2008%2C%202024%20(4)_jp2.zip%2FAdobe%20Scan%20Aug%2008%2C%202024%20(4)_jp2%2FAdobe%20Scan%20Aug%2008%2C%202024%20(4)_0004.jp2",
+   "width": 2324,
+   "height": 3301
+  }
+ ],
+ "batches": {
+  "0": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "This is a self-published fan publication dedicated to the video game character Tails."
+   },
+   "topics": [
+    "Art & Comics"
+   ],
+   "vibes": [
+    "playful",
+    "earnest"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "The Fandom",
+    "city": "",
+    "country": "",
+    "year": "2023",
+    "evidence": [
+     "page 1: '#8 | December 28, 2023 | General Interest Magazine'",
+     "page 2: 'As the editorial team of The Fandom'"
+    ]
+   },
+   "facts": [
+    "page 1: The issue number is #8 and date is December 28, 2023.",
+    "page 2: The editorial team of The Fandom created this Tails-centric issue as a small passion project.",
+    "page 3: Discusses the regional differences between the Japanese and American depictions of Miles 'Tails' Prower."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "1": "#8 | December 28, 2023 | General Interest Magazine | COVER STORY\nTHE FANDOM\nMiles \"Tails\" Prower, gaming's most well-known\nsidekick is on his exclusive issue of The\nFandom.\nCover Image: Sonic Channel/Sega of Japan\n[Drawing of Miles \"Tails\" Prower]",
+    "2": "COVER\nMILES \"TAILS\" PROWER: AS A PERSON\nTwo giant fluffy tails, interesting inventions that nobody has seen before, but most\nimportantly, a kind and big heart. Yep, it's Tails who I'm talking about, the iconic\nsidekick and the iconic best friend of Sonic the Hedgehog, the hero who's saving\neveryone from Dr. Ivo \"Eggman\" Robotnik's wrath for 31 years with Tails himself to date\nI'm writing this essay for this exclusive issue.\nAs the editorial team of The Fandom, we believe that Sonic the Hedgehog franchise\nwouldn't be complete without anyone to accompany, or someone to look up and be aspired\non himself. Since the Sega-wide sidekick character designing contest after the release\nof the first Sonic game, where Yamaguchi Yasushi's (Classic) Tails design came in the\nfirst place to become Sonic's sidekick, Tails left so much good memories on the people\nwho played as Tails anywhere a Sonic game put Tails as a playable character.\nNow, this special Tails-centric issue of The Fandom is a small passion project to\ncelebrate the sidekicks who's been so helpful for their fellow heroes from all of\nfiction, including Luigi, Mario's twin brother.",
+    "3": "MISC.\nTHE BROWN AND THE YELLOW\nPre-2000s' American and Japanese gaming environment were weird, honestly. Like the same\ngame company's American branch says a thing, and Japanese branch says another thing,\nleading to a regional confusion, sometimes region locked content depending which region\nyou live. Sega's localization of Japanese content to the American audience were no\nexcuse.\nJAPANESE/MILES THE YELLOW KITSUNE\nThe one we're most familiar with nowadays, after Sega decided to go parallel with\nJapanese content Sonic Team produces, starting with Sonic Adventure for Sega Dreamcast.\nThe name \"Miles Prower\" were present since the 8-bit version of Sonic the Hedgehog 2\nfor Sega Master System, like Japanese Sonic always nicknamed his mortal enemy \"Eggman\"\nsince day one.\nAMERICAN/TAILS THE BROWN FOX\nEspecially in the cartoon series made by DiC (who was later bought by Disney and\ndiscontinued), Tails were portrayed as more baby-like childish, smaller, browner than\nhis videogame counterpart. The nickname \"Tails\" were universally canonized and merged\ninto his legal name after Sonic Adventure was released for the English speaking world.",
+    "4": "The estimated chill level of the fanbase\n[Arc chart showing 95%]\n95%\n3 The number of games Tails takes the lead\nEstimated percentage of the newest content made by Tails fans/December 2023\n[Donut chart showing FANARTS 32.3%, ANIMATIONS 22.6%, MEMES 25.8%, DISCUSSIONS 12.9%, OTHER 6.5%]\nFANARTS 32.3%\nANIMATIONS 22.6%\nMEMES 25.8%\nDISCUSSIONS 12.9%\nOTHER 6.5%",
+    "5": "THE FANDOM\n[Drawing of Miles \"Tails\" Prower holding a glowing green gem]"
+   }
+  }
+ },
+ "synthesis": {
+  "is_zine": {
+   "verdict": "zine",
+   "reason": "This is a self-published fan publication dedicated to the video game character Tails."
+  },
+  "topics": [
+   "Art & Comics"
+  ],
+  "vibes": [
+   "playful",
+   "earnest"
+  ],
+  "origin": {
+   "publisher": "",
+   "collective": "The Fandom",
+   "city": "",
+   "country": "",
+   "year": "2023"
+  },
+  "original_language": "en",
+  "description_en": "An issue of The Fandom dedicated to the video game character Miles 'Tails' Prower.",
+  "about_en": "This small passion project was created by the editorial team of The Fandom and published on December 28, 2023. It celebrates the iconic sidekick Miles 'Tails' Prower, discussing regional differences in his depiction, gaming history, and fan content statistics. The issue explores everything from his design origins to his portrayal in American and Japanese gaming environments.",
+  "description_original": "",
+  "about_original": "",
+  "ungrounded_dropped": []
+ },
+ "translations": {
+  "es": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "#8 | 28 de diciembre de 2023 | Revista de Interés General | HISTORIA DE TAPA\nTHE FANDOM\nMiles \"Tails\" Prower, el compañero más conocido\ndel gaming, está en su edición exclusiva de The\nFandom.\nImagen de Tapa: Sonic Channel/Sega of Japan\n[Dibujo de Miles \"Tails\" Prower]",
+      "2": "TAPA\nMILES \"TAILS\" PROWER: COMO PERSONA\nDos colas gigantes y esponjosas, inventos copados que nadie había visto antes, pero lo\nmás importante, un corazón grande y bondadoso. Sip, de Tails es de quien estoy hablando, el icónico\ncompañero y el icónico mejor amigo de Sonic the Hedgehog, el héroe que viene salvando a\ntodos de la furia del Dr. Ivo \"Eggman\" Robotnik desde hace 31 años con el propio Tails hasta la fecha\nescribo este ensayo para esta edición exclusiva.\nComo el equipo editorial de The Fandom, creemos que la franquicia de Sonic the Hedgehog\nno estaría completa sin alguien que lo acompañe, o alguien a quien admirar y en quien inspirarse.\nDesde el concurso de diseño de personajes secundarios a nivel Sega tras el lanzamiento\ndel primer juego de Sonic, donde el diseño de Tails (Clásico) de Yamaguchi Yasushi\nquedó en primer lugar para volverse el compañero de Sonic, Tails dejó muchísimos recuerdos lindos\nen la gente que jugó con Tails donde sea que un juego de Sonic pusiera a Tails como personaje jugable.\nAhora, este número especial centrado en Tails de The Fandom es un pequeño proyecto hecho con pasión\npara celebrar a los compas que han sido de tanta ayuda para sus colegas héroes en toda\nla ficción, incluyendo a Luigi, el hermano mellizo de Mario.",
+      "3": "VARIOS.\nEL MARRÓN Y EL AMARILLO\nEl ambiente de los videojuegos americano y japonés de antes del 2000 era rarisimo, la verdad.\nTipo, la filial americana de una misma compañía de juegos dice una cosa, y la filial japonesa dice otra,\nlo que lleva a una confusión regional, a veces contenido bloqueado por región dependiendo de qué región\nseas. La localización del contenido japonés por parte de Sega para la audiencia americana no fue la excepción.\nJAPONÉS/MILES EL KITSUNE AMARILLO\nEl que nos resulta más familiar hoy en día, después de que Sega decidiera ir a la par\ncon el contenido japonés que produce Sonic Team, empezando con Sonic Adventure para Sega Dreamcast.\nEl nombre \"Miles Prower\" estuvo presente desde la versión de 8 bits de Sonic the Hedgehog 2\npara Sega Master System, al igual que el Sonic japonés siempre apodó a su némesis \"Eggman\"\ndesde el día uno.\nAMERICANO/TAILS EL ZORRO MARRÓN\nEspecialmente en la serie animada hecha por DiC (que luego fue comprada por Disney y\ndescontinuada), a Tails se lo retrataba como más aniñado, infantil, más chico, más marrón que\nsu contraparte de videojuego. El apodo \"Tails\" fue canonizado universalmente y fusionado\nen su nombre legal después de que se lanzara Sonic Adventure para el mundo de habla inglesa.",
+      "4": "El nivel de chill estimado del fanbase\n[Gráfico de arco que muestra 95%]\n95%\n3 La cantidad de juegos en los que Tails toma el liderazgo\nPorcentaje estimado del contenido más nuevo hecho por fans de Tails / Diciembre de 2023\n[Gráfico de dona que muestra FANARTS 32.3%, ANIMACIONES 22.6%, MEMES 25.8%, DEBATES 12.9%, OTROS 6.5%]\nFANARTS 32.3%\nANIMACIONES 22.6%\nMEMES 25.8%\nDEBATES 12.9%\nOTROS 6.5%",
+      "5": "THE FANDOM\n[Dibujo de Miles \"Tails\" Prower sosteniendo una gema verde brillante]"
+     }
+    }
+   }
+  },
+  "pt": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "#8 | 28 de dezembro de 2023 | Revista de Interesse Geral | MATÉRIA DE CAPA\nTHE FANDOM\nMiles \"Tails\" Prower, o parceiro mais conhecido\ndos games, está na sua edição exclusiva de The\nFandom.\nImagem de Capa: Sonic Channel/Sega of Japan\n[Desenho de Miles \"Tails\" Prower]",
+      "2": "CAPA\nMILES \"TAILS\" PROWER: COMO PESSOA\nDuas caudas gigantes e fofinhas, invenções interessantes que ninguém nunca viu antes, mas o mais\nimportante, um coração bom e enorme. É, é sobre o Tails que eu tô falando, o parceiro icônico\ne o melhor amigo icônico do Sonic the Hedgehog, o herói que vem salvando\ntodo mundo da ira do Dr. Ivo \"Eggman\" Robotnik há 31 anos com o próprio Tails até hoje\nenquanto escrevo este ensaio para esta edição exclusiva.\nComo a equipe editorial de The Fandom, nós acreditamos que a franquia Sonic the Hedgehog\nnão estaria completa sem alguém para acompanhar, ou alguém para admirar e se inspirar\nnele mesmo. Desde o concurso de design de personagens parceiros de toda a Sega após o lançamento\ndo primeiro jogo do Sonic, onde o design do (Clássico) Tails de Yamaguchi Yasushi ficou em\nprimeiro lugar para se tornar o parceiro do Sonic, o Tails deixou tantas memórias boas nas pessoas\nque jogaram com o Tails onde quer que um jogo do Sonic colocasse o Tails como personagem jogável.\nAgora, esta edição especial focada no Tails de The Fandom é um pequeno projeto de paixão para\ncelebrar os parceiros que têm sido tão úteis para seus colegas heróis de toda\na ficção, incluindo o Luigi, irmão gêmeo do Mario.",
+      "3": "VARIEDADES\nO MARROM E O AMARELO\nO ambiente de games americano e japonês pré-anos 2000 era bizarro, pra falar a verdade. Tipo, a filial americana\nde uma mesma empresa de jogos diz uma coisa, e a filial japonesa diz outra coisa,\nlevando a uma confusão regional, às vezes conteúdo travado por região dependendo de qual região\nvocê mora. A localização de conteúdo japonês da Sega para o público americano não foi\nexceção.\nJAPANÊS/MILES O KITSUNE AMARELO\nAquele com quem a gente tá mais familiarizado hoje em dia, depois que a Sega decidiu andar lado a lado\ncom o conteúdo japonês que o Sonic Team produz, começando com Sonic Adventure para Sega Dreamcast.\nO nome \"Miles Prower\" estava presente desde a versão de 8 bits de Sonic the Hedgehog 2\npara Sega Master System, assim como o Sonic japonês sempre apelidou seu arquirrival de \"Eggman\"\ndesde o dia um.\nAMERICANO/TAILS O RAPOSA MARROM\nEspecialmente na série de desenho animado feita pela DiC (que depois foi comprada pela Disney e\nencerrada), o Tails era retratado de forma mais infantilizada, menor, mais marrom do\nque sua contraparte dos videogames. O apelido \"Tails\" foi universalmente canonizado e fundido\nno nome legal dele depois que o Sonic Adventure foi lançado para o mundo anglófono.",
+      "4": "O nível estimado de tranquilidade da fanbase\n[Gráfico de arco mostrando 95%]\n95%\n3 O número de jogos em que o Tails assume a liderança\nPorcentagem estimada do conteúdo mais novo feito por fãs do Tails/Dezembro de 2023\n[Gráfico de rosca mostrando FANARTS 32.3%, ANIMAÇÕES 22.6%, MEMES 25.8%, DISCUSSÕES 12.9%, OUTROS 6.5%]\nFANARTS 32.3%\nANIMAÇÕES 22.6%\nMEMES 25.8%\nDISCUSSÕES 12.9%\nOUTROS 6.5%",
+      "5": "THE FANDOM\n[Desenho de Miles \"Tails\" Prower segurando uma gema verde brilhante]"
+     }
+    }
+   }
+  },
+  "fr": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "#8 | 28 décembre 2023 | Magazine d'intérêt général | ARTICLE DE COUVERTURE\nLE FANDOM\nMiles \"Tails\" Prower, le sidekick le plus connu\ndu jeu vidéo est à l'honneur de ce numéro exclusif de The\nFandom.\nImage de couverture : Sonic Channel/Sega of Japan\n[Dessin de Miles \"Tails\" Prower]",
+      "2": "COUVERTURE\nMILES \"TAILS\" PROWER : EN TANT QUE PERSONNE\nDeux énormes queues bien touffues, des inventions trop cool que personne n'avait jamais vues avant, mais par-dessus tout, un grand cœur plein de gentillesse. Ouais, c'est bien de Tails que je parle, le sidekick iconique et le meilleur ami iconique de Sonic the Hedgehog, le héros qui sauve tout le monde de la colère du Dr. Ivo \"Eggman\" Robotnik depuis 31 ans, avec Tails lui-même à ses côtés jusqu'à aujourd'hui, et c'est pour ce numéro exclusif que j'écris ce texte.\nEn tant qu'équipe éditoriale de The Fandom, on est convaincus que la franchise Sonic the Hedgehog ne serait pas complète sans quelqu'un pour l'accompagner, ou quelqu'un à admirer et qui soit une source d'inspiration. Depuis le grand concours de design de sidekicks chez Sega après la sortie du premier jeu Sonic, où le design de Tails (Classic) par Yamaguchi Yasushi a fini à la première place pour devenir le sidekick de Sonic, Tails a laissé tellement de super souvenirs aux gens qui ont joué avec Tails partout où un jeu Sonic mettait Tails comme personnage jouable.\nMaintenant, ce numéro spécial centré sur Tails de The Fandom est un petit projet de passion pour célébrer les sidekicks qui ont été si utiles pour leurs potes héros dans toute la fiction, y compris Luigi, le frère jumeau de Mario.",
+      "3": "DIVERS\nLE BRUN ET LE JAUNE\nL'environnement du jeu vidéo américain et japonais d'avant les années 2000 était bizarre, franchement. Genre, la branche américaine d'une même boîte de jeux dit un truc, et la branche japonaise dit un autre truc, ce qui menait à une confusion régionale, et parfois à du contenu bloqué selon la région où tu vis. La localisation par Sega du contenu japonais pour le public américain n'a pas fait exception.\n JAPONAIS / MILES LE KITSUNE JAUNE\nCelui qu'on connaît le mieux de nos jours, après que Sega a décidé de s'aligner sur le contenu japonais produit par Sonic Team, à commencer par Sonic Adventure sur Sega Dreamcast. Le nom \"Miles Prower\" était présent dès la version 8-bits de Sonic the Hedgehog 2 sur Sega Master System, tout comme le Sonic japonais a toujours surnommé son pire ennemi \"Eggman\" dès le premier jour.\nAMÉRICAIN / TAILS LE RENARD BRUN\nSurtout dans la série animée faite par DiC (qui a ensuite été racheté par Disney et a arrêté), Tails était dépeint comme plus bébé, plus gamin, plus petit et plus brun que son homologue des jeux vidéo. Le surnom \"Tails\" a été canonisé universellement et fusionné dans son nom légal après la sortie de Sonic Adventure pour le monde anglophone.",
+      "4": "Le niveau de chill estimé de la fanbase\n[Graphique en arc montrant 95%]\n95%\n3 Le nombre de jeux où Tails prend les devants\nPourcentage estimé du contenu le plus récent fait par les fans de Tails / Décembre 2023\n[Graphique en camembert montrant FANARTS 32,3%, ANIMATIONS 22,6%, MEMES 25,8%, DISCUSSIONS 12,9%, AUTRE 6,5%]\nFANARTS 32,3%\nANIMATIONS 22,6%\nMEMES 25,8%\nDISCUSSIONS 12,9%\nAUTRE 6,5%",
+      "5": "LE FANDOM\n[Dessin de Miles \"Tails\" Prower tenant une gemme verte brillante]"
+     }
+    }
+   }
+  },
+  "de": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "#8 | 28. Dezember 2023 | General Interest Magazine | TITELSTORY\nTHE FANDOM\nMiles „Tails“ Prower, Gaming's bekanntester\nSidekick ziert diese exklusive Ausgabe von The\nFandom.\nTitelbild: Sonic Channel/Sega of Japan\n[Zeichnung von Miles „Tails“ Prower]",
+      "2": "TITELBLATT\nMILES „TAILS“ PROWER: ALS PERSON\nZwei riesige flauschige Schwänze, interessante Erfindungen, die vorher noch niemand gesehen hat, aber vor allem ein gutes und großes jehç. Jep, von Tails rede ich, dem ikonischen Sidekick und dem ikonischen besten Freund von Sonic the Hedgehog, dem Helden, der alle vor Dr. Ivo „Eggman“ Robotniks Zorn rettet seit 31 Jahren, wobei Tails selbst bis heute\nIch schreibe diesen Essay für diese exklusive Ausgabe.\nAls Redaktionsteam von The Fandom glauben wir, dass das Sonic the Hedgehog-Franchise\nnicht komplett wäre ohne jemanden zur Begleitung, oder jemanden zum Aufschauen und Eifer haben.\nSeit dem Sega-weiten Sidekick-Charakterdesign-Wettbewerb nach dem Release\ndes ersten Sonic-Spiels, bei dem Yamaguchi Yasushis (Classic) Tails-Design den\nersten Platz belegte, um Sonics Sidekick zu werden, hat Tails so viele gute Erinnerungen bei den Leuten\nhinterlassen, die Tails überall dort gespielt haben, wo ein Sonic-Spiel Tails als spielbaren Charakter einsetzte.\nJetzt ist diese spezielle Tails-zentrierte Ausgabe von The Fandom ein kleines Herzensprojekt, um\ndie Sidekicks zu feiern, die ihren Helden aus der\ngesamten Fiktion so eine große Hilfe waren, einschließlich Luigi, Marios Zwillingsbruder.",
+      "3": "VERSCHIEDENES\nDAS BRAUN UND DAS GELB\nDie amerikanische und japanische Gaming-Umgebung vor den 2000ern waren echt komisch. So nach dem Motto, die amerikanische Niederlassung derselben Spielefirma sagt das eine, und die japanische Niederlassung sagt was anderes,\nwas zu regionaler Verwirrung führt, manchmal zu regionallock-Inhalten, je nachdem, in welcher Region\nman lebt. Segas Lokalisierung japanischer Inhalte für das amerikanische Publikum war da keine\nAusnahme.\nJAPANISCH/MILES DER GELBE KITSUNE\nDer, den wir heutzutage am besten kennen, nachdem Sega beschlossen hat, parallel zu den\njapanischen Inhalten zu gehen, die das Sonic Team produziert, angefangen mit Sonic Adventure für den Sega Dreamcast.\nDer Name „Miles Prower“ war schon seit der 8-Bit-Version von Sonic the Hedgehog 2\nfür das Sega Master System da, so wie das japanische Sonic seinen Erzfeind\nvom ersten Tag an immer „Eggman“ genannt hat.\nAMERIKANISCH/TAILS DER BRAUNE FUCHS\nVor allem in der Zeichentrickserie von DiC (die später von Disney gekauft und\neingestellt wurde), wurde Tails babyhafter, kindlicher, kleiner und brauner dargestellt als\nin seinem Videospiel-Pendant. Der Spitzname „Tails“ wurde allgemein kanonisiert und\nin seinen bürgerlichen Namen integriert, nachdem Sonic Adventure für die englischsprachige Welt veröffentlicht wurde.",
+      "4": "Das geschätzte Chill-Level der Fanbase\n[Bogendiagramm zeigt 95%]\n95%\n3 Die Anzahl der Spiele, in denen Tails die Führung übernimmt\nGeschätzter Prozentsatz der neuesten Inhalte von Tails-Fans/Dezember 2023\n[Donut-Diagramm zeigt FANARTS 32,3%, ANIMATIONEN 22,6%, MEMES 25,8%, DISKUSSIONEN 12,9%, ANDERE 6,5%]\nFANARTS 32,3%\nANIMATIONEN 22,6%\nMEMES 25,8%\nDISKUSSIONEN 12,9%\nANDERE 6,5%",
+      "5": "THE FANDOM\n[Zeichnung von Miles „Tails“ Prower, der einen leuchtend grünen Edelstein hält]"
+     }
+    }
+   }
+  },
+  "it": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "#8 | 28 dicembre 2023 | Rivista di Interesse Generale | COPERTINA\nTHE FANDOM\nMiles \"Tails\" Prower, il sidekick più famoso del gaming è sul numero esclusivo di The\nFandom.\nImmagine di Copertina: Sonic Channel/Sega of Japan\n[Disegno di Miles \"Tails\" Prower]",
+      "2": "COPERTINA\nMILES \"TAILS\" PROWER: COME PERSONA\nDue code enormi e soffici, invenzioni fighissime che nessuno ha mai visto prima, ma soprattutto\nun cuore grande e gentile. Già, è proprio di Tails che sto parlando, l'iconico\nsidekick e il migliore amico per eccellenza di Sonic the Hedgehog, l'eroe che sta salvando\ntutti dalla furia del Dott. Ivo \"Eggman\" Robotnik da ben 31 anni, con lo stesso Tails\nche ad oggi sto scrivendo questo saggio per questo numero esclusivo.\nCome team editoriale di The Fandom, crediamo che il franchise di Sonic the Hedgehog\nnon sarebbe completo senza qualcuno che l'accompagni, o qualcuno a cui guardare e da cui\nfarsi ispirare. Sin dal concorso di design per il personaggio di supporto in tutta Sega dopo l'uscita\ndel primo gioco di Sonic, in cui il design di Tails (Classico) di Yamaguchi Yasushi si è classificato\nal primo posto per diventare il spalla di Sonic, Tails ha lasciato così tanti bei ricordi nelle persone\nche hanno giocato nei panni di Tails ovunque un gioco di Sonic mettesse Tails come personaggio giocabile.\nOra, questo numero speciale incentrato su Tails di The Fandom è un piccolo progetto fatto con passione\nper celebrare i sidekick che sono stati così utili per i loro compagni eroi in tutta\nla narrativa, incluso Luigi, il fratello gemello di Mario.",
+      "3": "VARIE.\nIL MARRONE E IL GIALLO\nL'ambiente videoludico americano e giapponese pre-anni 2000 era strano, onestamente. Tipo che la filiale americana\ndi una stessa azienda di videogiochi diceva una cosa, e quella giapponese ne diceva un'altra,\nportando a una confusione regionale, a volte a contenuti bloccati per regione a seconda della regione in cui vivi.\nLa localizzazione dei contenuti giapponesi di Sega per il pubblico americano non faceva eccezione.\nGIAPPONESE/MILES IL KITSUNE GIALLO\nQuello che ci è più familiare al giorno d'oggi, dopo che Sega ha deciso di procedere in parallelo con\ni contenuti giapponesi prodotti dal Sonic Team, a partire da Sonic Adventure per Sega Dreamcast.\nIl nome \"Miles Prower\" era presente fin dalla versione a 8-bit di Sonic the Hedgehog 2\nper Sega Master System, proprio come il Sonic giapponese ha sempre soprannominato il suo acerrimo nemico \"Eggman\"\nsin dal primo giorno.\nAMERICANO/TAILS LA VOLPE MARRONE\nSpecialmente nella serie animata fatta da DiC (che in seguito è stata acquistata da Disney e\ninterrotta), Tails veniva ritratto in modo più infantile e simile a un cucciolo, più piccolo e più marrone rispetto\nalla sua controparte videoludica. Il soprannome \"Tails\" è stato universalmente canonizzato e fuso\nnel suo nome legale dopo che Sonic Adventure è stato pubblicato per il mondo anglofono.",
+      "4": "Il livello stimato di chill della fanbase\n[Grafico ad arco che mostra il 95%]\n95%\n3 Il numero di giochi in cui Tails prende il comando\nPercentuale stimata dei contenuti più recenti realizzati dai fan di Tails / Dicembre 2023\n[Grafico a ciambella che mostra FANARTS 32.3%, ANIMATIONS 22.6%, MEMES 25.8%, DISCUSSIONS 12.9%, OTHER 6.5%]\nFANARTS 32.3%\nANIMATIONS 22.6%\nMEMES 25.8%\nDISCUSSIONS 12.9%\nOTHER 6.5%",
+      "5": "THE FANDOM\n[Disegno di Miles \"Tails\" Prower che tiene in mano una gemma verde che brilla]"
+     }
+    }
+   }
+  },
+  "ja": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "#8 | 2023年12月28日 | 総合情報誌 | カバーストーリー\nザ・ファンダム\nマイルズ・\"テイルス\"・パウアー、ゲーム界で最も有名な\nサイドキックが『ザ・ファンダム』の特別号に登場。\nカバー画像：Sonic Channel/Sega of Japan\n[マイルズ・\"テイルス\"・パウアーの絵]",
+      "2": "表紙\nマイルズ・\"テイルス\"・パウアー：ひとりの人物として\n2本の巨大なフサフサしたしっぽ、誰も見たことがないような面白い発明品の数々、そして何より、優しくて大きなハート。そう、俺が話してるのはテイルスだ、アイコニックなサイドキックであり、ソニック・ザ・ヘッジホッグのアイコニックな大親友、Dr.アイボ・\"エッグマン\"・ロボトニックの怒りからみんなを救い続けて31年、テイルス自身も今日まで共に歩んできた、そんな彼のために俺はこのエッセイを書いている。\n『ザ・ファンダム』の編集チームとして、俺たちは信じている、ソニック・ザ・ヘッジホッグのフランチャイズは、そばにいてくれる相棒や、憧れて自分も頑張ろうと思える存在なしには完成しないと。最初のソニックゲームの発売後に行われたセガ全社を挙げたサイドキックキャラクターデザインコンテストで、山口泰大の（クラシック）テイルスデザインが1位を獲得しソニックのサイドキックとなって以来、テイルスは、ソニックゲームでテイルスがプレイアブルキャラクターとして登場するたびにプレイした人々の心に、数え切れないほどの素敵な思い出を残してきた。\nさて、今回のテイルスをフィーチャーした『ザ・ファンダム』の特別号は、ルイージ（マリオの双子の兄弟）をはじめとする、フィクションのあらゆる世界で仲間であるヒーローたちをずっと支えてきたサイドキックたちを祝うための、ささやかな情熱のプロジェクトだ。",
+      "3": "雑記\nブラウンとイエロー\n2000年以前の日米のゲーム環境って、正直イカれてたよな。例えば同じゲーム会社の米国支社が言うことと、日本支社が言うことが違ってたりして、地域の混乱を招いたり、住んでる地域によってはリージョンロックされたコンテンツがあったりした。セガが日本向けのコンテンツをアメリカのオーディエンス向けにローカライズしたのも、例外じゃなかった。\n日本人向け／マイルズ・ザ・イエロー・キツネ\nソニックチームが制作する日本向けコンテンツと足並みを揃えることをセガが決めて以来、今日俺たちが一番よく知っている姿だ、セガ・ドリームキャスト向けの『ソニックアドベンチャー』からそれが始まった。「マイルズ・パウアー」という名前はセガ・マスターシステム向けの8ビット版『ソニック・ザ・Hedgehog 2』からすでにあったし、日本のソニックが初日から宿敵を「エッグマン」と呼んでいたのと同じだな。\nアメリカ人向け／テイルス・ザ・ブラウン・フォックス\n特にDiC（後にディズニーに買収され消滅）が制作したカートゥーンシリーズでは、テイルスはゲーム版よりもさらに赤ちゃんっぽく子供っぽく、小さく、そして茶色っぽく描かれていた。「テイルス」というニックネームは、『ソニックアドベンチャー』が英語圏でリリースされた後に、普遍的にカノン（公式設定）となり本名に統合された。",
+      "4": "ファンベースの推定チルレベル\n[95%を示す円弧グラフ]\n95%\n3 テイルスが主役を張るゲームの数\nテイルスファンによって作られた最新コンテンツの推定割合／2023年12月\n[ファンアート 32.3%、アニメーション 22.6%、ミーム 25.8%、ディスカッション 12.9%、その他 6.5%を示すドーナツグラフ]\nファンアート 32.3%\nアニメーション 22.6%\nミーム 25.8%\nディスカッション 12.9%\nその他 6.5%",
+      "5": "ザ・ファンダム\n[光る緑の宝石を持ったマイルズ・\"テイルス\"・パウアーの絵]"
+     }
+    }
+   }
+  },
+  "zh": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "#8 | 2023年12月28日 | 综合兴趣杂志 | 封面故事\nTHE FANDOM\n麦尔斯·“塔尔斯”·普劳尔，游戏界最知名的\n好搭档，登上了本期《The Fandom》的独家封面。\n封面图片：Sonic Channel / 世嘉日本\n[绘制的麦尔斯·“塔尔斯”·普劳尔图像]",
+      "2": "封面\n麦尔斯·“塔尔斯”·普劳尔：作为一个独立个体\n两条巨大的毛茸茸尾巴，谁都没见过的新奇发明，但最重要\n的，是一颗善良而博大的心。没错，我说的就是塔尔斯，那个最具代表性的\n好搭档，音速小子索尼克的标志性最好朋友，这个英雄在过去31年里一直在\n拯救大家免受埃格曼（Dr. Ivo \"Eggman\" Robotnik）博士的残暴肆虐，\n而塔尔斯本人直到今天也一直陪伴左右，我正是为了这期独家特刊而写下这篇短文。\n作为《The Fandom》的编辑团队，我们坚信，如果没有人来陪伴索尼克，\n或者没有一个能让人仰望并受到启发的人存在，索尼克系列游戏就不会完整。\n自从第一部索尼克游戏发售后举办了面向全世嘉的好搭档角色设计大赛以来，\n山口恭司的（经典）塔尔斯设计脱颖而出，成为了索尼克的搭档，\n塔尔斯给那些在任何将塔尔斯设为可玩角色的索尼克游戏中操作过他的玩家们\n留下了太多美好的回忆。\n如今，这期以塔尔斯为主题的《The Fandom》特刊是一个小型倾心之作，\n旨在致敬所有虚构作品中那些对各自英雄伙伴给予巨大帮助的好搭档们，\n包括路易吉，马力欧的孪生兄弟。",
+      "3": "杂项\n棕色与黄色\n说实话，2000年以前的美日游戏环境真是奇葩。就好比同一家游戏公司的\n美国分公司说一套，日本分公司又说另一套，导致了地区性的混乱，\n有时甚至会根据你住在哪个地区而出现锁区内容。世嘉将日本内容本地化\n面向美国受众的做法也不例外。\n日本 / 黄色九尾狐麦尔斯\n这是我们现在最熟悉的一个，自从世嘉决定与索尼克团队制作的日本内容保持同步后，\n从世嘉Dreamcast的《索尼克大冒险》开始便是如此。\n“Miles Prower”这个名字自世嘉Master System版\n《刺猬索尼克2》的8位机版本起就存在了，\n就像日本的索尼克从第一天起就一直给他的死敌起外号叫“蛋头博士（Eggman）”一样。\n美国 / 棕色小狐狸塔尔斯\n特别是在DiC制作的动画系列中（后来被迪士尼收购并停播），\n塔尔斯被刻画得更像个婴幼儿般幼稚、体型更小、比他的游戏版本更显棕色。\n自英语世界的《索尼克大冒险》发布后，\n“塔尔斯（Tails）”这个昵称在全球范围内被奉为正史并合并到了他的法定名字中。",
+      "4": "粉丝群体预估冷静水平\n[显示 95% 的弧形图表]\n95%\n3 塔尔斯担任主角的游戏数量\n2023年12月由塔尔斯粉丝创作的最新内容预估百分比\n[显示 粉丝艺术 32.3%, 动画 22.6%, 表情包 25.8%, 讨论 12.9%, 其他 6.5% 的圆环图]\nFANARTS 粉丝艺术 32.3%\nANIMATIONS 动画 22.6%\nMEMES 表情包 25.8%\nDISCUSSIONS 讨论 12.9%\nOTHER 其他 6.5%",
+      "5": "THE FANDOM\n[绘制的麦尔斯·“塔尔斯”·普劳尔手握发光绿宝石图像]"
+     }
+    }
+   }
+  },
+  "ko": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "#8 | 2023년 12월 28일 | 종합 교양 매거진 | 커버스토리\n더 팬덤 (THE FANDOM)\n게임계에서 가장 유명한 조력자인 마일즈 \"테일즈\" 프로워가\n더 팬덤의 독점 발행 호를 장식합니다.\n커버 이미지: 소닉 채널 / 세가 오브 재팬\n[마일즈 \"테일즈\" 프로워의 그림]",
+      "2": "커버\n마일즈 \"테일즈\" 프로워: 한 사람으로서\n커다랗고 폭신한 두 개의 꼬리, 그 누구도 본 적 없는 신기한 발명품들, 하지만 무엇보다도\n다정하고 커다란 마음. 그래요, 제가 말하고 있는 건 테일즈예요. 31년 동안\n닥터 아이보 \"에그맨\" 로보트닉의 분노로부터 모두를 구하는 영웅 소닉 더 헤지혹의 상징적인\n조력자이자 최고의 단짝이며, 오늘날까지 테일즈 자신이 함께해 온 덕분에\n저는 이 독점 호를 위해 이 글을 씁니다.\n더 팬덤의 편집팀으로서 우리는 소닉 더 헤지혹 프랜차이즈가 곁에서 동행해 주거나,\n우러러보고 스스로 영감을 얻을 수 있는 누군가가 없다면 완성되지 않을 거라고 믿어요.\n야마구치 야스시의 (클래식) 테일즈 디자인이 1위를 차지하여 소닉의 조력자가 되기로 한,\n첫 번째 소닉 게임 출시 이후 열린 세가 전사(全社) 조력자 캐릭터 디자인 콘테스트 이래로,\n테일즈는 소닉 게임이 테일즈를 플레이 가능한 캐릭터로 등장시키는 곳이라면 어디서든\n테일즈로 플레이했던 사람들에게 너무나 많은 좋은 추억을 남겼어요.\n이제 이 특별한 테일즈 중심의 더 팬덤 호는 마리오의 쌍둥이 동생 루이지를 포함해,\n모든 창작물 속에서 동료 영웅들에게 엄청난 도움이 되어 온 조력자들을\n기리기 위한 작은 열정의 산물입니다.",
+      "3": "기타\n갈색과 노란색\n2000년대 이전의 미국과 일본의 게임 환경은 솔직히 이상했어요. 같은 게임 회사의\n미국 지사가 이런 말을 하면 일본 지사는 다른 말을 하고, 이로 인해 지역별 혼란이 생기고,\n어느 지역에 사느냐에 따라 지역 제한 콘텐츠가 생기기도 했죠. 일본 콘텐츠를\n미국 대중에게 현지화하는 세가도 예외는 아니었어요.\n일본 / 노란색 키츠네 테일즈\n세가 드림캐스트용 '소닉 어드벤처'를 시작으로 소닉 팀이 제작하는 일본 콘텐츠와\n보조를 맞추기로 결정한 이후, 요즘 우리가 가장 익숙하게 보는 모습이죠.\n\"마일즈 프로워\"라는 이름은 세가 마스터 시스템용 '소닉 더 헤지혹 2'의\n8비트 버전부터 존재했어요. 마치 일본판 소닉이 첫날부터 앙숙을 항상\n\"에그맨\"이라고 별명으로 불렀던 것처럼요.\n미국 / 갈색 여우 테일즈\n(나중에 디즈니에 인수되어 단종된) DiC가 제작한 만화 시리즈에서 테일즈는\n비디오게임 속 모습보다 좀 더 아기 같고 유치하며, 체구가 작고 갈색빛을 띠는 것으로\n묘사되었어요. \"테일즈\"라는 별명은 영어권에 소닉 어드벤처가 출시된 이후\n전 세계적으로 공식화되어 본명으로 합쳐졌죠.",
+      "4": "팬덤의 예상 칠(chill) 레벨\n[95%를 보여주는 아크 차트]\n95%\n3 테일즈가 주연을 맡는 게임의 수\n테일즈 팬들이 만든 최신 콘텐츠의 예상 비율 / 2023년 12월 기준\n[팬아트 32.3%, 애니메이션 22.6%, 밈 25.8%, 토론 12.9%, 기타 6.5%를 보여주는 도넛 차트]\n팬아트 32.3%\n애니메이션 22.6%\n밈 25.8%\n토론 12.9%\n기타 6.5%",
+      "5": "더 팬덤 (THE FANDOM)\n[빛나는 초록색 보석을 들고 있는 마일즈 \"테일즈\" 프로워의 그림]"
+     }
+    }
+   }
+  },
+  "ar": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "#8 | 28 ديسمبر 2023 | مجلة اهتمامات عامة | قصة الغلاف\nTHE FANDOM\nمايلز \"تيلز\" براور، أشهر مساعد في\nعالم الألعاب يظهر في عدده الخاص من مجلة The\nFandom.\nصورة الغلاف: Sonic Channel/Sega of Japan\n[رسم لمايلز \"تيلز\" براور]",
+      "2": "الغلاف\nمايلز \"تيلز\" براور: كشخصية\nذيلان عميقان ومنفوشان، اختراعات مثيرة للاهتمام لم يسبق لأحد رؤيتها، ولكن الأهم من ذلك كله، قلب طيب وكبير. أيوة، أتكلم عن تيلز، المساعد الأيقوني وأعز صديق أيقوني لـ سونيك ذا هيدجهوغ، البطل اللي قاعد ينقذ الناس من بطش د. آيفو \"إغمان\" روبوتنيك من 31 سنة مع تيلز نفسه لغاية اليوم اللي أكتب فيه هالمقال لهذا العدد الحصري.\nبصفتنا فريق تحرير The Fandom، نؤمن بأن سلسلة Sonic the Hedgehog ما كانت لتكون كاملة بدون شخصية ترافق البطل، أو شخصية الواحد يقتدي فيها ويطمح يكون مثلها. من وقت مسابقة تصميم شخصيات المساعدين على مستوى سيغا بعد إصدار لعبة سونيك الأولى، يوم فاز تصميم (الكلاسيكي) تيلز لـ ياماغُتشي ياسوشي بالمركز الأول عشان يصير مساعد سونيك، ساب تيلز ذكريات حلوة كثيرة عند الناس اللي لعبوا بتيلز بأي مكان حطت فيه لعبة سونيك تيلز كشخصية قابلة للعب.\nالحين، هذا العدد الخاص والمتمحور حول تيلز من The Fandom هو مشروع شغف صغير عشان نحتفل بالمساعدين اللي كانوا مفيدين جداً لأبطالهم في كل الأعمال الخيالية، بما فيهم لويجي، أخو ماريو التوأم.",
+      "3": "منوعات\nالبني والأصفر\nبيئة الألعاب الأمريكية واليابانية قبل سنة 2000 كانت غريبة، صراحة. يعني فرع نفس شركة الألعاب بأمريكا يقول كلام، والفرع الياباني يقول كلام ثاني، وهالشيء أدى لتخبط إقليمي، وأحياناً محتوى حصري لمنطقة معينة على حسب إي منطقة تعيش فيها. وعملية تعريب سيغا للمحتوى الياباني للجمهور الأمريكي ما كانت استثناء.\nالياباني / تيلز الكيتسوني الأصفر\nاللي صرنا متعودين عليه أكثر شي اليومين ذي، بعد ما قررت سيغا تمشي بشكل متوازي مع المحتوى الياباني اللي ينتجه سونيك تيم، وبدأت اللعبة بـ Sonic Adventure لجهاز سيغا دريم كاست.\nاسم \"مايلز براور\" كان موجود من نسخة الـ 8-بت من لعبة Sonic the Hedgehog 2 لجهاز سيغا ماستر سيستم، مثل ما سونيك الياباني طول عمره يلقب عدوه اللدود بـ \"إغمان\" من اليوم الأول.\nالأمريكي / تيلز الثعلب البني\nخصوصاً في مسلسلات الكرتون اللي سوتها شركة DiC (اللي اشترتها ديزني لاحقاً وتم إقفالها)، تم تصوير تيلز بشكل طفولي أكثر، أصغر حجماً، وأميل للون البني مقارنة بنسخته في ألعاب الفيديو. لقب \"تيلز\" صار معترف به رسمياً بكل مكان واندمج مع اسمه الحقيقي بعد ما نزلت لعبة Sonic Adventure للجمهور الناطق بالإنجليزية.",
+      "4": "مستوى البرود المقدر لقاعدة المعجبين\n[مخطط دائري يوضح 95%]\n95%\n3 عدد الألعاب اللي ياخذ فيها تيلز دور البطولة\nالنسبة المقدرة للمحتوى الجديد المصنوع بواسطة معجبين تيلز / ديسمبر 2023\n[مخطط دائري يوضح رسومات المعجبين 32.3%، رسومات متحركة 22.6%، ميمز 25.8%، نقاشات 12.9%، أخرى 6.5%]\nFANARTS 32.3%\nANIMATIONS 22.6%\nMEMES 25.8%\nDISCUSSIONS 12.9%\nOTHER 6.5%",
+      "5": "THE FANDOM\n[رسم لمايلز \"تيلز\" براور وهو يمسك بجوهرة خضراء متوهجة]"
+     }
+    }
+   }
+  }
+ },
+ "requests_used": 12,
+ "updated_at": "2026-11-29T21:52:21+00:00",
+ "flags": [],
+ "notes": {
+  "es": {
+   "description": "Un número de The Fandom dedicado al personaje de videojuegos Miles 'Tails' Prower.",
+   "about": "Este pequeño proyecto hecho con pasión fue creado por el equipo editorial de The Fandom y publicado el 28 de diciembre de 2023. Celebra al icónico compañero Miles 'Tails' Prower, hablando de las diferencias regionales en su representación, su historia en los videojuegos y estadísticas de contenido hecho por fans. El número explora de todo, desde los orígenes de su diseño hasta cómo lo muestran en los entornos de juego de Estados Unidos y Japón."
+  },
+  "pt": {
+   "description": "Uma edição de The Fandom dedicada ao personagem de videogame Miles 'Tails' Prower.",
+   "about": "Este pequeno projeto feito com paixão foi criado pela equipe editorial de The Fandom e publicado em 28 de dezembro de 2023. Ele celebra o icônico companheiro Miles 'Tails' Prower, discutindo diferenças regionais em sua representação, histórico nos videogames e estatísticas de conteúdo de fãs. A edição explora de tudo, desde as origens do seu design até a sua representação nos ambientes de jogos americanos e japoneses."
+  },
+  "fr": {
+   "description": "Un numéro de The Fandom consacré au personnage de jeu vidéo Miles 'Tails' Prower.",
+   "about": "Ce petit projet de passion a été créé par l'équipe éditoriale de The Fandom et publié le 28 décembre 2023. Il célèbre l'acolyte emblématique Miles 'Tails' Prower, en abordant les différences régionales dans sa représentation, son histoire vidéoludique et des statistiques sur le contenu des fans. Le numéro explore tout, des origines de son design jusqu'à sa représentation dans les environnements de jeu américains et japonais."
+  },
+  "de": {
+   "description": "Eine Ausgabe von The Fandom, die dem Videospielcharakter Miles 'Tails' Prower gewidmet ist.",
+   "about": "Dieses kleine Herzensprojekt wurde vom Redaktionsteam von The Fandom erstellt und am 28. Dezember 2023 veröffentlicht. Es feiert den ikonischen Begleiter Miles 'Tails' Prower und bespricht regionale Unterschiede in seiner Darstellung, die Gaming-Geschichte und Statistiken zu Fan-Inhalten. Die Ausgabe beleuchtet alles von den Ursprüngen seines Designs bis hin zu seiner Darstellung in der amerikanischen und japanischen Gaming-Welt."
+  },
+  "it": {
+   "description": "Un numero di The Fandom dedicato al personaggio dei videogiochi Miles 'Tails' Prower.",
+   "about": "Questo piccolo progetto nato dalla passione è stato creato dalla redazione di The Fandom e pubblicato il 28 dicembre 2023. Celebra l'iconico compagno Miles 'Tails' Prower, parlando delle differenze regionali nella sua rappresentazione, della storia dei videogiochi e delle statistiche sui contenuti dei fan. Il numero esplora di tutto, dalle origini del suo design alla sua rappresentazione negli ambienti di gioco americani e giapponesi."
+  },
+  "ja": {
+   "description": "ゲームキャラクターのマイルス「テイルズ」パウアーを特集した『The Fandom』の1冊。",
+   "about": "この小さな情熱的なプロジェクトは『The Fandom』の編集チームによって制作され、2023年12月28日に発行されました。象徴的な相棒であるマイルス「テイルズ」パウアーを讃え、その描写における地域差、ゲームの歴史、ファンによるコンテンツの統計について語っています。デザインのルーツから、アメリカと日本のゲーム環境における描かれ方まで、あらゆる内容がこの号で探求されています。"
+  },
+  "zh": {
+   "description": "《The Fandom》的一期特刊，专注于电子游戏角色迈尔斯·“塔尔斯”·普罗威尔。",
+   "about": "这个小型倾心之作由《The Fandom》编辑团队创作，并于2023年12月28日出版。它致敬了标志性的搭档迈尔斯·“塔尔斯”·普罗威尔，讨论了其形象塑造的地区差异、游戏历史以及粉丝内容统计数据。本期内容从他的设计起源一直探索到他在美国和日本游戏环境中的塑造。"
+  },
+  "ko": {
+   "description": "비디오 게임 캐릭터 마일즈 '테일즈' 프로이어를 다룬 The Fandom의 한 호.",
+   "about": "이 작은 열정 프로젝트는 The Fandom 편집팀이 제작하여 2023년 12월 28일에 발행되었습니다. 상징적인 조력자인 마일즈 '테일즈' 프로이어를 기념하며, 그의 묘사에 있어서의 지역별 차이, 게임 역사, 그리고 팬 콘텐츠 통계에 대해 이야기합니다. 이 호는 그의 디자인 기원에서부터 미국과 일본의 게임 환경 속 표현에 이르기까지 모든 것을 탐구합니다."
+  },
+  "ar": {
+   "description": "إصدار من مجلة The Fandom مخصص لشخصية ألعاب الفيديو مايلز 'تيلز' براور.",
+   "about": "هذا المشروع الصغير المليء بالشغف تم إنشاؤه بواسطة فريق تحرير The Fandom ونُشر في 28 ديسمبر 2023. وهو يحتفي بالشريك الأيقوني مايلز 'تيلز' براور، مناقشاً الاختلافات الإقليمية في تصويره، وتاريخ الألعاب، وإحصائيات المحتوى الذي يصنعه المعجبون. يستكشف هذا العدد كل شيء بدءاً من أصول تصميمه وحتى تجسيده في بيئات الألعاب الأمريكية واليابانية."
+  }
+ }
+}
