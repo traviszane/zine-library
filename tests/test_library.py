@@ -93,7 +93,7 @@ def test_build_writes_valid_feed_and_site(project):
     assert one["credit"]["source_url"] == "https://archive.org/details/ok"
     assert "flags" not in one and "review" not in one and "processing" not in one
     assert not (out / "data/zines/held.json").exists()
-    for f in ("index.html", "about.html", "app.js", "styles.css", "i18n.js", "data/schema/feed_zine.json"):
+    for f in ("index.html", "about.html", "app.js", "styles.css", "i18n.js", "favicon.ico", "CNAME", "data/schema/feed_zine.json"):
         assert (out / f).is_file(), f
 
 
