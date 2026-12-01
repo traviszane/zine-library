@@ -4,7 +4,10 @@ name: daily
 # finished zines reach main (and the site) only when a human merges the weekly pull request.
 on:
   schedule:
-    - cron: "0 13 * * *" # 13:00 UTC every day
+    # GitHub sometimes delays or skips scheduled runs, so there is a backup time. A second run the
+    # same day is safe: it continues queued zines and stops at the daily Gemini cap (shared ledger).
+    - cron: "17 13 * * *" # 13:17 UTC every day
+    - cron: "43 21 * * *" # 21:43 UTC backup
   workflow_dispatch:
 
 permissions:
