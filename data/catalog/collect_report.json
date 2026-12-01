@@ -1,37 +1,40 @@
 {
-  "qualified": 489,
-  "rejected": 845,
+  "qualified": 664,
+  "rejected": 1070,
   "by_license": {
-    "CC0 1.0 (public domain dedication)": 140,
-    "Public Domain Mark": 140,
-    "CC BY-NC-SA 4.0": 75,
-    "CC BY-NC 4.0": 44,
-    "CC BY-SA 4.0": 32,
-    "CC BY 4.0": 19,
-    "CC BY 3.0": 13,
-    "CC BY-NC 3.0": 11,
-    "CC BY-NC-SA 3.0": 10,
-    "CC BY-SA 3.0": 2,
+    "CC0 1.0 (public domain dedication)": 187,
+    "Public Domain Mark": 173,
+    "CC BY-NC-SA 4.0": 103,
+    "CC BY-NC 4.0": 58,
+    "CC BY-SA 4.0": 46,
+    "CC BY 4.0": 27,
+    "CC BY 3.0": 27,
+    "CC BY-NC-SA 3.0": 17,
+    "CC BY-NC 3.0": 12,
+    "CC BY-SA 3.0": 11,
     "CC BY 2.0": 2,
     "CC BY-NC-SA 2.5": 1
   },
   "by_country": {
-    "(unknown)": 410,
+    "(unknown)": 583,
     "Argentina": 75,
-    "United States": 4
+    "United States": 4,
+    "Mexico": 1,
+    "Uruguay": 1
   },
   "by_language": {
-    "English": 257,
-    "Spanish": 97,
-    "(unknown)": 38,
-    "Catalan": 32,
+    "English": 309,
+    "(unknown)": 129,
+    "Spanish": 114,
+    "Catalan": 36,
     "Indonesian": 15,
-    "Portuguese": 10,
-    "German": 10,
+    "German": 14,
+    "Portuguese": 11,
+    "Italian": 7,
     "Finnish": 7,
-    "Italian": 6,
+    "French": 4,
     "Turkish": 3,
-    "French": 3,
+    "Ukrainian": 3,
     "Arabic": 2,
     "Russian": 2,
     "Tibetan": 1,
@@ -40,7 +43,8 @@
     "Modern Greek (1453-)": 1,
     "Basque": 1,
     "Japanese": 1,
-    "Danish": 1
+    "Danish": 1,
+    "Czech": 1
   },
   "flagged_for_review": [
     {
@@ -77,44 +81,37 @@
       "flags": [
         "license: jurisdiction-ported license (uk); check its terms"
       ]
+    },
+    {
+      "id": "de_kriminalitatanarchyworks-conv",
+      "title": "Kriminalität: Beispiele für Gesellschaften ohne Polizei",
+      "flags": [
+        "license: jurisdiction-ported license (de); check its terms"
+      ]
     }
   ],
   "rejection_reasons": {
-    "NoDerivatives license": 604,
-    "page count outside 4-80": 149,
-    "no IIIF manifest": 46,
-    "non-zine term": 40,
-    "unknown Creative Commons license type": 4,
+    "NoDerivatives license": 779,
+    "page count outside 4-80": 172,
+    "no IIIF manifest": 51,
+    "non-zine term": 42,
+    "unknown Creative Commons license type": 24,
     "IIIF page image did not load": 2
   },
   "this_run": {
-    "accepted": 153,
-    "rejected: page count 2 outside 4-80": 4,
-    "rejected: NoDerivatives license": 195,
-    "rejected: page count 1 outside 4-80": 11,
-    "rejected: IIIF page image did not load": 1,
-    "rejected: page count 103 outside 4-80": 1,
-    "rejected: page count 96 outside 4-80": 1,
-    "rejected: page count 92 outside 4-80": 5,
-    "rejected: page count 100 outside 4-80": 1,
-    "rejected: page count 88 outside 4-80": 1,
-    "rejected: page count 84 outside 4-80": 2,
-    "rejected: no IIIF manifest": 11,
-    "rejected: page count 250 outside 4-80": 1,
-    "rejected: page count 3 outside 4-80": 1,
-    "rejected: page count 112 outside 4-80": 1,
-    "rejected: unknown Creative Commons license type": 1,
-    "rejected: page count 292 outside 4-80": 1,
-    "rejected: page count 276 outside 4-80": 1,
-    "rejected: page count 85 outside 4-80": 1,
-    "rejected: page count 102 outside 4-80": 1,
-    "rejected: page count 126 outside 4-80": 1,
-    "rejected: page count 121 outside 4-80": 1,
-    "rejected: page count 95 outside 4-80": 1,
-    "rejected: page count 98 outside 4-80": 1,
-    "rejected: page count 198 outside 4-80": 1,
-    "rejected: page count 110 outside 4-80": 1
+    "rejected: NoDerivatives license": 175,
+    "rejected: page count 333 outside 4-80": 1,
+    "accepted": 175,
+    "rejected: page count 3 outside 4-80": 4,
+    "rejected: page count 2 outside 4-80": 6,
+    "rejected: non-zine term": 2,
+    "rejected: page count 92 outside 4-80": 1,
+    "rejected: page count 1 outside 4-80": 9,
+    "rejected: page count 83 outside 4-80": 1,
+    "rejected: no IIIF manifest": 5,
+    "rejected: page count 150 outside 4-80": 1,
+    "rejected: unknown Creative Commons license type": 20
   },
-  "ia_requests_this_run": 405,
-  "generated_at": "2026-11-30T17:09:55+00:00"
+  "ia_requests_this_run": 402,
+  "generated_at": "2026-12-01T10:30:29+00:00"
 }
