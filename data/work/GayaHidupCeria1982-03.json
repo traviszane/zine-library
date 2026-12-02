@@ -1,0 +1,168 @@
+{
+ "id": "GayaHidupCeria1982-03",
+ "status": "reading",
+ "started_at": "2026-12-02T17:31:47+00:00",
+ "entry": {
+  "id": "GayaHidupCeria1982-03",
+  "title": "Gaya Hidup Ceria 3 Des 1982",
+  "maker": "Lambda Indonesia",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "id",
+  "language_raw": "ind",
+  "year": "1982",
+  "date_raw": "1982-12-01T00:00:00Z",
+  "license": {
+   "url": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+   "code": "by-nc-sa",
+   "name": "CC BY-NC-SA 3.0",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/GayaHidupCeria1982-03",
+  "manifest_url": "https://iiif.archive.org/iiif/3/GayaHidupCeria1982-03/manifest.json",
+  "page_count": 16,
+  "subjects": [
+   "LGBT",
+   "zine",
+   "SUrabaya",
+   "Indonesia",
+   "gay",
+   "sexuality"
+  ],
+  "collections": [
+   "zines_inbox",
+   "zines"
+  ],
+  "description_raw": "Pada bulan Agustus 1982, terbit Buletin G: gaya hidup ceria, edisi yang perdana. Diterbitkan oleh Lambda Indonesia (sekarang GAYa NUSANTARA). Buletin ini merupakan bagian tak terpisahkan dari sejarah perjuangan LGBT di Indonesia. Untuk memperolehnya sudah sangat sulit dan langka.  Tom Boellstorff telah meluangkan waktu dan tenaganya untuk menscan buletin ini agar bisa dibaca oleh semua.",
+  "flags": [],
+  "collected_at": "2026-12-02T12:02:56+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/GayaHidupCeria1982-03%2FGaya%20Hidup%20Ceria%203-Des%201982_jp2.zip%2FGaya%20Hidup%20Ceria%203-Des%201982_jp2%2FGaya%20Hidup%20Ceria%203-Des%201982_0000.jp2",
+   "width": 2550,
+   "height": 3509
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/GayaHidupCeria1982-03%2FGaya%20Hidup%20Ceria%203-Des%201982_jp2.zip%2FGaya%20Hidup%20Ceria%203-Des%201982_jp2%2FGaya%20Hidup%20Ceria%203-Des%201982_0001.jp2",
+   "width": 2551,
+   "height": 3509
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/GayaHidupCeria1982-03%2FGaya%20Hidup%20Ceria%203-Des%201982_jp2.zip%2FGaya%20Hidup%20Ceria%203-Des%201982_jp2%2FGaya%20Hidup%20Ceria%203-Des%201982_0002.jp2",
+   "width": 2551,
+   "height": 3509
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/GayaHidupCeria1982-03%2FGaya%20Hidup%20Ceria%203-Des%201982_jp2.zip%2FGaya%20Hidup%20Ceria%203-Des%201982_jp2%2FGaya%20Hidup%20Ceria%203-Des%201982_0003.jp2",
+   "width": 2550,
+   "height": 3509
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/GayaHidupCeria1982-03%2FGaya%20Hidup%20Ceria%203-Des%201982_jp2.zip%2FGaya%20Hidup%20Ceria%203-Des%201982_jp2%2FGaya%20Hidup%20Ceria%203-Des%201982_0004.jp2",
+   "width": 2551,
+   "height": 3509
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/GayaHidupCeria1982-03%2FGaya%20Hidup%20Ceria%203-Des%201982_jp2.zip%2FGaya%20Hidup%20Ceria%203-Des%201982_jp2%2FGaya%20Hidup%20Ceria%203-Des%201982_0005.jp2",
+   "width": 2551,
+   "height": 3509
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/GayaHidupCeria1982-03%2FGaya%20Hidup%20Ceria%203-Des%201982_jp2.zip%2FGaya%20Hidup%20Ceria%203-Des%201982_jp2%2FGaya%20Hidup%20Ceria%203-Des%201982_0006.jp2",
+   "width": 2550,
+   "height": 3509
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/GayaHidupCeria1982-03%2FGaya%20Hidup%20Ceria%203-Des%201982_jp2.zip%2FGaya%20Hidup%20Ceria%203-Des%201982_jp2%2FGaya%20Hidup%20Ceria%203-Des%201982_0007.jp2",
+   "width": 2551,
+   "height": 3510
+  },
+  {
+   "n": 9,
+   "label": "8",
+   "image": "https://iiif.archive.org/image/iiif/3/GayaHidupCeria1982-03%2FGaya%20Hidup%20Ceria%203-Des%201982_jp2.zip%2FGaya%20Hidup%20Ceria%203-Des%201982_jp2%2FGaya%20Hidup%20Ceria%203-Des%201982_0008.jp2",
+   "width": 2551,
+   "height": 3509
+  },
+  {
+   "n": 10,
+   "label": "9",
+   "image": "https://iiif.archive.org/image/iiif/3/GayaHidupCeria1982-03%2FGaya%20Hidup%20Ceria%203-Des%201982_jp2.zip%2FGaya%20Hidup%20Ceria%203-Des%201982_jp2%2FGaya%20Hidup%20Ceria%203-Des%201982_0009.jp2",
+   "width": 2550,
+   "height": 3509
+  },
+  {
+   "n": 11,
+   "label": "10",
+   "image": "https://iiif.archive.org/image/iiif/3/GayaHidupCeria1982-03%2FGaya%20Hidup%20Ceria%203-Des%201982_jp2.zip%2FGaya%20Hidup%20Ceria%203-Des%201982_jp2%2FGaya%20Hidup%20Ceria%203-Des%201982_0010.jp2",
+   "width": 2551,
+   "height": 3509
+  },
+  {
+   "n": 12,
+   "label": "11",
+   "image": "https://iiif.archive.org/image/iiif/3/GayaHidupCeria1982-03%2FGaya%20Hidup%20Ceria%203-Des%201982_jp2.zip%2FGaya%20Hidup%20Ceria%203-Des%201982_jp2%2FGaya%20Hidup%20Ceria%203-Des%201982_0011.jp2",
+   "width": 2551,
+   "height": 3509
+  },
+  {
+   "n": 13,
+   "label": "12",
+   "image": "https://iiif.archive.org/image/iiif/3/GayaHidupCeria1982-03%2FGaya%20Hidup%20Ceria%203-Des%201982_jp2.zip%2FGaya%20Hidup%20Ceria%203-Des%201982_jp2%2FGaya%20Hidup%20Ceria%203-Des%201982_0012.jp2",
+   "width": 2551,
+   "height": 3509
+  },
+  {
+   "n": 14,
+   "label": "13",
+   "image": "https://iiif.archive.org/image/iiif/3/GayaHidupCeria1982-03%2FGaya%20Hidup%20Ceria%203-Des%201982_jp2.zip%2FGaya%20Hidup%20Ceria%203-Des%201982_jp2%2FGaya%20Hidup%20Ceria%203-Des%201982_0013.jp2",
+   "width": 2551,
+   "height": 3510
+  },
+  {
+   "n": 15,
+   "label": "14",
+   "image": "https://iiif.archive.org/image/iiif/3/GayaHidupCeria1982-03%2FGaya%20Hidup%20Ceria%203-Des%201982_jp2.zip%2FGaya%20Hidup%20Ceria%203-Des%201982_jp2%2FGaya%20Hidup%20Ceria%203-Des%201982_0014.jp2",
+   "width": 2550,
+   "height": 3509
+  },
+  {
+   "n": 16,
+   "label": "15",
+   "image": "https://iiif.archive.org/image/iiif/3/GayaHidupCeria1982-03%2FGaya%20Hidup%20Ceria%203-Des%201982_jp2.zip%2FGaya%20Hidup%20Ceria%203-Des%201982_jp2%2FGaya%20Hidup%20Ceria%203-Des%201982_0015.jp2",
+   "width": 2550,
+   "height": 3509
+  }
+ ],
+ "batches": {},
+ "synthesis": null,
+ "translations": {},
+ "requests_used": 1,
+ "updated_at": "2026-12-02T17:32:14+00:00",
+ "errors": {
+  "read:0": [
+   "2026-12-02T17:32:14+00:00 JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  ]
+ }
+}
