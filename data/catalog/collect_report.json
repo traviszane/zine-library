@@ -1,48 +1,50 @@
 {
-  "qualified": 1093,
-  "rejected": 1841,
+  "qualified": 1217,
+  "rejected": 2117,
   "by_license": {
-    "Public Domain Mark": 263,
-    "CC0 1.0 (public domain dedication)": 242,
-    "CC BY-NC-SA 4.0": 203,
-    "CC BY-NC 4.0": 108,
-    "CC BY-SA 4.0": 77,
-    "CC BY-NC-SA 3.0": 58,
-    "CC BY 3.0": 49,
-    "CC BY 4.0": 43,
-    "CC BY-NC 3.0": 25,
-    "CC BY-SA 3.0": 22,
+    "Public Domain Mark": 312,
+    "CC0 1.0 (public domain dedication)": 261,
+    "CC BY-NC-SA 4.0": 227,
+    "CC BY-NC 4.0": 121,
+    "CC BY-SA 4.0": 80,
+    "CC BY-NC-SA 3.0": 61,
+    "CC BY 3.0": 51,
+    "CC BY 4.0": 46,
+    "CC BY-NC 3.0": 27,
+    "CC BY-SA 3.0": 23,
+    "CC BY-NC-SA 2.5": 5,
     "CC BY 2.0": 2,
-    "CC BY-NC-SA 2.5": 1
+    "CC BY-SA 2.5": 1
   },
   "by_country": {
-    "(unknown)": 1011,
+    "(unknown)": 1134,
     "Argentina": 75,
     "United States": 4,
     "Mexico": 1,
     "Uruguay": 1,
-    "Canada": 1
+    "Canada": 1,
+    "United Kingdom": 1
   },
   "by_language": {
-    "English": 522,
-    "(unknown)": 194,
-    "Spanish": 153,
-    "Indonesian": 59,
+    "English": 586,
+    "(unknown)": 235,
+    "Spanish": 159,
+    "Indonesian": 64,
     "Catalan": 45,
-    "Italian": 20,
-    "Portuguese": 19,
+    "Italian": 22,
+    "Portuguese": 20,
     "German": 19,
     "Ukrainian": 13,
     "Finnish": 7,
-    "French": 5,
+    "French": 6,
     "Danish": 5,
     "Turkish": 4,
+    "Russian": 4,
     "Czech": 4,
+    "Polish": 3,
     "Santali": 3,
     "Tamil": 3,
     "Arabic": 2,
-    "Polish": 2,
-    "Russian": 2,
     "Japanese": 2,
     "Dutch": 2,
     "Tibetan": 1,
@@ -52,7 +54,8 @@
     "Korean": 1,
     "Romanian": 1,
     "Malay (macrolanguage)": 1,
-    "Hu": 1
+    "Hu": 1,
+    "Swedish": 1
   },
   "flagged_for_review": [
     {
@@ -173,31 +176,72 @@
       "flags": [
         "license: jurisdiction-ported license (nl); check its terms"
       ]
+    },
+    {
+      "id": "Od-Vol.0TheGonzoIssue",
+      "title": "OD - Vol. 0, The Gonzo Issue",
+      "flags": [
+        "license: jurisdiction-ported license (ca); check its terms"
+      ]
+    },
+    {
+      "id": "Od-Vol.1Issue13",
+      "title": "OD - Vol. 1, Issue 13",
+      "flags": [
+        "license: jurisdiction-ported license (ca); check its terms"
+      ]
+    },
+    {
+      "id": "Od-Vol.1Issue14",
+      "title": "OD - Vol. 1, Issue 14",
+      "flags": [
+        "license: jurisdiction-ported license (ca); check its terms"
+      ]
+    },
+    {
+      "id": "Od-Vol.1Issue6",
+      "title": "OD - Vol. 1, Issue 6",
+      "flags": [
+        "license: jurisdiction-ported license (ca); check its terms"
+      ]
+    },
+    {
+      "id": "oma10",
+      "title": "Hanna Widman - Diagnos",
+      "flags": [
+        "license: jurisdiction-ported license (se); check its terms"
+      ]
     }
   ],
   "rejection_reasons": {
-    "NoDerivatives license": 1448,
-    "page count outside 4-80": 238,
-    "no IIIF manifest": 76,
+    "NoDerivatives license": 1682,
+    "page count outside 4-80": 265,
+    "no IIIF manifest": 88,
     "non-zine term": 46,
-    "unknown Creative Commons license type": 29,
-    "IIIF page image did not load": 4
+    "unknown Creative Commons license type": 31,
+    "IIIF page image did not load": 5
   },
   "this_run": {
-    "rejected: no IIIF manifest": 10,
-    "accepted": 134,
-    "rejected: NoDerivatives license": 216,
-    "rejected: page count 1 outside 4-80": 13,
-    "rejected: page count 96 outside 4-80": 3,
-    "rejected: page count 84 outside 4-80": 1,
-    "rejected: page count 2 outside 4-80": 15,
-    "rejected: non-zine term": 2,
-    "rejected: page count 83 outside 4-80": 1,
-    "rejected: page count 164 outside 4-80": 1,
-    "rejected: page count 146 outside 4-80": 1,
-    "rejected: page count 3 outside 4-80": 2,
-    "rejected: page count 82 outside 4-80": 1
+    "rejected: NoDerivatives license": 234,
+    "rejected: page count 1 outside 4-80": 14,
+    "accepted": 124,
+    "rejected: no IIIF manifest": 12,
+    "rejected: page count 106 outside 4-80": 1,
+    "rejected: page count 114 outside 4-80": 1,
+    "rejected: page count 116 outside 4-80": 1,
+    "rejected: page count 158 outside 4-80": 1,
+    "rejected: unknown Creative Commons license type": 2,
+    "rejected: IIIF page image did not load": 1,
+    "rejected: page count 93 outside 4-80": 1,
+    "rejected: page count 91 outside 4-80": 1,
+    "rejected: page count 132 outside 4-80": 1,
+    "rejected: page count 143 outside 4-80": 1,
+    "rejected: page count 152 outside 4-80": 1,
+    "rejected: page count 2 outside 4-80": 1,
+    "rejected: page count 212 outside 4-80": 1,
+    "rejected: page count 194 outside 4-80": 1,
+    "rejected: page count 239 outside 4-80": 1
   },
-  "ia_requests_this_run": 362,
-  "generated_at": "2026-12-03T16:19:16+00:00"
+  "ia_requests_this_run": 344,
+  "generated_at": "2026-12-03T21:37:57+00:00"
 }

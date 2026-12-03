@@ -1022,8 +1022,8 @@
    "done": {}
   }
  },
- "requests_used": 26,
- "updated_at": "2026-12-03T16:23:20+00:00",
+ "requests_used": 27,
+ "updated_at": "2026-12-03T21:38:52+00:00",
  "flags": [
   "content: personal info - Page 2 and page 6 include mailing and contact addresses of individuals (Led Giordanengo and Walter Pereyra).",
   "content: personal info - Band contact telephone numbers and postal addresses are published across pages 7-12.",
@@ -1075,6 +1075,7 @@
    "model returned pages [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27] for requested [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28]"
   ],
   "translate:ko:0": [
+   "model returned pages [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27] for requested [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28]",
    "model returned pages [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27] for requested [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28]"
   ]
  }
