@@ -1,6 +1,6 @@
 {
  "id": "EvolucionariaRevolucionariaNo.8_759",
- "status": "translating",
+ "status": "failed",
  "started_at": "2026-12-01T10:42:15+00:00",
  "entry": {
   "id": "EvolucionariaRevolucionariaNo.8_759",
@@ -294,8 +294,8 @@
    "done": {}
   }
  },
- "requests_used": 13,
- "updated_at": "2026-12-02T17:30:06+00:00",
+ "requests_used": 17,
+ "updated_at": "2026-12-03T16:23:58+00:00",
  "flags": [],
  "notes": {
   "es": {
@@ -339,7 +339,8 @@
   "translate:ko:0": [
    "model returned pages [1, 2, 3] for requested [1, 2, 3, 4]",
    "model returned pages [1, 2, 3] for requested [1, 2, 3, 4]",
-   "model returned pages [1, 2, 3] for requested [1, 2, 3, 4]"
+   "model returned pages [1, 2, 3] for requested [1, 2, 3, 4]",
+   "2026-12-03T16:23:58+00:00 RateLimitError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
   ]
  }
 }
