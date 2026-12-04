@@ -1,0 +1,653 @@
+{
+ "id": "bts-3.ebook",
+ "status": "reading",
+ "started_at": "2026-11-30T17:29:20+00:00",
+ "entry": {
+  "id": "bts-3.ebook",
+  "title": "Bound to Struggle: Where Kink and Radical Politics Meet, Volume 3: Language",
+  "maker": "simon strikeback; Qilo; Beth Tub; T.R. Tamil; Sarah Mangle; Descara; Emmett Ramsted; Jakob VanLammeren; Aren Z. Aizura; Làion Pessôa; Annabelle River; Margo Miller; Anna Sochynsky; simon; Jesa Rae",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "en",
+  "language_raw": "eng",
+  "year": "2004",
+  "date_raw": "2004-01-01T00:00:00Z",
+  "license": {
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "code": "by",
+   "name": "CC BY 4.0",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/bts-3.ebook",
+  "manifest_url": "https://iiif.archive.org/iiif/3/bts-3.ebook/manifest.json",
+  "page_count": 64,
+  "subjects": [
+   "zines",
+   "kink",
+   "radical politics",
+   "leftism",
+   "bdsm",
+   "transgender",
+   "gender",
+   "language"
+  ],
+  "collections": [
+   "zines_inbox",
+   "zines",
+   "fav-liqqybatty",
+   "fav-another_day_another_caf_"
+  ],
+  "description_raw": "Bound to Struggle: Where Kink and Radical Politics Meet was a 'zine anthology from 2004-2011.",
+  "flags": [],
+  "collected_at": "2026-11-30T16:38:11+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0000.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0001.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0002.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0003.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0004.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0005.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0006.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0007.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 9,
+   "label": "8",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0008.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 10,
+   "label": "9",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0009.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 11,
+   "label": "10",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0010.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 12,
+   "label": "11",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0011.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 13,
+   "label": "12",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0012.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 14,
+   "label": "13",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0013.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 15,
+   "label": "14",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0014.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 16,
+   "label": "15",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0015.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 17,
+   "label": "16",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0016.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 18,
+   "label": "17",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0017.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 19,
+   "label": "18",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0018.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 20,
+   "label": "19",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0019.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 21,
+   "label": "20",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0020.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 22,
+   "label": "21",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0021.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 23,
+   "label": "22",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0022.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 24,
+   "label": "23",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0023.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 25,
+   "label": "24",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0024.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 26,
+   "label": "25",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0025.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 27,
+   "label": "26",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0026.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 28,
+   "label": "27",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0027.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 29,
+   "label": "28",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0028.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 30,
+   "label": "29",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0029.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 31,
+   "label": "30",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0030.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 32,
+   "label": "31",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0031.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 33,
+   "label": "32",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0032.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 34,
+   "label": "33",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0033.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 35,
+   "label": "34",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0034.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 36,
+   "label": "35",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0035.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 37,
+   "label": "36",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0036.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 38,
+   "label": "37",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0037.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 39,
+   "label": "38",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0038.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 40,
+   "label": "39",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0039.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 41,
+   "label": "40",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0040.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 42,
+   "label": "41",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0041.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 43,
+   "label": "42",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0042.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 44,
+   "label": "43",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0043.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 45,
+   "label": "44",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0044.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 46,
+   "label": "45",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0045.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 47,
+   "label": "46",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0046.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 48,
+   "label": "47",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0047.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 49,
+   "label": "48",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0048.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 50,
+   "label": "49",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0049.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 51,
+   "label": "50",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0050.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 52,
+   "label": "51",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0051.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 53,
+   "label": "52",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0052.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 54,
+   "label": "53",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0053.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 55,
+   "label": "54",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0054.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 56,
+   "label": "55",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0055.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 57,
+   "label": "56",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0056.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 58,
+   "label": "57",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0057.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 59,
+   "label": "58",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0058.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 60,
+   "label": "59",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0059.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 61,
+   "label": "60",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0060.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 62,
+   "label": "61",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0061.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 63,
+   "label": "62",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0062.jp2",
+   "width": 1716,
+   "height": 2652
+  },
+  {
+   "n": 64,
+   "label": "63",
+   "image": "https://iiif.archive.org/image/iiif/3/bts-3.ebook%2FBTS3.ebook_jp2.zip%2FBTS3.ebook_jp2%2FBTS3.ebook_0063.jp2",
+   "width": 1716,
+   "height": 2652
+  }
+ ],
+ "batches": {
+  "0": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is a self-published anthology zine exploring the intersection of kink and radical politics."
+   },
+   "topics": [
+    "Poetry & Lit",
+    "Queer & Feminist"
+   ],
+   "vibes": [
+    "earnest",
+    "defiant",
+    "gritty"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "Chicago",
+    "country": "IL",
+    "year": "2004",
+    "evidence": [
+     "page 3: 'simon strikeback 1433 W. Lunt #1N Chicago, IL 60626'",
+     "metadata: '2004'"
+    ]
+   },
+   "facts": [
+    "Volume 3 of Bound to Struggle is titled 'Language' (page 1).",
+    "The zine is published around winter time once every year (page 2).",
+    "The creator is simon strikeback based in Chicago, IL (page 3)."
+   ],
+   "content": {
+    "explicit": true,
+    "hateful": false,
+    "personal_info": true,
+    "notes": "Page 3 contains the home address and email/website contact info for simon strikeback."
+   },
+   "texts": {
+    "1": "[Cover: linocut illustration]\nBOUND\nto\nSTRUGGLE\nWhere Kink and\nRadical Politics Meet\n[Linocut illustration: Volume 3]\n[handwritten] Language",
+    "2": "Well, here we are again. I've got half an hour before leaving to\ngo put this thing together, so it's a good time to write the intro\nthat I've been contemplating for three months. Graduate\nschool has made me a perfectionist in procrastination.\n\nThank you for picking up Volume 3 of Bound to Struggle. I\nlike this rhythm of getting one zine out every year, around\nwinter time. Allowing a full year to gather submissions by\nmaking contacts through the internet, conferences, travelling\nand word-of-mouth makes me not only appreciate what words\ncome my way, but the process of collecting and distributing\nthem. Process process process.\n\nThis issue's theme is LANGUAGE, and most of the pieces\nincluded touch upon the theme in one way or another. I have\nbeen slightly looser in my choices in terms of what is, or is not,\nstrictly political. Or what is, or is not, strictly kinky. I hope\nthis choice helps bring in different kinds of readers, or readers\nwith different interests, without alienating the more traditional\nreadership. I have been happy to include more art, fiction, and\nentries with less formal narrative structure - thanks to those\ncreators, especially, for submitting. And of course thank you\nto everyone who has sent me work over these past 4 years!\n\nFor each previous issue, I've added my own piece, but this\nyear, I couldn't make it happen. I've been on some sort of\nsearch for some sort of answer about the connections between\nkink and radical politics, but the accurate articulation still\nescapes me. Add on an onslaught of new information from\ngrad school, and the mix only becomes more viscus and\nunclear.\n\nRight now, I'm trying to use the anarchist idea of the\nTemporary Autonomous Zone (TAZ) - an isolated space\nwhere the social norms are shifted away from regularly\nexperienced hierarchy around identity - and apply it to the\nBDSM scene or play space, as a space where two (or more)",
+    "3": "people have theoretically equal powers of consent. I have this\nidea that a change is made when we consent to interactions in a\nsexual way, that, outside a consensual space, would cause us\npain and/or trauma. And instead of leaving that brilliant\nfeeling we get when we practice our kink in our play spaces, we\ninternalize it somehow and take it with us. It makes us\nstronger for the varied oppressions enacted upon us every day.\n(I wrote a paper on this and have been giving it at conferences\nall year - if folks want to read it, just send me an email and I'll\nget it to you.) That's what I've got in a nutshell, any ideas\nwould be most helpful!\n\nSo all I can end with is one big thank you to everyone who has\nsubmitted, distributed and read BtS. I've been honored to\nmeet so many amazing folks, in person, through mail, and over\nthe internet. Special thanks to Samuel for layout assistance,\nLee at Early to Bed and Kate at Women & Children's First for\nChicago support and distro.\n\nAnd I'm always looking for more distro opportunities for all\nthe volumes, past, present and future! Send these connections,\nand your writing, to\n\nsimon strikeback\n1433 W. Lunt #1N\nChicago, IL 60626\n\ns.strikeback@gmail.com or\nwww.myspace.com/boundtostruggle",
+    "4": "Table of Contents\n\nBroke-neck Chick ................................................................ Qilo\nPain is Unbelievable ..................................................... Beth Tub\nBlack & Blue & Brown ............................................... T.R. Tamil\nBite ......................................................................... Sarah Mangle\nPermanent Sentiment .................................................... Descara\nIn My Mouth .................................................... Emmett Ramsted\nWays to Disappear Completely .......... Jakob VanLammeren\nDirty ................................................................... Aren Z. Aizura\nA Coisa Mais Linda Que Existe\n(The Most Beautiful Thing There Is) .......... Làion Pessôa\nVampire Stories .................................................Annabelle River\nBlack & Brown Blues ........................................ Margo Miller\nEarth Fist ......................................................... Anna Sochynsky\nRiparian Fantasies ............................................................... Qilo\nDirty ............................................................ Jakob VanLammeren\nAn exquisite corpse ....................................... simon & Jesa Rae\nNeither here nor there (back cover) .............. s.k. shipwreck",
+    "5": "Broke-neck Chick\n\nEarly on, skin pulled taut my tongue,\ninsuring that I stayed well within the confines\nof sweet teeth organized\nby middle school orthodontics.\nLazy language emerged as I traveled\nthe tongue tied ropes of verbal articulation:\nR's escaped me, that became dat,\nand win meals spun in the breeze.\nEven now, early morning finds me panting,\na broke neck chick gasping for air,\nwith head back, mouth wide,\nand tongue still collapsed, a flaccid muscle\nthat never knew the hope that pulls on\nflesh with guy wire support,\nlinking tongue tip with floating bones\nand pubic symphysis.\nDarling, follow that tongue of yours\nup past teeth towards pleasure.\nKiss so hard that warm blood floods your mouth\nand your trapped tongue jumps right on out.\n\n1",
+    "6": "Pain is Unbelievable\n\nBEFORE:\nI love being alive. It is amazing and delightful.\n\nAlso in this life, regardless of my intentions, I am daily\nduped into some scheme to maintain social stratifications\nof ability, gender, race class, adultism... There is no\nescaping that I am part of a predatory social machine that\neats people, one that won't survive without the delicate\nsymbiosis of oppressor and oppressed. Rather than work\non ways to set myself apart, vainly hoping I can be an\nexception, I am going to be a crack in the engine block. I\nwill shut it down by simply refusing to do its work.\n\nI want this this because I want to live, and there is no\nhalfsies on this point- if I am either I am all. What, then,\ndoes neither look like?\n\nDURING:\nI am constantly scanning my environment, on watch for\nhow to be only liberated in a society that won't survive if\nI am. I'm vigilant. It is incessant work. Sometimes I cry\nbecause I can't make it stop- neither the knowledge of\nwhat is happening, nor my efforts to be ready for what\ncomes next in hopes that this time I can find one more\nfoothold towards freedom, let go of one more grab at\npower. I can't amend what I've inherited alone, and what\nI've inherited is a set of dynamics whose sole purpose is\nto alienate me from my peers by making me think I have\nto choose between us who gets to be human. It is\noverwhelming, and I refuse to look away. I am always\nthinking, readjusting, assessing, trying again.\n\n2"
+   }
+  },
+  "1": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "This is an independent personal essay exploring kink, race, and identity published in a zine anthology."
+   },
+   "topics": [
+    "Queer & Feminist",
+    "Personal & Diary"
+   ],
+   "vibes": [
+    "earnest",
+    "defiant",
+    "urgent"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "2004",
+    "evidence": [
+     "metadata: 'year': '2004'"
+    ]
+   },
+   "facts": [
+    "The text discusses personal reflections on BDSM, physical pain, and emotional release on pages 7 and 8.",
+    "The essay 'Black, Blue, & Brown' addresses the intersection of race, genderqueer/trans masculine identity, and kink on pages 9 through 12."
+   ],
+   "content": {
+    "explicit": true,
+    "hateful": false,
+    "personal_info": false,
+    "notes": "Pages 7, 8, 9, 10, 11, and 12 contain sexually explicit descriptions of BDSM and sexual encounters."
+   },
+   "texts": {
+    "7": "This world is terrifying and I'm a perpetrator of terror. I need a space to unlock an experience that matches this awareness, to let it out before it festers into hate or illness.\n\nBEFORE:\nWe have no communal grieving process. We do not coordinate people to sit on the street in shifts, wailing to bear witness to the confusion and sadness that infuses this era. Were I to evidence its depth, to let it out, I would be castigated, the natural process of grief slandered into mental illness.\n\nI have learned from this. I am excellent at being okay. I'm fine, I'm fine I'm fine. It's okay.\n\nIt's not okay. Where can I be not okay?\n\nAFTER:\nMy nipples are constantly hard these past days, reminders of how his teeth bit so hard they bled, because I asked him to bite and he did, because I asked. As I walk through the public school hallways, I have this part of me, this secret fortification I can retreat to: there are spaces where I can be explicit about how we are creating our experience, about the power involved, about what I do and don't want to be part of. There are spaces where I not only don't have to pretend be 'fine', but I can't be, and that's safe.\n\nDURING:\nWhen the first few lashes fell, I was mildly astonished at the feeling. Surprisingly, being hit makes me laugh- a sparkle of \"is that all?\" My partner was surprised, too-\n\n3",
+    "8": "laughing? Yes. Laughing. Each bite made me giggle: it's a game, it is fun. I can do this. When they got harder I made little plans of anticipation, a savvy perfectionist navigating how to \"get through it\". As the blows began to catch me unaware, my super-sassy wit couldn't explain or sort the experience. I had to drop my 'together' attitude entirely. Rather, I couldn't choose to drop it; my ever-ready preparedness was wrenched from me, escorted by involuntary gasps and guttural sounds I couldn't plan if I tried. No more anticipation. No being ready. No making sure everything is okay. No being perfect. No understanding. I was left with only a bright shock of feeling, preciously overwhelming my thoughts, wiping them out for a moment. The pain is unbelievable. And it's happening. Just like life. We are well met.\n\nAFTER:\nThe only word I have for that time is 'livid' but it's more accurately a release from being livid, from, as they say, 'feeling strangulated because of strong emotion'. Only after the scene do I know what I've unlocked or released.\n\nNOW\nIn that place- as in the space between breathing in and out- in that pause I am free of my conditioning, my worry, full to the brim with experience. In the intervening moments I 'recover', assess, how am I I? But for that time, I have cut underneath the social to the body, the body whose imperative is joy. Reunited, I can remember her, re-establish trust, and perhaps keep her with me.\n\n4",
+    "9": "Black, Blue, & Brown\n\n[This is about my unfinished process; I know these few lines only touch the surface of all that I could say, all that could be explained, details that have been left out, thoughts I have yet to think, encounters I have yet to have. I haven't figured this all out. I don't know how consistently this feeling or these thoughts are there for me- they tend not to be there in the moment; when I'm playing with someone, when I'm feeling trust with them, trust for them. But afterwards, & before... I struggle (pun intended, of course).]\n\nI'm not sure when I started being conscious of this dynamic- race & how we see ourselves- in the context of sex. I do know that in the past- at the very beginning of my discovery of my kink self- I had a date/play partner who projected a more public dom/sub image of our relationship than was actually true- more importantly, than was ever agreed upon, or consented to. There were a million reasons why that relationship was unhealthy, but at the time I just knew that many things about that projection felt REALLY wrong. Looking back, I can't help but see how intense it is/was that my date- a white person- made public, non-consensual comments to our friends implying that I- a genderqueer/trans masculine-identified person of color- wanted to be her \"boy\". It's true that when we fucked, I was in the process of discovering my bottom self, my submissive self, but her projection, comments & jokes weren't about asking me what I was thinking, what I wanted, what I felt- they were about her own assumptions & what she wanted people to think about her. But can we just break this down, for a minute?! This non-consensual image of a white person\n\n5",
+    "10": "with a POC sub- it's an intense one, for me. Not one that I'd necessarily be comfortable with as a stand-alone image, with no context. I know that context is what it's all about, but still- when I'm playing with someone, what we're both seeing is key, right? How does each person process these images? What does it mean to be furthering a process for someone when you don't necessarily know their politics? After a longer line of thoughts leading to each other, I always end up here: Can I bottom to a white person whose anti-racist politics I'm not sure of?\nShould it matter to me? What does it matter that it does matter to me? How do we dialogue about it when I don't want to subject myself to dealing with someone's fear of being called on their racism?\n\nThe first time a date of mine acknowledged the mere fact of our mixed-race (\"interracial\") relationship & was open to talking about it, I cried- because no one had ever said those words to me. No one had ever taken this thing that always lies underneath for me, and brought it to the surface. Just that naming of it, taking the power away from it, is all that I needed to feel safer about it. I cried because I'd never realized that all I needed was a naming- and I cried because no one else had ever done that for me or with me ever before.\n\nThese days- years later, now- I find myself to be more of a switch than I used to be. I'm sure this is for many reasons, but right now I find myself wondering if part of the reason isn't to do with my hesitancy to go to play parties with mostly white folks. The kink community is a relatively small one (isn't it always?!), & I don't know that I'd be able to refrain from contextualizing the people I see there- where I know them from, my assumptions\n\n6",
+    "11": "about their politics, etc.- when I'm considering joining a scene with them, or even around them. What do I do as a genderqueer/trans person of color with submissive tendencies who doesn't feel comfortable hooking up with white strangers?\n\nNow, clearly one answer to this struggle is for me to find a hot POC top. But it's really not that simple- there's the question of monogamy vs. polyamory (I'm not looking for just one partner right now), not to mention how I would go about finding a POC top I wanted to play with- factoring in the demographics of the queer community where I live, who I feel most comfortable around, others' transphobia, etc., I come up with slim pickings.\n\nI'm not confident that the S/M & kink scene always understands that as queer white folks (and moreso if they're gender-conforming), there's more than just kink to be thinking about- do most folks keep anti-oppression values (if they have them) in their consciousness during a scene? (& is it possible for folks to do that & not process it out loud? With me?) Recently I've realized that I've been struggling with reclaiming my kink identity in a more public way- given the assumptions people make when they see me or flirt with me (my masculine-ness gets mis-read as butch or a top), what assumptions are being made or being projected on me based on race? What about when they start putting together race & submissiveness? I generally only play/go to sex parties in spaces where I'm around people I know, friends of friends who probably have similar politics to me. Why is this important? Because I need to feel safe, obviously, for one- it took me years to even begin to be comfortable with my genderqueer/trans self in a kink/play party\n\n7",
+    "12": "context. But now that I'm (more) comfortable with being open about my transness during play, what about my race? I'm not into race play, & I can't help but think about the image of a person of color in bondage to a white person- especially if that person of color is me. The scene would be consensual, yes, but the image is still there. It doesn't matter if it's not in anyone else's mind but mine; I'm still uneasy about it.\n\nFor now, I'm still taking my time, being okay with being hesitant, confident that my politics are mine, my comfort level is mine, and my body is mine- I have no issue with making sure I make my own decisions, consensually, and confidently. I'm hoping that soon these questions churning inside my head will finally seem articulate enough for the next time I consider playing with someone; that I won't be afraid of whatever the other person might say, with having to say no to a potential encounter, and that maybe, just maybe, we'll agree on what we want things to look like- and more importantly, feel like. Struggle is something that keeps me going, keeps me fired up, keeps me thinking; not to mention keeps me feeling alive and both in my body and mind. Here's to us all struggling together, with each other and against each other, but remaining close enough to hold each other there.\n\n8"
+   }
+  },
+  "2": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "This is part of an independent zine anthology focusing on kink and radical politics."
+   },
+   "topics": [
+    "Poetry & Lit",
+    "Queer & Feminist"
+   ],
+   "vibes": [
+    "weird",
+    "defiant",
+    "earnest"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "2004",
+    "evidence": [
+     "metadata: 'year': '2004'"
+    ]
+   },
+   "facts": [
+    "Page 13 states the piece 'Bite' is by Sarah Mangle."
+   ],
+   "content": {
+    "explicit": true,
+    "hateful": false,
+    "personal_info": false,
+    "notes": "Page 16 contains a drawing featuring exposed breasts."
+   },
+   "texts": {
+    "13": "BITE\nby Sarah\nMangle\n[drawing of a building and flowers]\n\nRockstar rebel crows filled the sky, calling\nthe apocalypse\n\nIt is the end of the world.\n\nI trudge through the mud and gravel, my leotard legs shaking more violently,\nthe closer I get.\n\nI am nine years old and my teacher has razor sharp ugly shoes and a\ntight braid of hair rolled into a bun, and magnificent tits that are small\nand pointy like miniature mountains, and when she is hollering at us for our\nfoul mouths or our passion for chewing gum, I pray that her blouse will\nburst open and I will catch one of the popped off buttons in my mouth,\nwhen this happens I will suck on it like a lozenge until she comes to\nretreive it, her long pointy fingers fishing in my mouth.\n\nMeeting you was like going to a spelling bee. I stand there, spit light\nhot with my dress on backwards, catching the words that you toss\nat me in my mouth, I try to spit them back at you, LETTERS IN THE\nRIGHT ORDER.\n\nYou Got that ONE right,\nYou can continue.\n\n9",
+    "14": "[drawing of a street scene/building]\n\nI fell in love with my teacher. She worked in the tiny\nschool house next to the cemetary next to the ocean. I moved\nhere from the city. Had difficulty smiling and making\nfriends.\n\npunish me, oh please, so I can stay longer. make\nme write 'lines' so I can strain myself to be as\ndisciplined\n\nDiscipline:\n\nI wore the same dress every day, hoping my dress would help\nher remember me better and notice what a terror I was,\n\n[collage/covered text: a nine year old girl\nwith no sense of time\nand rhythm must be taught]\n\nAnd I am your apprentice. Teach me to behave and I will curl up close\nto you each night, reciting Robert Frost. Will you breathe whistles to sleep\nsoftly on my cheek.\n\n10",
+    "15": "[two hand drawings at the top]\n\npunish me, oh please, so I can stay with you longer.\n\nShe pressed a long long narrow finger into my belly and pushed it\nup with significant pressure to my chest, aching my sternum and flicking\nmy nose.\n\n[collage: You are out of control] she had perfect pronunciation\n\nI closed my eyes tight. My hands became claws.\nand in slow motion\n\nmy voice was deeper and deeper, low and growling. I exploded seven feet\ntall. A huge beast of meat and decay who lived on the\nbeach, dark flesh covered with Sesame Street Shags and googily Muppet\nEyes.\n\nI tore at her tight flesh as she screamed with delight and desire,\nI chewed on her bloody thighs and sucked on her toes until I swallowed\neach one.\n\n[collage: Young Lady, that is quite\nenough.]\n\n11",
+    "16": "[drawing of a person pulling down their top]\n\n12",
+    "17": "Permanent Sentiment\n\nAnyone would have been impressed by the lone tattoo\nartist's rich cocoa-colored skin had every exposed inch of\nit not been completely obliterated by the over-abundant\npopulace of tattoos. Clearly she had been a primary\nconsultant to the Crayola crayon company in creating and\nnaming obscure colors, as every imaginable hue, in every\nimaginable form a tattoo could take blended into one\nanother on her arms, from the biceps that bulged just past\nthe wide straps of her black tank top, to her wrists and\ndown the backs of her hands, over her thighs just below\nher raggedly ripped cutoffs, down her legs, around her\nthick calves, and ending into a slouched ring of white gym\nsocks that disappeared into a pair of stain-riddled black\nwork boots. Words, pictures, and symbols communed\ntogether in a dizzying cacophony, the meaning of which\nwould surely throw future archeologists and semiologists\ninto a life-long, frenzied race for interpretation.\n\nAnd just like the tattoo artist, the parlor could have just as\neasily been wall-less, had they not been so effectively\ndisplaying posters of every kind of human body part\nknown to Creation masterfully and artistically enhanced\nby a tattoo. The industry was obviously indiscriminate in\nits ability to turn skin into canvas. Everything about the\nparlor was noisy, a pure assault of ocular overkill. In\ncontrast, acid jazz played softly in the background, off\nbeat to the intermittent buzz of the artist's electric needle.\n\nThe small redhead bounced into the parlor like she\nowned it, the edges of her yellow skirt flapping about her\nthighs, the word \"Super\" printed across her tight white\ntank top jiggling in time with her small, full breasts. She\n\n13",
+    "18": "took position in the doorway of the front counter, her\nfists pressed into her narrow hips. Though she wore a\npair of calf-length, black leather boots with a stiletto heel,\nshe was still short. Nonetheless, she stood like an\nimposing superhero ready to fight an unmentionable\ncrime.\n\n\"Somebody do me,\" she announced to no one in\nparticular.\n\nThe tattoo artist glanced up from her work on a young\nguy's back and stared at the intruder through goggled\neyes. The redhead's stare shot straight through the artist.\nShe lifted the needle from her client's back, intrigued by\nthe bright, bold challenge in the woman's eyes.\n\n\"How would you like to be done?\" she asked, feeling as\nthough she were suddenly negotiating a rather risky\nbusiness deal.\n\nThe redhead flounced uninvited behind the front desk\nand stopped inches away from the artist. The artist could\nsmell the sweet, cold sweat on the redhead's flawless\nwhite skin. Her long fiery red curls glistened in the light\nand smelled like fresh citrus. For a painfully long instant\nthe artist was truly baffled. Why is she baffled?\n\nThe redhead stared down at the guy's back. She twisted\nher head in various angles, stopping each time to analyze\nthe artist's work. The artist was in the middle of tattooing\nthe word \"Redemption\" in an archaic Goth script across\nthe clients left shoulder blade.\n\n\"How stupid,\" the redhead finally said.\n\n14"
+   }
+  }
+ },
+ "synthesis": null,
+ "translations": {},
+ "requests_used": 10,
+ "updated_at": "2026-12-03T21:41:00+00:00",
+ "past_errors": [
+  {
+   "read:0": [
+    "2026-11-30T17:31:55+00:00 JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   ],
+   "read:1": [
+    "2026-12-01T10:42:15+00:00 JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+    "2026-12-02T12:09:23+00:00 JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   ],
+   "read:3": [
+    "2026-12-02T17:31:47+00:00 JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+    "2026-12-03T16:25:20+00:00 JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+    "2026-12-03T21:41:00+00:00 JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   ]
+  }
+ ]
+}

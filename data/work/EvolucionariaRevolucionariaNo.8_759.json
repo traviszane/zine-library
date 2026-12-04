@@ -1,0 +1,348 @@
+{
+ "id": "EvolucionariaRevolucionariaNo.8_759",
+ "status": "translating",
+ "started_at": "2026-12-01T10:42:15+00:00",
+ "entry": {
+  "id": "EvolucionariaRevolucionariaNo.8_759",
+  "title": "Evolucionaria Revolucionaria no. 8",
+  "maker": "B",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "",
+  "language_raw": "",
+  "year": "",
+  "date_raw": "",
+  "license": {
+   "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "code": "cc0",
+   "name": "CC0 1.0 (public domain dedication)",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/EvolucionariaRevolucionariaNo.8_759",
+  "manifest_url": "https://iiif.archive.org/iiif/3/EvolucionariaRevolucionariaNo.8_759/manifest.json",
+  "page_count": 4,
+  "subjects": [
+   "politics",
+   "reading",
+   "writing"
+  ],
+  "collections": [
+   "evolucionaria_revolucionaria",
+   "zines"
+  ],
+  "description_raw": "fanzine electrodomestico de uso politico y transpersonal",
+  "flags": [],
+  "collected_at": "2026-12-01T10:24:58+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/EvolucionariaRevolucionariaNo.8_759%2FER8ord_jp2.zip%2FER8ord_jp2%2FER8ord_0000.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/EvolucionariaRevolucionariaNo.8_759%2FER8ord_jp2.zip%2FER8ord_jp2%2FER8ord_0001.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/EvolucionariaRevolucionariaNo.8_759%2FER8ord_jp2.zip%2FER8ord_jp2%2FER8ord_0002.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/EvolucionariaRevolucionariaNo.8_759%2FER8ord_jp2.zip%2FER8ord_jp2%2FER8ord_0003.jp2",
+   "width": 2481,
+   "height": 3508
+  }
+ ],
+ "batches": {
+  "0": {
+   "language": "es",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is a self-published small-press literary compilation fanzine."
+   },
+   "topics": [
+    "Poetry & Lit",
+    "Politics & DIY"
+   ],
+   "vibes": [
+    "earnest",
+    "nostalgic",
+    "melancholy"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "Buenos Aires",
+    "country": "Argentina",
+    "year": "2010",
+    "evidence": [
+     "page 1: 'Buenos Aires, Argentina, febrero 2010, ©B'"
+    ]
+   },
+   "facts": [
+    "The publication is titled 'Evolucionaria Revolucionaria' and dated February 2010 on page 1.",
+    "It was published in Buenos Aires, Argentina by B on page 1.",
+    "The cover photo was taken by EBX according to page 4."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "1": "EVOLUCIONARIA_REVOLUCIONARIA\n\n~ nuestro abuelo es el demonio con cara de babuino ~\n\n[photo of a building roof with the text 'EL ORDEN']\n\nBuenos Aires, Argentina, febrero 2010, ©B",
+    "2": "1.\n\nEn el parque del pueblo.\nCelebraciones hubo, en mi infancia, en Jagüey.\nEstaba la gente: el Alcalde, los maestros, la policía del pueblo.\nHabía pencas de guano amarradas a las columnas. Había,\nadornando la fachada del Ayuntamiento, flequitos de papel con\ncolores distintos.\nLo cierto es que los viejos de la Banda Municipal se sentaron en\nla glorieta y empezaron a tocar el Himno Nacional.\n\nAhí fue cuando la española predijo mi oficio de perder.\nElla se llamaba Elisa. Era la típica aldeana española. Llegó muy\njoven a Jagüey y, cuando murió el matrimonio que la había traído\nal pueblo, ella se dedicó a criar los niños que ese matrimonio\nhabía dejado.\nElisa nunca se casó. La vi muy poco, ya que ella casi no salía a\nla calle. Tampoco nunca hablé con ella. Sólo recuerdo que ella\ntenía los cachetones rosados de las aldeanas.\n\nAquello debe de haber sido muy emotivo. O quizá fuera que yo,\nya niño literatoso desde entonces, por ello estuviera predispuesto\na lo muy emotivo.\nNo recuerdo.\nAunque eso sí, puedo imaginarme a la directora del colegio\nmunicipal, María Isabel de las Lamas, rígida y de pie, escuchando\nel Himno Nacional.\n¿Cómo fue?\nPuedo imaginarme lo azul. El aire como azul, que siempre me ha\nperseguido.\nPero lo cierto es que me emocioné, oyendo el Himno Nacional.\nLloré, o estuve a punto de llorar entonces, cubierto por una nube.\nParece que fui invisible, todo el tiempo en que estuve escuchando\nel Himno.\nPero, después, muchos años después de eso, cuando con el\nPremio Nacional de Literatura, el sombrío Director de Cultura me\ndio una cartulina en una buhardilla, me enteré de que Elisa, en\nJagüey, al enterarse de mi premio comentó: \"Ya yo sabía que él\niba ser un escritor, porque una vez, cuando él era niño, yo lo vi\ncómo se emocionó cuando escuchaba el Himno Nacional\".",
+    "3": "¡Bien por Elisa! Sólo ella pudo traspasar la nube homérica que\nme cubría. Sólo ella fue capaz de hilar el simple, pero el\nmás incuestionable razonamiento: un niño que, en Jagüey, estaba\nemocionado por oír el Himno, no podía ser otro que un niño\ndestinado a la vocación de perder.\n¡Bien por Elisa!\n\nLorenzo García Vega\n\n2.\n\n¿Cómo ha sobrevivido la multitud a la creación de los Estados\ncentrales? ¿En qué formas disimuladas y raquíticas ha dado\nseñas de sí después de la plena afirmación del moderno concepto\nde soberanía? ¿Dónde se advierte su eco? Estilizando al\nextremo la cuestión, intentemos identificar los modos en los\ncuales han sido concebidos los muchos en tanto muchos en el\npensamiento liberal y el social-demócrata (es decir, en las\ntradiciones políticas que han tenido su indiscutible punto de\nreferencia en la unidad del pueblo).\n\nEn el pensamiento liberal, la inquietud provocada por los\n\"muchos\" es domesticada mediante el recurso al par público-\nprivado. La multitud, que es la antípoda del pueblo, toma el\nsemblante un poco fantasmagórico y mortificante de lo así\nllamado privado. Es decir: inclusive en la díada público-privado,\nantes de devenir obvia, se ha forjado entre lágrimas y sangre en\nmil contiendas teóricas y prácticas; lo cual ha producido un\nresultado complejo. ¿Hay algo más normal para nosotros que\nhablar de experiencia pública y experiencia privada? Pero esta\nduplicidad, esta bifurcación, no siempre se dio por descontada.\nEsa obviedad fallida nos interesa porque hoy, acaso, estamos en\nun nuevo siglo XVII, es decir, en una época en la que las viejas\ncategorías explotan y es preciso acuñar otras nuevas. Muchos\nconceptos que parecían extravagantes e inusuales —la noción de\ndemocracia no representativa, por ejemplo— ya tienden, quizás, a\nurdir un nuevo sentido común, aspirando a su vez a devenir ellas\ntambién \"obvias\". Pero volvamos al camino que habíamos\nempezado a trazar. \"Privado\" no significa solamente algo\npersonal, que tiene que ver con la interioridad de Fulano o\nMengano; privado significa ante todo \"privo\", desprovisto,\ndesposeído: privado de voz, privado de presencia pública. En el",
+    "4": "pensamiento liberal la multitud sobrevive como dimensión\nprivada. Los muchos no tienen rostro y están lejos de la esfera\nde los asuntos comunes.\n\nPaolo Virno\n\n3.\n\nAmado mío que\nansía no amarme:\nvida mía que amarme no puede:\na ambos seduzco.\n\nA ella con mis besos redondos...\n(en la sonrisa de mi amado la aprobación del cosmos)\nla vida es mi arte...\n(escudo anti muerte)\ny entonces vivo sin castigo\n(¡qué teodicea triste!)\n\nUno no sabe—\nuno desea—\nlo que es: la suma.\n\nJack Kerouac\n\nDATA\n\nFOTO TAPA: EBX\n\n1. Lorenzo García Vega, tomado de \"No mueras sin laberinto\"\n(parte de El oficio de perder), en Diario de Poesía no. 60,\nBuenos Aires, verano de 2001/2.\n\n2. Paolo Virno, de \"La pluralidad exorcizada: lo 'privado' y lo\n'individual'\", en Gramática de la multitud (2000), Buenos\nAires, 2003. Trad. Adriana Gómez y Flavia Costa.\n\n3. Jack Kerouac, \"Sin título\", tomado de un viejo libro hallado\npor casualidad en una casa ajena. Trad. B."
+   }
+  }
+ },
+ "synthesis": {
+  "is_zine": {
+   "verdict": "zine",
+   "reason": "It is a self-published small-press literary compilation fanzine."
+  },
+  "topics": [
+   "Poetry & Lit",
+   "Politics & DIY"
+  ],
+  "vibes": [
+   "earnest",
+   "nostalgic",
+   "melancholy"
+  ],
+  "origin": {
+   "publisher": "B",
+   "collective": "",
+   "city": "Buenos Aires",
+   "country": "Argentina",
+   "year": "2010"
+  },
+  "original_language": "es",
+  "description_en": "A literary and political fanzine compiling texts by Lorenzo García Vega, Paolo Virno, and Jack Kerouac.",
+  "about_en": "This fanzine was published by B in Buenos Aires, Argentina in February 2010. It brings together reflections and poetry from writers including Lorenzo García Vega, Paolo Virno, and Jack Kerouac.",
+  "description_original": "Un fanzine literario y político que compila textos de Lorenzo García Vega, Paolo Virno y Jack Kerouac.",
+  "about_original": "Este fanzine fue publicado por B en Buenos Aires, Argentina, en febrero de 2010. Reúne reflexiones y poesía de autores como Lorenzo García Vega, Paolo Virno y Jack Kerouac.",
+  "ungrounded_dropped": []
+ },
+ "translations": {
+  "en": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "EVOLUCIONARIA_REVOLUCIONARIA\n\n~ our grandfather is the demon with a baboon face ~\n\n[photo of a building roof with the text 'EL ORDEN']\n\nBuenos Aires, Argentina, February 2010, ©B",
+      "2": "1.\n\nIn the town park.\nCelebrations there were, in my childhood, in Jagüey.\nThere were the people: the Mayor, the teachers, the town police.\nThere were guano palm fronds tied to the columns. There were,\nadorning the facade of City Hall, paper fringe in\ndifferent colors.\nThe truth is the old men of the Municipal Band sat down in\nthe gazebo and started playing the National Anthem.\n\nThat was when the Spanish woman predicted my trade of losing.\nHer name was Elisa. She was the typical Spanish villager. She arrived very\nyoung to Jagüey and, when the married couple who had brought her\nto town died, she dedicated herself to raising the kids that that couple\nhad left behind.\nElisa never married. I saw her very little, since she hardly ever went out\nonto the street. Nor did I ever talk to her. I only remember that she\nhad the rosy chubby cheeks of the village women.\n\nThat must have been very emotional. Or maybe it was that I,\nalready a literary kid since back then, was because of that predisposed\nto the very emotional.\nI don't remember.\nAlthough I will say, I can picture the principal of the municipal\nschool, María Isabel de las Lamas, rigid and standing, listening\nto the National Anthem.\nHow was it?\nI can picture the blue. The air like blue, which has always\npursued me.\nBut the truth is I was moved, hearing the National Anthem.\nI cried, or was about to cry then, covered by a cloud.\nIt seems I was invisible, all the time I was\nlistening to the Anthem.\nBut, later, many years after that, when with the\nNational Prize for Literature, the gloomy Director of Culture\ngave me a piece of cardboard in an attic, I found out that Elisa, in\nJagüey, upon hearing about my prize commented: \"I already knew he\nwas going to be a writer, because once, when he was a kid, I saw\nhow moved he got when he listened to the National Anthem\".",
+      "3": "Good for Elisa! Only she was able to pierce the Homeric cloud that\ncovered me. Only she was capable of spinning the simple, but the\nmost unquestionable reasoning: a kid who, in Jagüey, was\nmoved by hearing the Anthem, couldn't be anything other than a kid\ndestined for the vocation of losing.\nGood for Elisa!\n\nLorenzo García Vega\n\n2.\n\nHow has the multitude survived the creation of central States?\nIn what disguised and rickety ways has it given\nsigns of itself after the full affirmation of the modern concept\nof sovereignty? Where is its echo noticed? Stylizing the\nissue to the extreme, let's try to identify the ways in\nwhich the many as many have been conceived in\nliberal and social-democratic thought (that is, in the political\ntraditions that have had their unquestionable point of\nreference in the unity of the people).\n\nIn liberal thought, the unease provoked by the\n\"many\" is domesticated through recourse to the public-\nprivate pair. The multitude, which is the antipode of the people,\ntakes on the somewhat phantasmagoric and mortifying countenance\nof the so-called private. That is to say: even in the public-private\ndyad, before becoming obvious, it was forged through tears and blood in\na thousand theoretical and practical struggles; which has produced a\ncomplex result. Is there anything more normal for us than to\ntalk about public experience and private experience? But this\nduplicity, this bifurcation, was not always taken for granted.\nThat failed obviousness interests us because today, perhaps, we are\nin a new seventeenth century, that is, in an era in which the old\ncategories explode and it is necessary to coin new ones. Many\nconcepts that seemed extravagant and unusual —the notion of\nnon-representative democracy, for example— already tend, perhaps, to\nplot a new common sense, aspiring in turn to become\n\"obvious\" themselves. But let's return to the path we had\nbegun to trace. \"Private\" does not only mean something\npersonal, having to do with So-and-so's inwardness;\nprivate means above all \"privo\", deprived,\ndispossessed: deprived of voice, deprived of public presence. In the",
+      "4": "liberal thought the multitude survives as a private\ndimension. The many have no face and are far from the sphere\nof common affairs.\n\nPaolo Virno\n\n3.\n\nMy beloved who\nyarns to not love me:\nmy life who cannot love me:\nboth I seduce.\n\nHer with my round kisses...\n(in my beloved's smile the approval of the cosmos)\nlife is my art...\n(anti-death shield)\nand then I live without punishment\n(what a sad theodicy!)\n\nOne doesn't know—\none desires—\nwhat one is: the sum.\n\nJack Kerouac\n\nDATA\n\nCOVER PHOTO: EBX\n\n1. Lorenzo García Vega, taken from \"No mueras sin laberinto\"\n(part of El oficio de perder), in Diario de Poesía no. 60,\nBuenos Aires, summer of 2001/2.\n\n2. Paolo Virno, from \"La pluralidad exorcizada: lo 'privado' y lo\n'individual'\", in Gramática de la multitud (2000), Buenos\nAires, 2003. Trans. Adriana Gómez and Flavia Costa.\n\n3. Jack Kerouac, \"Untitled\", taken from an old book found\nby chance in someone else's house. Trans. B."
+     }
+    }
+   }
+  },
+  "pt": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "EVOLUCIONARIA_REVOLUCIONARIA\n\n~ nosso avô é o demônio com cara de babuíno ~\n\n[photo of a building roof with the text 'EL ORDEN']\n\nBuenos Aires, Argentina, fevereiro 2010, ©B",
+      "2": "1.\n\nNo parque do povo.\nCelebrações houve, na minha infância, em Jagüey.\nEstava a gente: o Prefeito, os professores, a polícia do povo.\n\nHavia folhas de palmeira guano amarradas às colunas. Havia,\nadornando a fachada da Prefeitura, enfeites de papel com\ncores diferentes.\nO certo é que os velhos da Banda Municipal sentaram-se no\ngazebo e começaram a tocar o Hino Nacional.\n\nAí foi que a espanhola predisse o meu ofício de perder.\nEla se chamava Elisa. Era a típica camponesa espanhola. Chegou muito\njovem a Jagüey e, quando morreu o casal que a tinha trazido\nao povo, ela se dedicou a criar as crianças que esse casal\nhavia deixado.\nElisa nunca se casou. A vi muito pouco, já que ela quase não saía à\nrua. Tampoco nunca falei com ela. Só me lembro de que ela\ntinha as bochechas rosadas das camponesas.\n\nAquilo deve ter sido muito emotivo. Ou talvez fosse que eu,\njá menino letrado desde então, estivesse por isso predisposto\nao muito emotivo.\nNão me lembro.\nAinda que isso sim, possa me imaginar a diretora do colégio\nmunicipal, María Isabel de las Lamas, rígida e de pé, escutando\no Hino Nacional.\nComo foi?\nPosso me imaginar o azul. O ar como azul, que sempre me\nperseguiu.\nMas o certo é que me emocionei, ouvindo o Hino Nacional.\nChorei, ou estive a ponto de chorar então, coberto por uma nuvem.\nParece que fui invisível, todo o tempo em que estive escutando\no Hino.\nMas, depois, muitos anos depois disso, quando com o\nPrêmio Nacional de Literatura, o sombrio Diretor de Cultura me\ndeu uma cartolina em um sótão, fiquei sabendo que Elisa, em\nJagüey, ao saber do meu prêmio comentou: \"Eu já sabia que ele\nía ser um escritor, porque uma vez, quando ele era menino, eu o\nvi como ele se emocionado ficou quando escutava o Hino Nacional\".",
+      "3": "Bem por Elisa! Só ela pôde transpassar a nuvem homérica que\nme cobria. Só ela foi capaz de fiar o simples, mas o\nmais inquestionável raciocínio: um menino que, em Jagüey, estava\nemocionado por ouvir o Hino, não podia ser outro senão um menino\ndestinado à vocação de perder.\nBem por Elisa!\n\nLorenzo García Vega\n\n2.\n\nComo sobreviveu a multidão à criação dos Estados\ncentrais? Em que formas dissimuladas e raquíticas tem dado\nsinais de si após a plena afirmação do moderno conceito\nde soberania? Onde se adverte o seu eco? Estilizando ao\nextremo a questão, tentemos identificar os modos pelos\nquais foram concebidos os muitos enquanto muitos no\npensamento liberal e no social-democrata (ou seja, nas\ntradições políticas que tiveram seu indiscutível ponto de\nreferência na unidade do povo).\n\nNo pensamento liberal, a inquietação provocada pelos\n\"muitos\" é domesticada mediante o recurso ao par público-\nprivado. A multidão, que é a antípoda do povo, toma o\naspeto um tanto fantasmagórico e mortificante do assim\nchamado privado. Quer dizer: inclusive na díade público-privado,\nantes de se tornar óbvia, forjou-se entre lágrimas e sangue em\nmil contendas teóricas e práticas; o que produziu um\nresultado complexo. Há algo mais normal para nós do\nque falar de experiência pública e experiência privada? Mas esta\nduplicidade, esta bifurcação, nem sempre foi dada como certa.\nEssa obviedade frustrada nos interessa porque hoje, porventura,\nestamos em um novo século XVII, ou seja, em uma época em que as\nvelhas categorias explodem e é preciso cunhar outras novas.\nMuitos conceitos que pareciam extravagantes e inusitados — a noção de\ndemocracia não representativa, por exemplo — já tendem, talvez,\na urdir um novo senso comum, aspirando por sua vez a tornarem-se\neles também \"óbvios\". Mas voltemos ao caminho que tínhamos\ncomeçado a traçar. \"Privado\" não significa somente algo\npessoal, que tem a ver com a interioridade de Fulano ou\nSicrano; privado significa antes de mais nada \"privo\", desprovido,\ndespossuído: privado de voz, privado de presença pública. No",
+      "4": "pensamento liberal a multidão sobrevive como dimensão\nprivada. Os muitos não têm rosto e estão longe da esfera\nvaloral dos assuntos comuns.\n\nPaolo Virno\n\n3.\n\nAmado meu que\nanseia não amar-me:\nvida minha que amar-me não pode:\na ambos seduzo.\n\nA ela com meus beijos redondos...\n(no sorriso do meu amado a aprovação do cosmos)\na vida é minha arte...\n(escudo anti morte)\ne então vivo sem castigo\n(que teodiceia triste!)\n\nUm não sabe—\num deseja—\no que é: a soma.\n\nJack Kerouac\n\nDATA\n\nFOTO CAPA: EBX\n\n1. Lorenzo García Vega, tirado de \"No mueras sin laberinto\"\n(parte de El oficio de perder), em Diario de Poesía no. 60,\nBuenos Aires, verão de 2001/2.\n\n2. Paolo Virno, de \"La pluralidad exorcizada: lo 'privado' y lo\n'individual'\", em Gramática de la multitud (2000), Buenos\nAires, 2003. Trad. Adriana Gómez e Flavia Costa.\n\n3. Jack Kerouac, \"Sin título\", tirado de um velho livro achado\npor acaso em uma casa alheia. Trad. B."
+     }
+    }
+   }
+  },
+  "fr": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "EVOLUCIONARIA_REVOLUCIONARIA\n\n~ notre grand-père est le diable à tête de babouin ~\n\n[photo of a building roof with the text 'EL ORDEN']\n\nBuenos Aires, Argentine, février 2010, ©B",
+      "2": "1.\n\nDans le parc du village.\nDes célébrations, il y en eut, dans mon enfance, à Jagüey.\nIl y avait les gens : le maire, les instituteurs, la police du village.\nIl y avait des palmes de guano attachées aux colonnes. Il y avait,\nornant la façade de la Mairie, des franges de papier de\ncouleurs différentes.\nLe fait est que les vieux de l'Harmonie Municipale s'assirent au\nkiosque à musique et commencèrent à jouer l'Hymne National.\n\nC'est là que l'Espagnole prédit mon métier de perdant.\nElle s'appelait Elisa. C'était la típica villageoise espagnole. Elle est\narrivée très jeune à Jagüey et, quand le couple qui l'avait amenée\nau village mourut, elle se consacra à élever les enfants que ce couple\navait laissés.\nElisa ne s'est jamais mariée. Je l'ai très peu vue, car elle ne sortait\npresque pas dans la rue. Je n'ai jamais non plus parlé avec elle. Je\nme rappelle seulement qu'elle avait les grosses joues roses des\nvillageoises.\n\nCela a dû être très émouvant. Ou c'était peut-être que moi,\ndéjà gamin littéraire depuis lors, j'étais pour cela prédisposé\nà la grande émotion.\nJe ne m'en rappelle pas.\nQuoique, ça oui, je peux m'imaginer la directrice du collège\nmunicipal, María Isabel de las Lamas, rigide et debout, écoutant\nl'Hymne National.\nComment c'était ?\nJe peux imaginer le bleu. L'air comme bleu, qui m'a toujours\npoursuivi.\nMais le fait est que je fus ému, en entendant l'Hymne National.\nJ'ai pleuré, ou j'étais sur le point de pleurer alors, couvert par un nuage.\nIl paraît que j'ai été invisible, tout le temps où j'ai écouté\nl'Hymne.\nMais, après, bien des années après cela, quand avec le\nPrix National de Littérature, le sombree Directeur de la Culture me\ndonna un carton dans une mansarde, j'appris qu'Elisa, à\nJagüey, en apprenant mon prix, avait commenté : « Je savais déjà qu'il\nallait être écrivain, parce qu'une fois, quand il était enfant, je l'ai vu\ncomment il s'est ému en écoutant l'Hymne National ».",
+      "3": "Bien joué pour Elisa ! Seule elle a pu traverser le nuage homérique qui\nme couvrait. Seule elle a été capable de filer le simple, mais le\nplus incontournable des raisonnements : un enfant qui, à Jagüey,\nétait ému d'entendre l'Hymne, ne pouvait être autre qu'un enfant\ndestiné à la vocation de perdant.\nBien joué pour Elisa !\n\nLorenzo García Vega\n\n2.\n\nComment la multitude a-t-elle survécu à la création des États\ncentraux ? Sous quelles formes dissimulées et rachitiques a-t-elle\ndonné signe de vie après la pleine affirmation du concept moderne\nde souveraineté ? Où décèle-t-on son écho ? En stylisant à\nl'extrême la question, tentons d'identifier les modes selon\nlesquels les plusieurs en tant que plusieurs ont été conçus dans la\npensée libérale et sociale-démocrate (c'est-à-dire dans les\ntraditions politiques qui ont eu leur indiscutable point de\nréférence dans l'unité du peuple).\n\nDans la pensée libérale, l'inquiétude provoquée par les\n« plusieurs » est domestiquée par le recours au binôme public-\nprivé. La multitude, qui est l'antipode du peuple, prend l'\nallure un peu fantasmagorique et mortifiante de ce qu'on appelle\nle privé. C'est-à-dire : même dans la diade public-privé,\navant de devenir évidente, elle s'est forgée entre larmes et sang dans\nmille querelles théoriques et pratiques ; ce qui a produit un\nrésultat complexe. Y a-t-il quelque chose de plus normal pour nous que\nde parler d'expérience publique et d'expérience privée ? Mais cette\nduplicité, cette bifurcation, ne s'est pas toujours allée de soi.\nCette évidence ratée nous intéresse parce qu'aujourd'hui, peut-être, nous\nsommes dans un nouveau XVIIe siècle, c'est-à-dire à une époque\noù les vieilles catégories explosent et où il faut en forger de nouvelles.\nBeaucoup de concepts qui paraissaient extravagants et inaccoutumés\n— la notion de démocratie non représentative, par exemple — tendent déjà,\npeut-être, à tramer un nouveau sens commun, aspirant à leur tour à\ndevenir eux aussi « évidents ». Mais revenons au chemin que nous\navions commencé à tracer. « Privé » ne signifie pas seulement quelque\nchose de personnel, qui a trait à l'intériorité de Un tel ou\nUn tel ; privé signifie avant tout « privé », dépourvu,\ndépossédé : privé de voix, privado de présence publique. Dans la",
+      "4": "pensée libérale, la multitude survit comme dimension\nprivée. Les plusieurs n'ont pas de visage et sont loin de la sphère\ndes affaires communes.\n\nPaolo Virno\n\n3.\n\nMon bien-aimé qui\naspire à ne pas m'aimer :\nma vie qui m'aimer ne peut :\nj'ai séduit les deux.\n\nL'une avec mes baisers ronds...\n(dans le sourire de mon bien-aimé l'approbation du cosmos)\nla vie est mon art...\n(bouclier anti-mort)\net alors je vis sans châtiment\n(quelle triste théodicée !)\n\nOn ne sait pas—\non désire—\nce que l'on est : la somme.\n\nJack Kerouac\n\nDATA\n\nFOTO TAPA: EBX\n\n1. Lorenzo García Vega, tiré de « No mueras sin laberinto »\n(partie de El oficio de perder), dans Diario de Poesía no. 60,\nBuenos Aires, été 2001/2.\n\n2. Paolo Virno, de « La pluralidad exorcizada: lo 'privado' y lo\n'individual' », dans Gramática de la multitud (2000), Buenos\nAires, 2003. Trad. Adriana Gómez et Flavia Costa.\n\n3. Jack Kerouac, « Sin título », tiré d'un vieux livre trouvé\npar hasard dans une maison étrangère. Trad. B."
+     }
+    }
+   }
+  },
+  "de": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "EVOLUCIONARIA_REVOLUCIONARIA\n\n~ unser großvater ist der teufel mit babuinen-gesicht ~\n\n[photo of a building roof with the text 'EL ORDEN']\n\nBuenos Aires, Argentinien, Februar 2010, ©B",
+      "2": "1.\n\nIm park des dorfes.\nFeiern gab es, in meiner kindheit, in Jagüey.\nDa waren die leute: der bürgermeister, die lehrer, die dorfpolizei.\nDa waren palmblattwedel an die säulen gebunden. Da waren,\ndie fassade des rathayhauses schmückend, papierfransen in\nverschiedenen farben.\nDie wahrheit ist, dass die alten der stadtkapelle sich in\nder pavillon setzten und anfingen, die nationalhymne zu spielen.\n\nDa war es, als die spanierin mein handwerk des verlierens voraussagte.\nSie hieß Elisa. Sie war die typische spanische dorfbewohnerin. Sie kam sehr\njung nach Jagüey und, als das ehepaar starb, das sie in das\ndorf gebracht hatte, widmete sie sich der aufzucht der kinder, die dieses ehepaar\nhinterlassen hatte.\nElisa hat nie geheiratet. Ich sah sie sehr selten, da sie fast nie auf die\nstraße ging. Ich habe auch nie mit ihr gesprochen. Ich erinnere mich nur daran, dass sie\ndie rosigen backen der dorfbewohnerinnen hatte.\n\nDas muss sehr emotional gewesen sein. Oder vielleicht lag es daran, dass ich,\nschon damals ein literarischer junge, deshalb voreingenommen\nfür das sehr emotionale war.\nIch erinnere mich nicht.\nObwohl, das schon, ich kann mir die direktorin der schule\nvor ort, María Isabel de las Lamas, steif und aufrecht vorstellen, wie sie\ndie nationalhymne hört.\nWie war es?\nIch kann mir das blaue vorstellen. Die luft wie blau, die mich immer\nverfolgt hat.\nAber die wahrheit ist, dass ich bewegt war, als ich die nationalhymne hörte.\nIch weinte, oder stand kurz davor zu weinen damals, gehüllt in eine wolke.\nEs scheint, dass ich unsichtbar war, die ganze zeit, in der ich\ndie hymne hörte.\nAber danach, viele jahre nach alledem, als mir mit dem\nNationalen Literaturpreis, der düstere kulturdirektor\nin einem dachgeschoss ein kartonstück gab, erfuhr ich, dass Elisa in\nJagüey, als sie von meinem preis erfuhr, kommentierte: \"Ich wusste schon,\ndass er ein schriftsteller werden würde, denn einmal, als er ein kind war, sah ich\nihn, wie er bewegt war, als er die nationalhymne hörte\".",
+      "3": "Gut gemacht, Elisa! Nur sie konnte die homerische wolke durchdringen, die\nmich bedeckte. Nur sie war fähig, die einfache, aber\nunbestreitbarste schlussfolgerung zu spinnen: ein kind, das in Jagüey\ndarüber bewegt war, die hymne zu hören, konnte kein anderes sein als ein kind,\ndas für die berufung des verlierens bestimmt ist.\nGut gemacht, Elisa!\n\nLorenzo García Vega\n\n2.\n\nWie hat die menge die schaffung der zentralstaaten überlebt? Auf welche versteckten und verkummerten weisen hat sie\nzeichen von sich gegeben nach der vollen bekräftigung des modernen konzepts\nvon souveränität? Wo macht sich ihr echo bemerkbar? Die frage aufs äußerste stilisierend,\nversuchen wir, die arten zu identifizieren, in\ndenen die vielen als viele gedacht worden sind im\nliberalen und im sozialdemokratischen denken (das heißt, in den\npolitischen traditionen, die ihren unbestreitbaren bezugspunkt\nin der einheit des volkes hatten).\n\nIm liberalen denken wird die von den\n\"vielen\" hervorgerufene unruhe durch den rückgriff auf das paar öffentlich-\nprivat gezähmt. Die menge, die der antipoden des volkes ist, nimmt\ndas ein bisschen phantomenhafte und abtötende gesicht des sogenannten\nprivaten an. Das heißt: selbst die dyade öffentlich-privat,\nbevor sie selbstverständlich wurde, hat sich unter tränen und blut in\ntausend theoretischen und praktischen kämpfen schmieden lassen; was\nein komplexes ergebnis hervorgebracht hat. Gibt es für uns etwas normaleres als\nüber öffentliche erfahrung und private erfahrung zu sprechen?\nAber diese dualität, diese gabelung, war nicht immer selbstverständlich.\nDiese gescheiterte selbstverständlichkeit interessiert uns, weil wir heute vielleicht\nin einem neuen 17. jahrhundert sind, das heißt, in einer ära,\nin der die alten kategorien explodieren und es notwendig ist, neue zu prägen.\nViele konzepte, die extravagant und ungewohnt schienen — der begriff der\nnicht-repräsentativen demokratie zum beispiel — neigen vielleicht schon dazu,\neinen neuen gesunden menschenverstand zu spinnen, während sie gleichzeitig anstreben,\nselbst ebenfalls \"selbstverständlich\" zu werden. Aber kehren wir zu dem weg zurück, den\nwir zu skizzieren begonnen hatten. \"Privat\" bedeutet nicht nur etwas\npersönliches, das mit der innerlichkeit von Hans oder\nKunz zu tun hat; privat bedeutet vor allem \"privus\", beraubt,\nentblößt: der stimme beraubt, der öffentlichen präsenz beraubt. Im",
+      "4": "liberalen denken überlebt die menge als private\ndimension. Die vielen haben kein gesicht und sind weit entfernt von der sphäre\nder gemeinsamen angelegenheiten.\n\nPaolo Virno\n\n3.\n\nMein geliebter, der\nsehnsucht hat, mich nicht zu lieben:\nmein leben, das mich nicht lieben kann:\nbeide verführe ich.\n\nSie mit meinen runden küssen...\n(im lächeln meines geliebten die billigung des kosmos)\ndas leben ist meine kunst...\n(schild gegen den tod)\nund so lebe ich ohne strafe\n(welche traurige theodizee!)\n\nMan weiß nicht—\nman wünscht—\nwas man ist: die summe.\n\nJack Kerouac\n\nDATA\n\nFOTO TAPA: EBX\n\n1. Lorenzo García Vega, entnommen aus \"No mueras sin laberinto\"\n(teil von El oficio de perder), in Diario de Poesía nr. 60,\nBuenos Aires, sommer 2001/2.\n\n2. Paolo Virno, aus \"La pluralidad exorcizada: lo 'privado' y lo\n'individual'\", in Gramática de la multitud (2000), Buenos\nAires, 2003. Übers. Adriana Gómez und Flavia Costa.\n\n3. Jack Kerouac, \"Ohne titel\", entnommen aus einem alten buch, das\ndurch zufall in einem fremden haus gefunden wurde. Übers. B."
+     }
+    }
+   }
+  },
+  "it": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "EVOLUCIONARIA_REVOLUCIONARIA\n\n~ nuestro abuelo es el demonio con cara de babuino ~\n\n[photo of a building roof with the text 'EL ORDEN']\n\nBuenos Aires, Argentina, febbraio 2010, ©B",
+      "2": "1.\n\nNel parco del paese.\nCelebrazioni ci furono, nella mia infanzia, a Jagüey.\nC'era la gente: il Sindaco, i maestri, la polizia del paese.\nC'erano foglie di palma da cocco legate alle colonne. C'erano,\nadornanado la facciata del Comune, striscioline di carta di\ncolori diversi.\nFatto sta che i vecchi della Banda Municipale si sedettero nel\nchiosco e cominciarono a suonare l'Inno Nazionale.\n\nFu allora che la spagnola predisse il mio mestiere di perdere.\nLei si chiamava Elisa. Era la tipica paesana spagnola. Arrivò da\ngiovanissima a Jagüey e, quando morì la coppia che l'aveva portata\nin paese, lei si dedicò a crescere i bambini che quella coppia\naveva lasciato.\nElisa non si sposò mai. La vidi pochissimo, dato che lei quasi non\nusciva in strada. Non parlai mai neppure con lei. Ricordo solo che lei\naveva le guanciotte rosee delle paesane.\n\nQuella roba dev'essere stata molto commovente. O forse era che io,\ngià bambino letterato fin da allora, perciò fossi predisposto\na ciò che è molto commovente.\nNon ricordo.\nAnche se questo sì, posso immaginarmi la direttrice della scuola\nmunicipale, María Isabel de las Lamas, rigida e in piedi, ad ascoltare\nl'Inno Nazionale.\nCom'è andata?\nPosso immaginarmi l'azzurro. L'aria come azzurra, che mi ha sempre\nperseguito.\nMa il fatto è che mi commossi, sentendo l'Inno Nazionale.\n Piansi, o fui sul punto di piangere allora, coperto da una nuvola.\nSembra che io sia stato invisibile, per tutto il tempo in cui stetti ad ascoltare\nl'Inno.\nMa, dopo, molti anni dopo di ciò, quando con il\nPremio Nazionale di Letteratura, il cupo Direttore della Cultura mi\ndiede un cartoncino in una soffitta, venni a sapere che Elisa, a\nJagüey, venuta a sapere del mio premio commentò: \"Sapevo già che lui\nsarebbe stato uno scrittore, perché una volta, quando lui era bambino,\nlo vidi come si commosse mentre ascoltava l'Inno Nazionale\".",
+      "3": "Ben fatto Elisa! Solo lei poté oltrepassare la nuvola omerica che\nmi copriva. Solo lei fu capace di filare il semplice, ma il\npiù inquetionabile ragionamento: un bambino che, a Jagüey,\nera commosso dall'ascoltare l'Inno, non poteva essere altro che un bambino\ndestinato alla vocazione di perdere.\nBen fatto Elisa!\n\nLorenzo García Vega\n\n2.\n\nCome è sopravvissuta la moltitudine alla creazione degli Stati\ncentrali? In quali modi dissimulati e rachitici ha dato\nsegno di sé dopo la piena affermazione del moderno concetto\ndi sovranità? Dove se ne avverte l'eco? Stilizzando all'\nestremo la questione, tentiamo di identificare i modi nei\nquali sono stati concepiti i molti in quanto molti nel\npensiero liberale e in quello socialdemocratico (vale a dire, nelle\ntradizioni politiche che hanno avuto il loro indiscutibile punto di\nriferimento nell'unità del popolo).\n\nNel pensiero liberale, l'inquietudine provocata dai\n\"molti\" è addomesticata mediante il ricorso alla coppia pubblico-\nprivato. La moltitudine, che è l'antipoda del popolo, prende le\nsembianze un po' fantasmagoriche e mortificanti di ciò che è chiamato\nprivato. Ovvero: persino la diade pubblico-privato,\nprima di diventare ovvia, si è forgiata tra lacrime e sangue in\nmille contese teoriche e pratiche; il che ha prodotto un\nrisultato complesso. C'è qualcosa di più normale per noi che\nparlare di esperienza pubblica ed esperienza privata?\nMa questa duplicità, questa biforcazione, non è stata sempre data per scontata.\nQuell'ovvietà fallita ci interessa perché oggi, forse,\nsiamo in un nuovo secolo XVII, vale a dire, in un'epoca in cui le\nvecchie categorie esplodono ed è necessario coniarne di nuove. Molti\nconcetti che sembravano stravaganti e insoliti —la nozione di\ndemocrazia non rappresentativa, per esempio— già tendono, forse,\na tessere un nuovo senso comune, aspirando a loro volta a diventare\nanch'essi \"ovvi\". Ma torniamo alla strada che avevamo\ncominciato a tracciare. \"Privato\" non significa solamente qualcosa\ndi personale, che ha a che fare con l'interiorità di Tizio o\nCaio; privato significa prima di tutto \"privo\", sprovvisto,\nspossessato: privato di voce, privato di presenza pubblica. Nel",
+      "4": "pensiero liberale la moltitudine sopravvive come dimensione\nprivata. I molti non hanno volto e sono lontani dalla sfera\ndelle questioni comuni.\n\nPaolo Virno\n\n3.\n\nAmato mio che\nania di non amarmi:\nvita mia che amarmi non può:\nentrambi seduco.\n\nLei con i miei baci tondi...\n(nel sorriso del mio amato l'approvazione del cosmo)\nla vita è la mia arte...\n(scudo antiamorte)\ned allora vivo senza castigo\n(che triste teodicea!)\n\nUno non sa—\nuno desidera—\nciò che è: la somma.\n\nJack Kerouac\n\nDATA\n\nFOTO COPERTINA: EBX\n\n1. Lorenzo García Vega, tratto da \"No mueras sin laberinto\"\n(parte di El oficio de perder), in Diario de Poesía no. 60,\nBuenos Aires, estate 2001/2.\n\n2. Paolo Virno, da \"La pluralidad exorcizada: lo 'privado' y lo\n'individual'\", in Grammatica della moltitudine (2000), Buenos\nAires, 2003. Trad. Adriana Gómez e Flavia Costa.\n\n3. Jack Kerouac, \"Senza titolo\", tratto da un vecchio libro trovato\nper caso in una casa altrui. Trad. B."
+     }
+    }
+   }
+  },
+  "ja": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "EVOLUCIONARIA_REVOLUCIONARIA\n\n~ nuestro abuelo es el demonio con cara de babuino ~\n\n[photo of a building roof with the text 'EL ORDEN']\n\nBuenos Aires, Argentina, febrero 2010, ©B",
+      "2": "1.\n\nEn el parque del pueblo.\nCelebraciones hubo, en mi infancia, en Jagüey.\nEstaba la gente: el Alcalde, los maestros, la policía del pueblo.\nHabía pencas de guano amarradas a las columnas. Había,\nadornando la fachada del Ayuntamiento, flequitos de papel con\ncolores distintos.\nLo cierto es que los viejos de la Banda Municipal se sentaron en\nla glorieta y empezaron a tocar el Himno Nacional.\n\nAhí fue cuando la española predijo mi oficio de perder.\nElla se llamaba Elisa. Era la típica aldeana española. Llegó muy\njoven a Jagüey y, cuando murió el matrimonio que la había traído\nal pueblo, ella se dedicó a criar los niños que ese matrimonio\nhabía dejado.\nElisa nunca se casó. La vi muy poco, ya que ella casi no salía a\nla calle. Tampoco nunca hablé con ella. Sólo recuerdo que ella\ntenía los cachetones rosados de las aldeanas.\n\nAquello debe de haber sido muy emotivo. O quizá fuera que yo,\nya niño literatoso desde entonces, por ello estuviera predispuesto\na lo muy emotivo.\nNo recuerdo.\nAunque eso sí, puedo imaginarme a la directora del colegio\nmunicipal, María Isabel de las Lamas, rígida y de pie, escuchando\nel Himno Nacional.\n¿Cómo fue?\nPuedo imaginarme lo azul. El aire como azul, que siempre me ha\nperseguido.\nPero lo cierto es que me emocioné, oyendo el Himno Nacional.\nLloré, o estuve a punto de llorar entonces, cubierto por una nube.\nParece que fui invisible, todo el tiempo en que estuve escuchando\nel Himno.\nPero, después, muchos años después de eso, cuando con el\nPremio Nacional de Literatura, el sombrío Director de Cultura me\ndio una cartulina en una buhardilla, me enteré de que Elisa, en\nJagüey, al enterarse de mi premio comentó: \"Ya yo sabía que él\niba ser un escritor, porque una vez, cuando él era niño, yo lo vi\ncómo se emocionó cuando escuchaba el Himno Nacional\".",
+      "3": "¡Bien por Elisa! Sólo ella pudo traspasar la nube homérica que\nme cubría. Sólo ella fue capaz de hilar el simple, pero el\nmás incuestionable razonamiento: un niño que, en Jagüey, estaba\nemocionado por oír el Himno, no podía ser otro que un niño\ndestinado a la vocación de perder.\n¡Bien por Elisa!\n\nLorenzo García Vega\n\n2.\n\n¿Cómo ha sobrevivido la multitud a la creación de los Estados\ncentrales? ¿En qué formas disimuladas y raquíticas ha dado\nseñas de sí después de la plena afirmación del moderno concepto\nde soberanía? ¿Dónde se advierte su eco? Estilizando al\nextremo la cuestión, intentemos identificar los modos en los\ncuales han sido concebidos los muchos en tanto muchos en el\npensamiento liberal y el social-demócrata (es decir, en las\ntradiciones políticas que han tenido su indiscutible punto de\nreferencia en la unidad del pueblo).\n\nEn el pensamiento liberal, la inquietud provocada por los\n\"muchos\" es domesticada mediante el recurso al par público-\nprivado. La multitud, que es la antípoda del pueblo, toma el\nsemblante un poco fantasmagórico y mortificante de lo así\nllamado privado. Es decir: inclusive en la díada público-privado,\nantes de devenir obvia, se ha forjado entre lágrimas y sangre en\nmil contiendas teóricas y prácticas; lo cual ha producido un\nresultado complejo. ¿Hay algo más normal para nosotros que\nhablar de experiencia pública y experiencia privada? Pero esta\nduplicidad, esta bifurcación, no siempre se dio por descontada.\nEsa obviedad fallida nos interesa porque hoy, acaso, estamos en\nun nuevo siglo XVII, es decir, en una época en la que las viejas\ncategorías explotan y es preciso acuñar otras nuevas. Muchos\nconceptos que parecían extravagantes e inusuales —la noción de\ndemocracia no representativa, por ejemplo— ya tienden, quizás, a\nurdir un nuevo sentido común, aspirando a su vez a devenir ellas\ntambién \"obvias\". Pero volvamos al camino que habíamos\nempezado a trazar. \"Privado\" no significa solamente algo\npersonal, que tiene que ver con la interioridad de Fulano o\nMengano; privado significa ante todo \"privo\", desprovisto,\ndesposeído: privado de voz, privado de presencia pública. En el",
+      "4": "pensamiento liberal la multitud sobrevive como dimensión\nprivada. Los muchos no tienen rostro y están lejos de la esfera\nde los asuntos comunes.\n\nPaolo Virno\n\n3.\n\nAmado mío que\nansía no amarme:\nvida mía que amarme no puede:\na ambos seduzco.\n\nA ella con mis besos redondos...\n(en la sonrisa de mi amado la aprobación del cosmos)\nla vida es mi arte...\n(escudo anti muerte)\ny entonces vivo sin castigo\n(¡qué teodicea triste!)\n\nUno no sabe—\nuno desea—\nlo que es: la suma.\n\nJack Kerouac\n\nDATA\n\nFOTO TAPA: EBX\n\n1. Lorenzo García Vega, tomado de \"No mueras sin laberinto\"\n(parte de El oficio de perder), en Diario de Poesía no. 60,\nBuenos Aires, verano de 2001/2.\n\n2. Paolo Virno, de \"La pluralidad exorcizada: lo 'privado' y lo\n'individual'\", en Gramática de la multitud (2000), Buenos\nAires, 2003. Trad. Adriana Gómez y Flavia Costa.\n\n3. Jack Kerouac, \"Sin título\", tomado de un viejo libro hallado\npor casualidad en una casa ajena. Trad. B."
+     }
+    }
+   }
+  },
+  "zh": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "EVOLUCIONARIA_REVOLUCIONARIA\n\n~ nuestro abuelo es el demonio con cara de babuino ~\n\n[photo of a building roof with the text 'EL ORDEN']\n\nBuenos Aires, Argentina, febrero 2010, ©B",
+      "2": "1.\n\nEn el parque del pueblo.\nCelebraciones hubo, en mi infancia, en Jagüey.\nEstaba la gente: el Alcalde, los maestros, la policía del pueblo.\nHabía pencas de guano amarradas a las columnas. Había,\nadornando la fachada del Ayuntamiento, flequitos de papel con\ncolores distintos.\nLo cierto es que los viejos de la Banda Municipal se sentaron en\nla glorieta y empezaron a tocar el Himno Nacional.\n\nAhí fue cuando la española predijo mi oficio de perder.\nElla se llamaba Elisa. Era la típica aldeana española. Llegó muy\njoven a Jagüey y, cuando murió el matrimonio que la había traído\nal pueblo, ella se dedicó a criar los niños que ese matrimonio\nhabía dejado.\nElisa nunca se casó. La vi muy poco, ya que ella casi no salía a\nla calle. Tampoco nunca hablé con ella. Sólo recuerdo que ella\ntenía los cachetones rosados de las aldeanas.\n\nAquello debe de haber sido muy emotivo. O quizá fuera que yo,\nya niño literatoso desde entonces, por ello estuviera predispuesto\na lo muy emotivo.\nNo recuerdo.\nAunque eso sí, puedo imaginarme a la directora del colegio\nmunicipal, María Isabel de las Lamas, rígida y de pie, escuchando\nel Himno Nacional.\n¿Cómo fue?\nPuedo imaginarme lo azul. El aire como azul, que siempre me ha\nperseguido.\nPero lo cierto es que me emocioné, oyendo el Himno Nacional.\nLloré, o estuve a punto de llorar entonces, cubierto por una nube.\nParece que fui invisible, todo el tiempo en que estuve escuchando\nel Himno.\nPero, después, muchos años después de eso, cuando con el\nPremio Nacional de Literatura, el sombrío Director de Cultura me\ndio una cartulina en una buhardilla, me enteré de que Elisa, en\nJagüey, al enterarse de mi premio comentó: \"Ya yo sabía que él\niba ser un escritor, porque una vez, cuando él era niño, yo lo vi\ncómo se emocionó cuando escuchaba el Himno Nacional\".",
+      "3": "¡Bien por Elisa! Sólo ella pudo traspasar la nube homérica que\nme cubría. Sólo ella fue capaz de hilar el simple, pero el\nmás incuestionable razonamiento: un niño que, en Jagüey, estaba\nemocionado por oír el Himno, no podía ser otro que un niño\ndestinado a la vocación de perder.\n¡Bien por Elisa!\n\nLorenzo García Vega\n\n2.\n\n¿Cómo ha sobrevivido la multitud a la creación de los Estados\ncentrales? ¿En qué formas disimuladas y raquíticas ha dado\nseñas de sí después de la plena afirmación del moderno concepto\nde soberanía? ¿Dónde se advierte su eco? Estilizando al\nextremo la cuestión, intentemos identificar los modos en los\ncuales han sido concebidos los muchos en tanto muchos en el\npensamiento liberal y el social-demócrata (es decir, en las\ntradiciones políticas que han tenido su indiscutible punto de\nereferencia en la unidad del pueblo).\n\nEn el pensamiento liberal, la inquietud provocada por los\n\"muchos\" es domesticada mediante el recurso al par público-\nprivado. La multitud, que es la antípoda del pueblo, toma el\nsemblante un poco fantasmagórico y mortificante de lo así\nllamado privado. Es decir: inclusive en la díada público-privado,\nantes de devenir obvia, se ha forjado entre lágrimas y sangre en\nmil contiendas teóricas y prácticas; lo cual ha producido un\nresultado complejo. ¿Hay algo más normal para nosotros que\nhablar de experiencia pública y experiencia privada? Pero esta\nduplicidad, esta bifurcación, no siempre se dio por descontada.\nEsa obviedad fallida nos interesa porque hoy, acaso, estamos en\nun nuevo siglo XVII, es decir, en una época en la que las viejas\ncategorías explotan y es preciso acuñar otras nuevas. Muchos\nconceptos que parecían extravagantes e inusuales —la noción de\ndemocracia no representativa, por ejemplo— ya tienden, quizás, a\nurdir un nuevo sentido común, aspirando a su vez a devenir ellas\ntambién \"obvias\". Pero volvamos al camino que habíamos\nempezado a trazar. \"Privado\" no significa solamente algo\npersonal, que tiene que ver con la interioridad de Fulano o\nMengano; privado significa ante todo \"privo\", desprovisto,\ndesposeído: privado de voz, privado de presencia pública. En el",
+      "4": "pensamiento liberal la multitud sobrevive como dimensión\nprivada. Los muchos no tienen rostro y están lejos de la esfera\nde los asuntos comunes.\n\nPaolo Virno\n\n3.\n\nAmado mío que\nansía no amarme:\nvida mía que amarme no puede:\na ambos seduzco.\n\nA ella con mis besos redondos...\n(en la sonrisa de mi amado la aprobación del cosmos)\nla vida es mi arte...\n(escudo anti muerte)\ny entonces vivo sin castigo\n(¡qué teodicea triste!)\n\nUno no sabe—\nuno desea—\nlo que es: la suma.\n\nJack Kerouac\n\nDATA\n\nFOTO TAPA: EBX\n\n1. Lorenzo García Vega, tomado de \"No mueras sin laberinto\"\n(parte de El oficio de perder), en Diario de Poesía no. 60,\nBuenos Aires, verano de 2001/2.\n\n2. Paolo Virno, de \"La pluralidad exorcizada: lo 'privado' y lo\n'individual'\", en Gramática de la multitud (2000), Buenos\nAires, 2003. Trad. Adriana Gómez y Flavia Costa.\n\n3. Jack Kerouac, \"Sin título\", tomado de un viejo libro hallado\npor casualidad en una casa ajena. Trad. B."
+     }
+    }
+   }
+  },
+  "ko": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4
+    ]
+   ],
+   "done": {}
+  }
+ },
+ "requests_used": 17,
+ "updated_at": "2026-12-03T16:23:58+00:00",
+ "flags": [],
+ "notes": {
+  "es": {
+   "description": "Un fanzine literario y político que recopila textos de Lorenzo García Vega, Paolo Virno y Jack Kerouac.",
+   "about": "Este fanzine fue publicado por B en Buenos Aires, Argentina, en febrero de 2010. Reúne reflexiones y poesía de escritores como Lorenzo García Vega, Paolo Virno y Jack Kerouac."
+  },
+  "pt": {
+   "description": "Um fanzine literário e político que compila textos de Lorenzo García Vega, Paolo Virno e Jack Kerouac.",
+   "about": "Este fanzine foi publicado por B em Buenos Aires, Argentina, em fevereiro de 2010. Ele reúne reflexões e poesia de escritores incluindo Lorenzo García Vega, Paolo Virno e Jack Kerouac."
+  },
+  "fr": {
+   "description": "Un fanzine littéraire et politique regroupant des textes de Lorenzo García Vega, Paolo Virno et Jack Kerouac.",
+   "about": "Ce fanzine a été publié par B à Buenos Aires, en Argentine, en février 2010. Il rassemble des réflexions et de la poésie d'écrivains tels que Lorenzo García Vega, Paolo Virno et Jack Kerouac."
+  },
+  "de": {
+   "description": "Ein literarisches und politisches Fanzine mit Texten von Lorenzo García Vega, Paolo Virno und Jack Kerouac.",
+   "about": "Dieses Fanzine wurde im Februar 2010 von B in Buenos Aires, Argentinien, veröffentlicht. Es vereint Betrachtungen und Poesie von Autoren wie Lorenzo García Vega, Paolo Virno und Jack Kerouac."
+  },
+  "it": {
+   "description": "Una fanzine letteraria e politica che raccoglie testi di Lorenzo García Vega, Paolo Virno e Jack Kerouac.",
+   "about": "Questa fanzine è stata pubblicata da B a Buenos Aires, in Argentina, nel febbraio 2010. Riunisce riflessioni e poesie di scrittori tra cui Lorenzo García Vega, Paolo Virno e Jack Kerouac."
+  },
+  "ja": {
+   "description": "ロレンソ・ガルシア・ベガ、パオロ・ヴィルノ、ジャック・ケルアックのテキストをまとめた文学・政治系ファンジン。",
+   "about": "このファンジンは2010年2月にアルゼンチンのブエノスアイレスでBによって出版されました。ロレンソ・ガルシア・ベガ、パオロ・ヴィルノ、ジャック・ケルアックなどの作家による考察や詩が集められています。"
+  },
+  "zh": {
+   "description": "一本收录了洛伦佐·加西亚·维加、保罗·维尔诺和杰克·凯鲁亚克文本的文学与政治同人杂志。",
+   "about": "这本同人杂志于2010年2月由B在阿根廷布宜诺斯艾利斯出版。它汇集了包括洛伦佐·加西亚·维加、保罗·维尔诺和杰克·凯鲁亚克在内的作家的思考与诗歌。"
+  },
+  "ko": {
+   "description": "로렌소 가르시아 베가, 파올로 비르노, 잭 케루아크의 글을 엮은 문학 및 정치 팬진.",
+   "about": "이 팬진은 2010년 2월 아르헨티나 부에노스아이레스에서 B에 의해 출판되었습니다. 로렌소 가르시아 베가, 파올로 비르노, 잭 케루아크 등의 작가들이 쓴 성찰과 시를 모았습니다."
+  },
+  "ar": {
+   "description": "مجلد فني وسياسي وأدبي يضم نصوصاً لكل من لورينزو غارسيا فيغا، وباولو فيرنو، وساك كيرواك.",
+   "about": "نُشر هذا المجلد بواسطة B في بوينس آيرس، الأرجنتين في فبراير 2010. وهو يجمع تأملات وشعراً لكتاب من بينهم لورينزو غارسيا فيغا، وباولو فيرنو، وساك كيرواك."
+  }
+ },
+ "past_errors": [
+  {
+   "translate:ko:0": [
+    "model returned pages [1, 2, 3] for requested [1, 2, 3, 4]",
+    "model returned pages [1, 2, 3] for requested [1, 2, 3, 4]",
+    "model returned pages [1, 2, 3] for requested [1, 2, 3, 4]",
+    "2026-12-03T16:23:58+00:00 RateLimitError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+   ]
+  }
+ ]
+}
