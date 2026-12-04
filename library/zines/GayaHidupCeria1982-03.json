@@ -395,12 +395,22 @@
  },
  "processing": {
   "model": "gemini-3.5-flash-lite",
-  "requests_used": 26,
+  "requests_used": 27,
   "processed_at": "2026-12-04T11:27:30+00:00",
   "zine_check": {
    "verdict": "zine",
    "reason": "It is an independent Indonesian gay bulletin produced for circulation within the community."
   },
-  "ungrounded_dropped": []
+  "ungrounded_dropped": [],
+  "screen": {
+   "hate": {
+    "found": false,
+    "reason": ""
+   },
+   "right_wing": {
+    "found": false,
+    "reason": ""
+   }
+  }
  }
 }

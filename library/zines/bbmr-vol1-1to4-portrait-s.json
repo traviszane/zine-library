@@ -681,20 +681,31 @@
   "content: explicit - Page 9 features comic strips with crude anatomical themes and sexual humor.",
   "content: explicit - Page 17 and 18 contain sexually explicit text and crude jokes.",
   "content: hateful - Page 20 contains a derogatory slur in the Christmas gift list.",
-  "content: hateful - Page 31 contains a slur."
+  "content: hateful - Page 31 contains a slur.",
+  "screen: hate speech - On page 20, the zine includes a derogatory racial slur in a Christmas wishlist item."
  ],
  "review": {
   "approved": false,
-  "notes": ""
+  "notes": "kept out by the screen"
  },
  "processing": {
   "model": "gemini-3.5-flash-lite",
-  "requests_used": 19,
+  "requests_used": 20,
   "processed_at": "2026-12-03T21:48:06+00:00",
   "zine_check": {
    "verdict": "zine",
    "reason": "It is a self-published underground student zine featuring cut-and-paste layouts, crude drawings, and satirical articles."
   },
-  "ungrounded_dropped": []
+  "ungrounded_dropped": [],
+  "screen": {
+   "hate": {
+    "found": true,
+    "reason": "On page 20, the zine includes a derogatory racial slur in a Christmas wishlist item."
+   },
+   "right_wing": {
+    "found": false,
+    "reason": ""
+   }
+  }
  }
 }

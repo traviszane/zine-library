@@ -181,12 +181,22 @@
  },
  "processing": {
   "model": "gemini-3.5-flash-lite",
-  "requests_used": 12,
+  "requests_used": 13,
   "processed_at": "2026-11-29T21:52:21+00:00",
   "zine_check": {
    "verdict": "zine",
    "reason": "This is a self-published fan publication dedicated to the video game character Tails."
   },
-  "ungrounded_dropped": []
+  "ungrounded_dropped": [],
+  "screen": {
+   "hate": {
+    "found": false,
+    "reason": ""
+   },
+   "right_wing": {
+    "found": false,
+    "reason": ""
+   }
+  }
  }
 }

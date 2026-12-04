@@ -354,12 +354,22 @@
  },
  "processing": {
   "model": "gemini-3.5-flash-lite",
-  "requests_used": 16,
+  "requests_used": 17,
   "processed_at": "2026-11-29T07:12:10+00:00",
   "zine_check": {
    "verdict": "zine",
    "reason": "It is an independent student-produced campus publication featuring commentary, satire, poetry, and student news."
   },
-  "ungrounded_dropped": []
+  "ungrounded_dropped": [],
+  "screen": {
+   "hate": {
+    "found": false,
+    "reason": ""
+   },
+   "right_wing": {
+    "found": false,
+    "reason": ""
+   }
+  }
  }
 }
