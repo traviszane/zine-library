@@ -114,3 +114,15 @@ def test_preview_build_includes_held_zines_marked(project):
     held = json.loads((project / "_site/data/zines/held.json").read_text())
     assert held["held"]["flags"] == ["content: hateful"]
     assert "held" not in json.loads((project / "_site/data/zines/ok.json").read_text())
+
+
+def test_non_blocking_flags_publish_but_screen_flags_always_hold(project):
+    config_path = project / "config.toml"
+    config_path.write_text(config_path.read_text() + '\n[publish]\nnon_blocking_flags = ["content: personal info", "content: hateful"]\n')
+    put(project,
+        zine("contact", flags=["content: personal info - band PO box"]),
+        zine("rough", flags=["content: hateful - one slur", "content: personal info - address"]),
+        zine("explicit", flags=["content: personal info - address", "content: explicit - personal ads"]),
+        zine("screened_out", flags=["content: hateful - slurs", "screen: hate speech - page 3"]),
+        zine("unscreened", processing={}))
+    assert sorted(z["id"] for z in library.published(load_config())) == ["contact", "rough"]

@@ -83,7 +83,7 @@ def build(config: Config | None = None, include_held: bool = False) -> dict:
     zine_schema = json.loads((schemas / "feed_zine.json").read_text())
     for z in zines:
         doc = zine_feed(z)
-        if include_held and not library.publishable(z):
+        if include_held and not library.publishable(z, config):
             doc["held"] = {"flags": z.get("flags", [])}
         jsonschema.validate(doc, zine_schema)
         (out / "data" / "zines" / f"{z['id']}.json").write_text(json.dumps(doc, ensure_ascii=False, separators=(",", ":")))

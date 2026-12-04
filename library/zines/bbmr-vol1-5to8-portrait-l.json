@@ -962,16 +962,15 @@
   "content: explicit - Pages 32, 33, and 34 contain explicit sexual references, slurs, and personal phone numbers/addresses.",
   "content: hateful - Pages 32, 33, and 34 contain explicit sexual references, slurs, and personal phone numbers/addresses.",
   "content: personal info - Pages 32, 33, and 34 contain explicit sexual references, slurs, and personal phone numbers/addresses.",
-  "content: personal info - Page 38 lists a real local address and phone number for contact.",
-  "screen: hate speech - On page 27, the zine includes multiple explicit slurs and derogatory terms targeted at ethnic, national, and sexual minority groups in spoof personal ads."
+  "content: personal info - Page 38 lists a real local address and phone number for contact."
  ],
  "review": {
   "approved": false,
-  "notes": "kept out by the screen"
+  "notes": ""
  },
  "processing": {
   "model": "gemini-3.5-flash-lite",
-  "requests_used": 21,
+  "requests_used": 22,
   "processed_at": "2026-11-29T22:09:54+00:00",
   "zine_check": {
    "verdict": "zine",
@@ -982,8 +981,8 @@
   ],
   "screen": {
    "hate": {
-    "found": true,
-    "reason": "On page 27, the zine includes multiple explicit slurs and derogatory terms targeted at ethnic, national, and sexual minority groups in spoof personal ads."
+    "found": false,
+    "reason": ""
    },
    "right_wing": {
     "found": false,

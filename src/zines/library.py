@@ -21,17 +21,25 @@ def load_all(path: Path) -> list[dict]:
     return [json.loads(p.read_text()) for p in sorted(path.glob("*.json"))]
 
 
-def publishable(z: dict) -> bool:
+def blocking_flags(z: dict, config: Config | None = None) -> list[str]:
+    """Flags that hold a zine back. [publish].non_blocking_flags in config.toml lists flag
+    prefixes the owner chose to publish anyway (e.g. printed contact addresses)."""
+    config = config or load_config()
+    skip = tuple(config.section("publish").get("non_blocking_flags", []))
+    return [f for f in z.get("flags", []) if not (skip and f.startswith(skip))]
+
+
+def publishable(z: dict, config: Config | None = None) -> bool:
     """Published when it passed the owner's screen (hate speech, right-wing politics) and has no
-    flags, or a human approved its flags."""
+    blocking flags, or a human approved its flags."""
     if not z.get("processing", {}).get("screen"):
         return False
-    return bool(z.get("review", {}).get("approved")) or not z.get("flags")
+    return bool(z.get("review", {}).get("approved")) or not blocking_flags(z, config)
 
 
 def published(config: Config | None = None) -> list[dict]:
     config = config or load_config()
-    return [z for z in load_all(config.path("library")) if publishable(z)]
+    return [z for z in load_all(config.path("library")) if publishable(z, config)]
 
 
 def language_counts(zines: list[dict], targets: list[str]) -> list[dict]:
