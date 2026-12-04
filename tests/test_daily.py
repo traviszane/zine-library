@@ -226,3 +226,19 @@ def test_partial_translation_keeps_pages_and_queues_the_rest(project, gemini):
     assert not w.get("errors")
     text = record(project, "z1")["text"]
     assert len(text) == 10 and all(len(pages) == 6 and all(pages) for pages in text.values())
+
+
+def test_internet_archive_outage_pauses_one_zine_not_the_run(project, gemini):
+    ia = setup_zines(project, candidate("z1", pages=4), candidate("z2", pages=4))
+    from zines.ia import IAClient
+
+    def flaky(url):
+        if "z1" in url and "default.jpg" in url:
+            return 503, "", b""
+        return ia(url)
+
+    client = IAClient(flaky, delay=0, sleep=lambda s: None, max_retries=0)
+    report = daily.run(today=DAY, ia=client, log=lambda *a: None)
+    statuses = {z["id"]: z["status"] for z in report["zines"]}
+    assert statuses == {"z1": "reading", "z2": "done"}
+    assert "fetch" in json.loads((project / "data/work/z1.json").read_text())["errors"]

@@ -455,7 +455,15 @@ def run(today: date | None = None, ia: IAClient | None = None, config: Config | 
                 break
             w = item if "status" in item and "entry" in item else job.start(item)
             log(f"processing {w['id']} ({w['status']})")
-            status = job.process(w)
+            try:
+                status = job.process(w)
+            except CapReached:
+                raise
+            except Exception as exc:  # e.g. the Internet Archive is briefly down: pause this zine only
+                w.setdefault("errors", {}).setdefault("fetch", []).append(f"{_now()} {type(exc).__name__}: {str(exc)[:300]}")
+                job.save(w)
+                log(f"  {w['id']}: paused, {type(exc).__name__}: {str(exc)[:200]}")
+                status = w["status"]
             report["zines"].append({"id": w["id"], "title": w["entry"]["title"], "status": status,
                                     "requests_used": w.get("requests_used", 0)})
     except CapReached as exc:

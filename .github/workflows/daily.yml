@@ -48,6 +48,8 @@ jobs:
           APP_PROVIDER: gemini
         run: make daily
       - name: Commit to the review branch
+        # Always save progress and the request ledger, even if a step above failed.
+        if: ${{ always() }}
         run: |
           git add data/ library/
           if git diff --cached --quiet; then
