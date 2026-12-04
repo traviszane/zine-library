@@ -8,6 +8,24 @@ from typing import Any
 from .errors import RateLimitError
 
 RETRYABLE_CODES = {429, 500, 503}
+# Finish reasons that mean Gemini refused to answer; retrying the same request won't help.
+BLOCKED = {"SAFETY", "PROHIBITED_CONTENT", "BLOCKLIST", "SPII", "RECITATION", "IMAGE_SAFETY"}
+
+
+def text_or_raise(response: Any) -> str:
+    """Return the reply text. An empty reply is retried (Gemini sends these under heavy load),
+    unless the reply was blocked, which is a plain error."""
+    text = response.text or ""
+    if text.strip():
+        return text
+    feedback = getattr(response, "prompt_feedback", None)
+    blocked = getattr(feedback, "block_reason", None) if feedback else None
+    candidates = getattr(response, "candidates", None) or []
+    finish = getattr(candidates[0], "finish_reason", None) if candidates else None
+    finish = getattr(finish, "name", finish)
+    if blocked or finish in BLOCKED:
+        raise ValueError(f"Gemini blocked the reply (block_reason={blocked}, finish_reason={finish})")
+    raise RateLimitError(f"Gemini returned an empty reply (finish_reason={finish})")
 
 
 def complete(
@@ -50,4 +68,4 @@ def complete(
         if exc.code in RETRYABLE_CODES:
             raise RateLimitError(str(exc)) from exc
         raise
-    return response.text or ""
+    return text_or_raise(response)

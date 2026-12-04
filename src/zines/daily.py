@@ -109,6 +109,13 @@ def _map_pages(requested: list[int], returned: list[dict]) -> dict[int, str]:
     raise ValueError(f"model returned pages {sorted(by_num)} for requested {requested}")
 
 
+def _returned_pages(requested: list[int], returned: list[dict]) -> dict[int, str]:
+    """The requested pages the model did return, by page number (for partial replies)."""
+    want = set(requested)
+    return {int(p["page"]): p["text"] for p in returned
+            if isinstance(p.get("page"), int) and int(p["page"]) in want and str(p.get("text", "")).strip()}
+
+
 def plan_parts(pages: list[dict], config: Config) -> list[list[int]]:
     """Split pages so each part's estimated output fits the model's output limit."""
     d = config.section("daily")
@@ -301,9 +308,16 @@ class Job:
                 try:
                     mapped = _map_pages(part, result["pages"])
                 except ValueError as exc:
-                    w.setdefault("errors", {}).setdefault(f"translate:{lang}:{i}", []).append(str(exc))
-                    self.save(w)
-                    return w["status"]
+                    # A partial reply (the model stopped early): keep the pages it did translate and
+                    # queue the rest as a new, smaller part instead of throwing the work away.
+                    mapped = _returned_pages(part, result["pages"])
+                    if not mapped:
+                        w.setdefault("errors", {}).setdefault(f"translate:{lang}:{i}", []).append(str(exc))
+                        self.save(w)
+                        return w["status"]
+                    tr["parts"][i] = sorted(mapped)
+                    tr["parts"].append([n for n in part if n not in mapped])
+                    self.log(f"  {w['id']} translate:{lang}:{i}: kept {len(mapped)}/{len(part)} pages, rest queued")
                 tr["done"][str(i)] = {"texts": {str(k): v for k, v in mapped.items()}}
                 self.save(w)
 

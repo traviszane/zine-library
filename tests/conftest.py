@@ -194,6 +194,7 @@ class ScriptedGemini:
         self.about = about
         self.fail_prompts = set(fail_prompts)
         self.untranslated_notes: set[str] = set()
+        self.short_translations = 0  # the next N translate replies stop after half the pages
         self.calls: list[tuple[str, int]] = []  # (prompt_name, n_images)
         self.prompts: list[str] = []
 
@@ -225,6 +226,9 @@ class ScriptedGemini:
             target = re.search(r"into (.+?)\.\n", prompt).group(1)
             pages_json = prompt.split("Pages (JSON):\n", 1)[1].split("\n\nReturn JSON", 1)[0]
             pages = json.loads(pages_json)
+            if self.short_translations and len(pages) > 1:
+                self.short_translations -= 1
+                pages = pages[: len(pages) // 2]
             return json.dumps({"pages": [{"page": p["page"], "text": f"[{target}] {p['text'][:20]}"} for p in pages]})
         if prompt_name == "translate_notes":
             langs = json.loads(prompt.split("Languages (code and name): ", 1)[1].split("\n", 1)[0])

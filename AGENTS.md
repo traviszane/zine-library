@@ -23,7 +23,7 @@ Python 3.11+ and `make`.
 make setup    # create .venv, install, enable pre-commit test hook
 make test     # all tests, offline
 make collect  # search the Internet Archive -> data/catalog/ (incremental, polite)
-make daily    # read + translate up to 4 zines (needs APP_PROVIDER=gemini; fake = dry run)
+make daily    # read + translate until the daily cap, up to 10 zines (needs APP_PROVIDER=gemini; fake = dry run)
 make summary  # weekly pull request body for zines not yet on origin/main
 make build    # site + JSON feed -> _site/
 make serve    # build, then serve _site/ at http://localhost:8000

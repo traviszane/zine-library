@@ -213,3 +213,16 @@ def test_fake_provider_is_a_dry_run(project):
     report = daily.run(today=DAY, ia=ia_client(FakeIA({}, {})), log=lambda *a: None)
     assert "dry run" in report["note"]
     assert not (project / "data/work").exists()
+
+
+def test_partial_translation_keeps_pages_and_queues_the_rest(project, gemini):
+    gemini.short_translations = 1
+    ia = setup_zines(project, candidate("z1", pages=6))
+    report = run(ia)
+    assert report["zines"][0]["status"] == "done"
+    w = json.loads((project / "data/work/z1.json").read_text())
+    split = [tr["parts"] for tr in w["translations"].values() if len(tr["parts"]) > 1]
+    assert split == [[[1, 2, 3], [4, 5, 6]]]
+    assert not w.get("errors")
+    text = record(project, "z1")["text"]
+    assert len(text) == 10 and all(len(pages) == 6 and all(pages) for pages in text.values())

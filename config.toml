@@ -25,7 +25,7 @@ daily_requests = 100
 min_interval = 4.0
 
 [daily]
-max_zines_per_run = 4      # in-progress zines count; new ones start only below this
+max_zines_per_run = 10     # most zines one run works on (in-progress first); the run also stops at the daily cap
 pages_per_batch = 6        # page images per reading request (4-6)
 image_size = "!1400,1400"  # IIIF size used when reading pages
 max_step_failures = 3      # a zine is marked failed after this many errors on one step
