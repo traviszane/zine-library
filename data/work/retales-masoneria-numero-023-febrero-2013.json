@@ -1,0 +1,420 @@
+{
+ "id": "retales-masoneria-numero-023-febrero-2013",
+ "status": "reading",
+ "started_at": "2026-12-04T11:27:48+00:00",
+ "entry": {
+  "id": "retales-masoneria-numero-023-febrero-2013",
+  "title": "Retales Masoneria Numero 023 Febrero 2013",
+  "maker": "Grupo Piedra Angular",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "es",
+  "language_raw": "spa",
+  "year": "2013",
+  "date_raw": "2013-02-01T00:00:00Z",
+  "license": {
+   "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "code": "by-nc-sa",
+   "name": "CC BY-NC-SA 4.0",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/retales-masoneria-numero-023-febrero-2013",
+  "manifest_url": "https://iiif.archive.org/iiif/3/retales-masoneria-numero-023-febrero-2013/manifest.json",
+  "page_count": 46,
+  "subjects": [
+   "Masoneria"
+  ],
+  "collections": [
+   "zines_inbox",
+   "zines"
+  ],
+  "description_raw": "revista digital gratuita de tematica masonica",
+  "flags": [],
+  "collected_at": "2026-12-04T11:13:30+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-023-febrero-2013%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2.zip%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_0000.jp2",
+   "width": 2480,
+   "height": 3509
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-023-febrero-2013%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2.zip%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_0001.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-023-febrero-2013%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2.zip%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_0002.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-023-febrero-2013%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2.zip%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_0003.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-023-febrero-2013%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2.zip%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_0004.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-023-febrero-2013%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2.zip%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_0005.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-023-febrero-2013%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2.zip%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_0006.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-023-febrero-2013%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2.zip%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_0007.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 9,
+   "label": "8",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-023-febrero-2013%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2.zip%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_0008.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 10,
+   "label": "9",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-023-febrero-2013%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2.zip%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_0009.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 11,
+   "label": "10",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-023-febrero-2013%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2.zip%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_0010.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 12,
+   "label": "11",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-023-febrero-2013%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2.zip%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_0011.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 13,
+   "label": "12",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-023-febrero-2013%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2.zip%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_0012.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 14,
+   "label": "13",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-023-febrero-2013%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2.zip%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_0013.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 15,
+   "label": "14",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-023-febrero-2013%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2.zip%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_0014.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 16,
+   "label": "15",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-023-febrero-2013%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2.zip%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_0015.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 17,
+   "label": "16",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-023-febrero-2013%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2.zip%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_0016.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 18,
+   "label": "17",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-023-febrero-2013%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2.zip%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_0017.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 19,
+   "label": "18",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-023-febrero-2013%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2.zip%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_0018.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 20,
+   "label": "19",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-023-febrero-2013%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2.zip%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_0019.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 21,
+   "label": "20",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-023-febrero-2013%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2.zip%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_0020.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 22,
+   "label": "21",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-023-febrero-2013%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2.zip%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_0021.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 23,
+   "label": "22",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-023-febrero-2013%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2.zip%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_0022.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 24,
+   "label": "23",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-023-febrero-2013%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2.zip%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_0023.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 25,
+   "label": "24",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-023-febrero-2013%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2.zip%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_0024.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 26,
+   "label": "25",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-023-febrero-2013%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2.zip%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_0025.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 27,
+   "label": "26",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-023-febrero-2013%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2.zip%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_0026.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 28,
+   "label": "27",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-023-febrero-2013%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2.zip%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_0027.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 29,
+   "label": "28",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-023-febrero-2013%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2.zip%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_0028.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 30,
+   "label": "29",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-023-febrero-2013%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2.zip%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_0029.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 31,
+   "label": "30",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-023-febrero-2013%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2.zip%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_0030.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 32,
+   "label": "31",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-023-febrero-2013%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2.zip%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_0031.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 33,
+   "label": "32",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-023-febrero-2013%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2.zip%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_0032.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 34,
+   "label": "33",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-023-febrero-2013%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2.zip%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_0033.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 35,
+   "label": "34",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-023-febrero-2013%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2.zip%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_0034.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 36,
+   "label": "35",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-023-febrero-2013%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2.zip%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_0035.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 37,
+   "label": "36",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-023-febrero-2013%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2.zip%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_0036.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 38,
+   "label": "37",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-023-febrero-2013%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2.zip%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_0037.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 39,
+   "label": "38",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-023-febrero-2013%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2.zip%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_0038.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 40,
+   "label": "39",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-023-febrero-2013%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2.zip%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_0039.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 41,
+   "label": "40",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-023-febrero-2013%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2.zip%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_0040.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 42,
+   "label": "41",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-023-febrero-2013%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2.zip%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_0041.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 43,
+   "label": "42",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-023-febrero-2013%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2.zip%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_0042.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 44,
+   "label": "43",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-023-febrero-2013%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2.zip%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_0043.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 45,
+   "label": "44",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-023-febrero-2013%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2.zip%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_0044.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 46,
+   "label": "45",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-023-febrero-2013%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2.zip%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_jp2%2FRetales%20Masoneria%20Numero%20023%20-%20Febrero%202013_0045.jp2",
+   "width": 2481,
+   "height": 3508
+  }
+ ],
+ "batches": {
+  "0": {
+   "language": "es",
+   "is_zine": {
+    "verdict": "not_zine",
+    "reason": "It is a digital institutional Masonic magazine with formal editorials, copyright notices, and formal structure."
+   },
+   "topics": [
+    "Poetry & Lit"
+   ],
+   "vibes": [
+    "earnest",
+    "nostalgic"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "Grupo Piedra Angular",
+    "city": "Lima",
+    "country": "Perú",
+    "year": "2013",
+    "evidence": [
+     "metadata: 'Grupo Piedra Angular'",
+     "page 4: 'Por el V.∴ H.∴ Herbert Oré Belsuzarri.- RLS Fénix 137-1 - Lima - Perú'",
+     "page 2: 'AÑO 3 - NÚMERO 23 - Febrero de 2013'"
+    ]
+   },
+   "facts": [
+    "Page 2 states the magazine is distributed exclusively in electronic format.",
+    "Page 2 lists Mario López as the coordinator of Retales de Masonería.",
+    "Page 3 contains the table of contents for issue number 23, February 2013.",
+    "Page 4 indicates the article on the compass is written by Herbert Oré Belsuzarri of RLS Fénix 137-1 in Lima, Peru."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "1": "RETALES DE MASONERIA[Image: An all-seeing eye with rays, a hand writing on paper, and a Masonic emblem seal.]AÑO III - NUM. 23 - FEBRERO 2013El Maestro Masón de Marca[Image: Stamp or seal reading GRAND LODGE MARK MASTER MASONS]Pag. 33Preguntas al Gran MaestroPag. 28El Gran Maestro Responde la primera carta recibidaSi te interesa colaborar envía tu articulo: retalesdemasoneria@gmail.comEl contenido se encuentra bajo licencia Creative Commons CC BY-NC-ND 3.0El Coordinador.",
+    "2": "RETALES DE MASONERÍAAÑO 3 - NÚMERO 23 - Febrero de 2013El contenido de los artículos no refleja necesariamente el punto de vista del equipo de \"Retales de Masonería\" sino ónica y exclusivamente el de los autores de dichos artículos.Se distribuye exclusivamente en formato electrónico. Si usted desea publicar algo en la revista, contacte con el coordinador a través del e-mail que se ofrece a continuación. Si desea dejar de recibirla comuníquelo también al coordinador del proyecto.e-mail del Coordinador: retalesdemasoneria@gmail.comEl contenido se encuentra bajo licencia Creative Commons CC BY-NC-ND 3.0http://creativecommons.org/licenses/by-nc-nd/3.0/deed.esCoordinador: Mario López M.∴M.∴ - Renacimiento no 54Portada: Manuel Souto M.∴M.∴ - Renacimiento no 54Maquetación interior: Gangleri (Simb.) M.∴M.∴ - Renacimiento no 54Colaborador Zona Sur de España: Ibeanyi Mora M.∴M.∴ - Moriá no 143Colaborador: Armando Guasch M.∴M.∴ - Gran Logia de Cuba",
+    "3": "EditorialQQ.∴HH.∴ todos, a cada uno en su grado y condición.No siempre es sencillo escribir unas líneas y más cuando uno tiene que ceñirse a un espacio reducido y debe condensar las ideas en las palabras justas. Así que hoy iré a lo simple, a agradeceros que estéis leyendo estas líneas y sigáis siendo lectores de esta humilde revista.Los cambios en la maquetación se están consolidando y espero que las nuevas secciones hayan sido de vuestro agrado, igualmente os recuerdo que esta revista es VUESTRA porque si existe es porque vosotros la leéis. No dudéis en contactar con la coordinación a través del email que figura en las revistas para hacernos llegar vuestras dudas, recomendaciones y, por supuesto vuestro simple agradecimiento que es, a fin de cuenta, de lo que vivimos los miembros del STAFF a falta de otro tipo de medallas más profanas.No quiero extenderme mucho más porque sé que lo más importante son los trabajos publicados, todos ellos fruto de hermanos que nos han cedido el derecho para publicarlos y/o traducirlos, a todos ellos muchas gracias y a vosotros, si tenéis tiempo, deciros que acudáis a sus webs, figuran en la sección de agradecimientos y es lo menos que podemos hacer para pagarles su trabajo.un T.∴A.∴F.∴el Coordinadoríndice4 El compás ³a cuántos grados debe estar abierto?8 El Sol y la Luna10 Instrucción masónica para todas las edades14 ¿cuál es el verdadero significado de nuestro ritual Masónico?23 Las fronteras de Arcadia26 El silencio en la Masonería28 Preguntas al Gran Maestro30 Aclamación y no exclamación33 El Maestro Masón de Marca39 Diccionario Masónico41 Preguntas de Masonería42 Fotos y Documentos Antiguos43 Agradecimientos44 Se ofrece publicidad gratuita",
+    "4": "El Compás ³a cuántos grados debe estar abierto?EL COMPÁS ¿QUÉ CUÁNTOS GRADOS DEBE ESTAR ABIERTO?Por el V.∴ H.∴ Herbert Oré Belsuzarri.- RLS Fénix 137-1 - Lima - Perú[Column 1] Masones y profanos vemos en forma cotidiana en diferentes lugares, objetos y joyas un símbolo cuya identidad es universalmente conocida: La Escuadra y el Compas, pero se ha detenido para averiguar ¿ A cuantos grados esta abierto el compas y porque?Un punto que da lugar a una aproximación particularmente significativa entre la tradición extremo oriental y las tradiciones iniciáticas occidentales, es el que concierne al simbolismo masónico; éstos, como ya lo hemos indicado, corresponden manifiestamente al círculo y al cuadrado, es decir, a las figuras geométricas que representan respectivamente el Cielo y la Tierra. En el simbolismo masónico, conforme a esta correspondencia, el compás está colocado normalmente arriba y la escuadra abajo; entre los dos está representada generalmente la Estrella irradiante, que es un símbolo del Hombre, y más precisamente del «hombre regenerado», y que[Image: Open compass and square over a book][Column 2] completa así la representación de la Gran Tríada. Además, se dice que «un Maestro Masón se encuentra siempre entre la escuadra y el compás», es decir, en el «lugar» mismo donde se inscribe la Estrella irradiante, y que es propiamente el «Invariable Medio»; así pues, el Maestro es asimilado al «hombre verdadero», situado entre la Tierra y el Cielo y que ejerce la función de «mediador»; y esto es tanto más exacto cuanto que, simbólica y «virtualmente» al menos, si no efectivamente, la Maestría representa la culminación de los «pequeños misterios», donde el estado del «hombre verdadero» es el término mismo; vemos allí un simbolismo rigurosamente equivalente al que hemos encontrado precedentemente, bajo varias formas diferentes, en la tradición extremo oriental. (Rene Guenon, Entre la Escuadra y el Compas).Es indiscutible que los dos símbolos de las herramientas masónicas de los masones lo constituyen la escuadra y el compás, sobre ello se ha dicho que expresa el origen filosófico de la Masonería y sus ideales.“Así pue[clipped]la tie[clipped]La Escuadra y el Compás, permite la realizacion de tareas que competen a dos estructuras completamente diferentes y contradictorias: el cuadrado y el círculo. Si ignorásemos cualquier otro instrumento propio de las Logias, bastaría con conocer el cometido de la Escuadra y del Compás para reconstruir a partir de ellos toda la filosofía Masónica.Se señala que sin estos dos instrumentos, no sólo sería incomprensible el simbolismo de las Logias, sino que ni siquiera hubieran sido alzadas nuestras más hermosas catedrales o las construcciones que asombran al mundo pese4Retales de Masonería",
+    "5": "El Compás ³a cuántos grados debe estar abierto?[Column 1] al tiempo transcurrido en diferentes partes del mundo.Tal es su valor que los sistemas de enseñanza no pueden obviar la Escuadra y el Compás, que acompañan a todo escolar desde sus primeros años de aprendizaje, y sin embargo, nunca hacen una reflexión sobre ellos no obstante que durante anós el niño deberá utilizarlo.Añn entre los masones su significado no es del todo conocido, si duda de esta afirmación, cuando tenga la oportunidad de encontrar en la solapera del saco de algón masón, la Escuadra y el Compas, pregóntele que significa y la respuesta no le debe sorprender.Así pues, la Escuadra simboliza la tierra, el Compás el cielo. Cuando veamos a la primera superpuesta al Compás esto nos indicará una situación de dominio de la materia; si, por el contrario, Escuadra y Compás se muestran entrelazados, tal situación nos advertirá sobre el equilibrio de fuerzas entre el mundo material y el mundo espiritual. Y si, finalmente es el Compás el que se superpone a la Escuadra, quedará claro el dominio espiritual.[Side text excerpted: es, la Escuadra simboliza[linebreak]erra, el Compás el Cielo]Por su amplitud simbólica, la Escuadra y el Compas, son, en sí mismos, libros mudos, equiparados en las Logias al Libro Sagrado, la Biblia, y que los tres constituyen las \"Tres Grandes Luces\" presentes en el Ara de la Logia, que deben iluminar la senda de los miembros de la Orden.La función de la Escuadra: medir magnitudes del mundo material, mientras que el Compás mide ángulos; el primero supone una aproximación al mundo de la cantidad, el[Image: Small compass graphic][Column 2] segundo al de la calidad y la esencia. Por esto mismo, el cuadrado que puede trazarse con la Escuadra es el símbolo del mundo material y el círculo que surge del manejo del Compás, lo es del espiritual, siendo el instrumento que corresponde al Supremo Hacedor, al Gran Arquitecto del Universo.En las Logias, el Compás muestra generalmente dos angulaciones: abierto a 90º indica el ángulo que no se puede superar, el límite de la manifestación y, por esto mismo, el equilibrio entre sus dos brazos; abierto a la mitad, sus 45º sugieren equilibrio entre fuerzas antitéticas, situadas de manera dinámica y constructiva.El ángulo de 90º nos da entender que solo una parte del conocimiento es accesible bien a los sentidos o bien al entendimiento, quedando las tres cuartas partes fuera del entendimiento humano. El círculo tiene 360º, la mitad 180º y la mitad de ello o la cuarta parte es 90ºEn el simbolismo antiguo la Escuadra era el equivalente de la Tierra y el Compás, o mejor dicho el círculo que podemos dibujar con el; tenía el significado del Sol y también de los cielos. Por otro lado el punto de unión de sus patas era el Sol y éstas a su vez los rayos por éste emitidos. Es muy significativo el saber que nuestro planeta gira cada 24 horas sobre su eje con una inclinación de 23 grados y medio por lo que los rayos del sol nunca llegan a incidir a mas de 47 grados sobre su superficie. El 215",
+    "6": "El Compás ³a cuántos grados debe estar abierto?[Column 1] de Junio es el Hemisferio Norte el más cercano al solsticio y sus rayos inciden con mayor fuerza sobre el Trópico de Cáncer (Solsticio de Verano). El 21 de Septiembre lo hacen sobre el Trópico de Capricornio (Equinoccio de Otoño). Por lo que los limites extremos de sus declinaciones Norte y Sur son de 47 grados. De ahí que el compás por lo tanto debe ponerse exactamente a 47 grados, afirman otros hermanos.Debemos agregar que el 21 de Marzo (Equinoccio de Primavera) y el 21 de Diciembre (Solsticio de Invierno); son las fechas que determinan la posición de las tres luces que están situadas alrededor del Ara. Y por consiguiente deben cambiar su posición de acuerdo a lo mencionado para acatar estrictamente el ritual masónico.Ya hemos visto que el ángulo de la escuadra es inamovible, sin embargo en el compás es todo lo contrario. El usuario del compás decide su medida. Un compás es una herramienta que, teóricamente puede trazar círculos desde un punto hasta infinito, si abrimos las puntas del compás a 180º.El compás simboliza la igualdad entre las personas, ya que los infinitos puntos que componen el trazado del círculo están todos a la misma distancia de su centro. Por otro lado es un símbolo de libertad, de la que el usuario del compás es dueño, abriendo y cerrando sus puntas desde la nada hasta el todo.Este es el motivo por el que el compás está escondido debajo de la escuadra en[Image: Open compass placed over a book][Column 2] el símbolo del primer grado de la Masonería, precisamente para que el Aprendiz de Masón aprenda la rectitud antes de tener plena responsabilidad.En el segundo grado, al Compañero Masón se le presentan los conocimientos que tendrá que aprender y madurar, y para representarlo, una de las puntas del compás asoma por encima de la escuadra.Y finalmente, el Maestro Masón, poseedor del Conocimiento y de la Razón, sitúa el compás sobre la escuadra, que no le exime de seguir siendo recto en su vida masónica y profana.Estos dos instrumentos son esquemáticamente idénticos a las letras griegas gamma y lambda. En Masonería uno de los símbolos más utilizados es la letra G inserta dentro de una estrella. La G corresponde a la gamma y de la misma forma la geometría -cuya inicial es precisamente la G- es la quinta ciencia en la enumeración de las artes liberales.Por lo demás, desde el punto de vista numerológico, el valor de la gamma es 3 y el de la lambda 30, su suma, la suma de la escuadra y el compás, es 33, como el número de Grados del Rito Escocés Antiguo y Aceptado (3 de la masonería simbólica que dependen de las Grandes Logias y los 30 restantes del Supremo Concejo del Grado 33º y óltimo), 33 como la edad de Cristo, como las 33 vertebras de la columna humana, etc.El Compas representa la justicia con que deben medirse los actos de los hombres, y por tanto varia en relación directa al acto, algunas veces censurable y en otras ejemplar, pero la justicia es ónica y no cambia. Es el símbolo más destacado de la virtud, la ónica y original medida de la vida del masón y de su comportamiento. De igual manera se considera el símbolo de la causa, el origen y el efecto sobre los seres y las cosas creadas. Y cuando la logia clausura o cierra sus trabajos en cualquiera de las cámaras, al final de cada tenida, el Compas debe permanecer con sus dos ramas cerradas, en representación de la tranquilidad, el sosiego o inactividad. Por ello permanecen en el ara junto a la Biblia, el Compas6Retales de Masonería"
+   }
+  }
+ },
+ "synthesis": null,
+ "translations": {},
+ "requests_used": 2,
+ "updated_at": "2026-12-04T11:29:02+00:00",
+ "errors": {
+  "read:1": [
+   "2026-12-04T11:29:02+00:00 JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  ]
+ }
+}
