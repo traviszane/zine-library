@@ -33,7 +33,7 @@ def test_full_zine_pages_topics_vibes_about_translations(project, gemini):
     assert names.count("read_pages") == 3 and names.count("synthesize") == 1 and names.count("translate") == 9
     assert names.count("translate_notes") == 1
     assert [imgs for n, imgs in gemini.calls if n == "read_pages"] == [6, 6, 2]
-    assert report["requests_this_run"] == 14 == z["processing"]["requests_used"]
+    assert report["requests_this_run"] == 15 == z["processing"]["requests_used"]
     assert z["text"]["es"][0].startswith("p1: ") and len(z["text"]["es"]) == 14
     assert set(z["text"]) == {"es", "en", "pt", "fr", "de", "it", "ja", "zh", "ko", "ar"}
     assert z["text"]["ja"][3].startswith("[Japanese] p4:")
@@ -162,12 +162,12 @@ def test_daily_cap_stops_and_queues_then_resumes(project, gemini):
     # Same day: nothing left in the allowance.
     again = run(ia)
     assert again["requests_this_run"] == 0
-    # Next day: resumes where it stopped (no re-reading), finishes (2 read + 1 synth + 1 notes + 9 translate = 13).
+    # Next day: resumes where it stopped (no re-reading), finishes (2 read + 1 synth + 1 screen + 1 notes + 9 translate = 14).
     nxt = run(ia, date(2026, 11, 30))
-    assert nxt["requests_this_run"] == 5
-    assert record(project, "z1")["processing"]["requests_used"] == 13
+    assert nxt["requests_this_run"] == 6
+    assert record(project, "z1")["processing"]["requests_used"] == 14
     usage = json.loads((project / "data/usage/requests.json").read_text())
-    assert usage == {"2026-11-29": 8, "2026-11-30": 5}
+    assert usage == {"2026-11-29": 8, "2026-11-30": 6}
     runs = (project / "data/usage/runs.jsonl").read_text().splitlines()
     assert len(runs) == 3 and json.loads(runs[0])["requests_this_run"] == 8
 
@@ -242,3 +242,46 @@ def test_internet_archive_outage_pauses_one_zine_not_the_run(project, gemini):
     statuses = {z["id"]: z["status"] for z in report["zines"]}
     assert statuses == {"z1": "reading", "z2": "done"}
     assert "fetch" in json.loads((project / "data/work/z1.json").read_text())["errors"]
+
+
+@pytest.mark.parametrize("kind", ["hate", "right_wing"])
+def test_screen_keeps_zine_out_before_translation(project, gemini, kind):
+    gemini.screen = {**gemini.screen, kind: {"found": True, "reason": "page 3"}}
+    ia = setup_zines(project, candidate("z1", pages=4))
+    report = run(ia)
+    assert report["zines"][0]["status"] == "excluded"
+    assert not (project / "library/zines/z1.json").exists()
+    assert not any(name in ("translate", "translate_notes") for name, _ in gemini.calls)
+    w = json.loads((project / "data/work/z1.json").read_text())
+    assert w["status"] == "excluded" and w["screen"][kind]["found"]
+
+
+def test_finished_zines_without_a_screen_are_screened_and_hidden_if_they_fail(project, gemini):
+    from zines import library
+
+    ia = setup_zines(project, candidate("ok", pages=4), candidate("bad", pages=4))
+    run(ia)
+    for zid in ("ok", "bad"):  # simulate zines finished before the screen existed
+        path = project / "library/zines" / f"{zid}.json"
+        z = json.loads(path.read_text())
+        del z["processing"]["screen"]
+        path.write_text(json.dumps(z))
+    assert library.published() == []  # unscreened zines never publish
+
+    # library order is sorted by id: "bad" first, then "ok"
+    answers = iter([{**gemini.screen, "right_wing": {"found": True, "reason": "p2"}}, gemini.screen])
+    real = gemini.__class__.__call__
+
+    def scripted(self, prompt, **kw):
+        if kw["prompt_name"] == "screen":
+            return json.dumps(next(answers))
+        return real(self, prompt, **kw)
+
+    import types
+    from zines.providers import PROVIDERS
+    PROVIDERS["scripted"] = types.MethodType(scripted, gemini)
+    report = run(ia, date(2026, 11, 30))
+    assert [(s["id"], s["status"]) for s in report["screened"]] == [("bad", "excluded"), ("ok", "screened")]
+    assert [z["id"] for z in library.published()] == ["ok"]
+    bad = record(project, "bad")
+    assert bad["review"]["approved"] is False and bad["flags"][-1].startswith("screen: right-wing politics")

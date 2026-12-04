@@ -116,6 +116,13 @@ def _returned_pages(requested: list[int], returned: list[dict]) -> dict[int, str
             if isinstance(p.get("page"), int) and int(p["page"]) in want and str(p.get("text", "")).strip()}
 
 
+def screen_failures(result: dict) -> list[str]:
+    """Reasons a zine is kept out by the owner's screen (hate speech, right-wing politics)."""
+    labels = {"hate": "hate speech", "right_wing": "right-wing politics"}
+    return [f"screen: {labels[k]} - {result[k].get('reason', '')}".strip(" -")
+            for k in labels if result.get(k, {}).get("found")]
+
+
 def plan_parts(pages: list[dict], config: Config) -> list[list[int]]:
     """Split pages so each part's estimated output fits the model's output limit."""
     d = config.section("daily")
@@ -261,6 +268,20 @@ class Job:
 
         syn = w["synthesis"]
 
+        # 2b. the owner's screen: no hate speech, no right-wing politics. Runs before translation
+        # so excluded zines cost no translation requests.
+        if "screen" not in w:
+            result = self.screen(w, entry, syn["about_en"], "\n\n".join(
+                f"[page {i}]\n{t}" for i, t in enumerate(texts, 1)))
+            if result is None:
+                return w["status"]
+            w["screen"] = result
+            if screen_failures(result):
+                w["status"] = "excluded"
+                self.save(w)
+                return "excluded"
+            self.save(w)
+
         # 3a. description + About note into every non-English target, in one small request
         notes = w.setdefault("notes", {})
         missing = [l for l in self.targets if l != "en" and l not in notes]
@@ -334,6 +355,45 @@ class Job:
         meta = w["entry"].get("original_language", "")
         model = geo.language_code((w.get("synthesis") or {}).get("original_language", ""))
         return meta or model
+
+    def screen(self, w: dict, entry: dict, about: str, text: str) -> dict | None:
+        meta = {k: entry.get(k) for k in ("title", "maker", "publisher", "subjects", "description_raw")}
+        return self.call(w, "screen", "screen", {
+            "title": entry.get("title", ""), "about": about, "metadata": meta, "text": text[:40000],
+        }, "screen")
+
+    def screen_library(self) -> list[dict]:
+        """Screen finished zines that predate the screen. Failures are hidden (approved: false)."""
+        done = []
+        if not self.library.is_dir():
+            return done
+        for path in sorted(self.library.glob("*.json")):
+            z = json.loads(path.read_text())
+            if "screen" in z.get("processing", {}):
+                continue
+            pages = z["text"].get(z.get("original_language") or "und") or next(iter(z["text"].values()), [])
+            text = "\n\n".join(f"[page {i}]\n{t}" for i, t in enumerate(pages, 1))
+            entry = {"title": z["title"], "maker": z.get("maker"), "publisher": z.get("publisher"),
+                     "subjects": z.get("subjects", []), "description_raw": z["description"].get("en", "")}
+            before = self.budget.used
+            try:
+                result = ask("screen", {"title": z["title"], "about": z["about"].get("en", ""),
+                                        "metadata": entry, "text": text[:40000]}, "screen", budget=self.budget)
+            except CapReached:
+                raise
+            except Exception as exc:
+                self.log(f"  {z['id']} screen: {type(exc).__name__}: {str(exc)[:200]}")
+                continue
+            failures = screen_failures(result)
+            z["processing"]["screen"] = result
+            z["processing"]["requests_used"] = z["processing"].get("requests_used", 0) + self.budget.used - before
+            if failures:
+                z["flags"] = list(dict.fromkeys(z.get("flags", []) + failures))
+                z["review"] = {"approved": False, "notes": "kept out by the screen"}
+            path.write_text(json.dumps(z, indent=1, ensure_ascii=False) + "\n")
+            self.log(f"screened {z['id']}: {'; '.join(failures) or 'ok'}")
+            done.append({"id": z["id"], "title": z["title"], "status": "excluded" if failures else "screened"})
+        return done
 
     def flags(self, w: dict, sources: str) -> list[str]:
         flags = list(w["entry"].get("flags", []))
@@ -412,7 +472,8 @@ class Job:
             "review": {"approved": not w.get("flags"), "notes": ""},
             "processing": {"model": self.config.model, "requests_used": w.get("requests_used", 0),
                            "processed_at": _now(), "zine_check": syn["is_zine"],
-                           "ungrounded_dropped": syn.get("ungrounded_dropped", [])},
+                           "ungrounded_dropped": syn.get("ungrounded_dropped", []),
+                           "screen": w.get("screen")},
         }
         self.library.mkdir(parents=True, exist_ok=True)
         (self.library / f"{entry['id']}.json").write_text(json.dumps(record, indent=1, ensure_ascii=False) + "\n")
@@ -450,6 +511,7 @@ def run(today: date | None = None, ia: IAClient | None = None, config: Config | 
     while len(queue) < limit and fresh:
         queue.append(fresh.pop())
     try:
+        report["screened"] = job.screen_library()
         for item in queue:
             if budget.remaining == 0:
                 break

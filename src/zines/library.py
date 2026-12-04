@@ -22,6 +22,10 @@ def load_all(path: Path) -> list[dict]:
 
 
 def publishable(z: dict) -> bool:
+    """Published when it passed the owner's screen (hate speech, right-wing politics) and has no
+    flags, or a human approved its flags."""
+    if not z.get("processing", {}).get("screen"):
+        return False
     return bool(z.get("review", {}).get("approved")) or not z.get("flags")
 
 

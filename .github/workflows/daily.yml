@@ -1,7 +1,8 @@
 name: daily
 
-# Reads and translates up to 4 zines per day on the `review` branch. Nothing is published here:
-# finished zines reach main (and the site) only when a human merges the weekly pull request.
+# Reads, screens and translates zines on `main`, then redeploys the site. Finished zines publish
+# automatically when they pass the screen (no hate speech, no right-wing politics) and have no
+# other flags (explicit content, personal info, ...). Flagged zines stay hidden until approved.
 on:
   schedule:
     # GitHub sometimes delays or skips scheduled runs, so there is a backup time. A second run the
@@ -12,9 +13,10 @@ on:
 
 permissions:
   contents: write
+  actions: write  # to start the pages workflow (pushes made with GITHUB_TOKEN don't trigger it)
 
 concurrency:
-  group: review-branch
+  group: daily
   cancel-in-progress: false
 
 jobs:
@@ -24,16 +26,10 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - name: Switch to the review branch
+      - name: Set the commit author
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if git ls-remote --exit-code --heads origin review >/dev/null; then
-            git checkout -B review origin/review
-            git merge --no-edit origin/main
-          else
-            git checkout -b review
-          fi
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -47,16 +43,23 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           APP_PROVIDER: gemini
         run: make daily
-      - name: Commit to the review branch
+      - name: Commit to main
+        id: commit
         # Always save progress and the request ledger, even if a step above failed.
         if: ${{ always() }}
         run: |
           git add data/ library/
           if git diff --cached --quiet; then
-            echo "Nothing new."
-          else
-            git commit -m "daily: $(date -u +%Y-%m-%d)"
+            echo "Nothing new."; exit 0
           fi
-          git push origin review
+          git commit -m "daily: $(date -u +%Y-%m-%d)"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          echo "published=true" >> "$GITHUB_OUTPUT"
+      - name: Redeploy the site
+        if: ${{ always() && steps.commit.outputs.published == 'true' }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run pages.yml --ref main
     env:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

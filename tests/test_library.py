@@ -24,6 +24,7 @@ def zine(zid, original="es", languages=None, topics=("Music & Punk",), vibes=("g
         "pages": [{"n": 1, "label": "0", "image": "https://iiif.test/image/x", "width": 10, "height": 14}],
         "text": {lang: ["t"] for lang in langs}, "flags": list(flags),
         "review": {"approved": (not flags) if approved is None else approved, "notes": ""},
+        "processing": {"screen": {"hate": {"found": False, "reason": ""}, "right_wing": {"found": False, "reason": ""}}},
     }
     z.update(kw)
     return z

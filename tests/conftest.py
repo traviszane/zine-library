@@ -194,6 +194,7 @@ class ScriptedGemini:
         self.about = about
         self.fail_prompts = set(fail_prompts)
         self.untranslated_notes: set[str] = set()
+        self.screen = {"hate": {"found": False, "reason": ""}, "right_wing": {"found": False, "reason": ""}}
         self.short_translations = 0  # the next N translate replies stop after half the pages
         self.calls: list[tuple[str, int]] = []  # (prompt_name, n_images)
         self.prompts: list[str] = []
@@ -222,6 +223,8 @@ class ScriptedGemini:
                 "description_en": "A punk fanzine from Rosario.", "about_en": self.about,
                 "description_original": "Un fanzine punk de Rosario.", "about_original": "Hecho en Rosario en 1999.",
             })
+        if prompt_name == "screen":
+            return json.dumps(self.screen)
         if prompt_name == "translate":
             target = re.search(r"into (.+?)\.\n", prompt).group(1)
             pages_json = prompt.split("Pages (JSON):\n", 1)[1].split("\n\nReturn JSON", 1)[0]

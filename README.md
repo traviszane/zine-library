@@ -23,10 +23,11 @@ arrow keys, and the original scan, the translation, side by side or overlaid.
    About note from facts in the zine and its metadata only. It then translates the zine into English,
    Spanish, Portuguese, French, German, Italian, Japanese, Chinese, Korean and Arabic, one language per
    request. A hard cap of 100 Gemini requests per day applies, and unfinished work waits for the next run.
-3. **Review** (Sundays): finished zines collect on the `review` branch and arrive as one pull request
-   per week with a summary. Merging it publishes them. Anything flagged (explicit, hateful or personal
+3. **Screen**: before translation, one more request checks each zine for hate speech and for
+   right-wing politics; those zines are left out. Anything else flagged (explicit or personal
    content, unclear licenses, doubtful zine checks, ungrounded facts) stays hidden until approved.
-4. **Publish**: GitHub Pages builds the static site and JSON feed from `main`.
+4. **Publish**: after each daily run, zines that passed go live; GitHub Pages builds the static site
+   and JSON feed from `main`.
 
 Scans are never copied. The reader loads them from the Internet Archive's IIIF service. It requests
 only the pages on screen plus the next spread, at screen-sized resolutions, and lets the browser cache

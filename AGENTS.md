@@ -9,8 +9,8 @@ Gemini CLI, Codex, Cursor, etc.). `CLAUDE.md` only imports this file. Keep this 
 anywhere in the world, in their language. A collector finds openly licensed zines on the Internet
 Archive and catalogs their metadata. A daily job has Gemini read the page scans, check that each item
 really is an independent zine, pick topics and vibes, write a grounded "About this zine" note, and
-translate everything into ten languages. Finished zines wait on the `review` branch and arrive as one
-pull request per week; merging publishes them. The output is a static site on GitHub Pages: a
+translate everything into ten languages. A screen keeps out hate speech and right-wing politics, and
+anything else flagged is held; everything that passes publishes automatically after each daily run. The output is a static site on GitHub Pages: a
 language/topic/vibe shuffle and a booklet reader that loads scans from the Internet Archive's IIIF
 service. It also publishes a documented JSON feed and a read-only MCP server. It costs $0 to run on the
 Gemini free tier, under a daily request cap.
@@ -24,7 +24,7 @@ make setup    # create .venv, install, enable pre-commit test hook
 make test     # all tests, offline
 make collect  # search the Internet Archive -> data/catalog/ (incremental, polite)
 make daily    # read + translate until the daily cap, up to 10 zines (needs APP_PROVIDER=gemini; fake = dry run)
-make summary  # weekly pull request body for zines not yet on origin/main
+make summary  # summary of zines added since a git ref (zines summary --base <ref>)
 make build    # site + JSON feed -> _site/
 make serve    # build, then serve _site/ at http://localhost:8000
 make preview  # local review: also shows held zines, marked
@@ -48,7 +48,7 @@ Real AI calls: `cp .env.example .env`, add `GEMINI_API_KEY`, then prefix a comma
 | `src/zines/geo.py` | Language and country normalization (pycountry) |
 | `src/zines/collect.py` | `zines collect`: search → license → non-zine filter → IIIF check → catalog |
 | `src/zines/daily.py` | `zines daily`: reading → synthesis + grounding → translation, with queue and cap |
-| `src/zines/weekly.py` | Weekly pull request summary |
+| `src/zines/weekly.py` | Summary of zines added since a git ref (`zines summary`) |
 | `src/zines/library.py` | Published zines: per-language counts, shuffle, search |
 | `src/zines/site.py` | `zines build`: static site + JSON feed into `_site/` |
 | `src/zines/mcp_server.py` | MCP tools `random_zine` and `search_zines` (read-only) |
@@ -60,7 +60,7 @@ Real AI calls: `cp .env.example .env`, add `GEMINI_API_KEY`, then prefix a comma
 | `data/catalog/` | `candidates.jsonl` (accepted metadata), `rejected.jsonl` (ids + reasons), `collect_report.json` |
 | `data/work/` | Per-zine processing state; the queue for unfinished work |
 | `data/usage/` | Gemini requests per day (`requests.json`) and a log of every run (`runs.jsonl`) |
-| `library/zines/` | Finished zines (one JSON each). On `main` = published; on `review` = awaiting the weekly merge |
+| `library/zines/` | Finished zines (one JSON each). Published if screened and unflagged (or approved); see `library.publishable` |
 | `evals/` | `examples.jsonl` and `run_eval.py` |
 | `tests/` | pytest suite; fakes for the Internet Archive and Gemini in `conftest.py`; no network |
 | `.agents/skills/` | Agent Skills; `.claude/skills` is a symlink to it |
@@ -77,9 +77,10 @@ Real AI calls: `cp .env.example .env`, add `GEMINI_API_KEY`, then prefix a comma
 4. **Tests must pass before every commit.** Run `make test`. The pre-commit hook enforces this
    once `make setup` has run. Tests never touch the network; use the fakes in `tests/conftest.py`.
 5. **No scraping of LinkedIn, X or Reddit**, by any method.
-6. **Nothing posts publicly without human approval.** The daily job writes only to the `review`
-   branch. Zines reach `main` (and the site) only when the owner merges the weekly pull request.
-   Flagged zines stay hidden until a human sets `"review": {"approved": true}`.
+6. **Auto-publishing, with a screen.** The owner chose (2026-12-04) to publish finished zines without
+   reviewing each one. A zine publishes only if it passed the screen (rule 14) and has no flags.
+   Flagged zines stay hidden until a human sets `"review": {"approved": true}`. Nothing else posts
+   publicly without the owner's say-so.
 7. **Private data never goes in the repo.** Secrets live in `.env` (gitignored) and GitHub Actions
    secrets. Personal files go in `private/`. Never print or log API keys.
 8. Models and paths are set in `config.toml`, never hard-coded.
@@ -97,8 +98,13 @@ Real AI calls: `cp .env.example .env`, add `GEMINI_API_KEY`, then prefix a comma
     `daily.ground_origin` enforces this in code; don't weaken it.
 13. **Daily cap:** `[budget].daily_requests` (default 100) counts every Gemini attempt, retries
     included. The owner's other projects share the same free allowance. Unfinished work is queued.
-14. **Content check:** explicit, hateful or personal-information content is flagged and held, never
-    auto-published.
+14. **Content check and screen:** the reading step flags explicit, hateful or personal-information
+    content (held, never auto-published). The owner's screen (`prompts/screen.md`, one text-only
+    request after synthesis, before translation) keeps out hate speech (racist, anti-Black,
+    anti-immigrant, antisemitic, homophobic, transphobic, misogynist...) and zines advocating
+    Republican, conservative, right-wing, nationalist or reactionary politics. Excluded zines are
+    never translated or published. Zines finished before the screen existed are screened at the
+    start of the next run and stay unpublished until then. Don't weaken the screen.
 15. **Courtesy to the Internet Archive:** a descriptive User-Agent, a delay between requests, honor
     Retry-After. On the site: lazy-load only the pages on screen plus the next spread, use
     screen-sized images, show a "view this page on the Internet Archive" link when an image fails,
@@ -141,23 +147,27 @@ Per zine, with state in `data/work/<id>.json`:
    a one-line description, and the About note in English and the original language. Origin values
    not found in the sources are blanked. About notes that mention unverified years are flagged.
    `not_zine` → rejected before translation.
+2b. **Screen** (`screen`, text only): hate speech or right-wing politics → `excluded` before
+   translation.
 3. **Translation** (`translate`): one request per target language except the original. The pages
    are split into parts only when the estimated output (`chars / chars_per_token`) would exceed
    `output_fill × max_output_tokens`.
-4. The result goes to `library/zines/<id>.json`, with `flags` and `review.approved` (false when flagged).
+4. The result goes to `library/zines/<id>.json`, with `flags`, `review.approved` (false when
+   flagged) and `processing.screen`.
 
-A typical 20-page zine uses 4 + 1 + 1 + 9 = 15 requests (reading + synthesis + notes + 9 translations).
+A typical 20-page zine uses 4 + 1 + 1 + 1 + 9 = 16 requests (reading + synthesis + screen + notes +
+9 translations). Partial translation replies are kept; the missing pages become a new part.
 
 ## Branches and publishing
 
-- `daily.yml` (13:00 UTC): checks out `review` (merging `main` into it), runs `make collect` and
-  `make daily`, and commits `data/` and `library/` to `review`.
-- `weekly.yml` (Sundays 16:00 UTC): if `review` has new zines, opens or updates ONE pull request
-  `review → main`, using `zines summary` as the body.
-- `pages.yml` (push to `main`): `make test && make build`, then deploys `_site/` to GitHub Pages.
+- `daily.yml` (13:17 UTC, backup 21:43 UTC): runs `make collect` and `make daily` on `main`,
+  commits `data/` and `library/` to `main` (always, even after a failed step, so the request ledger
+  is kept), then starts `pages.yml` (pushes made with `GITHUB_TOKEN` don't trigger it).
+- `pages.yml` (push to `main` or started by `daily.yml`): `make test && make build`, then deploys
+  `_site/` to GitHub Pages.
 - `test.yml`: `make setup && make test` on every push and pull request.
 
-To approve a held zine, edit `library/zines/<id>.json` on `review` and set
+To approve a held zine, edit `library/zines/<id>.json` on `main` and set
 `"review": {"approved": true, "notes": "why"}`. To drop one, delete the file.
 
 ## MCP server
