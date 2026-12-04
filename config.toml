@@ -99,8 +99,9 @@ user_agent = "zine-library-collector/0.1 (+https://github.com/traviszane/zine-li
 # - printed contact info (mailing addresses, band phone numbers) is normal in zines and already
 #   public on the Internet Archive;
 # - the reading step's "hateful" flag is a rough first pass; the screen (prompts/screen.md) makes
-#   the call, and "screen:" flags always hold.
-non_blocking_flags = ["content: personal info", "content: hateful"]
+#   the call, and "screen:" flags always hold;
+# - explicit content publishes (the owner's choice; zines are an adult, uncensored medium).
+non_blocking_flags = ["content: personal info", "content: hateful", "content: explicit"]
 
 [site]
 url = "https://zineroom.traviszane.com/"

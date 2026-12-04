@@ -99,8 +99,8 @@ Real AI calls: `cp .env.example .env`, add `GEMINI_API_KEY`, then prefix a comma
 13. **Daily cap:** `[budget].daily_requests` (default 100) counts every Gemini attempt, retries
     included. The owner's other projects share the same free allowance. Unfinished work is queued.
 14. **Content check and screen:** the reading step flags explicit, hateful or personal-information
-    content. Explicit content is held; personal-info (printed contact details) and the reading step's
-    rough "hateful" flag don't hold (`[publish].non_blocking_flags`). The owner's screen (`prompts/screen.md`, one text-only
+    content. None of these hold a zine (`[publish].non_blocking_flags`, the owner's choice): explicit
+    content and printed contact details publish, and the rough "hateful" flag defers to the screen. The owner's screen (`prompts/screen.md`, one text-only
     request after synthesis, before translation) makes the hate call: it keeps out explicit, harmful
     hate speech (not a stray slur in crude humor or parody) (racist, anti-Black,
     anti-immigrant, antisemitic, homophobic, transphobic, misogynist...) and zines advocating
