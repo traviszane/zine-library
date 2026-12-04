@@ -1,6 +1,6 @@
 {
  "id": "EvolucionariaRevolucionariaNo.8_759",
- "status": "failed",
+ "status": "translating",
  "started_at": "2026-12-01T10:42:15+00:00",
  "entry": {
   "id": "EvolucionariaRevolucionariaNo.8_759",
@@ -335,12 +335,14 @@
    "about": "نُشر هذا المجلد بواسطة B في بوينس آيرس، الأرجنتين في فبراير 2010. وهو يجمع تأملات وشعراً لكتاب من بينهم لورينزو غارسيا فيغا، وباولو فيرنو، وساك كيرواك."
   }
  },
- "errors": {
-  "translate:ko:0": [
-   "model returned pages [1, 2, 3] for requested [1, 2, 3, 4]",
-   "model returned pages [1, 2, 3] for requested [1, 2, 3, 4]",
-   "model returned pages [1, 2, 3] for requested [1, 2, 3, 4]",
-   "2026-12-03T16:23:58+00:00 RateLimitError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
-  ]
- }
+ "past_errors": [
+  {
+   "translate:ko:0": [
+    "model returned pages [1, 2, 3] for requested [1, 2, 3, 4]",
+    "model returned pages [1, 2, 3] for requested [1, 2, 3, 4]",
+    "model returned pages [1, 2, 3] for requested [1, 2, 3, 4]",
+    "2026-12-03T16:23:58+00:00 RateLimitError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+   ]
+  }
+ ]
 }
