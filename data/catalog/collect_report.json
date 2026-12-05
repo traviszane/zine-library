@@ -1,23 +1,23 @@
 {
-  "qualified": 1595,
-  "rejected": 2939,
+  "qualified": 1724,
+  "rejected": 3210,
   "by_license": {
-    "Public Domain Mark": 421,
-    "CC BY-NC-SA 4.0": 371,
-    "CC0 1.0 (public domain dedication)": 302,
-    "CC BY-NC 4.0": 149,
-    "CC BY-SA 4.0": 92,
-    "CC BY-NC-SA 3.0": 74,
-    "CC BY 3.0": 61,
-    "CC BY 4.0": 60,
-    "CC BY-NC 3.0": 33,
-    "CC BY-SA 3.0": 24,
+    "Public Domain Mark": 468,
+    "CC BY-NC-SA 4.0": 390,
+    "CC0 1.0 (public domain dedication)": 321,
+    "CC BY-NC 4.0": 167,
+    "CC BY-SA 4.0": 105,
+    "CC BY-NC-SA 3.0": 78,
+    "CC BY 4.0": 62,
+    "CC BY 3.0": 62,
+    "CC BY-NC 3.0": 38,
+    "CC BY-SA 3.0": 25,
     "CC BY-NC-SA 2.5": 5,
     "CC BY 2.0": 2,
     "CC BY-SA 2.5": 1
   },
   "by_country": {
-    "(unknown)": 1511,
+    "(unknown)": 1640,
     "Argentina": 75,
     "United States": 4,
     "Canada": 2,
@@ -26,16 +26,16 @@
     "United Kingdom": 1
   },
   "by_language": {
-    "English": 742,
-    "(unknown)": 279,
-    "Spanish": 261,
-    "Indonesian": 96,
-    "Catalan": 48,
+    "English": 828,
+    "(unknown)": 300,
+    "Spanish": 263,
+    "Indonesian": 103,
+    "Catalan": 51,
     "Italian": 31,
-    "German": 27,
-    "Portuguese": 26,
+    "German": 30,
+    "Portuguese": 29,
     "Ukrainian": 20,
-    "French": 9,
+    "French": 10,
     "Polish": 8,
     "Finnish": 7,
     "Danish": 5,
@@ -43,14 +43,14 @@
     "Russian": 4,
     "Czech": 4,
     "Santali": 3,
+    "Romanian": 3,
     "Tamil": 3,
     "Arabic": 2,
+    "Chinese (Simplified)": 2,
+    "Modern Greek (1453-)": 2,
     "Japanese": 2,
-    "Romanian": 2,
     "Dutch": 2,
     "Tibetan": 1,
-    "Chinese (Simplified)": 1,
-    "Modern Greek (1453-)": 1,
     "Basque": 1,
     "Korean": 1,
     "Malay (macrolanguage)": 1,
@@ -227,30 +227,55 @@
       "flags": [
         "license: jurisdiction-ported license (us); check its terms"
       ]
+    },
+    {
+      "id": "TheWindScrolls1",
+      "title": "The Wind Scrolls #1",
+      "flags": [
+        "license: jurisdiction-ported license (de); check its terms"
+      ]
+    },
+    {
+      "id": "TheySavedReagansBrain",
+      "title": "They saved Reagan's brain",
+      "flags": [
+        "license: jurisdiction-ported license (us); check its terms"
+      ]
+    },
+    {
+      "id": "Treaba1",
+      "title": "TREABA # 1",
+      "flags": [
+        "license: jurisdiction-ported license (ro); check its terms"
+      ]
     }
   ],
   "rejection_reasons": {
-    "NoDerivatives license": 2317,
-    "page count outside 4-80": 427,
-    "no IIIF manifest": 112,
+    "NoDerivatives license": 2550,
+    "page count outside 4-80": 450,
+    "no IIIF manifest": 125,
     "non-zine term": 46,
-    "unknown Creative Commons license type": 32,
+    "unknown Creative Commons license type": 34,
     "IIIF page image did not load": 5
   },
   "this_run": {
-    "rejected: NoDerivatives license": 329,
-    "rejected: page count 112 outside 4-80": 2,
-    "rejected: page count 1 outside 4-80": 5,
-    "accepted": 50,
-    "rejected: page count 2 outside 4-80": 2,
-    "rejected: no IIIF manifest": 6,
-    "rejected: page count 108 outside 4-80": 1,
+    "rejected: NoDerivatives license": 233,
+    "accepted": 129,
+    "rejected: page count 2 outside 4-80": 5,
+    "rejected: page count 1 outside 4-80": 8,
     "rejected: page count 92 outside 4-80": 1,
-    "rejected: page count 114 outside 4-80": 1,
+    "rejected: no IIIF manifest": 13,
     "rejected: page count 122 outside 4-80": 1,
-    "rejected: page count 89 outside 4-80": 1,
-    "rejected: page count 1167 outside 4-80": 1
+    "rejected: page count 104 outside 4-80": 1,
+    "rejected: page count 88 outside 4-80": 1,
+    "rejected: page count 100 outside 4-80": 1,
+    "rejected: page count 358 outside 4-80": 1,
+    "rejected: unknown Creative Commons license type": 2,
+    "rejected: page count 114 outside 4-80": 1,
+    "rejected: page count 3 outside 4-80": 1,
+    "rejected: page count 82 outside 4-80": 1,
+    "rejected: page count 102 outside 4-80": 1
   },
-  "ia_requests_this_run": 155,
-  "generated_at": "2026-12-05T03:17:02+00:00"
+  "ia_requests_this_run": 358,
+  "generated_at": "2026-12-05T21:50:18+00:00"
 }
