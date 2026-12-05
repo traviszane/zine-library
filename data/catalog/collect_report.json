@@ -1,23 +1,23 @@
 {
-  "qualified": 1545,
-  "rejected": 2589,
+  "qualified": 1595,
+  "rejected": 2939,
   "by_license": {
-    "Public Domain Mark": 407,
-    "CC BY-NC-SA 4.0": 365,
-    "CC0 1.0 (public domain dedication)": 291,
-    "CC BY-NC 4.0": 140,
-    "CC BY-SA 4.0": 91,
-    "CC BY-NC-SA 3.0": 70,
+    "Public Domain Mark": 421,
+    "CC BY-NC-SA 4.0": 371,
+    "CC0 1.0 (public domain dedication)": 302,
+    "CC BY-NC 4.0": 149,
+    "CC BY-SA 4.0": 92,
+    "CC BY-NC-SA 3.0": 74,
     "CC BY 3.0": 61,
-    "CC BY 4.0": 56,
-    "CC BY-NC 3.0": 32,
+    "CC BY 4.0": 60,
+    "CC BY-NC 3.0": 33,
     "CC BY-SA 3.0": 24,
     "CC BY-NC-SA 2.5": 5,
     "CC BY 2.0": 2,
     "CC BY-SA 2.5": 1
   },
   "by_country": {
-    "(unknown)": 1461,
+    "(unknown)": 1511,
     "Argentina": 75,
     "United States": 4,
     "Canada": 2,
@@ -26,14 +26,14 @@
     "United Kingdom": 1
   },
   "by_language": {
-    "English": 719,
-    "(unknown)": 267,
-    "Spanish": 259,
-    "Indonesian": 88,
+    "English": 742,
+    "(unknown)": 279,
+    "Spanish": 261,
+    "Indonesian": 96,
     "Catalan": 48,
     "Italian": 31,
-    "Portuguese": 25,
-    "German": 24,
+    "German": 27,
+    "Portuguese": 26,
     "Ukrainian": 20,
     "French": 9,
     "Polish": 8,
@@ -56,7 +56,8 @@
     "Malay (macrolanguage)": 1,
     "Hu": 1,
     "Swedish": 1,
-    "Friulian": 1
+    "Friulian": 1,
+    "Bosnian": 1
   },
   "flagged_for_review": [
     {
@@ -212,62 +213,44 @@
       "flags": [
         "license: jurisdiction-ported license (se); check its terms"
       ]
+    },
+    {
+      "id": "SpelunkingShouldBeAHighSchoolSport",
+      "title": "Spelunking should be a high school sport",
+      "flags": [
+        "license: jurisdiction-ported license (us); check its terms"
+      ]
+    },
+    {
+      "id": "StealThisZine",
+      "title": "Steal this zine",
+      "flags": [
+        "license: jurisdiction-ported license (us); check its terms"
+      ]
     }
   ],
   "rejection_reasons": {
-    "NoDerivatives license": 1988,
-    "page count outside 4-80": 412,
-    "no IIIF manifest": 106,
+    "NoDerivatives license": 2317,
+    "page count outside 4-80": 427,
+    "no IIIF manifest": 112,
     "non-zine term": 46,
     "unknown Creative Commons license type": 32,
     "IIIF page image did not load": 5
   },
   "this_run": {
-    "rejected: page count 116 outside 4-80": 4,
-    "rejected: page count 112 outside 4-80": 8,
-    "rejected: page count 104 outside 4-80": 6,
-    "rejected: page count 122 outside 4-80": 3,
-    "rejected: page count 106 outside 4-80": 10,
-    "rejected: page count 124 outside 4-80": 5,
-    "rejected: page count 102 outside 4-80": 5,
-    "rejected: page count 118 outside 4-80": 4,
-    "rejected: page count 98 outside 4-80": 3,
-    "rejected: page count 134 outside 4-80": 3,
-    "rejected: page count 130 outside 4-80": 3,
-    "rejected: page count 166 outside 4-80": 1,
-    "rejected: page count 94 outside 4-80": 3,
-    "rejected: page count 100 outside 4-80": 2,
-    "rejected: page count 108 outside 4-80": 5,
-    "rejected: page count 96 outside 4-80": 4,
-    "rejected: page count 126 outside 4-80": 3,
-    "rejected: page count 114 outside 4-80": 5,
-    "rejected: page count 140 outside 4-80": 3,
-    "rejected: page count 158 outside 4-80": 2,
-    "rejected: page count 156 outside 4-80": 1,
-    "rejected: page count 146 outside 4-80": 1,
-    "rejected: page count 152 outside 4-80": 2,
-    "rejected: page count 110 outside 4-80": 1,
-    "rejected: page count 136 outside 4-80": 1,
-    "rejected: page count 148 outside 4-80": 1,
-    "rejected: page count 142 outside 4-80": 1,
-    "rejected: page count 132 outside 4-80": 2,
-    "rejected: page count 150 outside 4-80": 1,
-    "rejected: page count 138 outside 4-80": 1,
-    "rejected: page count 109 outside 4-80": 1,
-    "rejected: NoDerivatives license": 156,
-    "accepted": 122,
-    "rejected: unknown Creative Commons license type": 1,
-    "rejected: no IIIF manifest": 9,
-    "rejected: page count 3 outside 4-80": 1,
-    "rejected: page count 153 outside 4-80": 1,
-    "rejected: page count 205 outside 4-80": 1,
-    "rejected: page count 1 outside 4-80": 6,
-    "rejected: page count 82 outside 4-80": 1,
-    "rejected: page count 120 outside 4-80": 1,
-    "rejected: page count 105 outside 4-80": 1,
-    "rejected: page count 2 outside 4-80": 4,
-    "rejected: page count 196 outside 4-80": 1
+    "rejected: NoDerivatives license": 329,
+    "rejected: page count 112 outside 4-80": 2,
+    "rejected: page count 1 outside 4-80": 5,
+    "accepted": 50,
+    "rejected: page count 2 outside 4-80": 2,
+    "rejected: no IIIF manifest": 6,
+    "rejected: page count 108 outside 4-80": 1,
+    "rejected: page count 92 outside 4-80": 1,
+    "rejected: page count 114 outside 4-80": 1,
+    "rejected: page count 122 outside 4-80": 1,
+    "rejected: page count 89 outside 4-80": 1,
+    "rejected: page count 1167 outside 4-80": 1
   },
-  "ia_requests_this_run": 410,
-  "generated_at": "2026-12-04T21:55:41+00:00"
+  "ia_requests_this_run": 155,
+  "generated_at": "2026-12-05T03:17:02+00:00"
 }

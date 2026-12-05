@@ -450,14 +450,160 @@
    "height": 1651
   }
  ],
- "batches": {},
+ "batches": {
+  "0": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "The text explicitly states it is a collection of zines produced in Cincinnati."
+   },
+   "topics": [
+    "Art & Comics",
+    "Politics & DIY"
+   ],
+   "vibes": [
+    "weird",
+    "funny",
+    "chaotic"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "Cincinnati",
+    "country": "",
+    "year": "1991",
+    "evidence": [
+     "page 3: 'NutKnee Reader is a collection of Cincy zines and articles from the early 1990s'",
+     "catalog metadata: 'year': '1991'"
+    ]
+   },
+   "facts": [
+    "Page 3 states that NutKnee Reader is a collection of Cincy zines and articles from the early 1990s, published in the Clifton Kinko's.",
+    "Page 3 mentions the zine Rat Fancy.",
+    "Page 3 mentions Real, True, Secret, Wicked, Naughty Confessions.",
+    "Page 3 mentions the experimental literary zine Evil Dog from Cincinnati.",
+    "Page 4 shows The Fundamentalist Reader subtitled A Show of Support for Christian Artists.",
+    "Page 5 and 6 feature the comic strip Handy Pants by Victor Voyeur."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "1": "[collage cover art] NutKnee Reader",
+    "2": "[drawing of a person saying 'BED WETTING'] BEDWETTING [advertisement and coupon for Pacific Research International, San Rafael, California 94904]",
+    "3": "NutKnee Reader is a collection of Cincy zines and articles from the early 1990s, published in the Clifton Kinko's. - Fundmentalist Reader - Rat Fancy - Real, True, Secret, Wicked, Naughty Confessions Evil Dog excerpt: Evil Dog was an offbeat, experimental literary zine from Cincinnati. Two members of the NutKnee team had a couple of submissions in ED. https://www.citybeat.com/news/steve-libbey-12224456/ NutKnee editor, in a similar vein as the artwork in these zine, had a submission included in an issue of the Utne Reader.",
+    "4": "The FUNDAMENTALIST READER [drawing] A Show of Support for Christian Artists",
+    "5": "[handwritten] Handy Pants - Victor Voyeur [cartoon panel and text]",
+    "6": "[handwritten] Handy Pants - Victor Voyeur [cartoon panels and dialogue bubbles] 6"
+   }
+  },
+  "1": {
+   "language": "eng",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is an independently produced photocopied humor and comics zine from the 1990s."
+   },
+   "topics": [
+    "Art & Comics",
+    "Food & Culture"
+   ],
+   "vibes": [
+    "funny",
+    "weird",
+    "chaotic"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "1991",
+    "evidence": [
+     "metadata: 'year': '1991'"
+    ]
+   },
+   "facts": [
+    "Page 7 states Dickard C. Matterly is the editor.",
+    "Page 7 lists Victor Voyeur as the sports editor.",
+    "Page 7 lists Souse, Please as the food critic.",
+    "Page 7 lists Cherrakee Hoosier as the graphic designer.",
+    "Page 8 lists the address for Super X-Mas as State Rt. 126 at Reading, 10400 Reading Road.",
+    "Page 12 indicates Souse, Please created the comic 'My, We're Mod!'."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": true,
+    "notes": "Page 7 lists a phone number (281-5134) for placing ads."
+   },
+   "texts": {
+    "7": "[Drawing of three drummers and a headshot portrait of Dickard C. Matterly] \nDICKARD C. MATTERLY\n\nHello fundamentalist reader:\nAs editor, I want to thank you\nfor your support of Cincy's\nonly moral voice! I know you'll\nenjoy this issue (the third) chock full\nof good-family reading. (Although, the\narticle we promised last month\non 'Buz Luken's Camp for Juvenile\nDelinquent Girls' has been canceled;)\nincluding the Easter story 'Here Comes\nSt. Peter Cottontail.')\nAlso remember since we are a\nlow-priced publication, please\nsupport our advertisers. Enjoy.\n\nSincerely,\nDickard C. Matterly\nEditor\n\nP.S. The staff also includes\nSPORTS EDITOR: Victor Voyeur\nFood CRITIC: Souse, Please\nGRAPHIC DESIGN: CHERRAKEE\nHooSIER\nP.P.S. TO PLACE ADS\nCall me 281-5134\nat #3\n[Drawing of a deer in the forest] \n1",
+    "8": "CORN-ART:\n[Collage of various drawings and text clippings, including 'THAT'S ART NATHAN', 'ART & AG', 'I THINK YOU'RE NUTS, TY.', 'ART', 'PAGE DON TRUMP BUYS 42 ACRE ART SCULPTURE...']\nPLUS: HOW TO TELL YOUR MONEY FROM MANURE... BY E. SWILL LUCE...\nWHAT'S HOT IN POST-MOD HORTICULTURE...\nAT THAT RATE OF EXCHANGE, SCREW CORN.\n\n[Advertisement box for Super X-Mas with drawings of Santa Claus, a baby Jesus piñata, Christmas trees, and strings of popcorn]\nSUPER-X-MAS\nYou're Year-Round X-mas Store\nSTATE RT. 126 AT READING\n10400 READING ROAD\n(IN NORTHLAND CENTER)\n398-0511\nWe Accept The Credit\nFavored By Churches.",
+    "9": "[Title box with arrows] Flopping Wang, The Touching Rabbit in Touch The Money And Run! by Victor Voyeur\n\n[Panel] Flopping Wang, the Touching Rabbit is bored. He needs something new to Touch!\n\n[Panel] The General Store Has lots of things!\n\n[Panel] [Drawings of Jars and the Rabbit] JARS!\n\n[Panel] [Drawings of bags of flour and the rabbit] BAGS O' FLOUR!\n\n[Panel] [Drawings of produce and a hand pointing] PRODUCE!\n\n[Panel] Connie Sez, 'Follow the arrows, For Better Comprehension!'\n\n[Panel] Mr. Marmalade Doesn't Like To Have The Things In His Store Touched!\n\n[Bottom text] Flopping Wang - Victor Voyeur 2",
+    "10": "[Top panel] Flopping Wang Finds Money!\n\n[Panel] Connie Sez, 'Comics are a fun way to learn.'\n\n[Panel] Flopping Wang Has Something New to Touch! He will Touch the Money! All of the money! Every Bill!\n\n[Panel] BIRD SAYS: 'Buy Bread'\n\n[Panel] ANT SAYS: 'Buy Books'\n\n[Panel] BEAR SAYS: 'Buy Candy!'\n\n[Panel] Flopping Wang has touched all the money.\n\n[Panel] Flopping Wang, the Touching Rabbit, is bored. He needs something new to touch. THE END.\n\n[Bottom text] Flopping Wang - Victor Voyeur 4",
+    "11": "[Drawing of a woman's face with tongue sticking out and a tiny fairy flying with a magic wand] \nLil' Sunshine\n\nAnd the good fairy did plant the seeds of acid on the girl's tongue.\n\n[Speech bubble] Mighty Lemon Drops! Lime Spiders! Oooohhweeee! YEAH!\n\n[Text box] then... some creep put on a Butthole Surfers CD and she wigged out totally, man.\n\n[Drawing of a woman sitting on a chair and another person shouting] \n\n[Right text box] Alas, Lil' Sunshine cried psychedelic tears and listened to an old Debbie Gibson tape (hidden behind the Cure.)",
+    "12": "My, We're Mod!\n\n[Panel] Today on our show we have a hippie.\n[Speech bubble] Actually, we prefer to be called environmentalactivi...\n\n[Panel] [Speech bubble] So, Sunshine Lovebead, how often do you bathe?\n[Speech bubble] Not often, I bet.\n[Speech bubble] I have a bidet.\n\n[Panel] [Speech bubble] Actually, I wanted to discuss studies concerning equipment... slaughter of innocent whales and dolphins.\n[Speech bubble] STUDIES??! I WENT TO ART SCHOOL YOU KNOW!!\n[Small speech bubble] ME TOO!\n[Small speech bubble] ME TOO!\n\n[Panel] [Speech bubble] Every time you eat a tuna you kill... I love RAW TUNA!\n[Speech bubble] RAW TUNA IS SO PASSE!\n[Speech bubble] Oh really?\n\n[Panel] [Speech bubble] What's going on next week's show, Jan?\n[Speech bubble] Oh, some guy who buys his clothes from LL Bean!\n[Speech bubble] LL Bean?! Gross! Use...\n\n[Panel] [Speech bubble] That's all our time for today. Remember, an attitude is a terrible thing to waste!\n\n[Bottom text] BY SOUSE, PLEASE. 1"
+   }
+  },
+  "2": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "This is a photocopied independent DIY zine featuring crude comics, satire, and humor."
+   },
+   "topics": [
+    "Art & Comics",
+    "Food & Culture"
+   ],
+   "vibes": [
+    "weird",
+    "funny",
+    "gritty"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "1990",
+    "evidence": [
+     "page 15: 'Fall 1990'"
+    ]
+   },
+   "facts": [
+    "Page 15 states the publication is titled Rat Fancy and dated Fall 1990.",
+    "Page 17 is signed by Dickard Ratterly, Executive President of Ratary Inc., U.S. Council.",
+    "Page 18 features a comic strip titled Stickman by Marvy Pinkbottom © 1990."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "13": "Dr. G.V. Powell\n\"Baptize that bowl from evil poo!\"\nEVANGELIST PLUMBER\n[drawing of Dr. G.V. Powell with plunger and toilet throne]\n[text along right side] SATAN IN YOUR THRONE?\n[drawing of Elmer Fudd with a gun] SHINING EXAMPLES OF GOOD SPORTSMANSHIP.\n[speech bubble] Guns don't kill wabbits... PEOPLE KILL wabbits!\n[gun labeled] SMITH & WARNER BUGZI-MATIC",
+    "14": "[drawing of a rabbit looking at jars labeled JARS!]\n[drawing of a rat with a spiked collar]",
+    "15": "[collage headline] RAT FANCY\nStill A Cheap Publication .50 $ Fall 1990\n[drawing of two rats interacting with a milk carton and cheese]\n[handwritten caption] Victor Voyeur '90\n[caption] Dope-Pushing Despot\nGoes The American\nWay w/ Rat Fancy\n[caption] Check out the new column\nNutricious Rat Gourmet!",
+    "16": "RAT FANCY\nStill A Cheap Publication .50 $ Fall 1990\n[drawing of two rats interacting with a milk carton and cheese]\n[handwritten caption] Victor Voyeur '90\n[caption] Dope-Pushing Despot\nGoes The American\nWay w/ Rat Fancy\n[drawing of an evangelist and a mugshot]\n[caption] Check out the new column\nNutricious Rat Gourmet!",
+    "17": "Dickard Ratterly\nEx. President\nRatary Inc.\n\nFolks, face it! Rats have been maligned throughout man's history. Treated like rodents, rats have only one hero to look up to, and he's a common mouse. Mickey Mouse (a token mouse!) Rats are actually friendly, good-natured, and good to eat!\n\nDid you know the U.S. Quartermaster commissioned a survey that revealed 42 different societies in which people eat rat (\"Good to Eat\" Marvin Harris, 1965, Simon & Schuster). Rat really is the other white meat. Each year the government wastes millions of rats by exterminating them with chemicals like Warfarin. Science labs daily pitch 22,000 rats into incinerators like throwing the baby out with the acid bath.\n\nYou can help change a lot by eating high protein/low fat rat. Rats unlike cattle take up little room to grow therefore they aren't as harmful to the environment as cattle (i.e. Rainforest and prairie damage). In recent studies, rat has been shown to stop meat hunger in people of industrialized nations. Manuel Noriega has even worked out an early release program for himself by developing a Rat food group plan for third world countries (take a look on page 11).\n\nSo now that you are convinced Rats should be included as the fifth major food group... join the cause. Get a subscription to Rat Fancy, eat Rat, and be a part of America's fastest growing hobby, rat husbandry.\n\nSincerely,\nDickard Ratterly\nExecutive President of\nRatary Inc., U.S. Council\n[drawing of a rat with a spiked collar]",
+    "18": "Sub Galley Gossip\nINTERVIEW WITH THE FAT RAT\nCarl, Of Sub Galley,\nby Sunshine Smartass\n[handwritten text] IVANA DRINK! or, Every Body Snooze. \"CHA!\"\n[comic strip] STICKMAN BY MARVY PINKBOTTOM © 1990\n\"He rides a two-wheeler-\nand he drinks Johnnie Walker Red!\"\n[drawing of two young girls on a sofa]"
+   }
+  }
+ },
  "synthesis": null,
  "translations": {},
- "requests_used": 1,
- "updated_at": "2026-12-04T11:27:48+00:00",
+ "requests_used": 4,
+ "updated_at": "2026-12-05T03:18:01+00:00",
  "errors": {
   "read:0": [
    "2026-12-04T11:27:48+00:00 JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  ],
+  "fetch": [
+   "2026-12-05T03:18:01+00:00 HTTPStatusError: HTTP 400 for https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-s%2FNutKnee-Reader-portrait-s_jp2.zip%2FNutKnee-Reader-portrait-s_jp2%2FNutKnee-Reader-portrait-s_0021.jp2/full/!1400,1400/0/default.jpg"
   ]
  }
 }

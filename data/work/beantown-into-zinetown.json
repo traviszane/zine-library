@@ -1,0 +1,635 @@
+{
+ "id": "beantown-into-zinetown",
+ "status": "done",
+ "started_at": "2026-12-05T03:33:28+00:00",
+ "entry": {
+  "id": "beantown-into-zinetown",
+  "title": "Turning Beantown into Zinetown at Your Local Library",
+  "maker": "Runny",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "en",
+  "language_raw": "eng",
+  "year": "2025",
+  "date_raw": "2025-03-31T00:00:00Z",
+  "license": {
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "code": "cc0",
+   "name": "CC0 1.0 (public domain dedication)",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/beantown-into-zinetown",
+  "manifest_url": "https://iiif.archive.org/iiif/3/beantown-into-zinetown/manifest.json",
+  "page_count": 12,
+  "subjects": [
+   "libraries",
+   "archive",
+   "boston",
+   "somerville",
+   "massachusetts",
+   "watertown",
+   "zinemaking",
+   "zine",
+   "makerspace",
+   "library of thing",
+   "lending library",
+   "library"
+  ],
+  "collections": [
+   "zines_inbox",
+   "zines"
+  ],
+  "description_raw": "A zine about the libraries in greater Boston, and the resources they have that can help you create a zine. Learn about library of things, makerspaces, printing, hours, and more. This zine was created shortly before libraries were defunded; a note about that is on the front cover page.",
+  "flags": [],
+  "collected_at": "2026-11-29T21:41:42+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/beantown-into-zinetown%2FLibrary%20zine-%20reading%20order%204-10-25_jp2.zip%2FLibrary%20zine-%20reading%20order%204-10-25_jp2%2FLibrary%20zine-%20reading%20order%204-10-25_0000.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/beantown-into-zinetown%2FLibrary%20zine-%20reading%20order%204-10-25_jp2.zip%2FLibrary%20zine-%20reading%20order%204-10-25_jp2%2FLibrary%20zine-%20reading%20order%204-10-25_0001.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/beantown-into-zinetown%2FLibrary%20zine-%20reading%20order%204-10-25_jp2.zip%2FLibrary%20zine-%20reading%20order%204-10-25_jp2%2FLibrary%20zine-%20reading%20order%204-10-25_0002.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/beantown-into-zinetown%2FLibrary%20zine-%20reading%20order%204-10-25_jp2.zip%2FLibrary%20zine-%20reading%20order%204-10-25_jp2%2FLibrary%20zine-%20reading%20order%204-10-25_0003.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/beantown-into-zinetown%2FLibrary%20zine-%20reading%20order%204-10-25_jp2.zip%2FLibrary%20zine-%20reading%20order%204-10-25_jp2%2FLibrary%20zine-%20reading%20order%204-10-25_0004.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/beantown-into-zinetown%2FLibrary%20zine-%20reading%20order%204-10-25_jp2.zip%2FLibrary%20zine-%20reading%20order%204-10-25_jp2%2FLibrary%20zine-%20reading%20order%204-10-25_0005.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/beantown-into-zinetown%2FLibrary%20zine-%20reading%20order%204-10-25_jp2.zip%2FLibrary%20zine-%20reading%20order%204-10-25_jp2%2FLibrary%20zine-%20reading%20order%204-10-25_0006.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/beantown-into-zinetown%2FLibrary%20zine-%20reading%20order%204-10-25_jp2.zip%2FLibrary%20zine-%20reading%20order%204-10-25_jp2%2FLibrary%20zine-%20reading%20order%204-10-25_0007.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 9,
+   "label": "8",
+   "image": "https://iiif.archive.org/image/iiif/3/beantown-into-zinetown%2FLibrary%20zine-%20reading%20order%204-10-25_jp2.zip%2FLibrary%20zine-%20reading%20order%204-10-25_jp2%2FLibrary%20zine-%20reading%20order%204-10-25_0008.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 10,
+   "label": "9",
+   "image": "https://iiif.archive.org/image/iiif/3/beantown-into-zinetown%2FLibrary%20zine-%20reading%20order%204-10-25_jp2.zip%2FLibrary%20zine-%20reading%20order%204-10-25_jp2%2FLibrary%20zine-%20reading%20order%204-10-25_0009.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 11,
+   "label": "10",
+   "image": "https://iiif.archive.org/image/iiif/3/beantown-into-zinetown%2FLibrary%20zine-%20reading%20order%204-10-25_jp2.zip%2FLibrary%20zine-%20reading%20order%204-10-25_jp2%2FLibrary%20zine-%20reading%20order%204-10-25_0010.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 12,
+   "label": "11",
+   "image": "https://iiif.archive.org/image/iiif/3/beantown-into-zinetown%2FLibrary%20zine-%20reading%20order%204-10-25_jp2.zip%2FLibrary%20zine-%20reading%20order%204-10-25_jp2%2FLibrary%20zine-%20reading%20order%204-10-25_0011.jp2",
+   "width": 1651,
+   "height": 2550
+  }
+ ],
+ "batches": {
+  "0": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is a self-published, DIY guide about Boston-area library resources for zine makers."
+   },
+   "topics": [
+    "Politics & DIY",
+    "Personal & Diary"
+   ],
+   "vibes": [
+    "earnest",
+    "playful",
+    "urgent"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "Boston",
+    "country": "",
+    "year": "2025",
+    "evidence": [
+     "page 1: 'by Runny'",
+     "metadata: 'year: 2025'"
+    ]
+   },
+   "facts": [
+    "page 1: The zine is titled 'Turning Beantown into Zinetown at your local library' and was created by Runny.",
+    "page 2: The zine was created before March 14, prior to an executive order cutting funding to the Institute of Museum and Library Services.",
+    "page 3: The author researched 16 libraries in the Greater Boston area for this zine.",
+    "page 5: The zine includes a comparative pricing table for black-and-white and color printing across various Boston-area libraries."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "1": "[Drawing of lettering] TURNING BEANTOWN INTO ZINETOWN at your local library\na guide to Boston area library resources for zinemakers\nby Runny",
+    "2": "A huge thank you to the all of the librarians who helped me make this project happen by answering a million questions.\n\nThis zine was created before March 14, when Trump signed an executive order cutting funding to the Institute of Museum and Library Services. This will likely affect many programs and services covered in this zine.\n\nI have chosen to print it anyway, if for no other reason than for you to remember what was and what could be again.\n\nLibraries are worth saving. Call your senators and take political action if you are able to. Let the government know how valuable libraries are to us.",
+    "3": "You could say I'm something of a \"library enthusiast\"...\n\n[Photograph of a keychain with library cards]\n\nMy collection of library cards except Boston proper because for SOME reason they don't have keychains\n\nI make it a point to visit every library I can. As a zinemaker, I appreciate the resources they provide. As a member of society, I value the important work libraries do, and given the uncertainty of their future, I want to encourage everyone to show up for them. Libraries that get used are libraries that get funded.\n\nThis is starter guide to the Greater Boston area libraries, and how you can use them to make zines. I researched 16 libraries in the metroplex, not including 4 I left out to save space, because they didn't have much for zinemakers, though they were beautiful (Chelsea, Everett, Lynn, Beverly).\n\nDifferent libraries have different offerings and vibes. If you're able to travel a bit, there's so many cool things to see and use!",
+    "4": "HOURS\n[Drawing of a person looking at a closed sign]\nThe library branch closest to me closes by 6pm almost every day.\nDon't be like me! Know when and where to go!\nThe towns surrounding Boston have a main and maybe 1 or 2 other branches; I've only logged main branch hours here, so please make sure to double check!\n\nOPEN TIL 9PM MON-THURS:\nMalden\nMedford\nSomerville\nCambridge\nArlington\nWatertown*\nWaltham\nNewton\nNeedham\nBrookline\nMilton\nQuincy\nSalem\n\nOPEN TIL 8PM MON-THURS:\nSwampscott (8:30pm)\nBoston**\nDedham\n\nCLOSED SUNDAY:\nBoston (except Central)**\nDedham\nSwampscott\n\n* Watertown is the only one open til 9pm on Friday too!\n** Boston's Central branch is open Sun & til 8pm Mon-Thurs; however, Boston also has 25 other branches with a pattern that I wanted to include:\nBoston side branches:\nMon-Thurs: Open til 6pm, except 1x/wk, open til 8pm\nOpen Fri/Sat til 5pm, closed Sundays",
+    "5": "PRINTING\nMany libraries will let you bring your own paper to print on if you ask nicely. Colorful Astrobright covers are a time honored tradition!\n\n[Icon of B/W] B/W\n[Icon of Color] COLOR\nOTHER\nBoston .20 .60 $20/mo FREE printing\nMalden .15 N/A Cash only\nMedford .25 .25 Cash only\nSomerville .15 .30 $3/day free, cash only\nCambridge .15 N/A 25pgs/day free, cash only\nArlington .15 .30 -\nWatertown .10 .40 2 bw pages/day free\nWaltham .10 .25 $1/day free\nNewton .15 .25 $1.25/day free\nBrookline .15 .40 -\nNeedham .15 .15 25pgs free\nDedham .10 .10 10pg/day free\nMilton .15 .25 -\nQuincy .15 .40 -\nSwampscott .25 .50 -\nSalem .10 N/A -\n[Note: libraries are sorted vaguely by location & vibes]",
+    "6": "COMPUTERS & SOFTWARE\nIf you need a computer to work on zines, all libraries will have computers to use, but these have special access to programs:\n• Most makerspaces with computers have Adobe Photoshop/Indesign/Illustrator or similar installed.\n• BPL Central libary has Adobe products installed at the Kirstin Business Library & Innovation Center (KBLIC).\n• Needham has GIMP installed on their computers.\n\n[Drawing of a laptop]\n\nCHROMEBOOKS\nAs part of their Library of Things (more on that later), some libraries will let you check out Chromebooks. You probably can't download anything to them, and you may have to be a resident of that city. Many libraries will have accoutrements to go with them too!"
+   }
+  },
+  "1": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "This is a self-published, DIY guide about zines and library resources with handwritten styling and personal contact info."
+   },
+   "topics": [
+    "Art & Comics",
+    "Politics & DIY"
+   ],
+   "vibes": [
+    "playful",
+    "earnest",
+    "cozy"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "2025",
+    "evidence": [
+     "metadata: '2025'"
+    ]
+   },
+   "facts": [
+    "Page 11 and 12 provide the author's contact email as runnycrusty@gmail.com.",
+    "Page 12 provides the author's Instagram handle as @lovelyrunny.",
+    "Page 12 states the zine is a noncomprehensive guide to lesser-known offerings of greater Boston area libraries."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "7": "BROWSER SOFTWARE\n\nEven if you can't download anything, there are lots of in-browser tools you can use to work. Just make sure you can save elsewhere:\n• Canva: Create designs for printing or web. Good text tool, has graphics and effects to play with.\n Nonprofit employees can use Pro for free!\n• Google Slides/Figma: Similar to Canva.\n• Photopea: In-browser Photoshop knockoff, helpful for fixing scans or adding effects.\n• Sejda: Split, merge, reorganize your pdfs! Lots of pdf tools for getting print ready. See the workflow page for some ideas of how to use it! (Tip: Bypass the 3 tasks/hr max by logging out and back into the computer.)\n• Zine Arranger by Nash High: I LOVE THIS THING. If your zine is in reading half-page order, you can upload a pdf and get a formatted, printable pdf! This is a lifesaving for comics.\n• Bookbinder.js: Similar to Zine Arranger but a little more advanced.\n• PDF to PNG: Most libraries send your scans as pdfs; you can use this to make them separate images, and it's the least compression-y tool I've found.\n• Waifu2x: A great way to upscale art. Super helpful for comics or art printing if you accidentally worked too low res.\n• Itch.io: Good place to upload readable copies of your zine for sharing digitally.",
+    "8": "[drawing of a person hugging a book, with hearts] I love you makerspaces\n\nMAKESPACES\n\nHave you ever wanted to use a laser cutter or a saddle stich stapler but didn't want to buy it?\nMakerspaces are places where you get to tinker, make, and express your creativity with things the library owns! Certain tools may require special training, there may be limitations around hours, and there may be a supplies charge. With that said, all the libraries with Makerspaces, and a few of my favorite zine-related tools:\n\n[icons for Cricut/Vinyl Cutter, Laser Cutter, Button Maker]\n\n• Cricut/Vinyl Cutter: Cut vinyl, paper, cardstock, stickers, textiles, almost anything thin! Great for weird size/shaped zines or intricate cuts.\n• Laser Cutter: Cuts thicker things the cricut can't handle, can also engrave wood, metal, etc. Req's training.\n• Button Maker: Make new buttons for you & your friends' ita bags! May need to buy metal backs.\n\nWATERTOWN\n✨ SADDLE STITCH STAPLER ✨\nThis bad boy RULES for booklet stapling!\n★ Bookbinding, art/collage tools, & more\n(also great hours & friendly staff!!)\n\nMEDFORD\n★ Die cut machine\n★ SO MUCH arts & crafts supplies\n\nCAMBRIDGE\n★ Pretty good hours\n\nWALTHAM\n✨ ✨ INDUSTRIAL PAPER CUTTER\nCuts up to 500 sheets! Trim your zines easily!\n★ 24\" printer for BIG print jobs!\n\nBROOKLINE\n★ graphics tablet, but no programs in library\n\nSOMERVILLE\n\nQUINCY\n★ arts & crafts supplies\n\nSWAMPSCOTT\n★ ipad with ProCreate\n★ large format printer\n★ call to ask about training\n\n\\ Please call to ask about makerspace hours!\nMost have specific appointment or drop in times.",
+    "9": "LIBRARY OF THINGS\n\n[drawing of person at desk working]\nSometimes you may want to get things done at home. You can find still some cool things to check out, especially if you enjoy experimenting with \"weird\" zines.\n\nNote: you may need to be a resident. Please be considerate.\n\n[icons for scanner, cricut, laminator, camera]\n\nBOSTON\n★ not much, but great comics selection\n★ also, zine library!\n\nCAMBRIDGE\n★ idk man, it's mostly tech\n\nMALDEN\n★ graphics tablet\n\nMEDFORD\n★ lightpad\n★ Kidizoom camera 👁👁 & much more!\n\nSOMERVILLE\n★ zine library!\n\nARLINGTON\n★ paper cutter 👁👁\n★ woodburning\n★ & much more!\n\nWATERTOWN\n★ lightpad\n★ paper shredder\n★ zine library\n★ & much more!\n\nWALTHAM\n★ label maker 👁👁\n★ portable photo studio\n\nBROOKLINE\n★ graphics tablet\n★ circle cutter\n★ & much more!\n\nNEWTON\n★ Brailler 👁👁\n★ paper shredder\n\nNEEDHAM\n★ label maker 👁👁\n\nSWAMPSCOTT\n★ ring lights\n\nDEDHAM\n\nMILTON\n★ lots, but not much for zines\n\nSALEM\n\nQUINCY\n★ thermal imaging camera\n\nOther things you may find not listed here:\nChromebooks/laptops/tablets\nAccessibility tools\nVideo/Board/Outdoor games\nPuzzles\nEtch-a-Sketches\nAV equipment\nBuddha boards\nand MORE!\nresearch pays off!",
+    "10": "BONUS: LIBRARY FRIENDLY MULTI-PAGE ZINE WORKFLOW\n\nCreating a booklet digitally without InDesign or other downloadable programs can be challenging. Here's a simple method for imposition, all using in-browser tools.\n\n1. Make your zines on 11\" x 8.5\" spreads in Canva/Sheets/whatever like on the right & download as a PDF.\nMake sure you have an even amount of spreads or a multiple of 4 half-size pages, including blanks!\n\n2. Use Sejda \"Split in half/Split PDF pages down the middle\" tool to divide the spreads into 2 pages.\nUncheck all options.\nIf you have 5.5\" x 8.5\" comic/image pages already, you can skip this step and use Merge to add any blank inner covers and arrange them into a pdf.\n\n3. Use Sejda \"Merge\" to move the back cover to the end, and get your PDF in page reading order. Make sure the number of pages is a multiple of 4. You can add blank pages right before the back cover if you really need to. Download and save to drive as a reading copy.\nRemember: Library computers don't save data! Bring a flash drive or use the cloud to store your files.\n\n4. Use Zine Arranger by Nash High to organize your pages into a Half Size printable document. Standard zines print on short edge.\n\n[diagrams of page layouts and screenshots of Sejda and Zine Arranger]\n\n✨ You did it! 📝\n\nGive it a test print, and make sure to save that file to your drive for future runs!",
+    "11": "Thank you so much for reading! I hope this helps and inspires you to make more zines and support your libraries!\n\nDisclaimer: This is NOT a comprehensive guide. Please use it as a starting point, and research and discover more on your own!\n\nAnd feel free to send me any corrections, comments, etc to runnycrusty@gmail.com.",
+    "12": "Do you make or love zines?\nLearn how libraries can help you!\n\nThis is a noncomprehensive guide to the lesser-known offerings of the greater Boston area libraries. Libraries are a service worth protecting, and I want you to love them as much as I do!\n\nIf you do have any corrections, comments, love mail, hate mail, etc please email me at runnycrusty@gmail.com. I would love to hear from you, even if it's just to tell you checked out one near you!\n\nIf you're interested in distributing these, please let me know. I'm happy to email you a printable version. :)\n\nContact:\nrunnycrusty@gmail.com\ninstagram: @lovelyrunny"
+   }
+  }
+ },
+ "synthesis": {
+  "is_zine": {
+   "verdict": "zine",
+   "reason": "It is a self-published, DIY guide about Boston-area library resources for zine makers created by Runny."
+  },
+  "topics": [
+   "Art & Comics",
+   "Politics & DIY"
+  ],
+  "vibes": [
+   "earnest",
+   "playful",
+   "urgent"
+  ],
+  "origin": {
+   "publisher": "",
+   "collective": "",
+   "city": "Boston",
+   "country": "",
+   "year": "2025"
+  },
+  "original_language": "en",
+  "description_en": "A guide to Boston-area library resources and tools for zinemakers.",
+  "about_en": "Created by Runny in Boston in 2025, this zine is a starter guide exploring resources at 16 Greater Boston area libraries for zine makers. It covers branch hours, printing costs, software, makerspaces, and library of things offerings. Written shortly before libraries faced defunding, it encourages readers to support and utilize their local libraries.",
+  "description_original": "",
+  "about_original": "",
+  "ungrounded_dropped": []
+ },
+ "translations": {
+  "es": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "[Dibujo de letras] TURNING BEANTOWN INTO ZINETOWN en tu biblioteca local\nuna guía de recursos de bibliotecas del área de Boston para hacedores de fanzines\npor Runny",
+      "2": "Un agradecimiento enorme a todes les bibliotecaries que me ayudaron a hacer este proyecto realidad respondiendo un millón de preguntas.\n\nEste fanzine fue creado antes del 14 de marzo, cuando Trump firmó una orden ejecutiva recortando fondos al Instituto de Servicios de Museos y Bibliotecas. Esto probablemente afecte a muchos programas y servicios cubiertos en este fanzine.\n\nHe decidido imprimirlo de todas formas, si no por otra razón, para que recuerdes lo que fue y lo que podría volver a ser.\n\nLas bibliotecas valen la pena. Llama a tus senadores y toma acción política si puedes. Hazle saber al gobierno cuán valiosas son las bibliotecas para nosotros.",
+      "3": "Podrías decir que soy algo así como una \"entusiasta de las bibliotecas\"...\n\n[Fotografía de un llavero con tarjetas de biblioteca]\n\nMi colección de tarjetas de biblioteca excepto la de Boston propiamente dicha porque por ALGUNA razón no tienen llaveros\n\nMe propongo visitar cada biblioteca que puedo. Como hacedora de fanzines, aprecio los recursos que ofrecen. Como miembro de la sociedad, valoro el trabajo importante que hacen las bibliotecas, y dada la incertidumbre de su futuro, quiero animar a todes a manifestarse por ellas. Las bibliotecas que se usan son las bibliotecas que reciben fondos.\n\nEsta es una guía de inicio para las bibliotecas del área metropolitana de Boston, y cómo puedes usarlas para hacer fanzines. Investigé 16 bibliotecas en la metrópolis, sin incluir 4 que dejé fuera para ahorrar espacio, porque no tenían mucho para hacedores de fanzines, aunque eran hermosas (Chelsea, Everett, Lynn, Beverly).\n\nLas diferentes bibliotecas tienen diferentes ofertas y vibras. Si puedes viajar un poco, ¡hay tantas cosas geniales para ver y usar!",
+      "4": "HORARIOS\n[Dibujo de una persona mirando un cartel de cerrado]\nLa sucursal de biblioteca más cercana a mí cierra a las 6 pm casi todos los días.\n¡No seas como yo! ¡Sepas cuándo y dónde ir!\nTowns que rodean Boston tienen una principal y tal vez 1 o 2 sucursales más; solo he registrado los horarios de la sucursal principal aquí, ¡así que por favor asegúrate de reconfirmar!\n\nABIERTO HASTA LAS 9 PM LUN-JUE:\nMalden\nMedford\nSomerville\nCambridge\nArlington\nWatertown*\nWaltham\nNewton\nNeedham\nBrookline\nMilton\nQuincy\nSalem\n\nABIERTO HASTA LAS 8 PM LUN-JUE:\nSwampscott (8:30 pm)\nBoston**\nDedham\n\nCERRADO DOMINGO:\nBoston (excepto Central)**\nDedham\nSwampscott\n\n* ¡Watertown es la única abierta hasta las 9 pm los viernes también!\n** La sucursal Central de Boston está abierta domingos y hasta las 8 pm lun-jue; sin embargo, Boston también tiene otras 25 sucursales con un patrón que quería incluir:\nSucursales secundarias de Boston:\nLun-Jue: Abiertas hasta las 6 pm, excepto 1 vez/semana, abiertas hasta las 8 pm\nAbiertas vie/sáb hasta las 5 pm, cerradas los domingos",
+      "5": "IMPRESIÓN\nMuchas bibliotecas te dejarán traer tu propio papel para imprimir si preguntas amablemente. ¡Las cubiertas coloridas Astrobright son una tradición consagrada por el tiempo!\n\n[Icono de B/N] B/N\n[Icono de Color] COLOR\nOTRO\nBoston .20 .60 $20/mes Impresión GRATIS\nMalden .15 N/A Solo efectivo\nMedford .25 .25 Solo efectivo\nSomerville .15 .30 $3/día gratis, solo efectivo\nCambridge .15 N/A 25 pgs/día gratis, solo efectivo\nArlington .15 .30 -\nWatertown .10 .40 2 págs b/n gratis por día\nWaltham .10 .25 $1/día gratis\nNewton .15 .25 $1.25/día gratis\nBrookline .15 .40 -\nNeedham .15 .15 25 págs gratis\nDedham .10 .10 10 págs/día gratis\nMilton .15 .25 -\nQuincy .15 .40 -\nSwampscott .25 .50 -\nSalem .10 N/A -\n[Nota: las bibliotecas están ordenadas vagamente por ubicación y vibra]",
+      "6": "COMPUTADORAS Y SOFTWARE\nSi necesitas una computadora para trabajar en fanzines, todas las bibliotecas tendrán computadoras para usar, pero estas tienen acceso especial a programas:\n• La mayoría de los espacios de creadores con computadoras tienen Adobe Photoshop/InDesign/Illustrator o similar instalado.\n• La biblioteca Central de BPL tiene productos de Adobe instalados en el Kirstin Business Library & Innovation Center (KBLIC).\n• Needham tiene GIMP instalado en sus computadoras.\n\n[Dibujo de una laptop]\n\nCHROMEBOOKS\nComo parte de su Biblioteca de Cosas (más sobre eso más adelante), algunas bibliotecas te dejarán tomar prestadas Chromebooks. Probablemente no puedas descargarles nada, y es posible que debas ser residente de esa ciudad. ¡Muchas bibliotecas también tendrán accesorios para acompañarlas!",
+      "7": "SOFTWARE DE NAVEGADOR\n\nIncluso si no puedes descargar nada, hay un montón de herramientas de navegador que puedes usar para trabajar. Solo asegúrate de poder guardar en otro lado:\n• Canva: Crea diseños para impresión o web. Buena herramienta de texto, tiene gráficos y efectos con los que jugar.\n ¡Les empleades de organizaciones sin fines de lucro pueden usar Pro gratis!\n• Google Slides/Figma: Similar a Canva.\n• Photopea: Copia trucha de Photoshop en el navegador, útil para arreglar escaneos o agregar efectos.\n• Sejda: ¡Divide, fusiona, reorganiza tus PDFs! Montones de herramientas de PDF para dejar listo para imprimir. ¡Mira la página de flujo de trabajo para algunas ideas de cómo usarlo! (Consejo: Evita el límite de 3 tareas/hora cerrando sesión y volviendo a entrar en la computadora.)\n• Zine Arranger por Nash High: AMO ESTA COSA. ¡Si tu fanzine está en orden de lectura de media página, puedes subir un PDF y obtener un PDF formateado e imprimible! Esto te salva la vida para los cómics.\n• Bookbinder.js: Similar a Zine Arranger pero un poco más avanzado.\n• PDF to PNG: La mayoría de las bibliotecas mandan tus escaneos como PDFs; puedes usar esto para hacerlos imágenes separadas, y es la herramienta que menos comprime que he encontrado.\n• Waifu2x: Una gran manera de escalar arte. Súper útil para cómics o impresión de arte si por accidente trabajaste con muy baja resolución.\n• Itch.io: Buen lugar para subir copias legibles de tu fanzine para compartir digitalmente.",
+      "8": "[dibujo de una persona abrazando un libro, con corazones] Amo los espacios de creadores\n\nESPACIOS DE CREADORES\n\n¿Alguna vez quisiste usar una cortadora láser o una grapadora de lomo (saddle stitch) pero no querías comprarla?\n¡Los espacios de creadores son lugares donde puedes cacharrear, crear y expresar tu creatividad con cosas que posee la biblioteca! Ciertas herramientas pueden requerir entrenamiento especial, puede haber limitaciones con respecto a los horarios, y puede haber un cargo por materiales. Dicho esto, todas las bibliotecas con Espacios de Creadores, y algunas de mis herramientas favoritas relacionadas con fanzines:\n\n[iconos para Cricut/Cortadora de vinilo, Cortadora láser, Fabricante de chapas]\n\n• Cricut/Cortadora de vinilo: Corta vinilo, papel, cartulina, pegatinas, textiles, ¡casi cualquier cosa fina! Genial para fanzines de tamaños/formas raros o cortes intrincados.\n• Cortadora láser: Corta cosas más gruesas que la cricut no puede manejar, también puede grabar madera, metal, etc. Req. entrenamiento.\n• Fabricante de chapas: ¡Haz nuevas chapas para ti y las ita bags de tus amigues! Puede que necesites comprar respaldos de metal.\n\nWATERTOWN\n✨ GRAPADORA DE LOMO ✨\n¡Este chico malo RIGA para grapar libritos!\n★ Encuadernación, herramientas de arte/collage y más\n(¡¡también buenos horarios y personal amigable!!)\n\nMEDFORD\n★ Máquina de troquelar\n★ TANTOS materiales de arte y manualidades\n\nCAMBRIDGE\n★ Bastante buenos horarios\n\nWALTHAM\n✨ ✨ CORTADORA DE PAPEL INDUSTRIAL\n¡Corta hasta 500 hojas! ¡Recorta tus fanzines fácilmente!\n★ ¡Impresora de 24\" para trabajos de impresión GRANDES!\n\nBROOKLINE\n★ tableta gráfica, pero sin programas en la biblioteca\n\nSOMERVILLE\n\nQUINCY\n★ materiales de arte y manualidades\n\nSWAMPSCOTT\n★ iPad con ProCreate\n★ impresora de gran formato\n★ llama para preguntar sobre entrenamiento\n\n\\ ¡Por favor llama para preguntar sobre los horarios del espacio de creadores!\nLa mayoría tiene citas específicas o tiempos de llegada libre.",
+      "9": "BIBLIOTECA DE COSAS\n\n[dibujo de persona en escritorio trabajando]\nA veces puedes querer hacer cosas en casa. Todavía puedes encontrar algunas cosas geniales para pedir prestadas, especialmente si te gusta experimentar con fanzines \"raros\".\n\nNota: es posible que debas ser residente. Por favor sé consideraite.\n\n[iconos para escáner, cricut, laminadora, cámara]\n\nBOSTON\n★ poca cosa, pero gran selección de cómics\n★ también, ¡biblioteca de fanzines!\n\nCAMBRIDGE\n★ qué sé yo, man, es puro tech\n\nMALDEN\n★ tableta gráfica\n\nMEDFORD\n★ mesa de luz\n★ cámara Kidizoom 👁👁 ¡y mucho más!\n\nSOMERVILLE\n★ ¡biblioteca de fanzines!\n\nARLINGTON\n★ cortadora de papel 👁👁\n★ pirograbador\n★ ¡y mucho más!\n\nWATERTOWN\n★ mesa de luz\n★ destructora de papel\n★ biblioteca de fanzines\n★ ¡y mucho más!\n\nWALTHAM\n★ rotuladora 👁👁\n★ estudio fotográfico portátil\n\nBROOKLINE\n★ tableta gráfica\n★ cortador circular\n★ ¡y mucho más!\n\nNEWTON\n★ Brailler 👁👁\n★ destructora de papel\n\nNEEDHAM\n★ rotuladora 👁👁\n\nSWAMPSCOTT\n★ aros de luz\n\nDEDHAM\n\nMILTON\n★ un montón, pero no mucho para fanzines\n\nSALEM\n\nQUINCY\n★ cámara térmica\n\nOtras cosas que puedes encontrar que no se listan aquí:\nChromebooks/laptops/tabletas\nHerramientas de accesibilidad\nJuegos de video/de mesa/de exterior\nRompecabezas\nEtch-a-Sketches\nEquipamiento AV\nTableros de Buda\n¡y MÁS!\n¡la investigación da frutos!",
+      "10": "BONUS: FLUJO DE TRABAJO DE FANZINE MULTIPÁGINA AMIGABLE CON LA BIBLIOTECA\n\nCrear un librito digitalmente sin InDesign u otros programas descargables puede ser un reto. Aquí hay un método simple para la imposición, todo usando herramientas de navegador.\n\n1. Haz tus fanzines en pliegos de 11\" x 8.5\" en Canva/Sheets/lo que sea como a la derecha y descárgalo como PDF.\n¡Asegúrate de tener una cantidad par de pliegos o un múltiplo de 4 páginas de medio tamaño, incluyendo las en blanco!\n\n2. Usa la herramienta de Sejda \"Split in half/Split PDF pages down the middle\" para dividir los pliegos en 2 páginas.\nDesmarca todas las opciones.\nSi ya tienes páginas de cómic/imagen de 5.5\" x 8.5\", puedes saltarte este paso y usar Merge para agregar cualquier contraportada interior en blanco y organizarlas en un PDF.\n\n3. Usa \"Merge\" de Sejda para mover la contraportada al final, y obtén tu PDF en orden de lectura de páginas. Asegúrate de que el número de páginas sea un múltiplo de 4. Puedes agregar páginas en blanco justo antes de la contraportada si realmente lo necesitas. Descarga y guarda en la unidad como copia de lectura.\nRecuerda: ¡Las computadoras de la biblioteca no guardan datos! Trae una memoria USB o usa la nube para almacenar tus archivos.\n\n4. Usa Zine Arranger por Nash High para organizar tus páginas en un documento imprimible de Medio Tamaño. Los fanzines estándar se imprimen por el borde corto.\n\n[diagramas de diseños de página y capturas de pantalla de Sejda y Zine Arranger]\n\n✨ ¡Lo lograste! 📝\n\n¡Hazle una impresión de prueba, y asegúrate de guardar ese archivo en tu unidad para futuras tiradas!",
+      "11": "¡Muchas gracias por leer! ¡Espero que esto te ayude e inspire a hacer más fanzines y apoyar a tus bibliotecas!\n\nDescargo de responsabilidad: Esta NO es una guía exhaustiva. ¡Por favor úsala como punto de partida, e investiga y descubre más por tu cuenta!\n\nY siéntete libre de enviarme cualquier corrección, comentario, etc. a runnycrusty@gmail.com.",
+      "12": "¿Haces o amas los fanzines?\n¡Aprende cómo las bibliotecas pueden ayudarte!\n\nEsta es una guía no exhaustiva de las ofertas menos conocidas de las bibliotecas del área metropolitana de Boston. ¡Las bibliotecas son un servicio que vale la pena proteger, y quiero que las ames tanto como yo!\n\nSi tienes alguna corrección, comentario, correo de amor, correo de odio, etc., por favor mándame un email a runnycrusty@gmail.com. ¡Me encantaría saber de ti, incluso si es solo para decir que sacaste uno prestado cerca tuyo!\n\nSi te interesa distribuir estos, por favor házmelo saber. Me alegra mandarte por email una versión imprimible. :)\n\nContacto:\nrunnycrusty@gmail.com\ninstagram: @lovelyrunny"
+     }
+    }
+   }
+  },
+  "pt": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "[Drawing of lettering] TRANSFORMANDO BEANTOWN EM ZINETOWN na sua biblioteca local\num guia de recursos das bibliotecas da região de Boston para criadores de zines\nby Runny",
+      "2": "Um agradecimento enorme a todas as bibliotecárias e bibliotecários que me ajudaram a fazer este projeto acontecer respondendo a um milhão de perguntas.\n\nEste zine foi criado antes de 14 de março, quando Trump assinou uma ordem executiva cortando o financiamento para o Instituto de Serviços de Museus e Bibliotecas (IMLS). Isso provavelmente vai afetar muitos programas e serviços cobertos neste zine.\n\nDecidi imprimi-lo mesmo assim, nem que seja para você se lembrar do que foi e do que pode ser de novo.\n\nBibliotecas valem a pena ser salvas. Ligue para seus senadores e tome uma atitude política se você puder. Deixe o governo saber o quanto as bibliotecas são valiosas para nós.",
+      "3": "Dá pra dizer que eu sou meio que uma \"entusiasta de bibliotecas\"...\n\n[Photograph of a keychain with library cards]\n\nMinha coleção de carteirinhas de biblioteca, menos a de Boston propriamente dita porque por ALGUM motivo eles não têm chaveiros\n\nEu faço questão de visitar todas as bibliotecas que consigo. Como criadora de zines, eu valorizo os recursos que elas oferecem. Como membro da sociedade, eu valorizo o trabalho importante que as bibliotecas fazem, e diante da incerteza do futuro delas, eu quero encorajar todo mundo a comparecer por elas. Bibliotecas que são usadas são bibliotecas que recebem financiamento.\n\nEste é um guia inicial para as bibliotecas da Grande Boston e como você pode usá-las para fazer zines. Pesquisei 16 bibliotecas na região metropolitana, sem incluir 4 que deixei de fora para economizar espaço, porque elas não tinham muita coisa para criadores de zines, embora fossem lindas (Chelsea, Everett, Lynn, Beverly).\n\nBibliotecas diferentes têm ofertas e vibes diferentes. Se você puder viajar um pouco, tem tanta coisa legal pra ver e usar!",
+      "4": "HORÁRIOS\n[Drawing of a person looking at a closed sign]\nA filial da biblioteca mais perto de mim fecha às 18h quase todo dia.\nNão seja como eu! Saiba quando e onde ir!\nAs cidades ao redor de Boston têm uma matriz e talvez outras 1 ou 2 filiais; eu só registrei os horários da matriz aqui, então por favor certifique-se de conferir direito!\n\nABERTO ATÉ AS 21H SEG-QUI:\nMalden\nMedford\nSomerville\nCambridge\nArlington\nWatertown*\nWaltham\nNewton\nNeedham\nBrookline\nMilton\nQuincy\nSalem\n\nABERTO ATÉ AS 20H SEG-QUI:\nSwampscott (8:30pm)\nBoston**\nDedham\n\nFECHADO DOMINGO:\nBoston (exceto Central)**\nDedham\nSwampscott\n\n* Watertown é a única aberta até as 21h na sexta-feira também!\n** A filial Central de Boston abre aos domingos e até as 20h de seg-qui; no entanto, Boston também tem outras 25 filiais com um padrão que eu queria incluir:\nFiliais secundárias de Boston:\nSeg-Qui: Abertas até as 18h, exceto 1x/sem, abertas até as 20h\nAbertas Sex/Sáb até as 17h, fechadas aos domingos",
+      "5": "IMPRESSÃO\nMuitas bibliotecas deixam você trazer seu próprio papel para imprimir se você pedir com jeitinho. Capas coloridas Astrobright são uma tradição de longa data!\n\n[Icon of B/W] P/B\n[Icon of Color] COR\nOUTROS\nBoston .20 .60 $20/mês Impressão GRÁTIS\nMalden .15 N/A Apenas dinheiro\nMedford .25 .25 Apenas dinheiro\nSomerville .15 .30 $3/dia grátis, apenas dinheiro\nCambridge .15 N/A 25pág/dia grátis, apenas dinheiro\nArlington .15 .30 -\nWatertown .10 .40 2 pág p/b por dia grátis\nWaltham .10 .25 $1/dia grátis\nNewton .15 .25 $1.25/dia grátis\nBrookline .15 .40 -\nNeedham .15 .15 25 págs grátis\nDedham .10 .10 10 pág/dia grátis\nMilton .15 .25 -\nQuincy .15 .40 -\nSwampscott .25 .50 -\nSalem .10 N/A -\n[Note: libraries are sorted vaguely by location & vibes]",
+      "6": "COMPUTADORES E SOFTWARES\nSe você precisar de um computador para trabalhar em zines, todas as bibliotecas vão ter computadores para usar, mas estes têm acesso especial a programas:\n• A maioria dos makerspaces com computadores tem Adobe Photoshop/Indesign/Illustrator ou similares instalados.\n• A biblioteca Central da BPL tem produtos da Adobe instalados na Kirstin Business Library & Innovation Center (KBLIC).\n• Needham tem GIMP instalado nos computadores.\n\n[Drawing of a laptop]\n\nCHROMEBOOKS\nComo parte da Biblioteca de Coisas deles (mais sobre isso depois), algumas bibliotecas deixam você pegar Chromebooks emprestados. Provavelmente você não consegue baixar nada neles, e talvez você precise ser morador da cidade. Muitas bibliotecas vão ter acessórios para acompanhar eles também!",
+      "7": "SOFTWARE DE NAVEGADOR\n\nMesmo se você não puder baixar nada, há muitas ferramentas direto no navegador que você pode usar para trabalhar. Só garanta que você consegue salvar em outro lugar:\n• Canva: Crie designs para impressão ou web. Boa ferramenta de texto, tem gráficos e efeitos para brincar.\n Funcionários de ONGs podem usar o Pro de graça!\n• Google Slides/Figma: Parecido com o Canva.\n• Photopea: Cópia do Photoshop que roda no navegador, útil para consertar escaneamentos ou adicionar efeitos.\n• Sejda: Divida, junte, reorganize seus pdfs! Muitas ferramentas de pdf para deixar pronto para impressão. Veja a página de fluxo de trabalho para algumas ideias de como usar! (Dica: Contorne o limite de 3 tarefas/hora deslogando e logando de novo no computador.)\n• Zine Arranger por Nash High: EU AMO ESSA COISA. Se o seu zine estiver na ordem de leitura de meia página, você pode enviar um pdf e conseguir um pdf formatado e pronto para impressão! Isso salva vidas para quadrinhos.\n• Bookbinder.js: Parecido com o Zine Arranger mas um pouco mais avançado.\n• PDF to PNG: A maioria das bibliotecas manda seus escaneamentos como pdfs; você pode usar isso para transformá-los em imagens separadas, e é a ferramenta que menos comprime que eu já achei.\n• Waifu2x: Um jeito ótimo de aumentar a resolução de artes. Super útil para quadrinhos ou impressão de arte se você trabalhou com resolução baixa sem querer.\n• Itch.io: Bom lugar para postar cópias legíveis do seu zine para compartilhar digitalmente.",
+      "8": "[drawing of a person hugging a book, with hearts] Eu amo vocês, makerspaces\n\nMAKERSPACES\n\nVocê já quis usar uma cortadora a laser ou um grampeador de lombada (saddle stitch) mas não quis comprar um?\nMakerspaces são lugares onde você pode consertar, fazer e expressar sua criatividade com coisas que a biblioteca possui! Certas ferramentas podem exigir treinamento especial, pode haver limitações de horários e pode haver uma taxa de materiais. Dito isso, todas as bibliotecas com Makerspaces, e algumas das minhas ferramentas favoritas relacionadas a zines:\n\n[icons for Cricut/Vinyl Cutter, Laser Cutter, Button Maker]\n\n• Cricut/Cortador de Vinil: Corta vinil, papel, cartolina, adesivos, tecidos, quase qualquer coisa fina! Ótimo para zines de tamanhos/formatos estranhos ou cortes complexos.\n• Cortadora a Laser: Corta coisas mais grossas que a cricut não aguenta, também pode gravar madeira, metal, etc. Exige treinamento.\n• Máquina de Bottoms: Faça novos bottoms para você e as bags ita dos seus amigos! Pode precisar comprar os fundos de metal.\n\nWATERTOWN\n✨ GRAMPEADOR DE LOMBADA ✨\nEsse danado É DEMAIS para grampear livretos!\n★ Encadernação, ferramentas de arte/colagem e mais\n(também ótimos horários e equipe amigável!!)\n\nMEDFORD\n★ Máquina de corte (Die cut)\n★ MUITOS suprimentos de artes e artesanato\n\nCAMBRIDGE\n★ Horários bem bons\n\nWALTHAM\n✨ ✨ GUILHOTINA INDUSTRIAL\nCorta até 500 folhas! Apare seus zines facilmente!\n★ Impressora de 24\" para grandes trabalhos de impressão!\n\nBROOKLINE\n★ mesa digitalizadora, mas sem programas na biblioteca\n\nSOMERVILLE\n\nQUINCY\n★ suprimentos de artes e artesanato\n\nSWAMPSCOTT\n★ ipad com ProCreate\n★ impressora de grande formato\n★ ligue para perguntar sobre treinamento\n\n\\ Por favor, ligue para perguntar sobre os horários dos makerspaces!\nA maioria tem horários específicos de agendamento ou livre.",
+      "9": "BIBLIOTECA DE COISAS\n\n[drawing of person at desk working]\nÀs vezes você pode querer fazer as coisas em casa. Você ainda pode achar umas coisas legais para pegar emprestado, especialmente se você curte experimentar com zines \"estranhos\".\n\nNota: você talvez precise ser morador. Por favor, seja consciente.\n\n[icons for scanner, cricut, laminator, camera]\n\nBOSTON\n★ não muita coisa, mas ótima seleção de quadrinhos\n★ também, biblioteca de zines!\n\nCAMBRIDGE\n★ sei lá cara, é mais tecnologia\n\nMALDEN\n★ mesa digitalizadora\n\nMEDFORD\n★ mesa de luz (lightpad)\n★ Câmera Kidizoom 👁👁 e muito mais!\n\nSOMERVILLE\n★ biblioteca de zines!\n\nARLINGTON\n★ cortador de papel 👁👁\n★ pirografia\n★ e muito mais!\n\nWATERTOWN\n★ mesa de luz\n★ trituradora de papel\n★ biblioteca de zines\n★ e muito mais!\n\nWALTHAM\n★ rotuladora 👁👁\n★ estúdio fotográfico portátil\n\nBROOKLINE\n★ mesa digitalizadora\n★ cortador circular\n★ e muito mais!\n\nNEWTON\n★ Máquina de Braille 👁👁\n★ trituradora de papel\n\nNEEDHAM\n★ rotuladora 👁👁\n\nSWAMPSCOTT\n★ ring lights\n\nDEDHAM\n\nMILTON\n★ bastante coisa, mas não muito para zines\n\nSALEM\n\nQUINCY\n★ câmera termográfica\n\nOutras coisas que você pode achar e que não estão listadas aqui:\nChromebooks/laptops/tablets\nFerramentas de acessibilidade\nJogos de Vídeo/Tabuleiro/Externa\nQuebra-cabeças\nEtch-a-Sketches\nEquipamento AV\nQuadros Buda (Buddha boards)\ne MAIS!\npesquisar compensa!",
+      "10": "BÔNUS: FLUXO DE TRABALHO DE ZINE MULTIPÁGINA AMIGÁVEL PARA BIBLIOTECAS\n\nCriar um livreto digitalmente sem InDesign ou outros programas baixáveis pode ser desafiador. Aqui está um método simples de imposição, usando apenas ferramentas de navegador.\n\n1. Faça seus zines em páginas duplas (spreads) de 11\" x 8.5\" no Canva/Sheets/o que for como na direita e baixe como PDF.\nCertifique-se de ter uma quantidade par de páginas duplas ou um múltiplo de 4 de páginas de meia folha, incluindo as em branco!\n\n2. Use a ferramenta do Sejda \"Dividir ao meio / Dividir páginas de PDF pelo meio\" para separar as páginas duplas em 2 páginas.\nDesmarque todas as opções.\nSe você já tiver páginas de quadrinhos/arte de 5.5\" x 8.5\", você pode pular este passo e usar o Mesclar (Merge) para adicionar quaisquer capas internas em branco e organizá-las em um pdf.\n\n3. Use o \"Mesclar\" do Sejda para mover a contracapa para o final, e deixar seu PDF na ordem de leitura das páginas. Certifique-se de que o número de páginas seja um múltiplo de 4. Você pode adicionar páginas em branco logo antes da contracapa se você realmente precisar. Baixe e salve no drive como uma cópia de leitura.\nLembre-se: Computadores de biblioteca não salvam dados! Traga um pendrive ou use a nuvem para guardar seus arquivos.\n\n4. Use o Zine Arranger por Nash High para organizar suas páginas em um documento imprimível de Meia Página. Zines padrão são impressos pela borda curta.\n\n[diagrams of page layouts and screenshots of Sejda and Zine Arranger]\n\n✨ Você conseguiu! 📝\n\nFaça um teste de impressão e garanta que salvou esse arquivo no seu drive para tiragens futuras!",
+      "11": "Muito obrigado por ler! Espero que isso ajude e te inspire a fazer mais zines e apoiar suas bibliotecas!\n\nAviso: Este NÃO é um guia completo. Por favor, use-o como um ponto de partida, e pesquise e descubra mais por conta própria!\n\nE fique à vontade para me mandar quaisquer correções, comentários, etc. para runnycrusty@gmail.com.",
+      "12": "Você faz ou ama zines?\nSaiba como as bibliotecas podem te ajudar!\n\nEste é um guia não abrangente das ofertas menos conhecidas das bibliotecas da região da grande Boston. Bibliotecas são um serviço que vale a pena proteger, e eu quero que você as ame tanto quanto eu!\n\nSe você tiver quaisquer correções, comentários, cartas de amor, cartas de ódio, etc., por favor me mande um e-mail em runnycrusty@gmail.com. Eu adoraria saber de você, mesmo que seja só para dizer que você pegou emprestado uma perto de você!\n\nSe você tiver interesse em distribuir isso, por favor me avise. Fico feliz em te mandar uma versão imprimível por e-mail. :)\n\nContato:\nrunnycrusty@gmail.com\ninstagram: @lovelyrunny"
+     }
+    }
+   }
+  },
+  "fr": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "[Dessin de lettrage] TURNING BEANTOWN INTO ZINETOWN à votre bibliothèque de quartier\nun guide des ressources des bibliothèques de la région de Boston pour les créateurs de fanzines\npar Runny",
+      "2": "Un énorme merci à tous les bibliothécaires qui m'ont aidé à réaliser ce projet en répondant à un million de questions.\n\nCe fanzine a été créé avant le 14 mars, date à laquelle Trump a signé un décret présidentiel coupant les subventions à l'Institute of Museum and Library Services. Cela affectera probablement de nombreux programmes et services mentionnés dans ce fanzine.\n\nJ'ai choisi de l'imprimer quand même, ne serait-ce que pour que vous vous souveniez de ce qui était et de ce qui pourrait redevenir.\n\nLes bibliothèques valent la peine d'être sauvées. Appelez vos sénateurs et agissez politiquement si vous le pouvez. Faites savoir au gouvernement à quel point les bibliothèques comptent pour nous.",
+      "3": "On pourrait dire que je suis une sorte de « mordu de bibliothèques »...\n\n[Photographie d'un porte-clés avec des cartes de bibliothèque]\n\nMa collection de cartes de bibliothèque sauf celle de Boston proprement dite parce que pour UNE raison mystérieuse ils n'ont pas de porte-clés\n\nJe mets un point d'honneur à visiter chaque bibliothèque possible. En tant que créatrice de fanzines, j'apprécie les ressources qu'elles offrent. En tant que membre de la société, j'accorde de la valeur au travail important accompli par les bibliothèques et, compte tenu de l'incertitude quant à leur avenir, je tiens à encourager tout le monde à se mobiliser pour elles. Les bibliothèques qui servent sont les bibliothèques qui sont subventionnées.\n\nCeci est un guide de démarrage pour les bibliothèques de la région du Grand Boston et la manière dont vous pouvez les utiliser pour faire des fanzines. J'ai fait des recherches sur 16 bibliothèques de la métropole, sans compter 4 que j'ai laissées de côté pour gagner de la place, car elles n'avaient pas grand-chose pour les zinemakers, même si elles étaient magnifiques (Chelsea, Everett, Lynn, Beverly).\n\nLes différentes bibliothèques ont des offres et des ambiances différentes. Si vous pouvez voyager un peu, il y a tellement de trucs cools à voir et à utiliser !",
+      "4": "HORAIRES\n[Dessin d'une personne regardant un panneau fermé]\nLa succursale de bibliothèque la plus proche de chez moi ferme à 18h presque tous les jours.\nNe faites pas comme moi ! Sachez quand et où aller !\nLes villes autour de Boston ont une succursale principale et peut-être 1 ou 2 autres ; je n'ai consigné ici que les horaires de la succursale principale, alors assurez-vous de bien vérifier deux fois !\n\nOUVERT JUSQU'À 21H LUN-JEU :\nMalden\nMedford\nSomerville\nCambridge\nArlington\nWatertown*\nWaltham\nNewton\nNeedham\nBrookline\nMilton\nQuincy\nSalem\n\nOUVERT JUSQU'À 20H LUN-JEU :\nSwampscott (20h30)\nBoston**\nDedham\n\nFERMÉ LE DIMANCHE :\nBoston (sauf Central)**\nDedham\nSwampscott\n\n* Watertown est la seule ouverte jusqu'à 21h le vendredi aussi !\n** La succursale Central de Boston est ouverte le dim. et jusqu'à 20h du lun. au jeu. ; cependant, Boston a aussi 25 autres succursales avec un rythme que je voulais inclure :\nSuccursales secondaires de Boston :\nLun-Jeu : Ouvert jusqu'à 18h, sauf 1 fois/semaine, ouvert jusqu'à 20h\nOuvert Ven/Sam jusqu'à 17h, fermé le dimanche",
+      "5": "IMPRESSION\nBeaucoup de bibliothèques vous laisseront apporter votre propre papier pour imprimer si vous demandez gentiment. Les couvertures colorées Astrobright sont une tradition bien établie !\n\n[Icône N/B] N/B\n[Icône Couleur] COULEUR\nAUTRE\nBoston .20 .60 20 $/mois Impression GRATUITE\nMalden .15 N/A Espèces uniquement\nMedford .25 .25 Espèces uniquement\nSomerville .15 .30 3 $/jour gratuit, espèces uniquement\nCambridge .15 N/A 25 pgs/jour gratuit, espèces uniquement\nArlington .15 .30 -\nWatertown .10 .40 2 pages N/B par jour gratuites\nWaltham .10 .25 1 $/jour gratuit\nNewton .15 .25 1,25 $/jour gratuit\nBrookline .15 .40 -\nNeedham .15 .15 25 pgs gratuites\nDedham .10 .10 10 pgs/jour gratuit\nMilton .15 .25 -\nQuincy .15 .40 -\nSwampscott .25 .50 -\nSalem .10 N/A -\n[Note : les bibliothèques sont triées vaguement par emplacement et ambiance]",
+      "6": "ORDINATEURS & LOGICIELS\nSi vous avez besoin d'un ordinateur pour bosser sur des fanzines, toutes les bibliothèques en ont à disposition, mais ceux-ci ont un accès spécial à des programmes :\n• La plupart des espaces de création équipés d'ordinateurs ont Adobe Photoshop/Indesign/Illustrator ou équivalent d'installé.\n• La bibliothèque centrale de la BPL a des produits Adobe installés à la Kirstin Business Library & Innovation Center (KBLIC).\n• Needham a GIMP installé sur ses ordinateurs.\n\n[Dessin d'un ordinateur portable]\n\nCHROMEBOOKS\nDans le cadre de leur Bibliothèque des Objets (on y reviendra), certaines bibliothèques vous permettent d'emprunter des Chromebooks. Vous ne pouvez probablement rien y télécharger, et vous devez peut-être résider dans cette ville. De nombreuses bibliothèques proposent aussi des accessoires pour aller avec !",
+      "7": "LOGICIELS DE NAVIGATEUR\n\nMême si vous ne pouvez rien télécharger, il y a plein d'outils en ligne que vous pouvez utiliser pour bosser. Assurez-vous juste de pouvoir sauvegarder ailleurs :\n• Canva : Créez des designs pour l'impression ou le web. Bon outil de texte, propose des visuels et des effets avec lesquels jouer.\n Les employés d'associations peuvent utiliser Pro gratuitement !\n• Google Slides/Figma : Similaire à Canva.\n• Photopea : Copie de Photoshop accessible sur navigateur, utile pour retoucher des scans ou ajouter des effets.\n• Sejda : Découpez, fusionnez, réorganisez vos PDF ! Plein d'outils PDF pour préparer l'impression. Regardez la page de flux de travail pour quelques idées d'utilisation ! (Astuce : Contournez la limite de 3 tâches/heure en vous déconnectant et vous reconnectant à l'ordinateur.)\n• Zine Arranger par Nash High : J'ADORE CE TRUC. Si votre fanzine est dans l'ordre de lecture des demi-pages, vous pouvez envoyer un PDF et obtenir un PDF formaté et prêt à imprimer ! Ça sauve la vie pour les BD.\n• Bookbinder.js : Similaire à Zine Arranger mais un peu plus avancé.\n• PDF to PNG : La plupart des bibliothèques envoient vos scans sous forme de PDF ; vous pouvez utiliser ceci pour en faire des images séparées, et c'est l'outil le moins destructeur en compression que j'ai trouvé.\n• Waifu2x : Un super moyen d'améliorer la résolution des illustrations. Hyper utile pour la BD ou l'impression d'art si vous avez bossé par mégarde en trop basse résolution.\n• Itch.io : Un bon endroit pour poster des versions lisibles de votre fanzine à partager en version numérique.",
+      "8": "[dessin d'une personne faisant un câlin à un livre, avec des cœurs] J'adore les espaces de création\n\nESPACES DE CRÉATION\n\nAvez-vous déjà voulu utiliser une découpeuse laser ou une agrafeuse à deux piqûres sans avoir à l'acheter ?\nLes espaces de création sont des endroits où vous pouvez bricoler, fabriquer et exprimer votre créativité avec du matériel appartenant à la bibliothèque ! Certains outils peuvent nécessiter une formation spéciale, il peut y avoir des restrictions d'horaires, et des frais de matériel peuvent s'appliquer. Ceci étant dit, voici toutes les bibliothèques dotées d'espaces de création, ainsi que quelques-uns de mes outils préférés liés aux fanzines :\n\n[icônes pour Cricut/Découpeuse de vinyle, Découpeuse laser, Machine à badges]\n\n• Cricut/Découpeuse de vinyle : Découpez du vinyle, du papier, du cardstock, des autocollants, du textile, presque tout ce qui est fin ! Idéal pour les fanzines aux tailles/formes chelous ou aux découpes complexes.\n• Découpeuse laser : Découpe des matériaux plus épais que la Cricut ne peut pas gérer, peut aussi graver le bois, le métal, etc. Nécessite une formation.\n• Machine à badges : Fabriquez de nouveaux badges pour vous et les sacs ita de vos amis ! Il faut parfois acheter les dos métalliques.\n\nWATERTOWN\n✨ AGRAFEUSE À DEUX PIQÛRES ✨\nCe p'tit bijou ASSURE pour agrafer des booklets !\n★ Reliure, outils d'art/collage et plus encore\n(et super horaires et personnel sympa !!)\n\nMEDFORD\n★ Machine de découpe\n★ TELLEMENT de matériel d'arts plastiques\n\nCAMBRIDGE\n★ Horaires plutôt corrects\n\nWALTHAM\n✨ ✨ Massicot INDUSTRIEL\nCoupe jusqu'à 500 feuilles ! Rognez vos fanzines facilement !\n★ Imprimante 24 pouces pour GROS travaux d'impression !\n\nBROOKLINE\n★ Tablette graphique, mais pas de programmes dans la bibliothèque\n\nSOMERVILLE\n\nQUINCY\n★ Matériel d'arts plastiques\n\nSWAMPSCOTT\n★ iPad avec ProCreate\n★ Imprimante grand format\n★ Appelez pour vous renseigner sur la formation\n\n\\ Veuillez appeler pour demander les horaires des espaces de création !\nLa plupart ont des heures de rendez-vous ou de passage spécifiques.",
+      "9": "BIBLIOTHEQUE DES OBJETS\n\n[dessin d'une personne à un bureau en train de travailler]\nParfois, vous avez envie de faire des trucs chez vous. Vous pouvez encore trouver des objets sympas à emprunter, surtout si vous aimez expérimenter avec des fanzines « chelous ».\n\nNote : vous devez peut-être être résident. Veuillez faire preuve de considération.\n\n[icônes pour scanner, cricut, plastifieuse, appareil photo]\n\nBOSTON\n★ pas grand-chose, mais super sélection de BD\n★ aussi, bibliothèque de fanzines !\n\nCAMBRIDGE\n★ je sais pas trop, y a surtout de la tech\n\nMALDEN\n★ tablette graphique\n\nMEDFORD\n★ table lumineuse\n★ appareil photo Kidizoom 👁👁 et bien plus encore !\n\nSOMERVILLE\n★ bibliothèque de fanzines !\n\nARLINGTON\n★ massicot 👁👁\n★ pyrogravure\n★ et bien plus encore !\n\nWATERTOWN\n★ table lumineuse\n★ destructeur de documents\n★ bibliothèque de fanzines\n★ et bien plus encore !\n\nWALTHAM\n★ étiqueteuse 👁👁\n★ studio photo portable\n\nBROOKLINE\n★ tablette graphique\n★ compas de découpe\n★ et bien plus encore !\n\nNEWTON\n★ machine à écrire Braille 👁👁\n★ destructeur de documents\n\nNEEDHAM\n★ étiqueteuse 👁👁\n\nSWAMPSCOTT\n★ anneaux lumineux\n\nDEDHAM\n\nMILTON\n★ plein de trucs, mais pas grand-chose pour les fanzines\n\nSALEM\n\nQUINCY\n★ caméra thermique\n\nD'autres objets que vous pourriez trouver et qui ne sont pas listés ici :\nChromebooks/ordinateurs portables/tablettes\nOutils d'accessibilité\nJeux vidéo/de société/de plein air\nPuzzles\nÉcrans magiques\nMatériel audiovisuel\nTableaux Bouddha\net BIEN PLUS ENCORE !\nla recherche ça paie !",
+      "10": "BONUS : FLUX DE TRAVAIL POUR FANZINE MULTIPAGE ADAPTÉ AUX BIBLIOTHÈQUES\n\nCréer un livret au format numérique sans InDesign ou autres logiciels téléchargeables peut être ardu. Voici une méthode simple d'imposition, n'utilisant que des outils en ligne.\n\n1. Créez vos fanzines sur des doubles pages de 11\" x 8,5\" dans Canva/Sheets/ce que vous voulez comme sur la droite et téléchargez-les en PDF.\nAssurez-vous d'avoir un nombre pair de doubles pages ou un multiple de 4 demi-pages, pages blanches incluses !\n\n2. Utilisez l'outil Sejda « Scinder en deux/Scinder les pages PDF au milieu » pour diviser les doubles pages en 2 pages.\nDésélectionnez toutes les options.\nSi vous avez déjà des pages de BD/illustrations de 5,5\" x 8,5\", vous pouvez sauter cette étape et utiliser Fusionner pour ajouter d'éventuelles pages de garde intérieures blanches et les organiser en PDF.\n\n3. Utilisez « Fusionner » sur Sejda pour déplacer la quatrième de couverture à la fin, et obtenir votre PDF dans l'ordre de lecture des pages. Assurez-vous que le nombre de pages est un multiple de 4. Vous pouvez ajouter des pages blanches juste avant la quatrième de couverture si vous en avez vraiment besoin. Téléchargez et enregistrez sur votre espace pour en faire une copie de lecture.\nN'oubliez pas : Les ordinateurs des bibliothèques ne sauvegardent pas les données ! Apportez une clé USB ou utilisez le cloud pour stocker vos fichiers.\n\n4. Utilisez Zine Arranger par Nash High pour organiser vos pages dans un document imprimable au format demi-page. Les fanzines standards s'impriment sur le petit côté.\n\n[schémas de mise en page et captures d'écran de Sejda et Zine Arranger]\n\n✨ C'est gagné ! 📝\n\nFaites un test d'impression, et n'oubliez pas d'enregistrer ce fichier sur votre espace pour les prochains tirages !",
+      "11": "Un grand merci pour votre lecture ! J'espère que cela vous aidera et vous inspirera à créer plus de fanzines et à soutenir vos bibliothèques !\n\nAvertissement : Ceci n'est PAS un guide exhaustif. Veuillez l'utiliser comme point de départ, et faites vos propres recherches pour en découvrir plus !\n\nEt n'hésitez pas à m'envoyer vos corrections, commentaires, etc. à runnycrusty@gmail.com.",
+      "12": "Vous créez ou adorez les fanzines ?\nDécouvrez comment les bibliothèques peuvent vous aider !\n\nCeci est un guide non exhaustif des offres méconnues des bibliothèques de la région du Grand Boston. Les bibliothèques sont un service qui mérite d'être protégé, et je veux que vous les aimiez autant que moi !\n\nSi vous avez des corrections, commentaires, lettres d'amour, lettres de haine, etc., envoyez-moi un e-mail à runnycrusty@gmail.com. J'adorerais avoir de vos nouvelles, même si c'est juste pour me dire que vous avez emprunté un truc près de chez vous !\n\nSi vous souhaitez distribuer tout ça, faites-le-moi savoir. Je serai ravie de vous envoyer une version imprimable par e-mail. :)\n\nContact :\nrunnycrusty@gmail.com\ninstagram : @lovelyrunny"
+     }
+    }
+   }
+  },
+  "de": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "[Zeichnung von Beschriftung] TURNING BEANTOWN INTO ZINETOWN an deiner örtlichen Bibliothek\nein Leitfaden zu den Bibliotheksressourcen im Raum Boston für Zinemacher*innen\nvon Runny",
+      "2": "Ein riesiges Dankeschön an all die Bibliothekar*innen, die mir bei der Verwirklichung dieses Projekts geholfen haben, indem sie eine Million Fragen beantwortet haben.\n\nDieses Zine wurde vor dem 14. März erstellt, als Trump ein Dekret unterzeichnete, das die Finanzierung des Institute of Museum and Library Services kürzte. Dies wird wahrscheinlich viele Programme und Dienste betreffen, die in diesem Zine behandelt werden.\n\nIch habe mich trotzdem entschieden, es zu drucken, und sei es nur, damit du dich daran erinnerst, was war und was wieder sein könnte.\n\nBibliotheken sind es wert, gerettet zu werden. Ruf deine Senator*innen an und werde politisch aktiv, wenn du kannst. Lass die Regierung wissen, wie wertvoll Bibliotheken für uns sind.",
+      "3": "Man könnte sagen, ich bin so etwas wie ein*e „Bibliotheks-Enthusiast*in“...\n\n[Foto eines Schlüsselbands mit Bibliothekskarten]\n\nMeine Sammlung von Bibliothekskarten, außer dem eigentlichen Boston, weil die aus IRGENDEINEM Grund keine Schlüsselbänder haben.\n\nIch mache es mir zur Aufgabe, jede Bibliothek zu besuchen, die ich kann. Als Zinemacher*in schätze ich die Ressourcen, die sie bereitstellen. Als Mitglied der Gesellschaft schätze ich die wichtige Arbeit, die Bibliotheken leisten, und angesichts der Ungewissheit ihrer Zukunft möchte ich alle ermutigen, für sie da zu sein. Bibliotheken, die genutzt werden, sind Bibliotheken, die finanziert werden.\n\nDies ist ein Starter-Guide für die Bibliotheken im Großraum Boston und wie du sie nutzen kannst, um Zines zu machen. Ich habe 16 Bibliotheken im Ballungsraum recherchiert, ohne 4, die ich weggelassen habe, um Platz zu sparen, weil sie nicht viel für Zinemacher*innen hatten, auch wenn sie wunderschön waren (Chelsea, Everett, Lynn, Beverly).\n\nVerschiedene Bibliotheken haben unterschiedliche Angebote und Vibes. Wenn du ein bisschen reisen kannst, gibt es so viele coole Sachen zu sehen und zu nutzen!",
+      "4": "ÖFFNUNGSZEITEN\n[Zeichnung einer Person, die auf ein Schild mit der Aufschrift „geschlossen“ schaut]\nDie Bibliotheksfiliale in meiner Nähe schließt fast jeden Tag um 18 Uhr.\nMach es nicht wie ich! Wisse, wann und wohin du gehen musst!\nDie Städte rund um Boston haben eine Hauptfiliale und vielleicht 1 oder 2 andere Zweigstellen; ich habe hier nur die Öffnungszeiten der Hauptfilialen erfasst, also pass bitte auf, dass du sie noch mal überprüfst!\n\nÖFFNET BIS 21 UHR MO-DO:\nMalden\nMedford\nSomerville\nCambridge\nArlington\nWatertown*\nWaltham\nNewton\nNeedham\nBrookline\nMilton\nQuincy\nSalem\n\nÖFFNET BIS 20 UHR MO-DO:\nSwampscott (21:30 Uhr)\nBoston**\nDedham\n\nSONNTAGS GESCHLOSSEN:\nBoston (außer Zentral)**\nDedham\nSwampscott\n\n* Watertown ist die einzige, die freitags auch bis 21 Uhr geöffnet ist!\n** Bostons Zentralfiliale ist sonntags & mo–do bis 20 Uhr geöffnet; allerdings hat Boston auch 25 andere Filialen mit einem Muster, das ich erwähnen wollte:\nBostoner Nebenstellen:\nMo–Do: Geöffnet bis 18 Uhr, außer 1x/Woche bis 20 Uhr\nFr/Sa bis 17 Uhr geöffnet, sonntags geschlossen",
+      "5": "DRUCKEN\nViele Bibliotheken erlauben es dir, dein eigenes Papier zum Drucken mitzubringen, wenn du nett fragst. Bunte Astrobright-Cover sind eine altehrwürdige Tradition!\n\n[Symbol für S/W] S/W\n[Symbol für Farbe] FARBE\nANDERES\nBoston .20 .60 20 $/Monat KOSTENLOS drucken\nMalden .15 N. V. Nur Barzahlung\nMedford .25 .25 Nur Barzahlung\nSomerville .15 .30 3 $/Tag frei, nur Barzahlung\nCambridge .15 N. V. 25 S./Tag frei, nur Barzahlung\nArlington .15 .30 -\nWatertown .10 .40 2 S/W-Seiten/Tag frei\nWaltham .10 .25 1 $/Tag frei\nNewton .15 .25 1,25 $/Tag frei\nBrookline .15 .40 -\nNeedham .15 .15 25 S. frei\nDedham .10 .10 10 S./Tag frei\nMilton .15 .25 -\nQuincy .15 .40 -\nSwampscott .25 .50 -\nSalem .10 N. V. -\n[Hinweis: Bibliotheken sind grob nach Standort & Vibes sortiert]",
+      "6": "COMPUTER & SOFTWARE\nWenn du einen Computer brauchst, um an Zines zu arbeiten, haben alle Bibliotheken Computer zur Nutzung, aber diese hier haben speziellen Zugriff auf Programme:\n• Die meisten Makerspaces mit Computern haben Adobe Photoshop/Indesign/Illustrator oder Ähnliches installiert.\n• Die BPL-Zentralbibliothek hat Adobe-Produkte in der Kirstin Business Library & Innovation Center (KBLIC) installiert.\n• Needham hat GIMP auf seinen Computern installiert.\n\n[Zeichnung eines Laptops]\n\nCHROMEBOOKS\nAls Teil ihrer Library of Things (dazu später mehr) kannst du dir in einigen Bibliotheken Chromebooks ausleihen. Du kannst darauf wahrscheinlich nichts herunterladen und musst eventuell Einwohner*in dieser Stadt sein. Viele Bibliotheken haben auch Zubehör dazu!",
+      "7": "BROWSER-SOFTWARE\n\nSelbst wenn du nichts herunterladen kannst, gibt es viele Browser-Tools, die du zum Arbeiten nutzen kannst. Stell nur sicher, dass du woanders speichern kannst:\n• Canva: Erstelle Designs für den Druck oder das Web. Gutes Texttool, hat Grafiken und Effekte zum Rumspielen.\n Gemeinnützige Mitarbeiter*innen können Pro kostenlos nutzen!\n• Google Slides/Figma: Ähnlich wie Canva.\n• Photopea: Photoshop-Klon im Browser, hilfreich zum Ausbessern von Scans oder Hinzufügen von Effekten.\n• Sejda: Trenne, verbinde, ordne deine PDFs neu! Jede Menge PDF-Tools, um sie druckfertig zu machen. Schau dir die Workflow-Seite für ein paar Ideen an, wie man es benutzt! (Tipp: Umgehe das Limit von 3 Aufgaben/Std., indem du dich ab- und wieder an der Bibliothek abmeldest... äh, am Computer anmeldest.)\n• Zine Arranger von Nash High: ICH LIEBE DIESES DING. Wenn dein Zine in der Reihenfolge von doppelten Halben Seiten vorliegt, kannst du ein PDF hochladen und bekommst ein formatiertes, druckbares PDF! Das ist ein Lebensretter für Comics.\n• Bookbinder.js: Ähnlich wie Zine Arranger, aber ein bisschen fortgeschrittener.\n• PDF to PNG: Die meisten Bibliotheken schicken deine Scans als PDFs; du kannst das hier nutzen, um sie in separate Bilder zu zerlegen, und es ist das Tool mit der geringsten Komprimierung, das ich gefunden habe.\n• Waifu2x: Eine tolle Möglichkeit, Art hochzuskalieren. Super hilfreich für Comics oder Kunstdrucke, wenn du aus Versehen mit zu geringer Auflösung gearbeitet hast.\n• Itch.io: Ein guter Ort, um lesbare Kopien deines Zines zum digitalen Teilen hochzuladen.",
+      "8": "[Zeichnung einer Person, die ein Buch mit Herzen umarmt] Ich liebe euch, Makerspaces\n\nMAKERSPACES\n\n Wolltest du schon immer mal einen Lasercutter oder eine Klammerheftmaschine mit Rückstich nutzen, wolltest sie aber nicht kaufen?\nMakerspaces sind Orte, an denen du basteln, kreieren und deiner Kreativität mit Dingen freien Lauf lassen kannst, die der Bibliothek gehören! Bestimmte Werkzeuge erfordern möglicherweise eine spezielle Schulung, es kann Einschränkungen bei den Öffnungszeiten geben und es kann eine Materialgebühr anfallen. Abgesehen davon sind hier alle Bibliotheken mit Makerspaces und ein paar meiner liebsten zine-bezogenen Werkzeuge:\n\n[Symbole für Cricut/Vinylschneider, Lasercutter, Button-Maschine]\n\n• Cricut/Vinylschneider: Schneidet Vinyl, Papier, Cardstock, Aufkleber, Textilien, fast alles Dünne! Großartig für Zines in seltsamen Größen/Formen oder filigrane Schnitte.\n• Lasercutter: Schneidet dickere Sachen, die der Cricut nicht schafft, kann auch Holz, Metall etc. gravieren. Erfordert Schulung.\n• Button-Maschine: Mach neue Buttons für dich & die Ita-Bags deiner Freunde! Musst eventuell Metallrückseiten kaufen.\n\nWATERTOWN\n✨ KLAMMERHEFTMASCHINE MIT RÜCKSTICH ✨\nDieses geile Teil IST DER HAMMER zum Heften von Heftchen!\n★ Buchbinderei-, Kunst-/Collage-Tools & mehr\n(außerdem tolle Öffnungszeiten & freundliches Personal!!)\n\nMEDFORD\n★ Stanzmaschine\n★ SO VIELE Kunst- & Bastelbedarf\n\nCAMBRIDGE\n★ Ziemlich gute Öffnungszeiten\n\nWALTHAM\n✨ ✨ INDUSTRIELLER PAPIERSCHNEIDER\nSchneidet bis zu 500 Blatt! Schneide deine Zines ganz einfach zu!\n★ 24\"-Drucker für GROSSE Druckaufträge!\n\nBROOKLINE\n★ Grafiktablett, aber keine Programme in der Bibliothek\n\nSOMERVILLE\n\nQUINCY\n★ Kunst- & Bastelbedarf\n\nSWAMPSCOTT\n★ iPad mit ProCreate\n★ Großformatdrucker\n★ Ruf an, um nach Schulungen zu fragen\n\n\\ Bitte ruf an, um nach den Öffnungszeiten des Makerspaces zu fragen!\nDie meisten haben bestimmte Termine oder offene Zeiten.",
+      "9": "LIBRARY OF THINGS\n\n[Zeichnung einer Person am Schreibtisch bei der Arbeit]\nManchmal möchte man die Dinge lieber zu Hause erledigen. Du kannst immer noch ein paar coole Sachen zum Ausleihen finden, besonders wenn du gerne mit „seltsamen“ Zines experimentierst.\n\nHinweis: Du musst eventuell Einwohner*in sein. Bitte nimm Rücksicht.\n\n[Symbole für Scanner, Cricut, Laminiergerät, Kamera]\n\nBOSTON\n★ nicht viel, aber tolles Comic-Sortiment\n★ außerdem: Zine-Bibliothek!\n\nCAMBRIDGE\n★ keine Ahnung Mann, ist hauptsächlich Technik\n\nMALDEN\n★ Grafiktablett\n\nMEDFORD\n★ Leuchttisch\n★ Kidizoom-Kamera 👁👁 & vieles mehr!\n\nSOMERVILLE\n★ Zine-Bibliothek!\n\nARLINGTON\n★ Papierschneider 👁👁\n★ Brandmalkolben\n★ & vieles mehr!\n\nWATERTOWN\n★ Leuchttisch\n★ Aktenvernichter\n★ Zine-Bibliothek\n★ & vieles mehr!\n\nWALTHAM\n★ Etikettendrucker 👁👁\n★ tragbares Fotostudio\n\nBROOKLINE\n★ Grafiktablett\n★ Kreisschneider\n★ & vieles mehr!\n\nNEWTON\n★ Braille-Schreibmaschine 👁👁\n★ Aktenvernichter\n\nNEEDHAM\n★ Etikettendrucker 👁👁\n\nSWAMPSCOTT\n★ Ringlichter\n\nDEDHAM\n\nMILTON\n★ vieles, aber nicht viel für Zines\n\nSALEM\n\nQUINCY\n★ Wärmebildkamera\n\nAndere Dinge, die du hier vielleicht nicht aufgelistet findest:\nChromebooks/Laptops/Tablets\nBarrierefreiheits-Tools\nVideospiele/Brettspiele/Outdoor-Spiele\nPuzzles\nEtch-a-Sketches\nAV-Equipment\nBuddha Boards\nund MEHR!\nRecherchieren zahlt sich aus!",
+      "10": "BONUS: BIBLIOTHEKSFREUNDLICHER MEHRSEITIGER ZINE-WORKFLOW\n\nEin Heftchen digital zu erstellen ohne InDesign oder andere herunterladbare Programme kann eine Herausforderung sein. Hier ist eine einfache Methode für die Ausschiessung, komplett mit Browser-Tools.\n\n1. Mach deine Zines auf 11\" x 8,5\" großen Doppelseiten in Canva/Sheets/was auch immer wie rechts & lade sie als PDF herunter.\nStelle sicher, dass du eine gerade Anzahl an Doppelseiten oder ein Vielfaches von 4 Halbseiten hast, einschließlich leerer Seiten!\n\n2. Benutze das Sejda-Tool „Teile in Hälften/Teile PDF-Seiten in der Mitte“, um die Doppelseiten in 2 Seiten zu unterteilen.\nEntferne die Häkchen bei allen Optionen.\nWenn du bereits 5,5\" x 8,5\" große Comic-/Bildseiten hast, kannst du diesen Schritt überspringen und „Zusammenfügen“ nutzen, um eventuelle leere innere Umschläge hinzuzufügen und sie in einem PDF anzuordnen.\n\n3. Nutze das Sejda-Tool „Zusammenfügen“ (Merge), um die Rückseite an das Ende zu verschieben und dein PDF in Lesereihenfolge zu bringen. Stelle sicher, dass die Anzahl der Seiten ein Vielfaches von 4 ist. Du kannst direkt vor der Rückseite leere Seiten einfügen, wenn du unbedingt welche brauchst. Herunterladen und auf dem Laufwerk als Leseexemplar speichern.\nDenk daran: Bibliothekscomputer speichern keine Daten! Bring einen USB-Stick mit oder nutze die Cloud, um deine Dateien zu speichern.\n\n4. Verwende Zine Arranger von Nash High, um deine Seiten in ein druckbares Dokument im Halbformat zu bringen. Standard-Zines werden an der kurzen Kante gedruckt.\n\n[Diagramme von Seitenlayouts und Screenshots von Sejda und Zine Arranger]\n\n✨ Du hast es geschafft! 📝\n\nMach einen Testdruck und speichere diese Datei unbedingt auf deinem Laufwerk für zukünftige Auflagen!",
+      "11": "Vielen Dank fürs Lesen! Ich hoffe, das hilft dir und inspiriert dich dazu, mehr Zines zu machen und deine Bibliotheken zu unterstützen!\n\nHaftungsausschluss: Dies ist KEIN umfassender Leitfaden. Bitte nutze ihn als Startpunkt und recherchiere und entdecke mehr auf eigene Faust!\n\nUnd schick mir gerne Korrekturen, Kommentare etc. an runnycrusty@gmail.com.",
+      "12": "Machst du Zines oder liebst du sie?\nFinde heraus, wie Bibliotheken dir helfen können!\n\nDies ist ein nicht umfassender Leitfaden zu den weniger bekannten Angeboten der Bibliotheken im Großraum Boston. Bibliotheken sind ein Dienst, den es zu schützen gilt, und ich möchte, dass du sie genauso liebst wie ich!\n\nWenn du Korrekturen, Kommentare, Liebesbriefe, Hassbriefe etc. hast, schreib mir bitte eine E-Mail an runnycrusty@gmail.com. Ich würde mich freuen, von dir zu hören, selbst wenn es nur ist, um zu erzählen, dass du eine in deiner Nähe ausprobiert hast!\n\nWenn du daran interessiert bist, diese zu vertreiben, lass es mich bitte wissen. Ich schicke dir gerne eine druckbare Version per E-Mail. :)\n\nKontakt:\nrunnycrusty@gmail.com\nInstagram: @lovelyrunny"
+     }
+    }
+   }
+  },
+  "it": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "[Disegno di scritte] TRASFORMARE BEANTOWN IN ZINETOWN alla tua biblioteca locale\nuna guida alle risorse delle biblioteche della zona di Boston per chi fa zine\ndi Runny",
+      "2": "Un grazie enorme a tuttɜ lɜ bibliotecariɜ che mi hanno aiutato a realizzare questo progetto rispondendo a un milione di domande.\n\nQuesta zine è stata creata prima del 14 marzo, quando Trump ha firmato un ordine esecutivo che taglia i fondi all'Institute of Museum and Library Services. Questo probabilmente influirà su molti programmi e servizi menzionati in questa zine.\n\nHo scelto di stamparla lo stesso, se non altro per farti ricordare ciò che era e ciò che potrebbe tornare a essere.\n\nLe biblioteche meritano di essere salvate. Chiama i tuoi senatori e fai attivismo politico se puoi. Fai sapere al governo quanto sono preziose le biblioteche per noi.",
+      "3": "Si potrebbe dire che sono un po' unə \"appassionatə di biblioteche\"...\n\n[Fotografia di un portachiavi con tessere della biblioteca]\n\nLa mia collezione di tessere della biblioteca tranne quella di Boston propriamente detta perché per QUALCHE motivo non hanno i portachiavi\n\nCi tengo a visitare ogni biblioteca possibile. Come creatore di zine, apprezzo le risorse che offrono. Come membro della società, apprezzo il lavoro importante che fanno le biblioteche e, data l'incertezza del loro futuro, voglio incoraggiare tuttɜ a farsi sentire per loro. Le biblioteche che vengono usate sono le biblioteche che ricevono fondi.\n\nQuesta è una guida introduttiva alle biblioteche della Greater Boston e a come puoi usarle per fare zine. Ho fatto ricerche su 16 biblioteche nella metroplex, escluse 4 che ho tralasciato per risparmiare spazio, perché non avevano molto per chi fa zine, anche se erano bellissime (Chelsea, Everett, Lynn, Beverly).\n\nBiblioteche diverse offrono cose diverse e hanno un'atmosfera diversa. Se puoi viaggiare un po', ci sono così tante cose fighe da vedere e usare!",
+      "4": "ORARI\n[Disegno di una persona che guarda un cartello di chiuso]\nLa filiale della biblioteca più vicina a me chiude alle 18:00 quasi tutti i giorni.\nNon fare come me! Sappi quando e dove andare!\nLe città intorno a Boston hanno una sede principale e forse un altro paio di filiali; qui ho registrato solo gli orari della sede principale, quindi assicurati di ricontrollare!\n\nAPERTO FINO ALLE 21:00 LUN-GIO:\nMalden\nMedford\nSomerville\nCambridge\nArlington\nWatertown*\nWaltham\nNewton\nNeedham\nBrookline\nMilton\nQuincy\nSalem\n\nAPERTO FINO ALLE 20:00 LUN-GIO:\nSwampscott (20:30)\nBoston**\nDedham\n\nCHIUSO LA DOMENICA:\nBoston (tranne la Centrale)**\nDedham\nSwampscott\n\n* Watertown è l'unica aperta fino alle 21:00 anche il venerdì!\n** La filiale centrale di Boston è aperta la domenica e fino alle 20:00 da lunedì a giovedì; tuttavia, Boston ha anche altre 25 filiali con uno schema che volevo includere:\nFiliali periferiche di Boston:\nLun-Gio: Aperte fino alle 18:00, tranne 1 volta a settimana, aperte fino alle 20:00\nAperte Ven/Sab fino alle 17:00, chiuse la domenica",
+      "5": "STAMPA\nMolte biblioteche ti lasceranno portare la tua carta su cui stampare se chiedi gentilmente. Le copertine colorate Astrobright sono una tradizione consolidata!\n\n[Icona di B/N] B/N\n[Icona di Colore] COLORE\nALTRO\nBoston .20 .60 $20/mese Stampa GRATIS\nMalden .15 N/D Solo contanti\nMedford .25 .25 Solo contanti\nSomerville .15 .30 $3/giorno gratis, solo contanti\nCambridge .15 N/D 25 pag/giorno gratis, solo contanti\nArlington .15 .30 -\nWatertown .10 .40 2 pagine b/n al giorno gratis\nWaltham .10 .25 $1/giorno gratis\nNewton .15 .25 $1.25/giorno gratis\nBrookline .15 .40 -\nNeedham .15 .15 25 pag gratis\nDedham .10 .10 10 pag/giorno gratis\nMilton .15 .25 -\nQuincy .15 .40 -\nSwampscott .25 .50 -\nSalem .10 N/D -\n[Nota: le biblioteche sono ordinate vagamente per posizione e atmosfera]",
+      "6": "COMPUTER E SOFTWARE\nSe hai bisogno di un computer per lavorare sulle zine, tutte le biblioteche avranno computer da usare, ma questi hanno un accesso speciale ai programmi:\n• La maggior parte dei makerspace con computer ha installato Adobe Photoshop/Indesign/Illustrator o simili.\n• La biblioteca centrale della BPL ha prodotti Adobe installati presso il Kirstin Business Library & Innovation Center (KBLIC).\n• Needham ha GIMP installato sui propri computer.\n\n[Disegno di un portatile]\n\nCHROMEBOOK\nCome parte della loro Library of Things (di cui parleremo più avanti), alcune biblioteche ti permettono di prendere in prestito dei Chromebook. Probabilmente non puoi scaricarci nulla e potresti dover essere residente in quella città. Molte biblioteche avranno anche accessori da abbinare!",
+      "7": "SOFTWARE DA BROWSER\n\nAnche se non puoi scaricare nulla, ci sono tantissimi strumenti via browser che puoi usare per lavorare. Assicurati solo di poter salvare altrove:\n• Canva: Crea design per la stampa o il web. Ottimo strumento per il testo, ha grafica ed effetti con cui giocare.\n I dipendenti di organizzazioni no-profit possono usare Pro gratis!\n• Google Slides/Figma: Simili a Canva.\n• Photopea: Un clone di Photoshop utilizzabile nel browser, utile per sistemare scansioni o aggiungere effetti.\n• Sejda: Dividi, unisci, riorganizza i tuoi pdf! Un sacco di strumenti pdf per preparare la stampa. Guarda la pagina del flusso di lavoro per qualche idea su come usarlo! (Consiglio: aggira il limite massimo di 3 operazioni all'ora uscendo e rientrando nel computer.)\n• Zine Arranger di Nash High: AMO QUESTA COSA. Se la tua zine è in ordine di lettura a mezze pagine, puoi caricare un pdf e ottenere un pdf formattato e stampabile! Questo ti salva la vita per i fumetti.\n• Bookbinder.js: Simile a Zine Arranger ma un po' più avanzato.\n• PDF to PNG: La maggior parte delle biblioteche invia le tue scansioni come pdf; puoi usarlo per renderle immagini separate ed è lo strumento con meno compressione che abbia trovato.\n• Waifu2x: Un ottimo modo per aumentare la risoluzione della grafica. Super utile per i fumetti o la stampa artistica se per sbaglio hai lavorato a una risoluzione troppo bassa.\n• Itch.io: Un buon posto dove caricare copie leggibili della tua zine per la condivisione digitale.",
+      "8": "[disegno di una persona che abbraccia un libro, con cuori] Amo i makerspace\n\nMAKERSPACE\n\nHai mai voluto usare una tagliatiser o una cucitrice a sella ma non volevi comprartela?\nI makerspace sono luoghi in cui puoi armeggiare, creare ed esprimere la tua creatività con cose che appartengono alla biblioteca! Alcuni strumenti potrebbero richiedere una formazione speciale, potrebbero esserci limitazioni sugli orari e potrebbe esserci un costo per i materiali. Detto questo, tutte le biblioteche con Makerspace, e alcuni dei miei strumenti preferiti legati alle zine:\n\n[icone per Cricut/Plotter da taglio, Taglierina laser, Spillatrice per spille]\n\n• Cricut/Plotter da taglio: Taglia vinile, carta, cartoncino, adesivi, tessuti, quasi qualsiasi cosa sottile! Ottimo per zine da forme/misure strane o tagli intricati.\n• Taglierina laser: Taglia cose più spesse che il cricut non riesce a gestire, può anche incidere legno, metallo, ecc. Richiede formazione.\n• Spillatrice per spille: Crea nuove spille per le borsa ita bag tue e dei tuoi amici! Potrebbe essere necessario comprare i dorsi di metallo.\n\nWATERTOWN\n✨ CUCITRICE A SELLA ✨\nQuesto gioiellino SPacca per spillare libretti!\n★ Legatoria, strumenti per arte/collage e altro ancora\n(anche ottimi orari e staff amichevole!!)\n\nMEDFORD\n★ Macchina per fustellatura\n★ TANTI materiali per arti e mestieri\n\nCAMBRIDGE\n★ Orari abbastanza buoni\n\nWALTHAM\n✨ ✨ TAGLIACARTA INDUSTRIALE\nTaglia fino a 500 fogli! Rifila le tue zine facilmente!\n★ Stampante da 24\" per GRANDI lavori di stampa!\n\nBROOKLINE\n★ tavoletta grafica, ma niente programmi in biblioteca\n\nSOMERVILLE\n\nQUINCY\n★ materiali per arti e mestieri\n\nSWAMPSCOTT\n★ ipad con ProCreate\n★ stampante di grandi formati\n★ chiama per chiedere informazioni sulla formazione\n\n\\ Chiama per chiedere gli orari dei makerspace!\nLa plupart ha appuntamenti specifici o orari di accesso libero.",
+      "9": "LIBRARY OF THINGS (BIBLIOTECA DELLE COSE)\n\n[disegno di persona alla scrivania che lavora]\nA volte potresti voler fare cose a casa. Puoi comunque trovare alcune cose fighe da prendere in prestito, specialmente se ti piace sperimentare con zine \"strane\".\n\nNota: potresti dover essere residente. Per favore, sii rispettosə.\n\n[icone per scanner, cricut, plastificatrice, macchina fotografica]\n\nBOSTON\n★ poca roba, ma ottima selezione di fumetti\n★ inoltre, biblioteca di zine!\n\nCAMBRIDGE\n★ ma che ne so, è soprattutto tecnologia\n\nMALDEN\n★ tavoletta grafica\n\nMEDFORD\n★ lavagna luminosa\n★ fotocamera Kidizoom 👁👁 e molto altro!\n\nSOMERVILLE\n★ biblioteca di zine!\n\nARLINGTON\n★ tagliacarta 👁👁\n★ pirografo per legno\n★ e molto altro!\n\nWATERTOWN\n★ lavagna luminosa\n★ distruggidocumenti\n★ biblioteca di zine\n★ e molto altro!\n\nWALTHAM\n★ etichettatrice 👁👁\n★ studio fotografico portatile\n\nBROOKLINE\n★ tavoletta grafica\n★ taglierina circolare\n★ e molto altro!\n\nNEWTON\n★ dattilobraille 👁👁\n★ distruggidocumenti\n\nNEEDHAM\n★ etichettatrice 👁👁\n\nSWAMPSCOTT\n★ ring light\n\nDEDHAM\n\nMILTON\n★ un sacco di cose, ma non molto per le zine\n\nSALEM\n\nQUINCY\n★ termocamera\n\nAltre cose che potresti trovare e che non sono elencate qui:\nChromebook/laptop/tablet\nStrumenti per l'accessibilità\nGiochi video/da tavolo/da esterno\nPuzzle\nEtch-a-Sketch\nApparecchiature A/V\nLavagne Buddha\ne MOLTO ALTRO!\nla ricerca ripaga!",
+      "10": "BONUS: FLUSSO DI LAVORO PER ZINE MULTIPAGINA AMICO DELLE BIBLIOTECHE\n\nCreare un libretto in digitale senza InDesign o altri programmi scaricabili può essere difficile. Ecco un metodo semplice per l'imposizione, usando solo strumenti via browser.\n\n1. Crea le tue zine su pagine doppie (spread) da 11\" x 8.5\" in Canva/Fogli/quello che ti pare come a destra e scaricale come PDF.\nAssicurati di avere un numero pari di pagine doppie o un multiplo di 4 pagine a metà formato, comprese quelle vuote!\n\n2. Usa lo strumento \"Dividi a metà / Dividi le pagine del PDF a metà\" di Sejda per dividere le doppie pagine in 2 pagine.\nDeseleziona tutte le opzioni.\nSe hai già pagine di fumetti/immagini da 5.5\" x 8.5\", puoi saltare questo passaggio e usare Unisci per aggiungere eventuali copertine interne vuote e disporle in un pdf.\n\n3. Usa \"Unisci\" di Sejda per spostare la quarta di copertina alla fine e ottenere il tuo PDF nell'ordine di lettura delle pagine. Assicurati che il numero di pagine sia un multiplo di 4. Puoi aggiungere pagine vuote appena prima della quarta di copertina se ne hai davvero bisogno. Scarica e salva su drive come copia di lettura.\nRicorda: I computer delle biblioteche non salvano i dati! Porta una chiavetta USB o usa il cloud per archiviare i tuoi file.\n\n4. Usa Zine Arranger di Nash High per organizzare le tue pagine in un documento stampabile a mezzo formato. Le zine standard si stampano sul lato corto.\n\n[diagrammi di impaginazione e screenshot di Sejda e Zine Arranger]\n\n✨ Ce l'hai fatta! 📝\n\nFai una stampa di prova e assicurati di salvare quel file sul tuo drive per future tirature!",
+      "11": "Grazie mille per aver letto! Spero che questo ti aiuti e ti ispiri a fare più zine e a sostenere le tue biblioteche!\n\nDisclaimer: questa NON è una guida esaustiva. Usala come punto di partenza, fai ricerche e scopri di più per conto tuo!\n\nE sentiti libèrə di mandarmi correzioni, commenti, ecc. a runnycrusty@gmail.com.",
+      "12": "Fai zine o le adori?\nScopri come le biblioteche possono aiutarti!\n\nQuesta è una guida non esaustiva alle offerte meno note delle biblioteche della zona della Greater Boston. Le biblioteche sono un servizio che vale la pena proteggere e voglio che tu le ami quanto le amo io!\n\nSe hai correzioni, commenti, lettere d'amore, lettere d'odio, ecc., mandami un'email a runnycrusty@gmail.com. Mi farebbe molto piacere avere tue notizie, anche solo per sapere che hai preso in prestito qualcosa in una biblioteca vicino a te!\n\nSe ti interessa distribuire queste zine, fammi sapere. Sarò felice di inviarti via email una versione stampabile. :)\n\nContatto:\nrunnycrusty@gmail.com\ninstagram: @lovelyrunny"
+     }
+    }
+   }
+  },
+  "ja": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "[Drawing of lettering] ボストンをジンタウンにしちゃおう！ 身近な図書館で\nボストンエリアの図書館リソースを活用してジンを作ろう\nby Runny",
+      "2": "このプロジェクトを実現するために、無数の質問に答えて手助けしてくれた図書館員のみなさんに心から感謝します。\n\nこのジンは、トランプがミュージアム・図書館サービス機構（IMLS）への予算削減の大統領令に署名した3月14日以前に作られました。これにより、このジンで紹介している多くのプログラムやサービスが影響を受ける可能性があります。\n\nそれでも印刷することにしました。かつてどうだったか、そしていつか再びどうなり得るかを、あなたに思い出してもらうためだけでも。\n\n図書館は守る価値がある。上院議員に電話したり、できるなら政治的な行動を起こそう。図書館が私たちにとってどれほど価値があるか、政府に知らせよう。",
+      "3": "私は「図書館オタク」のようなものだと言えるかもしれない……\n\n[Photograph of a keychain with library cards]\n\n図書館カードのコレクション。ただしボストン本館のカードを除く。なぜならナゼかキーホルダー版がないから。\n\nできるかぎりすべての図書館を訪れることを日課にしている。ジンメーカーとして、図書館が提供してくれるリソースに感謝している。社会の一員として、図書館が行っている大切な仕事の価値を重んじている。そして、その未来がどうなるか分からない今だからこそ、みんなに図書館に通ってほしいと思う。利用される図書館こそが、予算がつく図書館なのだ。\n\nこれはグレーター・ボストン地域の図書館と、ジンを作るためにどう利用できるかの入門ガイドだ。メトロプレックスにある16の図書館を調べた（スペースの都合で除外した美しくてもジンメーカー向けのリソースが少なかった4つ＝チェルシー、エバレット、リン、ビバリーは除く）。\n\n図書館によって提供内容や雰囲気はさまざまだ。少し遠出ができるなら、見て・使って楽しいものがたくさんあるぞ！",
+      "4": "営業時間\n[Drawing of a person looking at a closed sign]\n一番近い図書館の分館は、ほとんど毎日午後6時には閉まってしまう。\n私みたいにならないで！ いつどこに行けばいいか把握しよう！\nボストンの周辺都市には本館と、おそらく1、2箇所の分館がある。ここには本館の営業時間しか載せていないので、必ず自分で再確認してくれよな！\n\n月～木は夜9時までオープン:\nマルデン\nメドフォード\nサマービル\nケンブリッジ\nアーリントン\nウォータータウン*\nウォルサム\nニュートン\nニーダム\nブルックライン\nミルトン\nクインシー\nセーラム\n\n月～木は夜8時までオープン:\nスワンプスコット（8:30pm）\nボストン**\nデダム\n\n日曜休館:\nボストン（中央館を除く）**\nデダム\nスワンプスコット\n\n* ウォータータウンは金曜日も夜9時まで開いている唯一の場所だ！\n** ボストンの中央館は日曜日も開いており、月～木は夜8時まで開館している。ただしボストンには他にも25の分館があり、次のようなパターンになっているので載せておきたかった:\nボストンの分館:\n月～木: 午後6時まで（週1回のみ午後8時まで）\n金・土は午後5時までオープン、日曜休館",
+      "5": "印刷\n頼み込めば、自分の持ち込み用紙で印刷させてくれる図書館も多い。カラフルなアストロブライトの表紙は伝統の技だ！\n\n[Icon of B/W] 白黒\n[Icon of Color] カラー\nその他\nボストン .20 .60 月$20まで 印刷無料\nマルデン .15 N/A 現金のみ\nメドフォード .25 .25 現金のみ\nSomerville .15 .30 1日$3まで無料、現金のみ\nケンブリッジ .15 N/A 1日25ページまで無料、現金のみ\nアーリントン .15 .30 -\nウォータータウン .10 .40 白黒2ページ/日まで無料\nウォルサム .10 .25 1日$1まで無料\nニュートン .15 .25 1日$1.25まで無料\nブルックライン .15 .40 -\nニーダム .15 .15 25ページまで無料\nデダム .10 .10 1日10ページまで無料\nミルトン .15 .25 -\nクインシー .15 .40 -\nスワンプスコット .25 .50 -\nセーラム .10 N/A -\n[Note: 図書館は場所と雰囲気でなんとなく分類されています]",
+      "6": "コンピューターとソフトウェア\nジンの作業にパソコンが必要な場合、どの図書館でもパソコンを使えるが、特別なプログラムが使えるものもある:\n• コンピューターのあるメイカースペースのほとんどには、Adobe Photoshop / Indesign / Illustratorなどがインストールされている。\n• BPL中央館では、キースティン・ビジネス図書館＆イノベーションセンター（KBLIC）にAdobe製品がインストールされている。\n• ニーダムのパソコンにはGIMPがインストールされている。\n\n[Drawing of a laptop]\n\nクロームブック\n「モノの図書館」（後で詳しく説明する）の一環として、クロームブックを貸し出している図書館もある。おそらく何もダウンロードはできないし、その市の住民でなければならないかもしれない。おまけのアクセサリが一緒に付いてくるところも多いぞ！",
+      "7": "ブラウザソフトウェア\n\n何もダウンロードできなくても、作業に使えるブラウザツールはたくさんある。別の場所に保存できるようにだけしておこう:\n• Canva: 印刷用やウェブ用のデザインを作成。文字入れツールが優秀で、遊べるグラフィックやエフェクトもある。\n 非営利団体の従業員はProが無料で使える！\n• Googleスライド / Figma: Canvaに似ている。\n• Photopea: ブラウザで使えるPhotoshopのパチモン。スキャン画像の修正やエフェクト追加に便利。\n• Sejda: PDFの分割、結合、並べ替え！ 印刷用に整えるためのPDFツールが盛りだくさん。使い方についてはワークフローのページを見てくれ！（コツ: ログアウトしてパソコンに再ログインすれば、1時間のタスク上限3回を回避できる。）\n• Zine Arranger by Nash High: これマジで最高。見開き半ページの順序でジンを作っている場合、PDFをアップロードするだけでフォーマット済みの印刷用PDFが手に入る！ コミックスにとってマジで命の恩人。\n• Bookbinder.js: Zine Arrangerに似ているが、もう少し高機能。\n• PDFからPNGへ: 多くの図書館はスキャンデータをPDFで送ってくる。これを個別の画像にするのに使えるし、見つけた中では一番画質が荒れにくいツールだ。\n• Waifu2x: アートを高解像度化する素晴らしい方法。解像度を低くしすぎちゃったコミックスやイラストの印刷に超便利。\n• Itch.io: デジタル共有用に、読める状態のジンをアップロードするのに良い場所。",
+      "8": "[drawing of a person hugging a book, with hearts] メイカースペース大好き\n\nメイカースペース\n\nレーザーカッターや平綴じホッチキスを使ってみたいと思ったことはあるけれど、買うほどではないと思ったことはないか？\nメイカースペースとは、図書館が所有する機材を使って、工作したり、モノづくりをしたり、自分の創造性を表現したりできる場所だ！ 機材によっては特別な講習が必要だったり、利用時間に制限があったり、材料費がかかる場合もある。そうは言っても、メイカースペースのあるすべての図書館と、俺のお気に入りのジン関連ツールをいくつか紹介しよう:\n\n[icons for Cricut/Vinyl Cutter, Laser Cutter, Button Maker]\n\n• Cricut（カッティングマシン）: ビニール、紙、カードストック、ステッカー、布など、薄いものなら何でもカット！ 変なサイズや形のジン、複雑な切り抜きに最適。\n• レーザーカッター: Cricutでは扱えない厚いものをカットでき、木や金属などの彫刻もできる。講習が必要。\n• 缶バッジマシン: 自分や友達の痛バッグ用の新しいバッジを作ろう！ 金属製の裏パーツの購入が必要な場合がある。\n\nウォータータウン\n✨ 平綴じホッチキス ✨\nこのスゴい奴は冊子をとじるのにマジで最高！\n★ 製本、アート／コラージュツールなど\n（営業時間も良くてスタッフも親切！！）\n\nメドフォード\n★ ダイカットマシン\n★ 大量のアート＆クラフト用品\n\nケンブリッジ\n★ なかなか良い営業時間\n\nウォルサム\n✨ ✨ 業務用大型裁断機\n最大500枚カット可能！ ジンをラクラク裁断！\n★ 大判印刷用の24インチプリンター！\n\nブルックリン\n★ グラフィックタブレットがあるが、図書館内にプログラムはない\n\nサマービル\n\nクインシー\n★ アート＆クラフト用品\n\nスワンプスコット\n★ ProCreate入りiPad\n★ 大判プリンター\n★ 講習について電話で確認してね\n\n\\ メイカースペースの営業時間について電話でお問い合わせください！\nほとんどの場所で、特定の予約時間やドロップイン時間が決まっています。",
+      "9": "モノの図書館\n\n[drawing of person at desk working]\n家で作業をしたい時もあるだろう。借りられるイカしたモノがまだ見つかるかもしれない。「変わった」ジン実験が好きならなおさらだ。\n\n注意: 居住者である必要がある場合がある。思いやりの心を持とう。\n\n[icons for scanner, cricut, laminator, camera]\n\nボストン\n★ あまりないが、コミックのセレクションが素晴らしい\n★ あと、ジンライブラリー！\n\nケンブリッジ\n★ なんか知らんが、ほとんどテック系\n\nマルデン\n★ グラフィックタブレット\n\nメドフォード\n★ ライトパッド\n★ Kidizoomカメラ 👁👁 ＆その他いろいろ！\n\nサマービル\n★ ジンライブラリー！\n\nアーリントン\n★ ペーパーカッター 👁👁\n★ ウッドバーニング\n★ ＆その他いろいろ！\n\nウォータータウン\n★ ライトパッド\n★ シュレッダー\n★ ジンライブラリー\n★ ＆その他いろいろ！\n\nウォルサム\n★ ラベルライター 👁👁\n★ ポータブル写真スタジオ\n\nブルックライン\n★ グラフィックタブレット\n★ 円切りカッター\n★ ＆その他いろいろ！\n\nニュートン\n★ 点字器 👁👁\n★ シュレッダー\n\nニーダム\n★ ラベルライター 👁👁\n\nスワンプスコット\n★ リングライト\n\nデダム\n\nミルトン\n★ 色々あるが、ジン向けはあまりない\n\nセーラム\n\nクインシー\n★ サーモグラフィカメラ\n\nここに載っていないけど見つかるかもしれないもの:\nクロームブック / ノートPC / タブレット\nアクセシビリティツール\nビデオゲーム / ボードゲーム / アウトドアゲーム\nパズル\nエッチ・ア・スケッチ\nAV機器\nブッダボード\nなどなど！\n下調べは報われるぞ！",
+      "10": "おまけ: 図書館フレンドリーな複数ページジンのワークフロー\n\nInDesignや他のダウンロード版プログラムなしでデジタル冊子を作るのは難しい場合がある。ブラウザツールだけでできる、面付けの簡単な方法はこちら。\n\n1. 右側のように、Canvaやスプレッドシート等で11インチ×8.5インチの見開きでジンを作り、PDFとしてダウンロードする。\n白紙を含めて、見開きが偶数枚か、半サイズページが4の倍数になっていることを確認すること！\n\n2. Sejdaの「半分に分割 / PDFページを中央で分割」ツールを使って、見開きを2ページに分ける。\nすべてのオプションのチェックを外す。\nすでに5.5インチ×8.5インチのコミック／画像ページがある場合は、この手順をスキップして「結合」を使い、内表紙の白紙を追加してPDFにまとめることができる。\n\n3. Sejdaの「結合」を使って裏表紙を最後に移動し、ページの読み順通りのPDFを作る。ページ数が4の倍数になっていることを確認する。どうしても必要な場合は、裏表紙の直前に白紙ページを追加してもよい。ダウンロードして、読み込み用コピーとしてドライブに保存する。\n注意: 図書館のパソコンはデータを保存しない！ フラッシュドライブを持参するか、クラウドを使ってファイルを保存しよう。\n\n4. Nash HighのZine Arrangerを使って、ページを半サイズの印刷用ドキュメントにまとめる。標準的なジンは短辺綴じで印刷される。\n\n[diagrams of page layouts and screenshots of Sejda and Zine Arranger]\n\n✨ やったね！ 📝\n\nテスト印刷してみて、今後のためにそのファイルをドライブに保存するのを忘れずに！",
+      "11": "読んでくれて本当にありがとう！ これがあなたの役に立ち、もっとジンを作って図書館を応援するインスピレーションになることを願っています！\n\n免責事項: これは網羅的なガイドではありません。出発点として利用し、自分でさらに調べたり発見したりしてください！\n\n訂正やコメントなどがあれば、runnycrusty@gmail.com までお気軽に送ってください。",
+      "12": "ジンを作ってる？ それともジンが好き？\n図書館がどうあなたを助けてくれるか知ろう！\n\nこれはグレーター・ボストン地域の図書館の、あまり知られていないサービスについての網羅的ではないガイドです。図書館は守る価値のあるサービスであり、私と同じくらい図書館を好きになってほしいと思っています！\n\n訂正、コメント、愛のファンレター、ヘイトメールなどがあれば、runnycrusty@gmail.com までメールをください。近くの図書館を利用したよ、というだけでも、あなたからの連絡をお待ちしています！\n\nこれらを配布することに興味がある方はお知らせください。喜んで印刷用バージョンをメールでお送りします。:)\n\n連絡先:\nrunnycrusty@gmail.com\ninstagram: @lovelyrunny"
+     }
+    }
+   }
+  },
+  "zh": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "[Drawing of lettering] TURNING BEANTOWN INTO ZINETOWN at your local library\na guide to Boston area library resources for zinemakers\nby Runny",
+      "2": "A huge thank you to the all of the librarians who helped me make this project happen by answering a million questions.\n\nThis zine was created before March 14, when Trump signed an executive order cutting funding to the Institute of Museum and Library Services. This will likely affect many programs and services covered in this zine.\n\nI have chosen to print it anyway, if for no other reason than for you to remember what was and what could be again.\n\nLibraries are worth saving. Call your senators and take political action if you are able to. Let the government know how valuable libraries are to us.",
+      "3": "You could say I'm something of a \"library enthusiast\"...\n\n[Photograph of a keychain with library cards]\n\nMy collection of library cards except Boston proper because for SOME reason they don't have keychains\n\nI make it a point to visit every library I can. As a zinemaker, I appreciate the resources they provide. As a member of society, I value the important work libraries do, and given the uncertainty of their future, I want to encourage everyone to show up for them. Libraries that get used are libraries that get funded.\n\nThis is starter guide to the Greater Boston area libraries, and how you can use them to make zines. I researched 16 libraries in the metroplex, not including 4 I left out to save space, because they didn't have much for zinemakers, though they were beautiful (Chelsea, Everett, Lynn, Beverly).\n\nDifferent libraries have different offerings and vibes. If you're able to travel a bit, there's so many cool things to see and use!",
+      "4": "HOURS\n[Drawing of a person looking at a closed sign]\nThe library branch closest to me closes by 6pm almost every day.\nDon't be like me! Know when and where to go!\nThe towns surrounding Boston have a main and maybe 1 or 2 other branches; I've only logged main branch hours here, so please make sure to double check!\n\nOPEN TIL 9PM MON-THURS:\nMalden\nMedford\nSomerville\nCambridge\nArlington\nWatertown*\nWaltham\nNewton\nNeedham\nBrookline\nMilton\nQuincy\nSalem\n\nOPEN TIL 8PM MON-THURS:\nSwampscott (8:30pm)\nBoston**\nDedham\n\nCLOSED SUNDAY:\nBoston (except Central)**\nDedham\nSwampscott\n\n* Watertown is the only one open til 9pm on Friday too!\n** Boston's Central branch is open Sun & til 8pm Mon-Thurs; however, Boston also has 25 other branches with a pattern that I wanted to include:\nBoston side branches:\nMon-Thurs: Open til 6pm, except 1x/wk, open til 8pm\nOpen Fri/Sat til 5pm, closed Sundays",
+      "5": "PRINTING\nMany libraries will let you bring your own paper to print on if you ask nicely. Colorful Astrobright covers are a time honored tradition!\n\n[Icon of B/W] B/W\n[Icon of Color] COLOR\nOTHER\nBoston .20 .60 $20/mo FREE printing\nMalden .15 N/A Cash only\nMedford .25 .25 Cash only\nSomerville .15 .30 $3/day free, cash only\nCambridge .15 N/A 25pgs/day free, cash only\nArlington .15 .30 -\nWatertown .10 .40 2 bw pages/day free\nWaltham .10 .25 $1/day free\nNewton .15 .25 $1.25/day free\nBrookline .15 .40 -\nNeedham .15 .15 25pgs free\nDedham .10 .10 10pg/day free\nMilton .15 .25 -\nQuincy .15 .40 -\nSwampscott .25 .50 -\nSalem .10 N/A -\n[Note: libraries are sorted vaguely by location & vibes]",
+      "6": "COMPUTERS & SOFTWARE\nIf you need a computer to work on zines, all libraries will have computers to use, but these have special access to programs:\n• Most makerspaces with computers have Adobe Photoshop/Indesign/Illustrator or similar installed.\n• BPL Central libary has Adobe products installed at the Kirstin Business Library & Innovation Center (KBLIC).\n• Needham has GIMP installed on their computers.\n\n[Drawing of a laptop]\n\nCHROMEBOOKS\nAs part of their Library of Things (more on that later), some libraries will let you check out Chromebooks. You probably can't download anything to them, and you may have to be a resident of that city. Many libraries will have accoutrements to go with them too!",
+      "7": "BROWSER SOFTWARE\n\nEven if you can't download anything, there are lots of in-browser tools you can use to work. Just make sure you can save elsewhere:\n• Canva: Create designs for printing or web. Good text tool, has graphics and effects to play with.\n Nonprofit employees can use Pro for free!\n• Google Slides/Figma: Similar to Canva.\n• Photopea: In-browser Photoshop knockoff, helpful for fixing scans or adding effects.\n• Sejda: Split, merge, reorganize your pdfs! Lots of pdf tools for getting print ready. See the workflow page for some ideas of how to use it! (Tip: Bypass the 3 tasks/hr max by logging out and back into the computer.)\n• Zine Arranger by Nash High: I LOVE THIS THING. If your zine is in reading half-page order, you can upload a pdf and get a formatted, printable pdf! This is a lifesaving for comics.\n• Bookbinder.js: Similar to Zine Arranger but a little more advanced.\n• PDF to PNG: Most libraries send your scans as pdfs; you can use this to make them separate images, and it's the least compression-y tool I've found.\n• Waifu2x: A great way to upscale art. Super helpful for comics or art printing if you accidentally worked too low res.\n• Itch.io: Good place to upload readable copies of your zine for sharing digitally.",
+      "8": "[drawing of a person hugging a book, with hearts] I love you makerspaces\n\nMAKESPACES\n\nHave you ever wanted to use a laser cutter or a saddle stich stapler but didn't want to buy it?\nMakerspaces are places where you get to tinker, make, and express your creativity with things the library owns! Certain tools may require special training, there may be limitations around hours, and there may be a supplies charge. With that said, all the libraries with Makerspaces, and a few of my favorite zine-related tools:\n\n[icons for Cricut/Vinyl Cutter, Laser Cutter, Button Maker]\n\n• Cricut/Vinyl Cutter: Cut vinyl, paper, cardstock, stickers, textiles, almost anything thin! Great for weird size/shaped zines or intricate cuts.\n• Laser Cutter: Cuts thicker things the cricut can't handle, can also engrave wood, metal, etc. Req's training.\n• Button Maker: Make new buttons for you & your friends' ita bags! May need to buy metal backs.\n\nWATERTOWN\n✨ SADDLE STITCH STAPLER ✨\nThis bad boy RULES for booklet stapling!\n★ Bookbinding, art/collage tools, & more\n(also great hours & friendly staff!!)\n\nMEDFORD\n★ Die cut machine\n★ SO MUCH arts & crafts supplies\n\nCAMBRIDGE\n★ Pretty good hours\n\nWALTHAM\n✨ ✨ INDUSTRIAL PAPER CUTTER\nCuts up to 500 sheets! Trim your zines easily!\n★ 24\" printer for BIG print jobs!\n\nBROOKLINE\n★ graphics tablet, but no programs in library\n\nSOMERVILLE\n\nQUINCY\n★ arts & crafts supplies\n\nSWAMPSCOTT\n★ ipad with ProCreate\n★ large format printer\n★ call to ask about training\n\n\\ Please call to ask about makerspace hours!\nMost have specific appointment or drop in times.",
+      "9": "LIBRARY OF THINGS\n\n[drawing of person at desk working]\nSometimes you may want to get things done at home. You can find still some cool things to check out, especially if you enjoy experimenting with \"weird\" zines.\n\nNote: you may need to be a resident. Please be considerate.\n\n[icons for scanner, cricut, laminator, camera]\n\nBOSTON\n★ not much, but great comics selection\n★ also, zine library!\n\nCAMBRIDGE\n★ idk man, it's mostly tech\n\nMALDEN\n★ graphics tablet\n\nMEDFORD\n★ lightpad\n★ Kidizoom camera 👁👁 & much more!\n\nSOMERVILLE\n★ zine library!\n\nARLINGTON\n★ paper cutter 👁👁\n★ woodburning\n★ & much more!\n\nWATERTOWN\n★ lightpad\n★ paper shredder\n★ zine library\n★ & much more!\n\nWALTHAM\n★ label maker 👁👁\n★ portable photo studio\n\nBROOKLINE\n★ graphics tablet\n★ circle cutter\n★ & much more!\n\nNEWTON\n★ Brailler 👁👁\n★ paper shredder\n\nNEEDHAM\n★ label maker 👁👁\n\nSWAMPSCOTT\n★ ring lights\n\nDEDHAM\n\nMILTON\n★ lots, but not much for zines\n\nSALEM\n\nQUINCY\n★ thermal imaging camera\n\nOther things you may find not listed here:\nChromebooks/laptops/tablets\nAccessibility tools\nVideo/Board/Outdoor games\nPuzzles\nEtch-a-Sketches\nAV equipment\nBuddha boards\nand MORE!\nresearch pays off!",
+      "10": "BONUS: LIBRARY FRIENDLY MULTI-PAGE ZINE WORKFLOW\n\nCreating a booklet digitally without InDesign or other downloadable programs can be challenging. Here's a simple method for imposition, all using in-browser tools.\n\n1. Make your zines on 11\" x 8.5\" spreads in Canva/Sheets/whatever like on the right & download as a PDF.\nMake sure you have an even amount of spreads or a multiple of 4 half-size pages, including blanks!\n\n2. Use Sejda \"Split in half/Split PDF pages down the middle\" tool to divide the spreads into 2 pages.\nUncheck all options.\nIf you have 5.5\" x 8.5\" comic/image pages already, you can skip this step and use Merge to add any blank inner covers and arrange them into a pdf.\n\n3. Use Sejda \"Merge\" to move the back cover to the end, and get your PDF in page reading order. Make sure the number of pages is a multiple of 4. You can add blank pages right before the back cover if you really need to. Download and save to drive as a reading copy.\nRemember: Library computers don't save data! Bring a flash drive or use the cloud to store your files.\n\n4. Use Zine Arranger by Nash High to organize your pages into a Half Size printable document. Standard zines print on short edge.\n\n[diagrams of page layouts and screenshots of Sejda and Zine Arranger]\n\n✨ You did it! 📝\n\nGive it a test print, and make sure to save that file to your drive for future runs!",
+      "11": "Thank you so much for reading! I hope this helps and inspires you to make more zines and support your libraries!\n\nDisclaimer: This is NOT a comprehensive guide. Please use it as a starting point, and research and discover more on your own!\n\nAnd feel free to send me any corrections, comments, etc to runnycrusty@gmail.com.",
+      "12": "Do you make or love zines?\nLearn how libraries can help you!\n\nThis is a noncomprehensive guide to the lesser-known offerings of the greater Boston area libraries. Libraries are a service worth protecting, and I want you to love them as much as I do!\n\nIf you do have any corrections, comments, love mail, hate mail, etc please email me at runnycrusty@gmail.com. I would love to hear from you, even if it's just to tell you checked out one near you!\n\nIf you're interested in distributing these, please let me know. I'm happy to email you a printable version. :)\n\nContact:\nrunnycrusty@gmail.com\ninstagram: @lovelyrunny"
+     }
+    }
+   }
+  },
+  "ko": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "[Drawing of lettering] TURNING BEANTOWN INTO ZINETOWN 지역 도서관에서\n보스턴 지역 도서관의 진메이커 리소스 가이드\nby Runny",
+      "2": "수백만 가지 질문에 답하며 이 프로젝트가 실현될 수 있도록 도와주신 모든 사서 분들께 진심으로 감사드립니다.\n\n이 진은 트럼프가 박물관·도서관서비스연구소(IMLS) 예산을 삭감하는 행정명령에 서명하기 전인 3월 14일 이전에 제작되었습니다. 이로 인해 이 진에서 다루는 많은 프로그램과 서비스가 영향을 받을 가능성이 높습니다.\n\n그럼에도 불구하고 인쇄하기로 결정했습니다. 다른 이유가 없더라도, 무엇이 있었고 무엇이 다시 될 수 있는지 기억하기 위해서입니다.\n\n도서관은 지킬 가치가 있습니다. 여유가 된다면 상원의원들에게 전화하고 정치적 행동에 나서세요. 도서관이 우리에게 얼마나 소중한지 정부에 알리세요.",
+      "3": "나를 두고 일종의 \"도서관 덕후\"라고 할 수도 있겠다...\n\n[Photograph of a keychain with library cards]\n\n보스턴 본토 카드를 제외한 내 도서관 카드 컬렉션. 왜냐하면 어떤 이유에서인지 거기는 열쇠고리가 없거든\n\n나는 갈 수 있는 모든 도서관을 방문하는 것을 원칙으로 삼는다. 진메이커로서 나는 그들이 제공하는 리소스에 감사한다. 사회의 일원로서 나는 도서관이 하는 중요한 일들을 소중히 여기며, 그들의 불확실한 미래를 고려할 때 모든 사람들이 도서관을 위해 나타나기를 독려하고 싶다. 이용되는 도서관이 예산을 받는 도서관이다.\n\n이것은 보스턴 대도시권 도서관에 대한 입문 가이드이며, 진을 만들기 위해 도서관을 어떻게 사용할 수 있는지에 대한 안내서이다. 공간을 아끼기 위해 진메이커를 위한 게 별로 없어서 빼버린 4곳(첼시, 에버렛, 린, 베벌리)을 제외하고 메트로폴리스 내의 도서관 16곳을 조사했다, 비록 그 도서관들도 아름다웠지만 말이다.\n\n도서관마다 제공하는 서비스와 분위기가 다르다. 조금 움직일 수 있다면, 보고 쓸 수 있는 멋진 것들이 정말 많다!",
+      "4": "운영 시간\n[Drawing of a person looking at a closed sign]\n내게 가장 가까운 도서관 분관은 거의 매일 오후 6시면 문을 닫는다.\n나처럼 살지 마라! 언제 어디로 가야 하는지 알아두자!\n보스턴 주변 소도시들에는 본관과 1~2개 정도의 분관이 있다; 여기에는 본관 운영 시간만 기록해두었으니 꼭 한 번 더블체크 하길 바란다!\n\n월-목 밤 9시까지 오픈:\n말든\n메드퍼드\n서머빌\n케임브리지\n알링턴\n워터타운*\n월섬\n뉴턴\n니덤\n브루클린\n밀턴\n퀸시\n세일럼\n\n월-목 밤 8시까지 오픈:\n스웜스콧 (밤 8:30)\n보스턴**\n데덤\n\n일요일 휴관:\n보스턴 (센트럴 제외)**\n데덤\n스웜스콧\n\n* 워터타운은 금요일에도 밤 9시까지 여는 유일한 곳이다!\n** 보스턴의 센트럴 지점은 일요일과 월-목 밤 8시까지 오픈한다; 하지만 보스턴에는 내가 넣고 싶었던 패턴을 가진 다른 25개의 분관들도 있다:\n보스턴 측면 분관들:\n월-목: 주 1회 밤 8시까지 여는 것을 제외하고는 오후 6시까지 오픈\n금/토 오후 5시까지 오픈, 일요일 휴관",
+      "5": "인쇄\n정중하게 부탁하면 많은 도서관에서 인쇄할 종이를 직접 가져오는 것을 허용해 준다. 알록달록한 아스트로브라이트 표지는 오래된 전통이다!\n\n[Icon of B/W] 흑백\n[Icon of Color] 컬러\n기타\n보스턴 .20 .60 월 $20 무료 인쇄\n말든 .15 해당없음 현금만 가능\n메드퍼드 .25 .25 현금만 가능\n서머빌 .15 .30 하루 $3 무료, 현금만 가능\n케임브리지 .15 해당없음 하루 25장 무료, 현금만 가능\n알링턴 .15 .30 -\n워터타운 .10 .40 하루 흑백 2페이지 무료\n월섬 .10 .25 하루 $1 무료\n뉴턴 .15 .25 하루 $1.25 무료\n브루클린 .15 .40 -\n니덤 .15 .15 25페이지 무료\n데덤 .10 .10 하루 10페이지 무료\n밀턴 .15 .25 -\n퀸시 .15 .40 -\n스웜스콧 .25 .50 -\n세일럼 .10 해당없음 -\n[Note: 도서관들은 위치와 분위기에 따라 대략적으로 분류됨]",
+      "6": "컴퓨터 & 소프트웨어\n진 작업을 위해 컴퓨터가 필요하다면, 모든 도서관에 사용할 수 있는 컴퓨터가 있지만, 여기에는 프로그램을 위한 특별한 접근 권한이 있다:\n• 컴퓨터가 있는 대부분의 메이커스페이스에는 어도비 포토샵/인디자인/일러스트레이터 또는 유사한 프로그램이 설치되어 있다.\n• BPL 센트럴 도서관은 Kirstin Business Library & Innovation Center (KBLIC)에 어도비 제품들이 설치되어 있다.\n• 니덤은 컴퓨터에 GIMP가 설치되어 있다.\n\n[Drawing of a laptop]\n\n크롬북\n'사물의 도서관(Library of Things)'의 일환으로 (나중에 더 자세히 다룸), 일부 도서관에서는 크롬북 대여를 허용한다. 아마도 거기에 아무것도 다운로드할 수 없을 것이며, 해당 도시의 거주자여야 할 수도 있다. 많은 도서관에는 그에 딸린 장비들도 함께 구비되어 있다!",
+      "7": "브라우저 소프트웨어\n\n아무것도 다운로드할 수 없더라도, 작업에 사용할 수 있는 인브라우저 도구들이 많이 있다. 다른 곳에 저장할 수 있는지 확인만 해두자:\n• 캔바(Canva): 인쇄용 또는 웹용 디자인 제작. 텍스트 도구가 좋고, 갖고 놀 수 있는 그래픽과 효과가 있다.\n 비영리 직원들은 프로(Pro) 버전을 무료로 사용할 수 있다!\n• 구글 슬라이드/피그마: 캔바와 유사함.\n• 포토피아(Photopea): 브라우저 기반의 포토샵 짝퉁, 스캔본 수정이나 효과 추가에 유용함.\n• 세즈다(Sejda): PDF 분할, 병합, 재구성! 인쇄용으로 준비하기 위한 많은 PDF 도구들. 사용하는 방법에 대한 아이디어는 워크플로우 페이지를 참고할 것! (팁: 컴퓨터 로그아웃 후 다시 로그인하면 시간당 3개 작업 제한을 우회할 수 있음.)\n• 내쉬 하이(Nash High)의 진 아랑저(Zine Arranger): 이거 진짜 개쩐다. 만약 진이 반페이지 읽기 순서로 되어 있다면, PDF를 업로드하고 포맷팅된 인쇄용 PDF를 얻을 수 있다! 만화가들에게는 구세주 같은 툴이다.\n• Bookbinder.js: 진 아랑저와 비슷하지만 조금 더 고급 버전.\n• PDF를 PNG로: 대부분의 도서관은 스캔본을 PDF로 보내주는데, 이걸 분리된 이미지로 만드는 데 사용할 수 있다. 내가 찾은 것 중 압축이 가장 덜 되는 툴이다.\n• 와이푸2엑스(Waifu2x): 아트 해상도를 높이는 좋은 방법. 해상도가 너무 낮게 작업되었을 경우 만화나 아트 인쇄에 엄청 유용함.\n• 잇치아이오(Itch.io): 디지털 공유를 위해 읽을 수 있는 진 사본을 업로드하기 좋은 곳.",
+      "8": "[drawing of a person hugging a book, with hearts] 메이커스페이스 사랑해\n\n메이커스페이스\n\n레이저 커터나 새들 스티치 스테이플러를 써보고 싶었지만 사고 싶지는 않은 적이 있는가?\n메이커스페이스는 도서관 소유의 물건들로 뚝딱거리고, 만들고, 창의력을 표현할 수 있는 곳이다! 특정 도구는 특별한 교육이 필요할 수도 있고, 이용 시간에 제한이 있을 수 있으며, 소모품 비용이 청구될 수도 있다. 그렇긴 하지만, 메이커스페이스가 있는 모든 도서관들과 내가 가장 좋아하는 진 관련 도구들 몇 가지:\n\n[icons for Cricut/Vinyl Cutter, Laser Cutter, Button Maker]\n\n• 크리컷/비닐 커터: 비닐, 종이, 카드스탁, 스티커, 직물 등 거의 모든 얇은 것을 자른다! 이상한 크기/모양의 진이나 정교한 커팅에 아주 좋다.\n• 레이저 커터: 크리컷이 감당할 수 없는 두꺼운 것을 자르고, 나무나 금속 등을 조각할 수도 있다. 교육 필요함.\n• 버튼 메이커: 나와 친구들의 이타백을 위한 새 버튼 만들기! 금속 뒷받침을 사야 할 수도 있음.\n\n워터타운\n✨ 새들 스티치 스테이플러 ✨\n소책자 스테이플링에는 이 녀석이 최고다!\n★ 북바인딩, 아트/콜라주 도구, & 기타 등등\n(게다가 좋은 운영 시간과 친절한 직원들!!)\n\n메드퍼드\n★ 다이커트 기계\n★ 엄청난 양의 미술 & 공예 용품\n\n케임브리지\n★ 꽤 괜찮은 운영 시간\n\n월섬\n✨ ✨ 공업용 종이 재단기\n최대 500장까지 커팅! 진을 손쉽게 트리밍하자!\n★ 대형 인쇄 작업을 위한 24인치 프린터!\n\n브루클린\n★ 그래픽 태블릿, 하지만 도서관 내에 프로그램은 없음\n\n서머빌\n\n퀸시\n★ 미술 & 공예 용품\n\n스웜스콧\n★ 프로크리에이트가 깔린 아이패드\n★ 대형 포맷 프린터\n★ 교육에 대해 문의 전화 바람\n\n\\ 메이커스페이스 이용 시간에 대해 전화로 문의해 주세요!\n대부분 특정 예약 또는 드롭인 시간이 있습니다.",
+      "9": "사물의 도서관\n\n[drawing of person at desk working]\n가끔은 집에서 일을 끝내고 싶을 때가 있다. 특히 \"이상한\" 진으로 실험하는 것을 즐긴다면, 대여할 수 있는 여전히 멋진 것들을 찾을 수 있다.\n\n참고: 거주자여야 할 수 있습니다. 배려를 부탁드립니다.\n\n[icons for scanner, cricut, laminator, camera]\n\n보스턴\n★ 별거 없지만 훌륭한 만화 셀렉션\n★ 게다가 진 도서관!\n\n케임브리지\n★ 몰라 쟤네, 거의 다 테크 제품임\n\n말든\n★ 그래픽 태블릿\n\n메드퍼드\n★ 라이트패드\n★ 키디줌 카메라 👁👁 & 그 외 다수!\n\n서머빌\n★ 진 도서관!\n\n알링턴\n★ 종이 재단기 👁👁\n★ 우드버닝\n★ & 그 외 다수!\n\n워터타운\n★ 라이트패드\n★ 문서 파쇄기\n★ 진 도서관\n★ & 그 외 다수!\n\n월섬\n★ 라벨 프린터 👁👁\n★ 포터블 포토 스튜디오\n\n브루클린\n★ 그래픽 태블릿\n★ 원형 커터\n★ & 그 외 다수!\n\n뉴턴\n★ 점자 타자기(Brailler) 👁👁\n★ 문서 파쇄기\n\n니덤\n★ 라벨 프린터 👁👁\n\n스웜스콧\n★ 링 라이트\n\n데덤\n\n밀턴\n★ 많긴 한데 진을 위한 건 별로 없음\n\n세일럼\n\n퀸시\n★ 열화상 카메라\n\n여기에 기재되지 않은 찾아볼 수 있는 다른 것들:\n크롬북/노트북/태블릿\n접근성 도구\n비디오/보드/야외 게임\n퍼즐\n에치어스케치\nAV 장비\n붓다 보드\n그리고 더 많은 것들!\n조사는 보람이 있다!",
+      "10": "보너스: 도서관 친화적 멀티페이지 진 워크플로우\n\n인디자인이나 기타 다운로드 가능한 프로그램 없이 디지털로 소책자를 만드는 것은 어려울 수 있다. 인브라우저 도구만을 이용한 간단한 면모아 찍기(imposition) 방법을 소개한다.\n\n1. 오른쪽처럼 캔바/시트/아무거나를 사용해 11\" x 8.5\" 스프레드로 진을 만들고 PDF로 다운로드한다.\n빈 페이지를 포함하여 스프레드가 짝수이거나 반 사이즈 페이지가 4의 배수가 되도록 확실히 해두자!\n\n2. 세즈다의 \"Split in half/Split PDF pages down the middle\" 도구를 사용하여 스프레드를 2페이지로 나눈다.\n모든 옵션의 체크를 해제한다.\n이미 5.5\" x 8.5\" 만화/이미지 페이지가 있다면 이 단계를 건너뛰고 병합(Merge)을 사용하여 내부 표지 빈 곳을 추가하고 PDF로 배열할 수 있다.\n\n3. 세즈다의 \"Merge\"를 사용하여 뒷표지를 맨 뒤로 옮기고, 페이지 읽기 순서대로 PDF를 만든다. 페이지 수가 4의 배수인지 확인하자. 정말 필요하다면 뒷표지 바로 앞에 빈 페이지를 추가해도 된다. 다운로드하여 읽기용 카피로 드라이브에 저장하자.\n기억하자: 도서관 컴퓨터는 데이터를 저장하지 않는다! 플래시 드라이브를 가져오거나 클라우드를 사용하여 파일을 보관하자.\n\n4. 내쉬 하이의 진 아랑저를 사용하여 페이지를 반 사이즈 인쇄 가능 문서로 정리한다. 스탠다드 진은 짧은 쪽으로 인쇄된다.\n\n[diagrams of page layouts and screenshots of Sejda and Zine Arranger]\n\n✨ 해냈다! 📝\n\n테스트 인쇄를 해보고, 나중 출력을 위해 해당 파일을 드라이브에 꼭 저장해 두자!",
+      "11": "읽어주셔서 정말 감사합니다! 이 글이 여러분이 더 많은 진을 만들고 도서관을 지지하는 데 도움이 되고 영감을 주기를 바랍니다!\n\n면책 조항: 이것은 포괄적인 가이드가 아닙니다. 시작점으로 삼고, 직접 더 조사하고 발견해 보세요!\n\n그리고 수정 사항, 코멘트 등은 runnycrusty@gmail.com으로 언제든지 보내주세요.",
+      "12": "진을 만드시나요, 아니면 진을 사랑하시나요?\n도서관이 어떻게 당신을 도울 수 있는지 알아보세요!\n\n이것은 보스턴 대도시권 도서관의 덜 알려진 서비스들에 대한 포괄적이지 않은 가이드입니다. 도서관은 보호할 가치가 있는 서비스이며, 여러분도 저만큼 도서관을 사랑하게 되었으면 좋겠습니다!\n\n수정 사항, 코멘트, 러브 메일, 헤이트 메일 등이 있다면 runnycrusty@gmail.com으로 이메일을 보내주세요. 근처 도서관에서 책을 빌려봤다는 소리뿐이라도, 여러분의 연락을 기다리고 있습니다!\n\n이것들을 배포하는 데 관심이 있으시다면 알려주세요. 인쇄 가능한 버전을 기꺼이 이메일로 보내드리겠습니다. :)\n\n연락처:\nrunnycrusty@gmail.com\n인스타그램: @lovelyrunny"
+     }
+    }
+   }
+  },
+  "ar": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "[رسم لكتابة] تحويل بيينتاون إلى زيينتاون في مكتبتك المحلية\nدليل لموارد مكتبات منطقة بوسطن لصانعي الزيين\nبواسطة Runny",
+      "2": "شكراً جزيلاً لكل أمناء المكتبات الذين ساعدوني في إنجاز هذا المشروع عبر الإجابة عن مليون سؤال.\n\nتم إنشاء هذا الزيين قبل 14 مارس، عندما وقع ترامب أمراً تنفيذاً يقتطع التمويل عن معهد خدمات المتاحف والمكتبات. من المرجح أن يؤثر هذا على العديد من البرامج والخدمات المذكورة في هذا الزيين.\n\nلقد اخترت طباعته على أي حال، لسبب واحد على الأقل وهو لكي تتذكر ما كان وما يمكن أن يعود مجدداً.\n\nالمكتبات تستحق الإنقاذ. اتصل بأعضاء مجلس الشيوخ لديك وقم بتحرك سياسي إذا استطعت. دع الحكومة تعرف مدى قيمة المكتبات بالنسبة لنا.",
+      "3": "يمكنك القول إنني أشبه \"منهوس مكتبات\"...\n\n[صورة فوتوغرافية لسلسلة مفاتيح تحمل بطاقات مكتبة]\n\nمجموعة بطاقاتي للمكتبات ما عدا بوسطن الحقيقية لأنه لسببٍ مَا لا توجد لديهم سلاسل مفاتيح\n\nأجعل من زيارة كل مكتبة أستطيعها أمراً أساسياً. بصفتي صانع زيين، أقدر الموارد التي توفرها. وبصفتي عضواً في المجتمع، أقدر العمل الهام الذي تقوم به المكتبات، وبالنظر إلى ضبابية مستقبلها، أريد تشجيع الجميع على الظهور من أجلها. المكتبات التي تُستخدم هي مكتبات يتوفر لها تمويل.\n\nهذا دليل تمهيدي لمكتبات منطقة بوسطن الكبرى، وكيف يمكنك استخدامها لصانعة الزيين. لقد بحثت في 16 مكتبة في التجمّع الحضري، لا تشمل 4 استبعدتها لتوفير المساحة، لعدم توفر الكثير فيها لصانعي الزيين، رغم أنها كانت جميلة (تشيلسي، إيفريت، لين، بيفرلي).\n\nالمكتبات المختلفة لها عروض وأجواء مختلفة. إذا استطعت السفر قليلاً، فهناك الكثير من الأشياء الرائعة لرؤيتها واستخدامها!",
+      "4": "ساعات العمل\n[رسم لشخص ينظر إلى لافتة مغلق]\nفرع المكتبة الأقرب لي يُغلق بحلول الساعة 6 مساءً تقريباً كل يوم.\nلا تكن مثلي! اعلم متى وأين تذهب!\nالبلدات المحيطة ببوسطن لديها فرع رئيسي وربما فرع أو فرعين آخرين؛ لقد سجلت هنا ساعات الفرع الرئيسي فقط، لذا يُرجى التأكد من المراجعة المزدوجة!\n\nمفتوح حتى 9 مساءً من الإثنين للخميس:\nمالدن\nميدفورد\nسومرفيل\nكامبريدج\nأرلينغتون\nواترتاون*\nوالثام\nنيوتن\nنيدهام\nبروكلاين\nميلتون\nكوينسي\nسالم\n\nمفتوح حتى 8 مساءً من الإثنين للخميس:\nسوامسكوت (8:30 مساءً)\nبوسطن**\nديهام\n\nمغلق الأحد:\nبوسطن (ما عدا المركزي)**\nديهام\nسوامسكوت\n\n* واترتاون هي الوحيدة المفتوحة حتى 9 مساءً يوم الجمعة أيضاً!\n** فرع بوسطن المركزي مفتوح الأحد وحتى 8 مساءً من الإثنين للخميس؛ ومع ذلك، تمتلك بوسطن أيضاً 25 فرعاً آخر بنمط أردت إدراجه:\nفروع بوسطن الفرعية:\nمن الإثنين للخميس: مفتوحة حتى 6 مساءً، ما عدا مرة واحدة في الأسبوع، مفتوحة حتى 8 مساءً\nمفتوحة الجمعة/السبت حتى 5 مساءً، مغلقة الأحد",
+      "5": "الطباعة\nستسمح لك العديد من المكتبات بإحضار ورقك الخاص للطباعة عليه إذا طلبت بلطف. أغطية Astrobright الملونة هي تقليد عريق!\n\n[أيقونة أبيض/أسود] أبيض/أسود\n[أيقونة ألوان] ألوان\nأخرى\nبوسطن 0.20 0.60 20 دولاراً/الشهر طباعة مجانية\nمالدن 0.15 غير متوفر الدفع نقداً فقط\nميدفورد 0.25 0.25 الدفع نقداً فقط\nسومرفيل 0.15 0.30 3 دولارات/اليوم مجاناً، الدفع نقداً فقط\nكامبريدج 0.15 غير متوفر 25 صفحة/اليوم مجاناً، الدفع نقداً فقط\nأرلينغتون 0.15 0.30 -\nواترتاون 0.10 0.40 صفحتان أبيض/أسود مجاناً في اليوم\nوالثام 0.10 0.25 دولار واحد/اليوم مجاناً\nنيوتن 0.15 0.25 1.25 دولار/اليوم مجاناً\nبروكلاين 0.15 0.40 -\nنيدهام 0.15 0.15 25 صفحة مجاناً\nديهام 0.10 0.10 10 صفحات/اليوم مجاناً\nميلتون 0.15 0.25 -\nكوينسي 0.15 0.40 -\nسوامسكوت 0.25 0.50 -\nسالم 0.10 غير متوفر -\n[ملاحظة: المكتبات مرتبة بشكل مبهم حسب الموقع والأجواء]",
+      "6": "الحواسيب والبرمجيات\nإذا كنت بحاجة إلى حاسوب للعمل على الزيين، فكل المكتبات ستوفر حواسيب للاستخدام، لكن هذه تمتلك وصولاً خاصاً لبرامج:\n• معظم مساحات الصُنّاع التي تضم حواسيب مثبتة عليها برامج Adobe Photoshop/Indesign/Illustrator أو ما يشبهها.\n• مكتبة BPL المركزية تمتلك منتجات Adobe مثبتة في مكتبة Kirstin للأعمال ومركز الابتكار (KBLIC).\n• نيدهام مثبت على حواسيبها برنامج GIMP.\n\n[رسم لحاسوب محمول]\n\nأجهزة كرومبوك\nكجزء من مكتبة الأشياء الخاصة بهم (المزيد عن ذلك لاحقاً)، سيتيح لك بعض المكتبات استعارة أجهزة كرومبوك. ربما لا يمكنك تنزيل أي شيء عليها، وقد يُشترط أن تكون مقيماً في تلك المدينة. العديد من المكتبات ستوفر ملحقات لتأتي معها أيضاً!",
+      "7": "برمجيات المتصفح\n\nحتى لو لم تستطع تنزيل أي شيء، فهناك الكثير من أدوات المتصفح التي يمكنك استخدامها للعمل. فقط تأكد من قدرتك على الحفظ في مكان آخر:\n• كانفا (Canva): أنشئ تصاميم للطباعة أو الويب. أداة نصوص جيدة، وتحوي رسوميات وتأثيرات للعب بها.\n موظفو المنظمات غير الربحية يمكنهم استخدام Pro مجاناً!\n• عروض جوجل/فيجما (Google Slides/Figma): شبيهة بـ Canva.\n• فوتوبيا (Photopea): نسخة مقلدة لبرنامج Photoshop تعمل داخل المتصفح، مفيدة لإصلاح عمليات المسح الضوئي أو إضافة تأثيرات.\n• سيجدا (Sejda): قسّم، ادمج، أعد تنظيم ملفات pdf الخاصة بك! الكثير من أدوات pdf لتجهيز الملف للطباعة. انظر صفحة سير العمل لبعض الأفكار حول كيفية استخدامه! (تلميحة: تخطَّ حد الـ 3 مهام كحد أقصى في الساعة بتسجيل الخروج والعودة لتسجيل الدخول في الحاسوب.)\n• منظم الزيين بواسطة ناش هاي (Zine Arranger by Nash High): أنا أحب هذا الشيء. إذا كان زيين الخاص بك مرتباً بترتيب قراءة نصف الصفحة، يمكنك رفع ملف pdf والحصول على ملف pdf منسق وقابل للطباعة! هذا منقذ حياة للقصص المصورة.\n• Bookbinder.js: شبيه بـ Zine Arranger لكنه أكثر تقدم بقليل.\n• PDF to PNG: معظم المكتبات ترسل مسوحاتك الضوئية كملفات pdf؛ يمكنك استخدام هذا لجعلها صوراً منفصلة، وهي الأداة الأقل ضغطاً التي وجدتها.\n• Waifu2x: طريقة رائعة لرفع دقة الفن. مفيدة للغاية للقصص المصورة أو طباعة الفنون إذا عملت بدقة منخفضة بالخطأ.\n• Itch.io: مكان جيد لرفع نسخ قابلة للقراءة من زيين الخاص بك للمشاركة الرقمية.",
+      "8": "[رسم لشخص يعانق كتاباً، مع قلوب] أنا أحب مساحات الصُنّاع\n\nمساحات الصُنّاع\n\nهل رغبت يوماً في استخدام قاطعة ليزر أو دباسة كتيبات بالسلك المخيط لكنك لم ترد شراءها؟\nمساحات الصُنّاع هي الأماكن التي تحظى فيها بالعبث، الصنع، والتعبير عن إبداعك بأشياء تمتلكها المكتبة! بعض الأدوات قد تتطلب تدريباً خاصاً، وقد تكون هناك قيود حول ساعات العمل، وقد تكون هناك رسوم على المستلزمات. مع ذلك، كل المكتبات التي تضم مساحات صُنّاع، وقليل من أدوات الزيين المفضلة لدي:\n\n[أيقونات لـ Cricut/قاطعة الفينيل، قاطعة الليزر، صانعة الأزرار]\n\n• Cricut/قاطعة الفينيل: قص الفينيل، الورق، الورق المقوى، الملصقات، الأقمشة، تقريباً أي شيء رقيق! ممتازة للزيين ذي الأحجام/الأشكال الغريبة أو القصات المعقدة.\n• قاطعة الليزر: تقص الأشياء الأكثر سمكاً التي لا يستطيع الcricut التعامل معها، يمكنها أيضاً حفر الخشب، المعدن، إلخ. تتطلب تدريباً.\n• صانعة الأزرار: اصنع أزراراً جديدة لك ولسقابات (ita bags) أصدقائك! قد تحتاج لشراء الظهور المعدنية.\n\nواترتاون\n✨ دباسة كتيبات بالسلك المخيط ✨\nهذا الفتى السيء مذهل لتدبيس الكتيبات!\n★ تجلد الكتب، أدوات الفن/الكولاج، والمزيد\n(أيضاً ساعات عمل رائعة وطاقم عمل ودود!!)\n\nميدفورد\n★ آلة القص المبرمط (Die cut)\n★ الكثير جداً من مستلزمات الفنون والحرف\n\nكامبريدج\n★ ساعات عمل جيدة إلى حد ما\n\nوالثام\n✨ ✨ قاطعة ورق صناعية\nتقص حتى 500 ورقة! قص أطراف زيين الخاص بك بسهولة!\n★ طابعة بحجم 24 بوصة لمهام الطباعة الكبيرة!\n\nبروكلاين\n★ لوح رسومات، لكن بلا برامج في المكتبة\n\nسومرفيل\n\nكوينسي\n★ مستلزمات فنون وحرف\n\nسوامسكوت\n★ آيباد مع ProCreate\n★ طابعة واسعة التنسيق\n★ اتصل للسؤال عن التدريب\n\n\\ يُرجى الاتصال للسؤال عن ساعات مساحات الصُنّاع!\nمعظمها لها مواعيد محددة للمواعيد أو الدخول الحر.",
+      "9": "مكتبة الأشياء\n\n[رسم لشخص على مكتب يعمل]\nأحياناً قد ترغب في إنجاز الأمور في المنزل. لا تزال توجد بعض الأشياء الرائعة للاستعارة، خاصة إذا كنت تستمتع بالتجريب مع زيين \"غريبة\".\n\nملاحظة: قد يُشترط أن تكون مقيماً. يُرجى مراعاة ذلك.\n\n[أيقونات للمسح الضوئي، cricut، آلة التغليف، الكاميرا]\n\nبوسطن\n★ ليس كثيراً، لكن اختيار رائع للقصص المصورة\n★ وأيضاً، مكتبة زيين!\n\nكامبريدج\n★ لا أدري يا رجل، معظمها تقنية\n\nمالدن\n★ لوح رسومات\n\nميدفورد\n★ لوحة إضاءة\n★ كاميرا Kidizoom 👁👁 والمزيد الكثير!\n\nسومرفيل\n★ مكتبة زيين!\n\nأرلينغتون\n★ قاطعة ورق 👁👁\n★ حرق الخشب\n★ والمزيد الكثير!\n\nواترتاون\n★ لوحة إضاءة\n★ آلة تمزيق الورق\n★ مكتبة زيين\n★ والمزيد الكثير!\n\nوالثام\n★ صانعة ملصقات 👁👁\n★ استوديو صور محمول\n\nبروكلاين\n★ لوح رسومات\n★ قاطعة دائرية\n★ والمزيد الكثير!\n\nنيوتن\n★ آلة برايل 👁👁\n★ آلة تمزيق الورق\n\nنيدهام\n★ صانعة ملصقات 👁👁\n\nسوامسكوت\n★ أضواء حلقية\n\nديهام\n\nميلتون\n★ الكثير، لكن ليس للكثير للزيين\n\nسالم\n\nكوينسي\n★ كاميرا تصوير حراري\n\nأشياء أخرى قد تجدها غير مدرجة هنا:\nأجهزة كرومبوك/حواسيب محمولة/أجهزة لوحية\nأدوات إتاحة الوصول\nألعاب فيديو/لوحية/خارجية\nألغاز\nEtch-a-Sketches\nمعدات صوت وضوء\nلوحات بوذا\nوالمزيد!\nالبحث يجدي ثماره!",
+      "10": "مكافأة: سير عمل زيين متعددي الصفحات الملائم للمكتبات\n\nإنشاء كتيب رقمياً بدون InDesign أو برامج أخرى قابلة للتنزيل قد يكون تحدياً. إليك طريقة بسيطة لترتيب الصفحات، كلها باستخدام أدوات المتصفح.\n\n1. اصنع زيين الخاص بك على صفحتين مقاس 11\" × 8.5\" في Canva/Sheets/أياً كان مثل الجانب الأيمن ونزّله كملف PDF.\nتأكد من أن لديك كمية زوجية من الصفحات المزدوجة أو مضاعفات لـ 4 صفحات بنصف الحجم، بما في ذلك الصفحات الفارغة!\n\n2. استخدم أداة Sejda \"Split in half/Split PDF pages down the middle\" لتقسيم الصفحات المزدوجة إلى صفحتين.\nأزل تحديد جميع الخيارات.\nإذا كانت لديك صفحات قصص مصورة/صور مقاس 5.5\" × 8.5\" مسبقاً، يمكنك تخطي هذه الخطوة واستخدام Merge لإضافة أي أغطية داخلية فارغة وترتيبها في ملف pdf.\n\n3. استخدم Sejda \"Merge\" لنقل الغلاف الخلفي إلى النهاية، والحصول على ملف PDF الخاص بك بترتيب قراءة الصفحات. تأكد من أن عدد الصفحات من مضاعفات 4. يمكنك إضافة صفحات فارغة مباشرة قبل الغلاف الخلفي إذا كنت بحاجة ماسة لذلك. قم بالتنزيل والحفظ على محرك الأقراص كنسخة للقراءة.\nتذكر: حواسيب المكتبات لا تحفظ البيانات! أحضر محرك أقراص فلاش أو استخدم السحابة لتخزين ملفاتك.\n\n4. استخدم Zine Arranger بواسطة Nash High لتنظيم صفحاتك في وثيقة قابلة للطباعة بنصف الحجم. الزيين القياسي يُطبع على الحافة القصيرة.\n\n[رسومات توضيحية لتخطيطات الصفحات ولقطات شاشة لـ Sejda و Zine Arranger]\n\n✨ لقد فعلتها! 📝\n\nقم بعمل طباعة تجريبية، وتأكد من حفظ هذا الملف على محرك الأقراص الخاص بك للجولات المستقبلية!",
+      "11": "شكراً جزيلاً على القراءة! أتمنى أن يساعدك هذا ويلهمك لصنع المزيد من الزيين ودعم مكتباتك!\n\nإخلاء مسؤولية: هذا ليس دليلاً شاملاً. يُرجى استخدامه كنقطة بداية، والبحث واكتشاف المزيد بمفردك!\n\nولا تتردد في إرسال أي تصحيحات، تعليقات، إلخ إليّ على runnycrusty@gmail.com.",
+      "12": "هل تصنع أو تحب الزيين؟\nتعرف على كيف يمكن للمكتبات مساعدتك!\n\nهذا دليل غير شامل للعروض الأقل شهرة لمكتبات منطقة بوسطن الكبرى. المكتبات هي خدمة تستحق الحماية، وأريد منك أن تحبها بقدر ما أحبها!\n\nإذا كانت لديك أي تصحيحات، تعليقات، بريد حب، بريد كراهية، إلخ، يُرجى مراسلتي عبر البريد الإلكتروني على runnycrusty@gmail.com. يسعدني أن أسمع منك، حتى لو كان ذلك لمجرد إخباري أنك استعرت واحدة قربك!\n\nإذا كنت مهتماً بتوزيع هذه، يُرجى إعلامي. يسعدني إرسال نسخة قابلة للطباعة عبر البريد الإلكتروني لك. :)\n\nللتواصل:\nrunnycrusty@gmail.com\nانستغرام: @lovelyrunny"
+     }
+    }
+   }
+  }
+ },
+ "requests_used": 18,
+ "updated_at": "2026-12-05T03:37:53+00:00",
+ "flags": [],
+ "screen": {
+  "hate": {
+   "found": false,
+   "reason": ""
+  },
+  "right_wing": {
+   "found": false,
+   "reason": ""
+  }
+ },
+ "notes": {
+  "es": {
+   "description": "Una guía de recursos bibliotecarios y herramientas en el área de Boston para creadores de fanzines.",
+   "about": "Creado por Runny en Boston en 2025, este fanzine es una guía de iniciación que explora los recursos de 16 bibliotecas del área del Gran Boston para creadores de fanzines. Cubre horarios de sucursales, costos de impresión, software, espacios de creación y ofertas de bibliotecas de cosas. Escrito poco antes de que las bibliotecas enfrentaran recortes de fondos, anima a los lectores a apoyar y utilizar sus bibliotecas locales."
+  },
+  "pt": {
+   "description": "Um guia de recursos de bibliotecas e ferramentas na região de Boston para criadores de zines.",
+   "about": "Criado por Runny em Boston em 2025, este zine é um guia introdutório que explora recursos em 16 bibliotecas da região da Grande Boston para criadores de zines. Ele cobre horários de agências, custos de impressão, software, espaços de criação e ofertas de bibliotecas de coisas. Escrito pouco antes de as bibliotecas enfrentarem cortes de verbas, ele incentiva os leitores a apoiar e usar suas bibliotecas locais."
+  },
+  "fr": {
+   "description": "Un guide des ressources et outils des bibliothèques de la région de Boston pour les créateurs de fanzines.",
+   "about": "Créé par Runny à Boston en 2025, ce fanzine est un guide de démarrage qui explore les ressources de 16 bibliothèques de la région du Grand Boston pour les créateurs de fanzines. Il couvre les horaires des succursales, les coûts d'impression, les logiciels, les espaces de fabrication et les offres de bibliothèques d'objets. Écrit peu de temps avant que les bibliothèques ne fassent face à des coupes budgétaires, il encourage les lecteurs à soutenir et utiliser leurs bibliothèques locales."
+  },
+  "de": {
+   "description": "Ein Leitfaden zu Bibliotheksressourcen und Werkzeugen im Raum Boston für Zinemacher.",
+   "about": "Erstellt von Runny in Boston im Jahr 2025, ist dieses Zine ein Einsteiger-Leitfaden, der Ressourcen in 16 Bibliotheken im Großraum Boston für Zinemacher erkundet. Es behandelt Öffnungszeiten von Zweigstellen, Druckkosten, Software, Makerspaces und Angebote von Bibliothek der Dinge. Kurz bevor Bibliotheken von Kürzungen bedroht wurden geschrieben, ermutigt es die Leser, ihre lokalen Bibliotheken zu unterstützen und zu nutzen."
+  },
+  "it": {
+   "description": "Una guida alle risorse bibliotecarie e agli strumenti nell'area di Boston per i creatori di zine.",
+   "about": "Creato da Runny a Boston nel 2025, questo zine è una guida introduttiva che esplora le risorse di 16 biblioteche nell'area della Greater Boston per i creatori di zine. Copre gli orari delle filiali, i costi di stampa, i software, i makerspace e le offerte delle biblioteche delle cose. Scritto poco prima che le biblioteche affrontassero tagli ai fondi, incoraggia i lettori a sostenere e utilizzare le loro biblioteche locali."
+  },
+  "ja": {
+   "description": "ボストン地域の図書館のリソースと、ジン制作者向けのツールのガイド。",
+   "about": "2025年にボストンのRunnyによって制作されたこのジンは、ジン制作者向けにボストン都市圏の16の図書館のリソースを探求する入門ガイドです。支店の営業時間、印刷費、ソフトウェア、メイカースペース、図書館のモノの貸し出しサービスについて網羅しています。図書館が資金削減に直面する少し前に書かれており、読者に地元の図書館を支援し利用するよう促しています。"
+  },
+  "zh": {
+   "description": "一本为独立杂志（zine）制作者提供的大波士顿地区图书馆资源与工具指南。",
+   "about": "由Runny于2025年在波士顿创作，这本zine是一份入门指南，探索了大波士顿地区16个图书馆为zine制作者提供的资源。内容涵盖分馆开放时间、印刷成本、软件、创客空间以及物品图书馆服务。它在图书馆面临资金削减前不久写成，鼓励读者支持并利用当地的图书馆。"
+  },
+  "ko": {
+   "description": "진(zine) 제작자를 위한 보스턴 지역 도서관 자원 및 도구 가이드.",
+   "about": "2025년 보스턴에서 Runny가 제작한 이 진은 진 제작자를 위해 그레이터 보스턴 지역의 16개 도서관 리소스를 탐색하는 입문 가이드입니다. 지점 운영 시간, 인쇄 비용, 소프트웨어, 메이커스페이스, 도서관의 물건 대여 서비스 등을 다룹니다. 도서관이 예산삭감에 직면하기 직전에 쓰여졌으며, 독자들이 지역 도서관을 지지하고 이용하도록 독려합니다."
+  },
+  "ar": {
+   "description": "دليل لموارد مكتبات منطقة بوستون والأدوات المتاحة لصانعي المجلات المستقلة.",
+   "about": "تم إنشاؤه بواسطة Runny في بوستون في عام 2025، وهذه المجلة هي دليل للمبتدئين يغطي الموارد في 16 مكتبة في منطقة بوستون الكبرى لصانعي المجلات. يغطي ساعات عمل الفروع، تكاليف الطباعة، البرمجيات، مساحات الصنع، وعروض مكتبة الأشياء. كتب قبيل مواجهة المكتبات لتقفيضات التمويل، وهو يشجع القراء على دعم والاستفادة من مكتباتهم المحلية."
+  }
+ }
+}

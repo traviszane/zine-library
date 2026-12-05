@@ -1,0 +1,889 @@
+{
+ "id": "layout-2015",
+ "status": "translating",
+ "started_at": "2026-12-05T03:37:53+00:00",
+ "entry": {
+  "id": "layout-2015",
+  "title": "Layout (2015)",
+  "maker": "Clara Padmasari",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "id",
+  "language_raw": "ind",
+  "year": "2015",
+  "date_raw": "2015-01-01T00:00:00Z",
+  "license": {
+   "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "code": "by-nc-sa",
+   "name": "CC BY-NC-SA 4.0",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/layout-2015",
+  "manifest_url": "https://iiif.archive.org/iiif/3/layout-2015/manifest.json",
+  "page_count": 20,
+  "subjects": [
+   "Zine",
+   "Layout",
+   "Design",
+   "Art Student",
+   "Yogyakarta",
+   "Indonesia"
+  ],
+  "collections": [
+   "puss-in-bed-library",
+   "zines",
+   "fav-fatiya",
+   "fav-likhoradka"
+  ],
+  "description_raw": "This zine introduces the basics of layout in graphic design, especially for printed media. It is wrapped in playful handwriting, illustrations and collages by Clara Padmasari, who was a graphic design student when it was released. Specifications Pages: 20 pages Size: A5  Language: Indonesian Print Method: Digital print Time Published: 2015 City of Origin: Yogyakarta, Indonesia Digitization Credits Scanned by: Agent K Edited & compiled into PDF by: Agent K From the shelf of: Bedeng Akademi Subkultur, courtesy of Indisczinepartij External Links https://www.instagram.com/floating.bloom",
+  "flags": [],
+  "collected_at": "2026-12-03T15:59:13+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/layout-2015%2FLayout%20(2015)_jp2.zip%2FLayout%20(2015)_jp2%2FLayout%20(2015)_0000.jp2",
+   "width": 3496,
+   "height": 4960
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/layout-2015%2FLayout%20(2015)_jp2.zip%2FLayout%20(2015)_jp2%2FLayout%20(2015)_0001.jp2",
+   "width": 3496,
+   "height": 4960
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/layout-2015%2FLayout%20(2015)_jp2.zip%2FLayout%20(2015)_jp2%2FLayout%20(2015)_0002.jp2",
+   "width": 3496,
+   "height": 4960
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/layout-2015%2FLayout%20(2015)_jp2.zip%2FLayout%20(2015)_jp2%2FLayout%20(2015)_0003.jp2",
+   "width": 3496,
+   "height": 4960
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/layout-2015%2FLayout%20(2015)_jp2.zip%2FLayout%20(2015)_jp2%2FLayout%20(2015)_0004.jp2",
+   "width": 3496,
+   "height": 4960
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/layout-2015%2FLayout%20(2015)_jp2.zip%2FLayout%20(2015)_jp2%2FLayout%20(2015)_0005.jp2",
+   "width": 3496,
+   "height": 4960
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/layout-2015%2FLayout%20(2015)_jp2.zip%2FLayout%20(2015)_jp2%2FLayout%20(2015)_0006.jp2",
+   "width": 3496,
+   "height": 4960
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/layout-2015%2FLayout%20(2015)_jp2.zip%2FLayout%20(2015)_jp2%2FLayout%20(2015)_0007.jp2",
+   "width": 3496,
+   "height": 4960
+  },
+  {
+   "n": 9,
+   "label": "8",
+   "image": "https://iiif.archive.org/image/iiif/3/layout-2015%2FLayout%20(2015)_jp2.zip%2FLayout%20(2015)_jp2%2FLayout%20(2015)_0008.jp2",
+   "width": 3496,
+   "height": 4960
+  },
+  {
+   "n": 10,
+   "label": "9",
+   "image": "https://iiif.archive.org/image/iiif/3/layout-2015%2FLayout%20(2015)_jp2.zip%2FLayout%20(2015)_jp2%2FLayout%20(2015)_0009.jp2",
+   "width": 3496,
+   "height": 4960
+  },
+  {
+   "n": 11,
+   "label": "10",
+   "image": "https://iiif.archive.org/image/iiif/3/layout-2015%2FLayout%20(2015)_jp2.zip%2FLayout%20(2015)_jp2%2FLayout%20(2015)_0010.jp2",
+   "width": 3496,
+   "height": 4960
+  },
+  {
+   "n": 12,
+   "label": "11",
+   "image": "https://iiif.archive.org/image/iiif/3/layout-2015%2FLayout%20(2015)_jp2.zip%2FLayout%20(2015)_jp2%2FLayout%20(2015)_0011.jp2",
+   "width": 3496,
+   "height": 4960
+  },
+  {
+   "n": 13,
+   "label": "12",
+   "image": "https://iiif.archive.org/image/iiif/3/layout-2015%2FLayout%20(2015)_jp2.zip%2FLayout%20(2015)_jp2%2FLayout%20(2015)_0012.jp2",
+   "width": 3496,
+   "height": 4960
+  },
+  {
+   "n": 14,
+   "label": "13",
+   "image": "https://iiif.archive.org/image/iiif/3/layout-2015%2FLayout%20(2015)_jp2.zip%2FLayout%20(2015)_jp2%2FLayout%20(2015)_0013.jp2",
+   "width": 3496,
+   "height": 4960
+  },
+  {
+   "n": 15,
+   "label": "14",
+   "image": "https://iiif.archive.org/image/iiif/3/layout-2015%2FLayout%20(2015)_jp2.zip%2FLayout%20(2015)_jp2%2FLayout%20(2015)_0014.jp2",
+   "width": 3496,
+   "height": 4960
+  },
+  {
+   "n": 16,
+   "label": "15",
+   "image": "https://iiif.archive.org/image/iiif/3/layout-2015%2FLayout%20(2015)_jp2.zip%2FLayout%20(2015)_jp2%2FLayout%20(2015)_0015.jp2",
+   "width": 3496,
+   "height": 4960
+  },
+  {
+   "n": 17,
+   "label": "16",
+   "image": "https://iiif.archive.org/image/iiif/3/layout-2015%2FLayout%20(2015)_jp2.zip%2FLayout%20(2015)_jp2%2FLayout%20(2015)_0016.jp2",
+   "width": 3496,
+   "height": 4960
+  },
+  {
+   "n": 18,
+   "label": "17",
+   "image": "https://iiif.archive.org/image/iiif/3/layout-2015%2FLayout%20(2015)_jp2.zip%2FLayout%20(2015)_jp2%2FLayout%20(2015)_0017.jp2",
+   "width": 3496,
+   "height": 4960
+  },
+  {
+   "n": 19,
+   "label": "18",
+   "image": "https://iiif.archive.org/image/iiif/3/layout-2015%2FLayout%20(2015)_jp2.zip%2FLayout%20(2015)_jp2%2FLayout%20(2015)_0018.jp2",
+   "width": 3496,
+   "height": 4960
+  },
+  {
+   "n": 20,
+   "label": "19",
+   "image": "https://iiif.archive.org/image/iiif/3/layout-2015%2FLayout%20(2015)_jp2.zip%2FLayout%20(2015)_jp2%2FLayout%20(2015)_0019.jp2",
+   "width": 3496,
+   "height": 4960
+  }
+ ],
+ "batches": {
+  "0": {
+   "language": "id",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "This is a small-press, hand-drawn and DIY educational booklet about graphic design principles."
+   },
+   "topics": [
+    "Art & Comics",
+    "Politics & DIY"
+   ],
+   "vibes": [
+    "playful",
+    "earnest",
+    "cozy"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "Yogyakarta",
+    "country": "Indonesia",
+    "year": "2015",
+    "evidence": [
+     "metadata: Yogyakarta, Indonesia",
+     "metadata: 2015"
+    ]
+   },
+   "facts": [],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "1": "[collage: trees, flowers, paper doily, and a sun in clouds] [handwritten title] LAY OUT",
+    "2": "[handwritten in yellow highlight] di edisi kali ini [crossed-out Adobe InDesign logo] [drawing of trees] [handwritten text in thought bubble] KITA BELUM NYENTUH INDESIGN karena sesungguhnya akan tiba saatnya mengenal perangkat lunak kesayangan ini secara lebih mendalam karena sebelum pedekate sama indesign, pedekatelah kepada prinsip melayout [page number 1]",
+    "3": "Berdasarkan pengalaman * dalam tatatata, (yang juga sering disebut layout), ada tiga prinsip yang harus dipahami : [arrows pointing to 1, 2, 3] [box 1] OUT [box 2] LAY [box 3] STAND OUT [arrow down] bagaimana suatu tatatata bisa tervisualisasi [arrow down] bagaimana meletakkan elemen visual + verbal [arrow down] bagai-mana suatu layout bisa WOW [pink highlighted box] penjelasan mengenai prinsip2 akan dijelaskan lebih rinci di [arrow] * merupakan hasil pengamatan pribadi; yang akhirnya menjadi kesimpulan sendiri [page number 2]",
+    "4": "[heading OUT] [drawing of a cat-like character and a rabbit character] [speech bubble from cat] kok malah out yang duluan? [speech bubble from rabbit] kan layout harusnya dari lay dulu [text bubble] jadi begini... [boxed text] Out, sebagaimana dalam bahasa Indonesia, memiliki arti keluar Nah, dari kata keluar, ada yang namanya maksud, tujuan atau kalo mau yang scheni, ekspresi [page number 3]",
+    "5": "dari kata OUT terbagilah beberapa poin 1. Kebutuhan Halaman bahwa sesungguhnya, setiap karya tatatata dibatasi ruang geraknya, entah itu ukurannya ataupun jumlah halamannya nah, karena begitulah sebagai layouter harus pintar mengakali permasalahan ini, bisa dengan : memperkecil font, menentukan berapa kolom, atau mengurangi whitespace 2. Ideologi + Visi Misi Tim tidak hanya tulisan yang memiliki arah politik, bentuk layout juga sebagai penanda arah tersebut bentuk layout juga mewakili visi misi serta ideologi komunitas yang dianut contoh : suatu komunitas berhaluan kiri meletakkan nomor halaman",
+    "6": "3. Keputusan Setelah melewati dua proses tadi, tibalah pada suatu moment yang bakal bikin galau bernama keputusan Moment ini, layouter mulai memutuskan : font, color swatch serta porsi biasanya, font family yang dipilih adalah jenis - jenis yang memiliki bold, italic, bold italic dan regular karena layouter akan menghadapi berbagai jenis kata dengan kebutuhan tertentu. pula dengan color swatch. ingat, percetakan offset menggunakan sistem plat. jadi plat untuk warna hitam, magenta, kuning dan biru dipisah dan masing - masing dikenakan biaya. untuk menghemat, biasanya menggunakan 2 - 3 warna [black box] tapi kalo perusahaan kaya dan duit lancar jaya mah 4 juga [page number 5]"
+   }
+  },
+  "1": {
+   "language": "id",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "The publication is a self-published, hand-crafted art zine about layout and graphic design principles."
+   },
+   "topics": [
+    "Art & Comics"
+   ],
+   "vibes": [
+    "playful",
+    "earnest",
+    "nostalgic"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "Yogyakarta",
+    "country": "Indonesia",
+    "year": "2015",
+    "evidence": [
+     "metadata: City of Origin: Yogyakarta, Indonesia",
+     "metadata: year: 2015"
+    ]
+   },
+   "facts": [
+    "Page 8 mentions Revolver magazine August/September 2015 issue as part of the collage layout example.",
+    "Page 11 mentions the book 'Nirmana : Elemen - elemen seni dan Desain' by Sadjiman Ebdi Sanyoto."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "7": "[Date] [No.]\n[Drawing of the word LAY with striped pattern]\n[Pink box with text: Lay , juga punya subprinsip yaitu] [Arrow pointing down to section 1]\n[Dashed box: Lay , dalam bahasa Indonesia artinya meletakkan]\n1 . Hirarki [Dashed line under Hirarki]\nDalam menata halaman , ada urutan - urutan yang wajib ada di ruang tersebut .\nHirarki juga bisa dikatakan [crossed out: elemen unsur] elemen penulisan artikel ,\nkarena pada dasarnya desain tata letak hirarki mengacu pada [crossed out: elemen unsur] yang ada pada suatu artikel / rubrik .\n( Terma Karena sudah ngomongin desain , berarti termasuk nomor halaman dan elemen tambahan ya )\n[Drawing of a triangle labeled Judul, Gambar, Content in sections]\n[6]",
+    "8": "[Collage box with heading PROFILES THE BRUTAL TRUTH]\n[Arrow pointing to text: Rubrik]\n[Collage box with heading AUGUST BURNS RED - NEVER LOST, ALWAYS FOUND]\n[Photo of a band member with caption: FROM LEFT: JB Brubaker, Brent Rambler, Jake Luhrs, Dustin Davidson, and Matt Greiner]\n[LEAD text column with interview excerpt about metalcore and band members JB Brubaker, Jake Luhrs, Jeremy McKinnon]\n[Yellow highlighted block with article text columns]\n[40 REVOLVER - AUG / SEPT 2015] [Arrow pointing to text: Nomor halaman]",
+    "9": "[Photo of band members sitting together]\n[Box with QUOTE TEXT: MY ACTIONS IN THOSE CIRCUMSTANCES HELP ME UNDERSTAND WHO I AM. THAT'S WHERE I FIND MYSELF - IN THE FAR AWAY PLACES. - JAKE LUHRS]\n[Yellow highlighted text columns with interview questions and answers]\n[byline ->] [REVOLVERMAG.COM 41]",
+    "10": "2 . Konstan [Dashed line under Konstan]\nYang dimaksud dengan konstan adalah elemen visual ataupun verbal yang terletak secara konsisten\n[Pink box: Misalnya : -> nomor halaman -> bulan penerbitan -> nama majalah]\nJadi , kalo letaknya x = 2,5 cm y = 1,0 cm ya gitu aja terus , ga pindah ?\n[Black collage box with text: Contohnya : Majalah My Mags , letaknya pojok halaman bawah kanan]\n[Two magazine page mockups showing page numbers and footer layouts]\n[07]",
+    "11": "3 . Variabel [Pink box with dashed line]\nLawannya konsisten . Tidak hanya elemen hirarki yang bersirat variabel dalam tata letaknya , namun juga bisa dengan keragaman tipografi , [crossed out: dalam] color swatch dll .\n4 . Nirmana [Pink box with dashed line]\nNirmana merupakan [crossed out: elemen] prinsip dasar untuk menciptakan sebuah karya , dalam hal ini tata letak .\nMenurut Sadjiman Ebdi Sanyoto , dalam Nirmana : Elemen - elemen seni dan Desain , ada tujuh prinsip , yaitu :\n[Yellow box: 1 . I R A M A]\nIrama atau ritme adalah pengulangan suatu bentuk yang terus - menerus .\nPengulangan bentuk tidak harus selalu berupa bentuk yang sama , tapi juga dalam bentuk yang berbeda ataupun transisi .\n[08]",
+    "12": "- contoh irama - :\n[Three columns of newspaper text discussing various topics including GMT and astronomy/science in Indonesian]\n[Yellow box: 2 . K E S A T U A N]\nKesatuan , yang juga disebut keutuhan berarti tiap elemen [crossed out: memiliki] saling berhubungan , bisa dengan kesamaan , kemiripan , keselarasan , keterikatan , keterkaitan dan kedekatan .\n[Pink box: contoh : kolom dengan kolom (lihat contoh irama) , foto dengan caption , penggunaan grid di dalam tatatata .\n[9]"
+   }
+  },
+  "2": {
+   "language": "id",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "This is a self-published, handwritten instructional zine about graphic design layouts."
+   },
+   "topics": [
+    "Art & Comics"
+   ],
+   "vibes": [
+    "playful",
+    "earnest"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "Yogyakarta",
+    "country": "Indonesia",
+    "year": "2015",
+    "evidence": [
+     "metadata: City of Origin: Yogyakarta, Indonesia",
+     "metadata: year: 2015"
+    ]
+   },
+   "facts": [
+    "Page 13 shows a principle called Dominasi with an example of the 2016 Total Solar Eclipse.",
+    "Page 14 lists four types of balance: symmetrical, radiating, informal/spontaneous, and hidden.",
+    "Page 15 discusses proportion, simplicity, and clarity.",
+    "Page 16 introduces the 'stand out' principle.",
+    "Page 17 covers subyek and anomali.",
+    "Page 18 concludes with a quote from Ayah Koskow about layout."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": "None of the specified content violations are present."
+   },
+   "texts": {
+    "13": "[handwritten]\nDate ................ No. .............................\n\n[highlighted: 3 . DOMINASI]\n\nDominasi merupakan salah satu prinsip\nyang bertugas sebagai pusat perhatian\n(daya tarik).\n\nContoh : Gambar Gerhana Matahari Total\n2016 yang terletak antar kolom\n\n[collage: KOMPAS article snippet with headline 'GERHANA MATAHARI TOTAL 2016' and photo of sun/eclipse]\n\n[highlighted: 4 . KESEIMBANGAN]\n\nKeseimbangan bertujuan agar karya\nenak dilihat dan tidak berat sebelah .",
+    "14": "[handwritten]\nDate ................ No. .............................\nJenis - jenis keseimbangan ada empat ,\nyaitu : simestris , memancar , sedera-\njat dan tersembunyi\n[vertical handwritten note pointing to margin: contoh keseim-\nbangan tersembunyi]\n\n[collage: advertisement for 'THE NAKED CRAB' at Jl. Melati Selatan No 2 Semarang Tel. +62 82892550005 with photos of crab dishes]",
+    "15": "[handwritten]\n[highlighted: 5 . PROPORSI]\n\nProporsi adalah salah satu prinsip untuk\nachapai keserasian . Dalam tatatata ,\nproporsi dicapai dalam mengkelola\nruang .\n\n[highlighted: contoh : proporsi foto yang lebih\nbesar daripada teks untuk mena -\nrik[rembaca] perhatian terhadap foto tersebut]\n\n[highlighted: 6 . KESEDERHANAAN]\n\nMaksudnya sederhana adalah [highlighted: pas] , tidak\nlebih tidak kurang , juga bukan rumah\nmakan Padang .\n\nMenurut Sadjiman Ebdi Sanyoto , sederhana\nis adalah masalah rasa , jadi kalo [drawing of leaf] elemen\ntertentu ditambah atau dikurang rasanya\nmenjadi [highlighted: gak pas] , [crossed out] jadi perlu diper -\ntimbangkan lagi .\n\n[highlighted: 7 . KEJELASAN]\n\nKejelasan , dalam tatatata , berarti\n[highlighted: mudah dimengerti , dipahami] . Misalkan ,\n[crossed out] alur pembacaan yang jelas , atau\nelemen desain yang tidak bertabrakan . Intinya ,\nager pembaca paham isinya :)\n\n[drawing of triangle icon in bottom corner with number 12]",
+    "16": "[handwritten]\ndan yang terakhir adalah ...\n\n[collage/drawing of bold outlined text: STAND OUT with pink and orange stripes inside]\n\n yang berarti terlihat berbeda dari\n yang lainnya .\n\n biasanya nih ya , subprinsip ini tujuannya\n untuk [highlighted: ngejual apa yang lu buat]\n\n cara - caranya :\n [highlighted: lihat di hal-\n aman beri-\n kut ya !]\n \n [speech bubble drawing: oh ya !\n selain menjual , juga\n untuk meningkatkan\n awareness terhadap\n hal yang diangkat]\n\n[box with text: tigabelas]",
+    "17": "[handwritten]\nDate ................ No. .............................\n[drawing of a bear in prison uniform with sign 'PRESIDEN BURON']\n\n[highlighted: 1 . Subyek]\n\n[highlighted: Pernah nga kalian lihat\nSebuah berita\nOrangnya gede banget\nTeksnya dikit ?]\n\nKekuatan subyek dapat membuat\nsebuah berita menarik , begitu juga\nin tatatata . Caranya biasanya\n[highlighted: dengan membuat proporsi subyek\nlebih besar dibanding artikel atau\nelemen lain .]\n\n[highlighted: 2 . Anomali]\n\n[highlighted: Ingat nga kalian , [small addition: tampak wajah depan] Republika yang\nketutupan kabut asap ?]\nAtau , pernah nga kalian lihat , bebera-\npa judul di editorial majalah tersusun\nberbeda dari yang lainnya ?\n\n[box with text: empat belas]",
+    "18": "[handwritten]\nDate ................ No. .............................\n\n Perbedaan ini yang disebut anomali .\n Tujuannya selain meningkatkan awareness ,\njuga untuk [highlighted: membedakan edisi atau\nrubrik yang anomali dengan edisi atau\nrubrik yang lain / biasa terbit .]\n\n[highlighted: kesimpulannya ...]\n\n[highlighted: ada tiga prinsip dalam tatatata : lay, out\ndan standout . namun , dalam pengerjaan ,\nsebaiknya dimulai dari prinsip out , karena\nprinsip ini berhubungan dengan keredaksian ,\nmisalkan apa yang harus ditonjolkan , warna\napa yang dipilih untuk edisi kali ini dsb .\nwalaupun tulisan ini ditujukan untuk\ntatatata dalam media cetak , namun bisa saja\nprinsip ini juga berjalan dalam media yang\nlain . pula bisa saja prinsip ini dilanggar :)]\n\nOH YA ! dapet titipan pesan dari Ayah Koskow :\n[highlighted: \" Layout tidak [crossed out] membandingkan [added above: membaringkan] konten ,\ntapi mengelola ruang kosong \" ]\n\n semoga dengan tulisan ini , bisa melayout\n dengan baik , um lebih tepatnya mengelola\n ruang menjadi karya :) merci beaucoup .\n\n[small number at bottom left: 15]"
+   }
+  },
+  "3": {
+   "language": "id",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "This self-published art and design zine is created by Clara Padmasari."
+   },
+   "topics": [
+    "Art & Comics",
+    "Personal & Diary"
+   ],
+   "vibes": [
+    "playful",
+    "nostalgic",
+    "earnest"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "Yogyakarta",
+    "country": "Indonesia",
+    "year": "2015",
+    "evidence": [
+     "Metadata: City of Origin: Yogyakarta, Indonesia",
+     "Metadata: year: 2015"
+    ]
+   },
+   "facts": [
+    "page 19: The author thanks Ayah, Premiss, and friends.",
+    "page 19: The author is Clara Padmasari who was still in college.",
+    "page 19: References a bibliography entry for Sanyoto, Sadjiman Ebdi, Nirmana : Elemen - elemen seni dan desain, published in Yogyakarta by Jalasutra, 2009."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "19": "[pink rectangular background] Pustaka --- Sanyoto, Sadjiman Ebdi, Nirmana : Elemen - elemen seni dan desain ; Yogyakarta : Jalasutra, 2009 [yellow rectangular background] Terima kasih kepada Ayah, Premiss, teman sepergunjingan dan [scribbled out text] hehehehe [drawing of a person holding a teddy bear] Padmasari --- masih kuliah, membawa Biyu sleeping beauty , katamu :3",
+    "20": "[collage with brown paper background and white paper doily cutout, with three small symbols at the bottom: copyright symbol, a stylized leaf, and a bear head]"
+   }
+  }
+ },
+ "synthesis": {
+  "is_zine": {
+   "verdict": "zine",
+   "reason": "This is a self-published, hand-crafted educational booklet about graphic design and layout principles."
+  },
+  "topics": [
+   "Art & Comics",
+   "Politics & DIY"
+  ],
+  "vibes": [
+   "playful",
+   "earnest",
+   "cozy"
+  ],
+  "origin": {
+   "publisher": "",
+   "collective": "",
+   "city": "Yogyakarta",
+   "country": "Indonesia",
+   "year": "2015"
+  },
+  "original_language": "id",
+  "description_en": "An educational zine introducing the basics of graphic design layout for printed media through playful handwriting and collages.",
+  "about_en": "Created by Clara Padmasari in Yogyakarta, Indonesia, in 2015 while she was still a graphic design student, this zine introduces the fundamentals of printed media layout. It combines hand-drawn illustrations, collages, and handwritten notes to explain design principles from her personal observations and studies.",
+  "description_original": "Sebuah zine edukasi yang memperkenalkan dasar-dasar tata letak dalam desain grafis untuk media cetak melalui tulisan tangan dan kolase yang playful.",
+  "about_original": "Dibuat oleh Clara Padmasari di Yogyakarta, Indonesia, pada tahun 2015 ketika ia masih menjadi mahasiswi desain grafis, zine ini memperkenalkan dasar-dasar tata letak media cetak. Zine ini menggabungkan ilustrasi gambar tangan, kolase, dan catatan tulisan tangan untuk menjelaskan prinsip-prinsip desain dari pengamatan dan studi pribadinya.",
+  "ungrounded_dropped": []
+ },
+ "translations": {
+  "en": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "[collage: trees, flowers, paper doily, and a sun in clouds] [handwritten title] LAY OUT",
+      "2": "[handwritten in yellow highlight] in this edition [crossed-out Adobe InDesign logo] [drawing of trees] [handwritten text in thought bubble] WE HAVEN'T TOUCHED INDESIGN YET because actually the time will come to get to know this beloved software more deeply because before getting close to indesign, get close to the principles of layouting [page number 1]",
+      "3": "Based on experience * in typesetting, (which is also often called layout), there are three principles that must be understood : [arrows pointing to 1, 2, 3] [box 1] OUT [box 2] LAY [box 3] STAND OUT [arrow down] how a typesetting can be visualized [arrow down] how to place visual + verbal elements [arrow down] how a layout can be WOW [pink highlighted box] explanation of the principles will be explained in more detail in [arrow] * is the result of personal observation; which ultimately becomes its own conclusion [page number 2]",
+      "4": "[heading OUT] [drawing of a cat-like character and a rabbit character] [speech bubble from cat] why is out first instead? [speech bubble from rabbit] well layout should start from lay [text bubble] so here is the thing... [boxed text] Out, just like in Indonesian, means to go out Well, from the word out, there is what you call intent, purpose or if you want to be fancy, expression [page number 3]",
+      "5": "from the word OUT several points are divided 1. Page Requirements that indeed, every typesetting work has limited room to move, whether it's its size or the number of pages well, because of that as a layouter you must be clever in dealing with this problem, it could be by : shrinking the font, determining how many columns, or reducing whitespace 2. Ideology + Team Vision Mission not only writing that has a political direction, the shape of the layout is also a marker of that direction the layout shape also represents the vision mission and ideology of the community embraced example : a left-leaning community places the page number",
+      "6": "3. Decision After going through the two processes earlier, we arrive at a moment that will make you agonizingly confused called decision This moment, the layouter begins to decide : font, color swatch as well as proportion usually, the font family chosen are types that have bold, italic, bold italic and regular because the layouter will face various kinds of words with certain needs. likewise with color swatches. remember, offset printing uses a plate system. so the plates for black, magenta, yellow and cyan are separated and each incurs a cost. to save money, usually 2 - 3 colors are used [black box] but if it's a rich company and the money is flowing smoothly well 4 too [page number 5]",
+      "7": "[Date] [No.]\n[Drawing of the word LAY with striped pattern]\n[Pink box with text: Lay , also has a subprinciple which is]\n[Arrow pointing down to section 1]\n[Dashed box: Lay , in Indonesian means to lay down]\n1 . Hierarchy [Dashed line under Hirarki]\nIn arranging pages , there are sequences - that are mandatory in that space .\nHierarchy can also be said to be [crossed out: element element] article writing elements ,\nbecause basically layout design hierarchy refers to [crossed out: element element] that exist in an article / rubric .\n( Term Because we are already talking about design , meaning it includes page numbers and additional elements ya )\n[Drawing of a triangle labeled Title, Image, Content in sections]\n[6]",
+      "8": "[Collage box with heading PROFILES THE BRUTAL TRUTH]\n[Arrow pointing to text: Rubric]\n[Collage box with heading AUGUST BURNS RED - NEVER LOST, ALWAYS FOUND]\n[Photo of a band member with caption: FROM LEFT: JB Brubaker, Brent Rambler, Jake Luhrs, Dustin Davidson, and Matt Greiner]\n[LEAD text column with interview excerpt about metalcore and band members JB Brubaker, Jake Luhrs, Jeremy McKinnon]\n[Yellow highlighted block with article text columns]\n[40 REVOLVER - AUG / SEPT 2015] [Arrow pointing to text: Page number]",
+      "9": "[Photo of band members sitting together]\n[Box with QUOTE TEXT: MY ACTIONS IN THOSE CIRCUMSTANCES HELP ME UNDERSTAND WHO I AM. THAT'S WHERE I FIND MYSELF - IN THE FAR AWAY PLACES. - JAKE LUHRS]\n[Yellow highlighted text columns with interview questions and answers]\n[byline ->] [REVOLVERMAG.COM 41]",
+      "10": "2 . Constant [Dashed line under Konstan]\nWhat is meant by constant is visual or verbal elements that are located consistently\n[Pink box: For example : -> page number -> publication month -> magazine name]\nSo , if the location is x = 2.5 cm y = 1.0 cm well just like that all the time , not moving ?\n[Black collage box with text: Example : My Mags Magazine , located at the bottom right page corner]\n[Two magazine page mockups showing page numbers and footer layouts]\n[07]",
+      "11": "3 . Variable [Pink box with dashed line]\nThe opposite of consistent . Not only do hierarchical elements imply variables in their layout , but also through typographical diversity , [crossed out: in] color swatches etc .\n4 . Nirmana [Pink box with dashed line]\nNirmana is a [crossed out: element] basic principle to create a work , in this case layout .\nAccording to Sadjiman Ebdi Sanyoto , in Nirmana : Art and Design Elements , there are seven principles , which are :\n[Yellow box: 1 . R H Y T H M]\nRhyme or rhythm is the continuous repetition of a shape .\nRepetition of shapes does not always have to be in the exact same shape , but also in different shapes or transitions .\n[08]",
+      "12": "- example of rhythm - :\n[Three columns of newspaper text discussing various topics including GMT and astronomy/science in Indonesian]\n[Yellow box: 2 . U N I T Y]\nUnity , which is also called wholeness means each element [crossed out: has] relates to one another , can be through similarity , resemblance , harmony , attachment , linkage and proximity .\n[Pink box: example : column with column (see rhythm example) , photo with caption , use of grid in typesetting .\n[9]",
+      "13": "[handwritten]\nDate ................ No. .............................\n\n[highlighted: 3 . DOMINANCE]\n\nDominance is one of the principles\nthat acts as a center of attention\n(point of attraction).\n\nExample : Picture of Total Solar Eclipse\n2016 located between columns\n\n[collage: KOMPAS article snippet with headline 'TOTAL SOLAR ECLIPSE 2016' and photo of sun/eclipse]\n\n[highlighted: 4 . BALANCE]\n\nBalance aims so that the work\nis pleasing to look at and not one-sided .",
+      "14": "[handwritten]\nDate ................ No. .............................\nTypes of balance are four ,\nwhich are : symmetrical , radial , equiva-\nlent and hidden\n[vertical handwritten note pointing to margin: example of hidden\nbalance]\n\n[collage: advertisement for 'THE NAKED CRAB' at Jl. Melati Selatan No 2 Semarang Tel. +62 82892550005 with photos of crab dishes]",
+      "15": "[handwritten]\n[highlighted: 5 . PROPORTION]\n\nProportion is one of the principles to\nachieve harmony . In typesetting ,\nproportion is achieved in managing\nspace .\n\n[highlighted: example : photo proportion that is larger\nthan the text to draw -\n[reader] attention to that photo]\n\n[highlighted: 6 . SIMPLICITY]\n\nMeaning simple is [highlighted: just right] , not\nmore not less , also not a Padang\nrestaurant .\n\nAccording to Sadjiman Ebdi Sanyoto , simple\nis is a matter of feel , so if [drawing of leaf] a certain\nelement is added or subtracted the feel becomes\n[highlighted: not quite right] , [crossed out] so it needs to be consi -\ndered again .\n\n[highlighted: 7 . CLARITY]\n\nClarity , in typesetting , means\n[highlighted: easy to understand, comprehend] . For example ,\n[crossed out] clear reading flow , or\ndesign elements that don't clash . The point is ,\nso that the reader understands the content :)\n\n[drawing of triangle icon in bottom corner with number 12]",
+      "16": "[handwritten]\nand the last one is ...\n\n[collage/drawing of bold outlined text: STAND OUT with pink and orange stripes inside]\n\n which means looking different from\n the others .\n\n usually right , the goal of this subprinciple\n is to [highlighted: sell what you make]\n\n the ways :\n [highlighted: see on the fol-\n lowing pa-\n ge ya !]\n \n [speech bubble drawing: oh yeah !\n besides selling, also\n to increase\n awareness of\n the issue raised]\n\n[box with text: thirteen]",
+      "17": "[handwritten]\nDate ................ No. .............................\n[drawing of a bear in prison uniform with sign 'PRESIDEN BURON']\n\n[highlighted: 1 . Subject]\n\n[highlighted: Have you guys ever seen\nA piece of news\nWhere the person is huge\nThe text is little ?]\n\nSubject power can make\na news item interesting , just like\nin typesetting . The way is usually\n[highlighted: by making the subject proportion\nlarger compared to the article or\nother elements .]\n\n[highlighted: 2 . Anomaly]\n\n[highlighted: Do you guys remember, [small addition: front face view] Republika covered\nin smog ?]\nOr , have you ever seen , several\ntitles in magazine editorials arranged\ndifferently from the others ?\n\n[box with text: fourteen]",
+      "18": "[handwritten]\nDate ................ No. .............................\n\n This difference is what is called anomaly .\n The goal besides increasing awareness ,\nis also to [highlighted: differentiate the edition or\n rubric that is anomalous from other editions or\n rubrics usually published .]\n\n[highlighted: in conclusion ...]\n\n[highlighted: there are three principles in typesetting : lay, out\n and standout . however , in execution ,\n it's better to start from the out principle , because\n this principle relates to editorial matters ,\n for example what should be highlighted ,\n what color is chosen for this edition etc .\n although this writing is aimed at\n typesetting in print media , it could be that\n this principle also works in other media . also it could be that\n this principle is violated :)]\n\nOH YEAH ! got a message passed down from Dad Koskow :\n[highlighted: \" Layout does not [crossed out] compare [added above: lay side by side] content ,\n but manages empty space \" ]\n\n hopefully with this writing , you can layout\n well , um more precisely manage\n space into a work :) merci beaucoup .\n\n[small number at bottom left: 15]",
+      "19": "[pink rectangular background] Bibliography --- Sanyoto, Sadjiman Ebdi, Nirmana : Art and Design Elements ; Yogyakarta : Jalasutra, 2009 [yellow rectangular background] Thanks to Dad, Premiss, gossip buddies and [scribbled out text] hehehehe [drawing of a person holding a teddy bear] Padmasari --- still in college, bringing Biyu sleeping beauty , you said :3",
+      "20": "[collage with brown paper background and white paper doily cutout, with three small symbols at the bottom: copyright symbol, a stylized leaf, and a bear head]"
+     }
+    }
+   }
+  },
+  "es": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "[collage: trees, flowers, paper doily, and a sun in clouds] [handwritten title] LAY OUT",
+      "2": "[handwritten in yellow highlight] en esta edición [crossed-out Adobe InDesign logo] [drawing of trees] [handwritten text in thought bubble] AÚN NO TOQUEMOS INDESIGN porque la verdad es que llegará el momento de conocer más a fondo este querido software, porque antes de ligarte a InDesign, ligate al principio de maquetar [page number 1]",
+      "3": "Basado en la experiencia * en la maquetación (que también se suele llamar layout), hay tres principios que hay que entender : [arrows pointing to 1, 2, 3] [box 1] OUT [box 2] LAY [box 3] STAND OUT [arrow down] cómo se puede visualizar una maquetación [arrow down] cómo colocar los elementos visuales + verbales [arrow down] cómo hacer que una maquetación sea WOW [pink highlighted box] la explicación sobre los principios se detallará más a fondo en [arrow] * es el resultado de una observación personal; que al final se convierte en una conclusión propia [page number 2]",
+      "4": "[heading OUT] [drawing of a cat-like character and a rabbit character] [speech bubble from cat] ¿por qué empieza por out? [speech bubble from rabbit] pues layout debería empezar por lay primero [text bubble] pues resulta que... [boxed text] Out, tal como en inglés, tiene el significado de fuera Bueno, de la palabra fuera, está lo que se llama la intención, el propósito o si quieres ponerte fresa, la expresión [page number 3]",
+      "5": "de la palabra OUT se dividen varios puntos 1. Necesidad de Página que, la verdad, cada obra de maquetación está limitada en su espacio de movimiento, ya sea por su tamaño o por su número de páginas bueno, como es así, el maquetador tiene que ingeniárselas para resolver este problema, pudiendo : reducir la fuente, determinar cuántas columnas, o reducir el whitespace 2. Ideología + Visión y Misión del Equipo no solo los textos tienen una dirección política, la forma de la maquetación también sirve como indicador de esa dirección la forma de la maquetación también representa la visión, misión e ideología de la comunidad a la que se pertenece ejemplo : una comunidad de izquierda coloca el número de página",
+      "6": "3. Decisión Después de pasar por los dos procesos anteriores, se llega a un momento que te pondrá indeciso llamado decisión En este momento, el maquetador empieza a decidir : la fuente, la muestra de color y las proporciones por lo general, la familia tipográfica elegida es de los tipos que tienen negrita, cursiva, negrita cursiva y normal porque el maquetador se enfrentará a varios tipos de palabras con necesidades específicas. Igual con la muestra de color. recuerda, la impresión offset usa un sistema de placas. así que las placas para el color negro, magenta, amarillo y cian van separadas y a cada una se le cobra un costo. para ahorrar, normalmente se usan 2 - 3 colores [black box] pero si la empresa es rica y la pasta fluye de maravilla, pues 4 [page number 5]",
+      "7": "[Date] [No.]\n[Drawing of the word LAY with striped pattern]\n[Pink box with text: Lay , también tiene un subprincipio que es]\n[Arrow pointing down to section 1]\n[Dashed box: Lay , en indonesio significa colocar]\n1 . Jerarquía [Dashed line under Hirarki]\nAl maquetar una página , hay un orden obligatorio que debe existir en ese espacio .\nLa jerarquía también se puede decir que es [crossed out: elemento elemento] un elemento de redacción de artículos ,\nporque básicamente el diseño de maquetación jerárquica se refiere al [crossed out: elemento elemento] que hay en un artículo / sección .\n( Término Como ya estamos hablando de diseño , significa que incluye el número de página y elementos adicionales eh )\n[Drawing of a triangle labeled Judul, Gambar, Content in sections]\n[6]",
+      "8": "[Collage box with heading PROFILES THE BRUTAL TRUTH]\n[Arrow pointing to text: Sección]\n[Collage box with heading AUGUST BURNS RED - NEVER LOST, ALWAYS FOUND]\n[Photo of a band member with caption: FROM LEFT: JB Brubaker, Brent Rambler, Jake Luhrs, Dustin Davidson, and Matt Greiner]\n[LEAD text column with interview excerpt about metalcore and band members JB Brubaker, Jake Luhrs, Jeremy McKinnon]\n[Yellow highlighted block with article text columns]\n[40 REVOLVER - AUG / SEPT 2015] [Arrow pointing to text: Número de página]",
+      "9": "[Photo of band members sitting together]\n[Box with QUOTE TEXT: MY ACTIONS IN THOSE CIRCUMSTANCES HELP ME UNDERSTAND WHO I AM. THAT'S WHERE I FIND MYSELF - IN THE FAR AWAY PLACES. - JAKE LUHRS]\n[Yellow highlighted text columns with interview questions and answers]\n[byline ->] [REVOLVERMAG.COM 41]",
+      "10": "2 . Constante [Dashed line under Konstan]\nLo que se entiende por constante son los elementos visuales o verbales que se ubican de manera consistente\n[Pink box: Por ejemplo : -> número de página -> mes de publicación -> nombre de la revista]\nEntonces , si la ubicación es x = 2,5 cm y = 1,0 cm pues se queda así siempre , ¿no se mueve ?\n[Black collage box with text: Ejemplo : Revista My Mags , se ubica en la esquina inferior derecha de la página]\n[Two magazine page mockups showing page numbers and footer layouts]\n[07]",
+      "11": "3 . Variable [Pink box with dashed line]\nLo opuesto a constante . No solo los elementos jerárquicos tienen un carácter variable en su maquetación , sino también mediante la diversidad tipográfica , [crossed out: en] la muestra de color, etc .\n4 . Nirmana [Pink box with dashed line]\nNirmana es un [crossed out: elemento] principio básico para crear una obra , en este caso la maquetación .\nSegún Sadjiman Ebdi Sanyoto , en Nirmana : Elementos de arte y diseño , hay siete principios , que son :\n[Yellow box: 1 . R I T M O]\nEl ritmo o cadencia es la repetición continua de una forma .\nLa repetición de formas no tiene por qué ser siempre la misma forma , sino también en formas diferentes o de transición .\n[08]",
+      "12": "- ejemplo de ritmo - :\n[Three columns of newspaper text discussing various topics including GMT and astronomy/science in Indonesian]\n[Yellow box: 2 . U N I D A D]\nUnidad , que también se llama integridad significa que cada elemento [crossed out: tiene] se relaciona entre sí , ya sea por similitud , parecido , armonía , vínculo , conexión y proximidad .\n[Pink box: ejemplo : columna con columna (ver ejemplo de ritmo) , foto con pie de foto , uso de la retícula en la maquetación .\n[9]",
+      "13": "[handwritten]\nDate ................ No. .............................\n\n[highlighted: 3 . DOMINACIÓN]\n\nLa dominación es uno de los principios\nque actúa como centro de atención\n(atractivo).\n\nEjemplo : Imagen del Eclipse Solar Total\n2016 situada entre columnas\n\n[collage: KOMPAS article snippet with headline 'GERHANA MATAHARI TOTAL 2016' and photo of sun/eclipse]\n\n[highlighted: 4 . EQUILIBRIO]\n\nEl equilibrio busca que la obra\nse vea bien y no esté descompensada .",
+      "14": "[handwritten]\nDate ................ No. .............................\nLos tipos de equilibrio son cuatro ,\na saber : simétrico , radial , de igual-\ndad y oculto\n[vertical handwritten note pointing to margin: ejemplo de equili-\nbrio oculto]\n\n[collage: advertisement for 'THE NAKED CRAB' at Jl. Melati Selatan No 2 Semarang Tel. +62 82892550005 with photos of crab dishes]",
+      "15": "[handwritten]\n[highlighted: 5 . PROPORCIÓN]\n\nLa proporción es uno de los principios para\nlograr la armonía . En la maquetación ,\nla proporción se logra al gestionar\nel espacio .\n\n[highlighted: ejemplo : proporción de la foto más\ngrande que el texto para lla -\nmar[lector] la atención hacia dicha foto]\n\n[highlighted: 6 . SIMPLICIDAD]\n\nLa idea de simple es [highlighted: al punto] , ni\nmás ni menos , tampoco es un restau -\nrante Padang .\n\nSegún Sadjiman Ebdi Sanyoto , lo simple\nes una cuestión de gusto , así que si [drawing of leaf] un elemento\ndeterminado se añade o se quita el gusto\nqueda [highlighted: fuera de punto] , [crossed out] así que hay que volver -\na considerarlo .\n\n[highlighted: 7 . CLARIDAD]\n\nClaridad , en la maquetación , significa\n[highlighted: fácil de entender , de comprender] . Por ejemplo ,\n[crossed out] un flujo de lectura claro , o\nelementos de diseño que no choquen . En fin ,\npara que el lector entienda el contenido :)\n\n[drawing of triangle icon in bottom corner with number 12]",
+      "16": "[handwritten]\ny el último es ...\n\n[collage/drawing of bold outlined text: STAND OUT with pink and orange stripes inside]\n\n que significa verse diferente de\n los demás .\n\n normalmente pues , este subprincipio tiene como objetivo\n [highlighted: vender lo que haces]\n\n las formas :\n [highlighted: ¡mira la pági -\n na siguien -\n te eh!]\n \n [speech bubble drawing: ¡ah sí !\n aparte de vender, también\n sirve para aumentar la\n awareness hacia\n lo que se expone]\n\n[box with text: trece]",
+      "17": "[handwritten]\nDate ................ No. .............................\n[drawing of a bear in prison uniform with sign 'PRESIDEN BURON']\n\n[highlighted: 1 . Sujeto]\n\n[highlighted: ¿Alguna vez han visto\nUna noticia\nDe persona bien grandota\nCon poco texto ?]\n\nLa fuerza del sujeto puede hacer que\nuna noticia sea interesante , al igual\nque en la maquetación . La forma suele ser\n[highlighted: haciendo que la proporción del sujeto\nsea mayor en comparación con el artículo u\notros elementos .]\n\n[highlighted: 2 . Anomalía]\n\n[highlighted: ¿Se acuerdan , [small addition: vista frontal] del Republika\ncubierto de neblina de humo ?]\nO , ¿alguna vez han visto , algunos\ntítulos en los editoriales de revistas ordenados\nde forma diferente a los demás ?\n\n[box with text: catorce]",
+      "18": "[handwritten]\nDate ................ No. .............................\n\n Esta diferencia es lo que se llama anomalía .\n El objetivo además de aumentar la awareness ,\ntambién es para [highlighted: diferenciar la edición o\nla sección anómala de las demás ediciones o\nsecciones que se publican habitualmente .]\n\n[highlighted: en conclusión ...]\n\n[highlighted: hay tres principios en la maquetación : lay, out\ny standout . sin embargo , en la ejecución ,\nes mejor empezar por el principio out , porque\neste principio está relacionado con la redacción ,\npor ejemplo qué se debe destacar , qué color\nse elige para esta edición , etc .\naunque este escrito está dirigido a\nla maquetación en medios impresos , bien podría\nser que este principio también funcione en otros\nmedios . ¡igualmente se podría romper este principio :)]\n\n¡AH SÍ ! me encargaron un mensaje del Papá Koskow :\n[highlighted: \" Layout no [crossed out] compara [added above: recuesta] el contenido ,\nsino que gestiona el espacio vacío \" ]\n\n ojalá que con este escrito , se pueda maquetar\n bien , um más exactamente gestionar\n el espacio en una obra :) merci beaucoup .\n\n[small number at bottom left: 15]",
+      "19": "[pink rectangular background] Bibliografía --- Sanyoto, Sadjiman Ebdi, Nirmana : Elemen - elemen seni dan desain ; Yogyakarta : Jalasutra, 2009 [yellow rectangular background] Gracias a Papá, Premiss, los compañeros de chismes y [scribbled out text] jejejeje [drawing of a person holding a teddy bear] Padmasari --- aún estudiando, trayendo a Biyu sleeping beauty , dijiste :3",
+      "20": "[collage with brown paper background and white paper doily cutout, with three small symbols at the bottom: copyright symbol, a stylized leaf, and a bear head]"
+     }
+    }
+   }
+  },
+  "pt": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "[collage: trees, flowers, paper doily, and a sun in clouds] [handwritten title] LAY OUT",
+      "2": "[handwritten in yellow highlight] nesta edição [crossed-out Adobe InDesign logo] [drawing of trees] [handwritten text in thought bubble] AINDA NÃO TOCAMOS NO INDESIGN porque na real vai chegar a hora de conhecer esse software queridinho mais a fundo, porque antes de dar em cima do Indesign, dê em cima do princípio da diagramação [page number 1]",
+      "3": "Com base na experiência * na diagramação (que também é muito chamada de layout), há três princípios que devem ser entendidos : [arrows pointing to 1, 2, 3] [box 1] OUT [box 2] LAY [box 3] STAND OUT [arrow down] como uma diagramação pode ser visualizada [arrow down] como posicionar os elementos visuais + verbais [arrow down] como um layout pode ser UAU [pink highlighted box] a explicação sobre os princípios será explicada mais detalhadamente em [arrow] * é fruto de observação pessoal; que acabou virando conclusão própria [page number 2]",
+      "4": "[heading OUT] [drawing of a cat-like character and a rabbit character] [speech bubble from cat] mano, por que o out veio primeiro? [speech bubble from rabbit] mas o layout devia começar pelo lay [text bubble] então é assim... [boxed text] Out, como em inglês quer dizer pra fora. Bem, a partir da palavra fora, tem o que chamamos de propósito, objetivo ou, se quiser algo chique, expressão [page number 3]",
+      "5": "da palavra OUT dividem-se alguns pontos 1. Necessidade de Páginas que, na verdade, cada trabalho de diagramação tem seu espaço limitado, seja em tamanho ou em número de páginas. Pois é, por causa disso o diagramador tem que ser esperto pra dar um jeitinho nesse problema, podendo: diminuir a fonte, definir quantas colunas ou reduzir o espaço em branco (whitespace) 2. Ideologia + Visão e Missão da Equipe não só o texto tem direção política, o formato do layout também serve como indicador dessa direção o formato do layout também representa a visão, missão e ideologia da comunidade abraçada exemplo: uma comunidade de esquerda coloca o número da página",
+      "6": "3. Decisão Depois de passar pelos dois processos anteriores, chega-se a um momento que vai dar uma bad chamada decisão Nesse momento, o diagramador começa a decidir: fonte, paleta de cores e proporções. Geralmente, a família de fontes escolhida é do tipo que tem negrito, itálico, negrito itálico e regular, porque o diagramador vai encarar vários tipos de palavras com necessidades específicas. O mesmo vale para a paleta de cores. Lembre-se, a impressão offset usa sistema de chapas. Então a chapa para a cor preta, magenta, amarela e ciano é separada e cada uma tem seu custo. Para economizar, geralmente usam 2 - 3 cores [black box] mas se a empresa é rica e tá com a grana rolando solta, são 4 mesmo [page number 5]",
+      "7": "[Date] [No.]\n[Drawing of the word LAY with striped pattern]\n[Pink box with text: Lay , também tem um subprincípio que é] [Arrow pointing down to section 1]\n[Dashed box: Lay , em indonésio significa dispor / colocar]\n1 . Hierarquia [Dashed line under Hirarki]\nAo organizar uma página, há ordens que são obrigatórias nesse espaço .\nHierarquia também pode ser chamada de [crossed out: elemento elemento] elemento de redação de artigo ,\nporque basicamente o design de layout hierárquico se refere ao [crossed out: elemento elemento] que existe em um artigo / seção .\n( Termo Como já estamos falando de design , significa que inclui número de página e elementos extras tá )\n[Drawing of a triangle labeled Judul, Gambar, Content in sections]\n[6]",
+      "8": "[Collage box with heading PROFILES THE BRUTAL TRUTH]\n[Arrow pointing to text: Seção]\n[Collage box with heading AUGUST BURNS RED - NEVER LOST, ALWAYS FOUND]\n[Photo of a band member with caption: FROM LEFT: JB Brubaker, Brent Rambler, Jake Luhrs, Dustin Davidson, and Matt Greiner]\n[LEAD text column with interview excerpt about metalcore and band members JB Brubaker, Jake Luhrs, Jeremy McKinnon]\n[Yellow highlighted block with article text columns]\n[40 REVOLVER - AUG / SEPT 2015] [Arrow pointing to text: Número de página]",
+      "9": "[Photo of band members sitting together]\n[Box with QUOTE TEXT: MY ACTIONS IN THOSE CIRCUMSTANCES HELP ME UNDERSTAND WHO I AM. THAT'S WHERE I FIND MYSELF - IN THE FAR AWAY PLACES. - JAKE LUHRS]\n[Yellow highlighted text columns with interview questions and answers]\n[byline ->] [REVOLVERMAG.COM 41]",
+      "10": "2 . Constante [Dashed line under Konstan]\nO que chamamos de constante são os elementos visuais ou verbais que ficam localizados de maneira consistente\n[Pink box: Por exemplo : -> número da página -> mês de publicação -> nome da revista]\nEntão , se a localização é x = 2,5 cm y = 1,0 cm fica assim pra sempre , não sai dali ?\n[Black collage box with text: Exemplo : Revista My Mags , fica no canto inferior direito da página]\n[Two magazine page mockups showing page numbers and footer layouts]\n[07]",
+      "11": "3 . Variável [Pink box with dashed line]\nO oposto de constante . Não apenas os elementos de hierarquia têm um caráter variável em sua diagramação , mas também podem ter diversidade na tipografia , [crossed out: no] na paleta de cores etc .\n4 . Nirmana [Pink box with dashed line]\nNirmana é o [crossed out: elemento] princípio básico para criar uma obra , neste caso a diagramação .\nSegundo Sadjiman Ebdi Sanyoto , em Nirmana : Elementos de arte e Design , existem sete princípios , que são :\n[Yellow box: 1 . R I T M O]\nO ritmo ou cadência é a repetição contínua de uma forma .\nA repetição da forma não precisa ser sempre exatamente a mesma , podendo também aparecer em formas diferentes ou de transição .\n[08]",
+      "12": "- exemplo de ritmo - :\n[Three columns of newspaper text discussing various topics including GMT and astronomy/science in Indonesian]\n[Yellow box: 2 . U N I D A D E]\nUnidade , que também é chamada de integridade , significa que cada elemento [crossed out: tem] está interconectado , seja por semelhança , analogia , harmonia , vínculo , conexão e proximidade .\n[Pink box: exemplo : coluna com coluna (veja o exemplo de ritmo) , foto com legenda , uso de grades na diagramação .\n[9]",
+      "13": "[handwritten]\nDate ................ No. .............................\n\n[highlighted: 3 . DOMINÂNCIA]\n\nDominância é um dos princípios\nque atua como ponto focal\n(centro de atenção).\n\nExemplo : Imagem do Eclipse Solar Total\n2016 posicionada entre as colunas\n\n[collage: KOMPAS article snippet with headline 'GERHANA MATAHARI TOTAL 2016' and photo of sun/eclipse]\n\n[highlighted: 4 . EQUILÍBRIO]\n\nEquilíbrio tem como objetivo fazer com que a obra\nseja agradável de ver e não fique pesada de um lado só .",
+      "14": "[handwritten]\nDate ................ No. .............................\nOs tipos de equilíbrio são quatro ,\nsão eles : simétrico , radial , propor-\ncional e oculto\n[vertical handwritten note pointing to margin: exemplo de equilíb-\nrio oculto]\n\n[collage: advertisement for 'THE NAKED CRAB' at Jl. Melati Selatan No 2 Semarang Tel. +62 82892550005 with photos of crab dishes]",
+      "15": "[handwritten]\n[highlighted: 5 . PROPORÇÃO]\n\nProporção é um dos princípios para\natingir a harmonia . Na diagramação ,\na proporção é alcançada ao gerenciar\no espaço .\n\n[highlighted: exemplo : proporção da foto maior\ndo que o texto para cha -\nmar[leitor] a atenção para essa foto]\n\n[highlighted: 6 . SIMPLICIDADE]\n\nO significado de simples é [highlighted: na medida certa] , nem\nmais nem menos , e também não é um restu-\narante Padang .\n\nSegundo Sadjiman Ebdi Sanyoto , o simples\né uma questão de feeling , então se [drawing of leaf] um elemento\nespecífico for adicionado ou retirado e a sensação\nficar [highlighted: esquisita] , [crossed out] então vale a pena\nrepensar .\n\n[highlighted: 7 . CLAREZA]\n\nClareza , na diagramação , significa\n[highlighted: fácil de entender , compreensível] . Por exemplo ,\n[crossed out] fluxo de leitura claro , ou\nelementos de design que não entram em conflito . O foco é ,\npara que o leitor entenda o conteúdo :)\n\n[drawing of triangle icon in bottom corner with number 12]",
+      "16": "[handwritten]\ne por último ...\n\n[collage/drawing of bold outlined text: STAND OUT with pink and orange stripes inside]\n\n que significa parecer diferente dos\n outros .\n\n geralmente né , o objetivo desse subprincípio\n é [highlighted: vender o que você fez]\n\n as formas :\n [highlighted: veja na próxi-\n ma página!\n \n [speech bubble drawing: ah é!\n além de vender, também\n serve para aumentar\n a consciência sobre\n o que está sendo abordado]\n\n[box with text: treze]",
+      "17": "[handwritten]\nDate ................ No. .............................\n[drawing of a bear in prison uniform with sign 'PRESIDEN BURON']\n\n[highlighted: 1 . Assunto]\n\n[highlighted: Vocês já viram\nUma notícia\nCom a pessoa gigantesta\nE pouco texto?]\n\nA força do assunto pode fazer\numa notícia ser interessante , assim como\nna diagramação . A forma de fazer isso é geralmente\n[highlighted: deixando a proporção do assunto\nmaior do que o artigo ou outros elementos .]\n\n[highlighted: 2 . Anomalia]\n\n[highlighted: Vocês lembram , [small addition: da foto de frente] do Republika que\nfoi coberto pela névoa de fumaça ?]\nOu , vocês já viram , alguns\ntítulos em editoriais de revistas organizados\nde forma diferente dos demais ?\n\n[box with text: catorze]",
+      "18": "[handwritten]\nDate ................ No. .............................\n\n É essa diferença que chamamos de anomalia .\n O objetivo além de aumentar a conscientização ,\né também [highlighted: diferenciar a edição ou\nseção anômala das outras edições ou\nseções que costumam sair .]\n\n[highlighted: conclusão ...]\n\n[highlighted: há três princípios na diagramação : lay, out\ne standout . porém , no processo de trabalho,\né melhor começar pelo princípio do out, porque\neste princípio está ligado à redação,\npor exemplo, o que deve ser destacado, que cor\nescolher para esta edição etc .\nembora este texto seja voltado para a\ndiagramação impressa, esses princípios também\npodem funcionar em outras mídias. E também\né totalmente possível quebrar esses princípios :)]\n\nAH É ! recebi um recado do Pai Koskow :\n[highlighted: \" O layout não [crossed out] compara [added above: deita] o conteúdo ,\ne sim gerencia o espaço vazio \" ]\n\n tomara que com este texto, vocês consigam diagramar\n bem, ou melhor, gerenciar o espaço transformando-o\n em arte :) merci beaucoup .\n\n[small number at bottom left: 15]",
+      "19": "[pink rectangular background] Bibliografia --- Sanyoto, Sadjiman Ebdi, Nirmana : Elemen - elemen seni dan desain ; Yogyakarta : Jalasutra, 2009 [yellow rectangular background] Agradecimentos ao Pai, Premiss, colegas de fofoca e [scribbled out text] hehehehe [drawing of a person holding a teddy bear] Padmasari --- ainda na faculdade, carregando a Biyu a bela adormecida, como você diz :3",
+      "20": "[collage with brown paper background and white paper doily cutout, with three small symbols at the bottom: copyright symbol, a stylized leaf, and a bear head]"
+     }
+    }
+   }
+  },
+  "fr": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "[collage : arbres, fleurs, napperon en papier et soleil dans les nuages] [titre manuscrit] LAY OUT",
+      "2": "[manuscrit en surbrillance jaune] dans cette édition [logo Adobe InDesign barré] [dessin d'arbres] [texte manuscrit dans une bulle de pensée] ON N'A PAS ENCORE TOUCHÉ À INDESIGN car en fait viendra le moment de se familiariser avec ce logiciel chéri plus en profondeur car avant de flirter avec InDesign, flirte d'abord avec les principes de la mise en page [page number 1]",
+      "3": "Basé sur l'expérience * en mise en page, (qu'on appelle aussi layout), il y a trois principes à comprendre : [flèches pointant vers 1, 2, 3] [box 1] OUT [box 2] LAY [box 3] STAND OUT [arrow down] comment une mise en page peut être visualisée [arrow down] comment placer les éléments visuels + verbaux [arrow down] comment une mise en page peut être WOW [pink highlighted box] l'explication des principes sera détaillée dans [arrow] * est le fruit d'une observation personnelle ; qui finit par devenir sa propre conclusion [page number 2]",
+      "4": "[heading OUT] [dessin d'un personnage de chat et d'un personnage de lapin] [bulle de parole du chat] pourquoi c'est out qui commence en premier ? [bulle de parole du lapin] ben le layout ça devrait commencer par lay d'abord [bulle de texte] alors voilà... [boxed text] Out, tout comme en indonésien, signifie sortir Bon, du mot sortir, il y a ce qu'on appelle l'intention, le but ou si tu veux faire le branché, l'expression [page number 3]",
+      "5": "du mot OUT se divisent plusieurs points 1. Besoins en pages en fait, chaque œuvre de mise en page est limitée dans ses mouvements spatiaux, que ce soit par sa taille ou par son nombre de pages bon, c'est pourquoi le maquettiste doit être malin pour contourner ce problème, ça peut être en : réduisant la police, déterminant le nombre de colonnes, ou en réduisant les espaces blancs 2. Idéologie + Vision Mission de l'équipe il n'y a pas que l'écriture qui a une orientation politique, la forme de la mise en page marque aussi cette orientation la forme de la mise en page représente également la vision, la mission et l'idéologie de la communauté adoptée exemple : une communauté de gauche place le numéro de page",
+      "6": "3. Décision Après avoir passé les deux processus précédents, on arrive à un moment qui va donner des sueurs froides appelé décision À ce moment, le maquettiste commence à décider : police, nuancier ainsi que les proportions en général, la famille de police choisie est celle qui propose du gras, de l'italique, du gras italique et du régulier car le maquettiste va faire face à divers types de mots avec des besoins précis. idem pour le nuancier. n'oubliez pas, l'impression offset utilise un système de plaques. donc les plaques pour le noir, le magenta, le jaune et le bleu sont séparées et chacune a un coût. pour économiser, on utilise généralement 2 à 3 couleurs [black box] mais si l'entreprise est riche et a du pognon à flots, bah c'est 4 [page number 5]",
+      "7": "[Date] [No.]\n[Dessin du mot LAY avec motif à rayures]\n[Boîte rose avec texte : Lay , a aussi un sous-principe qui est]\n[Flèche pointant vers le bas vers la section 1]\n[Boîte en pointillés : Lay , en indonésien ça veut dire poser]\n1 . Hiérarchie [Ligne en pointillés sous Hiérarchie]\nEn agençant les pages , il y a des ordres - indispensables dans cet espace .\nLa hiérarchie peut aussi être appelée [crossed out: élément composant] élément de rédaction d'article ,\ncar à la base la conception de la mise en page hiérarchique se réfère aux [crossed out: éléments composants] présents dans un article / rubrique .\n( Terme Vu qu'on parle de design , ça inclut donc le numéro de page et les éléments supplémentaires hein )\n[Dessin d'un triangle étiqueté Titre, Image, Contenu dans des sections]\n[6]",
+      "8": "[Collage box with heading PROFILES THE BRUTAL TRUTH]\n[Arrow pointing to text: Rubrique]\n[Collage box with heading AUGUST BURNS RED - NEVER LOST, ALWAYS FOUND]\n[Photo of a band member with caption: FROM LEFT: JB Brubaker, Brent Rambler, Jake Luhrs, Dustin Davidson, and Matt Greiner]\n[LEAD text column with interview excerpt about metalcore and band members JB Brubaker, Jake Luhrs, Jeremy McKinnon]\n[Yellow highlighted block with article text columns]\n[40 REVOLVER - AUG / SEPT 2015] [Arrow pointing to text: Numéro de page]",
+      "9": "[Photo of band members sitting together]\n[Box with QUOTE TEXT: MY ACTIONS IN THOSE CIRCUMSTANCES HELP ME UNDERSTAND WHO I A M. THAT'S WHERE I FIND MYSELF - IN THE FAR AWAY PLACES. - JAKE LUHRS]\n[Yellow highlighted text columns with interview questions and answers]\n[byline ->] [REVOLVERMAG.COM 41]",
+      "10": "2 . Constant [Ligne en pointillés sous Constant]\nCe qu'on entend par constant, ce sont les éléments visuels ou verbaux placés de manière cohérente\n[Pink box : Par exemple : -> numéro de page -> mois de parution -> nom du magazine]\nDu coup , si son emplacement c'est x = 2,5 cm y = 1,0 cm ben ça bouge plus , ça change pas ?\n[Black collage box with text : Exemple : Magazine My Mags , placé en bas à droite de la page]\n[Two magazine page mockups showing page numbers and footer layouts]\n[07]",
+      "11": "3 . Variable [Pink box with dashed line]\nLe contraire de constant. Non seulement les éléments hiérarchiques ont une nature variable dans leur disposition, mais aussi grâce à la diversité typographique, [crossed out : dans] le nuancier etc.\n4 . Nirmana [Pink box with dashed line]\nNirmana est [crossed out : l'élément] le principe de base pour créer une œuvre, en l'occurrence la mise en page.\nSelon Sadjiman Ebdi Sanyoto, dans Nirmana : Éléments d'art et de design, il y a sept principes, à savoir :\n[Yellow box : 1 . R Y T H M E]\nLe rythme ou la cadence est la répétition continue d'une forme.\nLa répétition d'une forme ne doit pas nécessairement être toujours la même, mais peut aussi être sous une forme différente ou de transition.\n[08]",
+      "12": "- exemple de rythme - :\n[Three columns of newspaper text discussing various topics including GMT and astronomy/science in Indonesian]\n[Yellow box : 2 . U N I T É]\nL'unité, qu'on appelle aussi intégrité, signifie que chaque élément [crossed out : est] est lié aux autres, que ce soit par la similitude, la ressemblance, l'harmonie, l'attachement, la connexité et la proximité.\n[Pink box : exemple : colonne avec colonne (voir l'exemple de rythme), photo avec légende, utilisation de la grille dans la mise en page.\n[9]",
+      "13": "[manuscrit]\nDate ................ No. .............................\n\n[highlighted : 3 . DOMINATION]\n\nLa domination est l'un des principes\nqui fait office de point focal\n(point d'attraction).\n\nExemple : Image de l'Éclipse Solaire Totale\n2016 située entre les colonnes\n\n[collage : extrait d'article KOMPAS avec le titre 'GERHANA MATAHARI TOTAL 2016' et photo du soleil/éclipse]\n\n[highlighted : 4 . ÉQUILIBRE]\n\nL'équilibre vise à rendre l'œuvre\nagréable à regarder et pas déséquilibrée .",
+      "14": "[manuscrit]\nDate ................ No. .............................\nIl y a quatre types d'équilibre,\nà savoir : symétrique, rayonnant, égal -\nitaire et caché\n[vertical handwritten note pointing to margin : exemple d'équi -\nlibre caché]\n\n[collage : publicité pour 'THE NAKED CRAB' à Jl. Melati Selatan No 2 Semarang Tél. +62 82892550005 avec des photos de plats de crabe]",
+      "15": "[manuscrit]\n[highlighted : 5 . PROPORTION]\n\nLa proportion est l'un des principes pour\natteindre l'harmonie. En mise en page,\nla proportion s'obtient en gérant\nl'espace.\n\n[highlighted : exemple : proportion de la photo plus\ngrande que le texte pour atti -\nrer l'attention sur cette photo]\n\n[highlighted : 6 . SIMPLICITÉ]\n\nÊtre simple, ça veut dire [highlighted : juste ce qu'il faut] , ni\nplus ni moins, et ce n'est pas non plus un restau\nPadang.\n\nSelon Sadjiman Ebdi Sanyoto, la simplicité\nest une question de ressenti, donc si [drawing of leaf] tel\nélément est ajouté ou retiré, le ressenti devient\n[highlighted : bancal] , [crossed out] donc il faut y repenser .\n\n[highlighted : 7 . CLARTÉ]\n\nLa clarté, en mise en page, signifie\n[highlighted : facile à comprendre, à saisir] . Par exemple,\n[crossed out] un parcours de lecture clair, ou\ndes elements graphiques qui ne se heurtent pas. L'essentiel,\n1'est que le lecteur comprenne le contenu :)\n\n[drawing of triangle icon in bottom corner with number 12]",
+      "16": "[manuscrit]\net le dernier est...\n\n[collage/drawing of bold outlined text : STAND OUT with pink and orange stripes inside]\n\n ce qui signifie avoir l'air différent\n des autres.\n\n en général hein, ce sous-principe a pour but\n de [highlighted : vendre c'que tu fabriques]\n\n les méthodes :\n [highlighted : regarde la pa -\n ge sui -\n vante !]\n \n [speech bubble drawing : ah ouais !\n en plus de vendre, c'est aussi\n pour booster la\n sensibilisation sur le\n sujet abordé]\n\n[box with text : treize]",
+      "17": "[manuscrit]\nDate ................ No. .............................\n[drawing of a bear in prison uniform with sign 'PRESIDEN BURON']\n\n[highlighted : 1 . Le Sujet]\n\n[highlighted : T'as déjà vu\nUne actu\nOù le mec est super grand\nEt le texte minuscule ?]\n\nLa force du sujet peut rendre\nune actu intéressante, de même\nen mise en page. La méthode consiste généralement\n[highlighted : à faire en sorte que la proportion du sujet\nsoit plus grande que l'article ou\nles autres éléments .]\n\n[highlighted : 2 . L'Anomalie]\n\n[highlighted : Tu te souviens, [small addition : vue de face] Republika qui\nétait masqué par le smog ?]\nOu alors, t'as déjà vu, certains\ntitres d'éditos de magazines disposés\nautrement que les autres ?\n\n[box with text : quatorze]",
+      "18": "[manuscrit]\nDate ................ No. .............................\n\n C'est cette différence qu'on appelle anomalie.\n Le but, en plus de booster la sensibilisation,\n c'est aussi de [highlighted : différencier l'édition ou\n la rubrique anomaliste des autres éditions ou\n rubriques habituellement publiées .]\n\n[highlighted : en conclusion ...]\n\n[highlighted : il y a trois principes en mise en page : lay, out\n et standout. cependant, dans la pratique,\n il vaut mieux commencer par le principe out, car\n ce principe est lié à la rédaction,\n par exemple ce qu'il faut mettre en avant, quelle\n couleur choisir pour cette édition etc.\n bien que cet écrit s'adresse à la mise en page\n sur support papier, il est tout à fait possible que\n ce principe fonctionne aussi sur d'autres supports.\n et il est possible aussi de transgresser ces principes :)]\n\nAH OUAIS ! j'ai un message de la part de Père Koskow :\n[highlighted : \" Le layout ne [crossed out] compare pas [added above : allonge] le contenu ,\n mais gère l'espace vide \" ]\n\n en espérant qu'avec cet écrit, vous puissiez bien maquetter,\neuh plus exactement gérer l'espace pour en faire une œuvre :) merci beaucoup.\n\n[small number at bottom left : 15]",
+      "19": "[pink rectangular background] Bibliographie --- Sanyoto, Sadjiman Ebdi, Nirmana : Éléments d'art et de design ; Yogyakarta : Jalasutra, 2009 [yellow rectangular background] Merci au Père, à Premiss, aux potes de gossip et [scribbled out text] hehehehe [drawing of a person holding a teddy bear] Padmasari --- toujours étudiante, transporte Biyu sleeping beauty , tu dis :3",
+      "20": "[collage with brown paper background and white paper doily cutout, with three small symbols at the bottom : copyright symbol, a stylized leaf, and a bear head]"
+     }
+    }
+   }
+  },
+  "de": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "[collage: trees, flowers, paper doily, and a sun in clouds] [handwritten title] LAY OUT",
+      "2": "[handwritten in yellow highlight] in dieser Ausgabe [crossed-out Adobe InDesign logo] [drawing of trees] [handwritten text in thought bubble] HABEN WIR INDESIGN NOCH NICHT ANGEFASST weil es kommt ja die Zeit, in der man dieses geliebte Software-Tool etwas genauer kennenlernt, denn bevor man sich mit InDesign anbiedert, sollte man sich lieber den Prinzipien des Layoutens annähern [page number 1]",
+      "3": "Basierend auf Erfahrungen * im Layouten, (was oft auch als Gestaltung bezeichnet wird), gibt es drei Prinzipien, die man verstehen muss: [arrows pointing to 1, 2, 3] [box 1] OUT [box 2] LAY [box 3] STAND OUT [arrow down] wie ein Layout visualisiert werden kann [arrow down] wie visuelle + verbale Elemente platziert werden [arrow down] wie ein Layout WOW sein kann [pink highlighted box] eine Erklärung zu den Prinzipien wird näher erläutert unter [arrow] * stammt aus eigener Beobachtung; was letztlich zu einem eigenen Schluss geführt hat [page number 2]",
+      "4": "[heading OUT] [drawing of a cat-like character and a rabbit character] [speech bubble from cat] wieso kommt denn out zuerst? [speech bubble from rabbit] das layout muss doch eigentlich erst von lay kommen [text bubble] also so sieht das aus... [boxed text] Out, genau wie im indonesischen Sprachgebrauch, bedeutet raus oder hinaus Na, und von dem Wort raus kommt sowas wie Sinn, Zweck oder wenn man schick sein will, Ausdruck [page number 3]",
+      "5": "aus dem Wort OUT lassen sich einige Punkte ableiten 1. Seitenbedarf dass nämlich die Bewegungsfreiheit jedes Layout-Werks eingeschränkt ist, sei es durch die Maße oder die Seitenzahl na, und weil das so ist, muss der Layouter diesen Umstand geschickt umgehen, zum Beispiel durch: kleineren Font, Festlegung der Spaltenanzahl oder Reduzierung von Whitespace 2. Ideologie + Team-Mission-Statement nicht nur Texte haben eine politische Richtung, auch die Form des Layouts dient als Markierung dieser Richtung die Form des Layouts repräsentiert zudem die Mission und Ideologie der jeweiligen Community beispiel: eine linksgerichtete Community platziert die Seitenzahl",
+      "6": "3. Die Entscheidung Nach den beiden vorherigen Schritten landet man bei einem Moment voller Kopfschmerzen namens Entscheidung In diesem Moment beginnt der Layouter festzulegen: Fonts, Farbfelder sowie deren Gewichtung meistens wählt man als Font-Family solche, die Bold, Italic, Bold Italic und Regular bieten, weil der Layouter es mit verschiedensten Arten von Wörtern für bestimmte Anforderungen zu tun hat. Gleiches gilt für Farbfelder. Achtung, der Offsetdruck nutzt das Platten-System. Die Platten für Schwarz, Magenta, Gelb und Cyan werden also getrennt und jede einzelne kostet extra. Um zu sparen, nimmt man meistens 2 - 3 Farben [black box] aber wenn man ein reicher Betrieb ist und die Kohle nur so fliesst, nimmt man eben 4 [page number 5]",
+      "7": "[Date] [No.]\n[Drawing of the word LAY with striped pattern]\n[Pink box with text: Lay , hat zudem ein Unterprinzip nämlich]\n[Arrow pointing down to section 1]\n[Dashed box: Lay , bedeutet auf Indonesisch platzieren oder legen]\n1 . Hierarchie [Dashed line under Hierarchie]\nBeim Gestalten einer Seite gibt es eine Reihe von Abfolgen , die im Raum zwingend vorhanden sein müssen .\nHierarchie lässt sich auch als [crossed out: Element Bestandteil] Artikel-Schreibe-Element bezeichnen ,\ndenn im Grunde orientiert sich das Hierarchie-Layout an den [crossed out: Elementen] Artikeln / Rubriken .\n( Begründung : Da wir hier schon über Design quatschen , schliesst das natürlich Seitenzahlen und Zusatzelemente ein )\n[Drawing of a triangle labeled Judul, Gambar, Content in sections]\n[6]",
+      "8": "[Collage box with heading PROFILES THE BRUTAL TRUTH]\n[Arrow pointing to text: Rubrik]\n[Collage box with heading AUGUST BURNS RED - NEVER LOST, ALWAYS FOUND]\n[Photo of a band member with caption: FROM LEFT: JB Brubaker, Brent Rambler, Jake Luhrs, Dustin Davidson, and Matt Greiner]\n[LEAD text column with interview excerpt about metalcore and band members JB Brubaker, Jake Luhrs, Jeremy McKinnon]\n[Yellow highlighted block with article text columns]\n[40 REVOLVER - AUG / SEPT 2015] [Arrow pointing to text: Seitenzahl]",
+      "9": "[Photo of band members sitting together]\n[Box with QUOTE TEXT: MY ACTIONS IN THOSE CIRCUMSTANCES HELP ME UNDERSTAND WHO I AM. THAT'S WHERE I FIND MYSELF - IN THE FAR AWAY PLACES. - JAKE LUHRS]\n[Yellow highlighted text columns with interview questions and answers]\n[byline ->] [REVOLVERMAG.COM 41]",
+      "10": "2 . Konstan [Dashed line under Konstan]\nUnter Konstan versteht man visuelle oder verbale Elemente , die sich an einer konsistenten Position befinden\n[Pink box: Zum Beispiel : -> Seitenzahl -> Erscheinungsmonat -> Magazinname]\nAlso , wenn die Position x = 2,5 cm und y = 1,0 cm ist , dann bleibt das einfach so , und wandert nicht rum ?\n[Black collage box with text: Beispiel : Magazin My Mags , platziert unten rechts in der Ecke]\n[Two magazine page mockups showing page numbers and footer layouts]\n[07]",
+      "11": "3 . Variabel [Pink box with dashed line]\nDas Gegenteil von konstant . Nicht nur hierarchische Elemente tragen im Layout einen variablen Charakter , sondern auch die Vielfalt der Typografie , [crossed out: bei den] Farbfeldern usw .\n4 . Nirmana [Pink box with dashed line]\nNirmana bildet das [crossed out: Element] Grundprinzip für die Erschaffung eines Werkes , in diesem Fall des Layouts .\nLaut Sadjiman Ebdi Sanyoto gibt es in Nirmana : Die Elemente von Kunst und Design , sieben Prinzipien , nämlich :\n[Yellow box: 1 . R H Y T H M U S]\nRhytmus oder Takt ist die fortlaufende Wiederholung einer Form .\nDie Formwiederholung muss dabei nicht zwangsläufig immer exakt gleich sein , sondern kann auch in abgewandelter Form oder als Übergang erfolgen .\n[08]",
+      "12": "- beispiel für rhythmus - :\n[Three columns of newspaper text discussing various topics including GMT and astronomy/science in Indonesian]\n[Yellow box: 2 . E I N H E I T]\nEinheit , auch Ganzheit genannt , bedeutet , dass jedes Element [crossed out: zueinander] miteinander in Beziehung steht , sei es durch Ähnlichkeit , Gleichartigkeit , Harmonie , Verknüpfung , Abhängigkeit und Nähe .\n[Pink box: beispiel : Spalte neben Spalte (siehe Rhythmus-Beispiel) , Foto mit Bildunterschrift , Verwendung von Rastersystemen im Layout .\n[9]",
+      "13": "[handwritten]\nDate ................ No. .............................\n\n[highlighted: 3 . DOMINANZ]\n\nDominanz ist eines der Prinzipien,\ndas als Blickfang (Aufmerksamkeit)\ndient.\n\nBeispiel : Bild der totalen Sonnenfinsternis\n2016 platziert zwischen den Spalten\n\n[collage: KOMPAS article snippet with headline 'GERHANA MATAHARI TOTAL 2016' and photo of sun/eclipse]\n\n[highlighted: 4 . AUSGLEICH]\n\nAusgleich zielt darauf ab, dass das Werk\noptisch angenehm wirkt und nicht einseitig lastet .",
+      "14": "[handwritten]\nDate ................ No. .............................\nEs gibt vier Arten von Ausgleich bzw .\nBalance , nämlich : Symmetrie , Strahlung ,\nGleichwertigkeit und Versteckt\n[vertical handwritten note pointing to margin: beispiel für versteckten ausgleich]\n\n[collage: advertisement for 'THE NAKED CRAB' at Jl. Melati Selatan No 2 Semarang Tel. +62 82892550005 with photos of crab dishes]",
+      "15": "[handwritten]\n[highlighted: 5 . PROPORTION]\n\nProportion ist eines der Prinzipien zur\nErzielung von Harmonie . Im Layout\nwird Proportion durch den Umgang mit\nRaum erreicht .\n\n[highlighted: beispiel : proportionen bei denen das foto\ngrösser ist als der text um die auf-\nmerksamkeit [des lesers] auf das foto zu lenken]\n\n[highlighted: 6 . SCHLICHTHEIT]\n\nSchlichtheit bedeutet [highlighted: genau richtig] , weder\nzu viel noch zu wenig , und auch kein Padang-\nRestaurant .\n\nLaut Sadjiman Ebdi Sanyoto ist Schlichtheit\neine Frage des Gefühls , wenn also [drawing of leaf] ein\nbestimmtes Element hinzugefügt oder weggelassen\nwird und sich das [highlighted: nicht mehr stimmig] anfühlt , [crossed out] sollte man es noch mal überdenken .\n\n[highlighted: 7 . KLARHEIT]\n\nKlarheit bedeutet im Layout ,\n[highlighted: leicht verständlich und nachvollziehbar] . Zum Beispiel ,\n[crossed out] ein klarer Lesefluss oder Designelemente ,\ndie sich nicht in die Quere kommen . Hauptsache ,\nder Leser checkt den Inhalt :)\n\n[drawing of triangle icon in bottom corner with number 12]",
+      "16": "[handwritten]\nund das letzte ist ...\n\n[collage/drawing of bold outlined text: STAND OUT with pink and orange stripes inside]\n\n was bedeutet , sich von den\n anderen abzuheben .\n\n meistens ist der Sinn dieses Unterprinzips ,\n [highlighted: dein zeug an den mann zu bringen]\n\n die methoden dazu :\n [highlighted: siehe auf der\n nächsten\n seite !\n \n [speech bubble drawing: ach ja !\n neben dem verkauf gehts\n auch darum awareness für\n das thema zu schaffen]\n\n[box with text: dreizehn]",
+      "17": "[handwritten]\nDate ................ No. .............................\n[drawing of a bear in prison uniform with sign 'PRESIDEN BURON']\n\n[highlighted: 1 . Subjekt]\n\n[highlighted: Habt ihr schon mal ne Story gesehen\nDie voll die fette Person zeigt\nAber fast keinen Text hat ?]\n\nDie Power des Subjekts kann ne News\nspannend machen , genau wie im Layout .\nMeistens läuft das so , [highlighted: dass man das Subjekt\ngrösserer proportionen darstellt als den\nArtikel oder andere Elemente .]\n\n[highlighted: 2 . Anomalie]\n\n[highlighted: Erinnert ihr euch noch, [small addition: vorderansicht] an die Republika,\ndie im Smog versank ?]\nOder habt ihr schon mal gesehn , wie einige\nTitel in Magazin-Editorials ganz anders\naufgebaut sind als der restliche Kram ?\n\n[box with text: vierzehn]",
+      "18": "[handwritten]\nDate ................ No. .............................\n\n Genau diese Abweichung nennt sich Anomalie .\n Ziel ist neben der Steigerung von Awareness ,\nebenfalls [highlighted: die unterscheidung dieser\nanomalen ausgabe oder rubrik von anderen\nstandardmässig erscheinenden ausgaben .]\n\n[highlighted: fazit ...]\n\n[highlighted: es gibt drei prinzipien beim layout : lay, out\nund standout . man sollte bei der arbeit jedoch\nmit dem out-prinzip starten , da dieses mit\nder redaktion zusammenhängt , wie zum beispiel\nwas hervorgehoben werden muss , welche farben\nfür die aktuelle ausgabe gewählt werden etc .\nauch wenn dieser text fürs print-layout gedacht\nist , lassen sich diese prinzipien vielleicht\nauch auf andere medien anwenden . ausserdem\nkann man diese regeln auch brechen :)]\n\nACH JA ! soll euch einen gruss von Papa Koskow ausrichten :\n[highlighted: \" Layout vergleicht [crossed out] nicht die inhalte [added above: bettet die inhalte ein] ,\nsondern bewirtschaftet den leereraum \" ]\n\n ich hoffe dieser text hilft euch beim layouten ,\n oder genauer gesagt beim umwandeln von raum\n in ein kunstwerk :) merci beaucoup .\n\n[small number at bottom left: 15]",
+      "19": "[pink rectangular background] Literatur --- Sanyoto, Sadjiman Ebdi, Nirmana : Elemen - elemen seni dan desain ; Yogyakarta : Jalasutra, 2009 [yellow rectangular background] Danke an Papa, Premiss, meine Läster-Buddies und [scribbled out text] hehehehe [drawing of a person holding a teddy bear] Padmasari --- studiert noch, bringt Biyu sleeping beauty mit , meintest du :3",
+      "20": "[collage with brown paper background and white paper doily cutout, with three small symbols at the bottom: copyright symbol, a stylized leaf, and a bear head]"
+     }
+    }
+   }
+  },
+  "it": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "[collage: trees, flowers, paper doily, and a sun in clouds] [handwritten title] LAY OUT",
+      "2": "[handwritten in yellow highlight] in questo numero [crossed-out Adobe InDesign logo] [drawing of trees] [handwritten text in thought bubble] NON ABBIAMO ANCORA USATO INDESIGN perché in realtà arriverà il momento di conoscere questo software del cuore più a fondo, dato che prima di provarci con Indesign, bisogna provarci con i principi dell'impaginazione [page number 1]",
+      "3": "Basandosi sull'esperienza * nell'impaginazione (che spesso viene chiamata anche layout), ci sono tre principi da capire : [arrows pointing to 1, 2, 3] [box 1] OUT [box 2] LAY [box 3] STAND OUT [arrow down] come si può visualizzare un'impaginazione [arrow down] come disporre gli elementi visivi + verbali [arrow down] come fare in modo che un layout sia WOW [pink highlighted box] la spiegazione dei principi verrà approfondita in [arrow] * è il risultato di osservazioni personali, che alla fine sono diventate conclusioni proprie [page number 2]",
+      "4": "[heading OUT] [drawing of cat-like character and rabbit character] [speech bubble from cat] ma come, prima c'è out? [speech bubble from rabbit] beh il layout dovrebbe partire da lay [text bubble] quindi, ecco... [boxed text] Out, come in indonesiano, significa uscire E insomma, dalla parola uscire, c'è quello che si chiama intenzione, scopo o, se la vogliamo fare figa, espressione [page number 3]",
+      "5": "dalla parola OUT derivano diversi punti 1. Esigenze di Pagina ovvero che, in realtà, ogni lavoro di impaginazione ha i suoi limiti di spazio, che si tratti delle dimensioni o del numero di pagine beh, visto che è così l'impaginatore deve ingegnarsi per risolvere il problema, magari : rimpicciolendo il font, decidendo il numero di colonne, o riducendo lo whitespace 2. Ideologia + Visione e Missione del Team non sono solo i testi ad avere un orientamento politico, anche la forma del layout è un indicatore di quell'orientamento la forma del layout rappresenta anche la visione, la missione e l'ideologia della comunità di riferimento esempio : una comunità di sinistra che mette il numero di pagina",
+      "6": "3. Decisione Dopo aver superato i due processi di prima, si arriva a un momento di forte crisi esistenziale chiamato decisione In questo momento, l'impaginatore comincia a decidere : font, color swatch e proporzioni di solito, la font family scelta è di tipo - bold, italic, bold italic e regular perché l'impaginatore si troverà ad affrontare vari tipi di parole con determinate esigenze Lo stesso vale per i color swatch. ricordate, la stampa offset usa il sistema a lastre. quindi le lastre per il nero, il magenta, il giallo e il ciano sono separate e ognuna ha il suo costo. per risparmiare, di solito si usano 2 - 3 colori [black box] ma se l'azienda è ricca e i soldi scorrono a fiumi allora anche 4 [page number 5]",
+      "7": "[Date] [No.]\n[Drawing of the word LAY with striped pattern]\n[Pink box with text: Lay , ha anche un sotto-principio ovvero]\n[Arrow pointing down to section 1]\n[Dashed box: Lay , in indonesiano significa mettere / disporre]\n1 . Gerarchia [Dashed line under Hirarki]\nNell'organizzare una pagina , ci sono sequenze obbligatorie in quello spazio .\nLa gerarchia si può anche definire [crossed out: elemento] elemento di scrittura dell'articolo ,\nperché fondamentalmente il design del layout gerarchico si rifà agli [crossed out: elementi] presenti in un articolo / rubrica .\n( Termine : Visto che stiamo già parlando di design , allora si intendono inclusi il numero di pagina e gli elementi aggiuntivi )\n[Drawing of a triangle labeled Judul, Gambar, Content in sections]\n[6]",
+      "8": "[Collage box with heading PROFILES THE BRUTAL TRUTH]\n[Arrow pointing to text: Rubrik]\n[Collage box with heading AUGUST BURNS RED - NEVER LOST, ALWAYS FOUND]\n[Photo of a band member with caption: FROM LEFT: JB Brubaker, Brent Rambler, Jake Luhrs, Dustin Davidson, and Matt Greiner]\n[LEAD text column with interview excerpt about metalcore and band members JB Brubaker, Jake Luhrs, Jeremy McKinnon]\n[Yellow highlighted block with article text columns]\n[40 REVOLVER - AUG / SEPT 2015] [Arrow pointing to text: Nomor halaman]",
+      "9": "[Photo of band members sitting together]\n[Box with QUOTE TEXT: MY ACTIONS IN THOSE CIRCUMSTANCES HELP ME UNDERSTAND WHO I AM. THAT'S WHERE I FIND MYSELF - IN THE FAR AWAY PLACES. - JAKE LUHRS]\n[Yellow highlighted text columns with interview questions and answers]\n[byline ->] [REVOLVERMAG.COM 41]",
+      "10": "2 . Costante [Dashed line under Konstan]\nPer costante si intendono quegli elementi visivi o verbali posizionati in modo coerente\n[Pink box: Ad esempio : -> numero di pagina -> mese di pubblicazione -> nome della rivista]\nQuindi , se la posizione è x = 2,5 cm y = 1,0 cm beh rimane sempre lì , non si sposta ?\n[Black collage box with text: Esempio : La rivista My Mags , posizionata in basso a destra nella pagina]\n[Two magazine page mockups showing page numbers and footer layouts]\n[07]",
+      "11": "3 . Variabile [Pink box with dashed line]\nL'opposto di costante . Non solo gli elementi gerarchici hanno natura variabile nel layout , ma lo stesso vale per la varietà tipografica , [crossed out: nei] color swatch ecc .\n4 . Nirmana [Pink box with dashed line]\nIl Nirmana è il [crossed out: elemento] principio fondamentale per creare un'opera , in questo caso il layout .\nSecondo Sadjiman Ebdi Sanyoto , in Nirmana : Elementi d'arte e design , ci sono sette principi , ovvero :\n[Yellow box: 1 . R I T M O]\nIl ritmo è la ripetizione continua di una forma .\nLa ripetizione della forma non deve essere per forza identica , ma può anche avvenire tramite forme diverse o di transizione .\n[08]",
+      "12": "- esempio di ritmo - :\n[Three columns of newspaper text discussing various topics including GMT and astronomy/science in Indonesian]\n[Yellow box: 2 . U N I T À]\nUnità , chiamata anche interezza , significa che ogni elemento [crossed out: ha] è in relazione con gli altri , attraverso somiglianza , affinità , armonia , legame , connessione e vicinanza .\n[Pink box: esempio : colonna con colonna (vedi esempio di ritmo) , foto con didascalia , uso del grid nell'impaginazione .\n[9]",
+      "13": "[handwritten]\nDate ................ No. .............................\n\n[highlighted: 3 . DOMINIO]\n\nIl dominio è uno dei principi\nincaricati di fare da punto focale\n(punto di attrazione).\n\nEsempio : Immagine dell'Eclissi Solare Totale\n2016 posizionata tra le colonne\n\n[collage: KOMPAS article snippet with headline 'GERHANA MATAHARI TOTAL 2016' and photo of sun/eclipse]\n\n[highlighted: 4 . EQUILIBRIO]\n\nL'equilibrio serve affinché l'opera\nsia piacevole da guardare e non sbilanciata .",
+      "14": "[handwritten]\nDate ................ No. .............................\nI tipi di equilibrio sono quattro ,\novvero : simmetrico , radiale , propor-\nzionale e occultato\n[vertical handwritten note pointing to margin: esempio di equili-\nbrio occultato]\n\n[collage: advertisement for 'THE NAKED CRAB' at Jl. Melati Selatan No 2 Semarang Tel. +62 82892550005 with photos of crab dishes]",
+      "15": "[handwritten]\n[highlighted: 5 . PROPORZIONE]\n\nLa proporzione è uno dei principi per\nraggiungere l'armonia . Nell'impaginazione ,\nla proporzione si ottiene gestendo\nlo spazio .\n\n[highlighted: esempio : proporzione della foto più\ngrande rispetto al testo per attira -\nre[re] l'attenzione su quella foto]\n\n[highlighted: 6 . SEMPLICITÀ]\n\nPer semplice si intende [highlighted: giusto] , né\npiù né meno , e neanche un ristorante\nPadang .\n\nSecondo Sadjiman Ebdi Sanyoto , la semplicità\nè una questione di feeling , quindi se [drawing of leaf] un elemento\npreciso viene aggiunto o tolto e il feeling\ndiventa [highlighted: sballato] , [crossed out] allora va riconside -\nrato .\n\n[highlighted: 7 . CHIAREZZA]\n\nChiarezza , nell'impaginazione , significa\n[highlighted: facile da capire , comprensibile] . Ad esempio ,\n[crossed out] un flusso di lettura chiaro , o\nelementi di design che non si scontrano . In sostanza ,\nper fare in grado che il lettore capisca il contenuto :)\n\n[drawing of triangle icon in bottom corner with number 12]",
+      "16": "[handwritten]\ne l'ultimo è ...\n\n[collage/drawing of bold outlined text: STAND OUT with pink and orange stripes inside]\n\n che significa sembrare diverso da\n tutti gli altri .\n\n di solito, ecco, questo sotto-principio ha lo\n scopo di [highlighted: vendere quello che fai]\n\n i metodi :\n [highlighted: guarda la pagi-\n na suc-\n cessiva!]\n \n [speech bubble drawing: oh già !\n oltre a vendere, serve anche\n ad aumentare la\n awareness verso\n l'argomento trattato]\n\n[box with text: tredici]",
+      "17": "[handwritten]\nDate ................ No. .............................\n[drawing of a bear in prison uniform with sign 'PRESIDEN BURON']\n\n[highlighted: 1 . Soggetto]\n\n[highlighted: Avete mai visto\nUna notizia\nCon una persona enorme\nE pochissimo testo ?]\n\nLa forza del soggetto può rendere\nuna notizia interessante , così come\nnel layout . Il trucco di solito è\n[highlighted: ingrandire le proporzioni del soggetto\nrispetto all'articolo o agli altri elementi .]\n\n[highlighted: 2 . Anomalia]\n\n[highlighted: Vi ricordate, [small addition: il primo piano] di Republika\ncoperto dallo smog ?]\nO , avete mai notato, che certi\ntitoli negli editoriali delle riviste sono\ndisposti in modo diverso dal solito ?\n\n[box with text: quattordici]",
+      "18": "[handwritten]\nDate ................ No. .............................\n\n Questa differenza è quella che si chiama anomalia .\n L'obiettivo, oltre ad aumentare l'awareness ,\n è anche quello di [highlighted: distinguere l'edizione o\n la rubrica anomala dalle altre edizioni o\n rubriche / dalle pubblicazioni abituali .]\n\n[highlighted: in conclusione ...]\n\n[highlighted: ci sono tre principi nell'impaginazione : lay, out\ne standout . tuttavia , nel lavoro pratico ,\nè meglio iniziare dal principio out , perché\nquesto principio è legato alla redazione ,\ncome cosa mettere in evidenza , quale colore\nscegliere per questo numero ecc .\nnonostante questo scritto sia pensato per\nla stampa cartacea , niente vieta che\nquesti principi funzionino anche su altri media .\ne si possono pure infrangere questi principi :)]\n\nAH GIÀ ! mi è arrivata un'imbasciata da Papà Koskow :\n[highlighted: \" L'impaginazione non [crossed out] mette a confronto [added above: fa sdraiare] i contenuti ,\nma gestisce lo spazio vuoto \" ]\n\n spero che con questo scritto, possiate impaginare\n bene , o meglio gestire lo spazio creando un'opera :) merci beaucoup .\n\n[small number at bottom left: 15]",
+      "19": "[pink rectangular background] Bibliografia --- Sanyoto, Sadjiman Ebdi, Nirmana : Elemen - elemen seni dan desain ; Yogyakarta : Jalasutra, 2009 [yellow rectangular background] Grazie a Papà, Premiss, i compagni di chiacchere e [scribbled out text] hehehehe [drawing of a person holding a teddy bear] Padmasari --- ancora all'università, porta in giro Biyu sleeping beauty , come dici tu :3",
+      "20": "[collage with brown paper background and white paper doily cutout, with three small symbols at the bottom: copyright symbol, a stylized leaf, and a bear head]"
+     }
+    }
+   }
+  },
+  "ja": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "[collage: trees, flowers, paper doily, and a sun in clouds] [handwritten title] LAY OUT",
+      "2": "[handwritten in yellow highlight] 今号では [crossed-out Adobe InDesign logo] [drawing of trees] [handwritten text in thought bubble] まだINDESIGNには触れていません。というのも、この愛すべきソフトウェアをより深く知る時はいつかやって来るからです。その前に、インデザとイチャつく前に、レイアウトの原則とイチャつきましょう [page number 1]",
+      "3": "ページ組み、あるいはレイアウトとも呼ばれるものにおける経験 * に基づき、理解すべき3つの原則があります： [arrows pointing to 1, 2, 3] [box 1] OUT [box 2] LAY [box 3] STAND OUT [arrow down] ページ組みがいかに視覚化されるか [arrow down] 視覚的＋言語的要素をどう配置するか [arrow down] いかにレイアウトが「おぉっ！」となるか [pink highlighted box] 原則についての解説は、さらに詳しく以下で説明されます [arrow] * 個人的な観察の結果であり、最終的に自己完結した結論となったものです [page number 2]",
+      "4": "[heading OUT] [drawing of a cat-like character and a rabbit character] [speech bubble from cat] なんでいきなりoutが最初なの？ [speech bubble from rabbit] だってレイアウトなんだからlayからでしょ [text bubble] つまりだな… [boxed text] Outは、インドネシア語における「keluar（出る）」の意味を持っています。さて、この「出る」という言葉から、いわゆる意図や目的、あるいは気取った言い方をすれば表現というものが生まれます [page number 3]",
+      "5": "OUTという言葉からいくつかのポイントに分かれます 1. ページの必要性 実際のところ、すべてのページ組み作品はその動きの範囲を制限されています。それはサイズであれページ数であれ。だからこそ、レイアウト担当者はこの問題にうまく対処しなければなりません。例えば：フォントを小さくする、段数を決める、あるいは余白を減らすなどです。 2. イデオロギー ＋ ビジョンとミッション 文章だけが政治的な方向性を持っているわけではなく、レイアウトの形もその方向性を示すマーカーとなります。レイアウトの形は、信奉するコミュニティのビジョン、ミッション、そしてイデオロギーをも表します 例：ある左派のコミュニティがページ番号を置く位置",
+      "6": "3. 決定 これら2つのプロセスを経ると、「決定」と呼ばれる、どうしようか迷いまくる瞬間がやって来ます。この瞬間、レイアウト担当者は決定し始めます：フォント、カラー見本、そしてその配分。通常、選ばれるフォントファミリーは、ボールド、イタリック、ボールドイタリック、レギュラーを持つタイプです。レイアウト担当者は特定のニーズを持つ様々な種類の言葉に直面するからです。カラー見本についても同様です。思い出してください、オフセット印刷はプレートシステムを使用しています。そのため、黒、マゼンタ、黄、シアンのプレートは分けられ、それぞれにコストがかかります。節約のため、通常は2〜3色を使用します [black box] でも金持ちの企業ですいすいお金があるなら4色でもね [page number 5]",
+      "7": "[Date] [No.]\n[Drawing of the word LAY with striped pattern]\n[Pink box with text: Lay、にはサブ原則もあります]\n[Arrow pointing down to section 1]\n[Dashed box: Lay、はインドネシア語で配置するという意味です]\n1 . ヒエラルキー [Dashed line under Hirarki]\nページを組み立てる際には、その空間に必ず存在しなければならない順番があります。\nヒエラルキーは、[crossed out: 要素・部材] 記事の執筆要素とも言えます。\nなぜなら、基本的にレイアウトデザインのヒエラルキーは、記事やコーナーに存在する [crossed out: 要素・部材] に基づいているからです。\n（用語：デザインの話をしているので、当然ページ番号や追加要素も含みますよ）\n[Drawing of a triangle labeled Judul, Gambar, Content in sections]\n[6]",
+      "8": "[Collage box with heading PROFILES THE BRUTAL TRUTH]\n[Arrow pointing to text: コーナー]\n[Collage box with heading AUGUST BURNS RED - NEVER LOST, ALWAYS FOUND]\n[Photo of a band member with caption: FROM LEFT: JB Brubaker, Brent Rambler, Jake Luhrs, Dustin Davidson, and Matt Greiner]\n[LEAD text column with interview excerpt about metalcore and band members JB Brubaker, Jake Luhrs, Jeremy McKinnon]\n[Yellow highlighted block with article text columns]\n[40 REVOLVER - AUG / SEPT 2015] [Arrow pointing to text: ページ番号]",
+      "9": "[Photo of band members sitting together]\n[Box with QUOTE TEXT: MY ACTIONS IN THOSE CIRCUMSTANCES HELP ME UNDERSTAND WHO I AM. THAT'S WHERE I FIND MYSELF - IN THE FAR AWAY PLACES. - JAKE LUHRS]\n[Yellow highlighted text columns with interview questions and answers]\n[byline ->] [REVOLVERMAG.COM 41]",
+      "10": "2 . 定数 [Dashed line under Konstan]\n定数とは、一貫して配置される視覚的あるいは言語的な要素のことです\n[Pink box: 例えば： -> ページ番号 -> 発行月 -> 雑誌名]\nつまり、もし位置が x = 2.5 cm、y = 1.0 cm なら、ずっとそのままで、動かない？\n[Black collage box with text: 例：雑誌My Mags、位置はページ右下隅]\n[Two magazine page mockups showing page numbers and footer layouts]\n[07]",
+      "11": "3 . 変数 [Pink box with dashed line]\n定数の反対。レイアウトにおいてヒエラルキー要素が変数的な性質を持っているだけでなく、タイポグラフィの多様性、[crossed out: 中に] カラー見本などでも可能です。\n4 . ニルマナ [Pink box with dashed line]\nニルマナは、作品、この場合はレイアウトを創り出すための [crossed out: 要素] 基本原則です。\nSadjiman Ebdi Sanyotoによれば、『Nirmana: Elemen-elemen seni dan Desain』の中で、7つの原則があるとされています：\n[Yellow box: 1 . リズム]\nリズムとは、ある形が継続的に繰り返されることです。\n形の繰り返しは、必ずしも全く同じ形である必要はなく、異なる形や移行によるものでも構いません。\n[08]",
+      "12": "- リズムの例 - :\n[Three columns of newspaper text discussing various topics including GMT and astronomy/science in Indonesian]\n[Yellow box: 2 . 統制]\n統制は、まとまりとも呼ばれ、各要素が [crossed out: 持っている] 互いに関連していることを意味します。それは共通性、類似性、調和、結びつき、関連性、そして近接性によって可能です。\n[Pink box: 例：カラムとカラム（リズムの例を参照）、写真とキャプション、ページ組み内のグリッドの使用。\n[9]",
+      "13": "[handwritten]\nDate ................ No. .............................\n\n[highlighted: 3 . ドミナンス]\n\nドミナンスは、注目を集める中心\n（求心力）としての役割を担う\n原則の一つです。\n\n例：カラムの間に位置する\n2016年皆既日食の画像\n\n[collage: KOMPAS article snippet with headline 'GERHANA MATAHARI TOTAL 2016' and photo of sun/eclipse]\n\n[highlighted: 4 . バランス]\n\nバランスは、作品が見やすく、\n偏った印象にならないように\nするためのものです。",
+      "14": "[handwritten]\nDate ................ No. .............................\nバランスの種類は4つあります、\nそれは：対称、放射、均等、\nそして非対称です\n[vertical handwritten note pointing to margin: 非対称バランスの例]\n\n[collage: advertisement for 'THE NAKED CRAB' at Jl. Melati Selatan No 2 Semarang Tel. +62 82892550005 with photos of crab dishes]",
+      "15": "[handwritten]\n[highlighted: 5 . プロポーション]\n\nプロポーションは、調和を達成する\nための原則の一つです。ページ組み\nにおいて、プロポーションは空間を\n管理する中で達成されます。\n\n[highlighted: 例：その写真への注目を集める\nために、テキストよりも写真を\n大きくするプロポーション]\n\n[highlighted: 6 . シンプルさ]\n\nシンプルとは [highlighted: ちょうどいい] こと、\n多すぎず少なすぎず、パダン料理店\nでもありません。\n\nSadjiman Ebdi Sanyotoによれば、\nシンプルさは感覚の問題です。ですから、もし\n[drawing of leaf] 特定の要素が加えられたり\n減らされたりして、感覚的に\n[highlighted: ちょうどよくない] となったら、\n[crossed out] 再考する必要があります。\n\n[highlighted: 7 . 明快さ]\n\n明快さは、ページ組みにおいて\n[highlighted: 理解しやすく、分かりやすい]\nことを意味します。例えば、\n[crossed out] 読書の流れが明確であること、\nあるいはデザイン要素が衝突しないこと。\n要するに、読者が内容を理解できるためです :)\n\n[drawing of triangle icon in bottom corner with number 12]",
+      "16": "[handwritten]\nそして最後は...\n\n[collage/drawing of bold outlined text: STAND OUT with pink and orange stripes inside]\n\n 他のものとは違って見えること\n を意味します。\n\n 大体ですね、このサブ原則の目的は\n [highlighted: あなたが作ったものを売ること] です\n\n その方法：\n [highlighted: 次のページ\n を見て\n くださいね！]\n \n [speech bubble drawing: ああそうだ！\n 売るだけじゃなく、取り上げた\n 事柄への意識を高めるため\n でもあります]\n\n[box with text: 13]",
+      "17": "[handwritten]\nDate ................ No. .............................\n[drawing of a bear in prison uniform with sign 'PRESIDEN BURON']\n\n[highlighted: 1 . 主題]\n\n[highlighted: 見たことありませんか\nあるニュースで\n人物がすごく大きくて\nテキストが少ししかないものを？]\n\n主題の力はニュースを面白くする\nことができます。ページ組みでも\n同様です。やり方は大抵、\n[highlighted: 記事や他の要素に比べて主題の\nプロポーションを大きくすることです。]\n\n[highlighted: 2 . アノマリー]\n\n[highlighted: 覚えていますか、[small addition: 正面からの顔の見た目の] スモッグに\n覆われたRepublikaを？]\nあるいは、見たことありませんか、雑誌の\nエディトリアルにあるいくつかの見出しが\n他とは違って並んでいるのを？\n\n[box with text: 14]",
+      "18": "[handwritten]\nDate ................ No. .............................\n\n この違いがアノマリーと呼ばれます。\n 目的は意識を高めることのほかに、\n [highlighted: アノマリーのある号やコーナーを、\n 他の、あるいは通常発行される号や\n コーナーと区別することです。]\n\n[highlighted: 結論として...]\n\n[highlighted: ページ組みには3つの原則があります：\nlay、out、そしてstandout。しかし、作業に\nおいては、outの原則から始めるべきです。\nなぜなら、この原則は編集に関係している\nからです。例えば、何を際立たせるべきか、\n今号には何色を選ぶべきか、など。\nこの記事は印刷メディアのページ組みを\n対象としていますが、他のメディアでも\nこの原則が機能することはあり得ます。\nまた、この原則が破られることもあり得ます :)]\n\nそうそう！コスコウ父さんからの伝言預かってます：\n[highlighted: 「レイアウトとはコンテンツを [crossed out] 比較する [added above: 横たえる] のではなく、\n余白を管理することである」]\n\n この文章によって、うまくレイアウトが\n できるようになること、いえ正確には\n スペースを作品として管理できるようになることを\n 願っています :) どうもありがとう。\n\n[small number at bottom left: 15]",
+      "19": "[pink rectangular background] 参考文献 --- Sanyoto, Sadjiman Ebdi, Nirmana : Elemen - elemen seni dan desain ; Yogyakarta : Jalasutra, 2009 [yellow rectangular background] 父、プレミス、ゴシップ仲間の友人たち、そして [scribbled out text] ははは [drawing of a person holding a teddy bear] パドマサリ --- まだ大学にいて、眠り姫のBiyuを連れている。「あなたの言うことには：3」",
+      "20": "[collage with brown paper background and white paper doily cutout, with three small symbols at the bottom: copyright symbol, a stylized leaf, and a bear head]"
+     }
+    }
+   }
+  },
+  "zh": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "[collage: trees, flowers, paper doily, and a sun in clouds] [handwritten title] LAY OUT",
+      "2": "[handwritten in yellow highlight] 在这期里面 [crossed-out Adobe InDesign logo] [drawing of trees] [handwritten text in thought bubble] 我们还没碰 INDESIGN 因为实际上总有一天会更深入地了解这个挚爱的软件，因为在跟 indesign 约会之前，先跟排版原则约会吧 [page number 1]",
+      "3": "根据在排版（也常被称为 layout）方面的经验 *，必须理解三个原则： [arrows pointing to 1, 2, 3] [box 1] OUT [box 2] LAY [box 3] STAND OUT [arrow down] 排版如何被可视化 [arrow down] 如何放置视觉 + 语言元素 [arrow down] 怎样让排版变得 WOW [pink highlighted box] 关于这些原则的解释将在 [arrow] 中作更详细的说明 * 是个人观察的结果；最终变成了自己的结论 [page number 2]",
+      "4": "[heading OUT] [drawing of a cat-like character and a rabbit character] [speech bubble from cat] 怎么反而是 out 先来？ [speech bubble from rabbit] layout 按理说应该先从 lay 开始啊 [text bubble] 所以是这样的... [boxed text] Out，就像在印尼语里一样，意思是“出去”。嗯，从“出去”这个词衍生出了所谓的意图、目标，或者如果想装逼一点的话，叫表达 [page number 3]",
+      "5": "从 OUT 这个词分出了好几点 1. 页面需求 事实上，每一个排版作品的活动空间都是有限的，无论是尺寸还是页数。嗯，正因如此，排版员必须聪明地应对这个问题，可以通过以下方式：缩小字体，确定分栏数量，或者减少留白 2. 意识形态 + 团队愿景使命 不仅仅是文字有政治方向，排版的版式也是该方向的标志。版式也代表了所信仰的社群的愿景使命以及意识形态。例如：一个左翼社群把页码放在",
+      "6": "3. 决定 经历了前面两个过程之后，就会迎来一个让人纠结的时刻，叫做决定。在这个时刻，排版员开始决定：字体、色板以及比例。通常，所选择的字体家族是那些拥有粗体、斜体、粗斜体和常规体的类型，因为排版员将面对具有特定需求的各种词汇。色板也是如此。记住，胶印使用印版系统。所以黑色、品红色、黄色和蓝色的印版是分开的，每一种都要产生费用。为了省钱，通常会使用 2 到 3 种颜色 [black box] 但如果是财大气粗且资金流转顺畅的公司嘛，4 种也行 [page number 5]",
+      "7": "[Date] [No.]\n[Drawing of the word LAY with striped pattern]\n[Pink box with text: Lay , 还有一个子原则，即]\n[Arrow pointing down to section 1]\n[Dashed box: Lay , 在印尼语里的意思是放置]\n1 . 层级 [Dashed line under Hirarki]\n在排版页面时，有一些顺序是该空间中必不可少的。\n层级也可以被称为 [crossed out: 元素] 文章书写的元素，\n因为基本上排版层级设计参考了文章 / 专栏中存在的 [crossed out: 元素]。\n（术语：既然已经聊到设计了，那就自然包括页码和附加元素啦）\n[Drawing of a triangle labeled Judul, Gambar, Content in sections]\n[6]",
+      "8": "[Collage box with heading PROFILES THE BRUTAL TRUTH]\n[Arrow pointing to text: 专栏]\n[Collage box with heading AUGUST BURNS RED - NEVER LOST, ALWAYS FOUND]\n[Photo of a band member with caption: FROM LEFT: JB Brubaker, Brent Rambler, Jake Luhrs, Dustin Davidson, and Matt Greiner]\n[LEAD text column with interview excerpt about metalcore and band members JB Brubaker, Jake Luhrs, Jeremy McKinnon]\n[Yellow highlighted block with article text columns]\n[40 REVOLVER - AUG / SEPT 2015] [Arrow pointing to text: 页码]",
+      "9": "[Photo of band members sitting together]\n[Box with QUOTE TEXT: MY ACTIONS IN THOSE CIRCUMSTANCES HELP ME UNDERSTAND WHO I AM. THAT'S WHERE I FIND MYSELF - IN THE FAR AWAY PLACES. - JAKE LUHRS]\n[Yellow highlighted text columns with interview questions and answers]\n[byline ->] [REVOLVERMAG.COM 41]",
+      "10": "2 . 常量 [Dashed line under Konstan]\n所谓的常量是指那些位置保持一致的视觉或语言元素\n[Pink box: 例如： -> 页码 -> 出版月份 -> 杂志名称]\n所以，如果位置是 x = 2.5 厘米，y = 1.0 厘米，那就一直这样，不搬家了？\n[Black collage box with text: 例如：我的杂志 (My Mags) 杂志，位置在页面右下角]\n[Two magazine page mockups showing page numbers and footer layouts]\n[07]",
+      "11": "3 . 变量 [Pink box with dashed line]\n常量的反义词。不仅层级元素在其排版中带有变量性质，排版还可以通过排版风格的多样性、[crossed out: 在] 色板等来体现。\n4 . 造型原理 (Nirmana) [Pink box with dashed line]\n造型原理是创作一件作品，在此指排版的基本[crossed out: 元素] 原则。\n根据萨吉曼·埃布迪·萨尼约托 (Sadjiman Ebdi Sanyoto) 在《造型原理：艺术与设计的元素》一书中所说，有七个原则，即：\n[Yellow box: 1 . 韵 律]\n韵律或节奏是某种形态的持续重复。\n形态的重复并不一定总要是相同的形态，也可以是不同的形态或者是过渡形态。\n[08]",
+      "12": "- 韵律示例 - :\n[Three columns of newspaper text discussing various topics including GMT and astronomy/science in Indonesian]\n[Yellow box: 2 . 统 一]\n统一，也被称为完整性，意味着每个元素[crossed out: 拥有] 互相联系，可以通过相同、相似、和谐、结合、关联和邻近来实现。\n[Pink box: 示例：栏与栏（见韵律示例）、照片与说明文字、在排版中使用网格。\n[9]",
+      "13": "[handwritten]\nDate ................ No. .............................\n\n[highlighted: 3 . 主导 / 支配]\n\n支配是充当注意力中心\n（吸引力）的原则之一。\n\n示例：2016年日全食图片\n位于各栏之间\n\n[collage: KOMPAS article snippet with headline 'GERHANA MATAHARI TOTAL 2016' and photo of sun/eclipse]\n\n[highlighted: 4 . 平 衡]\n\n平衡旨在让作品\n看起来舒适且不失衡。",
+      "14": "[handwritten]\nDate ................ No. .............................\n平衡的类型有四种，\n即：对称、辐射、对等\n和隐蔽\n[vertical handwritten note pointing to margin: 隐蔽平衡\n示例]\n\n[collage: advertisement for 'THE NAKED CRAB' at Jl. Melati Selatan No 2 Semarang Tel. +62 82892550005 with photos of crab dishes]",
+      "15": "[handwritten]\n[highlighted: 5 . 比 例]\n\n比例是实现和谐的原则之一。在排版中，\n比例是通过管理\n空间来实现的。\n\n[highlighted: 示例：照片比例大于\n文字，以吸引\n读者对该照片的注意力]\n\n[highlighted: 6 . 简 朴]\n\n所谓简朴就是[highlighted: 恰到好处]，不多不少，\n也不是巴东饭馆。\n\n根据萨吉曼·埃布迪·萨尼约托的说法，简朴\n是一种感觉问题，所以如果[drawing of leaf]某个\n元素被添加或减少，感觉就会\n变成[highlighted: 不太对劲]，[crossed out] 所以需要重新考虑。\n\n[highlighted: 7 . 清 晰]\n\n清晰，在排版中，意味着\n[highlighted: 易懂、易理解]。例如，\n[crossed out]清晰的阅读动线，或者\n不冲突的设计元素。总之，\n为了让读者明白内容 :)\n\n[drawing of triangle icon in bottom corner with number 12]",
+      "16": "[handwritten]\n最后是...\n\n[collage/drawing of bold outlined text: STAND OUT with pink and orange stripes inside]\n\n这意味着看起来与其他\n人不同。\n\n通常呢，这个子原则的目的是\n[highlighted: 把你做的东西卖出去]\n\n方法：\n[highlighted: 请看下\n一页\n哦！]\n\n[speech bubble drawing: 哦对了！\n除了卖货，也是\n为了提高对所探讨\n事物的认知度]\n\n[box with text: 十三]",
+      "17": "[handwritten]\nDate ................ No. .............................\n[drawing of a bear in prison uniform with sign 'PRESIDEN BURON']\n\n[highlighted: 1 . 主体]\n\n[highlighted: 你们见过\n一篇新闻\n人物超级大\n文字很少吗？]\n\n主体的力量可以让\n一则新闻变得有趣，排版也是\n如此。方法通常是\n[highlighted: 让主体的比例比文章\n或其他元素更大。]\n\n[highlighted: 2 . 异 常]\n\n[highlighted: 你们还记得，[small addition: 正面照]被雾霾遮住的《共和国报》吗？]\n或者，你们见过吗，杂志社论里的几个标题排版与其他标题不同？\n\n[box with text: 十四]",
+      "18": "[handwritten]\nDate ................ No. .............................\n\n这种差异就被称为异常。\n其目的除了提高认知度之外，\n还为了[highlighted: 将异常的版本或专栏与\n其他/通常出版的版本或\n专栏区分开来。]\n\n[highlighted: 结论是...]\n\n[highlighted: 排版中有三个原则：lay、out\n和 standout。不过，在操作中，\n最好从 out 原则开始，因为\n这个原则与编辑工作有关，\n例如应该突出什么，\n为这一期选择什么颜色等。\n虽然这篇文章是针对\n印刷媒体排版的，但这些\n原则也可能适用于其他媒体。\n而且这些原则也可能会被打破 :)]\n\n哦对了！收到科斯科夫老爹 (Ayah Koskow) 捎来的话：\n[highlighted: “ 排版不是[crossed out]让内容躺下 [added above: 并排躺着] [crossed out: 比较] ，\n而是管理留空空间 ” ]\n\n希望通过这篇文章，能够好好排版，\n呃，更准确地说是把空间管理成一件作品 :) 非常感谢。\n\n[small number at bottom left: 15]",
+      "19": "[pink rectangular background] 文献 --- Sanyoto, Sadjiman Ebdi, Nirmana : Elemen - elemen seni dan desain ; 日惹：Jalasutra, 2009 [yellow rectangular background] 感谢老爹、Premiss、八卦小伙伴们以及 [scribbled out text] 嘿嘿嘿 [drawing of a person holding a teddy bear] Padmasari --- 还在上大学，带着睡美人 Biyu，你说过：3",
+      "20": "[collage with brown paper background and white paper doily cutout, with three small symbols at the bottom: copyright symbol, a stylized leaf, and a bear head]"
+     }
+    }
+   }
+  },
+  "ko": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   ],
+   "done": {}
+  }
+ },
+ "requests_used": 20,
+ "updated_at": "2026-12-05T03:42:29+00:00",
+ "flags": [],
+ "screen": {
+  "hate": {
+   "found": false,
+   "reason": ""
+  },
+  "right_wing": {
+   "found": false,
+   "reason": ""
+  }
+ },
+ "notes": {
+  "es": {
+   "description": "Un fanzine educativo que introduce los fundamentos de la maquetación de diseño gráfico para medios impresos mediante escritura a mano y collages divertidos.",
+   "about": "Creado por Clara Padmasari en Yogyakarta, Indonesia, en 2015 mientras aún era estudiante de diseño gráfico, este fanzine presenta los fundamentos de la maquetación en medios impresos. Combina ilustraciones hechas a mano, collages y notas manuscritas para explicar los principios del diseño a partir de sus observaciones y estudios personales."
+  },
+  "pt": {
+   "description": "Um fanzine educativo que apresenta o básico da diagramação de design gráfico para mídia impressa através de caligrafia lúdica e colagens.",
+   "about": "Criado por Clara Padmasari em Yogyakarta, na Indonésia, em 2015, quando ela ainda era estudante de design gráfico, este fanzine apresenta os fundamentos da diagramação de mídia impressa. Ele combina ilustrações feitas à mão, colagens e notas manuscritas para explicar princípios de design a partir de suas observações e estudos pessoais."
+  },
+  "fr": {
+   "description": "Un fanzine pédagogique qui présente les bases de la mise en page en design graphique pour les médias imprimés à travers une écriture manuscrite ludique et des collages.",
+   "about": "Créé par Clara Padmasari à Yogyakarta, en Indonésie, en 2015 alors qu'elle était encore étudiante en design graphique, ce fanzine présente les principes fondamentaux de la mise en page pour les médias imprimés. Il associe des illustrations dessinées à main levée, des collages et des notes manuscrites pour expliquer les principes du design à partir de ses observations et de ses études personnelles."
+  },
+  "de": {
+   "description": "Ein pädagogisches Zine, das die Grundlagen des Grafikdesign-Layouts für gedruckte Medien durch verspielte Handschrift und Collagen vorstellt.",
+   "about": "Erstellt von Clara Padmasari im indonesischen Yogyakarta im Jahr 2015, als sie noch Grafikdesign-Studentin war, stellt dieses Zine die Grundlagen des Layouts für gedruckte Medien vor. Es kombiniert handgezeichnete Illustrationen, Collagen und handschriftliche Notizen, um Designprinzipien anhand ihrer persönlichen Beobachtungen und ihres Studiums zu erklären."
+  },
+  "it": {
+   "description": "Una fanzine educativa che introduce le basi dell'impaginazione di graphic design per la stampa attraverso scrittura a mano giocosa e collage.",
+   "about": "Creata da Clara Padmasari a Yogyakarta, in Indonesia, nel 2015 mentre era ancora studentessa di graphic design, questa fanzine introduce i fondamenti dell'impaginazione per i media stampati. Combina illustrazioni fatte a mano, collage e appunti manoscritti per spiegare i principi del design partendo dalle sue osservazioni e dai suoi studi personali."
+  },
+  "ja": {
+   "description": "遊び心のある手書き文字とコラージュを通じて、印刷メディアのグラフィックデザインのレイアウトの基本を紹介する教育的なzine。",
+   "about": "2015年にインドネシアのジョグジャカルタで、グラフィックデザインの学生だったクララ・パドマサリによって制作されたこのzineは、印刷メディアのレイアウトの基礎を紹介しています。手描きのイラスト、コラージュ、手書きのメモを組み合わせて、彼女の個人的な観察や研究に基づいたデザインの原則を説明しています。"
+  },
+  "zh": {
+   "description": "一本通过生动手写字体和拼贴画介绍印刷媒体平面设计排版基础知识的教育性zine。",
+   "about": "由克拉拉·帕德玛萨瑞（Clara Padmasari）于2015年在印度尼西亚日惹创作，当时她还是一名平面设计专业的学生，这本zine介绍了印刷媒体排版的基本原理。它将手绘插图、拼贴画和手写笔记结合在一起，通过她个人的观察和研究来解释设计原则。"
+  },
+  "ko": {
+   "description": "재미있는 손글씨와 콜라주를 통해 인쇄 매체를 위한 그래픽 디자인 레이아웃의 기초를 소개하는 교육용 진(zine).",
+   "about": "2015년 인도네시아 족자카르타에서 클라라 파드마사리가 아직 그래픽 디자인 학생이었을 때 제작한 이 진은 인쇄 매체 레이아웃의 기본 원리를 소개합니다. 손으로 그린 일러스트레이션, 콜라주, 손글씨 메모를 결합하여 그녀의 개인적인 관찰과 연구를 바탕으로 디자인 원칙을 설명합니다."
+  },
+  "ar": {
+   "description": "زين تعليمي يقدم أساسيات تصميم وتخطيط وسائل الإعلام المطبوعة من خلال خط اليد المرح والملصقات.",
+   "about": "أنشأته كلارا بادماساري في يوجياكارتا بإندونيسيا في عام 2015 بينما كانت لا تزال طالبة تصميم جرافيك، ويقدم هذا الزين أساسيات تخخطيط وسائل الإعلام المطبوعة. يجمع بين الرسوم التوضيحية المرسومة يدويًا والملصقات والملاحظات بخط اليد لشرح مبادئ التصميم من ملاحظاتها ودراساتها الشخصية."
+  }
+ }
+}
