@@ -497,15 +497,16 @@
  },
  "synthesis": null,
  "translations": {},
- "requests_used": 6,
- "updated_at": "2026-12-06T03:17:10+00:00",
+ "requests_used": 7,
+ "updated_at": "2026-12-06T21:58:02+00:00",
  "errors": {
   "read:1": [
    "2026-12-04T11:29:02+00:00 JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
    "2026-12-05T03:18:56+00:00 ValueError: Gemini blocked the reply (block_reason=None, finish_reason=RECITATION)"
   ],
   "read:3": [
-   "2026-12-06T03:17:10+00:00 ValueError: Gemini blocked the reply (block_reason=None, finish_reason=RECITATION)"
+   "2026-12-06T03:17:10+00:00 ValueError: Gemini blocked the reply (block_reason=None, finish_reason=RECITATION)",
+   "2026-12-06T21:58:02+00:00 ValueError: Gemini blocked the reply (block_reason=None, finish_reason=RECITATION)"
   ]
  }
 }

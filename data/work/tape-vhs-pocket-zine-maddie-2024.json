@@ -109,10 +109,11 @@
  "synthesis": null,
  "translations": {},
  "requests_used": 0,
- "updated_at": "2026-12-06T03:17:13+00:00",
+ "updated_at": "2026-12-06T21:58:03+00:00",
  "errors": {
   "fetch": [
-   "2026-12-06T03:17:13+00:00 HTTPStatusError: HTTP 400 for https://iiif.archive.org/image/iiif/3/tape-vhs-pocket-zine-maddie-2024%2FTAPE_VHS_PocketZine_Maddie_2024_jp2.zip%2FTAPE_VHS_PocketZine_Maddie_2024_jp2%2FTAPE_VHS_PocketZine_Maddie_2024_0000.jp2/full/!1400,1400/0/default.jpg"
+   "2026-12-06T03:17:13+00:00 HTTPStatusError: HTTP 400 for https://iiif.archive.org/image/iiif/3/tape-vhs-pocket-zine-maddie-2024%2FTAPE_VHS_PocketZine_Maddie_2024_jp2.zip%2FTAPE_VHS_PocketZine_Maddie_2024_jp2%2FTAPE_VHS_PocketZine_Maddie_2024_0000.jp2/full/!1400,1400/0/default.jpg",
+   "2026-12-06T21:58:03+00:00 HTTPStatusError: HTTP 400 for https://iiif.archive.org/image/iiif/3/tape-vhs-pocket-zine-maddie-2024%2FTAPE_VHS_PocketZine_Maddie_2024_jp2.zip%2FTAPE_VHS_PocketZine_Maddie_2024_jp2%2FTAPE_VHS_PocketZine_Maddie_2024_0000.jp2/full/!1400,1400/0/default.jpg"
   ]
  }
 }

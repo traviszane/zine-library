@@ -1,0 +1,553 @@
+{
+ "id": "laspalabrascondenan.pdf-1",
+ "status": "translating",
+ "started_at": "2026-12-06T22:01:24+00:00",
+ "entry": {
+  "id": "laspalabrascondenan.pdf-1",
+  "title": "Las palabras condenan al corazon enfermo",
+  "maker": "Gabrielx Bxgx",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "es",
+  "language_raw": "spa",
+  "year": "",
+  "date_raw": "",
+  "license": {
+   "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "code": "pd",
+   "name": "Public Domain Mark",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/laspalabrascondenan.pdf-1",
+  "manifest_url": "https://iiif.archive.org/iiif/3/laspalabrascondenan.pdf-1/manifest.json",
+  "page_count": 20,
+  "subjects": [
+   "comics",
+   "art",
+   "drawing",
+   "painting",
+   "zine",
+   "fanzine"
+  ],
+  "collections": [
+   "comic_fanzines",
+   "comics",
+   "folkscanomy"
+  ],
+  "description_raw": "Las palabras condenan en una recopilacion de comics que hice recientemente, la tematica es la recuperacion de un corazon roto por años de abuso, un corazon que rompieron a acciones y a palabras.",
+  "flags": [],
+  "collected_at": "2026-12-06T21:44:00+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/laspalabrascondenan.pdf-1%2Flaspalabrascondenan.pdf-1_jp2.zip%2Flaspalabrascondenan.pdf-1_jp2%2Flaspalabrascondenan.pdf-1_0000.jp2",
+   "width": 993,
+   "height": 1404
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/laspalabrascondenan.pdf-1%2Flaspalabrascondenan.pdf-1_jp2.zip%2Flaspalabrascondenan.pdf-1_jp2%2Flaspalabrascondenan.pdf-1_0001.jp2",
+   "width": 993,
+   "height": 1404
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/laspalabrascondenan.pdf-1%2Flaspalabrascondenan.pdf-1_jp2.zip%2Flaspalabrascondenan.pdf-1_jp2%2Flaspalabrascondenan.pdf-1_0002.jp2",
+   "width": 993,
+   "height": 1404
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/laspalabrascondenan.pdf-1%2Flaspalabrascondenan.pdf-1_jp2.zip%2Flaspalabrascondenan.pdf-1_jp2%2Flaspalabrascondenan.pdf-1_0003.jp2",
+   "width": 993,
+   "height": 1404
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/laspalabrascondenan.pdf-1%2Flaspalabrascondenan.pdf-1_jp2.zip%2Flaspalabrascondenan.pdf-1_jp2%2Flaspalabrascondenan.pdf-1_0004.jp2",
+   "width": 993,
+   "height": 1404
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/laspalabrascondenan.pdf-1%2Flaspalabrascondenan.pdf-1_jp2.zip%2Flaspalabrascondenan.pdf-1_jp2%2Flaspalabrascondenan.pdf-1_0005.jp2",
+   "width": 993,
+   "height": 1404
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/laspalabrascondenan.pdf-1%2Flaspalabrascondenan.pdf-1_jp2.zip%2Flaspalabrascondenan.pdf-1_jp2%2Flaspalabrascondenan.pdf-1_0006.jp2",
+   "width": 993,
+   "height": 1404
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/laspalabrascondenan.pdf-1%2Flaspalabrascondenan.pdf-1_jp2.zip%2Flaspalabrascondenan.pdf-1_jp2%2Flaspalabrascondenan.pdf-1_0007.jp2",
+   "width": 993,
+   "height": 1404
+  },
+  {
+   "n": 9,
+   "label": "8",
+   "image": "https://iiif.archive.org/image/iiif/3/laspalabrascondenan.pdf-1%2Flaspalabrascondenan.pdf-1_jp2.zip%2Flaspalabrascondenan.pdf-1_jp2%2Flaspalabrascondenan.pdf-1_0008.jp2",
+   "width": 993,
+   "height": 1404
+  },
+  {
+   "n": 10,
+   "label": "9",
+   "image": "https://iiif.archive.org/image/iiif/3/laspalabrascondenan.pdf-1%2Flaspalabrascondenan.pdf-1_jp2.zip%2Flaspalabrascondenan.pdf-1_jp2%2Flaspalabrascondenan.pdf-1_0009.jp2",
+   "width": 993,
+   "height": 1404
+  },
+  {
+   "n": 11,
+   "label": "10",
+   "image": "https://iiif.archive.org/image/iiif/3/laspalabrascondenan.pdf-1%2Flaspalabrascondenan.pdf-1_jp2.zip%2Flaspalabrascondenan.pdf-1_jp2%2Flaspalabrascondenan.pdf-1_0010.jp2",
+   "width": 993,
+   "height": 1404
+  },
+  {
+   "n": 12,
+   "label": "11",
+   "image": "https://iiif.archive.org/image/iiif/3/laspalabrascondenan.pdf-1%2Flaspalabrascondenan.pdf-1_jp2.zip%2Flaspalabrascondenan.pdf-1_jp2%2Flaspalabrascondenan.pdf-1_0011.jp2",
+   "width": 993,
+   "height": 1404
+  },
+  {
+   "n": 13,
+   "label": "12",
+   "image": "https://iiif.archive.org/image/iiif/3/laspalabrascondenan.pdf-1%2Flaspalabrascondenan.pdf-1_jp2.zip%2Flaspalabrascondenan.pdf-1_jp2%2Flaspalabrascondenan.pdf-1_0012.jp2",
+   "width": 993,
+   "height": 1404
+  },
+  {
+   "n": 14,
+   "label": "13",
+   "image": "https://iiif.archive.org/image/iiif/3/laspalabrascondenan.pdf-1%2Flaspalabrascondenan.pdf-1_jp2.zip%2Flaspalabrascondenan.pdf-1_jp2%2Flaspalabrascondenan.pdf-1_0013.jp2",
+   "width": 993,
+   "height": 1404
+  },
+  {
+   "n": 15,
+   "label": "14",
+   "image": "https://iiif.archive.org/image/iiif/3/laspalabrascondenan.pdf-1%2Flaspalabrascondenan.pdf-1_jp2.zip%2Flaspalabrascondenan.pdf-1_jp2%2Flaspalabrascondenan.pdf-1_0014.jp2",
+   "width": 993,
+   "height": 1404
+  },
+  {
+   "n": 16,
+   "label": "15",
+   "image": "https://iiif.archive.org/image/iiif/3/laspalabrascondenan.pdf-1%2Flaspalabrascondenan.pdf-1_jp2.zip%2Flaspalabrascondenan.pdf-1_jp2%2Flaspalabrascondenan.pdf-1_0015.jp2",
+   "width": 993,
+   "height": 1404
+  },
+  {
+   "n": 17,
+   "label": "16",
+   "image": "https://iiif.archive.org/image/iiif/3/laspalabrascondenan.pdf-1%2Flaspalabrascondenan.pdf-1_jp2.zip%2Flaspalabrascondenan.pdf-1_jp2%2Flaspalabrascondenan.pdf-1_0016.jp2",
+   "width": 993,
+   "height": 1404
+  },
+  {
+   "n": 18,
+   "label": "17",
+   "image": "https://iiif.archive.org/image/iiif/3/laspalabrascondenan.pdf-1%2Flaspalabrascondenan.pdf-1_jp2.zip%2Flaspalabrascondenan.pdf-1_jp2%2Flaspalabrascondenan.pdf-1_0017.jp2",
+   "width": 993,
+   "height": 1404
+  },
+  {
+   "n": 19,
+   "label": "18",
+   "image": "https://iiif.archive.org/image/iiif/3/laspalabrascondenan.pdf-1%2Flaspalabrascondenan.pdf-1_jp2.zip%2Flaspalabrascondenan.pdf-1_jp2%2Flaspalabrascondenan.pdf-1_0018.jp2",
+   "width": 993,
+   "height": 1404
+  },
+  {
+   "n": 20,
+   "label": "19",
+   "image": "https://iiif.archive.org/image/iiif/3/laspalabrascondenan.pdf-1%2Flaspalabrascondenan.pdf-1_jp2.zip%2Flaspalabrascondenan.pdf-1_jp2%2Flaspalabrascondenan.pdf-1_0019.jp2",
+   "width": 993,
+   "height": 1404
+  }
+ ],
+ "batches": {
+  "0": {
+   "language": "es",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "The metadata describes it as a self-published collection of comics and art about recovering from heartbreak."
+   },
+   "topics": [
+    "Art & Comics"
+   ],
+   "vibes": [
+    "melancholy",
+    "weird",
+    "earnest"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "",
+    "evidence": []
+   },
+   "facts": [],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "1": "LAS PALBRAS CONDENAN [small drawing] AL CORAZON ENFERMO",
+    "2": "[drawing of a surreal mushroom-like structure with a yellow sun above]",
+    "3": "[drawing of a red and yellow abstract figure with pseudo-hieroglyphic text boxes]",
+    "4": "[drawing of a multi-armed red figure standing on a circular base with red dots floating around]",
+    "5": "[drawing of three red square-like objects with descending red droplets against a pink and white background framed in black]",
+    "6": "[drawing of three hanging red shapes with falling red droplets against a white background framed in black]"
+   }
+  },
+  "1": {
+   "language": "es",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is an independent zine featuring comics and artwork."
+   },
+   "topics": [
+    "Art & Comics",
+    "Poetry & Lit"
+   ],
+   "vibes": [
+    "melancholy",
+    "weird"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "",
+    "evidence": []
+   },
+   "facts": [],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "7": "[painting of abstract gray texture with a red square in the upper right]",
+    "8": "[abstract watercolor painting with organic shapes in various colors]",
+    "9": "[abstract watercolor painting featuring overlapping colorful shapes and lines]",
+    "10": "[abstract watercolor painting with layered undulating forms]",
+    "11": "[watercolor painting of curved rainbow arches and organic shapes]",
+    "12": "[panel 1] El alfabeto no sirve para nada\n[panel 2] Es que nació muerta, pobre lengua"
+   }
+  },
+  "2": {
+   "language": "es",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "The metadata identifies this item as a comic and art fanzine."
+   },
+   "topics": [
+    "Art & Comics",
+    "Personal & Diary"
+   ],
+   "vibes": [
+    "melancholy",
+    "weird",
+    "dreamy"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "",
+    "evidence": []
+   },
+   "facts": [],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "13": "[top panel: landscape with sun, clouds, and text bubble] Y hasta sopa la hicieron [bottom panel: landscape with sun, clouds, and text bubble] Ni las eles defaron",
+    "14": "[top panel] Evtonches, _|x [mo thieren xantar?, se xamaron su propia tymba [bottom panel] Evtonches, .|thu|",
+    "15": "[top panel with a psychedelic creature and speech bubble] En las noches la placenta del universo me transmuta las marea de mis ojos y quedo atónito [bottom panel with abstract shape and speech bubble] Dios a veces me mira de reojo y no puedo evitar desaparecer entre el todo",
+    "16": "[top panel with creature and speech bubble] Yo sé que cuando apoyo mi mano sobre el viento el universo cambia [bottom panel with planet and speech bubble] Pero sé que no puedo hacer nada para cambiar todo lo que me gustaría cambiar",
+    "17": "[top panel with hands, sun, and speech bubble] Por eso mismo lo intento todo, todos los días [bottom panel with two people sitting at a table, speech bubbles] Y CONTAME VOS, ¿CÓMO ESTÁS? / BIEN, NO ME QUEJO",
+    "18": "[page with black background, drawing of a melting face, and a speech bubble] LLORA COMO SI NADIE TE VIERA"
+   }
+  },
+  "3": {
+   "language": "spa",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is a self-published small-press comic zine by Gabrielx Bxgx."
+   },
+   "topics": [
+    "Art & Comics",
+    "Personal & Diary"
+   ],
+   "vibes": [
+    "weird",
+    "earnest",
+    "dreamy"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "",
+    "evidence": []
+   },
+   "facts": [
+    "page 20: Gabrielx Bxgx is credited as maker or author."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "19": "[comic with three panels containing abstract colorful psychedelic illustrations and speech bubbles] Hoy ya no me importa sentirme fuerte, deje la competencia tambien, ya no compito conmigo mismo [second panel] Hoy solo me trato con palabras suaves, sé que mi fuerza está en mi resiliencia infinita [third panel] Que demuestro al pensar que todavía puede haber algo bueno allá afuera",
+    "20": "Rivadavia ABC [logo] [box with] 50 HOJAS LISAS [end box] Gabrielx Bxgx"
+   }
+  }
+ },
+ "synthesis": {
+  "is_zine": {
+   "verdict": "zine",
+   "reason": "It is a self-published collection of comics and art by Gabrielx Bxgx."
+  },
+  "topics": [
+   "Art & Comics",
+   "Personal & Diary"
+  ],
+  "vibes": [
+   "melancholy",
+   "weird",
+   "earnest"
+  ],
+  "origin": {
+   "publisher": "",
+   "collective": "",
+   "city": "",
+   "country": "",
+   "year": ""
+  },
+  "original_language": "es",
+  "description_en": "A self-published collection of comics and artwork about recovering from a broken heart caused by years of abuse.",
+  "about_en": "This zine is a collection of comics and artwork created by Gabrielx Bxgx. It explores themes of recovering from a heart broken by years of abuse through actions and words.",
+  "description_original": "Una recopilación de cómics e ilustraciones creada por Gabrielx Bxgx sobre la recuperación de un corazón roto por años de abuso.",
+  "about_original": "Este fanzine es una recopilación de cómics y arte creada por Gabrielx Bxgx. Explora la temática de la recuperación de un corazón roto por años de abuso a través de acciones y palabras.",
+  "ungrounded_dropped": []
+ },
+ "translations": {
+  "en": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "WORDS CONDEMN [small drawing] THE SICK HEART",
+      "2": "[drawing of a surreal mushroom-like structure with a yellow sun above]",
+      "3": "[drawing of a red and yellow abstract figure with pseudo-hieroglyphic text boxes]",
+      "4": "[drawing of a multi-armed red figure standing on a circular base with red dots floating around]",
+      "5": "[drawing of three red square-like objects with descending red droplets against a pink and white background framed in black]",
+      "6": "[drawing of three hanging red shapes with falling red droplets against a white background framed in black]",
+      "7": "[painting of abstract gray texture with a red square in the upper right]",
+      "8": "[abstract watercolor painting with organic shapes in various colors]",
+      "9": "[abstract watercolor painting featuring overlapping colorful shapes and lines]",
+      "10": "[abstract watercolor painting with layered undulating forms]",
+      "11": "[watercolor painting of curved rainbow arches and organic shapes]",
+      "12": "[panel 1] The alphabet is useless\n[panel 2] It's just that it was born dead, poor tongue",
+      "13": "[top panel: landscape with sun, clouds, and text bubble] And they even made soup out of it [bottom panel: landscape with sun, clouds, and text bubble] They didn't even leave the Ls",
+      "14": "[top panel] Then, _|x [mo thieren xantar?, they dug their own tymba [bottom panel] Then, .|thu|",
+      "15": "[top panel with a psychedelic creature and speech bubble] At night the placenta of the universe transmutes the tides of my eyes and I am left astonished [bottom panel with abstract shape and speech bubble] God sometimes glances at me sideways and I can't help but disappear into the all",
+      "16": "[top panel with creature and speech bubble] I know that when I rest my hand on the wind the universe changes [bottom panel with planet and speech bubble] But I know I can't do anything to change everything I'd like to change",
+      "17": "[top panel with hands, sun, and speech bubble] That's exactly why I try everything, every day [bottom panel with two people sitting at a table, speech bubbles] AND TELL ME, HOW ARE YOU? / GOOD, CAN'T COMPLAIN",
+      "18": "[page with black background, drawing of a melting face, and a speech bubble] CRY LIKE NOBODY IS WATCHING",
+      "19": "[comic with three panels containing abstract colorful psychedelic illustrations and speech bubbles] Today I no longer care about feeling strong, I quit the competition too, I no longer compete with myself [second panel] Today I only treat myself with gentle words, I know my strength is in my infinite resilience [third panel] Which I show by thinking there can still be something good out there",
+      "20": "Rivadavia ABC [logo] [box with] 50 PLAIN SHEETS [end box] Gabrielx Bxgx"
+     }
+    }
+   }
+  },
+  "pt": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "AS PALAVRAS CONDENAM [small drawing] AO CORAÇÃO DOENTE",
+      "2": "[drawing of a surreal mushroom-like structure with a yellow sun above]",
+      "3": "[drawing of a red and yellow abstract figure with pseudo-hieroglyphic text boxes]",
+      "4": "[drawing of a multi-armed red figure standing on a circular base with red dots floating around]",
+      "5": "[drawing of three red square-like objects with descending red droplets against a pink and white background framed in black]",
+      "6": "[drawing of three hanging red shapes with falling red droplets against a white background framed in black]",
+      "7": "[painting of abstract gray texture with a red square in the upper right]",
+      "8": "[abstract watercolor painting with organic shapes in various colors]",
+      "9": "[abstract watercolor painting featuring overlapping colorful shapes and lines]",
+      "10": "[abstract watercolor painting with layered undulating forms]",
+      "11": "[watercolor painting of curved rainbow arches and organic shapes]",
+      "12": "[panel 1] O alfabeto não serve para nada\n[panel 2] É que nasceu morta, pobre língua",
+      "13": "[top panel: landscape with sun, clouds, and text bubble] E até sopa fizeram dela [bottom panel: landscape with sun, clouds, and text bubble] Nem as letras deixaram",
+      "14": "[top panel] Então, _|x [mo thieren xantar?, se xamaron su propia tymba [bottom panel] Então, .|thu|",
+      "15": "[top panel with a psychedelic creature and speech bubble] Às noites a placenta do universo me transmuta a maré dos meus olhos e fico estupefato [bottom panel with abstract shape and speech bubble] Deus às vezes me olha de soslaio e não consigo evitar desaparecer entre o todo",
+      "16": "[top panel with creature and speech bubble] Eu sei que quando apoio minha mão sobre o vento o universo muda [bottom panel with planet and speech bubble] Mas sei que não posso fazer nada para mudar tudo o que gostaria de mudar",
+      "17": "[top panel with hands, sun, and speech bubble] Por isso mesmo eu tento de tudo, todos os dias [bottom panel with two people sitting at a table, speech bubbles] E ME CONTA AÍ, COMO VOCÊ ESTÁ? / BEM, NÃO ME RECLAMO",
+      "18": "[page with black background, drawing of a melting face, and a speech bubble] CHORA COMO SE NINGUÉM TE VISSE",
+      "19": "[comic with three panels containing abstract colorful psychedelic illustrations and speech bubbles] Hoje já não me importa me sentir forte, deixei a competição também, já não compito comigo mesmo [second panel] Hoje só me trato com palavras suaves, sei que minha força está na minha resiliência infinita [third panel] Que demonstro ao pensar que ainda pode haver algo bom lá fora",
+      "20": "Rivadavia ABC [logo] [box with] 50 FOLHAS LISAS [end box] Gabrielx Bxgx"
+     }
+    }
+   }
+  },
+  "fr": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   ],
+   "done": {}
+  }
+ },
+ "requests_used": 9,
+ "updated_at": "2026-12-06T22:02:23+00:00",
+ "flags": [],
+ "screen": {
+  "hate": {
+   "found": false,
+   "reason": ""
+  },
+  "right_wing": {
+   "found": false,
+   "reason": ""
+  }
+ },
+ "notes": {
+  "es": {
+   "description": "Una colección autogestionada de cómics e ilustraciones sobre cómo recuperarse de un corazón roto causado por años de abuso.",
+   "about": "Este fanzine es una colección de cómics e ilustraciones creados por Gabrielx Bxgx. Explora temas sobre la recuperación de un corazón roto por años de abuso a través de acciones y palabras."
+  },
+  "pt": {
+   "description": "Uma coleção independente de banda desenhada e arte sobre como recuperar de um coração partido causado por anos de abuso.",
+   "about": "Este zine é uma coleção de banda desenhada e arte criada por Gabrielx Bxgx. Explora temas de recuperação de um coração partido por anos de abuso através de ações e palavras."
+  },
+  "fr": {
+   "description": "Une collection auto-éditée de bandes dessinées et d'œuvres d'art sur la guérison d'un cœur brisé par des années de violence.",
+   "about": "Ce fanzine est une collection de bandes dessinées et d'œuvres d'art créée par Gabrielx Bxgx. Il explore les thèmes de la guérison d'un cœur brisé par des années de violence à travers des actions et des mots."
+  },
+  "de": {
+   "description": "Eine selbstverlegte Sammlung von Comics und Kunstwerken über die Genesung von einem gebrochenen Herzen, das durch jahrelangen Missbrauch verursacht wurde.",
+   "about": "Dieses Zine ist eine Sammlung von Comics und Kunstwerken von Gabrielx Bxgx. Es erforscht Themen der Genesung von einem durch jahrelangen Missbrauch gebrochenen Herzen durch Taten und Worte."
+  },
+  "it": {
+   "description": "Una raccolta indipendente di fumetti e opere d'arte sul recupero da un cuore spezzato causato da anni di abusi.",
+   "about": "Questa zine è una raccolta di fumetti e opere d'arte creata da Gabrielx Bxgx. Esplora i temi della guarigione da un cuore spezzato da anni di abusi attraverso azioni e parole."
+  },
+  "ja": {
+   "description": "何年もの虐待によって傷ついた心の癒やしを描いた、自主制作の漫画とアートのコレクション。",
+   "about": "このジンはGabrielx Bxgxによって作られた漫画とアートのコレクションです。行動と言葉を通じて、長年の虐待で傷ついた心を癒やすテーマを掘り下げています。"
+  },
+  "zh": {
+   "description": "一本关于从多年的虐待造成的伤心中恢复的自制漫画和艺术作品集。",
+   "about": "这本杂志是由 Gabrielx Bxgx 创作的漫画和艺术作品集。它通过行动和言语探讨了从多年的虐待所造成的伤心中恢复的主题。"
+  },
+  "ko": {
+   "description": "수년간의 학대로 상처받은 마음을 치유하는 과정을 담은 독립 출판 만화 및 아트 콜렉션.",
+   "about": "이 진은 Gabrielx Bxgx가 만든 만화와 예술 작품 모음입니다. 행동과 말을 통해 수년간의 학대로 부서진 마음을 치유하는 주제를 탐구합니다."
+  },
+  "ar": {
+   "description": "مجموعة ذاتية النشر من القصص المصورة والWorks الفنية حول التعافي من قلب مكسور بسبب سنوات من الإساءة.",
+   "about": "هذه المجلة هي مجموعة من القصص المصورة والأعمال الفنية التي أنشأتها Gabrielx Bxgx. وهي تستكشف مواضيع التعافي من قلب مكسور بسبب سنوات من الإساءة من خلال الأفعال والكلمات."
+  }
+ }
+}
