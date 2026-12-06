@@ -1,6 +1,6 @@
 {
  "id": "bts-3.ebook",
- "status": "translating",
+ "status": "failed",
  "started_at": "2026-11-30T17:29:20+00:00",
  "entry": {
   "id": "bts-3.ebook",
@@ -1004,8 +1004,8 @@
   "ungrounded_dropped": []
  },
  "translations": {},
- "requests_used": 21,
- "updated_at": "2026-12-05T03:17:03+00:00",
+ "requests_used": 22,
+ "updated_at": "2026-12-06T03:12:05+00:00",
  "past_errors": [
   {
    "read:0": [
@@ -1039,7 +1039,8 @@
  "errors": {
   "screen": [
    "2026-12-04T21:59:46+00:00 ValueError: Gemini blocked the reply (block_reason=BlockedReason.PROHIBITED_CONTENT, finish_reason=None)",
-   "2026-12-05T03:17:03+00:00 ValueError: Gemini blocked the reply (block_reason=BlockedReason.PROHIBITED_CONTENT, finish_reason=None)"
+   "2026-12-05T03:17:03+00:00 ValueError: Gemini blocked the reply (block_reason=BlockedReason.PROHIBITED_CONTENT, finish_reason=None)",
+   "2026-12-06T03:12:05+00:00 ValueError: Gemini blocked the reply (block_reason=BlockedReason.PROHIBITED_CONTENT, finish_reason=None)"
   ]
  }
 }

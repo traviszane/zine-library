@@ -1,39 +1,40 @@
 {
-  "qualified": 1724,
-  "rejected": 3210,
+  "qualified": 1848,
+  "rejected": 3486,
   "by_license": {
-    "Public Domain Mark": 468,
-    "CC BY-NC-SA 4.0": 390,
-    "CC0 1.0 (public domain dedication)": 321,
-    "CC BY-NC 4.0": 167,
-    "CC BY-SA 4.0": 105,
-    "CC BY-NC-SA 3.0": 78,
-    "CC BY 4.0": 62,
-    "CC BY 3.0": 62,
-    "CC BY-NC 3.0": 38,
-    "CC BY-SA 3.0": 25,
+    "Public Domain Mark": 504,
+    "CC BY-NC-SA 4.0": 420,
+    "CC0 1.0 (public domain dedication)": 340,
+    "CC BY-NC 4.0": 179,
+    "CC BY-SA 4.0": 123,
+    "CC BY-NC-SA 3.0": 81,
+    "CC BY 4.0": 64,
+    "CC BY 3.0": 63,
+    "CC BY-NC 3.0": 40,
+    "CC BY-SA 3.0": 26,
     "CC BY-NC-SA 2.5": 5,
     "CC BY 2.0": 2,
     "CC BY-SA 2.5": 1
   },
   "by_country": {
-    "(unknown)": 1640,
+    "(unknown)": 1763,
     "Argentina": 75,
     "United States": 4,
     "Canada": 2,
     "Mexico": 1,
     "Uruguay": 1,
-    "United Kingdom": 1
+    "United Kingdom": 1,
+    "Indonesia": 1
   },
   "by_language": {
-    "English": 828,
-    "(unknown)": 300,
-    "Spanish": 263,
-    "Indonesian": 103,
+    "English": 904,
+    "(unknown)": 313,
+    "Spanish": 279,
+    "Indonesian": 112,
     "Catalan": 51,
-    "Italian": 31,
+    "Portuguese": 34,
+    "Italian": 33,
     "German": 30,
-    "Portuguese": 29,
     "Ukrainian": 20,
     "French": 10,
     "Polish": 8,
@@ -50,14 +51,16 @@
     "Modern Greek (1453-)": 2,
     "Japanese": 2,
     "Dutch": 2,
+    "Swedish": 2,
     "Tibetan": 1,
     "Basque": 1,
     "Korean": 1,
     "Malay (macrolanguage)": 1,
     "Hu": 1,
-    "Swedish": 1,
     "Friulian": 1,
-    "Bosnian": 1
+    "Bosnian": 1,
+    "Slovenian": 1,
+    "Galician": 1
   },
   "flagged_for_review": [
     {
@@ -248,34 +251,42 @@
       "flags": [
         "license: jurisdiction-ported license (ro); check its terms"
       ]
+    },
+    {
+      "id": "ZinesInTheAcademicLibrary-ALiteratureReview",
+      "title": "Zines in The Academic Library - A Literature Review",
+      "flags": [
+        "license: jurisdiction-ported license (us); check its terms"
+      ]
     }
   ],
   "rejection_reasons": {
-    "NoDerivatives license": 2550,
-    "page count outside 4-80": 450,
-    "no IIIF manifest": 125,
+    "NoDerivatives license": 2781,
+    "page count outside 4-80": 482,
+    "no IIIF manifest": 138,
     "non-zine term": 46,
     "unknown Creative Commons license type": 34,
     "IIIF page image did not load": 5
   },
   "this_run": {
-    "rejected: NoDerivatives license": 233,
-    "accepted": 129,
-    "rejected: page count 2 outside 4-80": 5,
-    "rejected: page count 1 outside 4-80": 8,
-    "rejected: page count 92 outside 4-80": 1,
+    "rejected: NoDerivatives license": 231,
+    "accepted": 124,
     "rejected: no IIIF manifest": 13,
-    "rejected: page count 122 outside 4-80": 1,
-    "rejected: page count 104 outside 4-80": 1,
-    "rejected: page count 88 outside 4-80": 1,
-    "rejected: page count 100 outside 4-80": 1,
-    "rejected: page count 358 outside 4-80": 1,
-    "rejected: unknown Creative Commons license type": 2,
-    "rejected: page count 114 outside 4-80": 1,
-    "rejected: page count 3 outside 4-80": 1,
+    "rejected: page count 386 outside 4-80": 1,
+    "rejected: page count 1 outside 4-80": 16,
+    "rejected: page count 218 outside 4-80": 1,
+    "rejected: page count 378 outside 4-80": 1,
+    "rejected: page count 306 outside 4-80": 1,
+    "rejected: page count 84 outside 4-80": 1,
+    "rejected: page count 86 outside 4-80": 2,
+    "rejected: page count 2 outside 4-80": 3,
     "rejected: page count 82 outside 4-80": 1,
-    "rejected: page count 102 outside 4-80": 1
+    "rejected: page count 320 outside 4-80": 1,
+    "rejected: page count 104 outside 4-80": 1,
+    "rejected: page count 3 outside 4-80": 1,
+    "rejected: page count 81 outside 4-80": 1,
+    "rejected: page count 492 outside 4-80": 1
   },
-  "ia_requests_this_run": 358,
-  "generated_at": "2026-12-05T21:50:18+00:00"
+  "ia_requests_this_run": 357,
+  "generated_at": "2026-12-06T03:12:05+00:00"
 }

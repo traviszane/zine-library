@@ -1,0 +1,198 @@
+{
+ "id": "do-whatever-you-want-dwyw-issue-6",
+ "status": "translating",
+ "started_at": "2026-12-06T03:17:13+00:00",
+ "entry": {
+  "id": "do-whatever-you-want-dwyw-issue-6",
+  "title": "Do Whatever You Want (DWYW), Issue 6",
+  "maker": "Liberationist111",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "en",
+  "language_raw": "eng",
+  "year": "2023",
+  "date_raw": "2023-09-02T00:00:00Z",
+  "license": {
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "code": "by-sa",
+   "name": "CC BY-SA 4.0",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/do-whatever-you-want-dwyw-issue-6",
+  "manifest_url": "https://iiif.archive.org/iiif/3/do-whatever-you-want-dwyw-issue-6/manifest.json",
+  "page_count": 4,
+  "subjects": [
+   "youth rights",
+   "youth liberation",
+   "youth slavery",
+   "human rights",
+   "privacy"
+  ],
+  "collections": [
+   "zines_inbox",
+   "zines",
+   "fav-liberationist111"
+  ],
+  "description_raw": "The sixth issue of Do Whatever You Want (DWYW), a youth liberationist zine whose audience is youth ages 0-17. Common themes include youth rights, youth liberation, and that youth are people too. An uplifting zine full of inspiration and empowerment for youth. Great to bring to your high school, middle school, elementary school, or pre-K. ",
+  "flags": [],
+  "collected_at": "2026-12-01T10:14:31+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/do-whatever-you-want-dwyw-issue-6%2FDo%20Whatever%20You%20Want%20(DWYW)%2C%20Issue%206_jp2.zip%2FDo%20Whatever%20You%20Want%20(DWYW)%2C%20Issue%206_jp2%2FDo%20Whatever%20You%20Want%20(DWYW)%2C%20Issue%206_0000.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/do-whatever-you-want-dwyw-issue-6%2FDo%20Whatever%20You%20Want%20(DWYW)%2C%20Issue%206_jp2.zip%2FDo%20Whatever%20You%20Want%20(DWYW)%2C%20Issue%206_jp2%2FDo%20Whatever%20You%20Want%20(DWYW)%2C%20Issue%206_0001.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/do-whatever-you-want-dwyw-issue-6%2FDo%20Whatever%20You%20Want%20(DWYW)%2C%20Issue%206_jp2.zip%2FDo%20Whatever%20You%20Want%20(DWYW)%2C%20Issue%206_jp2%2FDo%20Whatever%20You%20Want%20(DWYW)%2C%20Issue%206_0002.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/do-whatever-you-want-dwyw-issue-6%2FDo%20Whatever%20You%20Want%20(DWYW)%2C%20Issue%206_jp2.zip%2FDo%20Whatever%20You%20Want%20(DWYW)%2C%20Issue%206_jp2%2FDo%20Whatever%20You%20Want%20(DWYW)%2C%20Issue%206_0003.jp2",
+   "width": 2550,
+   "height": 3301
+  }
+ ],
+ "batches": {
+  "0": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "This is an independently published political zine focusing on youth liberation."
+   },
+   "topics": [
+    "Politics & DIY",
+    "Personal & Diary"
+   ],
+   "vibes": [
+    "urgent",
+    "defiant",
+    "earnest"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "2023",
+    "evidence": [
+     "metadata: 'year': '2023'"
+    ]
+   },
+   "facts": [
+    "The publication is Issue 6 of Do Whatever You Want (DWYW) (metadata)."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "1": "*Like all my works, you will need to have read The Dictator's Handbook by Bruce Bueno de Mesquita and Alastair Smith, to understand the messages that follow.\nAlso, a reminder that the definition of youth used here is people under the age of\nmajority. In the US, that's people ages 0-17.\n\n*You might also want to read The 48 Laws of Power, by Robert Greene; Influence:\nThe Psychology of Curing, by Robert Cialdini; Our Masters' Voices: The\nLanguage and Body-language of Politics, by Max Atkinson; and Power: Why Some\nPeople Have It and Others Don't, by Jeffrey Pfeffer. These books will help you gain a\ndeeper understanding of youth liberation and how parents oppress their kids. These\nbooks will also be instrumental in helping you come up with strategies to avoid\ngetting hurt by your parents, band together against the school system, and\norganize and protest safely and effectively.\n\nSpecific Protest Methods for Specific Policies\n\nFor abolishing compulsory schooling, the best method of protest is the school strike.\nThis is where students simply refuse to go to school. Schools require students to\nattend to receive funding from the state. If students don't go, schools run out of\nmoney and have to shut down. Long-term (more than one year) school strikes are\nvery effective; gather a large number of students and simply decide not to go. If you\nwant, go out into the streets and protest with signs, but it is more effective to\nsimply scatter in groups of twos and threes. If you protest in a large group, truancy\nofficers will simply arrest you because you are easy to find. Tracking down and\napprehending each protestor individually costs more money than arresting some\nprotestors in a big group to get the rest to go back to school. In the long term, the\ncosts of tracking down hundreds or thousands of individual students every day for\neach school are too much for the state to maintain good PR, and that will lead to\nvoter pressure to abolish compulsory schooling. When you scatter, go down to a\ncoffee shop or a fast food place, or go eat somewhere quiet and deserted. You\nmight simply walk the town and enjoy your free time since you'll have seven or\neight hours to wait. Since you are going to be away from school for the whole school\nday, pack lunch and water, as well as an extra meal or two. If you can, bring extra\nsnacks for other students to maintain the energy level of the protest. Of course, this\n\"bleeding out\" strike method, where you bleed the school dry of funds by refusing\nto attend, only works in states where attendance is linked to funding. In other states\nand countries, funding is linked to enrollment. In this case, the traditional mass\ntake-to-the-streets protest and a mass refusal to go to school will be effective in\nbringing down schools in the long term (more than one year).\n\nFor the right to vote from birth, the best method of protesting is the traditional take-\nto-the-streets protest. It's best to group up to make sure that you're visible, and\nmake large signs that are easily readable from a distance. If you can, try to find a t-\nshirt or merchandise sponsor for the event that is willing to foot the bill for t-shirts",
+    "2": "with slogans. Otherwise, pooling money for t-shirts may be a good idea. If you are\nshort on cash, pick a particular color for your protest and have everyone wear the\nsame color. This way, you are easily identifiable, and protestors and watchers alike\nhave a way to visually link the color to your aim of the right to vote from birth.\nAgain, this protest movement will have to go on for more than one year; plan to\nswitch up the cities and schools so that you protest at different times. This way,\neach school can have protests a couple times a month, but large-scale protests\noccur every day. If students are up to it, they should be welcomed to join protests\nmore often than they are regularly scheduled.\n\nFor the right to eat at restaurants that have an age limit, sit-ins at restaurants are\nthe most effective. This protest will hinder revenue until youth are allowed to order\nfrom the restaurant, while bringing the promise of higher revenue when the policies\nare changed to include patrons of all ages. Not only does it put pressure on\nrestaurant owners to change their policies to remove age limits, but it is also a\nsubtle reminder of the civil rights movement in the 1950s and 1960s. Organizers\nshould train youth protestors in nonviolence to avoid getting into fights with\nrestaurant bouncers or police who come to arrest them or escort them off\nrestaurant premises. This method is designed to work in the short term but can also\nwork in the long term. Restaurants will lose a lot of money in the short term, and\nmany may go under if they refuse to heed the demands of protestors.\n\nIn the absence of a specific protest method, protesting in the street is the best\nmethod. Sometimes, the specific protest methods that people come up with may\nnot be the best; protesting in the street is a tried and true method that is\nguaranteed to work. When in doubt, taking to the streets to protest is guaranteed to\nbe effective. Protesting in the streets is designed to be a long-term strategy in\nwhich youth must protest for more than one year for change to occur. Sometimes, it\nmay take seven to ten years of protesting, such as during the civil rights movement.\n\nParent Stalking Programs\nOne type of program that should be outlawed is what we call a \"parent stalking\nprogram,\" a program designed to tell a parent where a kid is, lock their phone,\nprevent them from accessing certain programs, or censor their internet. These\nprograms give parents the power of the panopticon over their children, taking away\ntheir fundamental right to privacy. Of course, this behavior by parents is to be\nexpected, and that is exactly why it should be stamped out. Parents are slavers, the\nproperty owners of children. To repeat, they own their kids as human property, and\nthat absolute power makes them both extremely paranoid and extremely\ncontrolling. These programs will continue to grow in both scope and thoroughness\nuntil there is nowhere on the internet where a youth can go without their parents'\nknowledge.",
+    "3": "Massive fines should be charged to tech company CEOs and members of the board\nof directors who have apps that allow parents to surveil and control youths' digital\nlives. By charging hefty fines to CEOs, directors on company boards, and senior\nmanagement, these leaders will quickly remove these apps from their app stores\nand programs from the web. This policy will turn the self-interest of corporate\nleaders into a force that drives parent stalking programs off the market.\n\nApp features that control content based on age and maturity level must also be\nbanned so that kids may have access to the entirety of human knowledge. This ban\nmust include app features that use proxies for age and maturity level, like \"NSFW\"\nand \"Content Warning.\"\n\nYou Don't Have to be Anything When You Grow Up\n\nOne of the ways that parents control kids is through the use of the question, \"What\ndo you want to be when you grow up?\" This seemingly innocent question is used to\ntrap kids in tiny boxes where they have to be this or that person. If a kid says they\nwant to be a doctor, suddenly they have to be this or that type of person in order to\nbecome a doctor. Parents use that to control the kid, holding their \"future\" over\ntheir head like a whip to beat them back within a narrow box. If a kid wants to be a\nmarine, then they have to enroll in all sorts of extracurricular sports and do some\nmanual labor provided by the parents, or the parents will say the kid is a failure and\nmistreat them. If the kid wants to be a lawyer, then they are constantly pressured\nto get good grades and do something that won't \"bring shame to the family.\" These\nlittle career boxes, along with that seemingly innocent question, are used to destroy\nboth independent thought and the desire for freedom and autonomy. The truth is\nthat the question \"What do you want to be when you grow up?\" isn't asking you\nwhat you want. It's an information-gathering probe—a form of social warfare\ndisguised as an innocent question. The question encourages kids to share personal\ndetails about themselves so that parents can use them against them. If a kid\ndisobeys, the parent says, \"How are you going to get through medical school if you\ncan't even listen to your parent?\" The parent says, \"How are you going to be a\nmarine when you can't even do a little manual labor?\" \"How are\nyou going to be a lawyer when you can't even get good grades?\" They'll never admit\nyou to law school.\" The truth is that parents who ask this question don't care about\ntheir kids' wants; they just need a grain of truth to use as a weapon against them.\n\nYou don't have to be anything when you grow up. You can be nothing; you can be\nan average workaday schmuck who works forty hours a week and shares an\napartment with four roomates. There are plenty of people like that who are happy.\nYou don't have to choose to please your parents; you can wait it out and go with the\nflow. If becoming a doctor or a lawyer seems like a good career when you're in\ncollege, go for it. Wait until you have more information before making a decision.",
+    "4": "Wait until you've done many things for yourself, until you've questioned authority,\nand until you have had years of practice being who you want to be (not as a worker,\nbut as a person). You don't even have to choose a lifelong career; you can switch\nbetween careers if you get bored.\n\nThe most important things about us are not the boxes that other people make for\nus, no matter how highly recommended they are. What matters is not your job, but\nhow you spend your time outside of it. What matters is that you do what you want,\nand what matters is that you have fun. The truth that we should do what we want\nwith our lives is something that kids instinctively know; that truth is also\nbrainwashed out of us through compulsory schooling and years of obedience. By the\ntime a kid graduates high school, their original intention to do whatever they want\nhas been forgotten. But kids don't have to forget; they don't have to answer the\nquestion; they don't have to succumb to the pressure to fit inside a box. Be wild, be\nobnoxious, be loud, be lazy, be hardworking, be impatient, be stupid, be polite, and\nbe whoever you want to be at whatever time you want. You have a human right to\nbodily autonomy; your future is your own, and no one is entitled to know your plans\nor lack thereof."
+   }
+  }
+ },
+ "synthesis": {
+  "is_zine": {
+   "verdict": "zine",
+   "reason": "This is an independently published political zine focusing on youth liberation."
+  },
+  "topics": [
+   "Politics & DIY",
+   "Personal & Diary"
+  ],
+  "vibes": [
+   "urgent",
+   "defiant",
+   "earnest"
+  ],
+  "origin": {
+   "publisher": "",
+   "collective": "",
+   "city": "",
+   "country": "",
+   "year": "2023"
+  },
+  "original_language": "en",
+  "description_en": "Issue six of Do Whatever You Want (DWYW), a youth liberationist zine providing empowerment and protest strategies.",
+  "about_en": "Released in 2023 as the sixth issue of Do Whatever You Want (DWYW), this zine is crafted for youth ages 0-17. It focuses heavily on youth liberation, privacy, and rights, offering guidance on school strikes and resisting parental control.",
+  "description_original": "",
+  "about_original": "",
+  "ungrounded_dropped": []
+ },
+ "translations": {},
+ "requests_used": 4,
+ "updated_at": "2026-12-06T03:17:43+00:00",
+ "flags": [],
+ "screen": {
+  "hate": {
+   "found": false,
+   "reason": ""
+  },
+  "right_wing": {
+   "found": false,
+   "reason": ""
+  }
+ },
+ "notes": {
+  "es": {
+   "description": "El número seis de Do Whatever You Want (DWYW), un fanzine de liberación juvenil que ofrece estrategias de empoderamiento y protesta.",
+   "about": "Publicado en 2023 como el sexto número de Do Whatever You Want (DWYW), este fanzine está diseñado para jóvenes de 0 a 17 años. Se centra fuertemente en la liberación, la privacidad y los derechos de la juventud, ofreciendo orientación sobre huelgas escolares y cómo resistir el control parental."
+  },
+  "pt": {
+   "description": "A sexta edição de Do Whatever You Want (DWYW), um zine de libertação jovem que oferece estratégias de empoderamento e protesto.",
+   "about": "Lançado em 2023 como a sexta edição de Do Whatever You Want (DWYW), este zine é feito para jovens de 0 a 17 anos. Ele foca bastante na libertação, privacidade e direitos dos jovens, oferecendo orientações sobre greves escolares e como resistir ao controle parental."
+  },
+  "fr": {
+   "description": "Le numéro six de Do Whatever You Want (DWYW), un fanzine sur la libération des jeunes qui propose des stratégies d'autonomisation et de protestation.",
+   "about": "Sorti en 2023 en tant que sixième numéro de Do Whatever You Want (DWYW), ce fanzine est conçu pour les jeunes de 0 à 17 ans. Il met l'accent sur la libération, la vie privée et les droits des jeunes, en offrant des conseils sur les grèves scolaires et la résistance au contrôle parental."
+  },
+  "de": {
+   "description": "Nummer sechs von Do Whatever You Want (DWYW), einem Jugendbefreiungs-Zine, das Empowerment- und Proteststrategien bietet.",
+   "about": "Erschienen 2023 als sechste Ausgabe von Do Whatever You Want (DWYW), ist dieses Zine für Jugendliche von 0 bis 17 Jahren gemacht. Es konzentriert sich stark auf Jugendbefreiung, Privatsphäre und Rechte und bietet Anleitung zu Schulstreiks und dem Widerstand gegen elterliche Kontrolle."
+  },
+  "it": {
+   "description": "Il numero sei di Do Whatever You Want (DWYW), una fanzine di liberazione giovanile che offre strategie di empowerment e protesta.",
+   "about": "Uscito nel 2023 come sesto numero di Do Whatever You Want (DWYW), questa fanzine è pensata per i giovani dai 0 ai 17 anni. Si concentra molto sulla liberazione giovanile, sulla privacy e sui diritti, offrendo indicazioni sugli scioperi scolastici e su come resistere al controllo genitoriale."
+  },
+  "ja": {
+   "description": "ユース・リベレーション（若者の解放）を掲げ、エンパワーメントとプロテストの戦略を提供するジン『Do Whatever You Want (DWYW)』の第6号です。",
+   "about": "『Do Whatever You Want (DWYW)』の第6号として2023年にリリースされたこのジンは、0〜17歳の若者向けに作られています。若者の解放、プライバシー、権利に強く焦点を当てており、学校でのストライキや親の管理への抵抗についてのガイダンスを提供しています。"
+  },
+  "ko": {
+   "description": "역량 강화 및 저항 전략을 제공하는 청소년 해방 진 'Do Whatever You Want (DWYW)' 제6호입니다.",
+   "about": "2023년에 'Do Whatever You Want (DWYW)'의 6번째 호로 발행된 이 진은 0-17세 청소년을 위해 제작되었습니다. 청소년 해방, 사생활, 권리에 강하게 초점을 맞추어 학교 파업과 부모의 통제에 저항하는 방법에 대한 지침을 제공합니다."
+  },
+  "ar": {
+   "description": "العدد السادس من مجلة Do Whatever You Want (DWYW)، وهي مجلة مستقلة لتحرير الشباب تقدم استراتيجيات للتمكين والاحتجاج.",
+   "about": "صدرت في عام 2023 كعدد سادس من Do Whatever You Want (DWYW)، وقد صُممت هذه المجلة للشباب من سن 0 إلى 17 عاماً. وهي تركز بشكل كبير على تحرير الشباب والخصوصية والحقوق، وتوفر إرشادات بشأن الإضرابات المدرسية ومقاومة سيطرة الأهل."
+  }
+ },
+ "errors": {
+  "notes": [
+   "2026-12-06T03:17:43+00:00 untranslated notes for ['zh']"
+  ]
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "id": "tape-vhs-pocket-zine-maddie-2024",
+ "status": "reading",
+ "started_at": "2026-12-06T03:17:10+00:00",
+ "entry": {
+  "id": "tape-vhs-pocket-zine-maddie-2024",
+  "title": "T.A.P.E. Los Angeles VHS Pocket Zine 2024",
+  "maker": "T.A.P.E. Los Angeles",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "en",
+  "language_raw": "eng",
+  "year": "2024",
+  "date_raw": "2024-01-01T00:00:00Z",
+  "license": {
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "code": "by",
+   "name": "CC BY 4.0",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/tape-vhs-pocket-zine-maddie-2024",
+  "manifest_url": "https://iiif.archive.org/iiif/3/tape-vhs-pocket-zine-maddie-2024/manifest.json",
+  "page_count": 8,
+  "subjects": [
+   "videotape",
+   "VHS",
+   "VHS-C",
+   "Preservation",
+   "Audio Visual Archiving",
+   "Archivist",
+   "Media Archivist",
+   "HDMI",
+   "RCA",
+   "Analog Media"
+  ],
+  "collections": [
+   "zines_inbox",
+   "zines",
+   "fav-ryan_kessler",
+   "fav-sleepyserenade"
+  ],
+  "description_raw": "A zine created by T.A.P.E. Los Angeles about VHS & VHS-C Preservation. T.A.P.E. Los Angeles (Teach, Archive, Preserve, Exhibit) is a non-profit based in Echo Park at Whammy! Analog Media.  TAPE - a Los Angeles-based 501(c)3 nonprofit dedicated to facilitating support for analog media through free digitizing, education, hands-on training, equipment rentals, and volunteer opportunities. Check out our website at https://tapeanalog.org/ or Instagram https://www.instagram.com/tape_losangeles The zine, created by T.A.P.E. volunteer and educator Maddie Kirkwood during a larger project to document the history of videotape, summarizes the most important information about VHS and VHS-C tapes for the public. Learn about the characteristics of VHS versus VHS-C, which was designed for camcorder use. Learn how to use a VHS-C adapter for a standard VCR or how to connect a camcorder to playback tapes. You can also learn how to connect your VCR to your television using an analog-to-HDMI converter so you can watch analog tapes on a digital television. The zine details basic preservation practices to prolong the life of tapes. ",
+  "flags": [],
+  "collected_at": "2026-12-05T21:18:18+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/tape-vhs-pocket-zine-maddie-2024%2FTAPE_VHS_PocketZine_Maddie_2024_jp2.zip%2FTAPE_VHS_PocketZine_Maddie_2024_jp2%2FTAPE_VHS_PocketZine_Maddie_2024_0000.jp2",
+   "width": 1080,
+   "height": 1350
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/tape-vhs-pocket-zine-maddie-2024%2FTAPE_VHS_PocketZine_Maddie_2024_jp2.zip%2FTAPE_VHS_PocketZine_Maddie_2024_jp2%2FTAPE_VHS_PocketZine_Maddie_2024_0001.jp2",
+   "width": 1080,
+   "height": 1350
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/tape-vhs-pocket-zine-maddie-2024%2FTAPE_VHS_PocketZine_Maddie_2024_jp2.zip%2FTAPE_VHS_PocketZine_Maddie_2024_jp2%2FTAPE_VHS_PocketZine_Maddie_2024_0002.jp2",
+   "width": 1080,
+   "height": 1350
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/tape-vhs-pocket-zine-maddie-2024%2FTAPE_VHS_PocketZine_Maddie_2024_jp2.zip%2FTAPE_VHS_PocketZine_Maddie_2024_jp2%2FTAPE_VHS_PocketZine_Maddie_2024_0003.jp2",
+   "width": 1080,
+   "height": 1350
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/tape-vhs-pocket-zine-maddie-2024%2FTAPE_VHS_PocketZine_Maddie_2024_jp2.zip%2FTAPE_VHS_PocketZine_Maddie_2024_jp2%2FTAPE_VHS_PocketZine_Maddie_2024_0004.jp2",
+   "width": 1080,
+   "height": 1350
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/tape-vhs-pocket-zine-maddie-2024%2FTAPE_VHS_PocketZine_Maddie_2024_jp2.zip%2FTAPE_VHS_PocketZine_Maddie_2024_jp2%2FTAPE_VHS_PocketZine_Maddie_2024_0005.jp2",
+   "width": 1080,
+   "height": 1350
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/tape-vhs-pocket-zine-maddie-2024%2FTAPE_VHS_PocketZine_Maddie_2024_jp2.zip%2FTAPE_VHS_PocketZine_Maddie_2024_jp2%2FTAPE_VHS_PocketZine_Maddie_2024_0006.jp2",
+   "width": 1080,
+   "height": 1350
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/tape-vhs-pocket-zine-maddie-2024%2FTAPE_VHS_PocketZine_Maddie_2024_jp2.zip%2FTAPE_VHS_PocketZine_Maddie_2024_jp2%2FTAPE_VHS_PocketZine_Maddie_2024_0007.jp2",
+   "width": 1080,
+   "height": 1350
+  }
+ ],
+ "batches": {},
+ "synthesis": null,
+ "translations": {},
+ "requests_used": 0,
+ "updated_at": "2026-12-06T03:17:13+00:00",
+ "errors": {
+  "fetch": [
+   "2026-12-06T03:17:13+00:00 HTTPStatusError: HTTP 400 for https://iiif.archive.org/image/iiif/3/tape-vhs-pocket-zine-maddie-2024%2FTAPE_VHS_PocketZine_Maddie_2024_jp2.zip%2FTAPE_VHS_PocketZine_Maddie_2024_jp2%2FTAPE_VHS_PocketZine_Maddie_2024_0000.jp2/full/!1400,1400/0/default.jpg"
+  ]
+ }
+}

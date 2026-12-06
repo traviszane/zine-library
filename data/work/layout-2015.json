@@ -1,6 +1,6 @@
 {
  "id": "layout-2015",
- "status": "translating",
+ "status": "done",
  "started_at": "2026-12-05T03:37:53+00:00",
  "entry": {
   "id": "layout-2015",
@@ -832,11 +832,88 @@
      20
     ]
    ],
-   "done": {}
+   "done": {
+    "0": {
+     "texts": {
+      "1": "[collage: trees, flowers, paper doily, and a sun in clouds] [handwritten title] LAY OUT",
+      "2": "[handwritten in yellow highlight] 이번 호에서는 [crossed-out Adobe InDesign logo] [drawing of trees] [handwritten text in thought bubble] 아직 인디자인 안 만져봤음 왜냐면 이 사랑스러운 소프트웨어를 더 깊이 알게 될 날이 분명 올 테니까 근데 인디자인이랑 썸 타기 전에 레이아웃 원칙들이랑 먼저 썸을 타야지 [page number 1]",
+      "3": "타이포그래피 및 편집 디자인(레이아웃이라고도 함)에서의 경험 * 에 따르면, 꼭 이해해야 할 세 가지 원칙이 있음 : [arrows pointing to 1, 2, 3] [box 1] OUT [box 2] LAY [box 3] STAND OUT [arrow down] 편집 디자인을 시각화하는 방법 [arrow down] 시각적 + 언어적 요소를 배치하는 방법 [arrow down] 레이아웃을 WOW하게 만드는 방법 [pink highlighted box] 각 원칙에 대한 자세한 설명은 [arrow] * 개인적인 관찰 결과이며, 결국 혼자만의 결론으로 이어짐 [page number 2]",
+      "4": "[heading OUT] [drawing of a cat-like character and a rabbit character] [speech bubble from cat] 왜 out이 먼저 나옴? [speech bubble from rabbit] 레이아웃은 원래 lay부터 시작해야 되는 거 아님? [text bubble] 그러니까 말이지... [boxed text] Out은 인도네시아어 뜻 그대로 '밖으로'라는 의미임 자, '밖으로'라는 말에서 나온 게 바로 의도, 목적 또는 좀 멋들어지게 말하면 표현이라는 거지 [page number 3]",
+      "5": "OUT이라는 단어에서 몇 가지 포인트로 나뉨 1. 페이지 제약 사실 모든 편집 디자인 작업은 크기든 페이지 수든 그 움직일 수 있는 공간이 제한되어 있음 그래서 레이어는 이 문제를 해결하는 스마트한 방법을 찾아야 함 : 폰트를 줄이거나, 단 수를 정하거나, 여백을 줄이는 식으로 말이야 2. 이데올로기 + 팀의 비전과 미션 글에만 정치적 방향성이 있는 게 아님, 레이아웃의 형태도 그 방향을 가리키는 표지판임 레이아웃의 형태는 또한 커뮤니티가 지향하는 비전과 미션, 이데올로기를 대변함 예시 : 좌파 성향의 커뮤니티가 페이지 번호를 배치하는 방식",
+      "6": "3. 결정 앞선 두 과정을 거치고 나면, 결정을 내려야 하는 멘붕의 순간이 찾아옴 이 순간, 레이어는 다음과 같은 것들을 결정하기 시작함 : 폰트, 컬러 스와치, 그리고 비중 보통 폰트 패밀리는 볼드, 이탤릭, 볼드 이탤릭, 레귤러가 다 있는 걸 고름 왜냐하면 레이어는 특정 용도에 맞는 온갖 종류의 단어들을 마주하게 될 테니까. 컬러 스와치도 마찬가지임. 기억해, 옵셋 인쇄는 판 방식을 사용함. 그래서 검정색, 마젠타, 노란색, 파란색 판이 따로 분리되어 있고 각각 비용이 청구됨. 돈을 아끼려면 보통 2~3가지 색상을 씀 [black box] 하지만 돈이 썩어나는 부자 회사는 4개 다 쓰겠지 뭐 [page number 5]",
+      "7": "[Date] [No.]\n[Drawing of the word LAY with striped pattern]\n[Pink box with text: Lay , 또한 하위 원칙을 가지고 있음]\n[Arrow pointing down to section 1]\n[Dashed box: Lay , 인도네시아어로 배치한다는 뜻임]\n1 . 위계 [Dashed line under Hirarki]\n페이지를 정리할 때는 그 공간에 반드시 들어가야 하는 순서들이 있음 .\n위계는 또한 기사 작성 요소라고도 할 수 있음 ,\n왜냐하면 기본적으로 위계적 레이아웃 디자인은 기사 / 코너에 있는 요소들을 참고하니까 .\n( 디자인 이야기를 하고 있으니 당연히 페이지 번호랑 부가 요소도 포함되는 거임 )\n[Drawing of a triangle labeled Judul, Gambar, Content in sections]\n[6]",
+      "8": "[Collage box with heading PROFILES THE BRUTAL TRUTH]\n[Arrow pointing to text: 코너]\n[Collage box with heading AUGUST BURNS RED - NEVER LOST, ALWAYS FOUND]\n[Photo of a band member with caption: FROM LEFT: JB Brubaker, Brent Rambler, Jake Luhrs, Dustin Davidson, and Matt Greiner]\n[LEAD text column with interview excerpt about metalcore and band members JB Brubaker, Jake Luhrs, Jeremy McKinnon]\n[Yellow highlighted block with article text columns]\n[40 REVOLVER - AUG / SEPT 2015] [Arrow pointing to text: 페이지 번호]",
+      "9": "[Photo of band members sitting together]\n[Box with QUOTE TEXT: MY ACTIONS IN THOSE CIRCUMSTANCES HELP ME UNDERSTAND WHO I AM. THAT'S WHERE I FIND MYSELF - IN THE FAR AWAY PLACES. - JAKE LUHRS]\n[Yellow highlighted text columns with interview questions and answers]\n[byline ->] [REVOLVERMAG.COM 41]",
+      "10": "2 . 상수 [Dashed line under Konstan]\n상수란 시각적 요소나 언어적 요소가 일관된 위치에 놓여 있는 것을 말함\n[Pink box: 예를 들어 : -> 페이지 번호 -> 발행 월 -> 잡지 이름]\n그러니까 위치가 x = 2.5cm, y = 1.0cm면 그냥 계속 그 자리에 있는 거임, 안 움직이고?\n[Black collage box with text: 예시 : 마이 매거진 잡지, 위치는 페이지 우측 하단]\n[Two magazine page mockups showing page numbers and footer layouts]\n[07]",
+      "11": "3 . 변수 [Pink box with dashed line]\n상수의 반대말. 레이아웃에서 변수적인 성격을 띠는 건 위계적 요소뿐만 아니라, 타이포그래피의 다양성, [crossed out: 속성] 컬러 스와치 등도 될 수 있음 .\n4 . 니르마나 [Pink box with dashed line]\n니르마나는 작품, 여기서는 레이아웃을 만들기 위한 [crossed out: 요소] 기본 원칙임 .\n사지만 에브디 사니요토(Sadjiman Ebdi Sanyoto)의 저서 <니르마나: 예술과 디자인의 요소>에 따르면, 일곱 가지 원칙이 있음 :\n[Yellow box: 1 . 리 듬]\n리듬은 어떤 형태가 끊임없이 반복되는 것임 .\n형태의 반복은 꼭 똑같은 모양일 필요는 없고, 다른 모양이나 전이되는 형태일 수도 있음 .\n[08]",
+      "12": "- 리듬의 예시 - :\n[Three columns of newspaper text discussing various topics including GMT and astronomy/science in Indonesian]\n[Yellow box: 2 . 조 화]\n조화란 통일성이라고도 하며, 각 요소들이 [crossed out: 가지고 있는] 서로 연결되어 있음을 의미함. 공통점, 유사성, 균형, 유착, 연관성, 그리고 근접성을 통해서 말이야 .\n[Pink box: 예시 : 단과 단의 관계 (리듬 예시 참조), 사진과 캡션, 편집 디자인 안에서의 그리드 사용 .\n[9]",
+      "13": "[handwritten]\nDate ................ No. .............................\n\n[highlighted: 3 . 지 배 성]\n\n지배성은 시선의 집중(끌림) 역할을\n담당하는 원칙 중 하나임.\n\n예시 : 칼럼 사이에 위치한 2016년\n개기일식 이미지\n\n[collage: KOMPAS article snippet with headline 'GERHANA MATAHARI TOTAL 2016' and photo of sun/eclipse]\n\n[highlighted: 4 . 균 형]\n\n균형은 작품이 보기에 편안하고\n한쪽으로 치우치지 않게 하기 위함임 .",
+      "14": "[handwritten]\nDate ................ No. .............................\n균형의 종류는 네 가지가 있음 ,\n즉 : 대칭균형 , 방사균형 , 비례-\n균형 , 그리고 숨은 균형\n[vertical handwritten note pointing to margin: 숨은 균형의\n예시]\n\n[collage: advertisement for 'THE NAKED CRAB' at Jl. Melati Selatan No 2 Semarang Tel. +62 82892550005 with photos of crab dishes]",
+      "15": "[handwritten]\n[highlighted: 5 . 비 례]\n\n비례는 조화를 이루기 위한 원칙 중\n하나임. 편집 디자인에서 비례는\n공간을 다룸으로써 달성됨.\n\n[highlighted: 예시 : 사진에 대한 독자의\n관심을 끌기 위해 텍스트보다 사진을\n더 크게 배치하는 비례]\n\n[highlighted: 6 . 단 순 성]\n\n단순하다는 건 [highlighted: 딱 알맞은] 것임 ,\n넘치지도 모자라지도 않고 , 파당 요식\n집도 아님.\n\n사지만 에브디 사니요토에 따르면 , 단순\n함이란 감각의 문제임. 그래서 만약 [drawing of leaf]\n특정 요소를 더하거나 빼서 그 느낌이\n[highlighted: 애매해지면] , [crossed out] 다시 한번\n고려해 봐야 함 .\n\n[highlighted: 7 . 명 확 성]\n\n명확성이란 , 편집 디자인에서\n[highlighted: 이해하기 쉽고 명백한 것]을 의미함 .\n예를 들어 , [crossed out] 명확한 독서 흐름이\n있거나 , 디자인 요소들이 서로 충돌하지\n않는 것 . 결국 , 독자가 내용을 잘\n이해할 수 있게 하려는 것임 :)\n\n[drawing of triangle icon in bottom corner with number 12]",
+      "16": "[handwritten]\n그리고 마지막은 ...\n\n[collage/drawing of bold outlined text: STAND OUT with pink and orange stripes inside]\n\n 남들과는 달라 보인다는\n 뜻임 .\n\n 보통 말이야 , 이 하위 원칙의 목적은\n [highlighted: 네가 만든 걸 파는 거임]\n\n 방법들 :\n [highlighted: 다음\n 페이지를\n 확인해 !]\n \n [speech bubble drawing: 아 맞다 !\n 파는 거 말고도 , 다루는\n 주제에 대한 인지도를\n 높이려는 목적도 있음]\n\n[box with text: 열셋]",
+      "17": "[handwritten]\nDate ................ No. .............................\n[drawing of a bear in prison uniform with sign 'PRESIDEN BURON']\n\n[highlighted: 1 . 주 제]\n\n[highlighted: 이런 뉴스 본 적\n있음?\n사람은 엄청 대단한데\n글자는 엄청 적은 거]\n\n주제의 힘은 뉴스를 흥미롭게 만들 수\n있음 , 편집 디자인도 마찬가지임. 보통\n[highlighted: 기사나 다른 요소에 비해 주제의\n비중을 더 크게 만드는 방식임 .]\n\n[highlighted: 2 . 변 이]\n\n[highlighted: 기억남 ? [small addition: 정면 얼굴이 보인] 스모그에 파묻힌\n레푸블리카(Republika) 신문 ?]\n아니면 , 잡지 사설의 몇몇 제목들이\n다른 것들이랑 다르게 배치된 거\n본 적 있음?\n\n[box with text: 열넷]",
+      "18": "[handwritten]\nDate ................ No. .............................\n\n 이러한 차이를 바로 변이라고 함 .\n 목적은 인지도를 높이는 것 외에도 , [highlighted: 변이가\n 일어난 에디션이나 코너를 다른 평범한\n 에디션이나 코너와 구분 짓는 것임 .]\n\n[highlighted: 결론은 ...]\n\n[highlighted: 편집 디자인에는 세 가지 원칙이 있음 : lay , out ,\n그리고 standout . 하지만 작업할 때는\nout 원칙부터 시작하는 게 좋음 , 이 원칙은\n편집 방향과 관련이 있기 때문임. 예를 들어\n어떤 걸 부각해야 할지 , 이번 호를 위해 어떤\n색상을 고를지 등등 .\n이 글이 인쇄 매체의 편집 디자인을 대상으로\n쓰였긴 하지만 , 다른 매체에서도 이 원칙이\n통할 수 있음. 물론 이 원칙을 깨부수는 것도\n가능함 :)]\n\n아 맞다 ! 코스코우(Koskow) 아저씨가 전해달란 메시지가 있음 :\n[highlighted: \" 레이아웃은 콘텐츠를 [crossed out] 비교하는 [added above: 눕히는] 것이\n아니라 , 빈 공간을 다루는 것이다 \" ]\n\n 모쪼록 이 글을 통해 레이아웃을 잘 , 아니\n 좀 더 정확히 말해 공간을 멋진 작품으로\n 다루게 되기를 :) merci beaucoup .\n\n[small number at bottom left: 15]",
+      "19": "[pink rectangular background] 참고문헌 --- Sanyoto, Sadjiman Ebdi, Nirmana : Elemen - elemen seni dan desain ; Yogyakarta : Jalasutra, 2009 [yellow rectangular background] 아빠, 프레미스(Premiss), 뒷담화 메이트들, 그리고 [scribbled out text] hehehehe 감사함다 [drawing of a person holding a teddy bear] 파드마사리(Padmasari) --- 아직 대학생, 잠자는 숲속의 미녀 비유(Biyu)를 데리고 있음, 네가 말하길 :3",
+      "20": "[collage with brown paper background and white paper doily cutout, with three small symbols at the bottom: copyright symbol, a stylized leaf, and a bear head]"
+     }
+    }
+   }
+  },
+  "ar": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "[collage: trees, flowers, paper doily, and a sun in clouds] [handwritten title] تخطيط",
+      "2": "[handwritten in yellow highlight] في هذا العدد [crossed-out Adobe InDesign logo] [drawing of trees] [handwritten text in thought bubble] لم نلمس برنامج إنديزاين بعد لأنه بكل سساطة سيحين الوقت قريباً للتعرف على هذا البرنامج المحبوب بشكل أعمق، لأنه قبل أن تقيم علاقة مع إنديزاين، عليك أن تقيم علاقة مع مبادئ التخطيط [page number 1]",
+      "3": "بناءً على التجربة * في التخطيط، (والذي يسمى غالباً باللآي أوت)، هناك ثلاثة مبادئ يجب فهمها : [arrows pointing to 1, 2, 3] [box 1] خروج [box 2] ترتيب [box 3] التميز [arrow down] كيف يمكن تصور التخطيط [arrow down] كيفية وضع العناصر المرئية + اللفظية [arrow down] كيف يجعل التخطيط التصميم مذهلاً [pink highlighted box] سيتم شرح تفاصيل المبادئ بشكل أكثر دقة في [arrow] * هي نتاج ملاحظة شخصية؛ والتي أصبحت في النهاية استنتاجاً خاصاً بي [page number 2]",
+      "4": "[heading خروج] [drawing of a cat-like character and a rabbit character] [speech bubble from cat] لماذا بدأنا بكلمة خروج أولاً؟ [speech bubble from rabbit] أليس المفروض أن يبدأ التخطيط بالترتيب أولاً [text bubble] حسناً، إليك ما في الأمر... [boxed text] كلمة خروج (Out)، تماماً كما في اللغة الإندونيسية، تعني الخروج. حسناً، من كلمة خروج، هناك ما يُسمى بالقصد، أو الهدف، أو لو أردت التعبير بكلمة فخمة، التعبير [page number 3]",
+      "5": "من كلمة خروج تنقسم عدة نقاط 1. احتياجات الصفحات والحقيقة أن كل عمل تخطيطي محدود المساحة، سواء من حيث الحجم أو عدد الصفحات حسناً، ولهذا السبب يجب على مصمم التخطيط أن يكون ذكياً في التحايل على هذه المشكلة، ويكون ذلك بـ: تصغير الخط، تحديد عدد الأعمدة، أو تقليل المساحات الفارغة 2. الأيديولوجيا + الرؤية والرسالة للفريق ليس النص وحده ما يحمل توجهاً سياسياً، فشكل التخطيط يعد أيضاً مؤشراً لهذا التوجه وشكل التخطيط يمثل أيضاً رؤية ورسالة وأيديولوجيا المجتمع المتبعة مثال: مجتمع ذو توجه يساري يضع رقم الصفحة",
+      "6": "3. القرار بعد تجاوز هاتين المرحلتين، تأتي لحظة تجلب الحيرة وتسمى بالقرار في هذه اللحظة، يبدأ المصمم بتقرير: الخطوط، عينات الألوان، بالإضافة إلى الحجم عادةً، عائلة الخطوط التي يتم اختيارها هي تلك التي تحتوي على أنواع: الغامق (Bold)، المائل (Italic)، الغامق المائل (Bold Italic)، والعادي (Regular) لأن المصمم سيواجه أنواعاً مختلفة من الكلمات ذات الاحتياجات المحددة. وكذلك الأمر بالنسبة لعينات الألوان. تذكر، مطابع الأوفست تستخدم نظام الألواح (Plates). لذا يتم فصل لوحات الألوان للأسود، الماجنتا، الأصفر، والأزرق ويتم فرض رسوم على كل منها. ولتوفير المال، عادة ما يتم استخدام لونين إلى ثلاثة ألوان [black box] ولكن لو كانت الشركة غنية والأموال تتدفق بسلاسة، فستستخدم 4 ألوان [page number 5]",
+      "7": "[Date] [No.]\n[Drawing of the word LAY with striped pattern]\n[Pink box with text: ترتيب، لديه أيضاً مبدأ فرعي وهو]\n[Arrow pointing down to section 1]\n[Dashed box: ترتيب، معناه في اللغة الإندونيسية هو الوضع أو الـتأسيس]\n1 . التسلسل الهرمي [Dashed line under Hirarki]\nعند تنظيم الصفحات، هناك تسلسلات يجب أن توجد في تلك المساحة .\nيمكن اعتبار التسلسل الهرمي أيضاً [crossed out: عنصر عناصر] عناصر كتابة المقال،\nلأن تصميم التخطيط الهرمي يعتمد أساساً على [crossed out: عنصر عناصر] الموجودة في المقال أو القسم .\n( المصطلح نظراً لأننا نتحدث عن التصميم، فهذا يعني أنه يشمل أرقام الصفحات والعناصر الإضافية )\n[Drawing of a triangle labeled العنوان، الصورة، المحتوى in sections]\n[6]",
+      "8": "[Collage box with heading PROFILES THE BRUTAL TRUTH]\n[Arrow pointing to text: القسم]\n[Collage box with heading AUGUST BURNS RED - NEVER LOST, ALWAYS FOUND]\n[Photo of a band member with caption: FROM LEFT: JB Brubaker, Brent Rambler, Jake Luhrs, Dustin Davidson, and Matt Greiner]\n[LEAD text column with interview excerpt about metalcore and band members JB Brubaker, Jake Luhrs, Jeremy McKinnon]\n[Yellow highlighted block with article text columns]\n[40 REVOLVER - AUG / SEPT 2015] [Arrow pointing to text: رقم الصفحة]",
+      "9": "[Photo of band members sitting together]\n[Box with QUOTE TEXT: MY ACTIONS IN THOSE CIRCUMSTANCES HELP ME UNDERSTAND WHO I AM. THAT'S WHERE I FIND MYSELF - IN THE FAR AWAY PLACES. - JAKE LUHRS]\n[Yellow highlighted text columns with interview questions and answers]\n[byline ->] [REVOLVERMAG.COM 41]",
+      "10": "2 . الثبات [Dashed line under Konstan]\nالمقصود بالثبات هو العناصر المرئية أو اللفظية التي توضع بشكل ثابت ومتسق\n[Pink box: مثل: -> رقم الصفحة -> شهر الإصدار -> اسم المجلة]\nلذا، إذا كانت الإحداثيات x = 2,5 cm و y = 1,0 cm، فتبقى هكذا دائماً دون تغيير؟\n[Black collage box with text: مثال: مجلة ماي ماجز، مكانها في الزاوية اليمنى السفلية للصفحة]\n[Two magazine page mockups showing page numbers and footer layouts]\n[07]",
+      "11": "3 . المتغير [Pink box with dashed line]\nعكس الثابت. لا تقتصر العناصر الهرمية على كونها ذات طبيعة متغيرة في تخطيطها فحسب، بل يمكن أن تشمل أيضاً تنوع الطباعة، [crossed out: في] عينات الألوان وغيرها .\n4 . النيرمانا (Nirmana) [Pink box with dashed line]\nالنيرمانا هي المبدأ الأساسي [crossed out: عنصر] لخلق أي عمل، وفي هذه الحالة هو التخطيط .\nوفقاً لسادجيمان إبدي سانيوتو، في كتاب النيرمانا: عناصر الفن والتصميم، هناك سبعة مبادئ، وهي:\n[Yellow box: 1 . الإقاع]\nالإيقاع أو الريتم هو تكرار الشكل بشكل مستمر .\nولا يجب بالضرورة أن يكون تكرار الشكل هو نفس الشكل تماماً، بل يمكن أن يكون بأشكال مختلفة أو عبر الانتقال .\n[08]",
+      "12": "- مثال على الإقاع - :\n[Three columns of newspaper text discussing various topics including GMT and astronomy/science in Indonesian]\n[Yellow box: 2 . الوحدة]\nالوحدة، وتسمى أيضاً التكامل، تعني أن كل عنصر [crossed out: يمتلك] مترابط مع الآخر، إما بالتطابه، التشابه، التناغم، الارتباط، التلاحم أو التقارب .\n[Pink box: مثال: عمود مع عمود (انظر مثال الإقاع)، صورة مع التعليق التوضيحي، استخدام الشبكات داخل التخطيط .\n[9]",
+      "13": "[handwritten]\nDate ................ No. .............................\n\n[highlighted: 3 . الهيمنة]\n\nالهيمنة هي أحد المبادئ\nالتي تعمل كمركز للجذب\n(نقطة الاهتمام).\n\nمثال: صورة كسوف الشمس الكلي\n2016 الواقعة بين الأعمدة\n\n[collage: KOMPAS article snippet with headline 'GERHANA MATAHARI TOTAL 2016' and photo of sun/eclipse]\n\n[highlighted: 4 . التوازن]\n\nيهدف التوازن إلى جعل العمل\nمريحاً للعين وغير ثقيل من جانب واحد .",
+      "14": "[handwritten]\nDate ................ No. .............................\nأنواع التوازن أربعة،\nوهي: المتناظر، الإشعاعي، المتكافئ\nوالمخفي\n[vertical handwritten note pointing to margin: مثال على التوازن\nالمخفي]\n\n[collage: advertisement for 'THE NAKED CRAB' at Jl. Melati Selatan No 2 Semarang Tel. +62 82892550005 with photos of crab dishes]",
+      "15": "[handwritten]\n[highlighted: 5 . التناسب]\n\nالتناسب هو أحد المبادئ لتحقيق\nالتناغم. في التخطيط،\nيتم تحقيق التناسب من خلال إدارة\nالمساحات.\n\n[highlighted: مثال: نسبة حجم الصورة التي تكون\nأكبر من النص لجذب\nانتباه القارئ نحو تلك الصورة]\n\n[highlighted: 6 . البساطة]\n\nالمقصود بالبساطة هو أن يكون التصميم [highlighted: مضبوطاً]، لا\nأكثر ولا أقل، وليست مطعماً\nلأكلات بادانج.\n\nوفقاً لسادجيمان إبدي سانيوتو، البساطة\nهي مسألة شعور، لذا لو تم إضافة [drawing of leaf] أو إزالة\nعنصر معين ليصبح الشعور\n[highlighted: غير مناسب]، [crossed out] إذن يجب إعادة النظر في ذلك .\n\n[highlighted: 7 . الوضوح]\n\nالوضوح، في التخطيط، يعني\n[highlighted: سهل الفهم والإدراك] . على سبيل المثال،\n[crossed out] مسار القراءة الواضح، أو\nعناصر التصميم التي لا تتداخل. باختصار،\nحتى يفهم القارئ المحتوى :)\n\n[drawing of triangle icon in bottom corner with number 12]",
+      "16": "[handwritten]\nوالأخير هو...\n\n[collage/drawing of bold outlined text: STAND OUT with pink and orange stripes inside]\n\n مما يعني أن يبدو مختلفاً عن\n البقية .\n\nعادةً، هذا المبدأ الفرعي هدفه\n[highlighted: بيع ما تصنعه]\n\n الطرق :\n [highlighted: انظر إلى\n الصفحة\n التالية!]\n \n [speech bubble drawing: أوه نعم!\n بالإضافة إلى البيع، فهو أيضاً\n لزيادة الوعي\n بالموضوع المطروح]\n\n[box with text: ثلاثة عشر]",
+      "17": "[handwritten]\nDate ................ No. .............................\n[drawing of a bear in prison uniform with sign 'PRESIDEN BURON']\n\n[highlighted: 1 . الموضوع الرئيسي]\n\n[highlighted: هل رأيتم من قبل\nخبراً ما\nشخصه كبير جداً\nونصه قليل؟]\n\nقوة الموضوع الرئيسي يمكن أن تجعل\nالخبر جذاباً، وكذلك الحال\nفي التخطيط. وعادة ما يكون ذلك\n[highlighted: بجعل نسبة الموضوع الرئيسي\nأكبر مقارنة بالمقال أو العناصر الأخرى.]\n\n[highlighted: 2 . الشذوذ أو الاستثناء]\n\n[highlighted: هل تذكرون، [small addition: الواجهة الأمامية لـ] مجلة ريبوبليكا\nالتي غطاها الضباب الدخاني؟]\nأو، هل رأيتم من قبل، بعض\nالعناوين في افتتاحيات المجلات مرتبة\nبشكل مختلف عن البقية؟\n\n[box with text: أربعة عشر]",
+      "18": "[handwritten]\nDate ................ No. .............................\n\n هذا الاختلاف هو ما يُسمى بالاستثناء.\n والهدف من ذلك، بالإضافة إلى زيادة الوعي،\n هو أيضاً [highlighted: التمييز بين العدد أو القسم\n الشاذ وبين الأعداد أو الأقسام\n الأخرى المعتادة في النشر.]\n\n[highlighted: خلاصة القول...]\n\n[highlighted: هناك ثلاثة مبادئ في التخطيط: الترتيب، الخروج،\nوالتميز. ومع ذلك، في العمل العملي،\nيُفضل البدء بمبدأ الخروج، لأن\nهذا المبدأ يرتبط بالتحرير،\nمثل ما الذي يجب إبرازه، وما هو اللون\nالمختار لهذا العدد، إلى آخره.\nعلى الرغم من أن هذا المقال مخصص\nللتخطيط في وسائل الإعلام المطبوعة، إلا أنه\nقد تنطبق هذه المبادئ أيضاً على وسائط أخرى.\nوكذلك يمكن كسر هذه المبادئ :)]\n\nأوه نعم! وصلتني رسالة من الأب كوسكو:\n[highlighted: \" التخطيط لا [crossed out] يقارن [added above: يمدد] المحتوى،\nبل يدير المساحة الفارغة \" ]\n\n نأمل أن تتمكن من خلال هذا المقال من التخطيط\n بشكل جيد، أم وبدقة أكثر إدارة\n المساحات لتصبح عملاً فنياً :) شكراً جزيلاً .\n\n[small number at bottom left: 15]",
+      "19": "[pink rectangular background] المراجع --- سانيوتو، سادجيمان إبدي، نيرمانا: عناصر الفن والتصميم؛ يوجياكارتا: جالاترا، 2009 [yellow rectangular background] شكراً للأب، بريميس، أصدقاء الثرثرة و [scribbled out text] ههههههه [drawing of a person holding a teddy bear] بادماساري --- لا زالت تدرس، تحمل بيو الجميلة النائمة، كما قلتِ :3",
+      "20": "[collage with brown paper background and white paper doily cutout, with three small symbols at the bottom: copyright symbol, a stylized leaf, and a bear head]"
+     }
+    }
+   }
   }
  },
- "requests_used": 20,
- "updated_at": "2026-12-05T03:42:29+00:00",
+ "requests_used": 22,
+ "updated_at": "2026-12-06T03:15:43+00:00",
  "flags": [],
  "screen": {
   "hate": {
