@@ -1,0 +1,463 @@
+{
+ "id": "laspalabrascondenan.pdf-1",
+ "title": "Las palabras condenan al corazon enfermo",
+ "maker": "Gabrielx Bxgx",
+ "publisher": "",
+ "collective": "",
+ "digitized_by": "",
+ "city": "",
+ "country": "",
+ "year": "",
+ "original_language": "es",
+ "languages": [
+  "ar",
+  "de",
+  "en",
+  "es",
+  "fr",
+  "it",
+  "ja",
+  "ko",
+  "pt",
+  "zh"
+ ],
+ "topics": [
+  "Art & Comics",
+  "Personal & Diary"
+ ],
+ "vibes": [
+  "melancholy",
+  "weird",
+  "earnest"
+ ],
+ "description": {
+  "en": "A self-published collection of comics and artwork about recovering from a broken heart caused by years of abuse.",
+  "es": "Una colección autogestionada de cómics e ilustraciones sobre cómo recuperarse de un corazón roto causado por años de abuso.",
+  "pt": "Uma coleção independente de banda desenhada e arte sobre como recuperar de um coração partido causado por anos de abuso.",
+  "fr": "Une collection auto-éditée de bandes dessinées et d'œuvres d'art sur la guérison d'un cœur brisé par des années de violence.",
+  "de": "Eine selbstverlegte Sammlung von Comics und Kunstwerken über die Genesung von einem gebrochenen Herzen, das durch jahrelangen Missbrauch verursacht wurde.",
+  "it": "Una raccolta indipendente di fumetti e opere d'arte sul recupero da un cuore spezzato causato da anni di abusi.",
+  "ja": "何年もの虐待によって傷ついた心の癒やしを描いた、自主制作の漫画とアートのコレクション。",
+  "zh": "一本关于从多年的虐待造成的伤心中恢复的自制漫画和艺术作品集。",
+  "ko": "수년간의 학대로 상처받은 마음을 치유하는 과정을 담은 독립 출판 만화 및 아트 콜렉션.",
+  "ar": "مجموعة ذاتية النشر من القصص المصورة والWorks الفنية حول التعافي من قلب مكسور بسبب سنوات من الإساءة."
+ },
+ "about": {
+  "en": "This zine is a collection of comics and artwork created by Gabrielx Bxgx. It explores themes of recovering from a heart broken by years of abuse through actions and words.",
+  "es": "Este fanzine es una colección de cómics e ilustraciones creados por Gabrielx Bxgx. Explora temas sobre la recuperación de un corazón roto por años de abuso a través de acciones y palabras.",
+  "pt": "Este zine é uma coleção de banda desenhada e arte criada por Gabrielx Bxgx. Explora temas de recuperação de um coração partido por anos de abuso através de ações e palavras.",
+  "fr": "Ce fanzine est une collection de bandes dessinées et d'œuvres d'art créée par Gabrielx Bxgx. Il explore les thèmes de la guérison d'un cœur brisé par des années de violence à travers des actions et des mots.",
+  "de": "Dieses Zine ist eine Sammlung von Comics und Kunstwerken von Gabrielx Bxgx. Es erforscht Themen der Genesung von einem durch jahrelangen Missbrauch gebrochenen Herzen durch Taten und Worte.",
+  "it": "Questa zine è una raccolta di fumetti e opere d'arte creata da Gabrielx Bxgx. Esplora i temi della guarigione da un cuore spezzato da anni di abusi attraverso azioni e parole.",
+  "ja": "このジンはGabrielx Bxgxによって作られた漫画とアートのコレクションです。行動と言葉を通じて、長年の虐待で傷ついた心を癒やすテーマを掘り下げています。",
+  "zh": "这本杂志是由 Gabrielx Bxgx 创作的漫画和艺术作品集。它通过行动和言语探讨了从多年的虐待所造成的伤心中恢复的主题。",
+  "ko": "이 진은 Gabrielx Bxgx가 만든 만화와 예술 작품 모음입니다. 행동과 말을 통해 수년간의 학대로 부서진 마음을 치유하는 주제를 탐구합니다.",
+  "ar": "هذه المجلة هي مجموعة من القصص المصورة والأعمال الفنية التي أنشأتها Gabrielx Bxgx. وهي تستكشف مواضيع التعافي من قلب مكسور بسبب سنوات من الإساءة من خلال الأفعال والكلمات."
+ },
+ "license": {
+  "code": "pd",
+  "name": "Public Domain Mark",
+  "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "share_alike": false
+ },
+ "source_url": "https://archive.org/details/laspalabrascondenan.pdf-1",
+ "manifest_url": "https://iiif.archive.org/iiif/3/laspalabrascondenan.pdf-1/manifest.json",
+ "page_count": 20,
+ "subjects": [
+  "comics",
+  "art",
+  "drawing",
+  "painting",
+  "zine",
+  "fanzine"
+ ],
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/laspalabrascondenan.pdf-1%2Flaspalabrascondenan.pdf-1_jp2.zip%2Flaspalabrascondenan.pdf-1_jp2%2Flaspalabrascondenan.pdf-1_0000.jp2",
+   "width": 993,
+   "height": 1404
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/laspalabrascondenan.pdf-1%2Flaspalabrascondenan.pdf-1_jp2.zip%2Flaspalabrascondenan.pdf-1_jp2%2Flaspalabrascondenan.pdf-1_0001.jp2",
+   "width": 993,
+   "height": 1404
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/laspalabrascondenan.pdf-1%2Flaspalabrascondenan.pdf-1_jp2.zip%2Flaspalabrascondenan.pdf-1_jp2%2Flaspalabrascondenan.pdf-1_0002.jp2",
+   "width": 993,
+   "height": 1404
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/laspalabrascondenan.pdf-1%2Flaspalabrascondenan.pdf-1_jp2.zip%2Flaspalabrascondenan.pdf-1_jp2%2Flaspalabrascondenan.pdf-1_0003.jp2",
+   "width": 993,
+   "height": 1404
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/laspalabrascondenan.pdf-1%2Flaspalabrascondenan.pdf-1_jp2.zip%2Flaspalabrascondenan.pdf-1_jp2%2Flaspalabrascondenan.pdf-1_0004.jp2",
+   "width": 993,
+   "height": 1404
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/laspalabrascondenan.pdf-1%2Flaspalabrascondenan.pdf-1_jp2.zip%2Flaspalabrascondenan.pdf-1_jp2%2Flaspalabrascondenan.pdf-1_0005.jp2",
+   "width": 993,
+   "height": 1404
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/laspalabrascondenan.pdf-1%2Flaspalabrascondenan.pdf-1_jp2.zip%2Flaspalabrascondenan.pdf-1_jp2%2Flaspalabrascondenan.pdf-1_0006.jp2",
+   "width": 993,
+   "height": 1404
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/laspalabrascondenan.pdf-1%2Flaspalabrascondenan.pdf-1_jp2.zip%2Flaspalabrascondenan.pdf-1_jp2%2Flaspalabrascondenan.pdf-1_0007.jp2",
+   "width": 993,
+   "height": 1404
+  },
+  {
+   "n": 9,
+   "label": "8",
+   "image": "https://iiif.archive.org/image/iiif/3/laspalabrascondenan.pdf-1%2Flaspalabrascondenan.pdf-1_jp2.zip%2Flaspalabrascondenan.pdf-1_jp2%2Flaspalabrascondenan.pdf-1_0008.jp2",
+   "width": 993,
+   "height": 1404
+  },
+  {
+   "n": 10,
+   "label": "9",
+   "image": "https://iiif.archive.org/image/iiif/3/laspalabrascondenan.pdf-1%2Flaspalabrascondenan.pdf-1_jp2.zip%2Flaspalabrascondenan.pdf-1_jp2%2Flaspalabrascondenan.pdf-1_0009.jp2",
+   "width": 993,
+   "height": 1404
+  },
+  {
+   "n": 11,
+   "label": "10",
+   "image": "https://iiif.archive.org/image/iiif/3/laspalabrascondenan.pdf-1%2Flaspalabrascondenan.pdf-1_jp2.zip%2Flaspalabrascondenan.pdf-1_jp2%2Flaspalabrascondenan.pdf-1_0010.jp2",
+   "width": 993,
+   "height": 1404
+  },
+  {
+   "n": 12,
+   "label": "11",
+   "image": "https://iiif.archive.org/image/iiif/3/laspalabrascondenan.pdf-1%2Flaspalabrascondenan.pdf-1_jp2.zip%2Flaspalabrascondenan.pdf-1_jp2%2Flaspalabrascondenan.pdf-1_0011.jp2",
+   "width": 993,
+   "height": 1404
+  },
+  {
+   "n": 13,
+   "label": "12",
+   "image": "https://iiif.archive.org/image/iiif/3/laspalabrascondenan.pdf-1%2Flaspalabrascondenan.pdf-1_jp2.zip%2Flaspalabrascondenan.pdf-1_jp2%2Flaspalabrascondenan.pdf-1_0012.jp2",
+   "width": 993,
+   "height": 1404
+  },
+  {
+   "n": 14,
+   "label": "13",
+   "image": "https://iiif.archive.org/image/iiif/3/laspalabrascondenan.pdf-1%2Flaspalabrascondenan.pdf-1_jp2.zip%2Flaspalabrascondenan.pdf-1_jp2%2Flaspalabrascondenan.pdf-1_0013.jp2",
+   "width": 993,
+   "height": 1404
+  },
+  {
+   "n": 15,
+   "label": "14",
+   "image": "https://iiif.archive.org/image/iiif/3/laspalabrascondenan.pdf-1%2Flaspalabrascondenan.pdf-1_jp2.zip%2Flaspalabrascondenan.pdf-1_jp2%2Flaspalabrascondenan.pdf-1_0014.jp2",
+   "width": 993,
+   "height": 1404
+  },
+  {
+   "n": 16,
+   "label": "15",
+   "image": "https://iiif.archive.org/image/iiif/3/laspalabrascondenan.pdf-1%2Flaspalabrascondenan.pdf-1_jp2.zip%2Flaspalabrascondenan.pdf-1_jp2%2Flaspalabrascondenan.pdf-1_0015.jp2",
+   "width": 993,
+   "height": 1404
+  },
+  {
+   "n": 17,
+   "label": "16",
+   "image": "https://iiif.archive.org/image/iiif/3/laspalabrascondenan.pdf-1%2Flaspalabrascondenan.pdf-1_jp2.zip%2Flaspalabrascondenan.pdf-1_jp2%2Flaspalabrascondenan.pdf-1_0016.jp2",
+   "width": 993,
+   "height": 1404
+  },
+  {
+   "n": 18,
+   "label": "17",
+   "image": "https://iiif.archive.org/image/iiif/3/laspalabrascondenan.pdf-1%2Flaspalabrascondenan.pdf-1_jp2.zip%2Flaspalabrascondenan.pdf-1_jp2%2Flaspalabrascondenan.pdf-1_0017.jp2",
+   "width": 993,
+   "height": 1404
+  },
+  {
+   "n": 19,
+   "label": "18",
+   "image": "https://iiif.archive.org/image/iiif/3/laspalabrascondenan.pdf-1%2Flaspalabrascondenan.pdf-1_jp2.zip%2Flaspalabrascondenan.pdf-1_jp2%2Flaspalabrascondenan.pdf-1_0018.jp2",
+   "width": 993,
+   "height": 1404
+  },
+  {
+   "n": 20,
+   "label": "19",
+   "image": "https://iiif.archive.org/image/iiif/3/laspalabrascondenan.pdf-1%2Flaspalabrascondenan.pdf-1_jp2.zip%2Flaspalabrascondenan.pdf-1_jp2%2Flaspalabrascondenan.pdf-1_0019.jp2",
+   "width": 993,
+   "height": 1404
+  }
+ ],
+ "text": {
+  "es": [
+   "LAS PALBRAS CONDENAN [small drawing] AL CORAZON ENFERMO",
+   "[drawing of a surreal mushroom-like structure with a yellow sun above]",
+   "[drawing of a red and yellow abstract figure with pseudo-hieroglyphic text boxes]",
+   "[drawing of a multi-armed red figure standing on a circular base with red dots floating around]",
+   "[drawing of three red square-like objects with descending red droplets against a pink and white background framed in black]",
+   "[drawing of three hanging red shapes with falling red droplets against a white background framed in black]",
+   "[painting of abstract gray texture with a red square in the upper right]",
+   "[abstract watercolor painting with organic shapes in various colors]",
+   "[abstract watercolor painting featuring overlapping colorful shapes and lines]",
+   "[abstract watercolor painting with layered undulating forms]",
+   "[watercolor painting of curved rainbow arches and organic shapes]",
+   "[panel 1] El alfabeto no sirve para nada\n[panel 2] Es que nació muerta, pobre lengua",
+   "[top panel: landscape with sun, clouds, and text bubble] Y hasta sopa la hicieron [bottom panel: landscape with sun, clouds, and text bubble] Ni las eles defaron",
+   "[top panel] Evtonches, _|x [mo thieren xantar?, se xamaron su propia tymba [bottom panel] Evtonches, .|thu|",
+   "[top panel with a psychedelic creature and speech bubble] En las noches la placenta del universo me transmuta las marea de mis ojos y quedo atónito [bottom panel with abstract shape and speech bubble] Dios a veces me mira de reojo y no puedo evitar desaparecer entre el todo",
+   "[top panel with creature and speech bubble] Yo sé que cuando apoyo mi mano sobre el viento el universo cambia [bottom panel with planet and speech bubble] Pero sé que no puedo hacer nada para cambiar todo lo que me gustaría cambiar",
+   "[top panel with hands, sun, and speech bubble] Por eso mismo lo intento todo, todos los días [bottom panel with two people sitting at a table, speech bubbles] Y CONTAME VOS, ¿CÓMO ESTÁS? / BIEN, NO ME QUEJO",
+   "[page with black background, drawing of a melting face, and a speech bubble] LLORA COMO SI NADIE TE VIERA",
+   "[comic with three panels containing abstract colorful psychedelic illustrations and speech bubbles] Hoy ya no me importa sentirme fuerte, deje la competencia tambien, ya no compito conmigo mismo [second panel] Hoy solo me trato con palabras suaves, sé que mi fuerza está en mi resiliencia infinita [third panel] Que demuestro al pensar que todavía puede haber algo bueno allá afuera",
+   "Rivadavia ABC [logo] [box with] 50 HOJAS LISAS [end box] Gabrielx Bxgx"
+  ],
+  "en": [
+   "WORDS CONDEMN [small drawing] THE SICK HEART",
+   "[drawing of a surreal mushroom-like structure with a yellow sun above]",
+   "[drawing of a red and yellow abstract figure with pseudo-hieroglyphic text boxes]",
+   "[drawing of a multi-armed red figure standing on a circular base with red dots floating around]",
+   "[drawing of three red square-like objects with descending red droplets against a pink and white background framed in black]",
+   "[drawing of three hanging red shapes with falling red droplets against a white background framed in black]",
+   "[painting of abstract gray texture with a red square in the upper right]",
+   "[abstract watercolor painting with organic shapes in various colors]",
+   "[abstract watercolor painting featuring overlapping colorful shapes and lines]",
+   "[abstract watercolor painting with layered undulating forms]",
+   "[watercolor painting of curved rainbow arches and organic shapes]",
+   "[panel 1] The alphabet is useless\n[panel 2] It's just that it was born dead, poor tongue",
+   "[top panel: landscape with sun, clouds, and text bubble] And they even made soup out of it [bottom panel: landscape with sun, clouds, and text bubble] They didn't even leave the Ls",
+   "[top panel] Then, _|x [mo thieren xantar?, they dug their own tymba [bottom panel] Then, .|thu|",
+   "[top panel with a psychedelic creature and speech bubble] At night the placenta of the universe transmutes the tides of my eyes and I am left astonished [bottom panel with abstract shape and speech bubble] God sometimes glances at me sideways and I can't help but disappear into the all",
+   "[top panel with creature and speech bubble] I know that when I rest my hand on the wind the universe changes [bottom panel with planet and speech bubble] But I know I can't do anything to change everything I'd like to change",
+   "[top panel with hands, sun, and speech bubble] That's exactly why I try everything, every day [bottom panel with two people sitting at a table, speech bubbles] AND TELL ME, HOW ARE YOU? / GOOD, CAN'T COMPLAIN",
+   "[page with black background, drawing of a melting face, and a speech bubble] CRY LIKE NOBODY IS WATCHING",
+   "[comic with three panels containing abstract colorful psychedelic illustrations and speech bubbles] Today I no longer care about feeling strong, I quit the competition too, I no longer compete with myself [second panel] Today I only treat myself with gentle words, I know my strength is in my infinite resilience [third panel] Which I show by thinking there can still be something good out there",
+   "Rivadavia ABC [logo] [box with] 50 PLAIN SHEETS [end box] Gabrielx Bxgx"
+  ],
+  "pt": [
+   "AS PALAVRAS CONDENAM [small drawing] AO CORAÇÃO DOENTE",
+   "[drawing of a surreal mushroom-like structure with a yellow sun above]",
+   "[drawing of a red and yellow abstract figure with pseudo-hieroglyphic text boxes]",
+   "[drawing of a multi-armed red figure standing on a circular base with red dots floating around]",
+   "[drawing of three red square-like objects with descending red droplets against a pink and white background framed in black]",
+   "[drawing of three hanging red shapes with falling red droplets against a white background framed in black]",
+   "[painting of abstract gray texture with a red square in the upper right]",
+   "[abstract watercolor painting with organic shapes in various colors]",
+   "[abstract watercolor painting featuring overlapping colorful shapes and lines]",
+   "[abstract watercolor painting with layered undulating forms]",
+   "[watercolor painting of curved rainbow arches and organic shapes]",
+   "[panel 1] O alfabeto não serve para nada\n[panel 2] É que nasceu morta, pobre língua",
+   "[top panel: landscape with sun, clouds, and text bubble] E até sopa fizeram dela [bottom panel: landscape with sun, clouds, and text bubble] Nem as letras deixaram",
+   "[top panel] Então, _|x [mo thieren xantar?, se xamaron su propia tymba [bottom panel] Então, .|thu|",
+   "[top panel with a psychedelic creature and speech bubble] Às noites a placenta do universo me transmuta a maré dos meus olhos e fico estupefato [bottom panel with abstract shape and speech bubble] Deus às vezes me olha de soslaio e não consigo evitar desaparecer entre o todo",
+   "[top panel with creature and speech bubble] Eu sei que quando apoio minha mão sobre o vento o universo muda [bottom panel with planet and speech bubble] Mas sei que não posso fazer nada para mudar tudo o que gostaria de mudar",
+   "[top panel with hands, sun, and speech bubble] Por isso mesmo eu tento de tudo, todos os dias [bottom panel with two people sitting at a table, speech bubbles] E ME CONTA AÍ, COMO VOCÊ ESTÁ? / BEM, NÃO ME RECLAMO",
+   "[page with black background, drawing of a melting face, and a speech bubble] CHORA COMO SE NINGUÉM TE VISSE",
+   "[comic with three panels containing abstract colorful psychedelic illustrations and speech bubbles] Hoje já não me importa me sentir forte, deixei a competição também, já não compito comigo mesmo [second panel] Hoje só me trato com palavras suaves, sei que minha força está na minha resiliência infinita [third panel] Que demonstro ao pensar que ainda pode haver algo bom lá fora",
+   "Rivadavia ABC [logo] [box with] 50 FOLHAS LISAS [end box] Gabrielx Bxgx"
+  ],
+  "fr": [
+   "LES MOTS CONDAMNENT [small drawing] AU COEUR MALADE",
+   "[drawing of a surreal mushroom-like structure with a yellow sun above]",
+   "[drawing of a red and yellow abstract figure with pseudo-hieroglyphic text boxes]",
+   "[drawing of a multi-armed red figure standing on a circular base with red dots floating around]",
+   "[drawing of three red square-like objects with descending red droplets against a pink and white background framed in black]",
+   "[drawing of three hanging red shapes with falling red droplets against a white background framed in black]",
+   "[painting of abstract gray texture with a red square in the upper right]",
+   "[abstract watercolor painting with organic shapes in various colors]",
+   "[abstract watercolor painting featuring overlapping colorful shapes and lines]",
+   "[abstract watercolor painting with layered undulating forms]",
+   "[watercolor painting of curved rainbow arches and organic shapes]",
+   "[panel 1] L'alphabet ne sert à rien\n[panel 2] C'est qu'elle est née morte, pauvre langue",
+   "[top panel: landscape with sun, clouds, and text bubble] Et ils en ont même fait de la soupe [bottom panel: landscape with sun, clouds, and text bubble] Ils n'ont même pas épargné les lls",
+   "[top panel] Alors, _|x [mo thieren xantar?, ils se sont creusé leur propre tombe [bottom panel] Alors, .|thu|",
+   "[top panel with a psychedelic creature and speech bubble] La nuit, le placenta de l'univers transmute les marées de mes yeux et je reste sidéré [bottom panel with abstract shape and speech bubble] Dieu me regarde parfois de travers et je ne peux pas m'empêcher de disparaître dans le tout",
+   "[top panel with creature and speech bubble] Je sais que lorsque je pose ma main sur le vent l'univers change [bottom panel with planet and speech bubble] Mais je sais que je ne peux rien faire pour changer tout ce que j'aimerais changer",
+   "[top panel with hands, sun, and speech bubble] C'est bien pour ça que j'essaie tout, tous les jours [bottom panel with two people sitting at a table, speech bubbles] ET TOI DIS-MOI, COMMENT ÇA VA ? / BIEN, JE NE ME PLAINS PAS",
+   "[page with black background, drawing of a melting face, and a speech bubble] PLEURE COMME SI PERSONNE NE TE VOYAIT",
+   "[comic with three panels containing abstract colorful psychedelic illustrations and speech bubbles] Aujourd'hui je m'fous d'me sentir fort, j'ai aussi lâché la compétition, je ne rivalise plus avec moi-même [second panel] Aujourd'hui je ne me parle qu'avec des mots doux, je sais que ma force réside dans ma résilience infinie [third panel] Que je démontre en pensant qu'il peut encore y avoir du bon là-dehors",
+   "Rivadavia ABC [logo] [box with] 50 PAGES LISSES [end box] Gabrielx Bxgx"
+  ],
+  "de": [
+   "WÖRTER VERURTEILEN [small drawing] DAS KRANKE HERZ",
+   "[drawing of a surreal mushroom-like structure with a yellow sun above]",
+   "[drawing of a red and yellow abstract figure with pseudo-hieroglyphic text boxes]",
+   "[drawing of a multi-armed red figure standing on a circular base with red dots floating around]",
+   "[drawing of three red square-like objects with descending red droplets against a pink and white background framed in black]",
+   "[drawing of three hanging red shapes with falling red droplets against a white background framed in black]",
+   "[painting of abstract gray texture with a red square in the upper right]",
+   "[abstract watercolor painting with organic shapes in various colors]",
+   "[abstract watercolor painting featuring overlapping colorful shapes and lines]",
+   "[abstract watercolor painting with layered undulating forms]",
+   "[watercolor painting of curved rainbow arches and organic shapes]",
+   "[panel 1] Das Alphabet taugt absolut gar nix\n[panel 2] Die Zunge ist halt tot geboren, die Arme",
+   "[top panel: landscape with sun, clouds, and text bubble] Und haben sogar Suppe draus gekocht [bottom panel: landscape with sun, clouds, and text bubble] Nicht mal die Ls haben sie übrig gelassen",
+   "[top panel] Donnerschlag, _|x [mo thieren xantar?, sie haben sich ihr eignes Grab geschaufelt [bottom panel] Donnerschlag, .|thu|",
+   "[top panel with a psychedelic creature and speech bubble] Nachts wandelt die Plazenta des Universums die Gezeiten meiner Augen um und ich bin völlig baff [bottom panel with abstract shape and speech bubble] Manchmal schaut Gott mich schräg an und ich kann nicht anders als im Ganzen zu verschwinden",
+   "[top panel with creature and speech bubble] Ich weiß, wenn ich meine Hand auf den Wind lege, verändert sich das Universum [bottom panel with planet and speech bubble] Aber ich weiß, dass ich nichts tun kann, um all das zu ändern, was ich gerne ändern würde",
+   "[top panel with hands, sun, and speech bubble] Genau deshalb versuche ich alles, jeden Tag [bottom panel with two people sitting at a table, speech bubbles] UND ERZÄHL MAL, WIE GEHT'S DIR? / GUT, ICH KANN MICH NICHT BESCHWEREN",
+   "[page with black background, drawing of a melting face, and a speech bubble] HEULE ALS WÜRDE ES NIEMAND SEHEN",
+   "[comic with three panels containing abstract colorful psychedelic illustrations and speech bubbles] Heute kümmert es mich nicht mehr mich stark zu fühlen, ich hab den Wettstreit auch gelassen, ich konkurriere nicht mehr mit mir selbst [second panel] Heute behandle ich mich nur noch mit sanften Worten, ich weiß meine Stärke liegt in meiner unendlichen Widerstandskraft [third panel] Die ich beweise wenn ich denke dass da draußen immer noch was Gutes sein kann",
+   "Rivadavia ABC [logo] [box with] 50 BLATT GLATT [end box] Gabrielx Bxgx"
+  ],
+  "it": [
+   "LE PAROLE CONDANNANO [small drawing] AL CUORE MALATO",
+   "[drawing of a surreal mushroom-like structure with a yellow sun above]",
+   "[drawing of a red and yellow abstract figure with pseudo-hieroglyphic text boxes]",
+   "[drawing of a multi-armed red figure standing on a circular base with red dots floating around]",
+   "[drawing of three red square-like objects with descending red droplets against a pink and white background framed in black]",
+   "[drawing of three hanging red shapes with falling red droplets against a white background framed in black]",
+   "[painting of abstract gray texture with a red square in the upper right]",
+   "[abstract watercolor painting with organic shapes in various colors]",
+   "[abstract watercolor painting featuring overlapping colorful shapes and lines]",
+   "[abstract watercolor painting with layered undulating forms]",
+   "[watercolor painting of curved rainbow arches and organic shapes]",
+   "[panel 1] L'alfabeto non serve a un cazzo\n[panel 2] È che è nata morta, povera lingua",
+   "[top panel: landscape with sun, clouds, and text bubble] E ci hanno fatto pure la minestra [bottom panel: landscape with sun, clouds, and text bubble] Non hanno lasciato neanche le briciole",
+   "[top panel] Allora, _|x [mo thieren xantar?, si sono scavati la propria tomba [bottom panel] Allora, .|thu|",
+   "[top panel with a psychedelic creature and speech bubble] Di notte la placenta dell'universo mi transmuta le maree degli occhi e resto di stucco [bottom panel with abstract shape and speech bubble] A volte Dio mi guarda di sbieco e non posso fare a meno di svanire nel tutto",
+   "[top panel with creature and speech bubble] Io lo so che quando appoggio la mano sul vento l'universo cambia [bottom panel with planet and speech bubble] Però so che non posso farci niente per cambiare tutto quello che vorrei cambiare",
+   "[top panel with hands, sun, and speech bubble] Proprio per questo ci provo sempre, tutti i giorni [bottom panel with two people sitting at a table, speech bubbles] E TU RACCONTAMI, COME STAI? / BENE, NON MI LAMENTO",
+   "[page with black background, drawing of a melting face, and a speech bubble] PIANGI COME SE NESSUNO TI VEDESSE",
+   "[comic with three panels containing abstract colorful psychedelic illustrations and speech bubbles] Oggi non me ne frega più niente di sentirmi forte, ho mollato pure la gara, non gareggio più con me stesso [second panel] Oggi mi tratto solo con parole gentili, so che la mia forza sta nella mia resilienza infinita [third panel] Che dimostro pensando che là fuori ci possa ancora essere qualcosa di buono",
+   "Rivadavia ABC [logo] [box with] 50 FOGLI LISCI [end box] Gabrielx Bxgx"
+  ],
+  "ja": [
+   "言葉は病める心を断罪する [小さめのイラスト]",
+   "[頭上に黄色い太陽がある、シュールなキノコのような構造物のイラスト]",
+   "[擬似象形文字のテキストボックスがある、赤と黄色の抽象的な人物のイラスト]",
+   "[赤いドットが周囲に浮かぶ円形の台座の上に立った、腕がたくさんある赤い人物のイラスト]",
+   "[黒い枠線で囲まれた、ピンクと白の背景に赤いしずくが垂れる3つの赤い四角い物体のイラスト]",
+   "[黒い枠線で囲まれた、白い背景に赤いしずくが落ちる3つのぶら下がった赤い形のイラスト]",
+   "[右上に赤い四角がある抽象的な灰色のテクスチャの絵画]",
+   "[さまざまな色の有機的な形を描いた抽象的な水彩画]",
+   "[重なり合うカラフルな形と線が特徴の抽象的な水彩画]",
+   "[層状のうねる形状を描いた抽象的な水彩画]",
+   "[曲線の虹のアーチと有機的な形を描いた水彩画]",
+   "[パネル 1] アルファベットなんて何の役にも立たない\n[パネル 2] だって死んだまま生まれたんだから、哀れな言葉だよ",
+   "[上のパネル：太陽、雲、吹き出しのある風景] スープにさえされちまった [下のパネル：太陽、雲、吹き出しのある風景] エル字さえ残しやがらねえ",
+   "[上のパネル] ならば、_|x [mo thieren xantar?, 自分自身の墓を掘りやがった [下のパネル] ならば、.|thu|",
+   "[サイケデリックな生き物と吹き出しがある上のパネル] 夜になると宇宙の胎盤が俺の目の潮騒を変容させ、俺は呆然とする [抽象的な形と吹き出しがある下のパネル] 神は時々俺を横目で見て、俺はすべての中に消えていくのを防げない",
+   "[生き物と吹き出しがある上のパネル] 風に手を添えると宇宙が変わることを俺は知っている [惑星と吹き出しがある下のパネル] だが変えたいと思うすべてのものを変えるために自分には何もできないことも知っている",
+   "[手、太陽、吹き出しがある上のパネル] だからこそ、毎日すべてを試すんだ [テーブルに座る2人と吹き出しがある下のパネル] で、お前はどうなんだ？調子はどう？ / まあまあ、文句はないよ",
+   "[黒い背景、溶ける顔のイラスト、吹き出しがあるページ] 誰も見ていないかのように泣け",
+   "[抽象的でカラフルなサイケデリックなイラストと吹き出しがある3つのパネルのコミック] 今日もう強く感じることはどうでもよくなった、競争もやめた、自分自身と競うのはもうやめだ [2つ目のパネル] 今日は自分に優しい言葉をかけるだけだ、俺の強さは無限のレジリエンスにあると分かっているから [3つのパネル目] まだ外の世界には何か良いものがあるかもしれないと思える時に示すその強さが",
+   "Rivadavia ABC [ロゴ] [枠] 50ページ無地 [枠終了] Gabrielx Bxgx"
+  ],
+  "zh": [
+   "言语给有病的心判了死刑 [small drawing]",
+   "[drawing of a surreal mushroom-like structure with a yellow sun above]",
+   "[drawing of a red and yellow abstract figure with pseudo-hieroglyphic text boxes]",
+   "[drawing of a multi-armed red figure standing on a circular base with red dots floating around]",
+   "[drawing of three red square-like objects with descending red droplets against a pink and white background framed in black]",
+   "[drawing of three hanging red shapes with falling red droplets against a white background framed in black]",
+   "[painting of abstract gray texture with a red square in the upper right]",
+   "[abstract watercolor painting with organic shapes in various colors]",
+   "[abstract watercolor painting featuring overlapping colorful shapes and lines]",
+   "[abstract watercolor painting with layered undulating forms]",
+   "[watercolor painting of curved rainbow arches and organic shapes]",
+   "[panel 1] 字母屁用都没有\n[panel 2] 没办法，生下来就是个死胎，可怜的语言呐",
+   "[top panel: landscape with sun, clouds, and text bubble] 连汤都被他们熬了 [bottom panel: landscape with sun, clouds, and text bubble] 连辅音字母都没放过",
+   "[top panel] 那咋办，_|x [mo thieren xantar?, 他们给自己挖了坟墓 [bottom panel] 那咋办， .|thu|",
+   "[top panel with a psychedelic creature and speech bubble] 夜里宇宙的胎盘转化了我眼中的潮汐，我惊呆了 [bottom panel with abstract shape and speech bubble] 上帝有时斜眼瞅我，我忍不住在万物中灰飞烟灭",
+   "[top panel with creature and speech bubble] 我知道当我把手搭在风上时，宇宙就变了 [bottom panel with planet and speech bubble] 但我知道我没法改变任何我想改变的事",
+   "[top panel with hands, sun, and speech bubble] 正因如此，我每天都在全力以赴 [bottom panel with two people sitting at a table, speech bubbles] 那你呢，最近咋样？ / 挺好，没啥抱怨的",
+   "[page with black background, drawing of a melting face, and a speech bubble] 哭得就像没人看见你一样",
+   "[comic with three panels containing abstract colorful psychedelic illustrations and speech bubbles] 今天我不在乎什么坚强不坚强了，连竞争也戒了，再也不跟自己较劲 [second panel] 今天我只用温柔的话语对自己，我知道我的力量在于我无穷的韧性 [third panel] 那种只要想到外面或许还有点美好，就油然而生的韧性",
+   "Rivadavia ABC [logo] [box with] 50页空白纸 [end box] Gabrielx Bxgx"
+  ],
+  "ko": [
+   "단어들은 병든 심장을 [small drawing] 저주한다",
+   "[drawing of a surreal mushroom-like structure with a yellow sun above]",
+   "[drawing of a red and yellow abstract figure with pseudo-hieroglyphic text boxes]",
+   "[drawing of a multi-armed red figure standing on a circular base with red dots floating around]",
+   "[drawing of three red square-like objects with descending red droplets against a pink and white background framed in black]",
+   "[drawing of three hanging red shapes with falling red droplets against a white background framed in black]",
+   "[painting of abstract gray texture with a red square in the upper right]",
+   "[abstract watercolor painting with organic shapes in various colors]",
+   "[abstract watercolor painting featuring overlapping colorful shapes and lines]",
+   "[abstract watercolor painting with layered undulating forms]",
+   "[watercolor painting of curved rainbow arches and organic shapes]",
+   "[panel 1] 알파벳은 아무 쓸모가 없어\n[panel 2] 애초에 죽은 채로 태어났거든, 불쌍한 언어 같으니",
+   "[top panel: landscape with sun, clouds, and text bubble] 게다가 수프로도 만들었지 뭐람 [bottom panel: landscape with sun, clouds, and text bubble] 리을도 안 남겼어",
+   "[top panel] 그러자, _|x [mo thieren xantar?, 스스로 제 무덤을 팠지 [bottom panel] 그러자, .|thu|",
+   "[top panel with a psychedelic creature and speech bubble] 밤마다 우주의 태반이 내 눈의 파도를 변주시겨서 나는 멍해져 버려 [bottom panel with abstract shape and speech bubble] 신은 가끔 곁눈질로 나를 보고 난 그 모든 것 속으로 사라지는 걸 참을 수가 없어",
+   "[top panel with creature and speech bubble] 내가 바람 위에 손을 올리면 우주가 바뀐다는 걸 난 알아 [bottom panel with planet and speech bubble] 하지만 내가 바꾸고 싶은 모든 걸 바꾸기 위해 내가 할 수 있는 건 아무것도 없단 걸 알지",
+   "[top panel with hands, sun, and speech bubble] 바로 그렇기 때문에 난 다 해보는 거야, 매일매일 [bottom panel with two people sitting at a table, speech bubbles] 그래서 너는, 요즘 어때? / 잘 지내, 불만 없어",
+   "[page with black background, drawing of a melting face, and a speech bubble] 아무도 안 보는 것처럼 울어봐",
+   "[comic with three panels containing abstract colorful psychedelic illustrations and speech bubbles] 오늘날 나는 강해지는 것 따위 신경 안 써, 경쟁도 그만뒀어, 이제 나 자신과 경쟁하지 않아 [second panel] 오늘날 나는 나 자신을 부드러운 말로만 대하고, 내 힘은 나의 무한한 회복력에 있다는 걸 알아 [third panel] 저 바깥에는 아직도 좋은 무언가가 있을지도 모른다고 생각할 때 내가 보여주는 그 회복력 말이야",
+   "Rivadavia ABC [logo] [box with] 무지노트 50매 [end box] Gabrielx Bxgx"
+  ],
+  "ar": [
+   "الكلمات تدين [رسم صغير] القلب المريض",
+   "[رسم لهيكل سريالي يشبه الفطر مع شمس صفراء بالأعلى]",
+   "[رسم لشخصية تجريدية حمراء وصفراء مع مربعات نصية شبه هيروغليفية]",
+   "[رسم لشخصية حمراء متعددة الأذرع تقف على قاعدة دائرية مع نقاط حمراء تطفو حولها]",
+   "[رسم لثلاثة أشياء حمراء تشبه المربعات مع قطرات حمراء متدلية على خلفية وردية وبيضاء محاطة بإطار أسود]",
+   "[رسم لثلاثة أشكال حمراء معلقة مع قطرات حمراء تسقط على خلفية بيضاء محاطة بإطار أسود]",
+   "[لوحة لنسيج رمادي تجريدي مع مربع أحمر في الأعلى يمين]",
+   "[لوحة ألوان مائية تجريدية ذات أشكال عضوية بألوان مختلفة]",
+   "[لوحة ألوان مائية تجريدية تضم أشكالاً وخطوطاً ملونة متداخلة]",
+   "[لوحة ألوان مائية تجريدية ذات أشكال متموجة وذات طبقات]",
+   "[لوحة ألوان مائية لأقواس قوس قزح منحنية وأشكال عضوية]",
+   "[الإطار 1] الأبجدية لا تفيد في أي شيء\n[الإطار 2] لقد ولدت ميتة، يا مسكينة اللغة",
+   "[الإطار العلوي: منظر طبيعي مع شمس، سحب، فقاعة كلام] وحتى حساء صنعوها [الإطار السفلي: منظر طبيعي مع شمس، سحب، فقاعة كلام] ولم يتركوا حتى اللامات",
+   "[الإطار العلوي] إذن، _|x [mo thieren xantar?, حفروا قبورهم بأنفسهم [الإطار السفلي] إذن، .|thu|",
+   "[الإطار العلوي مع مخلوق مخدر وفقاعة كلام] في الليل مشيمة الكون تحول مد وجزر عيوني وأبقين مذهولاً [الإطار السفلي مع شكل تجريدي وفقاعة كلام] الله أحيانا ينظر إلي بطرف عينه ولا أستطيع منع نفسي من الاختفاء وسط الكل",
+   "[الإطار العلوي مع مخلوق وفقاعة كلام] أنا أعلم أنه عندما أضع يدي على الريح يتغير الكون [الإطار السفلي مع كوكب وفقاعة كلام] لكني أعلم أنني لا أستطيع فعل أي شيء لتغيير كل ما أود تغييره",
+   "[الإطار العلوي مع أيدٍ، شمس، وفقاعة كلام] لهذا السبب بالذات أحاول بكل شيء، كل يوم [الإطار السفلي مع شخصين جالسين إلى طاولة، فقاعات كلام] وأنتَ، قُل لي، كيف حالك؟ / تمام، لا أشتكي",
+   "[صفحة ذات خلفية سوداء، رسم لوجه يذوب، وفقاعة كلام] ابكِ وكأن أحداً لا يراك",
+   "[قصة مصورة بثلاثة إطارات تحتوي على رسوم توضيحية ملونة ومخدرة تجريدية وفوّاعات كلام] اليوم لم يعد يهمّني أن أشعر بالقوة، تركت المنافسة أيضاً، لم أعد أنافس نفسي [الإطار الثاني] اليوم أعامل نفسي فقط بكلمات لطيفة، أعلم أن قوتي تكمن في مرونتي اللانهائية [الإطار الثالث] التي أثبتها عندما أفكر أنه لا يزال بإمكان أن يكون هناك شيء جيد هناك في الخارج",
+   "Rivadavia ABC [logo] [مربع مع] 50 صفحة فارغة [نهاية المربع] Gabrielx Bxgx"
+  ]
+ },
+ "flags": [],
+ "review": {
+  "approved": true,
+  "notes": ""
+ },
+ "processing": {
+  "model": "gemini-3.5-flash-lite",
+  "requests_used": 17,
+  "processed_at": "2026-12-07T03:51:44+00:00",
+  "zine_check": {
+   "verdict": "zine",
+   "reason": "It is a self-published collection of comics and art by Gabrielx Bxgx."
+  },
+  "ungrounded_dropped": [],
+  "screen": {
+   "hate": {
+    "found": false,
+    "reason": ""
+   },
+   "right_wing": {
+    "found": false,
+    "reason": ""
+   }
+  }
+ }
+}

@@ -1,0 +1,514 @@
+{
+ "id": "ss_zine",
+ "status": "done",
+ "started_at": "2026-12-07T03:52:33+00:00",
+ "entry": {
+  "id": "ss_zine",
+  "title": "Splendid Scifi (Mini Zine) by Zachary Kai",
+  "maker": "Zachary Kai",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "",
+  "language_raw": "english-handwritten",
+  "year": "2024",
+  "date_raw": "2024-07-25T00:00:00Z",
+  "license": {
+   "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "code": "pd",
+   "name": "Public Domain Mark",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/ss_zine",
+  "manifest_url": "https://iiif.archive.org/iiif/3/ss_zine/manifest.json",
+  "page_count": 8,
+  "subjects": [
+   "science fiction",
+   "books",
+   "recommendations"
+  ],
+  "collections": [
+   "zines_inbox",
+   "zines"
+  ],
+  "description_raw": "Science fiction books to read. More Zines:  https://zacharykai.net/zines",
+  "flags": [],
+  "collected_at": "2026-12-05T03:07:00+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/ss_zine%2Fss_digital_zine_jp2.zip%2Fss_digital_zine_jp2%2Fss_digital_zine_0000.jp2",
+   "width": 2482,
+   "height": 3510
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/ss_zine%2Fss_digital_zine_jp2.zip%2Fss_digital_zine_jp2%2Fss_digital_zine_0001.jp2",
+   "width": 2482,
+   "height": 3510
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/ss_zine%2Fss_digital_zine_jp2.zip%2Fss_digital_zine_jp2%2Fss_digital_zine_0002.jp2",
+   "width": 2482,
+   "height": 3510
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/ss_zine%2Fss_digital_zine_jp2.zip%2Fss_digital_zine_jp2%2Fss_digital_zine_0003.jp2",
+   "width": 2482,
+   "height": 3510
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/ss_zine%2Fss_digital_zine_jp2.zip%2Fss_digital_zine_jp2%2Fss_digital_zine_0004.jp2",
+   "width": 2482,
+   "height": 3510
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/ss_zine%2Fss_digital_zine_jp2.zip%2Fss_digital_zine_jp2%2Fss_digital_zine_0005.jp2",
+   "width": 2482,
+   "height": 3510
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/ss_zine%2Fss_digital_zine_jp2.zip%2Fss_digital_zine_jp2%2Fss_digital_zine_0006.jp2",
+   "width": 2482,
+   "height": 3510
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/ss_zine%2Fss_digital_zine_jp2.zip%2Fss_digital_zine_jp2%2Fss_digital_zine_0007.jp2",
+   "width": 2482,
+   "height": 3510
+  }
+ ],
+ "batches": {
+  "0": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is a hand-made mini zine containing book recommendations by Zachary Kai."
+   },
+   "topics": [
+    "Sci-Fi & Weird"
+   ],
+   "vibes": [
+    "cozy",
+    "earnest"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "2024",
+    "evidence": [
+     "metadata: 2024"
+    ]
+   },
+   "facts": [
+    "page 1: Created by Zachary Kai with the title 'Splendid Scifi'.",
+    "page 2: Website listed as zacharykai.net."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "1": "[collage background with mixed patterns and pink spray paint]\nSplendid Scifi\nBy Zachary Kai",
+    "2": "[collage border of pink flowers and blue marker squiggles]\n(c) Zachary Kai\nMore: zacharykai.net",
+    "3": "[top flower collage border]\nAnimal Farm by George Orwell\n[blue marker squiggle]\nForce Collector by Kevin Shinick\nA Wrinkle In Time by Madeleine L'Eng[le]\nBrave New World by Aldous Huxley\n1984 by George Orwell\nThe Rest Of Us Just Live Here by\nPatrick Ness\nSlaughterhouse-5 by Kurt\nVonnegut Jr.\nOrion Lost by Alastair Chisholm\n[bottom flower collage border]",
+    "4": "[top flower collage border]\nThe Circle + The Every by Dave Eggers\nSlay by Brittney Morris\nArtemis by Andy Weir\nThe End + Other Beginnings by\nVeronica Roth\nThe Hatch by Michelle Saftich\nShattered Warrior by Sharon Shinn\nA Prayer For The Crown-shy by\nBecky Chambers\nGirl Gone Viral by Arvin Ahmadi\nNimona by N. D. Stevenson\n[bottom flower collage border]",
+    "5": "[top flower collage border]\nDaughter Of The Deep by Rick Riordan\nRailhead by Philip Reeve\nA Psalm For The Wild-Built\nby Becky Chambers\nThe Galaxy + The Ground\nWithin by Becky Chambers\nWe Could Be Heroes by Mike\nChen\nRecord Of A Spaceborn Few\nby Becky Chambers\nA Close + Common Orbit by\n[bottom flower collage border]",
+    "6": "[top flower collage border]\nThe Long Way To A Small Angry\nPlanet by Becky Chambers\nTo Be Taught If Fortunate\nby Becky Chambers\nThe Infinity Particle by Wendy Xu\nIn Real Life by Cory Doctorow\n[blue marker squiggle]\n[bottom flower collage border]"
+   }
+  },
+  "1": {
+   "language": "",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "The metadata indicates this is a mini zine by Zachary Kai."
+   },
+   "topics": [
+    "Sci-Fi & Weird",
+    "Art & Comics"
+   ],
+   "vibes": [
+    "dreamy",
+    "playful"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "2024",
+    "evidence": [
+     "metadata: year: 2024"
+    ]
+   },
+   "facts": [
+    "page 7: Features a handmade collage with floral cutouts and stickers.",
+    "page 8: Features a collage with a space/galaxy sticker."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "7": "[collage of flower cutouts, blue marker scribbles, a circular sticker saying 'handmade with love', and a circular sticker saying 'Thank You' with feathers]",
+    "8": "[collage of red patterned background, blue marker border, and a circular sticker of a galaxy with yellow orbital rings and planets]"
+   }
+  }
+ },
+ "synthesis": {
+  "is_zine": {
+   "verdict": "zine",
+   "reason": "It is a hand-made mini zine containing science fiction book recommendations by Zachary Kai."
+  },
+  "topics": [
+   "Sci-Fi & Weird"
+  ],
+  "vibes": [
+   "cozy",
+   "earnest",
+   "playful"
+  ],
+  "origin": {
+   "publisher": "",
+   "collective": "",
+   "city": "",
+   "country": "",
+   "year": "2024"
+  },
+  "original_language": "en",
+  "description_en": "A hand-made mini zine featuring science fiction book recommendations.",
+  "about_en": "This hand-made mini zine was created by Zachary Kai in 2024. It features a curated list of science fiction book recommendations alongside decorative collage elements and handmade stickers.",
+  "description_original": "",
+  "about_original": "",
+  "ungrounded_dropped": []
+ },
+ "translations": {
+  "es": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "[fondo de collage con patrones mixtos y pintura en aerosol rosa]\nSplendid Scifi\nPor Zachary Kai",
+      "2": "[borde de collage con flores rosas y garabatos de marcador azul]\n(c) Zachary Kai\nMás: zacharykai.net",
+      "3": "[borde superior de collage de flores]\nAnimal Farm por George Orwell\n[garabato de marcador azul]\nForce Collector por Kevin Shinick\nA Wrinkle In Time por Madeleine L'Eng[le]\nBrave New World por Aldous Huxley\n1984 por George Orwell\nThe Rest Of Us Just Live Here por\nPatrick Ness\nSlaughterhouse-5 por Kurt\nVonnegut Jr.\nOrion Lost por Alastair Chisholm\n[borde inferior de collage de flores]",
+      "4": "[borde superior de collage de flores]\nThe Circle + The Every por Dave Eggers\nSlay por Brittney Morris\nArtemis por Andy Weir\nThe End + Other Beginnings por\nVeronica Roth\nThe Hatch por Michelle Saftich\nShattered Warrior por Sharon Shinn\nA Prayer For The Crown-shy por\nBecky Chambers\nGirl Gone Viral por Arvin Ahmadi\nNimona por N. D. Stevenson\n[borde inferior de collage de flores]",
+      "5": "[borde superior de collage de flores]\nDaughter Of The Deep por Rick Riordan\nRailhead por Philip Reeve\nA Psalm For The Wild-Built\npor Becky Chambers\nThe Galaxy + The Ground\nWithin por Becky Chambers\nWe Could Be Heroes por Mike\nChen\nRecord Of A Spaceborn Few\npor Becky Chambers\nA Close + Common Orbit por\n[borde inferior de collage de flores]",
+      "6": "[borde superior de collage de flores]\nThe Long Way To A Small Angry\nPlanet por Becky Chambers\nTo Be Taught If Fortunate\npor Becky Chambers\nThe Infinity Particle por Wendy Xu\nIn Real Life por Cory Doctorow\n[garabato de marcador azul]\n[borde inferior de collage de flores]",
+      "7": "[collage de recortes de flores, garabatos de marcador azul, una pegatina circular que dice 'hecho a mano con amor' y una pegatina circular que dice 'Gracias' con plumas]",
+      "8": "[collage de fondo con patrón rojo, borde de marcador azul y una pegatina circular de una galaxia con anillos orbitales amarillos y planetas]"
+     }
+    }
+   }
+  },
+  "pt": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "[fundo de colagem com padrões mistos e tinta spray rosa]\nSplendid Scifi\nPor Zachary Kai",
+      "2": "[borda de colagem de flores rosas e rabiscos de marcador azul]\n(c) Zachary Kai\nMais: zacharykai.net",
+      "3": "[borda superior de colagem de flores]\nAnimal Farm por George Orwell\n[rabisco de marcador azul]\nForce Collector por Kevin Shinick\nA Wrinkle In Time por Madeleine L'Eng[le]\nBrave New World por Aldous Huxley\n1984 por George Orwell\nThe Rest Of Us Just Live Here por\nPatrick Ness\nSlaughterhouse-5 por Kurt\nVonnegut Jr.\nOrion Lost por Alastair Chisholm\n[borda inferior de colagem de flores]",
+      "4": "[borda superior de colagem de flores]\nThe Circle + The Every por Dave Eggers\nSlay por Brittney Morris\nArtemis por Andy Weir\nThe End + Other Beginnings por\nVeronica Roth\nThe Hatch por Michelle Saftich\nShattered Warrior por Sharon Shinn\nA Prayer For The Crown-shy por\nBecky Chambers\nGirl Gone Viral por Arvin Ahmadi\nNimona por N. D. Stevenson\n[borda inferior de colagem de flores]",
+      "5": "[borda superior de colagem de flores]\nDaughter Of The Deep por Rick Riordan\nRailhead por Philip Reeve\nA Psalm For The Wild-Built\npor Becky Chambers\nThe Galaxy + The Ground\nWithin por Becky Chambers\nWe Could Be Heroes por Mike\nChen\nRecord Of A Spaceborn Few\npor Becky Chambers\nA Close + Common Orbit por\n[borda inferior de colagem de flores]",
+      "6": "[borda superior de colagem de flores]\nThe Long Way To A Small Angry\nPlanet por Becky Chambers\nTo Be Taught If Fortunate\npor Becky Chambers\nThe Infinity Particle por Wendy Xu\nIn Real Life por Cory Doctorow\n[rabisco de marcador azul]\n[borda inferior de colagem de flores]",
+      "7": "[colagem de recortes de flores, rabiscos de marcador azul, um adesivo circular dizendo 'feito à mão com amor', e um adesivo circular dizendo 'Obrigado' com penas]",
+      "8": "[colagem de fundo com padrão vermelho, borda de marcador azul e um adesivo circular de uma galáxia com anéis orbitais amarelos e planetas]"
+     }
+    }
+   }
+  },
+  "fr": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "[fond de collage avec motifs mélangés et peinture en spray rose]\nSplendid Scifi\nPar Zachary Kai",
+      "2": "[bordure de collage de fleurs roses et gribouillis au feutre bleu]\n(c) Zachary Kai\nPlus: zacharykai.net",
+      "3": "[bordure de collage de fleurs en haut]\nAnimal Farm par George Orwell\n[gribouillis au feutre bleu]\nForce Collector par Kevin Shinick\nA Wrinkle In Time par Madeleine L'Eng[le]\nBrave New World par Aldous Huxley\n1984 par George Orwell\nThe Rest Of Us Just Live Here par\nPatrick Ness\nSlaughterhouse-5 par Kurt\nVonnegut Jr.\nOrion Lost par Alastair Chisholm\n[bordure de collage de fleurs en bas]",
+      "4": "[bordure de collage de fleurs en haut]\nThe Circle + The Every par Dave Eggers\nSlay par Brittney Morris\nArtemis par Andy Weir\nThe End + Other Beginnings par\nVeronica Roth\nThe Hatch par Michelle Saftich\nShattered Warrior par Sharon Shinn\nA Prayer For The Crown-shy par\nBecky Chambers\nGirl Gone Viral par Arvin Ahmadi\nNimona par N. D. Stevenson\n[bordure de collage de fleurs en bas]",
+      "5": "[bordure de collage de fleurs en haut]\nDaughter Of The Deep par Rick Riordan\nRailhead par Philip Reeve\nA Psalm For The Wild-Built\npar Becky Chambers\nThe Galaxy + The Ground\nWithin par Becky Chambers\nWe Could Be Heroes par Mike\nChen\nRecord Of A Spaceborn Few\npar Becky Chambers\nA Close + Common Orbit par\n[bordure de collage de fleurs en bas]",
+      "6": "[bordure de collage de fleurs en haut]\nThe Long Way To A Small Angry\nPlanet par Becky Chambers\nTo Be Taught If Fortunate\npar Becky Chambers\nThe Infinity Particle par Wendy Xu\nIn Real Life par Cory Doctorow\n[gribouillis au feutre bleu]\n[bordure de collage de fleurs en bas]",
+      "7": "[collage de découpes de fleurs, gribouillis au feutre bleu, un autocollant circulaire disant 'handmade with love', et un autocollant circulaire disant 'Thank You' avec des plumes]",
+      "8": "[collage de fond à motifs rouges, bordure au feutre bleu, et un autocollant circulaire d'une galaxie avec des anneaux orbitaux jaunes et des planètes]"
+     }
+    }
+   }
+  },
+  "de": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "[Collage-Hintergrund mit gemischten Mustern und pinker Sprühfarbe]\nSplendid Scifi\nVon Zachary Kai",
+      "2": "[Collage-Rand aus pinken Blumen und blauen Markierungsskizzen]\n(c) Zachary Kai\nMehr: zacharykai.net",
+      "3": "[oberer Blumen-Collage-Rand]\nAnimal Farm von George Orwell\n[blaue Markierungsskizze]\nForce Collector von Kevin Shinick\nA Wrinkle In Time von Madeleine L'Eng[le]\nBrave New World von Aldous Huxley\n1984 von George Orwell\nThe Rest Of Us Just Live Here von\nPatrick Ness\nSlaughterhouse-5 von Kurt\nVonnegut Jr.\nOrion Lost von Alastair Chisholm\n[unterer Blumen-Collage-Rand]",
+      "4": "[oberer Blumen-Collage-Rand]\nThe Circle + The Every von Dave Eggers\nSlay von Brittney Morris\nArtemis von Andy Weir\nThe End + Other Beginnings von\nVeronica Roth\nThe Hatch von Michelle Saftich\nShattered Warrior von Sharon Shinn\nA Prayer For The Crown-shy von\nBecky Chambers\nGirl Gone Viral von Arvin Ahmadi\nNimona von N. D. Stevenson\n[unterer Blumen-Collage-Rand]",
+      "5": "[oberer Blumen-Collage-Rand]\nDaughter Of The Deep von Rick Riordan\nRailhead von Philip Reeve\nA Psalm For The Wild-Built\nvon Becky Chambers\nThe Galaxy + The Ground\nWithin von Becky Chambers\nWe Could Be Heroes von Mike\nChen\nRecord Of A Spaceborn Few\nvon Becky Chambers\nA Close + Common Orbit von\n[unterer Blumen-Collage-Rand]",
+      "6": "[oberer Blumen-Collage-Rand]\nThe Long Way To A Small Angry\nPlanet von Becky Chambers\nTo Be Taught If Fortunate\nvon Becky Chambers\nThe Infinity Particle von Wendy Xu\nIn Real Life von Cory Doctorow\n[blaue Markierungsskizze]\n[unterer Blumen-Collage-Rand]",
+      "7": "[Collage aus Blumenausschnitten, blauen Markierungskritzeleien, einem runden Sticker mit der Aufschrift 'handmade with love' und einem runden Sticker mit der Aufschrift 'Thank You' und Federn]",
+      "8": "[Collage aus rotem Mustereindruck, blauem Markierungsrand und einem runden Sticker einer Galaxie mit gelben Umlaufringen und Planeten]"
+     }
+    }
+   }
+  },
+  "it": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "[sfondo in collage con motivi misti e vernice spray rosa]\nSplendid Scifi\nDi Zachary Kai",
+      "2": "[bordo in collage di fiori rosa e scarabocchi con pennarello blu]\n(c) Zachary Kai\nAltro su: zacharykai.net",
+      "3": "[bordo superiore in collage con fiori]\nAnimal Farm di George Orwell\n[scarabocchio con pennarello blu]\nForce Collector di Kevin Shinick\nA Wrinkle In Time di Madeleine L'Eng[le]\nBrave New World di Aldous Huxley\n1984 di George Orwell\nThe Rest Of Us Just Live Here di\nPatrick Ness\nSlaughterhouse-5 di Kurt\nVonnegut Jr.\nOrion Lost di Alastair Chisholm\n[bordo inferiore in collage con fiori]",
+      "4": "[bordo superiore in collage con fiori]\nThe Circle + The Every di Dave Eggers\nSlay di Brittney Morris\nArtemis di Andy Weir\nThe End + Other Beginnings di\nVeronica Roth\nThe Hatch di Michelle Saftich\nShattered Warrior di Sharon Shinn\nA Prayer For The Crown-shy di\nBecky Chambers\nGirl Gone Viral di Arvin Ahmadi\nNimona di N. D. Stevenson\n[bordo inferiore in collage con fiori]",
+      "5": "[bordo superiore in collage con fiori]\nDaughter Of The Deep di Rick Riordan\nRailhead di Philip Reeve\nA Psalm For The Wild-Built\ndi Becky Chambers\nThe Galaxy + The Ground\nWithin di Becky Chambers\nWe Could Be Heroes di Mike\nChen\nRecord Of A Spaceborn Few\ndi Becky Chambers\nA Close + Common Orbit di\n[bordo inferiore in collage con fiori]",
+      "6": "[bordo superiore in collage con fiori]\nThe Long Way To A Small Angry\nPlanet di Becky Chambers\nTo Be Taught If Fortunate\ndi Becky Chambers\nThe Infinity Particle di Wendy Xu\nIn Real Life di Cory Doctorow\n[scarabocchio con pennarello blu]\n[bordo inferiore in collage con fiori]",
+      "7": "[collage di ritagli di fiori, scarabocchi con pennarello blu, un adesivo circolare con scritto 'handmade with love' e un adesivo circolare con scritto 'Thank You' con piume]",
+      "8": "[collage di sfondo con motivi rossi, bordo con pennarello blu e adesivo circolare di una galassia con anelli orbitali gialli e pianeti]"
+     }
+    }
+   }
+  },
+  "ja": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "[様々なパターンとピンクのスプレーペイントのコラージュ背景]\n素晴らしいSF\nザッカリー・カイ著",
+      "2": "[ピンクの花と青いマーカーの落書きのコラージュの枠]\n(c) Zachary Kai\nその他の作品: zacharykai.net",
+      "3": "[上の花柄コラージュの枠]\nAnimal Farm by George Orwell\n[青いマーカーの落書き]\nForce Collector by Kevin Shinick\nA Wrinkle In Time by Madeleine L'Eng[le]\nBrave New World by Aldous Huxley\n1984 by George Orwell\nThe Rest Of Us Just Live Here by\nPatrick Ness\nSlaughterhouse-5 by Kurt\nVonnegut Jr.\nOrion Lost by Alastair Chisholm\n[下の花柄コラージュの枠]",
+      "4": "[上の花柄コラージュの枠]\nThe Circle + The Every by Dave Eggers\nSlay by Brittney Morris\nArtemis by Andy Weir\nThe End + Other Beginnings by\nVeronica Roth\nThe Hatch by Michelle Saftich\nShattered Warrior by Sharon Shinn\nA Prayer For The Crown-shy by\nBecky Chambers\nGirl Gone Viral by Arvin Ahmadi\nNimona by N. D. Stevenson\n[下の花柄コラージュの枠]",
+      "5": "[上の花柄コラージュの枠]\nDaughter Of The Deep by Rick Riordan\nRailhead by Philip Reeve\nA Psalm For The Wild-Built\nby Becky Chambers\nThe Galaxy + The Ground\nWithin by Becky Chambers\nWe Could Be Heroes by Mike\nChen\nRecord Of A Spaceborn Few\nby Becky Chambers\nA Close + Common Orbit by\n[下の花柄コラージュの枠]",
+      "6": "[上の花柄コラージュの枠]\nThe Long Way To A Small Angry\nPlanet by Becky Chambers\nTo Be Taught If Fortunate\nby Becky Chambers\nThe Infinity Particle by Wendy Xu\nIn Real Life by Cory Doctorow\n[青いマーカーの落書き]\n[下の花柄コラージュの枠]",
+      "7": "[花の切り抜き、「handmade with love」と書かれた丸いステッカー、そして羽毛とともに「Thank You」と書かれた丸いステッカーのコラージュ]",
+      "8": "[赤い柄の背景、青いマーカーの枠、そして黄色い軌道リングと惑星を持つ銀河が描かれた丸いステッカーのコラージュ]"
+     }
+    }
+   }
+  },
+  "zh": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "[混合图案和粉色喷漆的拼贴背景]\nSplendid Scifi\n作者 Zachary Kai",
+      "2": "[粉色花朵和蓝色记号笔涂鸦的拼贴边框]\n(c) Zachary Kai\n更多内容：zacharykai.net",
+      "3": "[顶部花朵拼贴边框]\nAnimal Farm by George Orwell\n[蓝色记号笔涂鸦]\nForce Collector by Kevin Shinick\nA Wrinkle In Time by Madeleine L'Eng[le]\nBrave New World by Aldous Huxley\n1984 by George Orwell\nThe Rest Of Us Just Live Here by\nPatrick Ness\nSlaughterhouse-5 by Kurt\nVonnegut Jr.\nOrion Lost by Alastair Chisholm\n[底部花朵拼贴边框]",
+      "4": "[顶部花朵拼贴边框]\nThe Circle + The Every by Dave Eggers\nSlay by Brittney Morris\nArtemis by Andy Weir\nThe End + Other Beginnings by\nVeronica Roth\nThe Hatch by Michelle Saftich\nShattered Warrior by Sharon Shinn\nA Prayer For The Crown-shy by\nBecky Chambers\nGirl Gone Viral by Arvin Ahmadi\nNimona by N. D. Stevenson\n[底部花朵拼贴边框]",
+      "5": "[顶部花朵拼贴边框]\nDaughter Of The Deep by Rick Riordan\nRailhead by Philip Reeve\nA Psalm For The Wild-Built\nby Becky Chambers\nThe Galaxy + The Ground\nWithin by Becky Chambers\nWe Could Be Heroes by Mike\nChen\nRecord Of A Spaceborn Few\nby Becky Chambers\nA Close + Common Orbit by\n[底部花朵拼贴边框]",
+      "6": "[顶部花朵拼贴边框]\nThe Long Way To A Small Angry\nPlanet by Becky Chambers\nTo Be Taught If Fortunate\nby Becky Chambers\nThe Infinity Particle by Wendy Xu\nIn Real Life by Cory Doctorow\n[蓝色记号笔涂鸦]\n[底部花朵拼贴边框]",
+      "7": "[由花朵剪纸、蓝色记号笔涂鸦、写着“handmade with love”的圆形贴纸以及带有羽毛并写着“Thank You”的圆形贴纸组成的拼贴画]",
+      "8": "[由红色花纹背景、蓝色记号笔边框，以及印有带黄色轨道环和行星的星系图案的圆形贴纸组成的拼贴画]"
+     }
+    }
+   }
+  },
+  "ko": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "[혼합 패턴과 분홍색 스프레이 페인트 콜라주 배경]\nSplendid Scifi\nBy Zachary Kai",
+      "2": "[분홍색 꽃과 파란색 마커 꼬부랑선 콜라주 테두리]\n(c) Zachary Kai\nMore: zacharykai.net",
+      "3": "[상단 꽃 콜라주 테두리]\nAnimal Farm by George Orwell\n[파란색 마커 꼬부랑선]\nForce Collector by Kevin Shinick\nA Wrinkle In Time by Madeleine L'Eng[le]\nBrave New World by Aldous Huxley\n1984 by George Orwell\nThe Rest Of Us Just Live Here by\nPatrick Ness\nSlaughterhouse-5 by Kurt\nVonnegut Jr.\nOrion Lost by Alastair Chisholm\n[하단 꽃 콜라주 테두리]",
+      "4": "[상단 꽃 콜라주 테두리]\nThe Circle + The Every by Dave Eggers\nSlay by Brittney Morris\nArtemis by Andy Weir\nThe End + Other Beginnings by\nVeronica Roth\nThe Hatch by Michelle Saftich\nShattered Warrior by Sharon Shinn\nA Prayer For The Crown-shy by\nBecky Chambers\nGirl Gone Viral by Arvin Ahmadi\nNimona by N. D. Stevenson\n[하단 꽃 콜라주 테두리]",
+      "5": "[상단 꽃 콜라주 테두리]\nDaughter Of The Deep by Rick Riordan\nRailhead by Philip Reeve\nA Psalm For The Wild-Built\nby Becky Chambers\nThe Galaxy + The Ground\nWithin by Becky Chambers\nWe Could Be Heroes by Mike\nChen\nRecord Of A Spaceborn Few\nby Becky Chambers\nA Close + Common Orbit by\n[하단 꽃 콜라주 테두리]",
+      "6": "[상단 꽃 콜라주 테두리]\nThe Long Way To A Small Angry\nPlanet by Becky Chambers\nTo Be Taught If Fortunate\nby Becky Chambers\nThe Infinity Particle by Wendy Xu\nIn Real Life by Cory Doctorow\n[파란색 마커 꼬부랑선]\n[하단 꽃 콜라주 테두리]",
+      "7": "['handmade with love'라고 적힌 원형 스티커, 깃털이 달린 'Thank You' 원형 스티커, 파란색 마커 낙서, 꽃 오려낸 것들의 콜라주]",
+      "8": "[빨간색 패턴 배경, 파란색 마커 테두리, 노란색 공전 고리와 행성들이 있는 은하계 원형 스티커의 콜라주]"
+     }
+    }
+   }
+  },
+  "ar": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "[خلفية كولاتژ مع أنماط مختلطة وبخاخ وردي]\nخيال علمي رائع\nبواسطة زاكاري كاي",
+      "2": "[إطار كولاتژ من زهور وردية وخطوط قلم تخطيط أزرق]\n(c) زاكاري كاي\nالمزيد: zacharykai.net",
+      "3": "[إطار كولاتژ زهور علوي]\nAnimal Farm by George Orwell\n[خط قلم تخطيط أزرق]\nForce Collector by Kevin Shinick\nA Wrinkle In Time by Madeleine L'Eng[le]\nBrave New World by Aldous Huxley\n1984 by George Orwell\nThe Rest Of Us Just Live Here by\nPatrick Ness\nSlaughterhouse-5 by Kurt\nVonnegut Jr.\nOrion Lost by Alastair Chisholm\n[إطار كولاتژ زهور سفلي]",
+      "4": "[إطار كولاتژ زهور علوي]\nThe Circle + The Every by Dave Eggers\nSlay by Brittney Morris\nArtemis by Andy Weir\nThe End + Other Beginnings by\nVeronica Roth\nThe Hatch by Michelle Saftich\nShattered Warrior by Sharon Shinn\nA Prayer For The Crown-shy by\nBecky Chambers\nGirl Gone Viral by Arvin Ahmadi\nNimona by N. D. Stevenson\n[إطار كولاتژ زهور سفلي]",
+      "5": "[إطار كولاتژ زهور علوي]\nDaughter Of The Deep by Rick Riordan\nRailhead by Philip Reeve\nA Psalm For The Wild-Built\nby Becky Chambers\nThe Galaxy + The Ground\nWithin by Becky Chambers\nWe Could Be Heroes by Mike\nChen\nRecord Of A Spaceborn Few\nby Becky Chambers\nA Close + Common Orbit by\n[إطار كولاتژ زهور سفلي]",
+      "6": "[إطار كولاتژ زهور علوي]\nThe Long Way To A Small Angry\nPlanet by Becky Chambers\nTo Be Taught If Fortunate\nby Becky Chambers\nThe Infinity Particle by Wendy Xu\nIn Real Life by Cory Doctorow\n[خط قلم تخطيط أزرق]\n[إطار كولاتژ زهور سفلي]",
+      "7": "[كولاتژ من قصاصات زهور، خربشات بقلم تخطيط أزرق، ملصق دائري يقول 'مصنوع يدوياً بحب'، وملصق دائري يقول 'شكراً لك' مع ريش]",
+      "8": "[كولاتژ بخلفية حمراء منقوشة، إطار بقلم تخطيط أزرق، وملصق دائري لمجرة ذات حلقات مدارية صفراء وكواكب]"
+     }
+    }
+   }
+  }
+ },
+ "requests_used": 14,
+ "updated_at": "2026-12-07T03:53:39+00:00",
+ "flags": [],
+ "screen": {
+  "hate": {
+   "found": false,
+   "reason": ""
+  },
+  "right_wing": {
+   "found": false,
+   "reason": ""
+  }
+ },
+ "notes": {
+  "es": {
+   "description": "Un mini fanzine hecho a mano que incluye recomendaciones de libros de ciencia ficción.",
+   "about": "Este mini fanzine hecho a mano fue creado por Zachary Kai en 2024. Presenta una lista seleccionada de recomendaciones de libros de ciencia ficción junto con elementos decorativos de collage y pegatinas hechas a mano."
+  },
+  "pt": {
+   "description": "Um mini zine feito à mão com recomendações de livros de ficção científica.",
+   "about": "Este mini zine feito à mão foi criado por Zachary Kai em 2024. Ele apresenta uma lista selecionada de recomendações de livros de ficção científica, além de elementos decorativos de colagem e adesivos artesanais."
+  },
+  "fr": {
+   "description": "Un mini fanzine fait main proposant des recommandations de livres de science-fiction.",
+   "about": "Ce mini fanzine fait main a été créé par Zachary Kai en 2024. Il propose une liste sélectionnée de recommandations de livres de science-fiction ainsi que des éléments de collage décoratifs et des autocollants faits main."
+  },
+  "de": {
+   "description": "Ein handgemachtes Mini-Zine mit Buchempfehlungen zur Science-Fiction.",
+   "about": "Dieses handgemachte Mini-Zine wurde 2024 von Zachary Kai erstellt. Es enthält eine kuratierte Liste von Science-Fiction-Buchempfehlungen sowie dekorative Collage-Elemente und handgemachte Aufkleber."
+  },
+  "it": {
+   "description": "Una mini fanzine fatta a mano con consigli di lettura di fantascienza.",
+   "about": "Questa mini fanzine fatta a mano è stata creata da Zachary Kai nel 2024. Presenta un elenco curato di consigli di lettura di fantascienza insieme a elementi decorativi di collage e adesivi fatti a mano."
+  },
+  "ja": {
+   "description": "SF小説のおすすめを紹介する、手作りのミニジンです。",
+   "about": "この手作りのミニジンは、2024年にザカリー・カイ（Zachary Kai）によって制作されました。SF小説のおすすめリストに加え、装飾的なコラージュ要素や手作りのステッカーが掲載されています。"
+  },
+  "zh": {
+   "description": "一本收录了科幻小说推荐的手工迷你独立zine。",
+   "about": "这本手工迷你独立zine由扎卡里·凯（Zachary Kai）于2024年创作。其中包含了精选的科幻小说推荐书单，以及装饰性的拼贴元素和手工贴纸。"
+  },
+  "ko": {
+   "description": "SF 소설 추천을 담은 손으로 만든 미니 진입니다.",
+   "about": "이 수제 미니 진은 2024년 자카리 카이(Zachary Kai)가 만들었습니다. 엄선된 SF 소설 추천 목록과 함께 장식적인 콜라주 요소 및 수제 스티커가 실려 있습니다."
+  },
+  "ar": {
+   "description": "مجلة مصغرة مصنوعة يدويًا تضم ترشيحات لكتب خيال علمي.",
+   "about": "تم إنشاء هذه المجلة المصغرة المصنوعة يدويًا بواسطة زاكاري كاي في عام 2024. وهي تضم قائمة منتقاة من ترشيحات كتب الخيال العلمي إلى جانب عناصر الكولاج الزخرفية والملصقات المصنوعة يدويًا."
+  }
+ }
+}

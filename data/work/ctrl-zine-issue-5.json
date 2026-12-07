@@ -1,0 +1,604 @@
+{
+ "id": "ctrl-zine-issue-5",
+ "status": "translating",
+ "started_at": "2026-12-07T03:59:59+00:00",
+ "entry": {
+  "id": "ctrl-zine-issue-5",
+  "title": "Ctrl-ZINE Issue 5",
+  "maker": "ctrl-c.club",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "en",
+  "language_raw": "eng",
+  "year": "2023",
+  "date_raw": "2023-01-01T00:00:00Z",
+  "license": {
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "code": "by-sa",
+   "name": "CC BY-SA 4.0",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/ctrl-zine-issue-5",
+  "manifest_url": "https://iiif.archive.org/iiif/3/ctrl-zine-issue-5/manifest.json",
+  "page_count": 31,
+  "subjects": [
+   "retro",
+   "zine",
+   "zines"
+  ],
+  "collections": [
+   "zines_inbox",
+   "zines"
+  ],
+  "description_raw": "Ctrl-ZINE (^Z) is a Ctrl-c.club/Smol Web collaborative zine that celebrates tech and the Smol Web. Some of the topics within these issues range from Smol Web protocols and communities (ActivityPub, Tildeverse), Web-adjacent protocols (Gopher, Gemini), alternative forms of communication (HAM radio, LoRa, finger), snippets of code, artwork, and anything tech-related that is an expression of self. Those who contribute to ^Z are passionate about what they share. They want what is best for Us, the citizens of the Web. With that, anyone with that same passion is welcome and encouraged to contribute to future issues. May the Smol Web live forever! * Bash alternatives to cloud products and platforms by ~lettuce * Thirty Year Circle by Singletona082 * RSS (news) feeds and how to tame them by ~nttp * AI-80: A Graphing Calculator for the World's Information by ~loghead * Hacking finger by ~giggles * A Smol Interview with ~calamitous (^C admin) conducted by ~loghead (^Z editor/compiler) From: &lt;https://ctrl-c.club/~loghead/ctrl-zine.html&gt;",
+  "flags": [],
+  "collected_at": "2026-11-30T16:56:31+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/ctrl-zine-issue-5%2FCtrl-ZINE.Issue.5_jp2.zip%2FCtrl-ZINE.Issue.5_jp2%2FCtrl-ZINE.Issue.5_0000.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/ctrl-zine-issue-5%2FCtrl-ZINE.Issue.5_jp2.zip%2FCtrl-ZINE.Issue.5_jp2%2FCtrl-ZINE.Issue.5_0001.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/ctrl-zine-issue-5%2FCtrl-ZINE.Issue.5_jp2.zip%2FCtrl-ZINE.Issue.5_jp2%2FCtrl-ZINE.Issue.5_0002.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/ctrl-zine-issue-5%2FCtrl-ZINE.Issue.5_jp2.zip%2FCtrl-ZINE.Issue.5_jp2%2FCtrl-ZINE.Issue.5_0003.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/ctrl-zine-issue-5%2FCtrl-ZINE.Issue.5_jp2.zip%2FCtrl-ZINE.Issue.5_jp2%2FCtrl-ZINE.Issue.5_0004.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/ctrl-zine-issue-5%2FCtrl-ZINE.Issue.5_jp2.zip%2FCtrl-ZINE.Issue.5_jp2%2FCtrl-ZINE.Issue.5_0005.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/ctrl-zine-issue-5%2FCtrl-ZINE.Issue.5_jp2.zip%2FCtrl-ZINE.Issue.5_jp2%2FCtrl-ZINE.Issue.5_0006.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/ctrl-zine-issue-5%2FCtrl-ZINE.Issue.5_jp2.zip%2FCtrl-ZINE.Issue.5_jp2%2FCtrl-ZINE.Issue.5_0007.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 9,
+   "label": "8",
+   "image": "https://iiif.archive.org/image/iiif/3/ctrl-zine-issue-5%2FCtrl-ZINE.Issue.5_jp2.zip%2FCtrl-ZINE.Issue.5_jp2%2FCtrl-ZINE.Issue.5_0008.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 10,
+   "label": "9",
+   "image": "https://iiif.archive.org/image/iiif/3/ctrl-zine-issue-5%2FCtrl-ZINE.Issue.5_jp2.zip%2FCtrl-ZINE.Issue.5_jp2%2FCtrl-ZINE.Issue.5_0009.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 11,
+   "label": "10",
+   "image": "https://iiif.archive.org/image/iiif/3/ctrl-zine-issue-5%2FCtrl-ZINE.Issue.5_jp2.zip%2FCtrl-ZINE.Issue.5_jp2%2FCtrl-ZINE.Issue.5_0010.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 12,
+   "label": "11",
+   "image": "https://iiif.archive.org/image/iiif/3/ctrl-zine-issue-5%2FCtrl-ZINE.Issue.5_jp2.zip%2FCtrl-ZINE.Issue.5_jp2%2FCtrl-ZINE.Issue.5_0011.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 13,
+   "label": "12",
+   "image": "https://iiif.archive.org/image/iiif/3/ctrl-zine-issue-5%2FCtrl-ZINE.Issue.5_jp2.zip%2FCtrl-ZINE.Issue.5_jp2%2FCtrl-ZINE.Issue.5_0012.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 14,
+   "label": "13",
+   "image": "https://iiif.archive.org/image/iiif/3/ctrl-zine-issue-5%2FCtrl-ZINE.Issue.5_jp2.zip%2FCtrl-ZINE.Issue.5_jp2%2FCtrl-ZINE.Issue.5_0013.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 15,
+   "label": "14",
+   "image": "https://iiif.archive.org/image/iiif/3/ctrl-zine-issue-5%2FCtrl-ZINE.Issue.5_jp2.zip%2FCtrl-ZINE.Issue.5_jp2%2FCtrl-ZINE.Issue.5_0014.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 16,
+   "label": "15",
+   "image": "https://iiif.archive.org/image/iiif/3/ctrl-zine-issue-5%2FCtrl-ZINE.Issue.5_jp2.zip%2FCtrl-ZINE.Issue.5_jp2%2FCtrl-ZINE.Issue.5_0015.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 17,
+   "label": "16",
+   "image": "https://iiif.archive.org/image/iiif/3/ctrl-zine-issue-5%2FCtrl-ZINE.Issue.5_jp2.zip%2FCtrl-ZINE.Issue.5_jp2%2FCtrl-ZINE.Issue.5_0016.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 18,
+   "label": "17",
+   "image": "https://iiif.archive.org/image/iiif/3/ctrl-zine-issue-5%2FCtrl-ZINE.Issue.5_jp2.zip%2FCtrl-ZINE.Issue.5_jp2%2FCtrl-ZINE.Issue.5_0017.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 19,
+   "label": "18",
+   "image": "https://iiif.archive.org/image/iiif/3/ctrl-zine-issue-5%2FCtrl-ZINE.Issue.5_jp2.zip%2FCtrl-ZINE.Issue.5_jp2%2FCtrl-ZINE.Issue.5_0018.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 20,
+   "label": "19",
+   "image": "https://iiif.archive.org/image/iiif/3/ctrl-zine-issue-5%2FCtrl-ZINE.Issue.5_jp2.zip%2FCtrl-ZINE.Issue.5_jp2%2FCtrl-ZINE.Issue.5_0019.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 21,
+   "label": "20",
+   "image": "https://iiif.archive.org/image/iiif/3/ctrl-zine-issue-5%2FCtrl-ZINE.Issue.5_jp2.zip%2FCtrl-ZINE.Issue.5_jp2%2FCtrl-ZINE.Issue.5_0020.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 22,
+   "label": "21",
+   "image": "https://iiif.archive.org/image/iiif/3/ctrl-zine-issue-5%2FCtrl-ZINE.Issue.5_jp2.zip%2FCtrl-ZINE.Issue.5_jp2%2FCtrl-ZINE.Issue.5_0021.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 23,
+   "label": "22",
+   "image": "https://iiif.archive.org/image/iiif/3/ctrl-zine-issue-5%2FCtrl-ZINE.Issue.5_jp2.zip%2FCtrl-ZINE.Issue.5_jp2%2FCtrl-ZINE.Issue.5_0022.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 24,
+   "label": "23",
+   "image": "https://iiif.archive.org/image/iiif/3/ctrl-zine-issue-5%2FCtrl-ZINE.Issue.5_jp2.zip%2FCtrl-ZINE.Issue.5_jp2%2FCtrl-ZINE.Issue.5_0023.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 25,
+   "label": "24",
+   "image": "https://iiif.archive.org/image/iiif/3/ctrl-zine-issue-5%2FCtrl-ZINE.Issue.5_jp2.zip%2FCtrl-ZINE.Issue.5_jp2%2FCtrl-ZINE.Issue.5_0024.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 26,
+   "label": "25",
+   "image": "https://iiif.archive.org/image/iiif/3/ctrl-zine-issue-5%2FCtrl-ZINE.Issue.5_jp2.zip%2FCtrl-ZINE.Issue.5_jp2%2FCtrl-ZINE.Issue.5_0025.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 27,
+   "label": "26",
+   "image": "https://iiif.archive.org/image/iiif/3/ctrl-zine-issue-5%2FCtrl-ZINE.Issue.5_jp2.zip%2FCtrl-ZINE.Issue.5_jp2%2FCtrl-ZINE.Issue.5_0026.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 28,
+   "label": "27",
+   "image": "https://iiif.archive.org/image/iiif/3/ctrl-zine-issue-5%2FCtrl-ZINE.Issue.5_jp2.zip%2FCtrl-ZINE.Issue.5_jp2%2FCtrl-ZINE.Issue.5_0027.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 29,
+   "label": "28",
+   "image": "https://iiif.archive.org/image/iiif/3/ctrl-zine-issue-5%2FCtrl-ZINE.Issue.5_jp2.zip%2FCtrl-ZINE.Issue.5_jp2%2FCtrl-ZINE.Issue.5_0028.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 30,
+   "label": "29",
+   "image": "https://iiif.archive.org/image/iiif/3/ctrl-zine-issue-5%2FCtrl-ZINE.Issue.5_jp2.zip%2FCtrl-ZINE.Issue.5_jp2%2FCtrl-ZINE.Issue.5_0029.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 31,
+   "label": "30",
+   "image": "https://iiif.archive.org/image/iiif/3/ctrl-zine-issue-5%2FCtrl-ZINE.Issue.5_jp2.zip%2FCtrl-ZINE.Issue.5_jp2%2FCtrl-ZINE.Issue.5_0030.jp2",
+   "width": 2550,
+   "height": 3301
+  }
+ ],
+ "batches": {
+  "0": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It explicitly describes itself as a collaborative zine celebrating tech and the Smol Web."
+   },
+   "topics": [
+    "Politics & DIY"
+   ],
+   "vibes": [
+    "earnest",
+    "nostalgic",
+    "hopeful"
+   ],
+   "origin": {
+    "publisher": "ZINEHEAD Press",
+    "collective": "Ctrl-c.club",
+    "city": "",
+    "country": "",
+    "year": "2023",
+    "evidence": [
+     "page 2: 'ZINEHEAD Press'",
+     "page 2: 'Ctrl-ZINE (^Z) is a Ctrl-c.club/Smol Web collaborative zine'",
+     "page 2: 'Started in March 2023'"
+    ]
+   },
+   "facts": [
+    "Ctrl-ZINE is a collaborative zine celebrating tech and the Smol Web (page 2).",
+    "Ctrl-ZINE started in March 2023 and runs a monthly issue (page 2).",
+    "Published by ZINEHEAD Press with contact email zinehead@fastmail.com (page 2).",
+    "Contributors for this issue include ~lettuce, ~nttp, ~giggles, ~singletona, ~loghead, and ~calamitous (page 2).",
+    "Issue 5 is compiled by ~loghead (page 3)."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "1": "^Z\nCtrl-ZINE\nThe Future Is Ours\n[black and white photo of a computer room with two operators]\n...should we choose to accept\nThe best...\n> geek rag\n> fan pub\n> coffee table nix-zine\n> Smol Web conversation starter\n...since the 6502\nIssue 5 - Vol 1",
+    "2": "About ^Z\nCtrl-ZINE (^Z) is a Ctrl-c.club/Smol Web collaborative zine that celebrates\ntech and the Smol Web. Started in March 2023, it runs a monthly issue, where\nanyone can download a PDF version and a pre-folded PDF version for home\nprinting. No digital format of the content is maintained on a Website\nwhatsoever. Some of the topics within these issues range from Smol Web\nprotocols and communities (ActivityPub, Tildeverse), Web-adjacent protocols\n(Gopher, Gemini), alternative forms of communication (HAM radio, IRC),\nsnippets of code, artwork, and anything tech-related that is an expression of\nself.\nThose who contribute to ^Z are passionate about what they share. They want\nwhat is best for Us, the citizens of the Web. With that, anyone with that same\npassion is welcome and encouraged to contribute to future issues. Further info\ncan be found in the Editorial section of this issue. May the Smol Web live\nforever!\nEditorial\nCtrl-ZINE\nLicensed under ShareAlike 4.0 International License\nZINEHEAD Press\ne-mail: zinehead@fastmail.com\nContributors\n~lettuce\n~nttp\n~giggles\n~singletona\n~loghead\n~calamitous\nThis work is licensed under a Creative Commons Attribution-ShareAlike 4.0\nInternational License.\nCLI BYTE: \"SSH (secure shell) - secure command line access to remote Linux systems\"",
+    "3": "Hello, and welcome, to the highly informative,\nendlessly useful, recklessly optimistic, and\nunintentionally insightful Issue 5 of Ctrl-ZINE. In the\ncrowd are new and old members of Ctrl-c.club, a few\nblips and blobs from folks not in the pubnix world, but\nall with the shared vigor and tenacity of those\nparticipating in a Web \"born once more\" - pulling away\nfrom centralized outlets more and more every day,\nmaintaining their presence and persona online with a\nmuch smaller footprint. Decompressing from brands and\ninfluence, in exchange for friends and collaboration.\nWhere money isn't the decision-maker, but YOU are.\nThese pages include handy bash scripts, reflective and\n(non-)linear trends and movements with one's personal\nWeb presence, recalling the utilitarian nature of RSS,\na handful of words on AI's potential. . .potential. and\nmuch more!\nWe hope you find something you like. And that your days\nstay filled with joy and fast WiFi!\nYour compiler and geek,\n~loghead",
+    "4": "Bash alternatives to cloud products and platforms by ~lettuce\n2023-06-14\nMost web products from file hosting to chat to banking software\nare made up of a tech 'stack' within a large software ecosystem.\nThese are built for 'scale' and designed to be administered by a\ncompany providing you a more or less turnkey product at various\nlevels of services. You pay for increasing levels of\nconvenience, either with your private information being tracked,\nor with recurring expenses. This could mean paying annual fees\nfor a 'creative editing suite', downloading and running a health\ntracking app that invisibly sells your data to data brokers, or\naccessing a social media account that sells your data to\nadvertisers. And there are many more examples you can imagine or\nread about in the news.\nLately a number of folks in my online community have been\ndiscussing the problems of the platform Discord, from issues of\ncentralization, monetization of conversation and\nlabor, accessibility issues, to the inability to archive or save\ndiscussions or content. Some folks have gone back to using a\ncombo of blogs and the old chat system IRC. In my own\ncommunities I've cut back in my participation in Discord and\nalternative self-hosted forums or piggy-backed on\nMastodon instead.\nInspired by a CLI asciicinema recording by software and hardware\ndeveloper Phil Hagelberg on how to use IRC I started to think\nmore seriously about the idea that many cloud services could be\nreplaced by some Linux software or some lines of Bash code\ngluing programs together.\nFirst, I want to address some straightforward question or\ncritique someone might have. Namely, why use the (Linux) command\nline instead of a simple web platform? Another criticism of this",
+    "5": "approach might be that using the command line could appear to\njust be retro nostalgia, or unnecessarily complicated.\nTo answer these: I think using tools that don't cost much or any\nmoney, that we or others can modify and share, and that we can\ncombine together to meet our needs is empowering. I have a\nbicycle where I can fix a flat tire, replace the chain, and do\nminor maintenance like adjust the breaks. Sometimes I spend\nmoney at the bike shop such as when I needed generator lights\ninstalled and wasn't confident in my own work. The bike is what\nI use to commute to my studio, and how I get around town. And\nyet I feel okay working on it, and the knowledge gained from\ntrying lets me step in and fix something when I need to. Though\nI'm not afraid to get extra help at a bike shop or from\nknowledgeable friends. This isn't a perfect analogy, but it'll\ndo.\nLikewise, working with computer tools and software doesn't need\nto be intimidating. You can learn a bit at a time, try things\nout, find tutorials, and look for community to help you along\nthe way. It's also a good way to resist commercialization.\nRather than buying 'products' and the need for incessant\nupgrading, annual subscriptions or throwing out old products to\nget access to the latest products, you can opt out. Like riding\na bike command line and text user interface software can be\nbeautiful, elegant, luxurious or just minimally works. With some\nbasic Bash knowledge you can get pretty far.\nI'll admit that some Free, Libre and Open Source Software can be\nugly or clunky. I am also sympathetic to resisting pure\nretro-nostalgia, but I don't think continuing to use the command\nline in 2023 (or whatever year you are reading this) is simple\nnostalgia. Bash and the shell predates GUI software, and while I\nwon't make a definitive prediction, it could even potentially\noutlast it. The shell never disappeared, and the amount of\ncommand line software has increased exponentially in the past",
+    "6": "number of years. And most of it continues chugging along to work\nyear after year. It's not that uncommon to be reading a command\nline software man(ual) page and it lists the year in the 80s!\nAnd it's still useful.\nOn Linux, our basic automation tool is the command shell. As\nopposed to cloud software and GUI software it's often much\neasier to develop and certainly to glue together command line\nsoftware. The term 'glue' here means to combine command line\nsoftware together in various ways, sometimes envisioned by the\ndeveloper but other times not. The software will have ways to\ntake input, to be modified or configured, and has standard ways\nto produce output. All this allows it to be composed together\nwith other command line software. We still don't have a great\nway to 'glue together' GUI software in this intuitive way that\nwe weave together software in Bash. Using Bash to glue tools\ntogether is such a fundamental advantage on Linux systems\nbecause it was intentionally built in from the beginning to\nUnix.\nGlue code is often considered to be a form of 'duct tape\nprogramming.' It's fast. And glue code solutions might be\nconsidered a 'hack' approach, not necessarily implying the\noriginal term hacker here. And while this could imply that\nlogo code doesn't last long it could also be thought advantageously\nas well. For the same reason that cloud services and platforms\nare black boxes where you input money or privacy/data and get\nout a simplified output or software product, Bash and other glue\ncodes let you pick and choose, customize, see its innards, test\nyour own idea by typing it and running it in the command line\nREPL. You continue to refine it until you find a solution, and\nthen you can automate your solution, with scripts, cron, and the\nlike.\nWithout further adieu, I present some sketches of ideas, recipes\nand speculative ideas on how to glue together your own"
+   }
+  },
+  "1": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is a collaborative DIY tech zine featuring command-line alternatives and personal reflections."
+   },
+   "topics": [
+    "Politics & DIY",
+    "Personal & Diary"
+   ],
+   "vibes": [
+    "earnest",
+    "nostalgic",
+    "hopeful"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "ctrl-c.club",
+    "city": "",
+    "country": "",
+    "year": "2023",
+    "evidence": [
+     "metadata: 'maker': 'ctrl-c.club'",
+     "metadata: 'year': '2023'"
+    ]
+   },
+   "facts": [
+    "Page 10 mentions that Ctrl-c club tilde uses the iris command line forum software.",
+    "Page 12 mentions the article 'Thirty Year Circle' by Singletona082.",
+    "Page 12 references the year 1993 and 2023 in a personal reflection."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "7": "alternatives to FAANG and other startup products in the command\nline. Some of these are easy peasy for those new to the CLI.\nOthers will require a bit more knowledge and experimentation.\n\nSome of these will run on your own computer. For others you'll\nwant to access a server, either because you need to 'sync' with\nsomeone(s) else, to store info remotely that can be accessed by\nmultiple people or other reasons. You could join a tilde\ncommunity or you can...\n\nRun your own server\n\nFor many of these solutions, if you have your own server, either\na spare old laptop, raspberry pi, or a remote server, you won't\nbe as reliant on cloud services.\n\nFor an easier-to-configure server for this kind of thing, try\nyunohost.\n\n    yunohost\n\nSetting up a server is beyond the scope of this article, but\nthere is lots of documentation online if you do a search, or\nread the yunohost website.\n\nWord Processing\n\nNano or WordGrinder are simple and attractive text user\ninterface-controlled word processors.\n\nAlternatively, text editors such as Micro, Emacs, Vim, Neovim\nare old faithfuls.\n\nLive collaborative text editing",
+    "8": "Use ttyshare or tmate or even tmux with ssh to create a shared\nterminal session. Then both open your text editors.\n\nAlternatively, use Vim's server capability.\n\nVersion control and collaboration (not 'live')\n\nGit or Subversion plus a shared remote server, perhaps one you\nset up with yunohost.\n\nGit server\n\nYou can use Gitea.\n\nOr even simpler, bare git on a server, see:\n\nIdiomdrottning's How to host git repos on their Gemlog.\n\n=> gemini://idiomdrottning.org/hosting-git-repos How to host git\nrepos\n\nminimal calendar program\n\n    when\n\nSynced calendar\n\n    Khal\n\nPick a date\n\nPut a spreadsheet on a server that others have access to\nediting. Or use email. Or host a form on a server using cgi.\nHave people select the best option. Schedule an email to you or\nall at the end date with the results. You could set it up with\ncron or just mark on your calendar to check back on a certain\nday.",
+    "9": "Todo list\n\nI save my todo list as a textfile. There's also todo.txt\nproject.\n\nRadio\n\nPyradio is excellent.\n\nImage editing\n\nImagemagick is incredible. Lots of recipes are available online.\n\nImage browsing online and offline\n\nI use chafa to browse images in the command line. If I'm going\nthrough directories of images I use fff, a vim-like file\nmanager. Pressing i over an image file will open it inline\noverlaid in the terminal.\n\nThe terminal emulator Terminology can also show images inline in\nthe terminal. For example tyls is like the linux ls command\nsetup to display images of all files.\n\nFor browsing the web in the command line there are a number of\ngreat programs but w3m has the w3m-img plugin that renders image\nin the command line. Add the -H flag to get 'high quality'\nimages.\n\nlinks text browser has the -g flag that enables graphics mode in\nthe command line.\n\nImage sharing",
+    "10": "I have a simple bash script that generates html image galleries\nthat I host on my web server. I use imagemagick to resize.\n\ncyclenerd has an example called gallery.sh that automates this.\n\nAlternatively you could use nextcloud to share images. I haven't\ntried yet so you'll have to explore on your own.\n\nSocial media\n\nIf you use mastodon, try toot.\n\ntwtxt is a minimalist social media protocol like a minimal\ndistributed twitter (sorry for the birdsite comparison!). You\ncan use a web client or browse and post in the command line.\n\nFile sharing\n\nLooking for a dropbox or wetransfer alternative? Try The Null\nPointer.\n\nOr alternatively, upload to your own server. For sharing files\non your own server, use scp.\n\nFor backups, rsync.\n\nForums\n\nOn Ctrl-c club tilde we use the iris command line forum software\nwith hundreds of users on a single shared server. We love it.\n\nWeather\n\nThis is a fun category. You can check the weather a few ways.\n\n    curl wttr.in",
+    "11": "There are some other options you can pass in too.\nOr use ansiweather.\n\nConclusion\n\nMany of these solutions, systems and recipes are barely more\ncomplex than using a cloud service alternative. And they won't\nbe mining your data, selling your info to advertisers, or trying\nto sell you additional services. With a little bit of elbow\ngrease they can be put to good use. Help is often a search\nengine query away, or why not try posting on IRC? Many of these\nprograms can be tailored to your own use-case. These programs\nare almost always free and some take donations. Beyond initial\nsetup (if any), these programs also eschew all of the\nadvertisements, pop-ups alerts and notifications and other cruft\nthat contribute to mental exhaustion while using some of the\ncommercial platforms these programs are replacing.\n\nThis also doesn't need to be an all-or-nothing affair. Pick and\nchoose what works for what works for you. That's the beauty of having access to\nfree and open source software.\n\nI hope you find some solutions to your own needs, and glue\ntogether your own software ecosystem.\n\n    CLI BYTE: \"pinky - shows who is logged into your Linux machine\"",
+    "12": "Thirty Year Circle by Singletona082\n\n1993\n\nI had recently transferred from public schooling to a school for\nthe blind, and had barely learned of the internet from a\ncombination of PBS, and seeing a thing on one of mom's soap\noperas where the text was eighty point font so the audience\ncould read the one sentence, or word, or whatever that was\nsupposed to make whoever flip out over whatever was going on.\n\n2023\n\nI've just witnessed Reddit follow Twitter into a black hole of\ncapitalism devouring its user base for the sake of Profits.\nBetween looking for alternative platforms such as kbin and Lemmy\nthat seek to emulate the experience of Reddit I'm reminded of\nthe Tildaverse.\n\n-----\n\nAt a glance, these two incidents have nothing really in common.\nYet for me there is a disturbing feeling of deja-vu. Both are\nfrom points in my life where everything is incredibly\nstatic, yet also completely in flux. On the one hand,\nEleven-Year-Old Me was completely unmoored from a physical\nsituation where my scholastic needs weren't\nmet. On the other hand, Forty-One Year Old Me is in a situation\nwhere my social and informational needs haven't been met.\n\nI suppose one could call it less a perfect circle, and instead\ncall it a resonate spiral where events don't line up, yet have a\nsimilar feel."
+   }
+  },
+  "2": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is an independent collaborative zine celebrating technology and the Smol Web."
+   },
+   "topics": [
+    "Personal & Diary",
+    "Politics & DIY"
+   ],
+   "vibes": [
+    "nostalgic",
+    "earnest"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "ctrl-c.club",
+    "city": "",
+    "country": "",
+    "year": "2023",
+    "evidence": [
+     "metadata above: 'Ctrl-ZINE Issue 5', 'ctrl-c.club', '2023'"
+    ]
+   },
+   "facts": [
+    "Page 15 features an article titled 'RSS (news) feeds and how to tame them by ~nttp' dated 2023-06-14.",
+    "Page 17 features an article titled 'AI-80: A Graphing Calculator for the World's Information by ~loghead'.",
+    "Page 18 features an article titled 'Hacking finger by ~giggles'."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "13": "1993\n\nChild-Me is having to unlearn terrible preconceptions on how computers are used, which amounts to 'watch a guy flail away incoherently at a keyboard and things happen.\n\n2023\n\nAdult-Me is having to unlearn a lot of dependence on\ncorporate-backed entities that had taken a lot of the drudgery\nout of computing for the sake of the lowest common marketable\nunit. This has amounted to 'I can't let Google remember my\npasswords, and I have to relearn how the\nforum works while I flail around the same way I laughed at the\nnon-savvy thirty years ago.'\n\n-----\n\nThirty years ago I sat in front of a monitor wondering what I\nwould make of this, but knowing it was something important, and\nthirty years later I sit in front of a much more powerful box\njust as clumsy with a command line interface as I was then, and\nyet still out of my peer group the one most willing to try even\nif I end up breaking something in the process.\n\nThirty years, and I'm still that same kid pecking away at a\nkeyboard wanting to use a toolkit I barely understand to try\nmaking a text game for people I'll never meet but have a strong\nconnection with.\n\nIt is not a circle. Computers, batteries, and the speed of\ninformation are orders of magnitude more than it was. This means\neven going back to an environment that detractors could call",
+    "14": "chasing nostalgia, or the millennial version of boomer\ncane-waving isn't the same. We each have far more space to work\nwith, on a machine that can do more in less time, accessible\nfrom devices that fit in our pockets if we want.\n\nThirty years ago, I wanted a state-of-the-art 486 tower that\nprobably is the size of a mini-fridge that was made by a mass\nmarket manufacturer tapping into a rising tide of demand. All\nfor the sake of playing with the internet and games made by\ncompanies riding what was then considered either a fad or the\ncutting edge.\n\nThirty years later, I'm looking at a device made by one guy that\nis being made in limited runs, is low powered device that can\neasily fit in my pocket all for the sake of logging into a\nterminal connection on a volunteer-operated computer that's\nthere purely for the love and appreciation of fellow\nenthusiasts.\n\nI wonder where walking this circle will get me in thirty more\nyears.",
+    "15": "RSS (news) feeds and how to tame them by ~nttp\n\n2023-06-14\n\nAs everyone watches yet another social media website implode\n(bet no-one will remember which one I mean in a couple of\nyears), people are talking about RSS again, as a way to keep up\nwith news without relying on a corporation. Trouble is, plenty\nof people (still) aren't very familiar with RSS, or at least\ndon't know how to get going. And my bet is that at least some\npeople want to understand, not just be pointed at yet another\nonline app and told \"use this\".\n\nFor those who don't know: RSS is a kind of newsfeed (another\npopular kind is Atom). That's simply a way for websites to let\neach other know about updates such as blog posts or press\nheadlines. At least that was the idea at first. Then some smart\nperson realized it can be used to let people know about updates,\ntoo.\n\nThis raises a couple of questions: first, why do you need to\nautomate that. If you only follow like five websites, you can\nput them on the browser's bookmark bar, and click each tab in\nturn while sipping coffee. But once you have fifty or more? It\nwould be a lot easier if you could click a button and get all\nthe latest updates on a single page, nicely sorted.\n\nSecond, you might be wondering why you need to do anything\nspecial. Can't your browser simply load each website in the\nbackground and see what's new? Well, no, because computers are\ndumb. They need the data in a rigid, formal structure they can\nparse easily, because what looks easy to humans is cryptic for\ncomputers, and the other way around.",
+    "16": "So you have these newsfeeds, usually of the RSS or Atom variety.\nUsed to be, browsers could detect their presence automatically\nand show a nice button you could click to subscribe, but they\nremoved this ability. Nowadays most sites show a link for it;\nyou've probably seen the orange icon with the radio wave symbol.\n\nFollow this link. If you see a nice list of entries, you're all\nset; look for the button that tells your browser to start\ntracking it (some of them still can). But if it shows a bunch of\nsource code instead, don't panic! There's an app for it.\n\nOkay, there's a lot of them, but Liferea is not so different\nfrom Readrops for example. Add feeds to them using the link,\nupdate all of them at once, then read at leisure.\n\nYou can even go offline to read the saved entries. Try that with\na web app!\n\nThere are other tricks. You can import and export feed lists\nusing something called OPML. You can add the site's address\ndirectly and let the reader detect existing feeds, if any (like\nbrowsers used to). You can even tell the feed reader to check\nfor updates three times a day or whatever, but that to me seems\nlike overkill to avoid pressing a button. Worse, it can be\neasily abused to hammer websites that already have enough\ntrouble handling traffic.\n\nSpeaking of which: nowadays many websites ask for your e-mail\naddress instead, so they'll find out who you are and spam your\ninbox. (Ironically, Thunderbird can read RSS feeds as easily as\nwith an e-mail newsletter.) Others have their newsfeeds well\nhidden, like YouTube, or remove them entirely, like Twitter. An\napp like Fraidycat can still ferret out the desired updates.",
+    "17": "But if you like this RSS thing and want to see more of it out\nthere, your best bet is to spread the word: let people know it's\nan option. Thank you.\n\nAI-80: A Graphing Calculator for the World's Information by\n~loghead\n\nNot dissimilar to how Steve Jobs felt PC's were a \"bicycle for\nthe mind\", I'd say that AI, OpenAI, ChatGPT, etc., are likely\nthe tangible, nuts-and-bolts, point-and-prove incarnation of a\ngraphing calculator for the world's information. Much as the\nTI-80 graphing calculator can do damn near any numerical\nformulation, AI can (or, if it cannot, it soon will) be able to\ntake *most* of what is documented the world (or, on the\nInternet) and \"do something\" with bits and bobs of what is being\nasked of it.\n\nIt is also a stark reprieve from social media fanaticism, and\nthe bubble bullshit that all of it was. With it's slow and\nanti-climactic decline, and more or less living up to what\neveryone knew it was all along - a bubble market that had zero\nsustainability nor longevity (think: Yahoo/AOL =\nFacebook/Twitter - which is a formulation/comparison made to\nexhaustion by so many in the past decade).\n\nSo as we exit an era where history rhymes (but doesn't repeat)\nonce more, new and improved (and authentically original)\ntechnologies take it's place. And though I, personally, will not\ndelve too deep into AI (much as I sometimes wish I had avoided\nthe bandwagon of the WWW when hearing of it in the 1990's), I\nknow that it (AI) will make a profound impact on all things in\nthe world. Impactful in a way that is both good, bad, and\neverything in between. Hence is the price of progress, and the\nrealities of a \"thing\" (or, a protocol/service/anything)\nexisting in the world with which we live.",
+    "18": "Hacking finger by ~giggles\n\nHey folks, some day in the past I was talking with guys on\n#ctrl-c and I dont even remember why but someone said something\nabout the program finger, before this I never had heard about\nfinger before, its seems cool thing to share information in a\nshared environment like ~tildes, this is a direct quote from\nwikipedia about finger:\n\nThe program would supply information such as whether a user is\ncurrently logged-on, e-mail address, full name etc. As well as\nstandard user information, finger displays the contents of the\n.project and .plan files in the user's home directory. Often\nthis file (maintained by the user) contains either useful\ninformation about the user's current activities, similar to\nmicro-blogging, or alternatively all manner of humor.\n\nIn our case we will focus on the all manner of humor, at least a\nsingle manner of humor is enough :| the idea behind this text it\nto the make the finger output dynamic. As we know by the previous\ndescription the finger will display contents in the .plan file\nin the user home, as a quick test I just created a file with \"Hi\nHo!\" content and used finger on my self (lol):\n\ngiggles@ctrl-c:~$ echo \"Hi Ho!\" > .plan\n\ngiggles@ctrl-c:~$ finger giggles\nLogin: gggles\nName:\nDirectory: /home/giggles\nShell: /bin/bash\nOn since Sat Jul 1 14:05 (CDT) on ps/5 from tmux (1308688).%8\n1 minute 12 seconds idle\nOn since Wed Jun 28 18:14 (CDT) on ps/9 from tmux (1308688).%5\n1 hour 49 minutes idle"
+   }
+  },
+  "3": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is part of a collaborative tech and smol web zine called Ctrl-ZINE."
+   },
+   "topics": [
+    "Personal & Diary"
+   ],
+   "vibes": [
+    "playful",
+    "earnest"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "ctrl-c.club",
+    "city": "",
+    "country": "",
+    "year": "2023",
+    "evidence": [
+     "metadata: 'maker': 'ctrl-c.club'",
+     "metadata: 'year': '2023'"
+    ]
+   },
+   "facts": [
+    "The article discusses hacking the finger command by ~giggles on page 19.",
+    "The finger command appeared in 3.0BSD according to the man page shown on page 19.",
+    "The author found a check in bsd-finger-0.17 ensuring the plan file is a regular file using lstat and S_ISREG on page 21.",
+    "The author created a proof of concept C program race.c to exploit inode reuse and race conditions on page 23."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "19": "On since Sun Jun 18 16:32 (CDT) on pts/15 from tmux (1308688).%0\n    4 days 5 hours idle\nOn since Sat Jul  1 13:59 (CDT) on pts/19 from tmux (1308688).%7\n    3 hours 52 minutes idle\nOn since Sat Jul  1 13:56 (CDT) on pts/86 from tmux (1308688).%6\n    3 hours 43 minutes idle\nOn since Sat Jul  1 13:09 (CDT) on pts/98 from xxx.xxx.xxx.xxx\n    1 second idle\nOn since Tue Jun 27 12:57 (CDT) on pts/99 from tmux (1308688).%2\n    4 hours 16 minutes idle\nNo mail.\nPlan:\nHi Ho!\n\nOk, it worked as expected, the .plan file is on our output, but\nI wonder if we can use a cool thing instead of just a static\nfile, before trying anything I looked in documentation and found\nabout the ~/.fingerrc script, and wow it does everything I\nwanted, if this exists then the output of the script will be\nused instead of default finger output, so I just tried this but\nit dont work ~.~_\n\nOk, lets look on finger man page and see if there is something\nwhich help us:\n\ngiggles@ctrl-c:~$ man finger\n...\nHISTORY\n    The finger command appeared in 3.0BSD.\n\nLinux NetKit (0.17)                      August 15, 1999                    Linux NetKit\n(0.17)\n\nI just kept the useful part here, because the main reason the\nscript didn't work is that finger on ctrl-c server is the BSD\nversion which come packaged in Linux NetKit and I was looking on\nGNU version documentation duh!, But I have an idea to overcome\nthis and reach goal. We just to use a fifo instead of a regular\nfile and monitor it for readings. In theory the finger will open",
+    "20": "the file, read and then output. So we just need to write to our\nfifo to give finger the dynamic content! To test this I just\ncreated my .plan file as a fifo and tried to write \"ohaio\" on\nthe fifo before using finger.\n\ngiggles@ctrl-c:~$ mkfifo .plan\ngiggles@ctrl-c:~$ echo \"ohaio\" > .plan\n\nThen from another terminal (tmux panel for real) just finger the\nuser as following\n\ngiggles@ctrl-c:~$ finger giggles\nLogin: giggles                                            Name:\nDirectory: /home/giggles                                  Shell: /bin/bash\nOn since Sat Jul  1 14:05 (CDT) on pts/5 from tmux (1308688).%8\n...\nNo mail.\nNo Plan.\n\nHmm, our echo still blocked trying to write on fifo and the\nfinger said there is No Plan :(, ok time to get more info, so\nthis time we run finger again using strace (could be ltrace too)\n\ngiggles@ctrl-c:~$ strace finger giggles\n....\nlstat(\"/home/giggles/.plan\", {st_mode=S_IFIFO|0664, st_size=0, ...}) = 0\nwrite(1, \"No Plan.\\n\", 9No Plan.\n)\n                                                           = 9\nexit_group(0)\n                                                           = ?\n+++ exited with 0 +++\n\nHmm, it's using lstat in the file and just going straight saying\nthere is no plan, I guess it's checking if its a regular file.\nTo make sure this is the case we can just download this version\nof finger, there is a lot of mirrors where you can download any\nprogram from NetKit, I just downloaded bsd-finger-0.17.tar.gz\nand after extracting the source a grepped it for lstat()",
+    "21": "giggles@ctrl-c:~/lab$ grep -sr lstat bsd-finger-0.17\nbsd-finger-0.17/finger/lprint.c:         if (lstat(tbuf, &sbuf1) ||\n!S_ISREG(sbuf1.st_mode)) return 0;\n\nOH nice!, We spotted where and why our fifo is being ignored, we\ncant just use a fifo as our .plan file because its being\nchecked! Never imagined someone will really check if the file is\nregular... I will also reproduce the entire function here\n\nstatic int\nshow_text(const char *directory, const char *file_name, const char *header)\n{\n             int ch, lastc = 0, fd;\n             FILE *fp;\n             struct stat sbuf1, sbuf2;\n\n             snprintf(tbuf, TBUFLEN, \"%s/%s\", directory, file_name);\n\n             if (lstat(tbuf, &sbuf1) || !S_ISREG(sbuf1.st_mode)) return 0;\n             fd = open(tbuf, O_RDONLY);\n             if (fd<0) return 0;\n             if (fstat(fd, &sbuf2)) { close(fd); return 0; }\n             /* if we didn't get the same file both times, bail */\n             if (sbuf1.st_dev!=sbuf2.st_dev || sbuf1.st_ino!=sbuf2.st_ino) {\n                         close(fd);\n                         return 0;\n             }\n             fp = fdopen(fd, \"r\");\n             if (fp == NULL) { close(fd); return 0; }\n\n             xprintf(\"%s\", header);\n             while ((ch = getc(fp)) != EOF) {\n                         xputc(ch);\n                         lastc = ch;\n             }\n             if (lastc != '\\n') xputc('\\n');\n\n             fclose(fp);\n             return 1;\n\n}",
+    "22": "The first idea that I have to give me time to write dynamic\ncontent was trying to fool finger making use of race condition\nbetween the the lstat() and open() but unfortunately the\ndeveloper of finger is clever and he check the st_dev and st_ino\nfields of the opened file to make sure lstated file and opened\nfile are the same, no luck on this idea it seems that its really\nimpossible to make finger to reach the while loop if our\nfile(.plan) is not created as a regular file.\n\nThinking more about this I still want finger to open my lovely\nfifo, and maybe there is way, if linux reuse inode number when\nyou remove and create a file in sequence, then we have a chance\nto fool all conditions tests the show_text() function, to\nvalidate this I just use a one-liner to create .plan as regular\nfile, check the inode, remove .plan and create it as a fifo and\ncheck the inode again, I also created a useless file between the\ntests to make sure it really works as expected, here is the\nresults:\n\ngiggles@ctrl-c:~$ touch .plan; ls -il .plan; rm .plan; mkfifo .plan; ls -il\n.plan; rm .plan\n612397 -rw-rw-r-- 1 giggles giggles 0 Jul  2 06:13 .plan\n612397 prw-rw-r-- 1 giggles giggles 0 Jul  2 06:13 .plan\ngiggles@ctrl-c:~$ touch k\ngiggles@ctrl-c:~$ touch .plan; ls -il .plan; rm .plan; mkfifo .plan; ls -il\n.plan; rm .plan\n612399 -rw-rw-r-- 1 giggles giggles 0 Jul  2 06:13 .plan\n612399 prw-rw-r-- 1 giggles giggles 0 Jul  2 06:13 .plan\ngiggles@ctrl-c:~$ touch .plan; ls -il .plan; rm .plan; mkfifo .plan; ls -il\n.plan; rm .plan\n612400 -rw-rw-r-- 1 giggles giggles 0 Jul  2 06:13 .plan\n612400 prw-rw-r-- 1 giggles giggles 0 Jul  2 06:13 .plan\n\nThat's good for us, if we can unlink the file and recreate it\nfast as sonic we can fool finger, this is just for fun since\nit's not possible to rely in race condition because it will be\nvery hard to make the things happen in the correct order, but as\na simple proof of concept I create the following program race.c",
+    "23": "which create .plan and replace it with a fifo and then write a\nmessage if some other process had open the fifo to read (this\nprocess should be finger in our case):\n\n#include\n#include\n#include\n#include\n#include\n\nint main(int argc, char **argv) {\nagain:\n             int fd = creat(\".plan\", S_IRWXU|S_IRWXO|S_IRWXG);\n             close(fd);\n             unlink(\".plan\");\n             mkfifo(\".plan\", S_IRWXU|S_IRWXO|S_IRWXG);\n             int fifo = open(\".plan\", O_WRONLY|O_NONBLOCK);\n             if (fifo>0) {\n                         write(fifo, \"We love ^C\\n\", 11);\n                         close(fifo);\n                         goto end;\n             }\n             unlink(\".plan\");\ngoto again;\nend:\n             printf(\"We won!\\n\");\n             return 0;\n\n}\n\nThis program loop until it successfully manage to win the race\ncondition, I ran it on tmux using strace until the victory, and\nfor this I needed to run finger in a infinity loop too, here is\nthe results, in the top is the race program and down is the\none-liner running finger\n\ngiggles@ctrl-c:~$ strace ./a.out\n...\ncreat(\".plan\", 0777)                            = 3\nclose(3)                                 = 0\nunlink(\".plan\")                          = 0\nmknodat(AT_FDCWD, \".plan\", S_IFIFO|0777) = 0",
+    "24": "openat(AT_FDCWD, \".plan\", O_WRONLY|O_NONBLOCK) = -1 ENXIO (No such device or\naddress)\nunlink(\".plan\")                          = 0\ncreat(\".plan\", 0777)                            = 3\nclose(3)                                 = 0\nunlink(\".plan\")                          = 0\nmknodat(AT_FDCWD, \".plan\", S_IFIFO|0777) = 0\nopenat(AT_FDCWD, \".plan\", O_WRONLY|O_NONBLOCK) = 3\nwrite(3, \"We love ^C\\n\", 11)              = 11\nclose(3)                                 = 0\nnewfstatat(1, \"\", {st_mode=S_IFCHR|0620, st_rdev=makedev(0x88, 0x70), ...},\nAT_EMPTY_PATH) = 0\ngetrandom(\"\\x28\\xce\\xa5\\x06\\x6a\\xa9\\xc\\x9e\\x3f\", 8, GRND_NONBLOCK) = 8\nbrk(NULL)                                = 0x55b371c46000\nbrk(0x55b371c67000)                      = 0x55b371c67000\nwrite(1, \"We won!\\n\", 8We won!\n\n--------------------------------------------------------------------------------\n\ngiggles@ctrl-c:~$ while true; do finger giggles | grep \"^^\"; done\nWe love ^C\n\nWhat happened here was that finger used lstat and \"confirmed\"\nthat .plan is a regular file, but before it calls open() our\nprogram removed .plan and created a fifo with the same name,\nfast enough to reuse the same inode number, after this all the\nchecks go fine and finger did not know it opened a fifo, since\nit opens it readonly mode, our race program will finally manage\nto open the writing end of fifo and send the content to finger\nthrough the fifo! As you can see it needs to happen in a very\nspecific order.\n\nI know that this dont make possible to make finger content\ndynamic in a deterministic manner, but exploiting this race\ncondition to bypass the checks and showing that finger can read\ncontent from a non regular file is cool enough to be worth to\nadd it all here, even that we don't reached our goal yet, we\nfound a little bug in finger :)"
+   }
+  },
+  "4": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is an independent collaborative zine celebrating technology and the Smol Web."
+   },
+   "topics": [
+    "Politics & DIY"
+   ],
+   "vibes": [
+    "earnest",
+    "nostalgic",
+    "playful"
+   ],
+   "origin": {
+    "publisher": "ctrl-c.club",
+    "collective": "ctrl-c.club",
+    "city": "",
+    "country": "",
+    "year": "2023",
+    "evidence": [
+     "metadata: \"maker\": \"ctrl-c.club\"",
+     "metadata: \"year\": \"2023\""
+    ]
+   },
+   "facts": [
+    "Page 26: ~calamitous is the admin of Ctrl-C.club and ~loghead is the editor/compiler of ^Z.",
+    "Page 26: Ctrl-C.club was officially started in December 2014.",
+    "Page 30: Gemini is noted as one of the most popular features on Ctrl-C.club."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "25": "This is the end of this article, I tried to research a bit on\nhow can I lock a file on linux, but all ways to do this is not\nreliable and need to cooperation of other process, by default\nits not possible to make a regular file to block on read so we\nhave time to add content. Well maybe someone know a way to make\nopen() or read() to block on a regular file, I got really\ncurious about this, if you have an idea let me know ^.^",
+    "26": "A Smol Interview with ~calamitous (^C admin) conducted by\n~loghead (^Z editor/compiler)\n\nWhat made you want to start a pubnix?\n\nIn college in the early 90s, I ran a BBS, and I was quite fond\nof the little community that grew there.  It went away once I\ngot on the internet, and unfortunately, I managed to almost\ncompletely miss the advent of pubnixes, though I dabbled a\nlittle with my university shell and some MUDs.\n\nI was bitten by the \"tilde\" bug when Paul Ford founded\nTilde.club (http://tilde.club) in 2014.  I was a little late to\nthe game, and by the time I tried to sign up, the waiting list\nwas already 1,200 requests deep.  So I decided that there was\nenough interest for me to start my server in a similar vein.\n\nI'm a programmer that loves fiddling with new bleeding-egde and\nesoteric programming languages.  I enjoy exploring new concepts\nand paradigms in programming.  The problem is that setting up a\nfresh language-- especially one that hasn't been around long\nenough to get some easy installers and configuration-- can be\ndifficult and time-consuming.  That's a large part of what\ninspired me to start Ctrl-C.club, to make some of those\nlanguages available to everybody, without the hassle of setting\neverything up.\n\nCtrl-C.club was officially started in December 2014, making it\none of the longest continuously-running tildes, as far as I\nknow.",
+    "27": "Naturally, over the years, we've expanded into lots of other\nareas (websites, gemini capsules, games, irc, etc.), but we\nstill offer an array of about 30 programming languages.  This\nlist continues to grow.\n\nWhat are your thoughts on decentralization?\n\nHoo, now that's quite a topic. :)  I'd like to lump my answer\nfor this in with the next question, since they're so closely\nrelated, in my opinion.\n\nDo you think the \"Smol Web\" is here? Will Mastodon, Gopher,\nGemini and other protocols be the predominant services people\nuse for their presence online?\n\nOn the one hand, I don't think that \"smol\" services will ever be\nthe predominant services-- I believe the barriers to entry,\nfriction, and technical skill required are too high for the\nmajority of internet users today.\n\nThat said, I don't think that \"smol web\" was ever _not_\nhere.  The early internet was driven by hobbyists and\ntechnologists, playing with this new medium and seeing how they\ncould stretch the boundaries of what was possible.\n\nAs time went on and the technology grew, the process of\npublishing to the web became easier and more democratic-- no\nlonger did you need an expensive T1 line directly to your home\nor years of experience as a sysadmin or programmer to publish on\nthe web.\n\nWith the resulting explosion of content creators, centralization\nincreased.  It's easier and more economical to host and\nadminister 100 sites on a single server than on 100 small,",
+    "28": "scattered servers.  Centralization was, and is, an economic\ninevitability.\n\nCentralization is not in and of itself a bad thing-- witness the\ndemocratization of the web-- but concentrating control in too\nfew hands has led to pathological failure modes-- censorship,\ncontrol, and some profoundly alarming behaviors around\nsurveillance and invasion of privacy.\n\nAny source of power and control will attract those whose purpose\nis to gain and maintain power at any cost.  This is the iron-clad\nlaw of human nature.  As Lord Acton stated so eloquently, \"Power\ntends to corrupt and absolute power corrupts absolutely.\"\n\nIn my opinion, the only true antidote is to reduce and disperse\npower.  In terms of the internet, decentralization solves this\nnicely-- it's easier and more economical to control 100 people\nwho are communicating through approved channels on your server\nthan 100 people scattered across a mishmash of services:\npublishing, speaking, and building as they like.\n\nThere are serious downsides to decentralization, of course.  It's\nmuch more expensive, it's more difficult to find and promote\ninteresting voices, has higher requirements for technical\nexpertise, and provides more nooks for extreme and unsavory\ncontent to hide and grow.  But it's clear to me that these\ndetriments, however difficult or distasteful they might be, are\nfar preferable to a sanitized, managed, and \"safe\" internet.\n\nIf you could \"shout out\" five resources, tools, blogs, services\nonline that people don't know about, but should know about, what\nwould they be?\n\nI would not presume to know many hidden \"must-have\" resources,\nbut I can certainly list off a few of my favorites, especially\nas they relate to being a programmer:",
+    "29": "1. Tool: Vim. (https://www.vim.org/)  It's powerful, it's fast,\nand it's ubiquitous.  It's also got a learning curve like a brick\nwall.  I have an hour-long presentation I give on the hows and\nwhys of Vim, but in the interests of not turning this into a\nnovel-length love letter, I'll just say it's one of those rare\npieces of software which rewards mastery over and above the\nadmittedly significant cost of learning it well.\n\n2. Site: Hacker News (https://news.ycombinator.com/)  Though the\nculture has suffered a little lately from the Reddit diaspora\nlanding on them, this is still a wonderful resource for the\ncurious and for technologists to find interesting and amazing\ntechnologies to learn about.\n\n3. Tool: Git. (https://git-scm.com/)  (Not Github which is now\ncentralized under Microsoft umbrella).  Git is a wonderful tool\nthat builds a narrow bridge across the gap between abstract CS\nconcepts and real, useful software.  Most programmers use it,\nbut very few understand it deeply.  I would strongly encourage every\nprogrammer to learn all its options, and the many ways it can be\nused.  I would also encourage anyone who uses it to learn how it\nstructures and stores data.  It's elegant and almost\nbreathtakingly simple at its core.\n\n4. Language: Ruby (https://www.ruby-lang.org/)  There are\nhundreds of programming languages across dozens of paradigms,\nand most of them are fun to use, but my personal favorite is\nRuby.  It is simple, comprehensible, composable, and elegant.  It\nis also one of the slowest languages around, but writing (and\nreading!) code in Ruby is such a joy that it's usually the first\ntool I reach for.\n\n5. Mindset: Simplicity.  Our world is filled with complexity,\nand we're wrapping more around it all the time.  There's a constant\npressure to add complexity: not only to our code, but to our",
+    "30": "jobs, and even to our lives.  Simplicity-- the act of stepping\nback and asking \"what can I take away?\"-- is difficult, but also\nincredibly liberating.  It's a very broad topic, but the more\nplaces in my life that I can aggressively shave away the fluff\nand unnecessary complexity, the more I can understand and focus\non what's truly important to me.\n\n6. BONUS: Service: Ctrl-C.club! (https://ctrl-c.club/)  Can I\njust plug my own service? :D  There are many great tildes and\npubnixes, but in my totally unbiased and completely objective\nopinion, Ctrl-C.club has the best users with the most\ninteresting projects going. ;)\n\nOf course, there are many thousands of other amazing resources,\nservices, and tools, and I would not insult anybody's\nintelligence by pretending that this list represents the very\nbest.  It's just a few things I like. :)\n\nWhat is the future of ^C?\n\nMore of the same!  I don't have any grand aspirations to turn\nCtrl-C.club into an internet destination, or a megasite, or a\nprofitable venture.  It's a small, nice community of learners and\nbuilders, and my goal is to keep it that way. :)  I want to make\nsure we always have a place to create and share the great stuff\nwe're working on, whether it's sites, software, zines, poetry,\nor whatever else.\n\nOf course, I plan to keep us up with new developments in the\n\"smol web\"-- probably the biggest \"smol\" technology to come out\nin the last few years was Gemini, the simpler,\nprivacy-protecting protocol for sites.  This technology was\nactually recommended by our users, and has become one of our\nmost popular features, as it fits so well with our culture."
+   }
+  },
+  "5": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is a self-published collaborative community zine about technology and the web."
+   },
+   "topics": [
+    "Politics & DIY"
+   ],
+   "vibes": [
+    "hopeful",
+    "earnest",
+    "cozy"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "ctrl-c.club",
+    "city": "",
+    "country": "",
+    "year": "2023",
+    "evidence": [
+     "metadata: 'maker: ctrl-c.club'",
+     "metadata: 'year: 2023'"
+    ]
+   },
+   "facts": [
+    "page 31: The zine is 30 pages long.",
+    "page 31: The editor and compiler is loghead.",
+    "page 31: The publication is called Ctrl-ZINE.",
+    "page 31: The ISSN for ^Z is still in the works."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": "None"
+   },
+   "texts": {
+    "31": "I'm happy to see everybody learning, building and having fun.\nCtrl-C.club has ended up being better than I'd ever expected,\nand I'm excited to see what we do in the coming years.\n\n\nPHEW! Let's wrap it there, all! 30 pages of goodness\nthat I hope all take time to absorb and enjoy! :) The\ndetails on the ISSN for ^Z are still in the works, the\nstatus is \"moving along\", but not there yet. In time.\n\nThank you to everyone who reads Ctrl-ZINE. All\ncontributors and collaborators. People who share,\ndownload, print, and take benefit from the content\nwithin its pages. Compiling each issue is a joy, and I\nam forever thankful for all who add-in, as well as\nthose getting a copy to learn-from!\n\nEveryone stay well, and we'll see you in Issue 6!\n\n~loghead"
+   }
+  }
+ },
+ "synthesis": {
+  "is_zine": {
+   "verdict": "zine",
+   "reason": "It explicitly describes itself as a collaborative zine celebrating technology and the Smol Web."
+  },
+  "topics": [
+   "Politics & DIY",
+   "Personal & Diary"
+  ],
+  "vibes": [
+   "earnest",
+   "nostalgic",
+   "hopeful"
+  ],
+  "origin": {
+   "publisher": "ZINEHEAD Press",
+   "collective": "Ctrl-c.club",
+   "city": "",
+   "country": "",
+   "year": "2023"
+  },
+  "original_language": "en",
+  "description_en": "A collaborative tech zine celebrating the Smol Web and command-line alternatives to cloud platforms.",
+  "about_en": "Ctrl-ZINE Issue 5 is a collaborative tech zine published by ZINEHEAD Press and compiled by ~loghead in March 2023. It comes from the Ctrl-c.club community to celebrate the Smol Web, featuring articles on bash scripts, RSS, hacking finger, and an interview with admin ~calamitous.",
+  "description_original": "",
+  "about_original": "",
+  "ungrounded_dropped": []
+ },
+ "translations": {},
+ "requests_used": 10,
+ "updated_at": "2026-12-07T04:01:37+00:00",
+ "flags": [],
+ "screen": {
+  "hate": {
+   "found": false,
+   "reason": ""
+  },
+  "right_wing": {
+   "found": false,
+   "reason": ""
+  }
+ },
+ "notes": {
+  "es": {
+   "description": "Un fanzine tecnológico colaborativo que celebra la Smol Web y las alternativas de línea de comandos a las plataformas en la nube.",
+   "about": "Ctrl-ZINE Issue 5 es un fanzine tecnológico colaborativo publicado por ZINEHEAD Press y compilado por ~loghead en marzo de 2023. Proviene de la comunidad Ctrl-c.club para celebrar la Smol Web, con artículos sobre scripts de bash, RSS, hacking finger y una entrevista con el administrador ~calamitous."
+  },
+  "pt": {
+   "description": "Uma zine de tecnologia colaborativa que celebra a Smol Web e alternativas de linha de comando para plataformas em nuvem.",
+   "about": "Ctrl-ZINE Issue 5 é uma zine de tecnologia colaborativa publicada pela ZINEHEAD Press e compilada por ~loghead em março de 2023. Ela vem da comunidade Ctrl-c.club para celebrar a Smol Web, apresentando artigos sobre scripts bash, RSS, hacking finger e uma entrevista com o administrador ~calamitous."
+  },
+  "fr": {
+   "description": "Un fanzine technologique collaboratif célébrant le Smol Web et les alternatives en ligne de commande aux plates-formes cloud.",
+   "about": "Ctrl-ZINE Issue 5 est un fanzine technologique collaboratif publié par ZINEHEAD Press et compilé par ~loghead en mars 2023. Il provient de la communauté Ctrl-c.club pour célébrer le Smol Web, avec des articles sur les scripts bash, le RSS, le piratage de finger et une interview de l'administrateur ~calamitous."
+  },
+  "de": {
+   "description": "Ein kollaboratives Tech-Zine, das das Smol Web und Kommandozeilen-Alternativen zu Cloud-Plattformen feiert.",
+   "about": "Ctrl-ZINE Issue 5 ist ein kollaboratives Tech-Zine, veröffentlicht von ZINEHEAD Press und zusammengestellt von ~loghead im März 2023. Es stammt aus der Ctrl-c.club-Community, um das Smol Web zu feiern, mit Artikeln über Bash-Skripte, RSS, Hacking-Finger und einem Interview mit Admin ~calamitous."
+  },
+  "it": {
+   "description": "Una zine tecnologica collaborativa che celebra il Smol Web e le alternative da riga di comando alle piattaforme cloud.",
+   "about": "Ctrl-ZINE Issue 5 è una zine tecnologica collaborativa pubblicata da ZINEHEAD Press e compilata da ~loghead nel marzo 2023. Viene dalla comunità Ctrl-c.club per celebrare il Smol Web, con articoli su script bash, RSS, hacking finger e un'intervista con l'amministratore ~calamitous."
+  },
+  "ar": {
+   "description": "مجلة تقنية تعاونية تحتفل بـ Smol Web وبدائل سطر الأوامر لمنصات السحابة.",
+   "about": "Ctrl-ZINE Issue 5 هي مجلة تقنية تعاونية نشرتها ZINEHEAD Press وجمعها ~loghead في مارس 2023. تأتي من مجتمع Ctrl-c.club للاحتفال بـ Smol Web، وتضم مقالات حول نصوص bash، وRSS، واختراق finger، ومقابلة مع المسؤول ~calamitous."
+  }
+ },
+ "errors": {
+  "notes": [
+   "2026-12-07T04:01:37+00:00 untranslated notes for ['ja', 'zh', 'ko']"
+  ]
+ }
+}

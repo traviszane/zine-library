@@ -1,0 +1,435 @@
+{
+ "id": "ManostampIssue1",
+ "status": "done",
+ "started_at": "2026-12-07T04:01:37+00:00",
+ "entry": {
+  "id": "ManostampIssue1",
+  "title": "Manostamp, Issue #1",
+  "maker": "Aaron Fitzpatrick",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "",
+  "language_raw": "",
+  "year": "",
+  "date_raw": "",
+  "license": {
+   "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "code": "cc0",
+   "name": "CC0 1.0 (public domain dedication)",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/ManostampIssue1",
+  "manifest_url": "https://iiif.archive.org/iiif/3/ManostampIssue1/manifest.json",
+  "page_count": 6,
+  "subjects": [
+   "comic zine marijuana psychedelic aaron fitz oppenheimer stoned comic stoner satire"
+  ],
+  "collections": [
+   "zines_inbox",
+   "zines",
+   "fav-cpkiol",
+   "fav-libertynorris"
+  ],
+  "description_raw": "In Manostamp, Issue #1, FJO and TULU stumble upon the mystical Cuckolu plant. The plant turns out to be protected by the Gigantepede. The Gigantepede shows FJO and TULU how to smoke from the plant, and the three new friends experience an adventure like no other. 2009 LeafHousePress.ca",
+  "flags": [],
+  "collected_at": "2026-12-03T16:09:19+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/ManostampIssue1%2FIssue1ReadablePDF1_jp2.zip%2FIssue1ReadablePDF1_jp2%2FIssue1ReadablePDF1_0000.jp2",
+   "width": 6601,
+   "height": 5100
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/ManostampIssue1%2FIssue1ReadablePDF1_jp2.zip%2FIssue1ReadablePDF1_jp2%2FIssue1ReadablePDF1_0001.jp2",
+   "width": 6601,
+   "height": 5100
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/ManostampIssue1%2FIssue1ReadablePDF1_jp2.zip%2FIssue1ReadablePDF1_jp2%2FIssue1ReadablePDF1_0002.jp2",
+   "width": 6601,
+   "height": 5100
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/ManostampIssue1%2FIssue1ReadablePDF1_jp2.zip%2FIssue1ReadablePDF1_jp2%2FIssue1ReadablePDF1_0003.jp2",
+   "width": 6601,
+   "height": 5100
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/ManostampIssue1%2FIssue1ReadablePDF1_jp2.zip%2FIssue1ReadablePDF1_jp2%2FIssue1ReadablePDF1_0004.jp2",
+   "width": 6601,
+   "height": 5100
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/ManostampIssue1%2FIssue1ReadablePDF1_jp2.zip%2FIssue1ReadablePDF1_jp2%2FIssue1ReadablePDF1_0005.jp2",
+   "width": 6601,
+   "height": 5100
+  }
+ ],
+ "batches": {
+  "0": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is an independently published comic book/zine by Leaf House Press."
+   },
+   "topics": [
+    "Art & Comics",
+    "Sci-Fi & Weird"
+   ],
+   "vibes": [
+    "weird",
+    "playful",
+    "dreamy"
+   ],
+   "origin": {
+    "publisher": "Leaf House Press",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "2009",
+    "evidence": [
+     "page 1: 'Leaf House Press'",
+     "page 6: 'Leaf House Press', 'APRIL 2009'"
+    ]
+   },
+   "facts": [
+    "The publication is titled 'Manostamp, Issue #1' and is published by Leaf House Press (page 1, 6).",
+    "It was published in April 2009 (page 6)."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "1": "[Leaf House Press logo] Issue 1 FITZ.LHP.002 Manostamp [drawing of characters in space] A. Fitz [09] [four panels of comic strip] YOU SEE, TULU, THE CUCKOLU PLANT IS VERY RARE... THERE ARE ONLY SIX OF THEM ON ZORGATH... AND THEY SPROUT ONCE A YEAR, LASTING FOR ONLY THREE DAYS THERE IT IS, TULU...",
+    "2": "[four comic panels on left, four on right] [TULU speaking bubbles] IT'S BEAUTIFUL! I NEED A CLOSER LOOK TULU, WAIT! SCREEEEEEETCH! WHO HATH DARE APPROACH THE MAGICAL CUCKOLU? MY NAME IS FREDRICK J. OPPENHEIMER JR... AND THIS IS TULU... WERE YOU TRYING TO STEAL THE PLANT?",
+    "3": "[four comic panels on left, four on right] WE COULD NEVER STEAL THE PLANT... THEN YOU WERE HERE FOR THE HIGH... THE HIGH? ALLOW ME TO DEMONSTRATE... FFFFFFFFPT! FFFFFFFFPT! PHOOOOOOOO...",
+    "4": "[four comic panels on left, four on right] Adventure2000 FFFFFFFFPT! FFFFFFFFPT!",
+    "5": "[four comic panels on left, one large drawing on right]",
+    "6": "ZORGATH: A MANOSTAMPIAN HISTORY THE PLANET ZORGATH IS LOCATED IN THE OUTER DIMENSIONS OF THE GALAXY \"NORBSTARR.\" ZORGATH IS HOME TO VARIOUS LIFE-FORMS, PLANTAIE AND SPECIES. THE PRIMARY SPECIES OF ZORGATH THE MANOSTAMP. THE MANOSTAMP SPECIES CLOSELY RESEMBLE THE HUMAN SPECIES IN THEIR IMMEDIATE APPEARANCE, HOWEVER, THE MANOSTAMP CARRY AN EXTREMELY DIFFERENT INTERNAL WORKING FROM THE HUMAN SPECIES. AS WELL, THOSE OF THE MANOSTAMPIAN SPECIES TEND TO WEAR OCULAR PROTECTION AS A RESULT OF THE VARYING CLIMITAL BRIGHTNESS THAT IS A TRADEMARK OF THE PLANET ZORGATH. ZORGATH IS 600 TIMES THE SIZE OF PLANET EARTH. ZORGATH IS ASSOCIATED WITH OVER 200 MOONS. THE SOLAR SYSTEM IN WHICH ZORGATH IS LOCATED FEATURES 2,000 OTHER PLANETS AND 6 SUNS. [Leaf House Press logo] Leaf House Press APRIL 2009"
+   }
+  }
+ },
+ "synthesis": {
+  "is_zine": {
+   "verdict": "zine",
+   "reason": "It is an independently published comic zine by Leaf House Press."
+  },
+  "topics": [
+   "Art & Comics",
+   "Sci-Fi & Weird"
+  ],
+  "vibes": [
+   "weird",
+   "playful",
+   "dreamy"
+  ],
+  "origin": {
+   "publisher": "Leaf House Press",
+   "collective": "",
+   "city": "",
+   "country": "",
+   "year": "2009"
+  },
+  "original_language": "en",
+  "description_en": "A psychedelic comic zine following characters exploring the planet Zorgath and smoking the rare Cuckolu plant.",
+  "about_en": "Manostamp, Issue #1 is a comic zine created by Aaron Fitzpatrick and published by Leaf House Press in April 2009. The story follows FJO and TULU as they encounter a giant centipede creature on the planet Zorgath and experience the mystical Cuckolu plant.",
+  "description_original": "",
+  "about_original": "",
+  "ungrounded_dropped": []
+ },
+ "translations": {
+  "es": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "[logo de Leaf House Press] Issue 1 FITZ.LHP.002 Manostamp [dibujo de personajes en el espacio] A. Fitz [09] [cuatro paneles de historieta] VES, TULU, LA PLANTA CUCKOLU ES MUY RARA... SOLO HAY SEIS EN ZORGATH... Y BROTAN UNA VEZ AL AÑO, DURANDO SOLO TRES DÍAS AHÍ ESTÁ, TULU...",
+      "2": "[cuatro paneles de historieta a la izquierda, cuatro a la derecha] [bocadillos de diálogo de TULU] ¡ES HERMOSA! NECESITO VERLA MÁS DE CERCA ¡TULU, ESPERA! ¡CHIIIIIIIISPA! ¿QUIÉN SE ATREVE A ACERCARSE A LA MÁGICA CUCKOLU? MI NOMBRE ES FREDRICK J. OPPENHEIMER JR... Y ESTE ES TULU... ¿ESTABAN INTENTANDO ROBAR LA PLANTA?",
+      "3": "[cuatro paneles de historieta a la izquierda, cuatro a la derecha] NUNCA ROBARÍAMOS LA PLANTA... ENTONCES VINIERON POR EL COLOCÓN... ¿EL COLOCÓN? PERMÍTANME DEMOSTRARLES... ¡FFFFFFFFPT! ¡FFFFFFFFPT! FHOOOOOOOO...",
+      "4": "[cuatro paneles de historieta a la izquierda, cuatro a la derecha] Adventure2000 ¡FFFFFFFFPT! ¡FFFFFFFFPT!",
+      "5": "[cuatro paneles de historieta a la izquierda, un dibujo grande a la derecha]",
+      "6": "ZORGATH: UNA HISTORIA MANOSTAMPIANA EL PLANETA ZORGATH ESTÁ UBICADO EN LAS DIMENSIONES EXTERIORES DE LA GALAXIA \"NORBSTARR.\" ZORGATH ES EL HOGAR DE VARIAS FORMAS DE VIDA, PLANTAE Y ESPECIES. LA ESPECIE PRINCIPAL DE ZORGATH EL MANOSTAMP. LA ESPECIE MANOSTAMP SE PARECE MUCHO A LA ESPECIE HUMANA EN SU APARIENCIA INMEDIATA, SIN EMBARGO, LOS MANOSTAMP TIENEN UN FUNCIONAMIENTO INTERNO EXTREMADAMENTE DIFERENTE AL DE LA ESPECIE HUMANA. ASIMISMO, AQUELLOS DE LA ESPECIE MANOSTAMPIANA TIENDEN A USAR PROTECCIÓN OCULAR COMO RESULTADO DE LA BRILLANTEZ CLIMÁTICA VARIABLE QUE CARACTERIZA AL PLANETA ZORGATH. ZORGATH ES 600 VECES EL TAMAÑO DEL PLANETA TIERRA. ZORGATH ESTÁ ASOCIADO CON MÁS DE 200 LUNAS. EL SISTEMA SOLAR EN EL QUE SE ENCUENTRA ZORGATH CUENTA CON OTROS 2,000 PLANETAS Y 6 SOLES. [logo de Leaf House Press] Leaf House Press ABRIL DE 2009"
+     }
+    }
+   }
+  },
+  "pt": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "[logotipo da Leaf House Press] Edição 1 FITZ.LHP.002 Manostamp [desenho de personagens no espaço] A. Fitz [09] [quatro painéis de tirinha] VOCÊ VÊ, TULU, A PLANTA CORNOCOLA É MUITO RARA... SÓ EXISTEM SEIS DELAS EM ZORGATH... E ELAS BROTAM UMA VEZ POR ANO, DURANDO APENAS TRÊS DIAS EI-LA, TULU...",
+      "2": "[quatro painéis de quadrinhos à esquerda, quatro à direita] [balões de fala do TULU] É LINDA! EU PRECISO DAR UNA OLHADA MAIS DE PERTO TULU, ESPERA! SCREEEEEEETCH! QUEM OUSOU SE APROXIMAR DA MÁGICA CORNOCOLA? MEU NOME É FREDRICK J. OPPENHEIMER JR... E ESTE É O TULU... VOCÊS ESTAVAM TENTANDO ROUBAR A PLANTA?",
+      "3": "[quatro painéis de quadrinhos à esquerda, quatro à direita] NÓS NUNCA ROUBARÍAMOS A PLANTA... ENTÃO VOCÊS VIERAM PELA BRISA... A BRISA? PERMITA-ME DEMONSTRAR... FFFFFFFFPT! FFFFFFFFPT! PHOOOOOOOO...",
+      "4": "[quatro painéis de quadrinhos à esquerda, quatro à direita] Aventura2000 FFFFFFFFPT! FFFFFFFFPT!",
+      "5": "[quatro painéis de quadrinhos à esquerda, um desenho grande à direita]",
+      "6": "ZORGATH: UMA HISTÓRIA MANOSTAMPIANA O PLANETA ZORGATH ESTÁ LOCALIZADO NAS DIMENSÕES EXTERIORES DA GALÁXIA \"NORBSTARR.\" ZORGATH É O LAR DE VÁRIAS FORMAS DE VIDA, PLANTAS E ESPÉCIES. A ESPÉCIE PRINCIPAL DE ZORGATH É O MANOSTAMP. AS ESPÉCIES DE MANOSTAMP SE PARECEM MUITO COM A ESPÉCIE HUMANA NA SUA APARÊNCIA IMEDIATA, NO ENTANTO, OS MANOSTAMP POSSUEM UM FUNCIONAMENTO INTERNO EXTREMAMENTE DIFERENTE DA ESPÉCIE HUMANA. ALÉM DISSO, OS INTEGRANTES DA ESPÉCIE MANOSTAMPIANA COSTUMAM USAR PROTEÇÃO OCULAR COMO RESULTADO DO BRILHO CLIMÁTICO VARIÁVEL QUE É UMA MARCA REGISTRADA DO PLANETA ZORGATH. ZORGATH É 600 VEZES DO TAMANHO DO PLANETA TERRA. ZORGATH ESTÁ ASSOCIADO A MAIS DE 200 LUAS. O SISTEMA SOLAR NO QUAL ZORGATH ESTÁ LOCALIZADO APRESENTA OUTROS 2.000 PLANETAS E 6 SÓIS. [logotipo da Leaf House Press] Leaf House Press ABRIL DE 2009"
+     }
+    }
+   }
+  },
+  "fr": {
+   "parts": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4,
+     5,
+     6
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "[logo de Leaf House Press] Numéro 1 FITZ.LHP.002 Manostamp [dessin de personnages dans l'espace] A. Fitz [09] [bande dessinée de quatre panneaux] TU VOIS, TULU, LA PLANTE CUCKOLU EST TRÈS RARE... IL N'Y EN A QUE SIX SUR ZORGATH... ET ELLES POUSSENT UNE FOIS PAR AN, PENDANT SEULEMENT TROIS JOURS LA VOILÀ, TULU...",
+      "2": "[quatre panneaux de bande dessinée à gauche, quatre à droite] [bulles de dialogue de TULU] ELLE EST MAGNIFIQUE ! J'AI BESOIN DE VOIR DE PLUS PRÈS TULU, ATTENDS ! SKRREEEEEEETCH ! QUI OSE S'APPROCHER DU MAGIQUE CUCKOLU ? MON NOM EST FREDRICK J. OPPENHEIMER JR... ET VOICI TULU... ESSAYIEZ-VOUS DE VOLER LA PLANTE ?"
+     }
+    },
+    "1": {
+     "texts": {
+      "3": "[quatre cases de BD à gauche, quatre à droite] ON AURAIT JAMAIS PU VOLER LA PLANTE... PUIS T'ÉTAIS LÀ POUR LE TRIP... LE TRIP? Laisse-moi te montrer... FFFFFFFFPT! FFFFFFFFPT! PHOOOOOOOO...",
+      "4": "[quatre cases de BD à gauche, quatre à droite] Aventure2000 FFFFFFFFPT! FFFFFFFFPT!",
+      "5": "[quatre cases de BD à gauche, un grand dessin à droite]",
+      "6": "ZORGATH: UNE HISTOIRE MANOSTAMPIENNE LA PLANÈTE ZORGATH EST SITUÉE DANS LES DIMENSIONS EXTÉRIEURES DE LA GALAXIE \"NORBSTARR.\" ZORGATH ABITE DIVERSES FORMES DE VIE, PLANTES ET ESPÈCES. L'ESPÈCE PRINCIPALE DE ZORGATH LE MANOSTAMP. L'ESPÈCE DES MANOSTAMPS RESSEMBLE BEAUCOUP À L'ESPÈCE HUMAINE DANS SON APPARENCE IMMÉDIATE, CEPENDANT, LES MANOSTAMPS ONT UN FONCTIONNEMENT INTERNE EXTRÊMEMENT DIFFÉRENT DE CELUI DES HUMAINS. DE MÊME, LES MEMBRES DE L'ESPÈCE MANOSTAMPIENNE ONT TENDANCE À PORTER UNE PROTECTION OCULAIRE EN RAISON DE LA LUMINOSITÉ CLIMATIQUE VARIABLE QUI CARACTÉRISE LA PLANÈTE ZORGATH. ZORGATH FAIT 60 FOIS LA TAILLE DE LA PLANÈTE TERRE. ZORGATH EST ASSOCIÉE À PLUS DE 200 LUNES. LE SYSTÈME SOLAIRE DANS LEQUEL SE TROUVE ZORGATH COMPTE 2 000 AUTRES PLANÈTES ET 6 SOLEILS. [logo de Leaf House Press] Leaf House Press AVRIL 2009"
+     }
+    }
+   }
+  },
+  "de": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "[Leaf House Press Logo] Ausgabe 1 FITZ.LHP.002 Manostamp [Zeichnung von Figuren im Weltraum] A. Fitz [09] [vier Comic-Panel] SIEHST DU, TULU, DIE KUCKUKSPFLANZE IST SEHR SELTEN... ES GIBT NUR SECHS DAVON AUF ZORGATH... UND SIE KEIMEN EINMAL IM JAHR UND HALTEN NUR DREI TAGE LANG DA IST SIE, TULU...",
+      "2": "[vier Comic-Panel links, vier rechts] [TULU Sprechblasen] SIE IST WUNDERSCHÖN! ICH MUSS SIE MIR AUS DER NÄHE ANSEHEN TULU, WARTE! SKREEEEEEEETCH! WER WAGT ES SICH DER MAGISCHEN KUCKUKSPFLANZE ZU NÄHERN? MEIN NAME IST FREDRICK J. OPPENHEIMER JR... UND DAS IST TULU... WURDET TIHR VERSUCHEN, DIE PFLANZE ZU STEHLEN?",
+      "3": "[vier Comic-Panel links, vier rechts] WIR KÖNNTEN NIEMALS DIE PFLANZE STEHLEN... DANN WART IHR WOHL WEGEN DES KICKS HIER... DES KICKS? ERLAUB ES MIR ZU ZEIGEN... FFFFFFFFPT! FFFFFFFFPT! PHOOOOOOOO...",
+      "4": "[vier Comic-Panel links, vier rechts] Abenteuer2000 FFFFFFFFPT! FFFFFFFFPT!",
+      "5": "[vier Comic-Panel links, eine große Zeichnung rechts]",
+      "6": "ZORGATH: EINE MANOSTAMPISCHE GESCHICHTE DER PLANET ZORGATH BEFINDET SICH IN DEN ÄUSSEREN DIMENSIONEN DER GALAXIE \"NORBSTARR.\" ZORGATH IST DIE HEIMAT VERSCHIEDENER LEBENSFORMEN, PFLANZEN UND SPEZIES. DIE HAUPTSPEZIES VON ZORGATH IST DER MANOSTAMP. DIE SPEZIES DER MANOSTAMPS ÄHNELT DER MENSCHLICHEN SPEZIES IN IHREM ÄUSSEREN ERSCHEINUNGSBILD SEHR, JEDOCH BESITZEN MANOSTAMPS EIN EXTREM UNTERSCHIEDLICHES INNERES INNERES GEFÜGE ALS DIE MENSCHLICHE SPEZIES. AUSSERDEM NEIGEN ANGEHÖRIGE DER MANOSTAMPISCHEN SPEZIES DAZU, AUGENSCHUTZ ZU TRAGEN ALS FOLGE DER UNTERSCHIEDLICHEN KLIMATISCHEN HELLIGKEIT, DIE EIN MARKENZEICHEN DES PLANETEN ZORGATH IST. ZORGATH IST 600 MAL SO GROSS WIE DER PLANET ERDE. ZORGATH IST MIT ÜBER 200 MONDEN VERBUNDEN. DAS SONNENSYSTEM, IN DEM SICH ZORGATH BEFINDET, UMFASST 2.000 ANDERE PLANETEN UND 6 SONNEN. [Leaf House Press Logo] Leaf House Press APRIL 2009"
+     }
+    }
+   }
+  },
+  "it": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "[logo di Leaf House Press] Numero 1 FITZ.LHP.002 Manostamp [disegno di personaggi nello spazio] A. Fitz [09] [quattro vignette di fumetto] VEDI, TULU, LA PIANTA DI CUCKOLU È MOLTO RARA... CE NE SONO SOLO SEI SU ZORGATH... E SPUNTANO UNA VOLTA ALL'ANNO, DURANDO SOLO TRE GIORNI ECCOLA, TULU...",
+      "2": "[quattro vignette a sinistra, quattro a destra] [fumetti di dialogo di TULU] È BELLA! MI SERVE UNA OCCHIATA PIÙ DA VICINO TULU, ASPETTA! SCREEEEEEETCH! CHI HA OSATO AVVICINARSI AL MAGICO CUCKOLU? IL MIO NOME È FREDRICK J. OPPENHEIMER JR... E QUESTO È TULU... STAVATE CERCANDO DI RUBARE LA PIANTA?",
+      "3": "[quattro vignette a sinistra, quattro a destra] NON POTREMMO MAI RUBARE LA PIANTA... ALLORA ERAVATE QUI PER LO SBALLO... LO SBALLO? PERMETTETEMI DI DIMOSTRARVELO... FFFFFFFFPT! FFFFFFFFPT! PHOOOOOOOO...",
+      "4": "[quattro vignette a sinistra, quattro a destra] Adventure2000 FFFFFFFFPT! FFFFFFFFPT!",
+      "5": "[quattro vignette a sinistra, un grande disegno a destra]",
+      "6": "ZORGATH: UNA STORIA MANOSTAMPIANA IL PIANETA ZORGATH SI TROVA NELLE DIMENSIONI ESTERNE DELLA GALASSIA \"NORBSTARR.\" ZORGATH È LA CASA DI VARIE FORME DI VITA, PLANTAIE E SPECIE. LA SPECIE PRINCIPALE DI ZORGATH IL MANOSTAMP. LA SPECIE MANOSTAMP SOMIGLIA MOLTO ALLA SPECIE UMANA NEL SUO ASPETTO ESTERIORE, TUTTAVIA, I MANOSTAMP HANNO UN FUNZIONAMENTO INTERNO ESTREMAMENTE DIVERSO DALLA SPECIE UMANA. INOLTRE, QUELLI DELLA SPECIE MANOSTAMPIANA TENDONO A INDOSSARE PROTEZIONI OCULARI COME RISULTATO DELLA LUMINOSITÀ CLIMATICA VARIABILE CHE È UN MARCHIO DI FABBRICA DEL PIANETA ZORGATH. ZORGATH È 600 VOLTE LE DIMENSIONI DEL PIANETA TERRA. ZORGATH È ASSOCIATO A OLTRE 200 LUNI. IL SISTEMA SOLARE IN CUI SI TROVA ZORGATH CONTIENE 2.000 ALTRI PIANETI E 6 SOLI. [logo di Leaf House Press] Leaf House Press APRILE 2009"
+     }
+    }
+   }
+  },
+  "ja": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "[Leaf House Pressのロゴ] 第1号 FITZ.LHP.002 Manostamp [宇宙にいるキャラクターのイラスト] A. Fitz [09] [4コマの漫画] いいか、ツル、カッコロ・プラントは超レアなんだぜ…ゾルガースには6本しかねえ…しかも年に1回生えて、たった3日しか持たねえんだ そこにあるぞ、ツル…",
+      "2": "[左側に4コマ、右側に4コマの漫画] [ツルのセリフの吹き出し] すげえきれいだ！もっと近くで見たい ツル、待てよ！キキーーーーッ！ 魔法のカッコロに近づく無礼者は誰だ？ 俺の名前はフレドリック・J・オッペンハイマー・ジュニア…で、こいつはツルだ… 植物を盗もうとしたのか？",
+      "3": "[左側に4コマ、右側に4コマの漫画] 植物を盗むなんてとんでもない…じゃあハイになりに来たのか…？ ハイだと？見せてやるよ…プカァァァ！プカァァァ！フオーーーーッ…",
+      "4": "[左側に4コマ、右側に4コマの漫画] アドベンチャー2000 プカァァァ！プカァァァ！",
+      "5": "[左側に4コマ、右側に大きなイラストの漫画]",
+      "6": "ゾルガース：マノスタンプの歴史 惑星ゾルガースは、銀河系「ノルブスター」の外縁次元に位置している。ゾルガースには、さまざまな生命体、植物、種族が暮らしている。ゾルガースの主要な種族はマノスタンプである。マノスタンプ族は見た目こそ人間によく似ているが、その体内構造は人間とはまったく異なっている。また、マノスタンプ族は、惑星ゾルガースのトレードマークである変化に富んだ気候の明るさのせいで、目を保護するゴーグルなどを着用する傾向がある。ゾルガースは地球の600倍の大きさである。ゾルガースには200以上の月がある。ゾルガースがある太陽系には、ほかに2000の惑星と6つの太陽が存在する。 [Leaf House Pressのロゴ] Leaf House Press 2009年4月"
+     }
+    }
+   }
+  },
+  "zh": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "[Leaf House Press 标志] 第一期 FITZ.LHP.002 Manostamp [太空中的角色涂鸦] A. Fitz [09] [四格漫画] 你看，图鲁，布谷露植物非常稀有……佐尔加斯星上只有六株……它们一年发芽一次，只持续三天那就是它，图鲁……",
+      "2": "[左侧四格漫画，右侧四格漫画] [图鲁对话框] 太美了！我得凑近看看 图鲁，等等！吱————！是谁敢靠近神奇的布谷露？我叫小弗雷德里克·J·奥本海默……这是图鲁……你们是想偷这植物吗？",
+      "3": "[左侧四格漫画，右侧四格漫画] 我们绝不会偷这植物……那你们是来找嗨的……嗨？请容我示范一下……呼呼呼呼噗！呼呼呼呼噗！呼——————……",
+      "4": "[左侧四格漫画，右侧四格漫画] Adventure2000 呼呼呼呼噗！呼呼呼呼噗！",
+      "5": "[左侧四格漫画，右侧大型涂鸦]",
+      "6": "佐尔加斯：手印人历史 佐尔加斯星球位于“诺布斯塔”星系的外维度。佐尔加斯是各种生命形式、植物和物种的家园。佐尔加斯的主要物种是手印人。手印人物种在外表上与人类非常相似，然而，手印人内部运作机制与人类极其不同。同时，手印人族群通常佩戴护目镜，这是佐尔加斯星球多变的极端气候亮度的结果。佐尔加斯的大小是地球的 600 倍。佐尔加斯拥有 200 多个卫星。佐尔加斯所在的太阳系拥有其他 2,000 颗行星和 6 个太阳。 [Leaf House Press 标志] Leaf House Press 2009年4月"
+     }
+    }
+   }
+  },
+  "ko": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "[Leaf House Press 로고] 제1호 FITZ.LHP.002 Manostamp [우주 속 캐릭터들의 그림] A. Fitz [09] [4컷 만화 패널] 알다시피, 툴루, 뻐꾸기 식물은 아주 희귀해... 졸가스에는 딱 여섯 그루밖에 없지... 그리고 일년에 딱 한번 싹을 틔우고, 사흘 동안만 지속돼 저기 있다, 툴루...",
+      "2": "[왼쪽에 만화 4패널, 오른쪽에 4패널] [툴루 말풍선] 아름다워! 좀 더 가까이서 봐야겠어 툴루, 잠깐만! 스크리이이이치! 감히 누가 마법의 뻐꾸기에게 다가갔느냐? 내 이름은 프레드릭 J. 오펜하이머 주니어... 그리고 이쪽은 툴루... 식물을 훔치려고 했던 거냐?",
+      "3": "[왼쪽에 만화 4패널, 오른쪽에 4패널] 우린 절대 식물을 훔칠 리가... 그럼 약기운 때문에 온 거로군... 약기운? 내가 보여주지... 으으으으프트! 으으으으프트! 포ooooooo...",
+      "4": "[왼쪽에 만화 4패널, 오른쪽에 4패널] Adventure2000 으으으으프트! 으으으으프트!",
+      "5": "[왼쪽에 만화 4패널, 오른쪽에 큰 그림 하나]",
+      "6": "졸가스: 마노스탬프의 역사 행성 졸가스는 '노르브스타르' 은하의 외곽 차원에 위치해 있다. 졸가스는 다양한 생명체, 식물, 종들의 고향이다. 졸가스의 주된 종은 마노스탬프이다. 마노스탬프 종은 겉모습이 인간과 매우 흡사하지만, 인간과는 극도로 다른 내부 신체 구조를 가지고 있다. 또한, 마노스탬프 종은 행성 졸가스의 트레이드마크인 시시각각 변하는 기후의 밝기 때문에 안구 보호구를 착용하는 경향이 있다. 졸가스는 지구의 600배 크기이다. 졸가스는 200개가 넘는 위성들과 연관되어 있다. 졸가스가 위치한 태양계에는 2,000개의 다른 행성과 6개의 태양이 존재한다. [Leaf House Press 로고] Leaf House Press 2009년 4월"
+     }
+    }
+   }
+  },
+  "ar": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "[شعار دار نشر Leaf House Press] الإصدار 1 FITZ.LHP.002 مانوستامب [رسم لشخصيات في الفضاء] أ. فيتز [09] [أربعة إضافات لقصة مصورة] أَتَرَى يَا تولو، نَبْتَة الكوكولو نَادِرَةٌ جِدّاً... لَا يُوجَد مِنْهَا سِوَى سِتّ فِي زُورغَاث... وَهِي تُفرخ مَرَّةً فِي السَّنَة، وَتَدُوم لِثَلَاثَة أَيَّامٍ فَقَط هَا هِي ذِي يَا تولو...",
+      "2": "[أربعة مربعات لقصة مصورة على اليسار، وأربعة على اليمين] [فقاعات كلام تولو] إِنَّهَا جَمِيلَة! أَحْتَاجُ إِلَى نَظْرَةٍ أَقْرَب تولو، انْتَظِر! صريرررررر! مَنْ ذَا الَّذِي تَجْرَأَ عَلَى الِاقْتِرَاب مِنْ كوكولو السَّحْرِيَّة؟ اسْمِي فريدريك ج. أوبنهايمر جونيور... وَهَذَا تولو... هَل كُنْتُم تُحَاوِلُونَ سَرِقَة النَّبْتَة؟",
+      "3": "[أربعة مربعات لقصة مصورة على اليسار، وأربعة على اليمين] لَمْ نَكُن لِنَسْرِق النَّبْتَة أَبَداً... إِذاً أَنْتُم هُنَا مِنْ أَجْلِ السَّعْطَة... السَّعْطَة؟ دَعْنِي أُوَضِّح لَكَ... ففففففبت! ففففففبت! فوووووووو...",
+      "4": "[أربعة مربعات لقصة مصورة على اليسار، وأربعة على اليمين] مغامرة2000 ففففففبت! ففففففبت!",
+      "5": "[أربعة مربعات لقصة مصورة على اليسار، رسمة كبيرة واحدة على اليمين]",
+      "6": "زُورغَاث: تَارِيخٌ مَانُوستَامْبِي يَقَع كَوْكَب زُورغَاث فِي الأَبْعَاد الْخَارِجِيَّة لِمَجَرَّة \"نوربستار\". زُورغَاث مَوْطِنٌ لِمَخْلُوقَاتٍ وَنَبَاتَاتٍ وَأَنْوَاعٍ مُخْتَلِفَة. السُّكَّان الأَسَاسِيُّونَ فِي زُورغَاث هُمُ الْمَانُوستَامْب. تُشْبِهُ أَنْوَاع الْمَانُوستَامْب الْبَشَر بِشَكْلٍ كَبِيرٍ فِي مَظْهَرِهِم الْخَارِجِيّ، وَلَكِنَّهُمْ يَحْمِلُونَ دَاخِلاً مُخْتَلِفاً تَمَاماً عَنِ الْبَشَر. كَمَا أَنَّ أَفْرَاد نَوْع الْمَانُوستَامْب يَمِيلُونَ لِارْتِدَاءِ حِمَايَةٍ لِلْعُيُونِ نَتِيجَةً لِلتَّبَايُن فِي سُطُوعِ الْمَنَاخِ الَّذِي يُمَيِّز كَوْكَب زُورغَاث. زُورغَاث يُعَادِل 600 ضِعْف حَجْم كَوْكَب الأَرْض. يَرْتَبِط بِزُورغَاث أَكْثَرُ مِنْ 200 قَمَر. يَضُمُّ النِّظَام الشَّمْسِيّ الَّذِي يَقَع فِيهِ زُورغَاث 2,000 كَوْكَبٍ آخَرَ وَ6 شُمُوس. [شعار دار نشر Leaf House Press] دار نشر Leaf House Press أَبْرِيل 2009"
+     }
+    }
+   }
+  }
+ },
+ "requests_used": 16,
+ "updated_at": "2026-12-07T04:03:05+00:00",
+ "flags": [],
+ "screen": {
+  "hate": {
+   "found": false,
+   "reason": ""
+  },
+  "right_wing": {
+   "found": false,
+   "reason": ""
+  }
+ },
+ "notes": {
+  "es": {
+   "description": "Un fanzine de cómic psicodélico que sigue a personajes que exploran el planeta Zorgath y fuman la rara planta Cuckolu.",
+   "about": "Manostamp, Issue #1 es un fanzine de cómic creado por Aaron Fitzpatrick y publicado por Leaf House Press en abril de 2009. La historia sigue a FJO y TULU mientras se encuentran con una criatura de ciempiés gigante en el planeta Zorgath y experimentan la mística planta Cuckolu."
+  },
+  "pt": {
+   "description": "Um fanzine de banda desenhada psicadélica que acompanha personagens a explorar o planeta Zorgath e a fumar a rara planta Cuckolu.",
+   "about": "Manostamp, Issue #1 é um fanzine de banda desenhada criado por Aaron Fitzpatrick e publicado pela Leaf House Press em abril de 2009. A história segue FJO e TULU enquanto encontram uma criatura centopeia gigante no planeta Zorgath e experienciam a mística planta Cuckolu."
+  },
+  "fr": {
+   "description": "Un fanzine de bande dessinée psychédélique qui suit des personnages explorant la planète Zorgath et fumant la rare plante Cuckolu.",
+   "about": "Manostamp, Issue #1 est un fanzine de bande dessinée créé par Aaron Fitzpatrick et publié par Leaf House Press en avril 2009. L'histoire suit FJO et TULU alors qu'ils rencontrent une créature de cent-pattes géante sur la planète Zorgath et font l'expérience de la plante mystique Cuckolu."
+  },
+  "de": {
+   "description": "Ein psychedelisches Comic-Zin, das Figuren auf ihrer Erkundung des Planeten Zorgath und beim Rauchen der seltenen Cuckolu-Pflanze begleitet.",
+   "about": "Manostamp, Issue #1 ist ein Comic-Zin, kreiert von Aaron Fitzpatrick und veröffentlicht von Leaf House Press im April 2009. Die Geschichte folgt FJO und TULU, wie sie auf dem Planeten Zorgath auf einen riesigen Tausendfüßler treffen und die mystische Cuckolu-Pflanze erleben."
+  },
+  "it": {
+   "description": "Una fanzine a fumetti psichedelica che segue personaggi che esplorano il pianeta Zorgath e fumano la rara pianta Cuckolu.",
+   "about": "Manostamp, Issue #1 è una fanzine a fumetti creata da Aaron Fitzpatrick e pubblicata da Leaf House Press nell'aprile del 2009. La storia segue FJO e TULU mentre incontrano una gigantesca creatura millepiedi sul pianeta Zorgath e fanno esperienza della mistica pianta Cuckolu."
+  },
+  "ja": {
+   "description": "惑星ゾルガathを探検し、珍しいクックルプラントを吸うキャラクターたちを描いたサイケデリックなコミックジン。",
+   "about": "Manostamp, Issue #1 は、アーロン・フィッツパトリックによって作られ、2009年4月にリーフ・ハウス・プレスから出版されたコミックジンです。物語は、惑星ゾルガathで巨大なムカデのような生き物に遭遇し、神秘的なクックルプラントを体験するFJOとTULUを追います。"
+  },
+  "zh": {
+   "description": "一本迷幻漫画zine，讲述了角色们探索佐尔加特星球并吸食珍贵的卡库卢植物的故事。",
+   "about": "《Manostamp, Issue #1》是一本由亚伦·菲茨帕特里克创作并于2009年4月由叶子屋出版社出版的漫画zine。故事讲述了FJO和TULU在佐尔加特星球上遇到巨大的蜈蚣生物并体验神秘的卡库卢植物的经历。"
+  },
+  "ko": {
+   "description": "조르가스 행성을 탐험하며 희귀한 쿠쿠루 식물을 피우는 캐릭터들을 다룬 사이키델릭 만화 진.",
+   "about": "Manostamp, Issue #1은 애런 피츠패트릭이 만들고 2009년 4월 리프 하우스 프레스에서 출판한 만화 진입니다. 이야기는 FJO와 TULU가 조르가스 행성에서 거대한 지네 생명체를 만나고 신비로운 쿠쿠루 식물을 경험하는 과정을 그립니다."
+  },
+  "ar": {
+   "description": "مجلة هزليّة (زين) مخدرة تتبع شخصيات تستكشف كوكب زورجاث وتدخن نبتة كوكولو النادرة.",
+   "about": "مانوستامب، الإصدار رقم 1 هي مجلة هزليّة أنشأها آرون فيتزباتريك ونشرتها دار ليف هاوس بريس في أبريل 2009. تتبع القصة FJO و TULU أثناء مواجهتهما مخلوق حريش عملاق على كوكب زورجاث وتجربتهما لنبتة كوكولو السحرية."
+  }
+ }
+}
