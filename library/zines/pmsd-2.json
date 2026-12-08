@@ -1,0 +1,188 @@
+{
+ "id": "pmsd-2",
+ "title": "Piccole meraviglie di San Donato 2",
+ "maker": "Mariano Tomatis",
+ "publisher": "",
+ "collective": "Costellazioni Festival",
+ "digitized_by": "",
+ "city": "Torino",
+ "country": "",
+ "year": "2026",
+ "original_language": "it",
+ "languages": [
+  "ar",
+  "de",
+  "en",
+  "es",
+  "fr",
+  "it",
+  "ja",
+  "ko",
+  "pt",
+  "zh"
+ ],
+ "topics": [
+  "Politics & DIY",
+  "Art & Comics"
+ ],
+ "vibes": [
+  "playful",
+  "earnest",
+  "defiant"
+ ],
+ "description": {
+  "en": "A digital zine blending historical memory of Italian partisans with a logical riddle.",
+  "es": "Un fanzine digital que combina la memoria histórica de los partisanos italianos con un acertijo lógico.",
+  "pt": "Uma zine digital que mistura a memória histórica dos partisans italianos com um enigma lógico.",
+  "fr": "Un fanzine numérique mêlant la mémoire historique des partisans italiens à une énigme logique.",
+  "de": "Ein digitales Zine, das das historische Gedächtnis italienischer Partisanen mit einem Logikrätsel verbindet.",
+  "it": "Una fanzine digitale che mescola la memoria storica dei partigiani italiani con un enigma logico.",
+  "ja": "イタリアのパルチザンの歴史的記憶と論理パズルを組み合わせたデジタルジン。",
+  "zh": "一本将意大利游击队的歷史记忆与逻辑谜题融为一体的数字杂志。",
+  "ko": "이탈리아 파르티잔의 역사적 기억과 논리 퍼즐을 혼합한 디지털 진.",
+  "ar": "مجلد رقمي يجمع بين الذاكرة التاريخية للأنصار الإيطاليين ولغز منطقي."
+ },
+ "about": {
+  "en": "Created by Mariano Tomatis for the Costellazioni Festival Vol. IV in Torino and published digitally in May 2026, this zine uses a riddle told by Valdo Fusi to connect the anti-fascist struggle of partisans at the Martinetto to themes of freedom, collective intelligence, and joy.",
+  "es": "Creado por Mariano Tomatis para el Costellazioni Festival Vol. IV en Torino y publicado digitalmente en mayo de 2026, este fanzine usa un acertijo contado por Valdo Fusi para conectar la lucha antifascista de los partisanos en el Martinetto con temas de libertad, inteligencia colectiva y alegría.",
+  "pt": "Criada por Mariano Tomatis para o Costellazioni Festival Vol. IV em Torino e publicada digitalmente em maio de 2026, esta zine usa um enigma contado por Valdo Fusi para conectar a luta antifascista dos partisans no Martinetto a temas de liberdade, inteligência coletiva e alegria.",
+  "fr": "Créé par Mariano Tomatis pour le Costellazioni Festival Vol. IV à Torino et publié en version numérique en mai 2026, ce fanzine utilise une énigme racontée par Valdo Fusi pour relier la lutte antifasciste des partisans au Martinetto à des thèmes de liberté, d'intelligence collective et de joie.",
+  "de": "Erstellt von Mariano Tomatis für das Costellazioni Festival Vol. IV in Torino und im Mai 2026 digital veröffentlicht, verbindet dieses Zine ein von Valdo Fusi erzähltes Rätsel den antifaschistischen Kampf der Partisanen im Martinetto mit Themen wie Freiheit, kollektiver Intelligenz und Freude.",
+  "it": "Creata da Mariano Tomatis per il Costellazioni Festival Vol. IV a Torino e pubblicata in formato digitale nel maggio 2026, questa fanzine usa un enigma raccontato da Valdo Fusi per unire la lotta antifascista dei partigiani al Martinetto a temi di libertà, intelligenza collettiva e gioia.",
+  "ja": "マリアーノ・トマティスがトリノのコステッラツィオーニ・フェスティバル第4回のために制作し、2026年5月にデジタル出版されたこのジンは、バルド・フジが語った謎解きを用いて、マルティネットでのパルチザンの反ファシスト闘争を、自由、集合的知性、そして喜びのテーマへと結びつけています。",
+  "zh": "由马里亚诺·托马蒂斯为在都灵举办的第四届星座节创作并于2026年5月以数字形式出版，这本杂志利用瓦尔多·富西讲述的一个谜题，将马尔蒂内托游击队的反法西斯斗争与自由、集体智慧和快乐的主题联系起来。",
+  "ko": "마리아노 토마티스가 토리노에서 열린 코스텔라치오니 페스티벌 Vol. IV를 위해 제작하고 2026년 5월에 디지털로 발행한 이 진은 발도 푸지가 들려준 수수께끼를 사용하여 마르티네토의 파르티잔들의 반파시스트 투쟁을 자유, 집단 지성, 기쁨의 주제와 연결합니다.",
+  "ar": "تم إنشاؤه بواسطة ماريانو تومااتيس من أجل مهرجان كوستيلازيوني المجلد الرابع في تورينو وتم نشره رقمياً في مايو 2026، يستخدم هذا المجلد لغزاً رواه فالدو فوسي لربط الكفاح المضاد للفاشية للأنصار في مارتينيتو بمواضيع الحرية والذكاء الجماعي والفرح."
+ },
+ "license": {
+  "code": "by-nc-sa",
+  "name": "CC BY-NC-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "share_alike": true
+ },
+ "source_url": "https://archive.org/details/pmsd-2",
+ "manifest_url": "https://iiif.archive.org/iiif/3/pmsd-2/manifest.json",
+ "page_count": 4,
+ "subjects": [
+  "magia al popolo",
+  "resistenza",
+  "San Donato"
+ ],
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/pmsd-2%2FPMSD2_jp2.zip%2FPMSD2_jp2%2FPMSD2_0000.jp2",
+   "width": 1755,
+   "height": 2481
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/pmsd-2%2FPMSD2_jp2.zip%2FPMSD2_jp2%2FPMSD2_0001.jp2",
+   "width": 1755,
+   "height": 2481
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/pmsd-2%2FPMSD2_jp2.zip%2FPMSD2_jp2%2FPMSD2_0002.jp2",
+   "width": 1755,
+   "height": 2481
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/pmsd-2%2FPMSD2_jp2.zip%2FPMSD2_jp2%2FPMSD2_0003.jp2",
+   "width": 1755,
+   "height": 2481
+  }
+ ],
+ "text": {
+  "it": [
+   "L'INDOVINELLO DI VALDO\n\nAL MARTINETTO * DI TORINO OTTO PARTIGIANI VENGONO PROCESSATI IN FRETTA E POI UCCISI\n[drawing of a calendar showing APRILE 1944]\nFANNO PARTE DI QUELLE PERSONE CORAGGIOSE CHE HANNO LIBERATO L'ITALIA DA NAZISTI E FASCISTI\nIN CELLA CON LORO C'È ANCHE VALDO FUSI UN RAGAZZO CHE VIENE LIBERATO E PUÒ RACCONTARE LA STORIA IN UN LIBRO\n\n[drawing of Valdo and Waldo with arrows pointing to each]\nVALDO\nWALDO\n\nVALDO È SEMPRE MOLTO ALLEGRO\nSECONDO LUI IL VALORE PIÙ GRANDE CHE DISTINGUE I PARTIGIANI DAI FASCISTI È LA\n[black background white text] FELICITÀ\nQUELLA DI CHI LOTTA PER LA LIBERTÀ DI TUTTX\n* IL SACRARIO DEL MARTINETTO È IN SAN DONATO TRA C.SO SVIZZERA E C.SO APPIO CLAUDIO A TORINO",
+   "PER TENERSI ALLEGRI IN CELLA I PARTIGIANI SI SFIDANO CON QUESTO\n\nINDOVINELLO\n\nBA, BE E BI SONO TRE PRIGIONIERI CHE DEVONO SCOPRIRE DI CHE COLORE È IL PROPRIO CAPPELLO\n\n[drawing of three chained prisoners wearing hats with question marks]\nBA\tBE\tBI\n\nLA GUARDIA HA UN SACCHETTO CON CINQUE FEZ, TRE BIANCHI E DUE NERI.\nNE PRENDE TRE A CASO E LI METTE SULLA TESTA DEI TRE CHE SONO IN FILA INDIANA\nOGNUNO VEDE SOLO I CAPPELLI DI QUELLI DAVANTI MA NESSUNO VEDE IL PROPRIO\nBA VEDE I FEZ DI BE E BI\nBE VEDE IL FEZ DI BI\nBI NON VEDE NESSUN FEZ",
+   "LA GUARDIA CHIEDE A BA\n\"DI CHE COLORE È IL TUO CAPPELLO?\"\nBA CI PENSA E RISPONDE \"NON LO SO\"\n\nPOI LA GUARDIA CHIEDE A BE\n\"DI CHE COLORE È IL TUO CAPPELLO?\"\nANCHE BE CI PENSA E RISPONDE \"NON LO SO\"\n\nINFINE LA GUARDIA CHIEDE A BI\n\"DI CHE COLORE È IL TUO CAPPELLO?\"\nBI, CHE HA SENTITO LE RISPOSTE DEGLI ALTRI, INDOVINA IL COLORE DEL SUO CAPPELLO\n\n[drawing of a circle] 1 COME HA FATTO?\n[drawing of a square] 2 DI CHE COLORE HA IL CAPPELLO?\n[drawing of a triangle] 3 PERCHÈ È MOLTO CONTENTO?\n\nLA SOLUZIONE È IN FONDO ALLA ZINE",
+   "SOLUZIONE\n\nTIENI A MENTE CHE I FEZ NERI SONO SOLO DUE\nSE BA AVESSE VISTO CHE BE E BI AVEVANO ENTRAMBI IL CAPPELLO NERO AVREBBE SUBITO CAPITO DI AVERE IN TESTA UN CAPPELLO BIANCO. MA BA RISPONDE \"NON LO SO\", QUINDI DI SICURO DAVANTI A LUI NON CI SONO DUE CAPPELLI NERI\n[drawings of hats]\nALMENO UNO TRA BE E BI HA IL CAPPELLO BIANCO.\n\nORA TOCCA A BE. HA SENTITO LA RISPOSTA DI BA E SA CHE TRA LUI E BI C'È ALMENO UN CAPPELLO BIANCO. SE VEDESSE NERO QUELLO DI BI CAPIREBBE SUBITO DI AVERE IL BIANCO, MA ANCHE LUI DICE \"NON LO SO\".\n[drawings of hats]\nAVENDO SENTITO LE DUE RISPOSTE, BI CAPISCE DI AVERE IL CAPPELLO BIANCO ED È FELICE DI SCOPRIRLO.\n\n[drawing of flag] IL FEZ NERO, INFATTI, È IL CAPPELLO DEI FASCISTI E LUI ODIA IL FASCISMO!\n\n[dashed box] VALDO FUSI PARLA DELL' INDOVINELLO A P. 87 DI \"FIORI ROSSI AL MARTINETTO\" (MURSIA 1968)\nBA BE BI ERANO LORO [list of names]\n\n8-10 MAGGIO 2026\nEDIZIONE DIGITALE\nMARIANO TOMATIS * COSTELLAZIONI FESTIVAL VOL. IV"
+  ],
+  "en": [
+   "VALDO'S RIDDLE\n\nAT THE MARTINETTO * SHRINE IN TURIN EIGHT PARTISANS ARE TRIED IN HASTE AND THEN KILLED\n[drawing of a calendar showing APRILE 1944]\nTHEY ARE PART OF THOSE BRAVE PEOPLE WHO FREED ITALY FROM NAZIS AND FASCISTS\nIN A CELL WITH THEM THERE IS ALSO VALDO FUSI A GUY WHO IS FREED AND CAN TELL THE STORY IN A BOOK\n\n[drawing of Valdo and Waldo with arrows pointing to each]\nVALDO\nWALDO\n\nVALDO IS ALWAYS VERY CHEERFUL\nACCORDING TO HIM THE GREATEST VALUE THAT DISTINGUISHES THE PARTISANS FROM THE FASCISTS IS\n[black background white text] HAPPINESS\nTHAT OF THOSE WHO FIGHT FOR EVERYONE'S FREEDOM\n* THE MARTINETTO SHRINE IS IN SAN DONATO BETWEEN C.SO SVIZZERA AND C.SO APPIO CLAUDIO IN TURIN",
+   "TO KEEP THEIR SPIRITS UP IN THE CELL THE PARTISANS CHALLENGE EACH OTHER WITH THIS\n\nRIDDLE\n\nBA, BE AND BI ARE THREE PRISONERS WHO MUST FIGURE OUT WHAT COLOR THEIR HAT IS\n\n[drawing of three chained prisoners wearing hats with question marks]\nBA\tBE\tBI\n\nTHE GUARD HAS A BAG WITH FIVE FEZZES, THREE WHITE AND TWO BLACK.\nHE TAKES THREE AT RANDOM AND PUTS THEM ON THE HEADS OF THE THREE WHO ARE STANDING IN A SINGLE-FILE LINE\nEACH ONE ONLY SEES THE HATS OF THE ONES IN FRONT OF THEM BUT NO ONE SEES THEIR OWN\nBA SEES THE FEZZES OF BE AND BI\nBE SEES THE FEZ OF BI\nBI SEES NO FEZ",
+   "THE GUARD ASKS BA\n\"WHAT COLOR IS YOUR HAT?\"\nBA THINKS ABOUT IT AND ANSWERS \"I DON'T KNOW\"\n\nTHEN THE GUARD ASKS BE\n\"WHAT COLOR IS YOUR HAT?\"\nBE ALSO THINKS ABOUT IT AND ANSWERS \"I DON'T KNOW\"\n\nFINALLY THE GUARD ASKS BI\n\"WHAT COLOR IS YOUR HAT?\"\nBI, WHO HEARD THE OTHERS' ANSWERS, GUESSES THE COLOR OF HIS HAT\n\n[drawing of a circle] 1 HOW DID HE DO IT?\n[drawing of a square] 2 WHAT COLOR IS HIS HAT?\n[drawing of a triangle] 3 WHY IS HE VERY HAPPY?\n\nTHE SOLUTION IS AT THE BACK OF THE ZINE",
+   "SOLUTION\n\nKEEP IN MIND THAT THERE ARE ONLY TWO BLACK FEZZES\nIF BA HAD SEEN THAT BE AND BI BOTH HAD A BLACK HAT HE WOULD HAVE INSTANTLY UNDERSTOOD THAT HE WAS WEARING A WHITE HAT. BUT BA ANSWERS \"I DON'T KNOW\", SO FOR SURE IN FRONT OF HIM THERE ARE NOT TWO BLACK HATS\n[drawings of hats]\nAT LEAST ONE BETWEEN BE AND BI HAS A WHITE HAT.\n\nNOW IT'S BE'S TURN. HE HEARD BA'S ANSWER AND KNOWS THAT BETWEEN HIM AND BI THERE IS AT LEAST ONE WHITE HAT. IF HE SAW BI'S HAT AS BLACK HE WOULD INSTANTLY UNDERSTAND THAT HIS IS WHITE, BUT HE ALSO SAYS \"I DON'T KNOW\".\n[drawings of hats]\nHAVING HEARD THE TWO ANSWERS, BI REALIZES HE HAS THE WHITE HAT AND IS HAPPY TO FIND OUT.\n\n[drawing of flag] THE BLACK FEZ, IN FACT, IS THE FASCISTS' HAT AND HE HATES FASCISM!\n\n[dashed box] VALDO FUSI TALKS ABOUT THE RIDDLE ON P. 87 OF \"FIORI ROSSI AL MARTINETTO\" (MURSIA 1968)\nBA BE BI WERE THEM [list of names]\n\n8-10 MAY 2026\nDIGITAL EDITION\nMARIANO TOMATIS * COSTELLAZIONI FESTIVAL VOL. IV"
+  ],
+  "es": [
+   "EL ACERTIJO DE VALDO\n\nEN EL MARTINETTO * DE TURÍN OCHO PARTISANOS SON JUZGADOS A LA CARRERA Y LUEGO ASESINADOS\n[dibujo de un calendario que muestra ABRILE 1944]\nFORMAN PARTE DE ESAS PERSONAS VALIENTES QUE LIBERARON ITALIA DE NAZIS Y FASCISTAS\nEN LA CELDA CON ELLOS ESTÁ TAMBIÉN VALDO FUSI UN CHICO QUE ES LIBERADO Y PUEDE CONTAR LA HISTORIA EN UN LIBRO\n\n[dibujo de Valdo y Waldo con flechas apuntando a cada uno]\nVALDO\nWALDO\n\nVALDO ESTÁ SIEMPRE MUY ALEGRE\nSEGÚN ÉL EL VALOR MÁS GRANDE QUE DISTINGUE A LOS PARTISANOS DE LOS FASCISTAS ES LA\n[fondo negro texto blanco] FELICIDAD\nLA DE QUIEN LUCHA POR LA LIBERTAD DE TODXS\n* EL SANTUARIO DEL MARTINETTO ESTÁ EN SAN DONATO ENTRE C.SO SVIZZERA Y C.SO APPIO CLAUDIO EN TURÍN",
+   "PARA MANTENERSE ALEGRES EN LA CELDA LOS PARTISANOS SE DESAFÍAN CON ESTE\n\nACERTIJO\n\nBA, BE Y BI SON TRES PRISIONEROS QUE TIENEN QUE DESCUBRIR DE QUÉ COLOR ES SU PROPIO SOMBRERO\n\n[dibujo de tres prisioneros encadenados que llevan sombreros con signos de interrogación]\nBA\tBE\tBI\n\nEL GUARDIA TIENE UNA BOLSITA CON CINCO FEZ, TRES BLANCOS Y DOS NEGROS.\nTOMA TRES AL AZAR Y LOS PONE EN LA CABEZA DE LOS TRES QUE ESTÁN EN FILA INDIA\nCADA UNO VE SOLO LOS SOMBREROS DE LOS DE ADELANTE PERO NADIE VE EL PROPIO\nBA VE LOS FEZ DE BE Y BI\nBE VE EL FEZ DE BI\nBI NO VE NINGÚN FEZ",
+   "EL GUARDIA LE PREGUNTA A BA\n\"¿DE QUÉ COLOR ES TU SOMBRERO?\"\nBA LO PIENSA Y RESPONDE \"NO LO SÉ\"\n\nLUEGO EL GUARDIA LE PREGUNTA A BE\n\"¿DE QUÉ COLOR ES TU SOMBRERO?\"\nTAMBIÉN BE LO PIENSA Y RESPONDE \"NO LO SÉ\"\n\nPOR ÚLTIMO EL GUARDIA LE PREGUNTA A BI\n\"¿DE QUÉ COLOR ES TU SOMBRERO?\"\nBI, QUE HA ESCUCHADO LAS RESPUESTAS DE LOS OTROS, ADIVINA EL COLOR DE SU SOMBRERO\n\n[dibujo de un círculo] 1 ¿CÓMO LO HIZO?\n[dibujo de un cuadrado] 2 ¿DE QUÉ COLOR TIENE EL SOMBRERO?\n[dibujo de un triángulo] 3 ¿POR QUÉ ESTÁ MUY CONTENTO?\n\nLA SOLUCIÓN ESTÁ AL FINAL DEL ZINE",
+   "SOLUCIÓN\n\nTIENE EN MENTE QUE LOS FEZ NEGROS SON SOLO DOS\nSI BA HUBIERA VISTO QUE BE Y BI TENÍAN AMBOS EL SOMBRERO NEGRO HABRÍA COMPRENDIDO DE INMEDIATO QUE TENÍA EN LA CABEZA UN SOMBRERO BLANCO. PERO BA RESPONDE \"NO LO SÉ\", ASÍ QUE SEGURO DELANTE DE ÉL NO HAY DOS SOMBREROS NEGROS\n[dibujos de sombreros]\nAL MENOS UNO ENTRE BE Y BI TIENE EL SOMBRERO BLANCO.\n\nAHORA LE TOCA A BE. HA ESCUCHADO LA RESPUESTA DE BA Y SABE QUE ENTRE ÉL Y BI HAY AL MENOS UN SOMBRERO BLANCO. SI VIERA NEGRO EL DE BI COMPRENDERÍA DE INMEDIATO QUE TIENE EL BLANCO, PERO TAMBIÉN ÉL DICE \"NO LO SÉ\".\n[dibujos de sombreros]\nHABIENDO ESCUCHADO LAS DOS RESPUESTAS, BI COMPRENDE QUE TIENE EL SOMBRERO BLANCO Y ES FELIZ DE DESCUBRIRLO.\n\n[dibujo de una bandera] ¡EL FEZ NEGRO, DE HECHO, ES EL SOMBRERO DE LOS FASCISTAS Y ÉL ODIA EL FASCISMO!\n\n[caja punteada] VALDO FUSI HABLA DEL ACERTIJO EN LA P. 87 DE \"FIORI ROSSI AL MARTINETTO\" (MURSIA 1968)\nBA BE BI ERAN ELLOS [lista de nombres]\n\n8-10 MAYO 2026\nEDICIÓN DIGITAL\nMARIANO TOMATIS * COSTELLAZIONI FESTIVAL VOL. IV"
+  ],
+  "pt": [
+   "O ADVINHA DE VALDO\n\nNO MARTINETTO * DE TURIM OITO PARTISÃOS SÃO JULGADOS À PRESSA E DEPOIS MORTOS\n[drawing of a calendar showing APRILE 1944]\nFAZEM PARTE DAQUELAS PESSOAS CORAJOSAS QUE LIBERTARAM A ITÁLIA DE NAZISTAS E FASCISTAS\nNA CELA COM ELES ESTÁ TAMBÉM VALDO FUSI UM MIÚDO QUE É LIBERTADO E PODE CONTAR A HISTÓRIA NUM LIVRO\n\n[drawing of Valdo and Waldo with arrows pointing to each]\nVALDO\nWALDO\n\nVALDO ESTÁ SEMPRE MUITO ALEGRE\nSEGUNDO ELE O MAIOR VALOR QUE DISTINGUE OS PARTISÃOS DOS FASCISTAS É A\n[black background white text] FELICIDADE\nA DAQUELES QUE LUTAM PELA LIBERDADE DE TODXS\n* O SANTUÁRIO DO MARTINETTO FICA EM SAN DONATO ENTRE C.SO SVIZZERA E C.SO APPIO CLAUDIO EM TURIM",
+   "PARA SE METEREM ALEGRES NA CELA OS PARTISÃOS DESAFIAM-SE COM ESTE\n\nADVINHA\n\nBA, BE E BI SÃO TRÊS PRISIONEIROS QUE TÊM DE DESCOBRIR DE QUE COR É O SEU PRÓPRIO CHAPÉU\n\n[drawing of three chained prisoners wearing hats with question marks]\nBA\tBE\tBI\n\nA GUARDA TEM UM SAQUINHO COM CINCO FEZES, TRÊS BRANCOS E DOIS PRETOS.\nPÕE TRÊS AO ACASO NA CABEÇA DOS TRÊS QUE ESTÃO EM FILHA INDIANA\nCADA UM VÊ SÓ OS CHAPÉUS DOS DA FRENTE MAS NINGUÉM VÊ O PRÓPRIO\nBA VÊ OS FEZES DE BE E BI\nBE VÊ O FEZ DE BI\nBI NÃO VÊ NENHUM FEZ",
+   "A GUARDA PERGUNTA A BA\n\"DE QUE COR É O TEU CHAPÉU?\"\nBA PENSA NISSO E RESPONDE \"NÃO SEI\"\n\nDEPOIS A GUARDA PERGUNTA A BE\n\"DE QUE COR É O TEU CHAPÉU?\"\nTAMBÉM BE PENSA NISSO E RESPONDE \"NÃO SEI\"\n\nPOR FIM A GUARDA PERGUNTA A BI\n\"DE QUE COR É O TEU CHAPÉU?\"\nBI, QUE OUVIU AS RESPOSTAS DOS OUTROS, ADVINHA A COR DO SEU CHAPÉU\n\n[drawing of a circle] 1 COMO É QUE ELE FEZ?\n[drawing of a square] 2 DE QUE COR É O CHAPÉU DELE?\n[drawing of a triangle] 3 PORQUÊ É QUE ELE ESTÁ MUITO CONTENTE?\n\nA SOLUÇÃO ESTÁ NO FIM DA ZINE",
+   "SOLUÇÃO\n\nMÊS EM MENTE QUE OS FEZES PRETOS SÃO APENAS DOIS\nSE BA TIVESSE VISTO QUE BE E BI TINHAM AMBOS O CHAPÉU PRETO TERIA LOGO PERCEBIDO QUE TINHA NA CABEÇA UM CHAPÉU BRANCO. MAS BA RESPONDE \"NÃO SEI\", PORTANTO DE CERTEZA QUE À FRENTE DELE NÃO HÁ DOIS CHAPÉUS PRETOS\n[drawings of hats]\nPELO MENOS UM ENTRE BE E BI TEM O CHAPÉU BRANCO.\n\nAGORA É A VEZ DE BE. OUVIU A RESPOSTA DE BA E SABE QUE ENTRE ELE E BI HÁ PELO MENOS UM CHAPÉU BRANCO. SE VISSE PRETO O DE BI PERCEBERIA LOGO QUE TEM O BRANCO, MAS TAMBÉM ELE DIZ \"NÃO SEI\".\n[drawings of hats]\n TENDO OUVIDO AS DUAS RESPOSTAS, BI PERCEBE QUE TEM O CHAPÉU BRANCO E FICA FELIZ POR O DESCOBRIR.\n\n[drawing of flag] O FEZ PRETO, DE FACTO, É O CHAPÉU DOS FASCISTAS E ELE ODEIA O FASCISMO!\n\n[dashed box] VALDO FUSI FALA DA ADVINHA NA P. 87 DE \"FIORI ROSSI AL MARTINETTO\" (MURSIA 1968)\nBA BE BI ERAM ELES [list of names]\n\n8-10 MAIO 2026\nEDIÇÃO DIGITAL\nMARIANO TOMATIS * COSTELLAZIONI FESTIVAL VOL. IV"
+  ],
+  "fr": [
+   "L'ÉVÉNEMENT DE VALDO\n\nAU MARTINETTO * DE TURIN HUIT PARTISANS SONT JUGÉS À LA HÂTE PUIS TUÉS\n[drawing of a calendar showing APRILE 1944]\nILS FONT PARTIE DE CES PERSONNES COURAGEUSES QUI ONT LIBÉRÉ L'ITALIE DES NAZIS ET DES FASCISTES\nEN CELLLE AVEC EUX IL Y A AUSSI VALDO FUSI UN GARS QUI EST LIBÉRÉ ET PEUT RACONTER L'HISTOIRE DANS UN LIVRE\n\n[drawing of Valdo and Waldo with arrows pointing to each]\nVALDO\nWALDO\n\nVALDO EST TOUJOURS TRÈS GAI\nSELON LUI LA PLUS GRANDE VALEUR QUI DISTINGUE LES PARTISANS DES FASCISTES EST LA\n[black background white text] JOIE\nCELLE DE QUI LUTTE POUR LA LIBERTÉ DE TOUTX\n* LE SANCTUAIRE DU MARTINETTO EST À SAN DONATO ENTRE LE C.SO SVIZZERA ET LE C.SO APPIO CLAUDIO À TURIN",
+   "POUR GARDER LE MORAL EN CELLULE LES PARTISANS SE DÉFIENT AVEC CET\n\nÉVÉNEMENT\n\nBA, BE ET BI SONT TROIS PRISONNIERS QUI DOIVENT DÉCOUVRIR DE QUELLE COULEUR EST LEUR PROPRE CHAPEAU\n\n[drawing of three chained prisoners wearing hats with question marks]\nBA\tBE\tBI\n\nLE GARDE A UN SAC AVEC CINQ FÉZS, TROIS BLANCS ET DEUX NOIRS.\nIL EN PREND TROIS AU HASARD ET LES MET SUR LA TÊTE DES TROIS QUI SONT EN FILE INDIENNE\nCHACUN VOIT SEULEMENT LES CHAPEAUX DE CEUX DE DEVANT MAIS PERSONNE NE VOIT LE SIEN\nBA VOIT LES FÉZS DE BE ET BI\nBE VOIT LE FÉZ DE BI\nBI NE VOIT AUCUN FÉZ",
+   "LE GARDE DEMANDE À BA\n\"DE QUELLE COULEUR EST TON CHAPEAU?\"\nBA RÉFLÉCHIT ET RÉPOND \"JE NE SAIS PAS\"\n\nPUIS LE GARDE DEMANDE À BE\n\"DE QUELLE COULEUR EST TON CHAPEAU?\"\nBE AUSSI RÉFLÉCHIT ET RÉPOND \"JE NE SAIS PAS\"\n\nENFIN LE GARDE DEMANDE À BI\n\"DE QUELLE COULEUR EST TON CHAPEAU?\"\nBI, QUI A ENTENDU LES RÉPONSES DES AUTRES, DEVINE LA COULEUR DE SON CHAPEAU\n\n[drawing of a circle] 1 COMMENT A-T-IL FAIT?\n[drawing of a square] 2 DE QUELLE COULEUR A-T-IL LE CHAPEAU?\n[drawing of a triangle] 3 POURQUOI EST-IL TRÈS CONTENT?\n\nLA SOLUTION EST À LA FIN DU ZINE",
+   "SOLUTION\n\nGARDE À L'ESPRIT QUE LES FÉZS NOIRS SONT SEULEMENT DEUX\nSI BA AVAIT VU QUE BE ET BI AVAIENT TOUS LES DEUX LE CHAPEAU NOIR IL AURAIT TOUT DE SUITE COMPRIS QU'IL AVAIT SUR LA TÊTE UN CHAPEAU BLANC. MAIS BA RÉPOND \"JE NE SAIS PAS\", DONC C'SÛR DEVANT LUI IL N'Y A PAS DEUX CHAPEAUX NOIRS\n[drawings of hats]\nAU MOINS UN ENTRE BE ET BI A LE CHAPEAU BLANC.\n\nMAINTENANT C'EST AU TOUR DE BE. IL A ENTENDU LA RÉPONSE DE BA ET SAIT QU'ENTRE LUI ET BI IL Y A AU MOINS UN CHAPEAU BLANC. S'IL VOYAIT NOIR CELUI DE BI IL COMPRENDRAIT TOUT DE SUITE QU'IL A LE BLANC, MAIS LUI AUSSI DIT \"JE NE SAIS PAS\".\n[drawings of hats]\nAYANT ENTENDU LES DEUX RÉPONSES, BI COMPREND QU'IL A LE CHAPEAU BLANC ET IL EST HEUREUX DE LE DÉCOUVRIR.\n\n[drawing of flag] LE FÉZ NOIR, EN EFFET, EST LE CHAPEAU DES FASCISTES ET IL DÉTESTE LE FASCISME!\n\n[dashed box] VALDO FUSI PARLE DE L'ÉVÉNEMENT À LA P. 87 DE \"FIORI ROSSI AL MARTINETTO\" (MURSIA 1968)\nBA BE BI C'ÉTAIENT EUX [list of names]\n\n8-10 MAI 2026\nÉDITION NUMÉRIQUE\nMARIANO TOMATIS * COSTELLAZIONI FESTIVAL VOL. IV"
+  ],
+  "de": [
+   "VALDOS RÄTSEL\n\nAM MARTINETTO * IN TURIN WERDEN ACHT PARTISANEN IM SCHNELLVERFAHREN VOR GERICHT GESTELLT UND DANN GETÖTET\n[drawing of a calendar showing APRILE 1944]\nSIE GEHÖREN ZU DEN MUTIGEN MENSCHEN, DIE ITALIEN VON NAZIS UND FASCHISTEN BEFREIT HABEN\nIN DER ZELLE MIT IHNEN IST AUCH VALDO FUSI, EIN JUNGER MANN, DER BEFREIT WIRD UND DIE GESCHICHTE IN EINEM BUCH ERZÄHLEN KANN\n\n[drawing of Valdo and Waldo with arrows pointing to each]\nVALDO\nWALDO\n\nVALDO IST IMMER SEHR FRÖHLICH\nSEINER MEINUNG NACH IST DER GRÖßTE WERT, DER PARTISANEN VON FASCHISTEN UNTERSCHEIDET, DIE\n[black background white text] GLÜCKLICHKEIT\nDIEJENIGE VON DENEN, DIE FÜR DIE FREIHEIT VON ALLEN KÄMPFEN\n* DIE GEDENKSTÄTTE MARTINETTO BEFINDET SICH IN SAN DONATO ZWISCHEN C.SO SVIZZERA UND C.SO APPIO CLAUDIO IN TURIN",
+   "UM SICH IN DER ZELLE BEI LAUNE ZU HALTEN, FORDERN SICH DIE PARTISANEN MIT DIESEM\n\nRÄTSEL\n\nHERAUS\n\nBA, BE UND BI SIND DREI GEFANGENE, DIE HERAUSFINDEN MÜSSEN, WELCHE FARBE IHRE MÜTZE HAT\n\n[drawing of three chained prisoners wearing hats with question marks]\nBA\tBE\tBI\n\nDER WÄCHTER HAT EINEN SACK MIT FÜNF FES, DREI WEISSEN UND ZWEI SCHWARZEN.\nER NIMMT DREI ZUFÄLLIG HERAUS UND SETZT SIE DEN DREI AUF, DIE IN EINER REIHE STEHEN\nJEDER SIEHT NUR DIE MÜTZEN DERer VOR IHM, ABER NIEMAND SIEHT SEINE EIGENE\nBA SIEHT DIE FES VON BE UND BI\nBE SIEHT DEN FE OF BI\nBI SIEHT KEINEN FES",
+   "DER WÄCHTER FRAGT BA\n\"WELCHE FARBE HAT DEINE MÜTZE?\"\nBA ÜBERLEGT UND ANTWORTET \"WEISS ICH NICHT\"\n\nDANACH FRAGT DER WÄCHTER BE\n\"WELCHE FARBE HAT DEINE MÜTZE?\"\nAUCH BE ÜBERLEGT UND ANTWORTET \"WEISS ICH NICHT\"\n\nSCHLIESSLICH FRAGT DER WÄCHTER BI\n\"WELCHE FARBE HAT DEINE MÜTZE?\"\nBI, DER DIE ANTWORTEN DER ANDEREN GEHÖRT HAT, ERRÄT DIE FARBE SEINER MÜTZE\n\n[drawing of a circle] 1 WIE HAT ER DAS GEMACHT?\n[drawing of a square] 2 WELCHE FARBE HAT SEINE MÜTZE?\n[drawing of a triangle] 3 WARUM IST ER SEHR ZUFRIEDEN?\n\nDIE LÖSUNG STEHT UNTEN IM ZINE",
+   "LÖSUNG\n\nBEHALTE IM KOPF, DASS ES NUR ZWEI SCHWARZE FES GIBT\nWÄRE ES SO GEWESEN, DASS BA GESEHEN HÄTTE, DASS BE UND BI BEIDE EINE SCHWARZE MÜTZE HATTEN, HÄTTE ER SOFORT GESCHLOSSEN, DASS ER SELBST EINE WEISSE MÜTZE AUF HAT. ABER BA ANTWORTET \"WEISS ICH NICHT\", ALSO SIND VOR IHM SICHER KEINE ZWEI SCHWARZEN MÜTZEN\n[drawings of hats]\nMINDESTENS EINER VON BE UND BI HAT EINE WEISSE MÜTZE.\n\nJETZT IST BE DRAN. ER HAT DIE ANTWORT VON BA GEHÖRT UND WEISS, DASS ZWISCHEN IHM UND BI MINDESTENS EINE WEISSE MÜTZE IST. WENN ER DIE VON BI SCHWARZ SÄHE, WÜRDE ER SOFORT BEGREIFEN, DASS ER SELBST EINE WEISSE HAT, ABER AUCH ER SAGT \"WEISS ICH NICHT\".\n[drawings of hats]\nDA ER DIE BEIDEN ANTWORTEN GEHÖRT HAT, BEGREIFT BI, DASS ER EINE WEISSE MÜTZE HAT, UND IST GLÜCKLICH, ES HERAUSZUFINDEN.\n\n[drawing of flag] DER SCHWARZE FEA IST NÄMLICH DIE MÜTZE DER FASCHISTEN UND ER HASST DEN FASCHISMUS!\n\n[dashed box] VALDO FUSI SPRICHT ÜBER DAS RÄTSEL AUF S. 87 VON \"FIORI ROSSI AL MARTINETTO\" (MURSIA 1968)\nBA BE BI WAREN SIE [list of names]\n\n8.-10. MAI 2026\nDIGITALE AUSGABE\nMARIANO TOMATIS * COSTELLAZIONI FESTIVAL VOL. IV"
+  ],
+  "ja": [
+   "ヴァルドのなぞなぞ\n\nトリノのマルティネッット * で八人のパルチザンが急いで裁判にかけられ、そして殺される\n[APRILE 1944 と書かれたカレンダーの絵]\n彼らはイタリアをナチスとファシストから解放した勇敢な人々の一人だ\n独房には彼らと一緒にヴァルド・フーシという一人の若者もいて、彼は解放され、その歴史を本に語ることができるのだ\n\n[それぞれの矢印が指すヴァルドとウォルドの絵]\nVALDO\nWALDO\n\nヴァルドはいつもとても陽気だ\n彼によれば、パルチザンとファシストを区別する最も偉大な価値とは\n[黒背景に白文字] 幸福\nみんなの自由のために闘う者のそれである *\n* マルティネッットの慰霊堂はトリノのスイス通りとアッピオ・クラウディオ通りの間、サン・ドナートにある",
+   "独房で自分たちを元気づけるため、パルチザンはこのなぞなぞで勝負する\n\nなぞなぞ\n\nバ、ベ、ビは、自分の帽子の色が何色かを見つけなければならない三人の囚人である\n\n[ハテナマークのついた帽子をかぶった鎖につながれた三人の囚人の絵]\nBA\tBE\tBI\n\n警備員はフェズが五つ、白いのが三つ、黒いのが二つ入った袋を持っている。\nそこからランダムに三つ取り出し、一列に並んだ三人の頭に被せる\n各自は自分の前の人たちの帽子しか見えないが、自分のものは誰も見えない\nバはベとビのフェズを見る\nベはビのフェズを見る\nビはどのフェズも見えない",
+   "警備員はバに尋ねる\n「お前の帽子は何色だ？」\nバは考えて「わからない」と答える\n\n次に警備員はベに尋ねる\n「お前の帽子は何色だ？」\nベも考えて「わからない」と答える\n\n最後に警備員はビに尋ねる\n「お前の帽子は何色だ？」\n他の者たちの答えを聞いていたビは、自分の帽子の色を言い当てる\n\n[丸の絵] 1 どうやった？\n[四角の絵] 2 帽子の色はは何色？\n[三角の絵] 3 なぜとても機嫌が良いのか？\n\n答えはジンの最後にある",
+   "答え\n\n黒いフェズは二つだけだということを覚えておけ\nもしバがベとビの二人とも黒い帽子をかぶっているのを見たら、自分の頭にあるのは白い帽子だとすぐに気づいただろう。しかしバは「わからない」と答えた、だから自分の前には確実に二つの黒い帽子があるわけではない\n[帽子の絵]\nベとビのうち少なくとも一人は白い帽子をかぶっている。\n\n今度はベの番だ。バの答えを聞いたので、自分とビの間には少なくとも一つの白い帽子があると知っている。もしビの帽子が黒いのを見たら、自分が白だとすぐに気づくだろうが、彼もまた「わからない」と言う。\n[帽子の絵]\n二つの答えを聞いたことで、ビは自分が白い帽子をかぶっていると気づき、それを知って喜ぶ。\n\n[旗の絵] 実際のところ、黒いフェズはファシストの帽子であり、彼はファシズムを大嫌いだからだ！\n\n[破線の枠] ヴァルド・フーシは「FIORI ROSSI AL MARTINETTO」（MURSIA 1968）の87ページでこのなぞなぞについて語っている\nバ、ベ、ビは彼らだった [名前のリスト]\n\n2026年5月8日-10日\nデジタル版\nマリアーノ・トマティス * コステッラツィオーニ・フェスティバル VOL. IV"
+  ],
+  "zh": [
+   "VALDO 的谜题\n\n在都灵的马尔蒂内托烈士纪念碑 *，八名游击队员被仓促审判然后杀害\n[drawing of a calendar showing APRILE 1944]\n他们是那些把意大利从纳粹和法西斯手中解放出来的勇敢的人们的其中一部分\n牢房里和他们在一起的还有瓦尔多·富西（Valdo Fusi），一个获释后把这段历史写进书里的年轻人\n\n[drawing of Valdo and Waldo with arrows pointing to each]\nVALDO\nWALDO\n\n瓦尔多总是非常乐观\n在他看来，区分游击队员和法西斯的最伟大的价值是\n[black background white text] 快乐\n那是为了所有x的自由而奋斗的人们的快乐\n* 马尔蒂内托烈士纪念碑位于都灵圣多纳托街区的瑞士大街和阿皮奥·克劳迪奥大街之间",
+   "为了在牢房里保持快乐，游击队员们用这个谜题互相挑战\n\n谜题\n\nBA、BE 和 BI 是三个必须找出自己帽子颜色的囚犯\n\n[drawing of three chained prisoners wearing hats with question marks]\nBA\tBE\tBI\n\n卫兵有一个袋子，里面有五个法西斯帽（fez），三个白色和两个黑色。\n他随机拿了三个放在排成一纵队的三个人的头上\n每个人只能看到前面人的帽子，但看不到自己的\nBA 看到了 BE 和 BI 的法西斯帽\nBE 看到了 BI 的法西斯帽\nBI 没有看到任何法西斯帽",
+   "卫兵问 BA\n\"你的帽子是什么颜色的？\"\nBA 想了想回答说 \"我不知道\"\n\n然后卫兵问 BE\n\"你的帽子是什么颜色的？\"\nBE 也想了想回答说 \"我不知道\"\n\n最后卫兵问 BI\n\"你的帽子是什么颜色的？\"\n听到了其他人的回答，BI 猜出了自己帽子的颜色\n\n[drawing of a circle] 1 他是怎么做到的？\n[drawing of a square] 2 他的帽子是什么颜色的？\n[drawing of a triangle] 3 为什么他非常高兴？\n\n答案在 zine 的末尾",
+   "答案\n\n记住黑色的法西斯帽只有两个\n如果 BA 看到 BE 和 BI 戴的都是黑帽子，他就会立刻明白自己头上戴的是白帽子。但 BA 回答了 \"我不知道\"，所以他前面肯定没有两顶黑帽子\n[drawings of hats]\nBE 和 BI 中至少有一个人戴白帽子。\n\n现在轮到 BE 了。他听到了 BA 的回答，知道自己和 BI 之间至少有一顶白帽子。如果他看到 BI 的是黑帽子，他就会立刻明白自己的是白色，但他也说了 \"我不知道\"。\n[drawings of hats]\n听了这两个回答，BI 明白自己戴的是白帽子，并且很高兴发现了这一点。\n\n[drawing of flag] 事实上，黑色的法西斯帽是法西斯的帽子，而他痛恨法西斯！\n\n[dashed box] 瓦尔多·富西在《马尔蒂内托的红花》（穆尔西亚 1968 年）第 87 页谈到了这个谜题\nBA BE BI 就是他们 [list of names]\n\n2026 年 5 月 8-10 日\n数字版\n马里亚诺·托马蒂斯 * 星座艺术节第四卷"
+  ],
+  "ko": [
+   "발도의 수수께끼\n\n토리노의 알 마르티네토 * 에서 파르티잔 여덟 명이 약식 재판을 받고 처형당한다\n[APRILE 1944라고 적힌 달력 그림]\n그들은 나치와 파시스트로부터 이탈리아를 해방한 용감한 사람들이다\n그들과 같은 감방에 있던 발도 푸시는 풀려나 책에 이야기를 남긴 젊은이다\n\n[각각을 가리키는 화살표가 있는 발도와 왈도의 그림]\nVALDO\nWALDO\n\n발도는 언제나 아주 유쾌하다\n그가 보기에 파르티잔과 파시스트를 가르는 가장 큰 가치는 바로\n[검은 배경에 하얀 글씨] 행복\n모두x의 자유를 위해 싸우는 사람들의 그것이다\n* 알 마르티네토 순교자 기념관은 토리노의 C.SO SVIZZERA와 C.SO APPIO CLAUDIO 사이의 산 도나토에 있다",
+   "감방에서 기분 전환을 하려고 파르티잔들은 이\n\n수수께끼로\n\n내기를 한다\n\nBA, BE, BI는 자기 모자가 무슨 색인지 알아내야 하는 세 명의 죄수이다\n\n[물음표가 달린 모자를 쓰고 쇠사슬에 묶인 세 명의 죄수 그림]\nBA\tBE\tBI\n\n간수에게는 모자 다섯 개가 든 주머니가 있다. 하얀색 세 개, 검은색 두 개.\n그중 세 개를 무작위로 꺼내어 일렬로 선 세 명의 머리에 씌운다\n각자는 자기 앞사람들의 모자만 볼 수 있고 자기 모자는 볼 수 없다\nBA는 BE와 BI의 모자를 본다\nBE는 BI의 모자를 본다\nBI는 아무 모자도 보지 못한다",
+   "간수가 BA에게 묻는다\n\"너는 모자가 무슨 색이냐?\"\nBA는 한참 생각하더니 대답한다 \"모르겠어요\"\n\n그러자 간수가 BE에게 묻는다\n\"너는 모자가 무슨 색이냐?\"\nBE 역시 한참 생각하더니 대답한다 \"모르겠어요\"\n\n끝으로 간수가 BI에게 묻는다\n\"너는 모자가 무슨 색이냐?\"\n다른 이들의 대답을 들은 BI는 자기 모자의 색을 맞춘다\n\n[동그라미 그림] 1 어떻게 맞췄을까?\n[네모 그림] 2 모자가 무슨 색일까?\n[세모 그림] 3 왜 아주 기뻐할까?\n\n정답은 진 뒤쪽에 있습니다",
+   "정답\n\n검은색 모자는 단 두 개뿐이라는 점을 기억해라\n만약 BA가 앞의 BE와 BI 모두 검은색 모자를 쓰고 있는 것을 보았다면 자신의 머리에 하얀색 모자가 있다는 것을 곧바로 알아차렸을 것이다. 하지만 BA는 \"모르겠어요\"라고 대답했으므로, 분명 자기 앞에 검은색 모자 두 개가 있는 것은 아니다\n[모자 그림들]\nBE와 BI 중 적어도 한 명은 하얀색 모자를 쓰고 있다.\n\n이제 차례는 BE다. BE는 BA의 대답을 들었으므로 자기와 BI 사이에 적어도 하얀색 모자 하나가 있다는 것을 안다. 만약 BI의 모자가 검은색인 걸 보았다면 자기가 하얀색이라는 걸 금방 알아차렸을 테지만, 이 친구 역시 \"모르겠어요\"라고 말한다.\n[모자 그림들]\n두 사람의 대답을 들은 BI는 자기 모자가 하얀색이라는 것을 깨닫고 그것을 알게 되어 기뻐한다.\n\n[깃발 그림] 사실 검은색 모자는 파시스트들의 모자이고 그는 파시즘을 혐오하기 때문이다!\n\n[점선 상자] 발도 푸시는 \"FIORI ROSSI AL MARTINETTO\" (MURSIA 1968) 87쪽에서 이 수수께끼를 언급한다\nBA BE BI는 그들이었다 [이름 목록]\n\n2026년 5월 8-10일\n디지털 에디션\n마리아노 토마티스 * 코스텔라치니 페스티벌 VOL. IV"
+  ],
+  "ar": [
+   "لغز فالدو\n\nفي المارتينيتو * في تورينو، يُحاكم ثمانية من أنصار المقاومة على عجالة ثم يُقتلون\n[drawing of a calendar showing APRILE 1944]\nإنهم جزء من أولئك الأشخاص الشجعان الذين حرروا إيطاليا من النازيين والفاشيين\nفي الزنزانة معهم يوجد أيضاً فالدو فوسي، وهو شاب يتم تحريره ويمكنه رواية القصة في كتاب\n\n[drawing of Valdo and Waldo with arrows pointing to each]\nفالدو\nوالدو\n\nفالدو دائماً مبتهج جداً\nبرأيه، أعظم قيمة تميز أنصار المقاومة عن الفاشيين هي\n[black background white text] السعادة\nسعادة أولئك الذين يناضلون من أجل حرية الجَمِيعْ\n* نصب المارتينيتو التذكاري يقع في سان دوناتو بين كورسو سويسرا وكورسو أبيو كلاوديو في تورينو",
+   "لإبقاء أنفسهم مبتهجين في الزنزانة، يتحدى أنصار المقاومة بعضهم البعض بهذا\n\nاللغز\n\nبا، بي، وبي هم ثلاثة سجناء يجب عليهم اكتشاف لون قبعة كل منهم\n\n[drawing of three chained prisoners wearing hats with question marks]\nبا\tبي\tبي\n\nالحارس لديه كيس به خمس طرابيش، ثلاثة بيضاء واثنان سوداوان.\nيأخذ ثلاثة عشوائياً ويضعها على رؤوس الثلاثة الواقفين في طابور فردي\nكل واحد يرى فقط قبعات من هم أمامه لكن لا أحد يرى قبعته الخاصة\nبا يرى طرابيش بي وبي\nبي يرى طربوش بي\nبي لا يرى أي طربوش",
+   "يسأل الحارس با\n\"ما لون قبعتك؟\"\nيفكر با في الأمر ويجيب \"لا أعرف\"\n\nثم يسأل الحارس بي\n\"ما لون قبعتك؟\"\nيفكر بي أيضاً في الأمر ويجيب \"لا أعرف\"\n\nوأخيراً يسأل الحارس بي\n\"ما لون قبعتك؟\"\nبي، الذي سمع إجابات الآخرين، يحزر لون قبعته\n\n[drawing of a circle] ١ كيف فعل ذلك؟\n[drawing of a square] ٢ ما لون قبعته؟\n[drawing of a triangle] ٣ لماذا هو مسرور جداً؟\n\nالحل في نهاية الزاين",
+   "الحل\n\nضع في اعتبارك أن الطرابيش السوداء هي اثنان فقط\nلو أن با رأى أن بي وبي كلاهما يرتديان قبعة سوداء لكان قد أدرك فوراً أن على رأسه قبعة بيضاء. لكن با يجيب \"لا أعرف\"، إذن بالتأكيد لا توجد أمامه قبعتان سوداوان\n[drawings of hats]\nواحد على الأقل بين بي وبي يرتدي قبعة بيضاء.\n\nالآن الدور على بي. لقد سمع إجابة با وهو يعلم أن بينه وبين بي قبعة بيضاء واحدة على الأقل. لو رأى أن قبعة بي سوداء لكان قد أدرك فوراً أن لديه قبعة بيضاء، لكنه هو أيضاً يقول \"لا أعرف\".\n[drawings of hats]\nبعد سماع الإجابتين، يدرك بي أن لديه قبعة بيضاء وهو سعيد لاكتشاف ذلك.\n\n[drawing of flag] في الواقع، الطربوش الأسود هو قبعة الفاشيين وهو يكره الفاشية!\n\n[dashed box] يتحدث فالدو فوسي عن اللغز في الصفحة 87 من كتاب \"زهور حمراء في المارتينيتو\" (مورسيا 1968)\nبا بي وبي كانوا هم [list of names]\n\n8-10 مايو 2026\nالنسخة الرقمية\nماريانو توماتيس * مهرجان كوستيلاتزيوني المجلد الرابع"
+  ]
+ },
+ "flags": [],
+ "review": {
+  "approved": true,
+  "notes": ""
+ },
+ "processing": {
+  "model": "gemini-3.5-flash-lite",
+  "requests_used": 19,
+  "processed_at": "2026-12-08T04:06:59+00:00",
+  "zine_check": {
+   "verdict": "zine",
+   "reason": "This is a self-published digital zine involving puzzles and history by Mariano Tomatis."
+  },
+  "ungrounded_dropped": [],
+  "screen": {
+   "hate": {
+    "found": false,
+    "reason": ""
+   },
+   "right_wing": {
+    "found": false,
+    "reason": ""
+   }
+  }
+ }
+}

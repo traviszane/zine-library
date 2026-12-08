@@ -557,8 +557,8 @@
   "ungrounded_dropped": []
  },
  "translations": {},
- "requests_used": 10,
- "updated_at": "2026-12-07T04:01:37+00:00",
+ "requests_used": 14,
+ "updated_at": "2026-12-08T03:47:02+00:00",
  "flags": [],
  "screen": {
   "hate": {
@@ -594,11 +594,20 @@
   "ar": {
    "description": "مجلة تقنية تعاونية تحتفل بـ Smol Web وبدائل سطر الأوامر لمنصات السحابة.",
    "about": "Ctrl-ZINE Issue 5 هي مجلة تقنية تعاونية نشرتها ZINEHEAD Press وجمعها ~loghead في مارس 2023. تأتي من مجتمع Ctrl-c.club للاحتفال بـ Smol Web، وتضم مقالات حول نصوص bash، وRSS، واختراق finger، ومقابلة مع المسؤول ~calamitous."
+  },
+  "ja": {
+   "description": "小さなウェブとクラウドのコマンドライン代替手段を祝う、共同制作のテックジン。",
+   "about": "Ctrl-ZINE Issue 5は、ZINEHEAD Pressが発行し、2023年3月に~logheadがまとめた共同制作のテックジンです。Ctrl-c.clubのコミュニティから生まれ、小さなウェブを称え、bashスクリプトやRSS、fingerのハッキングに関する記事、そして管理者~calamitousへのインタビューを掲載しています。"
+  },
+  "ko": {
+   "description": "스몰 웹과 클라우드 플랫폼의 커맨드라인 대안을 기념하는 협업 테크 진.",
+   "about": "Ctrl-ZINE 5호는 ZINEHEAD Press가 발행하고 2023년 3월 ~loghead가 엮은 협업 테크 진입니다. 스몰 웹을 기념하기 위해 Ctrl-c.club 커뮤니티에서 탄생했으며, bash 스크립트, RSS, finger 해킹에 관한 기사와 관리자 ~calamitous와의 인터뷰를 담고 있습니다."
   }
  },
  "errors": {
   "notes": [
-   "2026-12-07T04:01:37+00:00 untranslated notes for ['ja', 'zh', 'ko']"
+   "2026-12-07T04:01:37+00:00 untranslated notes for ['ja', 'zh', 'ko']",
+   "2026-12-08T03:47:02+00:00 untranslated notes for ['zh']"
   ]
  }
 }

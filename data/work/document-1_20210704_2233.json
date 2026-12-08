@@ -1,0 +1,209 @@
+{
+ "id": "document-1_20210704_2233",
+ "status": "reading",
+ "started_at": "2026-12-08T04:02:35+00:00",
+ "entry": {
+  "id": "document-1_20210704_2233",
+  "title": "Document 1KROTOS ANARKISTAS DEL INFINITO numero uno 1998",
+  "maker": "DEKADENCIA G",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "",
+  "language_raw": "",
+  "year": "",
+  "date_raw": "",
+  "license": {
+   "url": "http://creativecommons.org/publicdomain/mark/1.0/",
+   "code": "pd",
+   "name": "Public Domain Mark",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/document-1_20210704_2233",
+  "manifest_url": "https://iiif.archive.org/iiif/3/document-1_20210704_2233/manifest.json",
+  "page_count": 16,
+  "subjects": [
+   "fanzines-punk-anarquismo-contracultura"
+  ],
+  "collections": [
+   "zines_inbox",
+   "zines",
+   "fav-vuhawor"
+  ],
+  "description_raw": "otro zine personal ke decidi eskribir acerka de las ideas de libertad,viajar,yirar,madre naturaleza,gran inspiracion LOS KROTOS ANARKISTAS kon kienes fui enkontrando ciertas similitudes kon l@s punks respekto al viajar el interkambiar,el llevar ls ideas en las mochilas el largarse a los kaminos...tambien este zine surge kon le nacimiento de nuestro primer hijo enriko...",
+  "flags": [],
+  "collected_at": "2026-12-01T10:15:12+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/document-1_20210704_2233%2FDocument-1_jp2.zip%2FDocument-1_jp2%2FDocument-1_0000.jp2",
+   "width": 1339,
+   "height": 1709
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/document-1_20210704_2233%2FDocument-1_jp2.zip%2FDocument-1_jp2%2FDocument-1_0001.jp2",
+   "width": 1339,
+   "height": 1709
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/document-1_20210704_2233%2FDocument-1_jp2.zip%2FDocument-1_jp2%2FDocument-1_0002.jp2",
+   "width": 1339,
+   "height": 1709
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/document-1_20210704_2233%2FDocument-1_jp2.zip%2FDocument-1_jp2%2FDocument-1_0003.jp2",
+   "width": 1339,
+   "height": 1709
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/document-1_20210704_2233%2FDocument-1_jp2.zip%2FDocument-1_jp2%2FDocument-1_0004.jp2",
+   "width": 1339,
+   "height": 1709
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/document-1_20210704_2233%2FDocument-1_jp2.zip%2FDocument-1_jp2%2FDocument-1_0005.jp2",
+   "width": 1339,
+   "height": 1709
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/document-1_20210704_2233%2FDocument-1_jp2.zip%2FDocument-1_jp2%2FDocument-1_0006.jp2",
+   "width": 1339,
+   "height": 1709
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/document-1_20210704_2233%2FDocument-1_jp2.zip%2FDocument-1_jp2%2FDocument-1_0007.jp2",
+   "width": 1339,
+   "height": 1709
+  },
+  {
+   "n": 9,
+   "label": "8",
+   "image": "https://iiif.archive.org/image/iiif/3/document-1_20210704_2233%2FDocument-1_jp2.zip%2FDocument-1_jp2%2FDocument-1_0008.jp2",
+   "width": 1339,
+   "height": 1709
+  },
+  {
+   "n": 10,
+   "label": "9",
+   "image": "https://iiif.archive.org/image/iiif/3/document-1_20210704_2233%2FDocument-1_jp2.zip%2FDocument-1_jp2%2FDocument-1_0009.jp2",
+   "width": 1339,
+   "height": 1709
+  },
+  {
+   "n": 11,
+   "label": "10",
+   "image": "https://iiif.archive.org/image/iiif/3/document-1_20210704_2233%2FDocument-1_jp2.zip%2FDocument-1_jp2%2FDocument-1_0010.jp2",
+   "width": 1339,
+   "height": 1709
+  },
+  {
+   "n": 12,
+   "label": "11",
+   "image": "https://iiif.archive.org/image/iiif/3/document-1_20210704_2233%2FDocument-1_jp2.zip%2FDocument-1_jp2%2FDocument-1_0011.jp2",
+   "width": 1339,
+   "height": 1709
+  },
+  {
+   "n": 13,
+   "label": "12",
+   "image": "https://iiif.archive.org/image/iiif/3/document-1_20210704_2233%2FDocument-1_jp2.zip%2FDocument-1_jp2%2FDocument-1_0012.jp2",
+   "width": 1339,
+   "height": 1709
+  },
+  {
+   "n": 14,
+   "label": "13",
+   "image": "https://iiif.archive.org/image/iiif/3/document-1_20210704_2233%2FDocument-1_jp2.zip%2FDocument-1_jp2%2FDocument-1_0013.jp2",
+   "width": 1339,
+   "height": 1709
+  },
+  {
+   "n": 15,
+   "label": "14",
+   "image": "https://iiif.archive.org/image/iiif/3/document-1_20210704_2233%2FDocument-1_jp2.zip%2FDocument-1_jp2%2FDocument-1_0014.jp2",
+   "width": 1339,
+   "height": 1709
+  },
+  {
+   "n": 16,
+   "label": "15",
+   "image": "https://iiif.archive.org/image/iiif/3/document-1_20210704_2233%2FDocument-1_jp2.zip%2FDocument-1_jp2%2FDocument-1_0015.jp2",
+   "width": 1339,
+   "height": 1709
+  }
+ ],
+ "batches": {
+  "0": {
+   "language": "es",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is an explicitly self-published, counter-cultural DIY fanzine featuring anarchist texts, collages, and personal notes."
+   },
+   "topics": [
+    "Politics & DIY",
+    "Music & Punk"
+   ],
+   "vibes": [
+    "angry",
+    "gritty",
+    "defiant"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "KROTOS ANARKISTAS DEL INFINITO",
+    "city": "",
+    "country": "",
+    "year": "1998",
+    "evidence": [
+     "metadata: 'Document 1KROTOS ANARKISTAS DEL INFINITO numero uno 1998'"
+    ]
+   },
+   "facts": [
+    "Page 3: The publication was made with writings by Simon and scraps from various zines and books.",
+    "Page 3: Mentions various zines and groups such as Cerdos y Peces, El Porteño, and Crass."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "1": "[collage of two screaming faces in black and white, with handwritten word PABLO at top left]",
+    "2": "[collage banner: KROTOS, ANARKISTAS DEL INFINITO KROTOS ANARKISTA] [...] Debemos al kristianismo las tres enfermedades del alma, la fe, la esperanza y karidad, de ellas se derivan los tres males del kuerpo social, la tradicion, la familia y la propiedad. KURT SKOTZELKIND ¿entonces, ke debemos hacer para kambiar?, ¿esta sociedad? ¿la ekologia?; BLA, BLA, BLA, BLA! ¡DESKONTAMINARNOS! ese es el grito desde este espacio, despojarnos de toda esa edukacion konformista basada en el \"TRABAJA, ESTUDIA Y OBTENDRAS EXITOS\", ese sistema ke anula al hombre y lo convierte en un ser konsumista, egoista, autoritario, cegandolo kon fanatismos religiosos, politicos konvirtiendolos en racistas, fascistas, asesinos. Nos edukan para mandar u obedecer; NINGUNO DE LOS DOS! ¡A LA MIERDA KON ELLOS!, deskontaminarnos; lo entienden? Nada, absolutamente nada ata nuestra vida, por supuesto las realidades y cirkunstancias a veces nos atrapan y no podemos safar, pero hay ke intentar despojarnos de toda esa mierda de sociedad machista, klasista, sexista kon sus versos del dios supremo o del lider salvador de vidas; APESTAN!. ¿komo podemos konvivir kon tanta hipokresia? ¿de ke libertad podemos hablar en este medio mekanizado, en donde el dios dinero va markando el ritmo y sentido de la vida?. ¿SENTIDO?, el ser humano no quiere la vida, kiere mas,mas y mas, los valores ke manejan son muy pobres, un kroto en medio del kampo o de kualkier kamino de este pisoteado planeta es mucho mas riko, es millonario de pura vida. Hay ke destuir la gran piramide, esta sociedad tiene ke ser horizontal y no vertikal ¿UTOPIA? puede ser, es un sueño por el kual trabajamos, no esperamos nada de nadie, en nosotros esta el kambio, la revolucion empieza kon nosotros, sino lo hacemos en nuestra aktitud mejor cerramos la boka, kosa de no kaer en hipokritas, nada kambiada si no kambiamos. Es verdad ke pasamos por esta vida una vez, kada ser es un mundo diferente, poseen la libertad de elegir, de kreerse lo ke kieran, personalme me siento kroto kon kamino hacia la anarkia, pero no, me pidan respeto, no puedo respetar a akellos ke pisotean mi libertad y la de mis hermanos. La solidaridad, el apoyo mutuo, la akcion direkta, alimentos primordiales de la libertad, buskando una armonia kon [text continuing around margins]",
+    "3": "[banner: NADIE TIERRA DE ... DOS] [...] nuestro entorno, el vegetarianismo komo respeto al animal, reakcion a la krueldad, tambien funciona komo aktitud antikonsumista, deskontaminarnos mental y fisikamente, ¡DESKONTAMINARNOS!. Reinvindiko a mis keridos viejitos krotos anarkistas kienes me llenaron de energia y fuerzas. Hubo krotos ayer, hoy y habra siempre en todo korazon libre de fronteras, banderas, patrias, dioses, seres en donde el amor por la libertad va mas alla de teorias, palabras, dogmas, sektas, enfermedades sociales ke nos llevan a la DEKADENCIA HUMANA( ¡JE! ¡JE!). ¡KE VIVAN LOS KROTOS, KARAJO! SIMON Y LA MUERTE DE RAMON. numero 0 Hay ke ser nomada, perder la identidad y atravesar las ideas, komo se rekorren los paises y los oceanos MAR DEL KAKA PLANETA TIERRA Esto fue tomando forma antes de la KUMBRE DE KROTOS, siempre me atrajo ese mundo de los cirujas, kienes fueron tirados a la kalle komo perros o ellos mismos decidieron abandonar esa vida frustrada ke los dejo sin un mango en el bolsillo, su mundo es muy triste aunke ellos aprendieron a konvivir kon la miseria humana, solitarios vagan por las kalles llevando a sus espaldas rekuerdos de una vida ke no pudo ser, pero se, ke muchos de ellos son seres muy rikos, su amor es real, su abrazo sincero y su mirada sale del korazon, a diferencia de los KROTOS, estos eligieron una vida llena de aktitudes en pos de algo mas vivo, no son mendigos ni cirujas, una filosofia de vida tomada kon placer, vegetarianismo, antikonsumismo, autogestion, trueke, alimento del interior mediante libros en su mayoria anarkistas. Valoro muchisimo a KROTOS LIBRES por la kumbre fue muy positiva para mi. Esta publikacion esta hecha kon eskritos mios y rejuntes de CERDOS Y PECES, EL PORTEÑO, libros varios, fanzines komo el anarkovegano de BILBO, ULTIMO REDUKTO etc. Gracias madre anarkia, dekadencia humana punkzine, gam (grupo autogestionario marplatense), gaplha (grupo autogestionario por la liberacion humana animal), crass, fm la lata(viya rosa), liberacion animal, ran(resistencia antinuklear), crudos(martin de chikago), fun people, amigos, komplices de gigs, fanzines y akciones, alf(animal liberation front), a mis viejos y hermana, a los krotos libres y muchos mas por ALIMENTAR MI KRECIMIENTO Y RIKEZA INTERIOR. KON MUCHO AMOR Y ANARKIA SIMON Y LA MUERTE DE RAMON.",
+    "4": "El derecho a la pereza POR PAUL LAFARGUE [text blocks discussing the critique of work, capitalism, religion, and society with small decorative illustrations and quotes]",
+    "5": "[continued text columns about the critique of work, historical exploitation, capitalism, and the praise of leisure and nature, with small illustrations at the bottom]",
+    "6": "DESTRUIR LA MAQUINARIA POR WILLIAM BURROUGHS A pesar de que la maquinaria de control policial ha-alcanzado su mayor poder, todavía es posible destruirla. Por supuesto que esta maquinaria no será aplastada mientras no se destruya el concepto mismo de nación. Yo veo aún un futuro con ejércitos de liberación de guerrilleros levantados en Latinoamérica y en África. Hay un mensaje de resistencia, total, que ya está, lanzado en la onda corta del mundo, aún cuando haya sido parcialmente interceptado y manipulado [...] 1) DESORGANIZAR 2) ATACAR 3) DESAPARECER. MIRAR ADELANTE, IGNORAR, OLVIDAR [...]"
+   }
+  }
+ },
+ "synthesis": null,
+ "translations": {},
+ "requests_used": 5,
+ "updated_at": "2026-12-08T04:04:26+00:00",
+ "errors": {
+  "read:1": [
+   "2026-12-08T04:04:26+00:00 RateLimitError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+  ]
+ }
+}

@@ -1,0 +1,397 @@
+{
+ "id": "FrontLINEonestepbehind-magazine",
+ "status": "translating",
+ "started_at": "2026-12-08T03:49:09+00:00",
+ "entry": {
+  "id": "FrontLINEonestepbehind-magazine",
+  "title": "FrontLINE: One Step Behind - Warhammer Online Fan'zine (Complete) (German)",
+  "maker": "FrontLINE Gaming",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "de",
+  "language_raw": "ger",
+  "year": "2008",
+  "date_raw": "2008-01-01T00:00:00Z",
+  "license": {
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "code": "cc0",
+   "name": "CC0 1.0 (public domain dedication)",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/FrontLINEonestepbehind-magazine",
+  "manifest_url": "https://iiif.archive.org/iiif/3/FrontLINEonestepbehind-magazine/manifest.json",
+  "page_count": 13,
+  "subjects": [
+   "Fan'zine,Magazine",
+   "Warhammer",
+   "Warhammer Online",
+   "Magazine",
+   "Magazin",
+   "Fanmade",
+   "MMORPG",
+   "LoD-Guild",
+   "Lords of Destruction",
+   "Deutsch",
+   "German",
+   "Warhammer Online: Age of Reckoning",
+   "Age of Reckoning",
+   "Games Workshop",
+   "Electronic Arts",
+   "EA Mythic",
+   "GOA",
+   "Buffed",
+   "Fanzine",
+   "fan magazine",
+   "print",
+   "pdf",
+   "Massively Multiplayer Online Role-Playing Game",
+   "MMOG",
+   "RPG"
+  ],
+  "collections": [
+   "magazine_packs",
+   "magazine_rack",
+   "fav-estaran"
+  ],
+  "description_raw": "The complete run of the German Warhammer Online Fan'zine \"FrontLINE: One Step Behind\". It was originally published in 2008 by FrontLINE Gaming consisting of members of the Warhammer Online clan \"Lords of Destruction\". IMPRESSUM Verlag: FrontLINE Gaming Ihr findet uns direkt an der Front. But remember: One Step Behind! Reichweite: über 130.000 Downloads 3.500.000 PI‘s / Monat Website: http://www.fl-gaming.eu/frontline Quakenet: #frontline-magazin E-Mail: frontline@lod-guild.eu Redaktion: Martin „Maddin“ Skwara (Ltg.) [mask] Alexander „Ary“ Bartels [alba] Freie Redakteure: Lars „Teal“ Konrad [lako] Steffen „Konya“ Popp [stpo] Recherche: Tobias „Bari“ Rager [tora] Grafik & Layout: Daniel „Pente“ Seehuber (Ltg.) [dase] Thomas „Kons“ Ludwig [thlu] Übersetzung (englische Fassung): Martin „Rowhin“ Eberl [maeb] Public Relations: Oliver „Phexon“ Kösters [olkö]",
+  "flags": [],
+  "collected_at": "2026-12-08T03:05:22+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/FrontLINEonestepbehind-magazine%2Ffrontline_x_mas_special_jp2.zip%2Ffrontline_x_mas_special_jp2%2Ffrontline_x_mas_special_0000.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/FrontLINEonestepbehind-magazine%2Ffrontline_x_mas_special_jp2.zip%2Ffrontline_x_mas_special_jp2%2Ffrontline_x_mas_special_0001.jp2",
+   "width": 4961,
+   "height": 3508
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/FrontLINEonestepbehind-magazine%2Ffrontline_x_mas_special_jp2.zip%2Ffrontline_x_mas_special_jp2%2Ffrontline_x_mas_special_0002.jp2",
+   "width": 4961,
+   "height": 3508
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/FrontLINEonestepbehind-magazine%2Ffrontline_x_mas_special_jp2.zip%2Ffrontline_x_mas_special_jp2%2Ffrontline_x_mas_special_0003.jp2",
+   "width": 4961,
+   "height": 3508
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/FrontLINEonestepbehind-magazine%2Ffrontline_x_mas_special_jp2.zip%2Ffrontline_x_mas_special_jp2%2Ffrontline_x_mas_special_0004.jp2",
+   "width": 4961,
+   "height": 3508
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/FrontLINEonestepbehind-magazine%2Ffrontline_x_mas_special_jp2.zip%2Ffrontline_x_mas_special_jp2%2Ffrontline_x_mas_special_0005.jp2",
+   "width": 4961,
+   "height": 3508
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/FrontLINEonestepbehind-magazine%2Ffrontline_x_mas_special_jp2.zip%2Ffrontline_x_mas_special_jp2%2Ffrontline_x_mas_special_0006.jp2",
+   "width": 4961,
+   "height": 3508
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/FrontLINEonestepbehind-magazine%2Ffrontline_x_mas_special_jp2.zip%2Ffrontline_x_mas_special_jp2%2Ffrontline_x_mas_special_0007.jp2",
+   "width": 4961,
+   "height": 3508
+  },
+  {
+   "n": 9,
+   "label": "8",
+   "image": "https://iiif.archive.org/image/iiif/3/FrontLINEonestepbehind-magazine%2Ffrontline_x_mas_special_jp2.zip%2Ffrontline_x_mas_special_jp2%2Ffrontline_x_mas_special_0008.jp2",
+   "width": 4961,
+   "height": 3508
+  },
+  {
+   "n": 10,
+   "label": "9",
+   "image": "https://iiif.archive.org/image/iiif/3/FrontLINEonestepbehind-magazine%2Ffrontline_x_mas_special_jp2.zip%2Ffrontline_x_mas_special_jp2%2Ffrontline_x_mas_special_0009.jp2",
+   "width": 4961,
+   "height": 3508
+  },
+  {
+   "n": 11,
+   "label": "10",
+   "image": "https://iiif.archive.org/image/iiif/3/FrontLINEonestepbehind-magazine%2Ffrontline_x_mas_special_jp2.zip%2Ffrontline_x_mas_special_jp2%2Ffrontline_x_mas_special_0010.jp2",
+   "width": 4961,
+   "height": 3508
+  },
+  {
+   "n": 12,
+   "label": "11",
+   "image": "https://iiif.archive.org/image/iiif/3/FrontLINEonestepbehind-magazine%2Ffrontline_x_mas_special_jp2.zip%2Ffrontline_x_mas_special_jp2%2Ffrontline_x_mas_special_0011.jp2",
+   "width": 4961,
+   "height": 3508
+  },
+  {
+   "n": 13,
+   "label": "12",
+   "image": "https://iiif.archive.org/image/iiif/3/FrontLINEonestepbehind-magazine%2Ffrontline_x_mas_special_jp2.zip%2Ffrontline_x_mas_special_jp2%2Ffrontline_x_mas_special_0012.jp2",
+   "width": 2481,
+   "height": 3508
+  }
+ ],
+ "batches": {
+  "0": {
+   "language": "de",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is an independent fan magazine created by members of a gaming clan."
+   },
+   "topics": [
+    "Personal & Diary",
+    "Skate & Sport"
+   ],
+   "vibes": [
+    "funny",
+    "playful",
+    "cozy"
+   ],
+   "origin": {
+    "publisher": "FrontLINE Gaming",
+    "collective": "Lords of Destruction",
+    "city": "",
+    "country": "",
+    "year": "2008",
+    "evidence": [
+     "cover: 'fl-gaming.eu'",
+     "metadata: 'FrontLINE: One Step Behind - Warhammer Online Fan'zine (Complete) (German)'",
+     "metadata: 'FrontLINE Gaming consisting of members of the Warhammer Online clan Lords of Destruction'",
+     "metadata: '2008'"
+    ]
+   },
+   "facts": [
+    "Page 1: The magazine is titled FrontLINE One Step Behind X-Mas Special.",
+    "Page 2: Published as a winter special and the last issue of the year 2008.",
+    "Page 5: FrontLINE's first appearance was on 4 April 2008.",
+    "Page 5: The website of the magazine migrated to a new server on 22 September 2008."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": "None of the specified content issues are present."
+   },
+   "texts": {
+    "1": "[cover image featuring a woman in a Santa costume and Warhammer game screenshots] FRONT-LINE ONE STEP BEHIND X-MAS SPECIAL [barcode 1208FL07] X-MAS SPECIAL Karl Franz Tagebuch Fotostory Grün & Grüna 2 WAR Weihnachtsgedichte Weihnachten mit FrontLINE Das FrontLINE-Team im Interview [logo fl-gaming.eu] 2 95€",
+    "2": "[editorial page featuring buffed magazine ad on left and editorial text on right] Editorial FRONT-LINE ONE STEP BEHIND Ho, Ho, Ho! Tief aus dem Walde dringt ein merkwürdiges Geräusch hervor, ein knirschen und knistern, es wird lauter, es scheint sich zu nähern, was erblicken unsere Äugelein denn da. Eine große und rundliche Gestalt sucht sich seinen Weg durch das dichte Gestrüpp, was macht es denn da, es sieht so aus als wenn es etwas auf seinem Rücken mit sich herum tragen würde, das ist etwa ein ... Sack? Ding, Dong - Die Post ist da Jetzt ist es raus liebe Kinder, der Postbote ist in Wirklichkeit der Weihnachtsmann des 21. Jahrhunderts. Das dürft Ihr bitte nicht falsch verstehen, wir glauben schon an den Weihnachtsmann, aber wen sieht man denn zur Weihnachtszeit an wirklich jeder Ecke, mit einem Päckchen in der Hand, stehen? Nicht Santa Claus, nein, sondern seine Wichtel, das erklärt vielleicht auch wieso die Boten selbst bei Minustemperaturen noch teilweise mit kurzen Hern umlaufen. Auch wenn Weihnachten noch ein paar Tage entfernt ist, so gibt es bereits heute schon ein Geschenk von uns, für euch. Das Front-LINE X-MAS Special, mit einer kleinen Brise Zimt. Da ist sie nun, unsere erste Ausgabe die den Zusatz „Special“ trägt. Sie ist wirklich etwas besonderes, denn dies ist die letzte Ausgabe. Die wirklich letzte Ausgabe im alten Jahr 2008, es geht leider erst im neuen Jahr 2009 weiter, aber ein kleiner Trost bleibt dennoch. So weit ist der Jahreswechsel dann doch nicht entfernt. Wir möchten dieses „Winter Special“ dem Jahr 2008 widmen und blicken noch mal auf längst vergangene Tage zurück. Aber auch die Lachmuskeln kommen in dieser Ausgabe nicht zu kurz, für Unterhaltung sorgt beispielsweise der liebe Dr. Waaagh der mit Rat und Tat den Hilfesuchenden über die Feiertage hinweg hilft und auch Grün & Grüna haben von ihrem neuen Abenteuer zu berichten. Ansonsten gibt es in dieser Ausgabe noch allerlei Kleinigkeiten zu entdecken, die euch das Warten auf Heilig Abend ein klein wenig angenehmer gestalten können. Somit bleibt uns nur noch eins zu sagen, von FrontLINE wünschen Euch allen ein frohes Fest, besinnliche Tage, einen guten Rutsch ins Jahr 2009 und noch viel Spaß beim lesen. [mask] X-MAS SPECIAL 07/08 FrontLINE 3",
+    "3": "[table of contents page] Inhalt Weihnacht S.16 mit FrontLINE Das FrontLINE-Team im Interview S.18 Fotostory Grün & Grüna 2 WAR Weihnachtsgedichte S.20 Karl Franz Tagebuch S.14 Live in WAR 14 Karl Franz Tagebuch Special 16 Weihnachten mit FrontLINE Das FrontLINE-Team im Interview Guides & Tips 08 Doctor Waaagh beantwortet Fragen, wie man die Feiertage heil überlebt. Community 10 Frontline Rückblick 2008 13 2009 kann kommen! Funstuff 06 FrontLINE Weihnachtsshop 18 Fotostory: Grün & Grüna Kapitel 2 20 WAR Weihnachtsgedichte Rubriken 03 Editorial 04 Inhaltsverzeichnis X-MAS SPECIAL 07/08 FrontLINE 5 FrontLINE ■ 06/08 4 06/08 FrontLINE 5",
+    "4": "Guides & Tips FrontLINE Dr. Waaagh Wann immer du auch Hilfe brauchst - hier findest du sie bestimmt nicht! „Kann Ale krank machen?“ Liebes Dr. Waaagh-Team, seit einigen Tagen verspüre ich so ein merkwürdiges Gefühl in meinem Bauch. Genau genommen hab ich diese „Schmerzen“ seit meinem letzten Besuch im Altdorfer Pub und ich befürchte jetzt, dass ich vielleicht doch das ein oder andere Ale zu viel getrunken habe. Wieso gibt es in dem Pub auch so viele Schönheiten zu denen man einfach nicht „nein“ sagen kann, wenn die einem immer wieder einen neuen Krug mit frischem Ale bringen, wenn sich der eigene dem Ende zu neigt. Jedenfalls brauche ich dringend Hilfe, dieses Gefühl ist schwer zu beschreiben, aber ich glaube es hängt irgendwie mit dem Ale zusammen. (Angelo, Level 23) Ich kann dich beruhigen, die „Schmerzen“ die du beschreibst kommen nicht vom Ale, sondern Tief aus deinem Herzen. Du hast dich in eine der Schönheiten verknallt und das erklärt auch dieses merkwürdige Gefühl, ein Kribbeln, in deinem Bauch. Glückwunsuch dazu, leider habe ich aber auch eine schlechte Nachricht für dich. In dem Altdorfer Pub bekommt man nur von einer Person das frische Ale und eine Schönheit ist sie ganz bestimmt nicht. Denk immer daran, der übermäßige Konsum von frischem Ale kann deine Wahrnehmung beinflussen. „Glaubt mir, es gibt ihn doch!“ Gestern hatte ich in meiner Stammkneipe eine ziemliche heftige Auseinandersetzung mit meinem Tresen Nachbarn. Als ich mich freundlich verabschieden wollte, mit der Begründung, dass ich lieber etwas früher nach Hause ins Bett gehe, damit ich nicht den Weihnachtsmann mitten in der Nacht bei seiner Arbeit störe, schallte er mir nur sautes Gelächter entgegen. Daraufhin kam es zu einer etwas hitzigen Diskussion zwischen uns, in der ich ihn letztlich aber doch noch mit handfesten Argumenten davon überzeugen konnte, dass der Weihnachtsmann existiert. Aber als ich dann heute früh vor meinem krass leuchtenden Baum stand dachte ich mich trifft der Schlag, denn trotz intensiver Suche konnte ich meinen sehnlichst erwünschten Streitkolben mit der großen roten Schleife nicht finden. Nun frage ich mich ob der Weihnachtsmann mich einfach nur vergessen hat, ob ich sich für irgendwas bestraft werde? Bitte liebes Dr. Waaagh Team helfen sie mir. (Carlos, Level 40) Nein, der Weihnachtsmann ist garantiert nicht böse auf dich. Er liebt dich nur nicht, aber dankbar ist er dir bestimmt dafür, dass du ihn so tatkräftig verteidigst. Warum du aber dein Geschenk nicht findest ist eine wirklich gute Frage, es könnte durchaus sein das dein Päckchen versehentlich aus dem Sack hinter den Rücksitz deines Schlittens gefallen ist. Somit würde die Ausführung bestein das die Auslieferung ein klein wenig verzögert. Gedulde dich am besten noch ein paar Tage und sollte dein Geschenk wider erwarten doch nicht eintreffen, wende dich an die „555-Wobleibt-mein-geschenk“ Hotline. Durch die Augen eines betrunkenen Zwerges kann wirklich alles wunderschön aussehen. „Wurde ich vergessen oder sind die Geschenke wirklich sogut versteckt?“ Ich bin zurzeit auf der Suche nach den Geschenken die ich normal von meinem Liebsten geschenkt bekommen müsste. Hat es zwar in den letzten Jahren immer wieder geschafft ein neues Versteck zu finden, aber gefunden habe ich sie trotzdem ausnahmslos alle. Nur in diesem Jahr sind sie schier unauffindbar und dabei stand in diesem Jahr doch die neue, altes vernichtende Rums-Bombe ganz oben auf meiner Wunschliste. Bedeutet das er liebt mich nicht mehr? (Mauzi, Level 19) Liebe Mauzi, wir können deinen berechtigten Zweifel durchaus nachvollziehen. Der krass leuchtende Baum ist schon etwas ganz besonderes und man sollte ihn auch dazu benutzen seiner Liebsten ein ganz besonderes Geschenk zu machen. Wenn er deine Wunschliste kennt, dann sollte ihm eigentlich klar sein das die Ultimative Rums-Bombe, die gleich drei Wünsche auf einmal erfüllt, etwas zum Spielen, Spannung und auch noch eine Überraschung, das perfekte Geschenk für seine Liebste ist. Da es sich hierbei aber um ein extravagantes Geschenk handelt solltest du dir die Frage stellen, ob dein Liebster auch wirklich im Stande ist sich sich solch ein teueres Geschenk zu leisten. Sollte dies nicht der Fall sein, ist vielleicht wirklich nicht der Richtige für dich und du solltest darüber nachdenken dich neu zu orientieren. Es gibt noch sehr viele andere, unter anderem auch hochrangige, Alleinstehende da draußen die über entsprechende Mittel und Macht verfügen. 6 FrontLINE ■ 07/08 Mit voller Überzeugung stellte sich Carlos seinem Kontrahenten und verteidigte erfolgreich die Ehre des Weihnachtsmannes. Gut gemacht! „Bin ich paranoid?“ Ich habe ein ernsthaftes Problem Dr. Waaagh und mir läuft regelrecht die Zeit davon, der „krass leuchtende Baum Tag“ steht kurz bevor und das Grauen höchst persönlich hat sich über die Feiertage bei mir angekündigt. Ich habe schon alles Versuch um die Katastrophe abzuwenden, aber sogar das „Ich muss leider arbeiten, die Zwerge moschen sich ja nicht von alleine“ konnte sie nicht davon abbringen. Nein, noch schlimmer, jetzt wollen sie mir auch noch bei meiner Arbeit zusehen und mich und meine Technik kritisieren. Bitte Dr. Waaagh, sie sind meine aller letzte Hoffnung, sie müssen mir helfen, eingeschlossen in vier Wänden mit meinen Eltern, da komm ich doch niemals lebend wieder raus. (Stumpnland, Level 36) Dr. Waaagh Team: Hallo Stumpnland, du hast in der Tat ein wirklich ernst zu nehmendes Problem und auch wenn es schon reichlich spät ist, haben wir unsere Köpfe zusammen gesteckt und nur für dich einen drei Phasen Notfall Plan ausgearbeitet, mit dem wir glauben dich aus den Fängen der „Bestien“ noch rechtzeitig befreien zu können. Das wichtigste dabei ist das dur mal keine Panik bekommen darfst und jede dieser drei Phasen genau befolgst. Phase 1: Hast du eine Beziehung fürs kurze Krieger leben? Ja, nein, egal. Ab sofort hast du nämlich eine! Die wunderschöne 23 Jahre junge Hochelfen (*würg*) Schönheits aus Altdorf ist deine neue Flamme, wenn du auch dein Zwergen-Mischbeziehung mit dem Feind, nicht abschreckt und die eigenen Eltern dazu bringt einen zu enterben, dann haben wir es tatsächlich mit einer wirklich harten Nuss zu tun und müssen sofort zu Phase 2 übergehen. Phase 2: Kannst du die Sau-klause deines Waaaghleiters fetschen? Wenn nicht, dann such dir jemand der es kann und füll das Formular „Boom - Leider hat die Kanone gewonnen“ aus und bezahl einen Späher dafür es für dich auszuliefern. Sollte auch diese Maßnahme keine Wirkung zeigen bleibt dir nichts anderes mehr übrig als Phase 3 umzusetzen. Phase 3: Nutze deine Fähigkeiten die du im Waaagh gelernt hast, varrbarikiader dich, heb mehrere Gruben auf dem Weg zu deiner Haustür und tarne sie mit Zweigen und Blättern. Bestücke diese gesamte Bretterbude mit über einer Million Lichter, sodass man vom strahlenden Anblick geblendet wird und verzier deinen Vorgarten mit vielen kleinen Figuren die als Stolperfallen dienen. Und zu guter letzt häng noch eine Nachricht an deine Haustür wo draufsteht „UNBEKANNT VERZOGEN“. Wenn du all diese Phasen befolgst stehen deine Chancen gar nicht schlecht den „krass leuchtenden Baum Tag“ tatsächlich zu überleben, andernfalls denk immer daran das ein wahrer Krieger mit Ehre untergeht. [mask]",
+    "5": "Community 2008: Zeit der Abrechnung Das Jahr neigt sich dem Ende und aus diesem Grund werfen wir einen Blick zurück auf die längst vergangenen Ereignisse „Advent, Advent ein Lichtlein brennt, erst eins, dann zwei, dann drei, dann vier ...“ Nein, noch ist es nicht so weit, das Christkind steht noch nicht vor der Tür, aber bald. Denn es sind nur noch drei Tage bis zum 24. Dezember, dann ist es soweit und wir feiern Weihnachten. Da das Christkind aber nie alleine kommt, sondern immer das Neujahr im Schlepptau mit sich zieht, möchten wir aus diesem Anlass, zusammen mit euch, noch einmal auf das bereits vergangener Jahr zurückblicken und uns ins Gedächtnis rufen was in diesem aufregenden Jahr 2008 so passiert ist. 1. Januar 2008: Wirklich der erste Tag? Dieser Tag ist nicht wie jede andere, denn ihn umgibt ein echter Mythos, viele behaupten ja dass es diesen Tag in Wirklichkeit gar nicht gibt. Für den einen oder anderen mag dies vielleicht sogar stimmen, aber für all diejenigen in der Nacht nicht zu Tief in das Sektglas geschaut haben war der 1. Januar 2008 wirklich der erste Tag vom neuen Jahr. 4. April 2008: FrontLINE’s erster Auftritt Auf was für Ideen die Leute so kommen können während man auf ein MMORPG wartet. Es hat tatsächlich nur 7 Tage von der ersten Idee bis hin zur fertigen Ausgabe gedauert, die dann bereits am 4. April 2008 veröffentlicht wurde. 25. Juni 2008: Gildenbeta, ist es wahr? Ja, da war es tatsächlich endlich soweit, nicht nur das Deutschland mit einem knappen 3:2 Sieg gegen die Türkei in das Finale der EM einzog, sondern auch noch die sehnlichst erwartete Gildenbeta nach über einem Jahr Warten wirklich begann, bot für viele einen Grund zum Feiern. 23. August 2008: Games Convention Wo hätte diesen Samstag als leidenschaftlicher Zocker Welten verbringen können als auf der, zugegebener maßen völlig überfüllten, Games Convention. Aus ganz Deutschland haben sich viele ... der Gleichgesinnte ebenfalls auf den weiten Weg nach Leipzig gemacht um sich selbst einen Eindruck über die kommenden Spiele Erscheinungen machen zu können. 13. September 2008: Age of Reckoning Begins Bereits am Sonntag konnten die Besitzer einer Pre-Order Box der Collector’s Editon gegen 15.30 Uhr mit dem so genannten „Headstart“ auf den offiziellen Live Servern durchstarten. Alle anderen mussten zwar noch fünf weitere Tage gedulden, aber dann war es auch für sie endlich soweit und am 18. September 2008 war Warhammer Online „The Age of Reckoning“, nach etwa drei Jahren Entwicklungszeit, im freien Handel verfügbar und sorgte bereits morgens, noch bevor geöffnet wurde, für lange Warteschlangen vor so manchen Geschäften. 22. September 2008: FL-Gaming Aufgrund der stetig wachsenden Downloads von unserem FrontLINE Magazin waren langsam aber sicher die Kapazitäten unseres alten Servers erreicht und ein Umzug war von Nöten. Und wenn man sowieso schon genug Arbeit mit dem Umzug hat, wieso sich nicht einfach noch zusätzlichen Stress aufladen und etwas ganz neues aus dem alten machen, hat das das neue Konzept mit den etwas grellen Farben einige zwar ein wenig abgeschreckt, aber mit der Zeit doch immer mehr Anklang bei den Lesern gefunden. 30. Oktober 2008: Hexennacht, erstes Event Mit der „Hexennacht“ wurde über die Zeit von Halloween, dass erste Event in Warhammer Online: Feierlich eingeläutet. Der Schleier zwischen den Welten der lebenden und der Toten lüftete sich und die gequälten Geister überkamen das gesamte Land auf der Suche nach dem Frieden den sie niemals finden werden. 19. November 2008: Eisen und Stahl Patch 1.1 Nur wenige Wochen später begann Mythic auch schon mit dem nächsten Event „Eisen und Stahl“. Aber dies sollte kein normales Event bleiben, denn es diente in erster Linie dafür den neuen Content Patch 1.1 anzukündigen. Dieser Patch brachte nicht nur zahlreiche Änderungen mit sich, sondern führte auch noch zwei von vier fehlenden Klassen in die Welt ein. 21. Dezember 2008: Unser Resümee zum Jahr 2008 war zwar ein langes und anstrengendes, aber auch gutes Jahr. Wir haben viel von geschafft was wir uns vor genommen haben und die Liste fürs nächste Jahr wächst bereits stetig an. Leider mussten wir uns für nächste Rückblick für einige wenige Ereignisse entscheiden, die wir nochmal aufleben lassen wollten, aber dies bedeutet nicht dass all die anderen Geschehnisse nicht minder wichtig gewesen sind. Außerdem hat sowohl jeder von euch, als auch von uns, seine eigenen atemberaubenden „Abenteuer“ erlebt, und auch wenn man in diesem Jahr Rückschläge erfahren musste, so sollte man nicht die schönen Momente vergessen und mit voller Hoffnung in die Zukunft blicken. [mask] Danksagung Wir von FrontLINE möchten den Zeitpunkt natürlich nutzen uns uns bei einigen zu bedanken. Ganz oben auf unserer Liste steht Kai „Sterntaler“ Schober und Hadi „Jamil“ Al-Begami die uns immer wieder gerne bei Fragen zur Verfügung standen, Vielen Dank für all die Unterstützung. Natürlich darf da auch nicht das Dankeschön an Mythic Entertainment und GOA zusammen fehlen ohne die es Warhammer: Online nämlich gar nicht geben würde. Ein besonderer Dank geht vor allem an das Buffed Team für ihre Unterstützung und Zusammenarbeit mit uns. Auch Warhammer Alliance danken wir für die Hilfe bei der Etablierung unseres Projekts innerhalb der englischsprachigen Community. Und zu guter letzt natürlich ein riesen Dank an all unsere Leser, ohne Euch wäre FrontLINE vielleicht nicht das geworden was es ist, Eure Kommentare und Feedback treiben uns an und machen das Magazin zu dem was es ist, Euch allen gebührt ein DANKE. 8 FrontLINE ■ 07/08 07/08 FrontLINE 9 Community",
+    "6": "Funstuff FrontLINE Weihnachten Sshop Phosphor-Pullis Mit diesen wunderschön, in Handarbeit erstellen, Pullovern sind Sie auf jeder Schwarzlicht-Weihnachtsparty der Hit und ziehen die neidischen Blicke geradezu an. Greifen Sie zu! nur 48,99 Gold Baumkostüm Mal wieder keinen guten Weihnachtsbaum abbekommen? Mit diesem innovativen Baumkostüm findet sich garantiert eine schnelle Alternative unter Ihren Lieben. nur 79,99 Gold 8 FrontLINE ■ 07/08 Singing Deer Sie sind eine Niete im Karaoke und können bei keinem Weihnachtslied den Ton halten? Keine Sorge, denn ab nun singt der Deer für Sie und sorgt nicht nur zur Weihnachtszeit für Musik in Ihrem Haus. nur 87,99 Gold Tannen-Sendemütze Sie wollen zuerst beschert werden? Kein Problem. Ausgerüstet mit dieser Mütze, empfängt der Weihnachtsmann sofort die Dringlichkeit Ihrer Wünsche! nur 29,99 Gold Ultimative-Rums-Bombe Erfüllt gleich drei Wünsche auf einmal: - Etwas zum spielen, - Spannung - und auch noch eine Überraschung! nur 39,99 Gold 07/08 FrontLINE 9 Funstuff"
+   }
+  },
+  "1": {
+   "language": "de",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is a community-made fan magazine for the MMORPG Warhammer Online."
+   },
+   "topics": [
+    "Art & Comics",
+    "Personal & Diary"
+   ],
+   "vibes": [
+    "funny",
+    "chaotic",
+    "playful"
+   ],
+   "origin": {
+    "publisher": "FrontLINE Gaming",
+    "collective": "Lords of Destruction",
+    "city": "",
+    "country": "",
+    "year": "2008",
+    "evidence": [
+     "page 14: 'FrontLINE ■ 07/08'",
+     "metadata: 'FrontLINE Gaming'",
+     "metadata: '2008'"
+    ]
+   },
+   "facts": [
+    "Page 12 states the publication is FrontLINE issue 07/08.",
+    "Page 14 states the publisher is FrontLINE Gaming.",
+    "Page 14 states the website is www.fl-gaming.eu/frontline."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "7": "Community\n2009 - Was erwartet uns?\nEin tiefer Blick in unsere allwissende Kristallkugel verrät uns alles was wir über das Jahr 2009 wissen möchten.\nFrontLINE geht weiter!\nNaja, das hat uns nicht wirklich die Kristallkugel verraten. Wäre auch zu schön gewesen wenn es funktioniert hätte, dann hätten wir uns als erstes die Lottozahlen von nächster Woche besorgt. Aber wir können euch wenigstens etwas über unsere Pläne für das Jahr 2009 erzählen. Eines können wir euch nämlich Versprechen, wir sehen uns im nächsten Jahr wieder!\nBisher veröffentlichten wir unsere Ausgaben in eher unregelmäßigen Abständen, dies soll sich im neuen Jahr ändern. Im Jahr 2008 haben wir es auf 6 Ausgaben PLUS dieses Special gebracht und so soll es auch im neu-en Jahr mehr oder weniger aussehen. Wir planen derzeit FrontLINE in einem zwei Monatszyklus fortzusetzen und sofern nicht unerwartetes dazwischen kommt, sehen wir der Zukunft zuversichtlich entgegen.\nWas erwartet euch in den folgenden Ausgaben?\nDavon müsst ihr euch schon selbst überzeugen, aber ihr könnt auch selber direkten Einfluss darauf nehmen.\nSchickt uns euer Feedback, oder schreibt uns worüber ihr gerne etwas lesen möchtet und vielleicht können wir eure Wünsche schon in der folgenden Ausgabe mit einbringen. Ansonsten haben wir noch zahlreiche Ideen für spannende Artikel, interessante Interviews und witzigen Werbungen.\nNeben den Lachmuskeln werden wir zukünftig versuchen auch noch mehr für die grauen Zellen zu bieten, damit für jedermann etwas mit dabei ist.\nWie wird es mit Warhammer weiter gehen?\nDas ist eine sehr schwere Frage, wir persönlich hoffen natürlich, dass sich die Entwickler auch weiterhin soviel Mühe geben wie derzeit. Regelmäßige Patches und Verbesserungen sind auf jeden Fall der richtige Weg und auch das man sich an den Wünschen der Spieler orientiert lässt hoffen das Warhammer auch weiterhin „great andw awesome“ für seine Spieler sein möchte. Aber fragen wir doch einfach mal einen unserer Community Manager was er dazu sagt.\nJamil: „Im kommenden Jahr werden wir, denke ich, das volle Potential von Warhammer sehen: Die Spieler finden sich nach der Aufwärmphase im Endgame wieder, Allianzen werden geschmiedet und Städte geplündert - und dabei wird es nicht bleiben, denn die nächsten Monate bringen viele Überraschungen mit sich!\"\nWird bereits an einer Erweiterung von Warhammer gearbeitet und können wir mit ersten Infos in 2009 rechnen?\nMan wird zwar zum jetzigen Zeitpunkt keine Antwort auf diese Frage erhalten, aber man wird doch mal davon träumen dürfen. Zumindest in einem Punkt sind wir uns sicher, dass man diese Frage im Jahr 2009 bestimmt noch öfter zu hören bekommen wird.\nWas sind eure Ziele für 2009?\nWas ihr euch für das neue Jahr vornehmt können wir euch zwar nicht sagen, aber wir wissen mit absoluter Sicherheit was wir uns vorgenommen haben und zwar eine Menge. Wir werden alles Mögliche daran setzen und wünschen natürlich auch euch bei euren guten Vorsätzen viel Glück.\n[mask]\n12 FrontLINE ■ 07/08",
+    "8": "[drawing of a dwarven steam tank and operator]\nANDI'S PUNSCHBUDE\nAuch dieses Jahr auf dem Weihnachtsmarkt in Ekrund.\nGutschein\nBei Vorlage gibsn Punsch auf die Hand!",
+    "9": "Live in WAR\nKarl Franz Tagebuch\nSo verbringt der allseits beliebte Imperator Karl Franz die besinnliche Adventszeit!\nAuch ein Herrscher feiert Feste. Selbst wenn in der Welt von Warhammer Online keine Weihnachtszeit existiert, so haben sich dennoch die hiesigen Bräuche natürlich auch dorthin vorgekämpft. Von Weihnachtsbaum bis Weihnachtsplätzchen ist alles vertreten. Ein Imperator in der Küche, gebeugt über Reihen und Reihen Plätzchen und eifrig dabei diese mit Zuckerguss zu glasieren. Nicht vorstellbar für euch? Dann kennt ihr den wahrer Charakter des Imperators von Altdorf noch nicht. Ihre Hoheit erzählt uns in dieser Ausgabe von FrontLINE über seine Erfahrungen während der Feiertage.\nLiebes Tagebuch,\nwas ist die schönste Zeit des Jahres? Genau: Die Zeit des krass leuchtenden Baumes! Alle Welt ist vergnügt und fröhlich und denkt nur an die nächste Schlacht, die nächste Plünderung und natürlich an Kekse. Auch wir haben es natürlich nicht nehmen lassen das Plätzchenrezept unserer Oma nachzubacken. Immerhin ist der Hofkonditor ein Stümper! Daher weilt er auch schon seit gegebener Zeit nicht mehr unter uns. Das Burgfenster liegt sehr hoch, du verstehst mein liebes Tagebuch und wer hoch steht fällt auch tief, nicht wahr? Vorher trugen wir ihn natürlich auf den Hofnarr zu grüßen, schließlich weilt dieser schon seit Frühjahr nicht mehr unter uns. Wir hoffen natürlich, dass er sich an uns noch erinnert. Sein Abgang war fabelhaft, wenn auch seine Arbeit davor uns nicht wirklich zusagte. Wie dem auch sei, liebes Tagebuch, ist das Regieren nicht unsagbar wunderbar, unglaublich überragend und zudem das größte Geschenk Sigmars? Leider ließ sich bislang kein geeigneter Ersatz für den Konditor finden. Die backreiffreien Menschen unserer großen Nation trauen sich aus unsersichtlichen Gründen nicht mehr an unseren Hof.\nJedenfalls sollte uns das alles nicht aufhalten unsere wohlverdienten, kleinen, süßen, leckeren, goldenen Plätzchen in den Händen halten zu können. So beschlossen wir es mal wieder selbst in die Hand zu nehmen. Wir requirierten also die Palastküche, warfen den Koch und die Küchenjungen derweil in den Kerker - wegen den Besuchern aus nah und fern waren leider keine Gästezimmer mehr frei - ließen alle benötigten Zutaten zu Omis Rezept aus der Speisekammer holen. Anschließend begannen wir mit der Zubereitung des Teiges. 300 Gramm Mehl, 150 Gramm Butter, 100 Gramm Zucker, 2 Eier und 1 Päckchen Backpulver. Da erst bemerkten wir, dass einige der Zutaten fehlten. Sowohl die Eier als auch das Backpulver war irgendwo aufzutreiben. Das Backpulver war der einfache Schritt. Wir ließen den Hofapotheker rufen und befahlen ihm die Produktion eines Kilos reinen Haschi...Backpulvers. Wer kann schließlich die Größenordnung „ein Päckchen“ beschreiben? Somiet lieber mal mehr produzieren als später darüber ärgern zu müssen wie wenig Vorräte man besitzt. Es konnte zu keiner Wissen wie groß die Tüte sein sollte. Nach der Herstellung des Pulvers ging es dann ab damit in den Teig. Alles war soweit in Ordnung und unsere Plätzchenproduktion befand sich voll im Zeitplan. Bei den Eiern jedoch gab sich dann doch ein Problem. Die Hühner legen diese immer morgens und die aktuelle Morgenlieferung Eier war bereits aufgebraucht. Somiet blieb uns nichts übrig als auf den nächsten Tag zu warten um den Teig zu vollenden. Aus Ärger über dieses unvorhersehbare Verhalten der Hühner ließen wir sofort unsere Garde ausrücken und jedes Huhn der Stadt köpfen Unsere Genugtuung konnte danach keine Grenzen. Sie hatten ihre Chance!\nNach kleineren Problemen in der Eierbeschaffung befanden sich nach knapp 4 Tagen dann doch alle Zutaten an Ort und Stelle. Also im Teig. Ausrollen und ausstechen erwies sich kurz darauf als das insgesamt geringste Problem. Im plattmachen und zerstören von Dingen kannten wir uns schließlich aus und die Arbeit lief uns leicht von der Hand. Die Backphase im befeuerten Steinofen erwies sich leider als nicht ganz so trivial. Nach dem 40. verkohlten Blech hatten wir jedoch die beste Backmethode - Umluft - und die beste Backzeit - genau 10 Min. - herausgefunden - und das nächste Testblech war sogar bereits essbar.\nAn die Folgeschäden hatten wir in unserem Palast aus. Es ist die Tanne da auf dem Bild!ter natürlich keine\nZeit zu denken, sonst hätte jemand vielleicht noch einen Rückzieher gemacht. Nicht mit uns! Mit einer Muskete hält man schließlich ein mächtiges Argument in der Hand, wenn man jemanden mit „Friss oder stirb!“ bedroht.\nJedenfalls gab es bereits Minuten nach dem Verzehr die ersten Nebenwirkungen zu betrachten. Die Vorkoster sprachen von seltsamen Dingen wie bunten Bergen, Sternen und ähnlichem Zeug. Wahrscheinlich hatte der Apotheker es mit der Dosierung mal wieder übertrieben. Vielleicht sollten wir auch ihn mit dem Burgturm bekannt machen. Aber leider wissen wir ja zur Genüge: Gute Fachkräfte sind schwer zu bekommen und zur Zeit des krass leuchtenden Baumes hat auch der Stümper des Apothekers eine weitere Chance verdient - der Konditor hatte seine bereits letztes Jahr!\nUnser weiteres Großereignis der letzten Tage neben der Zubereitung kulinarischer Köstlichkeiten bestand daraus einen Baum für unseren Palast zu schlagen. Wir schnappten uns also die Axt unseres Hofholzfallers und marschierten in den Wald. Nun zugegeben wir ließen marschieren. Wozu besitzen wir schließlich fünfzehn verschiedene Sänften? Außerdem waren natürlich noch Träger dabei um den Baum vom Wald in den Palast zu schaffen.\nMan hätte uns gesagt wir sollten den Baum einfach an ein Pferd binden und dorthin ziehen lassen, aber was schaffen 20 ausgewachsene Männer nicht was ein Pferd schafft? Das ist doch Unfug! Zudem könnte der Baum doch beschädigt werden wenn man einfach so über den Boden schleift.\nNachdem wir verschiedenste große und kleine Bäume begutachtet hatten entschieden wir uns für eine mächtige, turmhohe, grüne Tanne. Meine Berater sagten uns, dass der Laubbaum den wir uns eigentlich ausgesucht hatten unpassend wäre. Wir haben immer noch nicht genau verstanden wieso. Jedenfalls ließen wir uns von der mächtigen Tanne bringen um den ersten Schlag selbst durchzuführen. Plötzlich wurde es jedoch still in unserer Gruppe, als unsere Männer bemerkten, dass sich besagte Tanne auf dem Gebiet des Chaos befand. Von solchen Kleinigkeiten wollten wir jedoch nichts hören und befahlen den Angriff - auf die Tanne versteht sich.\nUnd welch Überraschung: Ob-wohl sich das nächste Chaoslager in Sichtweite der Tanne befand ignorierten uns die Barbaren vollständig. Für uns stand zweifelsfrei fest, dass sie durch unsere alleine Anwesenheit Angst bekamen, so dass sie mit Respekt Abstand wahrten. Ein Paar Tage später erzählten erhielten wir jedoch einen Bericht unserer Spione, der aussagte, dass die Wachen nur in die falsche Richtung geschaut hatten, da im Innenhof des Lagers gerade eine Theateraufführung mit exotischen Tänzern gelaufen war. Das doch halten wir für unwahrscheinlich, die Schläge unserer Axt waren einfach zu laut um überhört zu werden. Auf jeden Fall konnten wir kurz darauf mit unserer Beute abziehen uns unsere Fracht in Altdorf zu dekorieren. Natürlich nicht ohne vorher noch ein-mal „Baum Fäääääääällt“ gebrüllt zu haben. Dass die Tanne zu diesem Zeitpunkt schon am Boden lag interessierte uns dabei wenig, die Absicht zählt!\nIn Altdorf angekommen errichteten uns unsere Ingenieure ein besonderes Gestell mit dem es uns möglich war den Baum im Inneren unseres Palastes aufzurichten ohne die Umgebung zu beschädigen. Leider hatten die Ingenieure (diese Ignoranten) vergessen, dass der Baum erst mal in den Palast hinein musste um ihn aufzustellen. Nachdem wir den Torbogen am Eingang entfernt hatten merkten wir, dass es mit Raffinesse allein nicht getan war und ließen die Frontpartie des Palastes komplett einreißen. Nun konnten wir dan ohne Probleme im Gebäude aufstellen. Die Reparaturarbeiten werden zwar noch bis ins nächste Jahr andauern, liebes Tagebuch, aber man muss im Leben nun mal Opfer bringen. Das wissen gerade wir als regierendes Oberhaupt dieser Nation genau!\nFrohes Fest,\nIn Liebe, dein Karlchen\n[alba]\n14 FrontLINE ■ 07/08\n07/08 ■ FrontLINE 15",
+    "10": "Special\nWeihnachten mit FrontLINE\nDas FrontLINE-Team im Interview.\n[drawing/photo collage of team members with Warhammer Online characters]\nWir hätten uns für diese Ausgabe wirklich jeden für ein Interview aussuchen können, aber wir dachten uns für unser Erstes brauchen wir auch etwas ganz besonderes und wäre da wohl besser für geeignet als wir selber? In der Wirklichkeit sieht es ehrlich gesagt so aus, dass die Zeit für diese Ausgabe ziemlich knapp bemessen war und wir niemand anderen als uns selber, kurz vor Weihnachten und dem damit verbundenen Stress, nochmal dem Druck eines unserer Ausgaben aussetzen wollten. Daher habt ihr die Möglichkeit euch selbst einen ersten Eindruck von den Machern von FrontLINE zu bilden.\nFrontLINE: Wie, wo und mit wem verbringst du dein Weihnachten?\nKons: Wie jedes Jahr, bei meiner Mutter und meinem Stiefvater. Ich fahre dann meist mehrere Tage in das 500 Mann Dorf wo sich vor Jahren ein Bauernhaus neu aufbauten und nun dort leben. Meine Mutter schafft es immer wieder aus diesem Fest ganz besonderes zu machen, so dass ich mich auch diese Jahr schon wieder riesig drauf freue. Meine Schwester ist auch immer dabei, und zusammen mit Freundin haben sie mir schon angedroht, es gäbe mehrmals Sex in the City zu sehen. Abergut, wir werden ja sehen, wer die Fernbedienungen versteckt.\nFrontLINE: Was wünschst du dir zu Weihnachten?\nPente: Mein größtes Geschenk habe ich bereits bekommen: meine beiden kleinen Nichten. Und obwohl 2008 für mich wirklich ein ereignisreiches Jahr war ist von alle dem nichts mit dem Gefühl und der Freude zu vergleichern die man empfindet wenn man das unbekümmerte Lächeln eines kleinen Kindes sieht. Es ist unglaublich wie schnell so ein kleines Baby heranwächst und beinahe Tag für Tag neue Dinge lernt und die Welt für sich entdeckt. Der einzige Wunsch den ich zu Weihnachten habe, ist dass unserer Familie gut geht und meinen beiden Nichten die Möglichkeit haben in einem sicheren Umfeld, weit ab von allen Sorgen und Nöten dieser Welt, aufzuwachsen. Ansonsten bin ich eigentlich wunschlos glücklich.\nFrontLINE: Was sind deine Vorsätze für 2009?\nBari: Richtige Vorsätze für das Jahr 2009 habe ich nicht, außer vielleicht, dass ich mich weiterhin mit Freunde treffe und was mit meiner Familie unternehme und mich nicht vom Spielwahn mitreißen lasse und zu viel Spiele. Aber sonst fällt mir da nicht so viel ein.\nFrontLINE: Gab es im Jahr 2008 etwas was dich sehr enttäuscht hat?\nTeal: Aus MMO-Sicht betrachtet würde ich mal ganz spontan sagen: „Age of Conan“. Gesellschaftlich fand ich eigentlich nur den Ausreißen der No Angels beim Eurovision Song Contest sehr bedenklich. Zeigt uns mal wieder, wie die deutsche „Retortenmusik“ allgemein kommt. Mehr will mir leider grade nicht einfallen. Den Rest habe ich wohl schon ganz gut verdrängt.\nFrontLINE: Was ist dein ganz persönlicher Top Film im Jahr 2008?\nMaddin: Das Jahr war ein echt gutes Film Jahr, es gab sehr viele gute Filme James Bond: Ein Quantum Trost war beispielsweise eine wirklich hervorragende Fortsetzung von Casino Royal, aber der Name hört sich trotzdem irgendwie blöd an. Auch Hancock war ein spitzen Film, solche Lachanfälle in meinem Stammkino hab ich im gesamten Jahr nicht erlebt, ich werd niemals vergessen wie mein Sitznachbar zu weinen anfing vor lauter lachen. Aber der wirklich beste Film des Jahres 2008 ist für mich Iron Man, vielleicht liegt es auch daran das ich mit den guten alten Comics aufgewachsen bin, aber der Film hat mich von Anfang bis zum Ende einfach nur hervorragend unterhalten.\nFrontLINE: Was schenkst du deinen Lieben zu Weihnachten in diesem Jahr?\nPhexon: Genau das frage ich mich nun auch schon lange Zeit :-) Also meine Mutter liest zum Beispiel sehr gerne! Da ist z.B. naheliegend ein Buch zu schenken! Mehr weiß ich im Moment selber noch nicht! Naja ich habe ja noch 3 Tage Zeit *lach*\nFrontLINE: Was war dein Highlight 2008?\nPente: Highlights, kleinere wie auch größere, gab es viele gute Filme James Bond: Ein Quantum Trost war beispielsweise eine wirklich hervorragende Fortsetzung von Casino Royal, aber der Name hört sich... [cut off]\n[photo with caption] Vor über einem Jahr im November 2007 erblickte Pente's Nichte Annette das Licht der Welt.\n[photo with caption] Auch auf der Games Convention sorgte das FrontLINE Team für mächtig Wirbel.\nlachen. Aber der wirklich beste Film des Jahres 2008 ist für mich Iron Man, vielleicht liegt es auch daran das ich mit den guten alten Comics aufgewachsen bin, aber der Film hat mich von Anfang bis zum Ende einfach nur hervorragend unterhalten.\nFrontLINE: Was schenkst du deinen Lieben zu Weihnachten in diesem Jahr?\nPhexon: Genau das frage ich mich nun auch schon lange Zeit :-) Also meine Mutter liest zum Beispiel sehr gerne! Da ist z.B. naheliegend ein Buch zu schenken! Mehr weiß ich im Moment selber noch nicht! Naja ich habe ja noch 3 Tage Zeit *lach*\nFrontLINE: Was war dein Highlight 2008?\nPente: Highlights, kleinere wie auch größere, gab es viele gute Filme James Bond: Ein Quantum Trost war beispielsweise eine wirklich hervorragende Fortsetzung von Casino Royal, aber der Name hört sich... [cut off] ...und die Erkenntnis, dass er genau so ist wie man ihn sich bereits jahrelang vorstellte. Natürlich hab ich mich auch sehr darüber gefreut alle die anderen einmal zu sehen und kennen lernen zu dürfen. Vor allem André und sein Mega-Eisbecher zaubern mir nach wie vor ein Lächeln aufs Gesicht wenn ich daran zurück denke.\nFrontLINE: Wie verbringst du dein Silvester?\nBari: Silvester verbringe ich mit den Menschen, die mir am meisten bedeuten und mit denen ich durch das Jahr 2008 gegangen bin. Was natürlich nicht fehlen darf ist die gute Laune und viel Humor, weil feiern ohne zu lachen nur halb so schön ist. Dann gibt es da natürlich noch gutes und vor allem viel zu Essen, um sich für das Jahr 2009 zu stärken. Wenn es dann um 00:01 Uhr endlich heißt FROHES NEUES, braucht man noch ordentlich Alkohol um das neue Jahr zu begrüßen. Es wird bis in die frühen Morgenstunden gefeiert, bis man am Schluss nicht mehr weiß, wer Gork und Mork sind. Ach und dann gibt es da noch den guten Jahresrückblick, den ich mir jedes Jahr anschaue, damit ich weiß, warum ich mich aufs nächste freu.\nFrontLINE: Welche Geschenke könnte man dir machen, die dir das fürchten lehren?\nTeal: Also noch am wenigsten schlimm wären Filme von Uwe Boll, speziell „Dungeon Siege - Die Schwerter des Königs“ auf DVD *schauder*. Die könnte man wenigstens noch bei eBay und Co. wieder zu Geld machen. Auf Platz 2 wäre irgendein Krimskrams als Deko für das eigene Auto - braucht kein Mensch, kriegt man aber trotzdem ab und zu mal geschenkt (ich zumindest). Mein absolutes No-Go Was Geschenke angeht sind Sockne! Leider meinte meine Freundin trotzdem mal, mir welche schenken zu müssen... Ich habe ja sonst keine anderen *zwitter*.\nFrontLINE: Wie stellst du dir ein schönes Silvester vor?\nKons: Ich mag es am liebsten zusammen mit ein paar Freunden irgendwo zu Hause zu feiern. Ein paar Bierchen zischen, lecker essen und um 12 Uhr kurz für 5 Minuten frieren und Raketen gucken. Für dieses Jahr habe ich noch keinen Plan.\nFrontLINE: Gibt es etwas in diesem Jahr was dich ganz besonders schockiert hat?\nMaddin: Ganz ehrlich, das Revival von „Schnappi“, könnt ihr euch noch an dieses Lied erinnern und die Bilder aus den „Nachrichten“ wo tatsächlich erwachsene Menschen in Discos dazu getanzt haben? Ich dachte eigentlich damit hätte man bereits den Tiefpunkt erreicht, aber es kam wie es kommen musste und in 2008 wurde uns das „Schäferlied“ von Schäfer Heinrich präsentiert und die Geschichte wiederholt sich auf ein Neues. Über Geschmack kann man sich zwar bekanntlich streiten, aber ich muss mich ernsthaft fragen was in den Köpfen von so manchen Leuten ab geht.\nFrontLINE: Ein paar Abschlusssätze an unsere Community?\nKons: Bleibt tapfer Jungs und moshed sie nieder!\nTeal: Danke Euch für das gute Unterstützung sowie die positive Rückmeldung. Ein spezielles Dankeschön auch an alle, die mich das vergangene Jahr über bei meinen Sachen unterstützt haben, sowie natürlich auch meine netten Teamkollegen bei FL-Gaming. Vielen, vielen Dank! Auf ein erfolgreiches 2009 bei dem sich auch bei FrontLINE einiges tun wird, getreu dem Motto: „Besser spät als nie!“ Ach ja und nicht zu vergessen: „Macht sä allä kaputt!\"\nAry: Weihnachten! Ich habe noch 4 Paper für meine Uni zu schreiben zusätzlich zu den drei Praktika die bis Mitte Januar noch vollendet werden müssen und ihr redet von Weihnachten.\nPente: Vielen Dank für all den Zuspruch und die Unterstützung. Auf ein gutes und erfolgreiches Jahr 2009. Lasst die Sektkorken ordentlich krachen ... so long and thanks for all the fish.\nMaddin: Da die anderen sowieso schon alles Notwendige gesagt haben kann ich mir das übliche Gerede sparen und mich auf das Wesentliche konzentrieren. Ich wünsch euch allen einen guten Rutsch ins Jahr 2009 und denkt daran „Enthusiasm is the beginning of the creative process“. Man sieht sich.\n16 FrontLINE ■ 07/08\nFrontLINE ONE STEP BEHIND\n07/08 ■ FrontLINE 17",
+    "11": "Funstuff\nGrün & Grüns\nKAPITEL 2: Jagt den Weihnachtsmann\n[comic strip showing orcs in a snowy landscape]\nEin eisiger Wind zieht über das Land und das Thermometer hat seinen Tiefpunkt erreicht. Es ist sogar so kalt, dass die verzweifelten Schreie eines hilfesuchenden in dieser Kälte frieren würden. Bei diesen Temperaturen würde niemand mit gesundem Verstand einen Fuß in diese Gegend setzen. Aber zum Glück kennen unsere Helden keine Furcht und stürzen sich in ihr nächstes Abenteuer.\nBRRRRRRR SCHEISS KALTA ... BRRRRR!\nICCHAB DIR GESAGT DA DEIN STOFFFETZ'N NICH' REICHT.\n*BIBBER* RED NET SO-VIEL UN' BESORG MIR LIEBA WAZ ZUM DRÜ-BERZIEHN!\nOH, ICH GLAUB JETZ' HAB ICH IHN KAPUTT GEMACHT\n[comic continues]\nDA ZEUCH STINKT NACH STUMP'N!\nBESCHWER DICH NICHT UND SAG MAL LIEBER WAS WIR HIER ÜBER-HAUPT MACHEN?\nPUNKT 24: HOL DIR ALL DA GESCHEN-KA DA DU NIEMALZ VOM WEIHNACHTS-MANN BEKOMM'N HAST.\nSO MACHTEN SICH UNSERE HELDEN AUF DIE SUCHE, NICHTS AHNEND WAS SIE AUF IHRER REISE NOCH ERWARTEN WIRD.\nHIER DRÜB'N GRÜN! ICH HAB GLAUB ET-WAZ GEFUND'N.\nALSO -DA- HÄTTE ICH JETZ' NICH' ERWARTET!\nWAZ ZUM GEIER?\n[comic continues]\nDA GUT'N SCHEINT DA KALTA NICH' GANZ SO GUT BEKOMM'N ZU SEIN. WAZ MACH'N WIR DENN JETZ'?\nICH GLAUB ICH WEIZ EIN WAG WIE ICH TROTZ-DEM NOCH MEI-NE GESCHENKA BEKOMM'N KANN.\nUm Erfrierungen vorzubeugen verschlug es unsere Helden aber erst einmal in die nächste Therme\nABA DU HAST DAZ SCHILD SCHO' GESEH'N GRÜN, ODA?\n[FKK sign]\nUN' WENN SCHO', MEINE EIER SIN' TIEFGEFROR'N UN' IRGENDWIE MUSS ICH SE JA WIEDER AUFTAUN!\n[comic ends]\nHoll auch se sich ihr eigenaz Foto Mit sich un da Weihnachtsmann!!!\nNur 3 Gold\n18 FrontLINE ■ 07/08\n07/08 ■ FrontLINE 19",
+    "12": "Funstuff\nOh du fröhliche!\nWas gibt es schöneres als sich mit seinen Liebsten um einem Baum zu versammeln und gemeinsam ein Liedchen zu singen.\nBrenn Stump'n brenn!\nBrenn Stump'n breeeenne,\nbrenn Stump'n brenn,\nintfliehen will der Stump'n,\nhalt ihn fest den Lump'n,\nbrech ihn alle Glieder,\nmach den Winzling nieder,\nbrenn Stump'n breeeenne,\nbrenn Stump'n brenn.\nBrenn Stump'n breeeenne,\nbrenn Stump'n brenn,\nSchwarzorcs, hört und Gitz'e,\nSteinwacht soll brennen in Hitze,\nbringt den Zwerg'n den Waaaaaaagh!,\nmacht ihn'n schwer den Taaaaaaag,\nbrenn Stump'n breeeenne,\nbrenn Stump'n brenn.\nBrenn Stump'n breeeenne,\nbrenn Stump'n brenn,\nhell erglühen die Bärte,\nzeigt ihn eure härte,\nSteinwacht nur noch Asche,\nSchätze in die Tasche,\nbrenn Stump'n breeeenne,\nbrenn Stump'n brenn.\nKnecht Schwarzork!\nVon drauß von der Reikwacht da komm' ich her;\nIhnen muss euch sagen, es lagt dort sehr;\nAllüberall auf den Burgeszinnen;\nSah ich Ordler und Ordlerinnen;\nUnd droben auf dem Burgentor;\ntrat des Burges Herr empor;\nUnd wie ich so marschiert' durch des Reikland's maarsch'n;\nhört ich von der ferne das Kriegshorn-blasen;\n„Faule Grünhaurt“,rief es, „dreckiger Pilz,\nBeweg deinen Hintern sonst tret ich dir in die Milz!\"\nDie Burgmauern fingen zu brennen an;\ndes Burges Tor ist aufgetan;\nOrcs und Gitz'e indess sofort;\nsollen an des Schlachtfeld' vordersten ort;\nIn mitten dieses grünen Haufen;\nseh ich Stump'n Kugeln sausen;\nIch sprach: \"O stinkender Gork;\ndas wird der letzt Marsch des hier sprechenden Ork\";\n„Ich soll nun plündern Gold und Kork;\noder sprech' ich doch lieber zu Mork?\"\n„Hast denn den Spalter auch dir?\nIch sprach: „Der Spalter der ist hier;\"\nDenn Spalter der durch die Rüstung zischt;\nmögen die kleinen Stump'n nischt;\n„Hast denn auch das Schild bei dir?;\nIch sprach: \"Das Schild, das ist hier;\"\n„Doch für Orks, nur die dummen;\ndas sie sich nicht vor den Stump'n krümmen;\"\nSo sprach der stinkende Mork;\noder war es vielleicht doch wieder Gork?;\n„So beweg dich du faules Tier;\nUnd brenn nieder die Reikwacht hier;\"\nVon drauß von der Reikwacht da komm' ich her;\nIch muss euch sagen, es lagt dort sehr;\nNun spricht, wie soll die Reikwacht brennen?;\ndenn der Server wird mich wohl wieder trennen,;-`\n[stpo]\n[drawing of an undead creature with Santa hat and hammer]\nUdo's Weihnachtsbaumverkauf\n„Udo, DER Fachmann für Weihnachtsbäume, Mandarineneis und Putenbraten.\"\n(FrontLINE Redaktion)\nWie jedes Jahr, im Nachtfeuerpass.\n20 FrontLINE ■ 07/08"
+   }
+  },
+  "2": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is a fan-made gaming fanzine for Warhammer Online published by FrontLINE Gaming."
+   },
+   "topics": [
+    "Skate & Sport"
+   ],
+   "vibes": [
+    "earnest"
+   ],
+   "origin": {
+    "publisher": "FrontLINE Gaming",
+    "collective": "FrontLINE Gaming",
+    "city": "",
+    "country": "",
+    "year": "2008",
+    "evidence": [
+     "page 13: '(c) FL-Gaming 2008'",
+     "metadata: 'FrontLINE Gaming'"
+    ]
+   },
+   "facts": [
+    "page 13: Copyright is held by FL-Gaming in 2008."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "13": "[logo: FRONT LINE ONE STEP BEHIND]\n\nwww.fl-gaming.eu/frontline\n(c) FL-Gaming 2008"
+   }
+  }
+ },
+ "synthesis": {
+  "is_zine": {
+   "verdict": "zine",
+   "reason": "It is an independent fan magazine created by members of a gaming clan."
+  },
+  "topics": [
+   "Art & Comics",
+   "Personal & Diary"
+  ],
+  "vibes": [
+   "funny",
+   "chaotic",
+   "playful"
+  ],
+  "origin": {
+   "publisher": "FrontLINE Gaming",
+   "collective": "Lords of Destruction",
+   "city": "",
+   "country": "",
+   "year": "2008"
+  },
+  "original_language": "de",
+  "description_en": "A German Warhammer Online fan zine featuring holiday stories, comics, community reflections, and interviews.",
+  "about_en": "Published in 2008 by FrontLINE Gaming, a group consisting of members from the Warhammer Online clan Lords of Destruction, this holiday special zine captures the community spirit surrounding the launch of Warhammer Online. It features humor, fan comics, and reflections on the game's first year.",
+  "description_original": "Ein deutsches Warhammer Online-Fanzine mit weihnachtlichen Geschichten, Comics, Community-Rückblicken und Interviews.",
+  "about_original": "Veröffentlicht im Jahr 2008 von FrontLINE Gaming, einem Kollektiv aus Mitgliedern des Warhammer Online-Clans Lords of Destruction, fängt dieses Weihnachtsspecial den Community-Geist rund um das MMORPG ein. Es enthält humorvolle Artikel, Fan-Comics und Rückblicke auf das erste Spieljahr.",
+  "ungrounded_dropped": []
+ },
+ "translations": {
+  "en": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ]
+   ],
+   "done": {}
+  }
+ },
+ "requests_used": 14,
+ "updated_at": "2026-12-08T03:53:43+00:00",
+ "flags": [],
+ "screen": {
+  "hate": {
+   "found": false,
+   "reason": ""
+  },
+  "right_wing": {
+   "found": false,
+   "reason": ""
+  }
+ },
+ "notes": {
+  "es": {
+   "description": "Un fanzine alemán de fans de Warhammer Online que incluye historias navideñas, cómics, reflexiones de la comunidad y entrevistas.",
+   "about": "Publicado en 2008 por FrontLINE Gaming, un grupo formado por miembros del clan de Warhammer Online Lords of Destruction, este fanzine especial de navidad captura el espíritu de la comunidad en torno al lanzamiento de Warhammer Online. Incluye humor, cómics de fans y reflexiones sobre el primer año del juego."
+  },
+  "pt": {
+   "description": "Um fanzine alemão de fãs de Warhammer Online com histórias festivas, banda desenhada, reflexões da comunidade e entrevistas.",
+   "about": "Publicado em 2008 pela FrontLINE Gaming, um grupo composto por membros do clã de Warhammer Online Lords of Destruction, este fanzine especial de Natal captura o espírito comunitário em redor do lançamento de Warhammer Online. Inclui humor, banda desenhada de fãs e reflexões sobre o primeiro ano do jogo."
+  },
+  "fr": {
+   "description": "Un fanzine de fans allemand sur Warhammer Online comprenant des histoires de fêtes, des bandes dessinées, des réflexions de la communauté et des interviews.",
+   "about": "Publié en 2008 par FrontLINE Gaming, un groupe composé de membres du clan Warhammer Online Lords of Destruction, ce fanzine spécial fêtes capture l'esprit de la communauté autour du lancement de Warhammer Online. Il propose de l'humour, des bandes dessinées de fans et des réflexions sur la première année du jeu."
+  },
+  "de": {
+   "description": "Ein deutsches Warhammer Online-Fan-Zine mit Feiertagsgeschichten, Comics, Community-Gedanken und Interviews.",
+   "about": "Dieses 2008 von FrontLINE Gaming veröffentlichte Weihnachts-Special-Zine – einer Gruppe aus Mitgliedern des Warhammer Online-Clans Lords of Destruction – fängt den Gemeinschaftsgeist rund um den Start von Warhammer Online ein. Es bietet Humor, Fan-Comics und Rückblicke auf das erste Jahr des Spiels."
+  },
+  "it": {
+   "description": "Una fanzine tedesca di fan di Warhammer Online con storie natalizie, fumetti, riflessioni della community e interviste.",
+   "about": "Pubblicata nel 2008 da FrontLINE Gaming, un gruppo formato da membri del clan di Warhammer Online Lords of Destruction, questa fanzine speciale per le feste cattura lo spirito della community attorno al lancio di Warhammer Online. Contiene umorismo, fumetti di fan e riflessioni sul primo anno del gioco."
+  },
+  "ja": {
+   "description": "ホリデーの物語、コミック、コミュニティの感想、インタビューを特集したドイツのウォーハンマー・オンラインのファンジン。",
+   "about": "ウォーハンマー・オンラインのクラン「Lords of Destruction」のメンバーで構成されたグループ、FrontLINE Gamingによって2008年に出版されたこのホリデー特番ファンジンは、ウォーハンマー・オンラインのローンチを巡るコミュニティの精神をとらえています。ユーモア、ファンコミック、ゲームの1年目を振り返る記事が掲載されています。"
+  },
+  "zh": {
+   "description": "一本德国《战锤Online》粉丝同人志，收录了节日故事、漫画、社区感悟和采访。",
+   "about": "这本节日特刊同人志由 FrontLINE Gaming 于 2008 年出版，该团体由《战锤Online》战队 Lords of Destruction 的成员组成，捕捉了围绕《战锤Online》发售的社区精神。其中包含幽默内容、粉丝漫画以及对游戏第一年的反思。"
+  },
+  "ko": {
+   "description": "홀리데이 이야기, 만화, 커뮤니티 소감, 인터뷰가 담긴 독일의 워해머 온라인 팬 진.",
+   "about": "워해머 온라인 클랜 Lords of Destruction의 멤버들로 구성된 그룹 FrontLINE Gaming이 2008년에 출판한 이 홀리데이 스페셜 진은 워해머 온라인 출시를 둘러싼 커뮤니티의 정신을 담아내고 있습니다. 유머, 팬 만화, 게임의 첫 해에 대한 소감이 담겨 있습니다."
+  },
+  "ar": {
+   "description": "مجلد صغير ألماني لمحبي لعبة Warhammer Online يضم قصص العطلات، والقصص المصورة، وتأملات المجتمع، والمابلات.",
+   "about": "نُشر في عام 2008 بواسطة FrontLINE Gaming، وهي مجموعة تتكون من أعضاء من عشيرة Warhammer Online تسمى Lords of Destruction، ويلتقط هذا المجلد الصغير الخاص بالعطلات روح المجتمع المحيطة بإطلاق Warhammer Online. وهو يشتمل على الفكاهة، وقصص المعجبين المصورة، وتأملات حول السنة الأولى للعبة."
+  }
+ },
+ "errors": {
+  "translate:en:0": [
+   "2026-12-08T03:53:43+00:00 RateLimitError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+  ]
+ }
+}

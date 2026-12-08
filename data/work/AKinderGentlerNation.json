@@ -1,0 +1,418 @@
+{
+ "id": "AKinderGentlerNation",
+ "status": "translating",
+ "started_at": "2026-12-08T03:53:43+00:00",
+ "entry": {
+  "id": "AKinderGentlerNation",
+  "title": "A kinder, gentler nation?",
+  "maker": "",
+  "publisher": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "en",
+  "language_raw": "English",
+  "year": "",
+  "date_raw": "",
+  "license": {
+   "url": "http://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+   "code": "by-nc-sa",
+   "name": "CC BY-NC-SA 3.0",
+   "flags": [
+    "jurisdiction-ported license (us); check its terms"
+   ]
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/AKinderGentlerNation",
+  "manifest_url": "https://iiif.archive.org/iiif/3/AKinderGentlerNation/manifest.json",
+  "page_count": 14,
+  "subjects": [
+   "zines",
+   "politics"
+  ],
+  "collections": [
+   "zines_inbox",
+   "zines",
+   "fav-chloe_b773",
+   "fav-elenah01",
+   "fav-jaecob",
+   "fav-ruido_y_contexto"
+  ],
+  "description_raw": "Liberal / leftist / anti-authoritarian zine from 1988",
+  "flags": [
+   "license: jurisdiction-ported license (us); check its terms"
+  ],
+  "collected_at": "2026-11-29T06:52:50+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/AKinderGentlerNation%2FKinder_gentler_nation_jp2.zip%2FKinder_gentler_nation_jp2%2FKinder_gentler_nation_0000.jp2",
+   "width": 1276,
+   "height": 1650
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/AKinderGentlerNation%2FKinder_gentler_nation_jp2.zip%2FKinder_gentler_nation_jp2%2FKinder_gentler_nation_0001.jp2",
+   "width": 1276,
+   "height": 1650
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/AKinderGentlerNation%2FKinder_gentler_nation_jp2.zip%2FKinder_gentler_nation_jp2%2FKinder_gentler_nation_0002.jp2",
+   "width": 1276,
+   "height": 1650
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/AKinderGentlerNation%2FKinder_gentler_nation_jp2.zip%2FKinder_gentler_nation_jp2%2FKinder_gentler_nation_0003.jp2",
+   "width": 1276,
+   "height": 1650
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/AKinderGentlerNation%2FKinder_gentler_nation_jp2.zip%2FKinder_gentler_nation_jp2%2FKinder_gentler_nation_0004.jp2",
+   "width": 1276,
+   "height": 1650
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/AKinderGentlerNation%2FKinder_gentler_nation_jp2.zip%2FKinder_gentler_nation_jp2%2FKinder_gentler_nation_0005.jp2",
+   "width": 1276,
+   "height": 1650
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/AKinderGentlerNation%2FKinder_gentler_nation_jp2.zip%2FKinder_gentler_nation_jp2%2FKinder_gentler_nation_0006.jp2",
+   "width": 1276,
+   "height": 1650
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/AKinderGentlerNation%2FKinder_gentler_nation_jp2.zip%2FKinder_gentler_nation_jp2%2FKinder_gentler_nation_0007.jp2",
+   "width": 1276,
+   "height": 1650
+  },
+  {
+   "n": 9,
+   "label": "8",
+   "image": "https://iiif.archive.org/image/iiif/3/AKinderGentlerNation%2FKinder_gentler_nation_jp2.zip%2FKinder_gentler_nation_jp2%2FKinder_gentler_nation_0008.jp2",
+   "width": 1276,
+   "height": 1650
+  },
+  {
+   "n": 10,
+   "label": "9",
+   "image": "https://iiif.archive.org/image/iiif/3/AKinderGentlerNation%2FKinder_gentler_nation_jp2.zip%2FKinder_gentler_nation_jp2%2FKinder_gentler_nation_0009.jp2",
+   "width": 1276,
+   "height": 1650
+  },
+  {
+   "n": 11,
+   "label": "10",
+   "image": "https://iiif.archive.org/image/iiif/3/AKinderGentlerNation%2FKinder_gentler_nation_jp2.zip%2FKinder_gentler_nation_jp2%2FKinder_gentler_nation_0010.jp2",
+   "width": 1276,
+   "height": 1650
+  },
+  {
+   "n": 12,
+   "label": "11",
+   "image": "https://iiif.archive.org/image/iiif/3/AKinderGentlerNation%2FKinder_gentler_nation_jp2.zip%2FKinder_gentler_nation_jp2%2FKinder_gentler_nation_0011.jp2",
+   "width": 1276,
+   "height": 1650
+  },
+  {
+   "n": 13,
+   "label": "12",
+   "image": "https://iiif.archive.org/image/iiif/3/AKinderGentlerNation%2FKinder_gentler_nation_jp2.zip%2FKinder_gentler_nation_jp2%2FKinder_gentler_nation_0012.jp2",
+   "width": 1276,
+   "height": 1650
+  },
+  {
+   "n": 14,
+   "label": "13",
+   "image": "https://iiif.archive.org/image/iiif/3/AKinderGentlerNation%2FKinder_gentler_nation_jp2.zip%2FKinder_gentler_nation_jp2%2FKinder_gentler_nation_0013.jp2",
+   "width": 1276,
+   "height": 1650
+  }
+ ],
+ "batches": {
+  "0": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "This is a cut-and-paste political zine from the late 1980s."
+   },
+   "topics": [
+    "Politics & DIY",
+    "Art & Comics"
+   ],
+   "vibes": [
+    "angry",
+    "defiant",
+    "gritty"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "",
+    "evidence": []
+   },
+   "facts": [],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "1": "[collage: headline] A KINDER, GENTLE R NATION?\n[collage: photo of George Bush with a shotgun, captioned: -AP Photo Not hunting votes this time President-elect George Bush walks through the brush of the Lazy F Ranch in Berclair, Texas, yesterday morning hunting for quail. He's taking a short vacation before returning to Washington.]\n[collage: headline] FOUR MORE YEARS",
+    "2": "QUOTES\n1. \"We must respect he other fellow's religion, but only in the same sense and to the extent that we respect his theory that his wife is beautiful and his children smart\"-H.L. MENCKEN\n2. \"Insanity in individuals is something rare- but in groups, parties, nations, and epochs it is the rule\"-FRIEDRICH NIETZSCHE\n3. \"The true patriot is one who gives his highest loyalty not to his country as it is, but to his own best conceptions of what it can and should be.\"-ALBERT CAMUS\n4. \"I don't believe in Beatles, I just believe in me\"-JOHN LENNON\n5. \"The better the state is established, the fainter is humanity\"-FRIEDRICH NIETZSCHE\n6. \"The measure of a man's real character is what he would do if he knew he would never be found out\"-THOMAS BABINGTON MACAULAY\n7. \"When I was a boy, I was told that anybody could become President; I'm beginning to believe it\"-CLARENCE DARROW\n8. \"I think our society is run by insane people for insane objectives\"-JOHN LENNON\n9. \"A prank a day keeps the dog leash away\"-JELLO BIAFRA\n10. \"The most beautiful thing in the world is freedom of speech\"-DIOGENES THE CYNIC\n11. \"Sincerity is my credentials\"-MALCOLM X\n12. \"Public school is obedience school, the student is taught to accept authority without question, to respect authority simply because of its position\"-CHARLES REICH\n13. \"It is a mark of modern ignorance to think that we have become progressively smarter\"-THOMAS GOLDSTEIN\n14. \"Nobody ever went broke underestimating the taste of the American public\"-H.L. MENCKEN\n15. \"The fundamental purpose of the artist is the same as the scientist: to state a fact\"-SIR HERBERT READ\n\nMen are required to register with the [collage: FUCK THE DRAFT] Selective Service System within 30 days [collage: FUCK THE DRAFT] of reaching their 18th birthday [collage: FUCK THE DRAFT]\n[collage: FUCK THE DRAFT] [collage: FUCK THE DRAFT] [collage: FUCK THE DRAFT]\n\n1. Why it's important to register.\nThrough registration, our country maintains a list of names and addresses of young men 18 through 25 years of age for use in the event of a mobilization. It is not a resumption of the draft.\n\n2. The potential benefits. [collage: DEATH]\nFederal and some State laws require registration-age men applying for certain benefits (such as student financial aid, government employment, and job training) to be registered with\n\n[collage: Selective Service (is/isn't) ... exempt from the requirement]. In addition to being subject to prosecution, failure to register may cause you to permanently forfeit eligibility for these benefits, as men cannot register after reaching age 26.\n\n3. The potential penalties for not registering. [collage: DEATH]\nYoung men who are convicted of failure to register may be fined up to $250,000, imprisoned for up to five years, or both.\n\n4. The quick, easy way to comply. DON'T DO IT\nIf you have not registered, read this mailer. Then complete, affix proper postage, and mail the attached registration form.\n\nIf this mailer doesn't apply to you, please pass it on to a friend or relative who may be required to register.\n\nAct today.\nIt's quick. It's easy.\nAnd it's [handwritten: STUPID] STUPID!",
+    "3": "[collage: news clippings and headlines, including: US NEWS BRIEFS Headlines, Do Good Christians Make Good Neighbors?, make a statement through art, I SHOP, THEREFORE I AM, Lawman grounded for drunken driving, American adults fail geography test, curfew is imposed on US, Crowd jeers Reagan, Democracy in danger, prepare for apathy, religious party would hurt Politics, Bush Losing patience with Freedom, Reagan's emphasis on terrorism, A Republican's idea: drug tests, BLAZE GUTS INDIANA HOTEL USED BY FIRE VICTIMS]",
+    "4": "[collage of various news briefs and quotes about the death penalty and statistics]",
+    "5": "[collage of news clippings, photos including Nixon and Elvis, headline 'The American Way', and text: 'USE YOUR MOST POWERFUL AMMO' with a pencil depicted as a bullet]",
+    "6": "Keeping the Peace\n[drawing of a police officer beating someone on the ground with a baton]\n(THE NEXT STEP WOULD SEEM FAIRLY OBVIOUS.)\nRIOT\nthe seeds of a revolution"
+   }
+  },
+  "1": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is a political, cut-and-paste collage zine from 1988."
+   },
+   "topics": [
+    "Politics & DIY"
+   ],
+   "vibes": [
+    "gritty",
+    "angry",
+    "defiant"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "1988",
+    "evidence": [
+     "metadata: 'Liberal / leftist / anti-authoritarian zine from 1988'"
+    ]
+   },
+   "facts": [
+    "Page 10: Ronald Reagan quoted as saying 'I am proud to say I am still an anti-communist.' after meeting with Gorbachev in Dec. 88.",
+    "Page 10 notes that David Duke was a candidate running as representative of Jefferson Parish, La. and head of the NAAWP."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "7": "[collage: drawing of a man with antennas, 'STRANGE things happen here!']\n[collage: drawing of Ronald Reagan in straitjacket, 'PRESIDENT OF THE UNITED STATES']\n[collage: fist holding a pen]\nThis is proving to be the best defensive weapon in the fight for human rights.\nWhoever said two choices are enough?\n[collage: 'Rudolf Hess Fan Club Seeks Help']\n[collage: Q and What does your money fund?]\n[collage: BOYCOTT BURGER KING]\n[collage: A and mushroom cloud]",
+    "8": "[collage: Vile Patriots Ollie And His Friends Fascists]\n[collage: 1957 1987 JOE MCCARTHY - AMERICA NEEDS YOU! 30th Anniversary Commemoration Program Sunday: May 3, 1987...]\n[quote: 'I'm going to run for president. I have all the qualifications. I'm on TV. I'm an actor. And I'm a liar.' David Leisure, who plays Joe Isuzu in TV commercials.]\n[collage: photo of Ronald Reagan]\nSUPPORT CHEMICAL WARFARE.\n[collage: Amiable Dunce Or Chronic Liar? Genius or Monster?]\n[collage: 'SOMETHING TELLS ME!' and drawing of man and monsters/animals]\n[collage: Steal This Urine Test Fighting Drug Hysteria in America Abbie Hoffman With Jonathan Silvers]\n[collage: photo of Abbie Hoffman holding a banana]",
+    "9": "Universal Declaration of Human Rights\nWhereas recognition of the inherent dignity and of the equal and inalienable rights of all members of the human family is the foundation of freedom, justice and peace in the world,\nWhereas disregard and contempt for human rights have resulted in barbarous acts which have outraged the conscience of mankind, and the advent of a world in which human beings shall enjoy freedom of speech and belief and freedom from fear and want has been proclaimed as the highest aspiration of the common people,\nWhereas it is essential, if man is not to be compelled to have recourse, as a last resort, to rebellion against tyranny and oppression, that human rights should be protected by the rule of law,\nWhereas it is essential to promote the development of friendly relations between nations,\nWhereas the peoples of the United Nations have in the Charter reaffirmed their faith in fundamental human rights, in the dignity and worth of the human person and in the equal rights of men and women and have determined to promote social progress and better standards of life in larger freedom,\nWhereas Member States have pledged themselves to achieve, in co-operation with the United Nations, the promotion of universal respect for and observance of human rights and fundamental freedoms,\nWhereas a common understanding of these rights and freedoms is of the greatest importance for the full realization of this pledge,\nNow, therefore, the General Assembly proclaims this Universal Declaration of Human Rights as a common standard of achievement for all peoples and all nations, to the end that every individual and every organ of society, keeping this Declaration constantly in mind, shall strive by teaching and education to promote respect for these rights and freedoms and by progressive measures, national and international, to secure their universal and effective recognition and observance, both among the peoples of Member States themselves and among the peoples of territories under their jurisdiction.\n\nArticle 1. All human beings are born free and equal in dignity and rights. They are endowed with reason and conscience and should act towards one another in a spirit of brotherhood.\n\nArticle 2. Everyone is entitled to all the rights and freedoms set forth in this Declaration, without distinction of any kind, such as race, colour, sex, language, religion, political or other opinion, national or social origin, property, birth or other status.\nFurthermore, no distinction shall be made on the basis of the political, jurisdictional or international status of the country or territory to which a person belongs, whether it be independent, trust, non-self-governing or under any other limitation of sovereignty.\n\nArticle 3. Everyone has the right to life, liberty and security of person.\n\nArticle 4. No one shall be held in slavery or servitude; slavery and the slave trade shall be prohibited in all their forms.\n\nArticle 5. No one shall be subjected to torture or to cruel, inhuman or degrading treatment or punishment.\n\nArticle 6. Everyone has the right to recognition everywhere as a person before the law.\n\nArticle 7. All are equal before the law and are entitled without any discrimination to equal protection of the law. All are entitled to equal protection against any discrimination in violation of this Declaration and against any incitement to such discrimination.\n\nArticle 8. Everyone has the right to an effective remedy by the competent national tribunals for acts violating the fundamental rights granted him by the constitution or by law.\n\nArticle 9. No one shall be subjected to arbitrary arrest, detention or exile.\n\nArticle 10. Everyone is entitled in full equality to a fair and public hearing by an independent and impartial tribunal, in the determination of his rights and obligations and of any criminal charge against him.\n\nArticle 11. (1) Everyone charged with a penal offence has the right to be presumed innocent until proved guilty according to law in a public trial at which he has had all the guarantees necessary for his defence.\n(2) No one shall be held guilty of any penal offence on account of any act or omission which did not constitute a penal offence, under national or international law, at the time when it was committed. Nor shall a heavier penalty be imposed than the one that was applicable at the time the penal offence was committed.\n\nArticle 12. No one shall be subjected to arbitrary interference with his privacy, family, home or correspondence, nor to attacks upon his honour and reputation. Everyone has the right to the protection of the law against such interference or attacks.\n\nArticle 13. (1) Everyone has the right to freedom of movement and residence within the borders of each State.\n(2) Everyone has the right to leave any country, including his own, and to return to his country.\n\nArticle 14. (1) Everyone has the right to seek and to enjoy in other countries asylum from persecution.\n(2) This right may not be invoked in the case of prosecutions genuinely arising from non-political crimes or from acts contrary to the purposes and principles of the United Nations.\n\nArticle 15. (1) Everyone has the right to a nationality.\n(2) No one shall be arbitrarily deprived of his nationality nor denied the right to change his nationality.\n\nArticle 16. (1) Men and women of full age, without any limitation due to race, nationality or religion, have the right to marry and to found a family. They are entitled to equal rights as to marriage, during marriage and at its dissolution.\n(2) Marriage shall be entered into only with the free and full consent of the intending spouses.\n(3) The family is the natural and fundamental group unit of society and is entitled to protection by society and the State.\n\nArticle 17. (1) Everyone has the right to own property alone as well as in association with others.\n(2) No one shall be arbitrarily deprived of his property.\n\nArticle 18. Everyone has the right to freedom of thought, conscience and religion; this right includes freedom to change his religion or belief, and freedom, either alone or in community with others and in public or private, to manifest his religion or belief in teaching, practice, worship and observance.\n\nArticle 19. Everyone has the right to freedom of opinion and expression; this right includes freedom to hold opinions without interference and to seek, receive and impart information and ideas through any media and regardless of frontiers.\n\nArticle 20. (1) Everyone has the right to freedom of peaceful assembly and association.\n(2) No one may be compelled to belong to an association.\n\nArticle 21. (1) Everyone has the right to take part in the government of his country, directly or through freely chosen representatives.\n(2) Everyone has the right of equal access to public service in his country.\n(3) The will of the people shall be the basis of the authority of government; this shall be expressed in periodic and genuine elections which shall be by universal and equal suffrage and shall be held by secret vote or by equivalent free voting procedures.\n\nArticle 22. Everyone, as a member of society, has the right to social security and is entitled to realization, through national effort and international co-operation and in accordance with the organization and resources of each State, of the economic, social and cultural rights indispensable for his dignity and the free development of his personality.\n\nArticle 23. (1) Everyone has the right to work, to free choice of employment, to just and favourable conditions of work and to protection against unemployment.\n(2) Everyone, without any discrimination, has the right to equal pay for equal work.\n(3) Everyone who works has the right to just and favourable remuneration ensuring for himself and his family an existence worthy of human dignity, and supplemented, if necessary, by other means of social protection.\n(4) Everyone has the right to form and to join trade unions for the protection of his interests.\n\nArticle 24. Everyone has the right to rest and leisure, including reasonable limitation of working hours and periodic holidays with pay.\n\nArticle 25. (1) Everyone has the right to a standard of living adequate for the health and well-being of his family, including food, clothing, housing and medical care and necessary social services, and the right to security in the event of unemployment, sickness, disability, widowhood, old age or other lack of livelihood in circumstances beyond his control.\n(2) Motherhood and childhood are entitled to special care and assistance. All children, whether born in or out of wedlock, shall enjoy the same social protection.\n\nArticle 26. (1) Everyone has the right to education. Education shall be free, at least in the elementary and fundamental stages. Elementary education shall be compulsory. Technical and professional education shall be made generally available and higher education shall be equally accessible to all on the basis of merit.\n(2) Education shall be directed to the full development of the human personality and to the strengthening of respect for human rights and fundamental freedoms. It shall promote understanding, tolerance and friendship among all nations, racial or religious groups, and shall further the activities of the United Nations for the maintenance of peace.\n(3) Parents have a prior right to choose the kind of education that shall be given to their children.\n\nArticle 27. (1) Everyone has the right freely to participate in the cultural life of the community, to enjoy the arts and to share in scientific advancement and its benefits.\n(2) Everyone has the right to the protection of the moral and material interests resulting from any scientific, literary or artistic production of which he is the author.\n\nArticle 28. Everyone is entitled to social and international order in which the rights and freedoms set forth in this Declaration can be fully realized.\n\nArticle 29. (1) Everyone has the duties to the community in which alone the free and full development of his personality is possible.\n(2) In the exercise of his rights and freedoms everyone shall be subject only to such limitations as are determined by law solely for the purpose of securing due recognition and respect for the rights and freedoms of others and of meeting the just requirements of morality, public order and the general welfare in a democratic society.\n(3) These rights and freedoms may no in no case be exercised contrary to the purposes and principles of the United Nations.\n\nArticle 30. Nothing in this Declaration may be interpreted as implying for any State, group or person any right to engage in any activity or to perform any act aimed at the destruction of any of the rights and freedoms set forth herein.\nAdopted by the United Nations General Assembly, December 10, 1948.",
+    "10": "[collage: SKINHEADS and hand with tattoo]\n[collage: photo of older man in cowboy hat]\n[collage: newspaper clipping 'Love it or leave it' about Vietnam war draft and protesters]\n[collage: photo of Ronald Reagan in 'Trendy' shirt next to chainsaw]\nREDNECK SOCIETY\n[handwritten] Bottom right: Former grand wizard of the Klu Klux Klan, David Duke, is a candidate running as representative of Jefferson Parish, La. Presently the head of the National Association for the Advancement of White People, Duke has a platform which includes lowering the black birthrate. The latest poll shows that Duke has a good chance of passing the primary.\n[quote: 'I am proud to say I am still an anti-communist.' - Ronald Reagan, after meeting with Gorbachev DEC. 88]\n[collage: photo of people with guns]\n[collage: photo of crowd waving hats]\n[collage: portrait of David Duke]\nRedneck of the month David Duk",
+    "11": "[handwritten] THIS LAND IS YOUR LAND, THIS LAND IS MY LAND...\n[collage: sign 'CAUTION NO TRESPASSING CHROMIUM WASTE DISPOSAL SITE']\n[collage: 'a satanic Geraldo' with horns and candles]\n[handwritten] Below: Unhappy with his present burial site, Ex-president Abraham Lincoln was spotted en route to Graceland, where he plans to rest next to long time hero, the King.\nBush's evil genius\n[collage: George H.W. Bush's head on a military tank]\nA KINDER, GENTLER NATION?\n[collage: photo of Abraham Lincoln carrying a coffin]",
+    "12": "MARTIN LUTHER KING, JR\n(Jan.16, 19 - April 4, 1968)\n[collage: portrait of Martin Luther King Jr.]\nMore than just a great civil rights leader, Martin Luther King Jr. was a man of extraordinary vision. His ideas of peace, nonviolent protest, and equality live on even after his untimely death.\nHere are some of his words:\n• To become the instruments of a great idea is a privilege that history gives only occasionally.\n• The profit motive, when it is the sole basis of an economic system, encourages a cutthroat competition and selfish ambition that inspires men to be more concerned about making a living than making a life.\n• A nation that continues year after year to spend more money on military defense than on programs of social uplift is approaching its spiritual death.\n• We are prone to judge success by the index of our salaries or the size of our automobiles, rather than by the quality of our service and relationship to humanity.\n• The urgency of the hour calls for leaders of wise judgement and sound integrity – leaders not in love with money but in love with justice; leaders not in love with publicity, but in love with humanity; leaders not can subject their particular egos to the greatness of the cause.\n• There is nothing that expressed mass civil disobedience any more than the Boston Tea Party... So I think we are in good company when we break unjust laws, and I think those who are willing to do it and accept the penalty are those who are part of the saving of the nation.\n• these are revolutionary times. All over the globe people are revolting against old systems of exploitation and oppression and out of the wombs of a frail world new systems of justice and equality... new systems of justice and equality are being born. The shirtless and barefoot people of the land are rising up as never before. 'the people who have in darkness have seen a great light.'\n• the hope of a secure and livable world lies with disciplined nonconformists, who are dedicated to justice, peace, and brotherhood. the trailblazers in human, academic, scientific and religious freedom have always been nonconformists. In any cause that concerns the progress of mankind, put your faith in the nonconformists!\n• I have a dream..."
+   }
+  },
+  "2": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "The cut-and-paste collage format, subversive political commentary, and underground aesthetic strongly indicate a political zine."
+   },
+   "topics": [
+    "Politics & DIY"
+   ],
+   "vibes": [
+    "angry",
+    "chaotic",
+    "defiant"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "El Paso",
+    "country": "",
+    "year": "1988",
+    "evidence": [
+     "page 13: \"W.T., El Paso, Tex.\"",
+     "page 14: \"Oct. 1988\""
+    ]
+   },
+   "facts": [
+    "Page 14 includes a quote attributed to J. Dan Quayle from October 1988."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "13": "[Collage image of George Bush wearing a helmet] [Collage: WANT TO SEE SOMETHING REALLY NUTS?] [No longer dismissed as weirdos] [CALIFORNIA THE PREZ] [LAUGH AT THE LAW] [Pee-Wee Herman will run for President of the U.S. in 1992 and again in 1996.] [Drawing of Mickey Mouse with sign: GOD IS DEAD] [Be comfortable with who you are, where you are, what you wear] [Text box: Editors: I'm really fed up with everyone begging us to send food to the poor, starving Africans. I say to hell with that. If those people weren't so lazy and stupid, and their leaders weren't so corrupt, they'd have all the food they need. So I'm not sending them nothing. — W.T., El Paso, Tex. / Wow. A true humanitarian. — Editors] [Drawing of praying hands] [The leading cause of crop failure.] [Photo of armed soldiers in camouflage]",
+    "14": "[Collage: The script's the same] [Collage: Jocks With Books] [Collage: Sell almost anything for $28] [BECOME A GUTLESS WONDER IN 2 MONTHS FLAT] [The Most Important Question In Life / Will you enter the kingdom of heaven?] [Nazi Software / ARIERTEST] [Bimbo From Beyond] [All-Elvis radio / ASK THE EXPERTS] [HAVE AN IDEA?] [Drawing/photo of Elvis] [Photo of soldiers marching / becoming a tool] [Two More Toys You Must Have] [Photos of missiles] [Drawing of George Bush raising a fist] [Text box: \"We understand the importance of having the bondage between the parent and the child.\" — J. Dan Quayle Oct. 1988]"
+   }
+  }
+ },
+ "synthesis": {
+  "is_zine": {
+   "verdict": "zine",
+   "reason": "It is a cut-and-paste political collage zine from 1988."
+  },
+  "topics": [
+   "Politics & DIY"
+  ],
+  "vibes": [
+   "gritty",
+   "angry",
+   "defiant"
+  ],
+  "origin": {
+   "publisher": "",
+   "collective": "",
+   "city": "El Paso",
+   "country": "",
+   "year": "1988"
+  },
+  "original_language": "en",
+  "description_en": "A liberal, leftist, and anti-authoritarian cut-and-paste political zine from 1988.",
+  "about_en": "This liberal, leftist, and anti-authoritarian zine was published in El Paso, Texas, around October 1988. It features cut-and-paste collages, political commentary, quotes, and news clippings reflecting late-1980s socio-political critiques.",
+  "description_original": "",
+  "about_original": "",
+  "ungrounded_dropped": []
+ },
+ "translations": {
+  "es": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "[collage: titular] ¿UNA NACIÓN MÁS AMABLE Y BONDADOSA?\n[collage: foto de George Bush con una escopeta, con el pie de foto: -Foto AP- Cazando votos esta vez, el presidente electo George Bush camina por la maleza del rancho Lazy F en Berclair, Texas, ayer por la mañana buscando codornices. Se toma unas cortas vacaciones antes de volver a Washington.]\n[collage: titular] CUATRO AÑOS MÁS",
+      "2": "CITAS\n1. \"Debemos respetar la religión del prójimo, pero solo en el mismo sentido y medida en que respetamos su teoría de que su esposa es hermosa y sus hijos inteligentes\"-H.L. MENCKEN\n2. \"La locura en los individuos es algo raro, pero en los grupos, partidos, naciones y épocas es la regla\"-FRIEDRICH NIETZSCHE\n3. \"El verdadero patriota es aquel que da su máxima lealtad no a su país tal como es, sino a sus mejores concepciones de lo que puede y debe ser.\"-ALBERT CAMUS\n4. \"No creo en los Beatles, solo creo en mí\"-JOHN LENNON\n5. \"Cuanto mejor establecido está el estado, más débil es la humanidad\"-FRIEDRICH NIETZSCHE\n6. \"La medida del verdadero carácter de un hombre es lo que haría si supiera que nunca lo descubrirían\"-THOMAS BABINGTON MACAULAY\n7. \"Cuando era niño, me dijeron que cualquiera podía llegar a ser Presidente; estoy empezando a creerlo\"-CLARENCE DARROW\n8. \"Creo que nuestra sociedad está dirigida por gente demente con objetivos dementes\"-JOHN LENNON\n9. \"Una broma al día aleja la correa de perro\"-JELLO BIAFRA\n10. \"Lo más hermoso del mundo es la libertad de expresión\"-DIÓGENES EL CÍNICO\n11. \"La sinceridad son mis credenciales\"-MALCOLM X\n12. \"La escuela pública es una escuela de obediencia, al estudiante se le enseña a aceptar la autoridad sin cuestionar, a respetar la autoridad simplemente por su posición\"-CHARLES REICH\n13. \"Es marca de la ignorancia moderna pensar que nos hemos vuelto progresivamente más inteligentes\"-THOMAS GOLDSTEIN\n14. \"Nadie se ha arruinado jamás subestimando el gusto del público estadounidense\"-H.L. MENCKEN\n15. \"El propósito fundamental del artista es el mismo que el del científico: enunciar un hecho\"-SIR HERBERT READ\n\nLos hombres están obligados a registrarse en el [collage: QUE SE JODA EL SERVICIO MILITAR] Sistema del Servicio Selectivo en un plazo de 30 días [collage: QUE SE JODA EL SERVICIO MILITAR] desde que cumplen los 18 años [collage: QUE SE JODA EL SERVICIO MILITAR]\n[collage: QUE SE JODA EL SERVICIO MILITAR] [collage: QUE SE JODA EL SERVICIO MILITAR] [collage: QUE SE JODA EL SERVICIO MILITAR]\n\n1. Por qué es importante registrarse.\nA través del registro, nuestro país mantiene una lista de nombres y direcciones de hombres jóvenes de 18 a 25 años para su uso en caso de una movilización. No es la reanudación del servicio militar obligatorio.\n\n2. Los beneficios potenciales. [collage: MUERTE]\nLas leyes federales y algunas estatales exigen que los hombres en edad de registrarse que soliciten ciertos beneficios (como ayuda financiera para estudiantes, empleo gubernamental y capacitación laboral) estén registrados en\n\n[collage: El Servicio Selectivo (está/no está) ... exento del requisito]. Además de estar sujetos a persecución judicial, no registrarse puede hacer que pierdan permanentemente la elegibilidad para estos beneficios, ya que los hombres no pueden registrarse después de cumplir los 26 años.\n\n3. Las posibles sanciones por no registrarse. [collage: MUERTE]\nLos jóvenes que sean declarados culpables de no registrarse pueden enfrentar multas de hasta $250,000, prisión de hasta cinco años, o ambas cosas.\n\n4. La forma rápida y fácil de cumplir. NO LO HAGAS\nSi no te has registrado, lee este folleto. Luego completa, ponle el franqueo adecuado y envía por correo el formulario de inscripción adjunto.\n\nSi este folleto no aplica para ti, por favor pásaselo a un amigo o familiar que pueda estar obligado a registrarse.\n\nActúa hoy.\nEs rápido. Es fácil.\nY es [handwritten: ¡ESTÚPIDO] ¡ESTÚPIDO!",
+      "3": "[collage: recortes de noticias y titulares, incluyendo: Breves de noticias de EE. UU. Titulares, ¿Los buenos cristianos hacen buenos vecinos?, haz una declaración a través del arte, COMPRO, LUEGO EXISTO, Policía castigado por conducir borracho, Adultos estadounidenses reprueban examen de geografía, se impone toque de queda en EE. UU., Multitud abuchea a Reagan, Democracia en peligro, prepárense para la apatía, partido religioso dañaría la política, Bush pierde la paciencia con la libertad, El énfasis de Reagan en el terrorismo, La idea de un republicano: pruebas de drogas, INCENDIO DESTRUYE HOTEL DE INDIANA USADO POR VÍCTIMAS DE FUEGO]",
+      "4": "[collage de varios breves de noticias y citas sobre la pena de muerte y estadísticas]",
+      "5": "[collage de recortes de noticias, fotos que incluyen a Nixon y Elvis, el titular 'El estilo estadounidense', y texto: 'USA TU MUNICIÓN MÁS PODEROSA' con un lápiz representado como una bala]",
+      "6": "Manteniendo la paz\n[dibujo de un oficial de policía golpeando a alguien en el suelo con una porra]\n(EL SIGUIENTE PASO PARECE BASTANTE OBVIO.)\nREVUELTA\nlas semillas de una revolución",
+      "7": "[collage: dibujo de un hombre con antenas, '¡COSAS EXTRAÑAS pasan aquí!']\n[collage: dibujo de Ronald Reagan en camisa de fuerza, 'PRESIDENTE DE LOS ESTADOS UNIDOS']\n[collage: puño sosteniendo un bolígrafo]\nEsto está demostrando ser la mejor arma defensiva en la lucha por los derechos humanos.\n¿Quién dijo que dos opciones son suficientes?\n[collage: 'El club de fans de Rudolf Hess busca ayuda']\n[collage: P y ¿Qué financia tu dinero?]\n[collage: BOICOT A BURGER KING]\n[collage: R y hongo nuclear]",
+      "8": "[collage: Patriotas viles Ollie y sus amigos fascistas]\n[collage: 1957 1987 JOE MCCARTHY - ¡AMERICA TE NECESITA! Programa conmemorativo del 30 aniversario Domingo: 3 de mayo de 1987...]\n[quote: 'Voy a postularme para presidente. Tengo todas las cualificaciones. Salgo en la tele. Soy actor. Y soy un mentiroso.' David Leisure, quien interpreta a Joe Isuzu en comerciales de TV.]\n[collage: foto de Ronald Reagan]\nAPOYEMOS LA GUERRA QUÍMICA.\n[collage: ¿Tonto amable o mentiroso crónico? ¿Genio o monstruo?]\n[collage: '¡ALGO ME DICE!' y dibujo de hombre y monstruos/animales]\n[collage: Róbate este examen de orina Luchando contra la histeria de las drogas en América Abbie Hoffman Con Jonathan Silvers]\n[collage: foto de Abbie Hoffman sosteniendo un plátano]",
+      "9": "Declaración Universal de Derechos Humanos\nConsiderando que la libertad, la justicia y la paz en el mundo tienen por base el reconocimiento de la dignidad intrínseca y de los derechos iguales e inalienables de todos los miembros de la familia humana,\nConsiderando que el desconocimiento y el menosprecio de los derechos humanos han originado actos de barbarie ultrajantes para la conciencia de la humanidad, y que se ha proclamado, como la aspiración más elevada del hombre, el advenimiento de un mundo en que los seres humanos, liberados del temor y de la miseria, disfruten de la libertad de palabra y de la libertad de creencias,\nConsiderando esencial que los derechos humanos sean protegidos por un régimen de Derecho, para que el hombre no se vea compelido al supremo recurso de la rebelión contra la tiranía y la opresión,\nConsiderando también esencial promover el desarrollo de relaciones amistosas entre las naciones,\nConsiderando que los pueblos de las Naciones Unidas han reafirmado en la Carta su fe en los derechos fundamentales del hombre, en la dignidad y el valor de la persona humana y en la igualdad de derechos de hombres y mujeres, y se han declarado resueltos a promover el progreso social y a elevar el nivel de vida dentro de un concepto más amplio de la libertad,\nConsiderando que los Estados Miembros se han comprometido a asegurar, en cooperación con la Organización de las Naciones Unidas, el respeto universal y efectivo a los derechos y libertades fundamentales del hombre,\nConsiderando que una concepción común de estos derechos y libertades es de la mayor importancia para el pleno cumplimiento de dicho compromiso,\nLa Asamblea General proclama la presente Declaración Universal de Derechos Humanos como ideal común por el que todos los pueblos y naciones deben esforzarse, a fin de que tanto los individuos como las instituciones, inspirándose constantemente en ella, promuevan, mediante la enseñanza y la educación, el respeto a estos derechos y libertades, y aseguren, por medidas progresivas de carácter nacional e internacional, su reconocimiento y aplicación universales y efectivos, tanto entre los pueblos de los Estados Miembros como entre los de los territorios colocados bajo su jurisdicción.\n\nArtículo 1. Todos los seres humanos nacen libres e iguales en dignidad y derechos y, dotados como están de razón y conciencia, deben comportarse fraternalmente los unos con los otros.\n\nArtículo 2. Toda persona tiene todos los derechos y libertades proclamados en esta Declaración, sin distinción alguna de raza, color, sexo, idioma, religión, opinión política o de cualquier otra índole, origen nacional o social, posición económica, nacimiento o cualquier otra condición.\nAdemás, no se hará distinción alguna fundada en la condición política, jurídica o internacional del país o territorio de cuya jurisdicción dependa una persona, tanto si se trata de un país independiente, como de un territorio bajo administración fiduciaria, no autónomo o sometido a cualquier otra limitación de soberanía.\n\nArtículo 3. Todo individuo tiene derecho a la vida, a la libertad y a la seguridad de su persona.\n\nArtículo 4. Nadie estará sometido a esclavitud ni a servidumbre, la esclavitud y la trata de esclavos están prohibidas en todas sus formas.\n\nArtículo 5. Nadie será sometido a torturas ni a penas o tratos crueles, inhumanos o degradantes.\n\nArtículo 6. Todo ser humano tiene derecho, en todas partes, al reconocimiento de su personalidad jurídica.\n\nArtículo 7. Todos son iguales ante la ley y tienen, sin distinción, derecho a igual protección de la ley. Todos tienen derecho a igual protección contra toda discriminación que infrinja esta Declaración y contra toda provocación a tal discriminación.\n\nArtículo 8. Toda persona tiene derecho a un recurso efectivo ante los tribunales nacionales competentes, que la ampare contra actos que violen sus derechos fundamentales reconocidos por la constitución o por la ley.\n\nArtículo 9. Nadie podrá ser arbitrariamente detenido, preso ni desterrado.\n\nArtículo 10. Toda persona tiene derecho, en condiciones de plena igualdad, a ser oída públicamente y con justicia por un tribunal independiente e imparcial, para la determinación de sus derechos y obligaciones o para el examen de cualquier acusación contra ella en materia penal.\n\nArtículo 11. (1) Toda persona acusada de delito tiene derecho a que se presuma su inocencia mientras no se pruebe su culpabilidad, conforme a la ley y en juicio público en el que se le hayan asegurado todas las garantías necesarias para su defensa.\n(2) Nadie será condenado por actos u omisiones que en el momento de cometerse no fueron delictivos según el derecho nacional o internacional. Tampoco se impondrá pena más grave que la aplicable en el momento de la comisión del delito.\n\nArtículo 12. Nadie será objeto de injerencias arbitrarias en su vida privada, su familia, su domicilio o su correspondencia, ni de ataques a su honra o a su reputación. Toda persona tiene derecho a la protección de la ley contra tales injerencias o ataques.\n\nArtículo 13. (1) Toda persona tiene derecho a circular libremente y a elegir su residencia en el territorio de un Estado.\n(2) Toda persona tiene derecho a salir de cualquier país, incluso del propio, y a regresar a su país.\n\nArtículo 14. (1) En caso de persecución, toda persona tiene derecho a buscar asilo, y a disfrutar de él, en cualquier país.\n(2) Este derecho no podrá ser invocado contra una acción judicial realmente originada por delitos comunes o por actos opuestos a los propósitos y principios de las Naciones Unidas.\n\nArtículo 15. (1) Toda persona tiene derecho a una nacionalidad.\n(2) A nadie se privará arbitrariamente de su nacionalidad ni del derecho a cambiar de nacionalidad.\n\nArtículo 16. (1) Los hombres y las mujeres, a partir de la edad núbil, tienen derecho, sin restricción alguna por motivos de raza, nacionalidad o religión, a casarse y fundar una familia; y disfrutarán de iguales derechos en cuanto al matrimonio, durante el matrimonio y en caso de disolución del mismo.\n(2) Sólo mediante libre y pleno consentimiento de los futuros esposos podrá contraerse el matrimonio.\n(3) La familia es el elemento natural y fundamental de la sociedad y tiene derecho a la protección de la sociedad y del Estado.\n\nArtículo 17. (1) Toda persona tiene derecho a la propiedad, individual y colectivamente.\n(2) Nadie será privado arbitrariamente de su propiedad.\n\nArtículo 18. Toda persona tiene derecho a la libertad de pensamiento, de conciencia y de religión; este derecho incluye la libertad de cambiar de religión o de creencia, así como la libertad de manifestar su religión o su creencia, individual y colectivamente, tanto en público como en privado, por la enseñanza, la práctica, el culto y la observancia.\n\nArtículo 19. Todo individuo tiene derecho a la libertad de opinión y de expresión; este derecho incluye el de no ser molestado a causa de sus opiniones, el de investigar y recibir informaciones y opiniones, y el de difundirlas, sin limitación de fronteras, por cualquier medio de expresión.\n\nArtículo 20. (1) Toda persona tiene derecho a la libertad de reunión y de asociación pacíficas.\n(2) Nadie podrá ser obligado a pertenecer a una asociación.\n\nArtículo 21. (1) Toda persona tiene derecho a participar en el gobierno de su país, directamente o por medio de representantes libremente escogidos.\n(2) Toda persona tiene el derecho de acceso, en condiciones de igualdad, a las funciones públicas de su país.\n(3) La voluntad del pueblo es la base de la autoridad del poder público; esta voluntad se expresará mediante elecciones auténticas que habrán de celebrarse periódicamente, por sufragio universal e igual y por voto secreto u otro procedimiento equivalente que garantice la libertad del voto.\n\nArtículo 22. Toda persona, como miembro de la sociedad, tiene derecho a la seguridad social, y a obtener, mediante el esfuerzo nacional y la cooperación internacional, habida cuenta de la organización y los recursos de cada Estado, la satisfacción de los derechos económicos, sociales y culturales, indispensables a su dignidad y al libre desarrollo de su personalidad.\n\nArtículo 23. (1) Toda persona tiene derecho al trabajo, a la libre elección de su trabajo, a condiciones equitativas y satisfactorias de trabajo y a la protección contra el desempleo.\n(2) Toda persona tiene derecho, sin discriminación alguna, a igual salario por trabajo igual.\n(3) Todo trabajador tiene derecho a una remuneración equitativa y satisfactoria, que le asegure, así como a su familia, una existencia conforme a la dignidad humana y que será completada, en caso necesario, por cualesquiera otros medios de protección social.\n(4) Toda persona tiene derecho a fundar sindicatos y a sindicarse para la defensa de sus intereses.\n\nArtículo 24. Toda persona tiene derecho al disfrute del tiempo libre, a una limitación razonable de la duración del trabajo y a vacaciones periódicas pagadas.\n\nArtículo 25. (1) Toda persona tiene derecho a un nivel de vida adecuado que le asegure, así como a su familia, la salud y el bienestar, y en especial la alimentación, el vestido, la vivienda, la asistencia médica y los servicios sociales necesarios; tiene asimismo derecho a los seguros en caso de desempleo, enfermedad, invalidez, viudez, vejez u otros casos de pérdida de sus medios de subsistencia por circunstancias independientes de su voluntad.\n(2) La maternidad y la infancia tienen derecho a cuidados y asistencia especiales. Todos los niños, nacidos de matrimonio o fuera de matrimonio, tienen derecho a igual protección social.\n\nArtículo 26. (1) Toda persona tiene derecho a la educación. La educación debe ser gratuita, al menos en lo concerniente a la instrucción elemental y fundamental. La instrucción elemental será obligatoria. La instrucción técnica y profesional habrá de ser generalizada; el acceso a los estudios superiores será igual para todos, en función de los méritos respectivos.\n(2) La educación tendrá por objeto el pleno desarrollo de la personalidad humana y el fortalecimiento del respeto a los derechos humanos y a las libertades fundamentales; favorecerá la comprensión, la tolerancia y la amistad entre todas las naciones y todos los grupos étnicos o religiosos, y promoverá el desarrollo de las actividades de las Naciones Unidas para el mantenimiento de la paz.\n(3) Los padres tendrán derecho preferente a escoger el tipo de educación que habrá de darse a sus hijos.\n\nArtículo 27. (1) Toda persona tiene derecho a tomar parte libremente en la vida cultural de la comunidad, a gozar de las artes y a participar en el progreso científico y en los beneficios que de él resulten.\n(2) Toda persona tiene derecho a la protección de los intereses morales y materiales que le correspondan por razón de las producciones científicas, literarias o artísticas de que sea autora.\n\nArtículo 28. Toda persona tiene derecho a que se establezca un orden social e internacional en el que los derechos y libertades proclamados en esta Declaración se hagan plenamente efectivos.\n\nArtículo 29. (1) Toda persona tiene deberes respecto a la comunidad, puesto que sólo en ella puede desarrollar libre y plenamente su personalidad.\n(2) En el ejercicio de sus derechos y en el disfrute de sus libertades, toda persona estará sujeta sólo a las limitaciones establecidas por la ley con el único fin de asegurar el reconocimiento y el respeto de los derechos y libertades de los demás, y de satisfacer las justas exigencias de la moral, del orden público y del bienestar general en una sociedad democrática.\n(3) Estos derechos y libertades no podrán en ningún caso ser ejercidos en oposición a los propósitos y principios de las Naciones Unidas.\n\nArtículo 30. Nada en esta Declaración podrá interpretarse en el sentido de que confiere derecho alguno al Estado, a un grupo o a una persona, para emprender y desarrollar actividades o realizar actos tendientes a la supresión de cualquiera de los derechos y libertades proclamados en esta Declaración.\nAdoptada por la Asamblea General de las Naciones Unidas el 10 de diciembre de 1948.",
+      "10": "[collage: RAPADOS y mano con tatuaje]\n[collage: foto de hombre mayor con sombrero de vaquero]\n[collage: recorte de periódico 'Ámalo o déjalo' sobre el servicio militar de la guerra de Vietnam y los manifestantes]\n[collage: foto de Ronald Reagan con camisa 'Trendy' junto a una motosierra]\nSOCIEDAD REDNECK\n[handwritten] Abajo a la derecha: El ex gran mago del Ku Klux Klan, David Duke, es candidato a representante de la parroquia de Jefferson, Luisiana. Actualmente al frente de la Asociación Nacional para el Avance de la Gente Blanca, Duke tiene una plataforma que incluye reducir la tasa de natalidad de los negros. La última encuesta muestra que Duke tiene buenas posibilidades de pasar las primarias.\n[quote: 'Me enorgullece decir que sigo siendo anticomunista.' - Ronald Reagan, tras reunirse con Gorbachov DIC. 88]\n[collage: foto de personas con armas]\n[collage: foto de multitud agitando sombreros]\n[collage: retrato de David Duke]\nRedneck del mes David Duk",
+      "11": "[handwritten] ESTA TIERRA ES TU TIERRA, ESTA TIERRA ES MI TIERRA...\n[collage: letrero 'PRECAUCIÓN PROHIBIDO EL PASO SITIO DE ELIMINACIÓN DE RESIDUOS DE CROMO']\n[collage: 'un Geraldo satánico' con cuernos y velas]\n[handwritten] Abajo: Descontento con su actual lugar de sepultura, el ex-presidente Abraham Lincoln fue visto en ruta a Graceland, donde planea descansar junto a su héroe de toda la vida, el Rey.\nEl genio maligno de Bush\n[collage: La cabeza de George H.W. Bush sobre un tanque militar]\n¿UNA NACIÓN MÁS AMABLE Y BONDADOSA?\n[collage: foto de Abraham Lincoln cargando un ataúd]",
+      "12": "MARTIN LUTHER KING, JR\n(16 de enero de 19 - 4 de abril de 1968)\n[collage: retrato de Martin Luther King Jr.]\nMás que un gran líder de los derechos civiles, Martin Luther King Jr. fue un hombre de una visión extraordinaria. Sus ideas de paz, protesta noviolenta y igualdad perduran incluso después de su prematura muerte.\nAquí están algunas de sus palabras:\n• Convertirse en los instrumentos de una gran idea es un privilegio que la historia otorga sólo ocasionalmente.\n• El motivo de lucro, cuando es la única base de un sistema económico, fomenta una competencia feroz y una ambición egoísta que inspira a los hombres a preocuparse más por ganarse la vida que por hacer una vida.\n• Una nación que continúa año tras año gastando más dinero en defensa militar que en programas de elevación social se está acercando a su muerte espiritual.\n• Solemos juzgar el éxito por el índice de nuestros salarios o el tamaño de nuestros automóviles, en lugar de por la calidad de nuestro servicio y relación con la humanidad.\n• La urgencia de la hora exige líderes de juicio sabio e integérrima integridad; líderes no enamorados del dinero sino enamorados de la justicia; líderes no enamorados de la publicidad, sino enamorados de la humanidad; líderes que puedan someter sus egos particulares a la grandeza de la causa.\n• No hay nada que exprese más la desobediencia civil masiva que el Motín del Té de Boston... Así que creo que estamos en buena compañía cuando rompemos leyes injustas, y creo que aquellos que están dispuestos a hacerlo y aceptar el castigo son los que forman parte de la salvación de la nación.\n• estos son tiempos revolucionarios. En todo el mundo la gente se está rebelando contra los viejos sistemas de explotación y opresión y de los vientres de un mundo frágil nuevos sistemas de justicia y igualdad... nuevos sistemas de justicia y igualdad están naciendo. La gente descamisada y descalza de la tierra se está levantando como nunca antes. 'el pueblo que andaba en tinieblas ha visto una gran luz'.\n• la esperanza de un mundo seguro y habitable recae en inconformistas disciplinados, dedicados a la justicia, la paz y la hermandad. Los pioneros en la libertad humana, académica, científica y religiosa siempre han sido inconformistas. ¡En cualquier causa que concierna al progreso de la humanidad, deposita tu fe en los inconformistas!\n• Tengo un sueño...",
+      "13": "[Imagen de collage de George Bush usando un casco] [Collage: ¿QUIERES VER ALGO REALMENTE LOCO?] [Ya no se les descarta como bichos raros] [CALIFORNIA EL PRECI] [BÚRLATE DE LA LEY] [Pee-Wee Herman se postulará para Presidente de EE. UU. en 1992 y de nuevo en 1996.] [Dibujo de Mickey Mouse con un cartel: DIOS HA MUERTO] [Siéntete cómodo con quién eres, dónde estás, qué vistes] [Cuadro de texto: Editores: Estoy hasta la coronilla de que todo el mundo nos ruegue que mandemos comida a los africanos pobres y hambrientos. Yo digo que al diablo con eso. Si esa gente no fuera tan perezosa y estúpida, y sus líderes no fueran tan corruptos, tendrían toda la comida que necesitan. Así que no les voy a mandar nada. — W.T., El Paso, Tex. / Vaya. Un verdadero humanitario. — Editores] [Dibujo de manos rezando] [La causa principal de la pérdida de cosechas.] [Foto de soldados armados en camuflaje]",
+      "14": "[Collage: El guion es el mismo] [Collage: Deportistas con libros] [Collage: Vende casi cualquier cosa por $28] [CONVIÉRTETE EN UN FLOJO SIN AGALLAS EN 2 MESES EXACTOS] [La pregunta más importante de la vida / ¿Entrarás al reino de los cielos?] [Software nazi / ARIERTEST] [Chica de otro mundo] [Radio Todo-Elvis / PREGUNTA A LOS EXPERTOS] [¿TIENES UNA IDEA?] [Dibujo/foto de Elvis] [Foto de soldados marchando / convirtiéndose en una herramienta] [Dos juguetes más que debes tener] [Fotos de misiles] [Dibujo de George Bush levantando un puño] [Cuadro de texto: \"Entendemos la importancia de tener el vínculo entre el padre y el hijo.\" — J. Dan Quayle Oct. 1988]"
+     }
+    }
+   }
+  },
+  "pt": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ]
+   ],
+   "done": {}
+  }
+ },
+ "requests_used": 9,
+ "updated_at": "2026-12-08T03:55:43+00:00",
+ "flags": [
+  "license: jurisdiction-ported license (us); check its terms"
+ ],
+ "screen": {
+  "hate": {
+   "found": false,
+   "reason": ""
+  },
+  "right_wing": {
+   "found": false,
+   "reason": ""
+  }
+ },
+ "notes": {
+  "es": {
+   "description": "Un fanzine político de corte y pega, liberal, de izquierdas y antiautoritario de 1988.",
+   "about": "Este fanzine liberal, de izquierdas y antiautoritario se publicó en El Paso, Texas, alrededor de octubre de 1988. Presenta collages de corte y pega, comentarios políticos, citas y recortes de noticias que reflejan las críticas sociopolíticas de finales de los años ochenta."
+  },
+  "pt": {
+   "description": "Um fanzine político de recortar e colar, liberal, de esquerda e antiautoritário de 1988.",
+   "about": "Este fanzine liberal, de esquerda e antiautoritário foi publicado em El Paso, Texas, por volta de outubro de 1988. Apresenta colagens de recortar e colar, comentários políticos, citações e recortes de jornais que refletem as críticas sócio-políticas do final dos anos 1980."
+  },
+  "fr": {
+   "description": "Un fanzine politique de type collages, libéral, de gauche et anti-autoritaire datant de 1988.",
+   "about": "Ce fanzine libéral, de gauche et anti-autoritaire a été publié à El Paso, au Texas, vers octobre 1988. Il présente des collages, des commentaires politiques, des citations et des coupures de presse qui reflètent les critiques sociopolitiques de la fin des années 1980."
+  },
+  "de": {
+   "description": "Ein liberales, linkes und antiautoritäres Cut-and-Paste-Politik-Zine aus dem Jahr 1988.",
+   "about": "Dieses liberale, linke und antiautoritäre Zine wurde im Oktober 1988 in El Paso, Texas, veröffentlicht. Es enthält Cut-and-Paste-Collagen, politische Kommentare, Zitate und Nachrichtenausschnitte, die die sozialpolitischen Kritiken der späten 1980er Jahre widerspiegeln."
+  },
+  "it": {
+   "description": "Una fanzine politica di collage, liberale, di sinistra e antiautoritaria del 1988.",
+   "about": "Questa fanzine liberale, di sinistra e antiautoritaria è stata pubblicata a El Paso, in Texas, intorno all'ottobre 1988. Presenta collage, commenti politici, citazioni e ritagli di giornale che riflettono le critiche sociopolitiche della fine degli anni Ottanta."
+  },
+  "ja": {
+   "description": "1988年の自由主義、左派、反権威主義的な切り貼り式の政治ジン。",
+   "about": "この自由主義、左派、反権威主義的なジンは、1988年10月頃にテキサス州エルパソで出版されました。切り貼り式のコラージュ、政治的解説、引用、1980年代後半の社会政治的批判を反映したニュースの切り抜きが特徴です。"
+  },
+  "zh": {
+   "description": "一本来自1988年的自由主义、左翼且反威权的拼贴风格政治杂志。",
+   "about": "这本自由主义、左翼且反威权的杂志于1988年10月左右在德克萨斯州埃尔帕索出版。它包含拼贴画、政治评论、引言和新闻剪报，反映了20世纪80年代末的社会政治批判。"
+  },
+  "ko": {
+   "description": "1988년에 발행된 자유주의적, 좌파적, 반권위주의적 오려 붙이기 방식의 정치 진.",
+   "about": "이 자유주의적, 좌파적, 반권위주의적 진은 1988년 10월경 텍사스주 엘패소에서 발행되었습니다. 오려 붙인 콜라주, 정치적 논평, 인용구, 그리고 1980년대 후반의 사회 정치적 비판을 반영하는 뉴스 스크랩이 특징입니다."
+  },
+  "ar": {
+   "description": "مجلد سياسي ليبرالي ويساري ومناهض للسلطوية بطريقة القص واللصق من عام 1988.",
+   "about": "نُشر هذا المجلد الليبرالي واليساري والمناهض للسلطوية في إل باسو، تكساس، حوالي أكتوبر 1988. وهو يضم ملصقات مقطوعة وملصقة، وتعليقات سياسية، و اقتباسات، قصاصات إخبارية تعكس الانتقادات الاجتماعية والسياسية لأسطح أواخر الثمانينيات."
+  }
+ },
+ "errors": {
+  "translate:pt:0": [
+   "2026-12-08T03:55:43+00:00 ValueError: Gemini blocked the reply (block_reason=None, finish_reason=RECITATION)"
+  ]
+ }
+}

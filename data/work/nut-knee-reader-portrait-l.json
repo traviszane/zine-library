@@ -1,0 +1,511 @@
+{
+ "id": "nut-knee-reader-portrait-l",
+ "status": "reading",
+ "started_at": "2026-12-08T03:47:07+00:00",
+ "entry": {
+  "id": "nut-knee-reader-portrait-l",
+  "title": "NutKnee Reader",
+  "maker": "Jerry Tananger",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "en",
+  "language_raw": "eng",
+  "year": "1991",
+  "date_raw": "1991-09-01T00:00:00Z",
+  "license": {
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "code": "by-nc",
+   "name": "CC BY-NC 4.0",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/nut-knee-reader-portrait-l",
+  "manifest_url": "https://iiif.archive.org/iiif/3/nut-knee-reader-portrait-l/manifest.json",
+  "page_count": 57,
+  "subjects": [
+   "Zine",
+   "DIY",
+   "‘90s transgressive humor-comix",
+   "photocopy",
+   "crude line-drawn comics",
+   "fake ads",
+   "religious and consumerist satire",
+   "gross-out humor",
+   "pseudonymous contributors",
+   "The Cove Coffee Shop",
+   "Correyville",
+   "Clifton",
+   "Ludlow Avenue",
+   "Hudepohl Brewing"
+  ],
+  "collections": [
+   "zines_inbox",
+   "zines",
+   "fav-henri_goena",
+   "fav-it_s_good"
+  ],
+  "description_raw": "NutKnee Reader (Portrait - High Resolution Version) This is it. Pure satire, creativity, silliness that knew no bounds. We could throw our ideas out into the world via zine. We would place them in hip record stores, mail them out to various scenesters, and hope against all odds it would get read and passed along. We were underemployed creatives shouting into the void of the 90’s.  A collection of zines produced and distributed in Cincinnati, mainly in Clifton in the early 1990’s. Ideas bounced around local Queen City haunts: The Cove, Submarine Galley, Keller's IGA, Mt. Storm to Riverfront Stadium. Westside to Eastside. What's inside: The Fundamentalist Reader — a satirical fake-religious/small-town publication \"edited\" by \"Dickard C. Matterly,\" parodying Christian-right pamphlets, tabloids, and local ad culture (fake plumber/evangelist ads, \"Super X-Mas\" store, corn-themed jokes). Rat Fancy — a mock pet magazine promoting rat-eating as a food trend, with a \"Sub Galley Gossip\" interview column and a \"Stickman\" comic strip. Coreyville’s Sub Galley bar (Submarine Galley) had one patron in the 1990’s who would bring in his pet rat. Recurring comics — \"Handy Pants\" (Victor Voyeur) and \"Flopping Wang the Touching Rabbit,\" absurdist strips following a hapless everyman and a rabbit with a touching fetish through record stores, department stores, and forest political rallies. Also \"Hacking Cat & Tumor Dog,\" a grim/gross parody of sentimental pet comics, and \"Lil' Sunshine,\" mocking psychedelic-hippie tropes. Confessional/gag pages — \"Real, True, Secret, Wicked, Naughty Confessions,\" \"Embarrassment Farm\" (fake hotline for drunken/humiliating stories), and \"7 Examples of Potty Psychology\" (dark toilet-training gag cartoons). Local scene references — ads and shout-outs for real and not-real Cincinnati spots like the Submarine Galley, The Cave (lounge/deli with body piercing nights) and WAIF 88.3 FM (beloved community radio (still on the air).. A \"Carl Lindner\" parody article — a fake tabloid exposé lampooning the real Cincinnati businessman owner of Chiquita Bananas and UDF ice cream shoppes.. Evil Dog Magazine excerpt (Winter 1994, Vol 1 Issue 4) — a more \"legitimate\" literary zine with poetry, fiction, and a travel piece, \"Travels in the Unholy Land,\" about visiting the Marian shrine in Necedah, Wisconsin and encountering far-right conspiracy material tied to the site. Closing pages reference a NutKnee-affiliated artist's submission appearing in Utne Reader (May/June 1992), shown as a collage \"Back Page\" of reader submissions.",
+  "flags": [],
+  "collected_at": "2026-12-03T21:24:30+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0000.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0001.jp2",
+   "width": 1190,
+   "height": 1540
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0002.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0003.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0004.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0005.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0006.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0007.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 9,
+   "label": "8",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0008.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 10,
+   "label": "9",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0009.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 11,
+   "label": "10",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0010.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 12,
+   "label": "11",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0011.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 13,
+   "label": "12",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0012.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 14,
+   "label": "13",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0013.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 15,
+   "label": "14",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0014.jp2",
+   "width": 1267,
+   "height": 1640
+  },
+  {
+   "n": 16,
+   "label": "15",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0015.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 17,
+   "label": "16",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0016.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 18,
+   "label": "17",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0017.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 19,
+   "label": "18",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0018.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 20,
+   "label": "19",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0019.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 21,
+   "label": "20",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0020.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 22,
+   "label": "21",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0021.jp2",
+   "width": 782,
+   "height": 1012
+  },
+  {
+   "n": 23,
+   "label": "22",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0022.jp2",
+   "width": 782,
+   "height": 1012
+  },
+  {
+   "n": 24,
+   "label": "23",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0023.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 25,
+   "label": "24",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0024.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 26,
+   "label": "25",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0025.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 27,
+   "label": "26",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0026.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 28,
+   "label": "27",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0027.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 29,
+   "label": "28",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0028.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 30,
+   "label": "29",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0029.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 31,
+   "label": "30",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0030.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 32,
+   "label": "31",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0031.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 33,
+   "label": "32",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0032.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 34,
+   "label": "33",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0033.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 35,
+   "label": "34",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0034.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 36,
+   "label": "35",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0035.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 37,
+   "label": "36",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0036.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 38,
+   "label": "37",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0037.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 39,
+   "label": "38",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0038.jp2",
+   "width": 1267,
+   "height": 1640
+  },
+  {
+   "n": 40,
+   "label": "39",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0039.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 41,
+   "label": "40",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0040.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 42,
+   "label": "41",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0041.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 43,
+   "label": "42",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0042.jp2",
+   "width": 1267,
+   "height": 1640
+  },
+  {
+   "n": 44,
+   "label": "43",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0043.jp2",
+   "width": 612,
+   "height": 792
+  },
+  {
+   "n": 45,
+   "label": "44",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0044.jp2",
+   "width": 1267,
+   "height": 1640
+  },
+  {
+   "n": 46,
+   "label": "45",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0045.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 47,
+   "label": "46",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0046.jp2",
+   "width": 1267,
+   "height": 1640
+  },
+  {
+   "n": 48,
+   "label": "47",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0047.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 49,
+   "label": "48",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0048.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 50,
+   "label": "49",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0049.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 51,
+   "label": "50",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0050.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 52,
+   "label": "51",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0051.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 53,
+   "label": "52",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0052.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 54,
+   "label": "53",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0053.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 55,
+   "label": "54",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0054.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 56,
+   "label": "55",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0055.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 57,
+   "label": "56",
+   "image": "https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0056.jp2",
+   "width": 1275,
+   "height": 1651
+  }
+ ],
+ "batches": {
+  "0": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is a self-published collection of underground comics, artwork, and local Cincinnati zines from the 1990s."
+   },
+   "topics": [
+    "Art & Comics",
+    "Politics & DIY"
+   ],
+   "vibes": [
+    "weird",
+    "funny",
+    "chaotic"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "San Rafael",
+    "country": "California",
+    "year": "1991",
+    "evidence": [
+     "page 2: 'San Rafael, California 94904'",
+     "metadata: '1991'"
+    ]
+   },
+   "facts": [
+    "NutKnee Reader is a collection of Cincy zines and articles from the early 1990s, published in the Clifton Kinko's (page 3).",
+    "It includes content from the Fundamentalist Reader, Rat Fancy, and Real, True, Secret, Wicked, Naughty Confessions (page 3)."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "1": "[Cover page: collage of various drawings, faces, and characters] [Text: NutKnee Reader]",
+    "2": "[Illustration of two smiling figures with text 'BEDWETTING' stamped in various orientations] repeated night after night ... after night...until you do something about it. Pacific Research International...the largest organization of its kind in the world...has helped solve the problem of chronic bedwetting for tens of thousands for over 18 years. Proof? Walter C. Alvarez, M.D., Professor Emeritus of the Mayo Clinic, recommends our educational program... and it has been fully researched and recognized by Joseph G. Molner, M.D., Master of Public Health. We can help your child, too, provided bedwetting is not caused by organic defect or disease. End the pattern of bedwetting in your home... mail coupon for full information... without charge. [Coupon box:] COMMENDED by PARENTS' MAGAZINE FOR USE AS DIRECTED Send this coupon for NEW free booklet, 'Is There A Solution?' No charge or obligation. PARENTS' NAME ADDRESS CITY COUNTY STATE ZIP PHONE CHILD'S AGE (enuretic must be over 4 yrs. of age) MAIL TO: PACIFIC RESEARCH INTERNATIONAL P.O. Box 90, Dept. CC-1 San Rafael, California 94904 Joseph G. Molner, M.D., M.P.H. & Assoc. Medical Advisors to Pacific Research International Pacific Research International, Ltd. 1968",
+    "3": "[Illustration of a naked winged creature] NutKnee Reader is a collection of Cincy zines and articles from the early 1990s, published in the Clifton Kinko's. - Fundmentalist Reader - Rat Fancy - Real, True, Secret, Wicked, Naughty Confessions Evil Dog excerpt: Evil Dog was an offbeat, experimental literary zine from Cincinnati. Two members of the NutKnee team had a couple of submissions in ED. https://www.citybeat.com/news/steve-libbey-12224456/ NutKnee editor, in a similar vein as the artwork in these zine, had a submission included in an issue of the Utne Reader.",
+    "4": "The FUNDAMENTALIST READER [Collage featuring mountains and people] \" A Show of Support for Christian Artists \"",
+    "5": "Handy Pants - Victor Voyeur [Drawings of a face and a character] I don't know what to do. I'm haunted by this damned Sensuality. NEVER FEAR... HANDY PANTS IS HERE! VICTOR VOYEUR Master of hobbies and crafts. Expert at the art of changing the subject. If there's anyone who can stop you from concentrating, it's Handy Pants! [Drawing of character holding money] Wanna look at my bubblegum cards? [Dialogue bubbles] Handy Pants you've got to help me!",
+    "6": "Handy Pants - Victor Voyeur [Drawings of a face and character with model airplane] Uh, no thanks. You see, I'm besieged daily by wicked, decadent thoughts. Do ya' like model airplanes? Well yes, I mean, I'm a little confused. Wanna' watch 'Star Trek The Next Generation?' Huh? Uh, OK, I gotta go home now. Bye! Hey, that might be fun! What the... I think I'm Cured! Thanks, Handy Pants! Connie Sez, \"Make sure you have enough light to read by which to read.\""
+   }
+  }
+ },
+ "synthesis": null,
+ "translations": {},
+ "requests_used": 6,
+ "updated_at": "2026-12-08T03:49:09+00:00",
+ "errors": {
+  "read:1": [
+   "2026-12-08T03:49:09+00:00 RateLimitError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+  ]
+ }
+}

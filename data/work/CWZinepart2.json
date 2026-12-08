@@ -1,0 +1,305 @@
+{
+ "id": "CWZinepart2",
+ "status": "translating",
+ "started_at": "2026-12-08T04:06:59+00:00",
+ "entry": {
+  "id": "CWZinepart2",
+  "title": "C.W. Zine item 2",
+  "maker": "KM",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "en",
+  "language_raw": "English",
+  "year": "",
+  "date_raw": "",
+  "license": {
+   "url": "http://creativecommons.org/licenses/by/4.0/",
+   "code": "by",
+   "name": "CC BY 4.0",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/CWZinepart2",
+  "manifest_url": "https://iiif.archive.org/iiif/3/CWZinepart2/manifest.json",
+  "page_count": 10,
+  "subjects": [
+   "#zine #brisbane #independend newspaper #underground #music #social history #griffith alumni #work and liesure #bachelor of arts #journalism #master of IT #australiana #free flow"
+  ],
+  "collections": [
+   "zines_various_music",
+   "zines"
+  ],
+  "description_raw": "Zine from Brisbane, February 2017-ongoing.",
+  "flags": [],
+  "collected_at": "2026-11-30T17:03:07+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/CWZinepart2%2F34Pastazine_jp2.zip%2F34Pastazine_jp2%2F34Pastazine_0000.jp2",
+   "width": 4959,
+   "height": 7017
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/CWZinepart2%2F34Pastazine_jp2.zip%2F34Pastazine_jp2%2F34Pastazine_0001.jp2",
+   "width": 4959,
+   "height": 7017
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/CWZinepart2%2F34Pastazine_jp2.zip%2F34Pastazine_jp2%2F34Pastazine_0002.jp2",
+   "width": 4959,
+   "height": 7017
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/CWZinepart2%2F34Pastazine_jp2.zip%2F34Pastazine_jp2%2F34Pastazine_0003.jp2",
+   "width": 4959,
+   "height": 7017
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/CWZinepart2%2F34Pastazine_jp2.zip%2F34Pastazine_jp2%2F34Pastazine_0004.jp2",
+   "width": 4959,
+   "height": 7017
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/CWZinepart2%2F34Pastazine_jp2.zip%2F34Pastazine_jp2%2F34Pastazine_0005.jp2",
+   "width": 4959,
+   "height": 7017
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/CWZinepart2%2F34Pastazine_jp2.zip%2F34Pastazine_jp2%2F34Pastazine_0006.jp2",
+   "width": 4959,
+   "height": 7017
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/CWZinepart2%2F34Pastazine_jp2.zip%2F34Pastazine_jp2%2F34Pastazine_0007.jp2",
+   "width": 4959,
+   "height": 7017
+  },
+  {
+   "n": 9,
+   "label": "8",
+   "image": "https://iiif.archive.org/image/iiif/3/CWZinepart2%2F34Pastazine_jp2.zip%2F34Pastazine_jp2%2F34Pastazine_0008.jp2",
+   "width": 4959,
+   "height": 7017
+  },
+  {
+   "n": 10,
+   "label": "9",
+   "image": "https://iiif.archive.org/image/iiif/3/CWZinepart2%2F34Pastazine_jp2.zip%2F34Pastazine_jp2%2F34Pastazine_0009.jp2",
+   "width": 4959,
+   "height": 7017
+  }
+ ],
+ "batches": {
+  "0": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "Self-published personal zine covering music, diary entries, and politics."
+   },
+   "topics": [
+    "Music & Punk",
+    "Personal & Diary"
+   ],
+   "vibes": [
+    "chaotic",
+    "earnest",
+    "funny"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "Brisbane",
+    "country": "",
+    "year": "2017",
+    "evidence": [
+     "metadata: Zine from Brisbane, February 2017-ongoing."
+    ]
+   },
+   "facts": [
+    "The author wrote a letter to President Donald Trump and North Korea (page 2).",
+    "The author discusses mental health, anxiety, and ADHD in a journal entry (page 4).",
+    "There is a discussion about Japanese hardcore punk bands like GISM and The Comes (pages 5-6)."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "1": "[Cover page with collage elements and photos]\n34\nCROSS LINES\n[Collage: F book comments build portfolio for Maximum Rock And Roll, But We Get There First!]\n[Collage of a packet of ribbed penne pasta]\nWHAT GIVES YOU THE RIGHT? Talk 2 world leaders\n[Collage: small photo of a building under clouds]\n[Collage: black and white moon]\nSHOOT FOR THE MOON, LAND IN THE GLITTER\nSTILL ALRIGHT",
+    "2": "POLITICAL CORRESPONDENT\n\nBouyed by my correspondence via facebook with Mark Latham, I decided to set my sights higher than an ex opposition leader turned somewhat of a pariah/darling of dying commercial mass media (or at least I hope they are not as powerful anymore, and I am not just deluding myself as a sheltered little yuppie culturally bougoisie leftist piece of shit).\n\nI tried my hand at something like diplomacy, though I don't like to use that word because it sounds all clever and manipulative and you know, political, and i'm not that sophisticated. In fact, this idea to write to world leaders came about when I was enjoying a north korean dancing video, very earnestly, and I saw some presumptuous comments doubting that the Koreans really enjoyed themselves. I started to rtply, and thought, why waste these beautiful sentiments I have on the cesspit of youtube comments sections? Why not send it off to the people... Ah I mean, to some neglected spam-filled inbox manned by frazzled interns and robots and I dunno take a look if ya want\n\n[Illustration 1: thanks for image duck duck go, photo of North Korea delegation and Donald Trump]\n\n[Illustration 2: Julie Bishop in South Korea]\n\n[Photo: Winston Peters in North Korea? Courtesy stuff dot co]\n\nDear Hon. Julie Bishop MP and Right Hon. Winston Peters MP, Forein Affairs Ministers of Australia and New Zealand respectably,\n\nI would like to notify you of letters sent to President Donald Trump and the People of the Democratic People's Republic of Korea this evening.\n\nI have taken it upon itself to offer an opinion as a young citizen of Australia and a New Zealand citizen by descent. If the letter is taken notice of, then it will be in your interests to have known about it beforehand, perhaps.\n\nRegards,\nKaty\nC.W. Zine\n\nDear President Donald Trump,\n\nI saw the video that you showed to Kim Jong-Un and was viscerally, superficially impressed and have not thought a lot about it in depth. I would like to say thank you for the great video and my Dad is a big fan of though neither him nor I would like if you were to grab me by the pussy.\n\nI thought I would show you a letter I wrote to North Korea and send via the email listed on their travel application forms. It came about spontaneously as I was commenting on a video on YouTube.com, a great creation of the United States. I hope that it may aid in your diplomacy efforts with that Korean nation as it is in the same generous spirit of your video. Be wise, I will pray for you.",
+    "3": "The letter will be pasted in an email immediately following this.\n\nSincerely,\nKaty\nC.W. Zine\n\nAppreciative reflections on your mass dances\nkorea@korea-dpr.info\nTo the People of the Democratic People's\nRepublic of Korea,\n\nThis is what I say to people who say these North Korean dancers in YouTube videos are only pretending. We don't know exactly how they feel. How do you know what disingenuous, fearful, indecisive fakery feels like? Do you imagine you can empathise with these people? If you do, how have you felt this way in the West?\n\nI suppose some might not like it and others might embrace it, having no option but to enjoy each other's company. I'd bet that there's at least one person there who's AT LEAST as happy as the happiest Westerner, and one person who's AT LEAST as much in despair as the unhappiest Westerner. We've got a lot of options but it dulls the emotions a bit or makes them fickle, I reckon.\n\nDo you think they're idiots who can't see that there's no POINT in being anxious, or in trying to show off and be above the crowd with try-hard moves or social anxiety? Some of em are like school kids, you see, probably a bit skeptical innately or afraid of punishment but no more fake than most of you are. Sure, there are unlikely to be any great feats of human creativity and the benevolent human spirit but what's, say, America put out recently that you can really BELIEVE in? But hey, maybe you can disregard this as NORTH KOREAN PROPAGANDA from some university student systematically picked out for her language talents, who has studied the great works of American writers and used their schtick against them. Believe what you like.\nHave a nice life. Personally, I'd love to dance with these North Koreans! Unspoiled, as good as any friend you could make. I wouldn't know how to fuck them over as a dumb ADHD young woman and they wouldn't know how to fuck me over having their economic lives planned. Most\n\nof em at least, I don't doubt their ingenuity - especially when you have years and years of practice in a high-school-like environment and become an adult there. Who knows what goes on there? North Korea! We think about you beyond surface appearances and find you incredible. Please teach the world what you know best and allow us to see what we can't see. You are an exceptional nation with no other people like yourselves. I can see what is different and document it but only you can feel and know the things that North Koreans know.\n\nSome of what you have looks like, to the superficial and vain person, as a cheap and outdated copy of what the West has in abundance and has changed over many years of material prosperity. But I see that some of what you have is what the West can only hope for in great numbers as the poor yearn for your equality and talents. So many people in 'the West', or in South Korea, have given up on themselves because they can never find the great faith and friendship they are looking for no matter how hard they try and work hard to be good and talented like your dancers at the Mass Games. There are always small differences that come between people in 'the West' and in South Korea that make us feel that there is something not good enough about us, or even about the innocent children who are killed with guns in America by lonely young men.\n\nWhat you are rich in is a spirit of feeling good enough for each other and for society at large. It is only your nation but it is not only you, but the rest of the world who wants to feel as good as so many of you can. Perhaps you don't know how good you feel, as many of us don't realise our school days were until we discover capitalism and the insecurity of changing economies and power struggles. But I'm sure that many of you know enough to see that you have something to share. Other countries may want to dominate and exploit you by putting a cheap price on your hard work and using it for their own private riches, that will not even make themselves truly happy. You have been protected from that. There will come a time when you will need to show others across the world like yourselves what you can do to achieve true happiness.",
+    "4": "How you will do this will be in a spirit of true friendship and camaraderie that comes from fully knowing each other and getting to know yourselves in a way that you have never known before. Like a student learns they have been watched by teachers in ways they never knew, you may become conscious of how others around the world have looked at you and felt about you. They may have felt themselves to be superior or they may have felt themselves to be superior or they may have feared your greater intelligence. Either way, or in both realities, you will have something unique to offer to the world. You will have much to celebrate and make the world better.\n\nSincerely,\nKaty\nC.W. Zine, Australia and New Zealand\n\nSent with ProtonMail Secure Email.\n\nhttps://www.youtube.com/watch?v=Qzr0OuAKXrc\n\nMental halth jurnal\n\nDay one\n\nI have woken up but not sue if I am woke (urghh am I kool enough to say the slang)\n\n(i guess not if i think that but fuck em, juvenile clickbait)\n\nis 12 about, n my compooter is fresh install so dunno wot tyme.\n\nI read some face books which\n\nDa y too\n\nI napped, ate not stale wheat bix but canned pineapple that I didnt grow, a multuivitamin tablet I got iff the cincotta chemist, and organic toast with olive oil sprayed on it and vegemite low sodium, a teaspoon I remembered and ate later as a supplement,\n\nI read some things I googled, and some good quotes. It sounded a bit like things I heard before I was depressed and unoccupied\n\nDsay three\n\nI dnt honestly care and whethher im an arsehole or liberate from normal cares or if im ill dunno\n\nDay 4\n\nWell im NOT gonna explain it all if in\nDEPRESSED or ANXIOUS or PARANOID (HA LIKE ID GIVE AWAY IT ALL WOT IM PLANNUING UNLESS U MY BFFS OR oh u kno im bs-ing or could ask me u kno who u r;)\n\nIS FUTILE I mean, my inclination is to write/confess it all like a scientist, but then I think, WHO am I writing for here?\n\nDay 4\n\nYou know, this is a mild depression and mild anxiety and adhd journal.\n\nYou know, why do I bother? can't I just go do something, you know?\n\nWell for me personally, I do happen to feel I can talk about something other than my self rteferential mind.\n\nThat, was,\n\n1. Western Sydney rap i'augeht on to 6 years after youtube uploading, 2. my new furniture arrangement and computer fixes, 3. An actual overview of the possible effects of alcohol and psychostimulant use, referencing scientific open access journals 4. fark, an analysis of why what I am doing here is IRRATIONAL because I could be um, um, um, typing up the NEW BIBLE or,\nouch, my chest hurt..\n\nI AM TOO YOUNG TO DIE FOR MY WORK.\n\nIf I went to a doctor, they'd tell me ANXIETY is my biggest, most likely affliction and to just bear what is probably indigestion. I mean, if stimulants made your heart stop, with all this meth panic, d'have prime time ads telling you METH MAKES YOU DROP DEAD or something. OR MAYBNE THEY WOULDN'T. It's a weird, weird world. TOO MUCH MDMA",
+    "5": "MAKES YOUR HEART GO AWAY. TOO MUCH WEED MAKES YOUR BRAIN FEEL SOMEWHAT IN NEED. I dunno. Drugs do give you an idea of how FAR IN DESPERATION people go, though, kids – because you see how AMAZING people are, but, they have sometimes elaborate self-medication just to get to the point where you kids ALREADY KNOW and FEEL.\nAnd THE BIBLE ITSELF says that you must be like the LITTLE CHILDREN to enter the Kingdom of Heaven (of Love) and that the spiritual truths are hidden from the wise and learned, are revealed to the idiots – the laid back tradies, the kids, those who see that they can't just get a lot of money and guarantee mental health and the respect of their children with it.\n\nDAY FIIVE\n\nWell, im sittin here feeling a little heavier in the chest area and, well I dunno now. I'm an ok person, not really doing all I can for the betterment of humanity, not really having much perspective driving me to move beyond bullshit spoiled privilege any class self absorbtion...\n\nWell I could be physically ill, with diahhreah or just muscle strain or who knows what.\n\nSCABBED OFF FACE BOOK: AMERICANS TALKING ABOUT SOME JAP HARDCORE STUFF\n\nJoan D.T. Still confused that you consider gism to be a bad band\n\nConnie V. along with the comes they are easily the most nonsensically \"overrated\" jp hardcore bands, but they are both great. i like them both but you know i hate metalpunk crust crap that claims to be influenced by it but doesnt get or include any of the humor or creativity. just write discharge songs and throw in a fast guitar lead and apparently its gism influenced. maybe compare it to the descendents or something, every band that claims to be influenced by them is awful but they are a good band\n\nConnie V. same goes for a lot of other jp hardcore like ghoul and lip cream. all the bands\n\nthat claim to be influenced by them just end up sounding and dressing like the exploited Manage\n\nConnie V. cite this band as an influnce if youre in a crappy crust band without a creative bone in your body but want to sound cool:\n\ni think i read pitchfork compare krimewatch to the comes and it made me sad\n\nin other words sorry gism is a good band, there has never been a good band that claimed to be influenced by them\n\nyep i wrote all that bullshit\n\nbtw can i do record reviews for mrr ;)\n\nJoan D.T. Connie Voltaire it seems like yr big beef is with people who refer to them instead of the bands themselves then. people who compare GISM to other bands really don't know much about the wild trajectory their career took. Yeah, Detestation is their most popular release but they are also responsible for the total fuckery that is SoniCRiME Therapy (which I enjoy just as much as, if not more, than Detestation). So don't compare someone to GISM unless they also have a really wide range of sounds. It's also not surprising that so many critics bring up bands like the Comes when referring to modern bands either. It certainly sounds hipper than comparing it to a UK82 band and may also be more recognizable to the p4k population. But the resemblance between some early Japanese hardcore and UK82 is really apparent bc Japan pulled a lot from acts like Chaos UK, yknow?\n\nJoan D.T. Wow I have too many thoughts about this\n\nConnie V. i dont rly agree with that last sentiment. lots of bands loved crass/discharge imagery but they made it their own in terms of what they played i think with a few exceptions. like chaos UK didnt put out an LP until 83 right? the comes is a prime example having formed in 81. when i think about true \"early\" jp hardcore it all stems from bands formed and that performed before UK82 was even a thing. i personally cant tihnk of any jp hardcore up until maybe 85 that",
+    "6": "bears any resemblance to UK crust/uk82. discharge is a different story though, or the other clay records releases. i hope that I wouldn't be capable of disliking uk82 and crust while liking music that sounds that similar, at least... maybe I do, I dunno. I tried listening to early chaos uk and found it incredibly boring. i wish people\nwouldnt make those comparison unless they were warranted because it denigrates those bands great legacyyyyyyyyyy!!!!!!!!!!!! (hahahuehheh)\n\nANYWAY, yes, I don't have a problem with JP hardcore, even the later super metal sounding stuff (MAN is a great album, i had a long thrash metal phase after all), but bands that try to ape them drive me nuts.\n\nConnie V. ty for the chat :)\n\nJoan D.T. Connie Voltaire I agree that I wasn't right about every early Japanese band, but I still think that some early Japanese bands (more the Kyushu scene shit like Gai) are strongly influenced by UK82 (Disorder started releasing music in 81). But yeah Discharge influence can never be under-stated either\n\nConnie V. Gai in particular i wouldn't compare with UK82, they also formed in 1981, though they definitely went on to rip off their visual style. The reason I wouldn't compare them in particular is their sense of humor, the fact they started as and then became the Swankys, and even while they were Gai they had a lot of comedic songs and fucked around a lot (compared to the hyper serious style of discharge/disorder). sorry to nitpick again. that could just be me.\n\nI never thought of disorder as UK82 or crust, to me they were first wave d-beat sort of? if that's a thing. Like they were the sister/brother band to discharge or something. You can make some pretty direct comparisons between them and some early JP hardcore but I would also say you could make those exact same comparisons to discharge, or maybe I would say I think of disorder as just as much a discharge \"ripof\" band as I do The Clay (note there are some laughin nose tracks from 82 that are clearly based on disorder songs specifically but idk if thats worth making a major distinction between the\n\ninfluences either). If, when you say UK82 you are referring to disorder or discharge or some of the bands that proceeded what I think of as UK82 (the exploited, vice squad, riot city records) that's a different story. maybe we just have different ideas of what UK82 is/means.\n\nSomewhat separately, regardless of if JP hardcore is influenced by UK82 specifically or just discharge contemporary/style groups specifically, I think it is much better and fuses in a lot more unique influences (typically). What I feel is always grossly understated is the influence the japanese punk scene of 77-80 had on the japanese hardcore scene. While jp hardcore always liked to use UK style visuals, the music, to me, is always much more easily linked back to typhus, then to or alongside the Stalin (Tam being in both groups), and further and further back to friction, 8 1/2, mirrors, star club, etc. the fact the insane absolute weirdo that was Tam (and tsunematsu masatoshi before that) gets glossed over so often to make chaos uk comparisons is tragic!\n\nthose are my #thots\n\nA strange presentation\n\nA much anticipated uh... haute couture? no, cabaret - yes! Vaudeville was the word I was thinking of, it was vaguely predicted and, I was to perhaps preach the gospel and bring all kinds of people from all subcultures and persuasions along. I had been extensively told about one act, which was to bring together bad poetry from different corners of the internet from Craigslist to i dunno, to on one powerpoint presentation, with an emphasis on Tumblr. This project spanned in my mind as being one approaching scientific rigor (rigueur?) and a scale of research and innovative infographics to unlock the overall God-like, eagle-eye perspective of the internet and society that data masters might have. But instead we are in the thick of it and what is there (the poetry) mutated into something more fucked - \"I got a bunch of people in Columbia to read the tumblr poems\". Why are THEY doing that for YOU, Sam? I pictured one of those shitty freelance sites where you can sort of just round em up, get the lowest bidders, and subject them to reading some 15 year-olds sexual"
+   }
+  },
+  "1": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is an independently produced music and culture zine featuring personal writing, scene reports, and DIY formatting."
+   },
+   "topics": [
+    "Music & Punk",
+    "Personal & Diary"
+   ],
+   "vibes": [
+    "gritty",
+    "chaotic",
+    "earnest"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "Brisbane",
+    "country": "",
+    "year": "2017",
+    "evidence": [
+     "metadata: \"Zine from Brisbane, February 2017-ongoing.\""
+    ]
+   },
+   "facts": [
+    "Page 7 mentions Audiopollen Social Club Vomit Cabaret events.",
+    "Page 8 features mentions of acts like D-Max, Matt Kennedy, and Glen Schenau.",
+    "Page 9 discusses a USSR post punk video and mentions Kino.",
+    "Page 9 includes a public service announcement about saving YouTube videos and local networks."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "7": "fantasies, so that a room of Australian\nmanchildren and womanchildren can laugh at the\ndisjuncture between their accents and the\ncontent, or their own hulmiliation. BUT how\npresumptuous of me to speculate about all that,\nbecause, I am sure one person involved had a\nColumbian friend who did it voluntarily.\n\n[photo of a band performing on stage in a dark venue]\n\nYou have to suspend judgment at these\nAudiopollen Social Club Vomit Cabaret events.\nThat's the pleasure and displeasure of it.\nOrdinary value judgments do not apply.\nThe sickly sweet to the point of being offensive\nact had a song called \"I'm an asshole (inside the\nbody of a nice guy)\"\n\nTHE HAUNT OTHER FRIDAY\n\nMATT K\n\nHe played the songs good by himself but some of\nthem sadder sometimes. There was a new song\nabout drinking with a friend and not being able to\nstop it all going on for days. It was good but a bit\nsad, i would rather feel sad about getting a\nparking fine out front of my house. Great song\nthough.\n\nThere was a thought about the show tonight that I\nwas going to wriite but I forgot, good. I mean\ngood that the things I remember are drum\nmachine dancing and pool balls, billlard ballls I\nmean, going everywhere. I can hit them really\nhard when I go, 'bang bang bang' with no regard\nfor colour or dignity of rules.\n\nAnyhow, i'm back home listening to spazzy\namerican rock music that i couldnt put on at a\nparty because it's no in-between - either\nbackground music, a wildest dance partty/mosh,\n\nroad trip, or sitting alone. Couldn't think of\nanything with a music video to put on for the\nyoutube party, which youtube picked The\nScreamers for and then Glen put the Germs on.\nPretty sick. Hailey was skeptical of all the videos\ntoo - like what do they know about brutality?\nAnd is this other TV one real brutal mosh pit? Oh\nit is real. Or there's something called 'actuality'\nand 'reality' it was said. Or, what matters is YOU\nbelieve in it.\n\nOh, I remembered the little epiphany I had; I\nthought I had figured out the paradox of Matt\nKennedy. Lonely music that is happy. I mean I\nalways knew it meant, exorcising your loneliness\nto a group of people who all shared it a bit, so the\nwhole group can have fun and maybe even feel\nbetter than the people who didn't share it in the\nfirst place, but the profundity of that sort of hit\nme a bit.\n\nObservations of the Big Lez Show part 2\n\nAgain, there are virtually no women. Big Lez\nmentions them once, suggesting that buying a\ncase of beer, winnie blues and inviting some\nchicks around is a better use of $70 than an Xbox\ngame. \"You don't have any chicks Lez\". \"Well\nyou don't have any games for your Xbox\".\n\nReminds me of what I just wrote about Matt\nKennedy, except that Matt's girl or female\nreferences are emo. And in later albums the love\nstuff just becomes talking about loneliness and\nthe city in general. It's really the same thing\nthough, mentioning girls but it's not about 'girls'\n(do girls exist? A woman is made, not born, said\nSimone de Beauvoir) but both girls and boys\nsinging nice songs together and taking refuge\nfrom scary things like choomas and gentrification\nalienation. And having a bit of fun, right.\n\nI kepe thinking about stuff like cracking my neck\ninto place and needing to loosen up body so I\nguess that is a sign I should do those things\ninstead of writing, but you know, sometimes\nwhen your sick it's trying harder by\nperservering has um a kind of um um um um um\nI should keep writing um and give up, that's\nsmart. Hmhjmmmmh yeah seeyas",
+    "8": "See, i'm seitching between Big Lez Show and\nMatt Kennedy for no ral reason except that I\ndidn't finish the last article and it's conveinient to\ntie them together, maybe, you know, why not, if I\ncan?\n\nAw yeah and I dunno if this is in reference to\nKitchen's Floor exactly -well it might be,\nvaguely, like the songs with dirnking n Die\nBefore Dawn n all that... Urgh you know maybe\nim escaping that Matt K sounded more sad and\nsensitive and complicated and less shouty at this\nlast night show ah, i don't WANT to exist here\nand feel bad for ya Matt, even though I kind of\ndid so badly - wanted to be n song, worshiped\nlike a narcissist perhaps, or an inverted narcissist\n- um, um um um....\n\nD-MAX\n\nWow, first show? Drum machine, a bass\nrecording, a gutarist and a venting Declan in\nthose drawn-out disgusted vocals. This act is\nnamed after Isuzu D-max utes btw. He wears a\nshimmery gold shirt. And the lyrics remind me of\nSex Tourists but less airily detached. Him,\nMitchell and Shan sort of similar vocals.\n\nHave to say I enjoyed it heaps cause you could\ndance it and it was also pretty down. Like,\n(sorry Samantha, I keep repeating this) a techno\nNirvana. If Cobain had a job and an honest\ngirlfriend, and said DRUUGS.\n\nGlen Schenau\n\n[photo of a person sitting on the floor with a guitar in a room]\n\nGlen just going whacko at the Cacko, flying\nguitar, shoes, and a member of th3e audience\nstanding right at the front scrolling through\n\nmessenger on his phone while the others stand\nand watch him sing. He had new songs too.\n\nBIG LEZ SHOW OBSERVATIONS PART 2,\nATTEMPT 2\n\nI was biased. I thought it was a cool show and I\nwanted to make Lez and friends righteous.\nBecause they're the cool guys and have heaps of\nfun and I want it.\n\nAn epiphany I had when thinking about Clazzo's\nmistake was that, could not those god damned\nprinces of Kingdom Cum have stopped him\nthen? Before he made that mistake in their\nsociety that they and their Dad ruled? They were\neither idiots or deep down wanted plain\ndestruction, maybe. KINGDOM CUM ha. Is it\nthat the best thing they could do with their\nprivilege was to take the furthest shittiest human\n(Kingdom Cumian) nature to it's extreme to\ndestroy the Kingdom? The best thing in their\nconsciences? Wait, that doesnt make sense. The\nbest thing in the sincerity of their free will and\nstupid excessive freedom?\n\n\"Destroy the Kingdom and I will raise it up in\nthree days\".\n\nWOMBAT, SKEAMO FT. NTER, ETC.\n\nWhat do you get when you try to find the realest\nthing and that reality is a pile of shit, and you\nstay so real you can't imagine a way out of it?\nSame streets, over and over (sounding like a\nKitchen's Floor song). You get really articulate,\nlike a scientist plunging your own depths, a\nsocial scientist, like you're in the USSR. Hip\nhop's got a very inflexible sort of aesthetic,\nsharp, ugly, jarring, cut off from history except in\nlittle snippets and cuts, samples, like your\nbookshelf books or your sponsor kid pictures. No\ncushiony story about it all. Ah what am I talking\nabout?\n\nAnyhow this Western Sydney rapper has gone\nthe way to the bottom to get to the top, and it\nmakes sense in a biblical sense (first shall be last,\nlast shall be final) and a poetic sense, but you\nhave to be a bit concerned for him. Look up the\nvideo and look into his eyes, any of em, Black\nSheep, when words fail, music speaks, Whipper",
+    "9": "Snapper, real tragedy but incredibly strength,\nterrible methamphetamine strength but strength\nnonetheless, that lets him rhyme like that. No wl\ndon't want any copycats, I feel like it's valorising\nthose lifestyles but you know the derros have\nexisted since industrialisation and urbanisation of\nworking masses, if you have a few minutes\nhistory lecture in you.\n\nThese rappers (and punk bands and Kitchens\nFloor and myself to an extent) are doing you a\nfavour by describing their little part of the rat\nrace rat cage to you find company and also\nask, can YOU know any better? Can we convince\nyou to have a heart, and then use this brain to use\nall the info fed into it with this music, these cold\nhard facts of human experience, to act better,\nthink better, in whatever role you've been given\nor made for yourself in society?\n\nI PRAY TOWARDS SYDNEY?\n\nMy holy music is Les Rallizes Denudes\n\nI saw this on someone's facebook, they are a nice\nperson. It is poetic calling on the vision of a state.\nWhat do we call on if 000\ndoesn't cut it? Centrelink doesn't\npick up? Have to dream a bit,\nlike the Muslim people.\n\nWhy do you not pray in any\ndirection? that's what I have\nheard a Muslim ask. Well, we\npray for the kingdom of love -\nwho/which is God.\n\nবিপদে আপদে, অধিকারে\nফোন করি, রাষ্ট্রের নম্বরে।\n\nIn Danger, in the rights\nLet's call, in the state's number.\n\nКино - Дальше действовать\nбудем мы!\n\nKino - Dalshe deistvovath budem moi\n\nWe can't stop watching this USSR post punk\nvideo. It's like a soviet mirror of Brisbane in\nrecenter years, with the haircuts and how they\n\ncarry themselves, but poppier and with the tones\nof some old knowing Babushka, some kind of\nstrange wisdom or witchcraft, I don't know. It's\nall sepia, 1980s. It's like if Glen and the Goon\nSax and xNoBBqx did a song together and\nfilmed a video in Chinatown carpark on VHS and\nthen left the film to rot under the house and then\ntransferred to digital, and then forgot about the\nwhole thing till a few years later.\n\nPUBLIC SERVICE ANNOUNCEMENT\n\nYoutube videos disappear gradually. Please save,\nso we may share them all. Save your blogs, your\nphotos, archive em and share with your friends.\nLocal network.\n\nAnyhow, off to IPSWICH to see...\nHankWoodandtheHammerheads Kitchensfloor\nFriendlyfire Asoriapara\n\n...Maybe they can tell me wtf is EGG PUNK VS\nCHAIN PUNK?\n\n[collage showing a punk subgenre family tree diagram with bands like Warthog, Hoax, Hank Wood, Lumpy and the Nosehairs]",
+    "10": "[blank page]"
+   }
+  }
+ },
+ "synthesis": {
+  "is_zine": {
+   "verdict": "zine",
+   "reason": "This item is independently self-published by Katy as a personal zine featuring diary entries, music reviews, and political commentary."
+  },
+  "topics": [
+   "Music & Punk",
+   "Personal & Diary"
+  ],
+  "vibes": [
+   "chaotic",
+   "earnest",
+   "funny"
+  ],
+  "origin": {
+   "publisher": "",
+   "collective": "",
+   "city": "Brisbane",
+   "country": "",
+   "year": "2017"
+  },
+  "original_language": "en",
+  "description_en": "A Brisbane-based personal zine by Katy featuring mental health journals, open letters to world leaders, and local music scene reports.",
+  "about_en": "Created by Katy in Brisbane beginning in February 2017, this self-published zine documents personal diary entries alongside reflections on local punk and underground music scenes. The pages blend political correspondence, mental health musings, and reviews of local shows and underground bands.",
+  "description_original": "",
+  "about_original": "",
+  "ungrounded_dropped": []
+ },
+ "translations": {
+  "es": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   ],
+   "done": {}
+  }
+ },
+ "requests_used": 12,
+ "updated_at": "2026-12-08T04:10:09+00:00",
+ "flags": [],
+ "screen": {
+  "hate": {
+   "found": false,
+   "reason": ""
+  },
+  "right_wing": {
+   "found": false,
+   "reason": ""
+  }
+ },
+ "notes": {
+  "es": {
+   "description": "Un fanzine personal de Brisbane hecho por Katy que incluye diarios sobre salud mental, cartas abiertas a líderes mundiales y reportajes de la escena musical local.",
+   "about": "Creado por Katy en Brisbane a partir de febrero de 2017, este fanzine autoeditado documenta entradas de diario personales junto con reflexiones sobre las escenas musicales punk y underground locales. Sus páginas combinan correspondencia política, reflexiones sobre salud mental y reseñas de tocatas locales y bandas underground."
+  },
+  "pt": {
+   "description": "Um fanzine pessoal de Brisbane feito por Katy, trazendo diários de saúde mental, cartas abertas a líderes mundiais e relatos da cena musical local.",
+   "about": "Criado por Katy em Brisbane a partir de fevereiro de 2017, este fanzine autopublicado documenta entradas de diário pessoal ao lado de reflexões sobre as cenas musicais punk e underground locais. As páginas misturam correspondência política, reflexões sobre saúde mental e resenhas de shows locais e bandas underground."
+  },
+  "fr": {
+   "description": "Un fanzine personnel basé à Brisbane par Katy, comprenant des journaux sur la santé mentale, des lettres ouvertes aux dirigeants mondiaux et des reportages sur la scène musicale locale.",
+   "about": "Créé par Katy à Brisbane à partir de février 2017, ce fanzine auto-édité documente des notes de journal intime ainsi que des réflexions sur les scènes musicales punk et underground locales. Les pages mêlent correspondance politique, réflexions sur la santé mentale et chroniques de concerts locaux et de groupes underground."
+  },
+  "de": {
+   "description": "Ein persönliches Zine aus Brisbane von Katy mit Tagebüchern zur psychischen Gesundheit, offenen Briefen an Weltführer und Berichten über die lokale Musikszene.",
+   "about": "Erstellt von Katy in Brisbane ab Februar 2017, dokumentiert dieses im Selbstverlag erschienene Zine persönliche Tagebucheinträge neben Reflexionen über die lokale Punk- und Underground-Musikszene. Die Seiten verbinden politische Korrespondenz, Gedanken zur psychischen Gesundheit sowie Rezensionen von lokalen Konzerten und Underground-Bands."
+  },
+  "it": {
+   "description": "Una fanzine personale di Brisbane realizzata da Katy con diari sulla salute mentale, lettere aperte a leader mondiali e reportage sulla scena musicale locale.",
+   "about": "Creata da Katy a Brisbane a partire da febbraio 2017, questa fanzine autopubblicata documenta voci di diario personale insieme a riflessioni sulle scene musicali punk e underground locali. Le pagine mescolano corrispondenza politica, riflessioni sulla salute mentale e recensioni di concerti locali e band underground."
+  },
+  "ja": {
+   "description": "ブリスベンを拠点とするケイティによるパーソナルなジン。メンタルヘルスの日記、世界の指導者への公開書簡、地元音楽シーンのレポートが掲載されています。",
+   "about": "2017年2月にブリスベンでケイティによって制作されたこの自費出版のジンは、個人の日記の抜粋とともに、地元のパンクおよびアンダーグラウンド・ミュージック・シーンについての考察を記録しています。政治的な手紙、メンタルヘルスに関する思い、そして地元のライブやアンダーグラウンド・バンドのレビューがページの中で入り混じっています。"
+  },
+  "zh": {
+   "description": "一本由凯蒂在布里斯班创作的个人独立杂志，收录了心理健康日记、致世界领导人的公开信以及当地音乐场景的报道。",
+   "about": "这本由凯蒂于2017年2月开始在布里斯班创作的自出版杂志，记录了个人日记以及对当地朋克和地下音乐场景的反思。杂志页面融合了政治书信、心理健康感悟以及对当地演出和地下乐队的评论。"
+  },
+  "ko": {
+   "description": "정신 건강 일기, 세계 지도자들에게 보내는 공개 서한, 지역 음악 scene 리포트를 담은 브리스벤 출신의 케이티가 만든 개인 진입니다.",
+   "about": "2017년 2월부터 브리스벤에서 케이티가 만든 이 자가 출판 진은 지역 펑크 및 언더그라운드 음악 장르에 대한 성찰과 함께 개인적인 일기 내용을 기록합니다. 페이지들에는 정치적 서신, 정신 건강에 대한 단상, 지역 공연 및 언더그라운드 밴드 리뷰가 어우러져 있습니다."
+  },
+  "ar": {
+   "description": "مجلة مستقلة شخصية من بريسبان بواسطة كاتي تتضمن يوميات عن الصحة النفسية، ورسائل مفتوحة لقادة العالم، وتقارير عن المشهد الموسيقي المحلي.",
+   "about": "تم إنشاء هذه المجلة ذاتية النشر بواسطة كاتي في بريسبان بدءاً من فبراير 2017، وهي توثق إدخالات يوميات شخصية إلى جانب تأملات حول مشاهد الموسيقى البانك والمחתفة (الأندرغراوند) المحلية. تدمج الصفحات بين المراسلات السياسية، وتأملات الصحة النفسية، ومراجعات العروض المحلية والفرق الموسيقية تحت الأرضية."
+  }
+ },
+ "errors": {
+  "translate:es:0": [
+   "2026-12-08T04:10:09+00:00 RateLimitError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+  ]
+ }
+}
