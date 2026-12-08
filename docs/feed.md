@@ -33,6 +33,8 @@ each zine's credit and license travel with it.
     "description": {"en": "...", "es": "..."},
     "page_count": 20,
     "cover": "https://iiif.archive.org/image/iiif/3/...jp2",
+    "cover_ratio": 1.294,
+    "added": "2026-12-04",
     "license": {"code": "cc0", "name": "CC0 1.0 (public domain dedication)", "url": "https://creativecommons.org/publicdomain/zero/1.0/"},
     "source_url": "https://archive.org/details/0105_spaiders_fanzine_4_1999",
     "path": "data/zines/0105_spaiders_fanzine_4_1999.json"

@@ -4,57 +4,206 @@
   "title": "Zine library catalog (data/catalog.json)",
   "type": "object",
   "properties": {
-    "feed_version": {"const": 1},
-    "generated_at": {"type": "string"},
-    "site": {"type": "string"},
-    "count": {"type": "integer", "minimum": 0},
+    "feed_version": {
+      "const": 1
+    },
+    "generated_at": {
+      "type": "string"
+    },
+    "site": {
+      "type": "string"
+    },
+    "count": {
+      "type": "integer",
+      "minimum": 0
+    },
     "languages": {
       "description": "Reader languages with how many zines can be read in each (originals + AI translations).",
       "type": "array",
       "items": {
         "type": "object",
         "properties": {
-          "code": {"type": "string"}, "name": {"type": "string"}, "english_name": {"type": "string"},
-          "count": {"type": "integer"}, "originals": {"type": "integer"}, "translations": {"type": "integer"}
+          "code": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "english_name": {
+            "type": "string"
+          },
+          "count": {
+            "type": "integer"
+          },
+          "originals": {
+            "type": "integer"
+          },
+          "translations": {
+            "type": "integer"
+          }
         },
-        "required": ["code", "name", "english_name", "count", "originals", "translations"]
+        "required": [
+          "code",
+          "name",
+          "english_name",
+          "count",
+          "originals",
+          "translations"
+        ]
       }
     },
-    "topics": {"type": "array", "items": {"type": "string"}},
-    "vibes": {"type": "array", "items": {"type": "string"}},
-    "language_names": {"type": "object", "additionalProperties": {"type": "string"}},
+    "topics": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "vibes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "language_names": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
     "zines": {
       "type": "array",
       "items": {
         "type": "object",
         "properties": {
-          "id": {"type": "string"},
-          "title": {"type": "string"},
-          "maker": {"type": "string"},
-          "publisher": {"type": "string"},
-          "collective": {"type": "string"},
-          "city": {"type": "string", "description": "Empty when unknown. Never guessed."},
-          "country": {"type": "string", "description": "Empty when unknown. Never guessed."},
-          "year": {"type": "string", "description": "Empty when unknown. Never guessed."},
-          "original_language": {"type": "string", "description": "ISO 639-1 (or 639-3) code."},
-          "languages": {"type": "array", "items": {"type": "string"}, "description": "Reader languages this zine is available in."},
-          "topics": {"type": "array", "items": {"type": "string"}},
-          "vibes": {"type": "array", "items": {"type": "string"}},
-          "description": {"type": "object", "additionalProperties": {"type": "string"}, "description": "One line per language code."},
-          "page_count": {"type": "integer"},
-          "cover": {"type": "string", "description": "IIIF Image API service base for page 1. Append /full/!600,800/0/default.jpg."},
+          "id": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "maker": {
+            "type": "string"
+          },
+          "publisher": {
+            "type": "string"
+          },
+          "collective": {
+            "type": "string"
+          },
+          "city": {
+            "type": "string",
+            "description": "Empty when unknown. Never guessed."
+          },
+          "country": {
+            "type": "string",
+            "description": "Empty when unknown. Never guessed."
+          },
+          "year": {
+            "type": "string",
+            "description": "Empty when unknown. Never guessed."
+          },
+          "original_language": {
+            "type": "string",
+            "description": "ISO 639-1 (or 639-3) code."
+          },
+          "languages": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Reader languages this zine is available in."
+          },
+          "topics": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "vibes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "description": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string"
+            },
+            "description": "One line per language code."
+          },
+          "page_count": {
+            "type": "integer"
+          },
+          "cover": {
+            "type": "string",
+            "description": "IIIF Image API service base for page 1. Append /full/!600,800/0/default.jpg."
+          },
           "license": {
             "type": "object",
-            "properties": {"code": {"type": "string"}, "name": {"type": "string"}, "url": {"type": "string"}},
-            "required": ["code", "name", "url"]
+            "properties": {
+              "code": {
+                "type": "string"
+              },
+              "name": {
+                "type": "string"
+              },
+              "url": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "code",
+              "name",
+              "url"
+            ]
           },
-          "source_url": {"type": "string"},
-          "path": {"type": "string", "description": "Relative path of the full zine file."}
+          "source_url": {
+            "type": "string"
+          },
+          "path": {
+            "type": "string",
+            "description": "Relative path of the full zine file."
+          },
+          "cover_ratio": {
+            "type": "number",
+            "description": "Cover height divided by width (1.3 when unknown)."
+          },
+          "added": {
+            "type": "string",
+            "description": "Date the zine joined the library (YYYY-MM-DD), '' if unknown."
+          }
         },
-        "required": ["id", "title", "maker", "publisher", "collective", "city", "country", "year", "original_language",
-                     "languages", "topics", "vibes", "description", "page_count", "cover", "license", "source_url", "path"]
+        "required": [
+          "id",
+          "title",
+          "maker",
+          "publisher",
+          "collective",
+          "city",
+          "country",
+          "year",
+          "original_language",
+          "languages",
+          "topics",
+          "vibes",
+          "description",
+          "page_count",
+          "cover",
+          "license",
+          "source_url",
+          "path"
+        ]
       }
     }
   },
-  "required": ["feed_version", "generated_at", "count", "languages", "topics", "vibes", "zines"]
+  "required": [
+    "feed_version",
+    "generated_at",
+    "count",
+    "languages",
+    "topics",
+    "vibes",
+    "zines"
+  ]
 }

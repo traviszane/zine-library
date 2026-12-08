@@ -1,7 +1,10 @@
 /* Zine Room: a tiny, dependency-free reader for data/catalog.json + data/zines/<id>.json.
    No tracking, no cookies. localStorage only remembers your language and reading mode.
    Courtesy to the Internet Archive: only the pages on screen and the next spread are requested,
-   at screen-sized IIIF resolutions (smaller on phones), and the browser caches them. */
+   at screen-sized IIIF resolutions (smaller on phones), and the browser caches them. Library
+   covers load lazily, only as they scroll into view.
+   A page image never gives up: IIIF first, then the same page file from archive.org's download
+   service, then retries with backoff; meanwhile the page's text is shown in its place. */
 (function () {
   "use strict";
   const view = document.getElementById("view");
@@ -16,6 +19,8 @@
   let reader = null; // active reader state
   let lang = store.get("lang") || guessLang();
   let filters = { topic: "", vibe: "" };
+  const lib = { topic: "", vibe: "", sort: "new", q: "" };
+  let returnTo = "#/"; // where "back" goes from a zine: the box or the library
 
   function guessLang() {
     const nav = (navigator.languages || [navigator.language || "en"]).map((l) => l.slice(0, 2).toLowerCase());
@@ -52,7 +57,46 @@
     const dpr = Math.min(window.devicePixelRatio || 1, 2);
     return Math.ceil(cssWidth * dpr);
   }
-  function iaPageUrl(z, n) { return `${z.source_url}/page/n${n - 1}`; }
+  // The same page file, straight from archive.org's download service (a second, independent
+  // server). Built from the IIIF id: <item>/<zip>/<file inside the zip>.
+  function archiveJpg(service) {
+    const m = String(service).match(/\/iiif\/3\/(.+)$/);
+    if (!m) return null;
+    const parts = decodeURIComponent(m[1]).split("/");
+    if (parts.length < 3) return null;
+    const enc = encodeURIComponent;
+    return `https://archive.org/download/${enc(parts[0])}/${enc(parts[1])}/${enc(parts.slice(2).join("/"))}&ext=jpg`;
+  }
+  // [url, delay before trying it (ms)]
+  function imageSources(service, px) {
+    const w = SIZES.find((s) => s >= px) || SIZES[SIZES.length - 1];
+    const smaller = SIZES[Math.max(0, SIZES.indexOf(w) - 1)];
+    const ia = archiveJpg(service);
+    return [
+      [iiif(service, w), 0], [ia, 0], [iiif(service, smaller), 1500],
+      [iiif(service, w) + "?retry=1", 4000], [ia && ia + "&retry=1", 8000],
+      [iiif(service, w) + "?retry=2", 15000], [ia && ia + "&retry=2", 25000],
+    ].filter(([u]) => u);
+  }
+  // An <img> that walks through imageSources on errors. onStuck runs once the first two sources
+  // fail (so a placeholder can show while retries continue); onLoad when an image arrives.
+  function sturdyImg(attrs, service, px, onStuck, onLoad) {
+    const img = el("img", attrs);
+    const srcs = imageSources(service, px);
+    let i = 0, stuck = false, timer = null;
+    const next = () => {
+      if (i > 0 && !img.isConnected) return; // the reader moved on
+      if (i >= 2 && !stuck) { stuck = true; onStuck && onStuck(img); }
+      if (i >= srcs.length) { i = 0; timer = setTimeout(next, 30000); return; } // keep trying, slowly
+      const [u, delay] = srcs[i++];
+      timer = setTimeout(() => { img.src = u; }, delay);
+    };
+    img.addEventListener("error", next);
+    img.addEventListener("load", () => { clearTimeout(timer); onLoad && onLoad(img); });
+    img.retry = () => { clearTimeout(timer); i = 0; next(); };
+    next();
+    return img;
+  }
   function langName(code) {
     const row = catalog && catalog.languages.find((r) => r.code === code);
     if (row) return row.name;
@@ -94,6 +138,7 @@
   // ---- home ----
   function renderHome() {
     reader = null;
+    returnTo = "#/";
     const langList = el("div", { class: "langs", role: "radiogroup", "aria-label": t("pick") },
       catalog.languages.map((row) => el("button", {
         class: "lang" + (row.code === lang ? " on" : ""), role: "radio", "aria-checked": String(row.code === lang),
@@ -128,6 +173,74 @@
           el("span", { "aria-hidden": "true" }, "✦ "), t("shuffle")))));
   }
 
+  // ---- library: every zine, as a shelf of covers ----
+  function haystack(z) {
+    return [z.title, z.maker, z.publisher, z.collective, z.city, z.country, z.year,
+      (z.description || {})[lang], (z.description || {}).en, z.topics.join(" "), z.vibes.join(" ")]
+      .filter(Boolean).join(" ").toLowerCase();
+  }
+  function libraryList() {
+    const words = lib.q.toLowerCase().split(/\s+/).filter(Boolean);
+    const list = catalog.zines.filter((z) => matches(z, lang, lib.topic, lib.vibe) && words.every((w) => haystack(z).includes(w)));
+    const year = (z) => parseInt(z.year, 10) || 99999;
+    const by = {
+      new: (a, b) => (b.added || "").localeCompare(a.added || "") || a.title.localeCompare(b.title),
+      title: (a, b) => a.title.localeCompare(b.title, lang, { sensitivity: "base" }),
+      year: (a, b) => year(a) - year(b) || a.title.localeCompare(b.title),
+      place: (a, b) => `${a.country || "~"} ${a.city || "~"}`.localeCompare(`${b.country || "~"} ${b.city || "~"}`) || a.title.localeCompare(b.title),
+    };
+    return list.sort(by[lib.sort] || by.new);
+  }
+  function renderLibrary() {
+    reader = null;
+    returnTo = "#/library";
+    const counts = (key) => {
+      const c = {};
+      catalog.zines.filter((z) => matches(z, lang)).forEach((z) => z[key].forEach((x) => { c[x] = (c[x] || 0) + 1; }));
+      return c;
+    };
+    const grid = el("div", { class: "shelf" });
+    const status = el("p", { class: "lib-count", "aria-live": "polite" });
+    const drawGrid = () => {
+      const list = libraryList();
+      status.textContent = t("lib_count", { n: list.length, total: catalog.zines.filter((z) => matches(z, lang)).length });
+      grid.replaceChildren(...(list.length ? list.map((z, i) => libCard(z, i)) : [el("div", { class: "lib-empty paper" },
+        el("p", {}, t("lib_none")), el("button", { class: "btn retry", onclick: () => { Object.assign(lib, { topic: "", vibe: "", q: "" }); renderLibrary(); } }, t("clear")))]));
+    };
+    const select = (label, value, options, onchange) => el("label", { class: "pick" }, el("span", {}, label),
+      el("select", { onchange: (e) => onchange(e.target.value) }, options.map(([v, text, disabled]) =>
+        el("option", { value: v, selected: v === value, disabled: !!disabled }, text))));
+    const tc = counts("topics"), vc = counts("vibes");
+    const controls = el("div", { class: "lib-controls paper" },
+      el("label", { class: "pick search" },
+        el("input", { type: "search", value: lib.q, placeholder: t("search"), "aria-label": t("search"),
+          oninput: (e) => { lib.q = e.target.value; drawGrid(); } })),
+      select(t("language"), lang, catalog.languages.map((r) => [r.code, `${r.name} (${r.count})`, !r.count]),
+        (v) => { setLang(v); renderLibrary(); }),
+      select(t("topic"), lib.topic, [["", t("any")], ...catalog.topics.map((o) => [o, `${o}${tc[o] ? ` (${tc[o]})` : ""}`, !tc[o]])],
+        (v) => { lib.topic = v; drawGrid(); }),
+      select(t("vibe"), lib.vibe, [["", t("any")], ...catalog.vibes.map((o) => [o, `${o}${vc[o] ? ` (${vc[o]})` : ""}`, !vc[o]])],
+        (v) => { lib.vibe = v; drawGrid(); }),
+      select(t("sort"), lib.sort, [["new", t("sort_new")], ["title", t("sort_title")], ["year", t("sort_year")], ["place", t("sort_place")]],
+        (v) => { lib.sort = v; drawGrid(); }));
+    view.replaceChildren(el("section", { class: "library" },
+      el("div", { class: "hero lib-hero" },
+        el("h1", { class: "riso" }, t("library_title")),
+        el("p", { class: "tagline" }, t("library_intro"))),
+      controls, status, grid));
+    drawGrid();
+  }
+  function libCard(z, i) {
+    const place = [z.city, z.country].filter(Boolean).join(", ");
+    const sub = [place, z.year].filter(Boolean).join(" · ");
+    const tilt = [-1.6, 1.1, -0.6, 1.5, -1.2, 0.7][i % 6];
+    return el("a", { class: "lib-card", href: `#/z/${encodeURIComponent(z.id)}/${lang}`, style: `--tilt:${tilt}deg` },
+      el("div", { class: "lib-cover" }, coverFor(z.cover, z.title, 190, "lib-img", "lazy")),
+      el("h3", { class: "lib-title", lang: z.original_language }, z.title),
+      sub ? el("p", { class: "lib-sub" }, sub) : null,
+      el("p", { class: "lib-tags" }, z.topics.map((x) => el("span", { class: "tag topic" }, x)), z.vibes.slice(0, 2).map((x) => el("span", { class: "tag vibe" }, x))));
+  }
+
   // ---- zine page ----
   function go(id) { location.hash = `#/z/${encodeURIComponent(id)}/${lang}`; }
 
@@ -147,11 +260,7 @@
       ["orig_lang", langName(z.original_language)], ["pages", `${z.page_count} ${t("pages")}`],
     ].filter(Boolean);
 
-    const coverImg = el("img", {
-      class: "cover", alt: z.title, loading: "eager", decoding: "async",
-      src: iiif(z.pages[0].image, targetPx(220)),
-      onerror: (e) => e.target.replaceWith(fallback(z, 1)),
-    });
+    const coverImg = coverFor(z.pages[0].image, z.title, 220, "cover", "eager");
     const header = el("header", { class: "zine-head" },
       el("div", { class: "cover-wrap tape" }, coverImg),
       el("div", { class: "zine-meta" },
@@ -176,7 +285,7 @@
       lic.share_alike ? " Translations are shared under the same license." : null);
 
     const nav = el("div", { class: "zine-nav" },
-      el("a", { href: "#/", class: "btn ghost" }, "← ", t("back")),
+      el("a", { href: returnTo, class: "btn ghost" }, "← ", returnTo === "#/library" ? t("back_library") : t("back")),
       el("button", { class: "btn", onclick: () => { const n = shuffle(z.id); if (n) go(n.id); } }, "✦ ", t("again")));
 
     const stage = el("div", { class: "reader" });
@@ -187,10 +296,14 @@
     window.scrollTo({ top: 0 });
   }
 
-  function fallback(z, n) {
-    return el("div", { class: "page-fallback" },
-      el("p", {}, t("page_failed")),
-      el("a", { href: iaPageUrl(z, n), target: "_blank", rel: "noopener" }, t("view_page_ia"), " ↗"));
+  // A cover that never shows a broken image: a typeset paper cover waits underneath until the
+  // scan arrives (and stays, if the scan never does).
+  function coverFor(service, title, cssWidth, cls, loading) {
+    const wrap = el("div", { class: "cover-box" }, el("span", { class: "cover-type", "aria-hidden": "true" }, title));
+    const img = sturdyImg({ class: cls, alt: title, loading, decoding: "async" }, service, targetPx(cssWidth),
+      null, () => wrap.classList.add("loaded"));
+    wrap.append(img);
+    return wrap;
   }
 
   // ---- reader ----
@@ -220,15 +333,26 @@
     draw(d);
   }
 
+  // A scan page. While the image is slow or failing, the page's own text stands in for it and
+  // the image keeps retrying from both servers; it replaces the text the moment it arrives.
   function pageImg(z, n, cssWidth) {
     const p = z.pages[n - 1];
-    const img = el("img", {
-      class: "scan", alt: `${t("page")} ${n}`, decoding: "async", draggable: "false",
-      src: iiif(p.image, targetPx(cssWidth)),
-      width: p.width || null, height: p.height || null,
-      onerror: (e) => e.target.replaceWith(fallback(z, n)),
-    });
-    return img;
+    const holder = el("div", { class: "scan-holder", style: p.width && p.height ? `aspect-ratio:${p.width}/${p.height}` : null });
+    const note = el("div", { class: "page-pending paper" },
+      el("p", { class: "small" }, t("page_wait")));
+    const img = sturdyImg({ class: "scan", alt: `${t("page")} ${n}`, decoding: "async", draggable: "false",
+      width: p.width || null, height: p.height || null }, p.image, targetPx(cssWidth),
+      () => {
+        const text = (reader && (reader.z.text[reader.opts.textLang] || [])[n - 1]) || "";
+        note.replaceChildren(
+          el("p", { class: "small" }, text ? t("page_slow") : t("page_wait")),
+          text ? el("div", { class: "typed", lang: reader.opts.textLang, dir: "auto" }, text) : null,
+          el("button", { class: "btn retry", onclick: (e) => { e.stopPropagation(); img.retry(); } }, "↻ ", t("retry")));
+        holder.classList.add("stuck");
+      },
+      () => holder.classList.remove("stuck"));
+    holder.append(img, note);
+    return holder;
   }
   function pageText(n) {
     const arr = reader.z.text[reader.opts.textLang] || [];
@@ -298,13 +422,23 @@
   });
 
   // ---- router ----
+  function markNav(where) {
+    document.querySelectorAll("[data-nav]").forEach((a) => {
+      const on = a.dataset.nav === where;
+      a.classList.toggle("on", on);
+      if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
+    });
+  }
   async function route() {
     await loadCatalog();
     const m = location.hash.match(/^#\/z\/([^/]+)(?:\/([a-z]{2,3}))?/);
     if (m) {
       if (m[2] && LANGS.includes(m[2]) && m[2] !== lang) setLang(m[2]);
+      markNav(returnTo === "#/library" ? "library" : "box");
       return renderZine(decodeURIComponent(m[1]));
     }
+    if (location.hash.startsWith("#/library")) { markNav("library"); renderLibrary(); window.scrollTo({ top: 0 }); return; }
+    markNav("box");
     renderHome();
   }
   window.addEventListener("hashchange", route);

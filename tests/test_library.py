@@ -105,7 +105,10 @@ def test_site_has_no_tracking_and_credits_ia():
     about = (REPO / "site/about.html").read_text()
     assert "Thank you to the Internet Archive" in about
     js = (REPO / "site/app.js").read_text()
-    assert "view_page_ia" in js and "prefetchNext" in js and "onerror" in js
+    # courtesy: next spread only, lazy library covers; credit link to the Internet Archive
+    assert "prefetchNext" in js and '"lazy"' in js and 't("view_ia")' in js
+    # a page never dead-ends at "view it on the Internet Archive": two servers, retries, text stand-in
+    assert "view_page_ia" not in js and "archiveJpg" in js and "sturdyImg" in js and "page_slow" in js
 
 
 def test_preview_build_includes_held_zines_marked(project):
@@ -126,3 +129,20 @@ def test_non_blocking_flags_publish_but_screen_flags_always_hold(project):
         zine("screened_out", flags=["content: hateful - slurs", "screen: hate speech - page 3"]),
         zine("unscreened", processing={}))
     assert sorted(z["id"] for z in library.published(load_config())) == ["contact", "rough"]
+
+
+def test_catalog_has_cover_ratio_and_added_date(project):
+    z = zine("ok")
+    z["pages"][0].update(width=1000, height=1400)
+    z["processing"]["processed_at"] = "2026-12-04T10:00:00+00:00"
+    put(project, z)
+    site.build(load_config())
+    entry = json.loads((project / "_site/data/catalog.json").read_text())["zines"][0]
+    assert entry["cover_ratio"] == 1.4 and entry["added"] == "2026-12-04"
+
+
+def test_library_view_and_menu():
+    index = (REPO / "site/index.html").read_text()
+    assert 'href="#/library"' in index and 'data-nav="library"' in index
+    i18n = (REPO / "site/i18n.js").read_text()
+    assert i18n.count("nav_library:") == 10 and i18n.count("page_slow:") == 10

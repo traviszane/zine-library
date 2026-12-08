@@ -12,7 +12,8 @@ really is an independent zine, pick topics and vibes, write a grounded "About th
 translate everything into ten languages. A screen keeps out hate speech and right-wing politics, and
 anything else flagged is held; everything that passes publishes automatically after each daily run. The output is a static site on GitHub Pages: a
 language/topic/vibe shuffle and a booklet reader that loads scans from the Internet Archive's IIIF
-service. It also publishes a documented JSON feed and a read-only MCP server. It costs $0 to run on the
+service, plus a library view (`#/library`) that shows every zine's cover with language, topic, vibe,
+search and sort controls. It also publishes a documented JSON feed and a read-only MCP server. It costs $0 to run on the
 Gemini free tier, under a daily request cap.
 
 ## How to run
@@ -108,9 +109,11 @@ Real AI calls: `cp .env.example .env`, add `GEMINI_API_KEY`, then prefix a comma
     never translated or published. Zines finished before the screen existed are screened at the
     start of the next run and stay unpublished until then. Don't weaken the screen.
 15. **Courtesy to the Internet Archive:** a descriptive User-Agent, a delay between requests, honor
-    Retry-After. On the site: lazy-load only the pages on screen plus the next spread, use
-    screen-sized images, show a "view this page on the Internet Archive" link when an image fails,
-    and keep the credit line and IA link on every zine.
+    Retry-After. On the site: lazy-load only the pages on screen plus the next spread (library
+    covers load lazily as they scroll into view), use screen-sized images, and keep the credit line
+    and IA link on every zine. A reader must never be sent to the Internet Archive to see a page
+    (owner, 2026-12-08): `sturdyImg` in `site/app.js` tries IIIF, then the same page file from
+    archive.org's download service, then retries with backoff, showing the page's text meanwhile.
 16. **Site:** non-commercial, no ads, no analytics, no tracking, no third-party fonts or scripts.
 17. **Branding:** Zine Room keeps its own riso back-room look, with ties to traviszane.com: the
     shared favicon, The Writer green (`--writer`) as a riso ink, Anton for the wordmark only, and an

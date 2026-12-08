@@ -51,6 +51,12 @@ def zine_feed(z: dict) -> dict:
     return out
 
 
+def _ratio(page: dict) -> float:
+    """Cover height / width, so the library grid can reserve space before the image loads."""
+    w, h = page.get("width") or 0, page.get("height") or 0
+    return round(h / w, 3) if w and h else 1.3
+
+
 def catalog_entry(z: dict) -> dict:
     return {
         "id": z["id"], "title": z["title"], "maker": z.get("maker", ""), "publisher": z.get("publisher", ""),
@@ -59,6 +65,8 @@ def catalog_entry(z: dict) -> dict:
         "languages": z.get("languages", []), "topics": z.get("topics", []), "vibes": z.get("vibes", []),
         "description": z.get("description", {}), "page_count": z.get("page_count", 0),
         "cover": z["pages"][0]["image"] if z.get("pages") else "",
+        "cover_ratio": _ratio(z["pages"][0]) if z.get("pages") else 1.3,
+        "added": (z.get("processing", {}).get("processed_at") or "")[:10],
         "license": {k: z["license"].get(k) for k in ("code", "name", "url")},
         "source_url": z.get("source_url", ""), "path": f"data/zines/{z['id']}.json",
     }
