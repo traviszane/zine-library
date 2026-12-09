@@ -1,0 +1,199 @@
+{
+ "id": "individualisme-subversif-aaa",
+ "status": "reading",
+ "started_at": "2026-12-09T06:18:02+00:00",
+ "entry": {
+  "id": "individualisme-subversif-aaa",
+  "title": "Individualisme Subversif",
+  "maker": "Michael Seidman",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "id",
+  "language_raw": "ind",
+  "year": "2026",
+  "date_raw": "2026-01-01T00:00:00Z",
+  "license": {
+   "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "code": "pd",
+   "name": "Public Domain Mark",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/individualisme-subversif-aaa",
+  "manifest_url": "https://iiif.archive.org/iiif/3/individualisme-subversif-aaa/manifest.json",
+  "page_count": 21,
+  "subjects": [
+   "Penerbit: Belma Press",
+   "Bentuk: Esai",
+   "Media: Zine"
+  ],
+  "collections": [
+   "opensource"
+  ],
+  "description_raw": "Archipelago Anarchist Archive",
+  "flags": [],
+  "collected_at": "2026-12-06T21:37:56+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/individualisme-subversif-aaa%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2.zip%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2%2FINDIVIDUALISME%20SUBVERSIF_AAA_0000.jp2",
+   "width": 861,
+   "height": 1217
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/individualisme-subversif-aaa%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2.zip%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2%2FINDIVIDUALISME%20SUBVERSIF_AAA_0001.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/individualisme-subversif-aaa%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2.zip%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2%2FINDIVIDUALISME%20SUBVERSIF_AAA_0002.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/individualisme-subversif-aaa%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2.zip%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2%2FINDIVIDUALISME%20SUBVERSIF_AAA_0003.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/individualisme-subversif-aaa%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2.zip%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2%2FINDIVIDUALISME%20SUBVERSIF_AAA_0004.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/individualisme-subversif-aaa%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2.zip%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2%2FINDIVIDUALISME%20SUBVERSIF_AAA_0005.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/individualisme-subversif-aaa%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2.zip%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2%2FINDIVIDUALISME%20SUBVERSIF_AAA_0006.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/individualisme-subversif-aaa%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2.zip%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2%2FINDIVIDUALISME%20SUBVERSIF_AAA_0007.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 9,
+   "label": "8",
+   "image": "https://iiif.archive.org/image/iiif/3/individualisme-subversif-aaa%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2.zip%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2%2FINDIVIDUALISME%20SUBVERSIF_AAA_0008.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 10,
+   "label": "9",
+   "image": "https://iiif.archive.org/image/iiif/3/individualisme-subversif-aaa%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2.zip%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2%2FINDIVIDUALISME%20SUBVERSIF_AAA_0009.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 11,
+   "label": "10",
+   "image": "https://iiif.archive.org/image/iiif/3/individualisme-subversif-aaa%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2.zip%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2%2FINDIVIDUALISME%20SUBVERSIF_AAA_0010.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 12,
+   "label": "11",
+   "image": "https://iiif.archive.org/image/iiif/3/individualisme-subversif-aaa%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2.zip%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2%2FINDIVIDUALISME%20SUBVERSIF_AAA_0011.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 13,
+   "label": "12",
+   "image": "https://iiif.archive.org/image/iiif/3/individualisme-subversif-aaa%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2.zip%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2%2FINDIVIDUALISME%20SUBVERSIF_AAA_0012.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 14,
+   "label": "13",
+   "image": "https://iiif.archive.org/image/iiif/3/individualisme-subversif-aaa%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2.zip%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2%2FINDIVIDUALISME%20SUBVERSIF_AAA_0013.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 15,
+   "label": "14",
+   "image": "https://iiif.archive.org/image/iiif/3/individualisme-subversif-aaa%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2.zip%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2%2FINDIVIDUALISME%20SUBVERSIF_AAA_0014.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 16,
+   "label": "15",
+   "image": "https://iiif.archive.org/image/iiif/3/individualisme-subversif-aaa%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2.zip%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2%2FINDIVIDUALISME%20SUBVERSIF_AAA_0015.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 17,
+   "label": "16",
+   "image": "https://iiif.archive.org/image/iiif/3/individualisme-subversif-aaa%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2.zip%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2%2FINDIVIDUALISME%20SUBVERSIF_AAA_0016.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 18,
+   "label": "17",
+   "image": "https://iiif.archive.org/image/iiif/3/individualisme-subversif-aaa%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2.zip%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2%2FINDIVIDUALISME%20SUBVERSIF_AAA_0017.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 19,
+   "label": "18",
+   "image": "https://iiif.archive.org/image/iiif/3/individualisme-subversif-aaa%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2.zip%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2%2FINDIVIDUALISME%20SUBVERSIF_AAA_0018.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 20,
+   "label": "19",
+   "image": "https://iiif.archive.org/image/iiif/3/individualisme-subversif-aaa%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2.zip%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2%2FINDIVIDUALISME%20SUBVERSIF_AAA_0019.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 21,
+   "label": "20",
+   "image": "https://iiif.archive.org/image/iiif/3/individualisme-subversif-aaa%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2.zip%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2%2FINDIVIDUALISME%20SUBVERSIF_AAA_0020.jp2",
+   "width": 2481,
+   "height": 3508
+  }
+ ],
+ "batches": {},
+ "synthesis": null,
+ "translations": {},
+ "requests_used": 0,
+ "updated_at": "2026-12-09T06:18:04+00:00",
+ "errors": {
+  "fetch": [
+   "2026-12-09T06:18:04+00:00 HTTPStatusError: HTTP 400 for https://iiif.archive.org/image/iiif/3/individualisme-subversif-aaa%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2.zip%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2%2FINDIVIDUALISME%20SUBVERSIF_AAA_0000.jp2/full/!1400,1400/0/default.jpg"
+  ]
+ }
+}

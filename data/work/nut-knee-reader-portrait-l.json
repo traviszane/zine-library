@@ -596,13 +596,14 @@
  "synthesis": null,
  "translations": {},
  "requests_used": 8,
- "updated_at": "2026-12-09T00:25:04+00:00",
+ "updated_at": "2026-12-09T06:08:49+00:00",
  "errors": {
   "read:1": [
    "2026-12-08T03:49:09+00:00 RateLimitError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
   ],
   "fetch": [
-   "2026-12-09T00:25:04+00:00 HTTPStatusError: HTTP 400 for https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0021.jp2/full/!1400,1400/0/default.jpg"
+   "2026-12-09T00:25:04+00:00 HTTPStatusError: HTTP 400 for https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0021.jp2/full/!1400,1400/0/default.jpg",
+   "2026-12-09T06:08:49+00:00 HTTPStatusError: HTTP 400 for https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-l%2FNutKnee-Reader-portrait-l_jp2.zip%2FNutKnee-Reader-portrait-l_jp2%2FNutKnee-Reader-portrait-l_0021.jp2/full/!1400,1400/0/default.jpg"
   ]
  }
 }

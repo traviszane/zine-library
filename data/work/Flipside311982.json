@@ -1,0 +1,582 @@
+{
+ "id": "Flipside311982",
+ "status": "reading",
+ "started_at": "2026-12-09T06:16:59+00:00",
+ "entry": {
+  "id": "Flipside311982",
+  "title": "Flipside 31 (1982)",
+  "maker": "Flipside",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "en",
+  "language_raw": "eng",
+  "year": "1982",
+  "date_raw": "1982-01-01T00:00:00Z",
+  "license": {
+   "url": "http://creativecommons.org/licenses/by/3.0/",
+   "code": "by",
+   "name": "CC BY 3.0",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/Flipside311982",
+  "manifest_url": "https://iiif.archive.org/iiif/3/Flipside311982/manifest.json",
+  "page_count": 60,
+  "subjects": [
+   "Flipside",
+   "fanzine",
+   "punk rock",
+   "Red Cross",
+   "Redd Kross",
+   "Symbol Six",
+   "Strong Silent Types",
+   "Bad Brains",
+   "Misfits",
+   "JFA",
+   "Penelope Spheeris",
+   "Saccharine Trust",
+   "Rodney Top 21"
+  ],
+  "collections": [
+   "zines_inbox",
+   "zines",
+   "fav-nastyakay",
+   "fav-punkermike",
+   "fav-studboii69",
+   "fav-emily402",
+   "fav-reohd",
+   "fav-serious_hype",
+   "fav-hyperboreai",
+   "fav-luke_mullan",
+   "fav-vuhawor",
+   "fav-eardiamonds",
+   "fav-lilah_brown",
+   "fav-benvanloon",
+   "fav-mediablitz",
+   "fav-fred1843",
+   "fav-i_ve_been_to_the_forest",
+   "fav-juanjo_gonzalez148",
+   "fav-kwest2001",
+   "fav-elize_horde",
+   "fav-inuwaters",
+   "fav-goldstarfeat",
+   "fav-heath_row",
+   "fav-jose_martinez308",
+   "fav-syjmo",
+   "fav-babylorence",
+   "fav-brian_ruggles",
+   "fav-kingmccoolx",
+   "fav-ragged_edge_collection",
+   "fav-canadaspaceman",
+   "fav-idimarco17",
+   "fav-nicb2019",
+   "fav-psyvamp",
+   "fav-yur33",
+   "fav-gwolf1973",
+   "fav-osvaldo_flores271",
+   "fav-vlchampion",
+   "fav-crazyevilguy",
+   "fav-jesse_taylor",
+   "fav-iione_nh",
+   "fav-gmoney4life",
+   "fav-billygate28",
+   "fav-nuithansgen",
+   "fav-paola-1998",
+   "fav-rebecca_perlow",
+   "fav-exploitedcorpse",
+   "fav-symorris",
+   "fav-ruido_y_contexto",
+   "fav-lynnacre",
+   "fav-devillica",
+   "fav-indigosun1",
+   "fav-rocco_rodriguez",
+   "fav-nolan626",
+   "fav-bigtony308"
+  ],
+  "description_raw": "Flipside Fanzine no 31.  1982.  Southern California punk rock.",
+  "flags": [],
+  "collected_at": "2026-12-02T11:57:18+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0000.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0001.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0002.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0003.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0004.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0005.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0006.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0007.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 9,
+   "label": "8",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0008.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 10,
+   "label": "9",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0009.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 11,
+   "label": "10",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0010.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 12,
+   "label": "11",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0011.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 13,
+   "label": "12",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0012.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 14,
+   "label": "13",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0013.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 15,
+   "label": "14",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0014.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 16,
+   "label": "15",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0015.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 17,
+   "label": "16",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0016.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 18,
+   "label": "17",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0017.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 19,
+   "label": "18",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0018.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 20,
+   "label": "19",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0019.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 21,
+   "label": "20",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0020.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 22,
+   "label": "21",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0021.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 23,
+   "label": "22",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0022.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 24,
+   "label": "23",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0023.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 25,
+   "label": "24",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0024.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 26,
+   "label": "25",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0025.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 27,
+   "label": "26",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0026.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 28,
+   "label": "27",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0027.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 29,
+   "label": "28",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0028.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 30,
+   "label": "29",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0029.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 31,
+   "label": "30",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0030.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 32,
+   "label": "31",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0031.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 33,
+   "label": "32",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0032.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 34,
+   "label": "33",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0033.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 35,
+   "label": "34",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0034.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 36,
+   "label": "35",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0035.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 37,
+   "label": "36",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0036.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 38,
+   "label": "37",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0037.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 39,
+   "label": "38",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0038.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 40,
+   "label": "39",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0039.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 41,
+   "label": "40",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0040.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 42,
+   "label": "41",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0041.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 43,
+   "label": "42",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0042.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 44,
+   "label": "43",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0043.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 45,
+   "label": "44",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0044.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 46,
+   "label": "45",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0045.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 47,
+   "label": "46",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0046.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 48,
+   "label": "47",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0047.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 49,
+   "label": "48",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0048.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 50,
+   "label": "49",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0049.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 51,
+   "label": "50",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0050.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 52,
+   "label": "51",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0051.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 53,
+   "label": "52",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0052.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 54,
+   "label": "53",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0053.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 55,
+   "label": "54",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0054.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 56,
+   "label": "55",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0055.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 57,
+   "label": "56",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0056.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 58,
+   "label": "57",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0057.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 59,
+   "label": "58",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0058.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 60,
+   "label": "59",
+   "image": "https://iiif.archive.org/image/iiif/3/Flipside311982%2FFlipside%2031%20(1982)_jp2.zip%2FFlipside%2031%20(1982)_jp2%2FFlipside%2031%20(1982)_0059.jp2",
+   "width": 2550,
+   "height": 3301
+  }
+ ],
+ "batches": {
+  "0": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "This is a classic punk rock fanzine from the early 1980s."
+   },
+   "topics": [
+    "Music & Punk",
+    "Personal & Diary"
+   ],
+   "vibes": [
+    "gritty",
+    "angry",
+    "urgent"
+   ],
+   "origin": {
+    "publisher": "Flipside",
+    "collective": "",
+    "city": "Whittier",
+    "country": "USA",
+    "year": "1982",
+    "evidence": [
+     "page 3: 'FS31 4/82'",
+     "page 3: 'FLIPSIDE / P.O. BOX 363 / WHITTIER, CA. / 90608 USA'"
+    ]
+   },
+   "facts": [
+    "Page 3: Issue number 31 was published in April 1982.",
+    "Page 3: The publication address is P.O. Box 363, Whittier, CA 90608.",
+    "Page 6: 'Charred Remains' is a 60-minute cassette-only hardcore compilation released by Noise Records in Xenia, Ohio."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": true,
+    "personal_info": true,
+    "notes": "Page 4 contains homophobic slurs in reader letters. Page 4 contains a private phone number in a reader letter."
+   },
+   "texts": {
+    "1": "[photo collage of band members and a sign reading CHARLIE SAVES]",
+    "2": "[drawing of stars and space with text overlay]",
+    "3": "FS31 4/82\nThis issue sucks!!! Know why? Because there are too many ads (but more pages for the same price), too much fine print and too much correspondance!! Yes we have too many contributors! I'm talking about letters and 'scene reports'. At the last board meeting we decided that something had to change - so we will NO LONGER print scene updates. Ohhh you may say, but look at it like this: if you really want to know about a place find a fanzine from that area, they will do a better job. We think fanzines should be regional, and we do not want the burden of covering the 'national' scene. Besides that, if you have so much to say then write your own fanzine. When we make it so easy to get something about you printed apathy and laziness sets in - besides, what can you tell about an update? It's like looking at a picture of a train - you don't know where it has been, where it's going or even if it's moving. We will do features occasionally focused on a real happening scene - but not every issue. That's how it is man (besides that I'm not typing those fuckers again!!!).\nL.A.'s 'punk' scene is moving right along - in fact it's getting real good again. The fighting is really stoping!\n[...]",
+    "4": "VOICE OF THE READER\nFlipside:\nI'm from San Diego and I just wanted to give your readers something to think about. I picked up a copy of Christian Death's \"Only Theatre of Pain\" and gave it a chance. I thought they might have improved since their cut on \"Hell Comes To Your House\" but it seems there was room for improvement they have only gotten worse. They came down a couple of months ago and were terrible, no one person seemed interested in their horror shit, Lucifer crap music. Rozz is absolutely the fuckediest person I've ever seen, why dress up like a girl you queer, if you can't handle what got intended to be kill yourself and maybe you'll goto hell and burn for eternity, your not worth that dead cat in trade. Christian Death has got to be the stupidest, trendiest bunch of queers around, don't make the same mistake I did, don't buy their record it's a piece of shit. Rikk we liked you as an Adolescent. Well any C.D. and all the other horror shit bands can go to hell, we'll be better off without them. Thanks for the time. J. Story\nFlipside:\nI want to comment on a declining L.A. hardcore scene. We've been around for a bit now, I remember we borrowed a friends (?) car (borrowed...well..) to get to S.F. to see the Pistols in 1978. We've been called punks, bumbs or faggots most of our lives just because the way we dress, what we said or our whole attitude. We've seen bands come and go. It's better if they go when they have nothing left to offer, but stay as long as they do. Some of the older bands were really honest in the beginning. But in their run they forgot what they were all about and got lost in the shuffle. To them now it's just a business, they only write songs to make money and sell albums. I'm talking about groups like TSOL, Black Flag, Plimsouls, Rubber City Rebels, The Damned and the Ramones. These groups had the right idea in the beginning but now they're just business man. Look at bands like the Pistols, the Dead Boys and the Buzzcocks, they broke up, rather than become exploited fools.\n[...]",
+    "5": "Dear dumbshits at Grant High School:\nWho the fuck are you? So what if there's a \"punk table\" here? Besides along with all the punks, there are cool hippies mods and surfers who hang out there also. The only reason that I can think of why you would write this letter is that you are one of Grant's famous, rich, trendy, dumb asshole poiseurs who've been punk for about 2 months now. Shit man you must be desperate for friends unless you hang with all the new wave fags and sluts. Besides chickenshits like you who won't sign your name after a letter like that are probably the kind of idiots that think it's hardcore to kill a cat or beat up a five year old kid on crutches. It's people like you who ruin our scene. Do the world a favor and jump in front of a fast moving mack truck and take Serena Dank with you. Thanx: Adam DeFrance\n[...]",
+    "6": "CHARRED REMAINS\n60-minute cassette-only hardcore compilation\nFEATURING: VOID maryland HUSKER DU minneapolis 5.0.5.1. san diego\nDIE KREUZEN milwaukee VIOLENT APATHY michigan TOXIC REASONS dayton\nPERSONALITY CRISIS alberta DOUBLE O D.C. DISTRICT TRADITION san diego\nREBEL TRUTH sacramento SIN 34 santa monica MISGUIDED new york\nARTICLES OF FAITH chicago DOGS OF WAR british columbia UXB green bay\n[drawing of person in chains on a surfboard]\navailable for $6.00 from:\nNOISE RECORDS 3588 Southbrook Dr. Xenia OHIO 45385"
+   }
+  }
+ },
+ "synthesis": null,
+ "translations": {},
+ "requests_used": 3,
+ "updated_at": "2026-12-09T06:18:02+00:00",
+ "errors": {
+  "read:1": [
+   "2026-12-09T06:18:02+00:00 ValueError: Gemini blocked the reply (block_reason=None, finish_reason=RECITATION)"
+  ]
+ }
+}
