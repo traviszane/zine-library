@@ -1,0 +1,460 @@
+{
+ "id": "ritmo2021p2",
+ "title": "ritmo2021 Prototipo 2",
+ "maker": "",
+ "publisher": "Universidad Nacional de Colombia",
+ "collective": "</espam>",
+ "digitized_by": "",
+ "city": "Bogotá",
+ "country": "Colombia",
+ "year": "2021",
+ "original_language": "es",
+ "languages": [
+  "ar",
+  "de",
+  "en",
+  "es",
+  "fr",
+  "it",
+  "ja",
+  "ko",
+  "pt",
+  "zh"
+ ],
+ "topics": [
+  "Art & Comics",
+  "Politics & DIY"
+ ],
+ "vibes": [
+  "playful",
+  "earnest"
+ ],
+ "description": {
+  "en": "An experimental academic fanzine exploring programming aesthetics, free software, and risography as part of the Ritmo 2021 project.",
+  "es": "Un fanzine académico experimental que explora la estética de la programación, el software libre y la risografía como parte del proyecto Ritmo 2021.",
+  "pt": "Um fanzine acadêmico experimental que explora a estética da programação, o software livre e a risografia como parte do projeto Ritmo 2021.",
+  "fr": "Un fanzine académique expérimental explorant l'esthétique de la programmation, le logiciel libre et la risographie dans le cadre du projet Ritmo 2021.",
+  "de": "Ein experimentelles akademisches Fanzine, das Programmierästhetik, freie Software und Risographie als Teil des Projekts Ritmo 2021 erforscht.",
+  "it": "Una fanzine accademica sperimentale che esplora l'estetica della programmazione, il software libero e la risografia come parte del progetto Ritmo 2021.",
+  "ja": "Ritmo 2021プロジェクトの一環として、プログラミング美学、フリーソフトウェア、リソグラフを探求する実験的なアカデミックファンジン。",
+  "zh": "一本实验性的学术同人志，作为Ritmo 2021项目的一部分，探索编程美学、自由软件和孔版印刷。",
+  "ko": "Ritmo 2021 프로젝트의 일환으로 프로그래밍 미학, 자유 소프트웨어, 리소그래피를 탐구하는 실험적인 학술 팬진.",
+  "ar": "مجلد معجبين أكاديمي تجريبي يستكشف جماليات البرمجة، والبرمجيات الحرة، والطباعة الاستنسيلية (الريزوجراف) كجزء من مشروع ريتمو 2021."
+ },
+ "about": {
+  "en": "This academic fanzine was produced in 2021 by the research-creation group Espacio de Producción Abierta de Medios at the Universidad Nacional de Colombia in Bogotá. Conceived by Luis Fernando Medina Cardona and designed by Daniela Tatiana Reyes Buendía, the zine serves as a bridge between academic research and countercultural DIY publishing. It was printed using risography and free software like Scribus as part of a transmedia network of media artifacts.",
+  "es": "Este fanzine académico fue producido en 2021 por el grupo de investigación-creación Espacio de Producción Abierta de Medios de la Universidad Nacional de Colombia en Bogotá. Concebido por Luis Fernando Medina Cardona y diseñado por Daniela Tatiana Reyes Buendía, el fanzine sirve como puente entre la investigación académica y la edición DIY contracultural. Fue impreso utilizando risografía y software libre como Scribus como parte de una red transmedia de artefactos mediáticos.",
+  "pt": "Este fanzine acadêmico foi produzido em 2021 pelo grupo de pesquisa-criação Espacio de Producción Abierta de Medios da Universidad Nacional de Colombia em Bogotá. Idealizado por Luis Fernando Medina Cardona e desenhado por Daniela Tatiana Reyes Buendía, o fanzine serve como uma ponte entre a pesquisa acadêmica e a publicação DIY contracultural. Ele foi impresso usando risografia e software livre como o Scribus como parte de uma rede transmídia de artefatos midiáticos.",
+  "fr": "Ce fanzine académique a été produit en 2021 par le groupe de recherche-création Espacio de Producción Abierta de Medios de l'Universidad Nacional de Colombia à Bogotá. Conçu par Luis Fernando Medina Cardona et mis en page par Daniela Tatiana Reyes Buendía, le fanzine fait office de pont entre la recherche académique et l'édition DIY contre-culturelle. Il a été imprimé en risographie à l'aide de logiciels libres comme Scribus dans le cadre d'un réseau transmédia d'artefacts médiatiques.",
+  "de": "Dieses akademische Fanzine wurde 2021 von der Forschung-Kreations-Gruppe Espacio de Producción Abierta de Medios an der Universidad Nacional de Colombia in Bogotá produziert. Konzipiert von Luis Fernando Medina Cardona und gestaltet von Daniela Tatiana Reyes Buendía, dient das Fanzine als Brücke zwischen akademischer Forschung und subkulturelem DIY-Verlegen. Es wurde im Risographie-Verfahren und mit freier Software wie Scribus als Teil eines transmedialen Netzwerks von Medienartefakten gedruckt.",
+  "it": "Questa fanzine accademica è stata prodotta nel 2021 dal gruppo di ricerca-creazione Espacio de Producción Abierta de Medios dell'Universidad Nacional de Colombia a Bogotá. Ideata da Luis Fernando Medina Cardona e progettata da Daniela Tatiana Reyes Buendía, la fanzine funge da ponte tra la ricerca accademica e l'editoria DIY controculturale. È stata stampata utilizzando la risografia e software libero come Scribus come parte di una rete transmediale di manufatti mediali.",
+  "ja": "このアカデミックファンジンは、2021年にボゴタのコロンビア国立大学（Universidad Nacional de Colombia）のリサーチ・クリエーション・グループ「Espacio de Producción Abierta de Medios」によって制作されました。ルイス・フェルナンド・メディナ・カルドナ（Luis Fernando Medina Cardona）が構想し、ダニエラ・タティアナ・レイエス・ブエンディア（Daniela Tatiana Reyes Buendía）がデザインしたこのファンジンは、学術研究とカウンターカルチャー的なDIY出版の架け橋となっています。メディア成果物のトランスメディアネットワークの一部として、リソグラフとScribusなどのフリーソフトウェアを使用して印刷されました。",
+  "zh": "这本学术同人志于2021年由位于波哥大的哥伦比亚国立大学（Universidad Nacional de Colombia）的研究创作团体“Espacio de Producción Abierta de Medios”制作。由路易斯·费尔南多·梅迪纳·卡尔多纳（Luis Fernando Medina Cardona）构思，丹妮拉·塔蒂亚娜·雷耶斯·布恩迪亚（Daniela Tatiana Reyes Buendía）设计，该同人志充当了学术研究与反主流文化DIY出版之间的桥梁。作为媒体制品跨媒体网络的一部分，它是使用孔版印刷术以及Scribus等自由软件印制的。",
+  "ko": "이 학술 팬진은 2021년 보고타에 있는 콜롬비아 국립대학교(Universidad Nacional de Colombia)의 연구-창작 그룹 'Espacio de Producción Abierta de Medios'에 의해 제작되었습니다. 루이스 페르난도 메디나 카르도나(Luis Fernando Medina Cardona)가 기획하고 다니엘라 타티아나 레예스 부엔디아(Daniela Tatiana Reyes Buendía)가 디자인한 이 팬진은 학술 연구와 반문화적 DIY 출판 사이의 가교 역할을 합니다. 매체 아티팩트의 미디어 믹스 네트워크의 일부로서 리소그래피와 스크라이버스(Scribus) 같은 자유 소프트웨어를 사용하여 인쇄되었습니다.",
+  "ar": "تم إنتاج مجلد المعجبين الأكاديمي هذا في عام 2021 من قبل مجموعة البحث والإبداع \"إسباسيو دي برودوكثيون أبيرتا دي ميديوس\" في جامعة كولومبيا الوطنية في بوغوتا. تم تصوره بواسطة لويس فيرناندا ميدينا كاردونا وتصميمه بواسطة دانييلا تاتيانا رييس بوينديا، ويعمل المجلد كجسر بين البحث الأكاديمي والنشر الثقافي البديل المستقل. تمت طباعته باستخدام الطباعة الاستنسيلية والبرمجيات الحرة مثل سكريبوس كجزء من شبكة وسائط متعددة من الأدوات الإعلامية."
+ },
+ "license": {
+  "code": "by-sa",
+  "name": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "share_alike": true
+ },
+ "source_url": "https://archive.org/details/ritmo2021p2",
+ "manifest_url": "https://iiif.archive.org/iiif/3/ritmo2021p2/manifest.json",
+ "page_count": 20,
+ "subjects": [
+  "artes",
+  "fanzine",
+  "riso",
+  "ritmo 2021"
+ ],
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/ritmo2021p2%2Fritmo2021_jp2.zip%2Fritmo2021_jp2%2Fritmo2021_0000.jp2",
+   "width": 2126,
+   "height": 2126
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/ritmo2021p2%2Fritmo2021_jp2.zip%2Fritmo2021_jp2%2Fritmo2021_0001.jp2",
+   "width": 2126,
+   "height": 2126
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/ritmo2021p2%2Fritmo2021_jp2.zip%2Fritmo2021_jp2%2Fritmo2021_0002.jp2",
+   "width": 2126,
+   "height": 2126
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/ritmo2021p2%2Fritmo2021_jp2.zip%2Fritmo2021_jp2%2Fritmo2021_0003.jp2",
+   "width": 2126,
+   "height": 2126
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/ritmo2021p2%2Fritmo2021_jp2.zip%2Fritmo2021_jp2%2Fritmo2021_0004.jp2",
+   "width": 2126,
+   "height": 2126
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/ritmo2021p2%2Fritmo2021_jp2.zip%2Fritmo2021_jp2%2Fritmo2021_0005.jp2",
+   "width": 2126,
+   "height": 2126
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/ritmo2021p2%2Fritmo2021_jp2.zip%2Fritmo2021_jp2%2Fritmo2021_0006.jp2",
+   "width": 2126,
+   "height": 2126
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/ritmo2021p2%2Fritmo2021_jp2.zip%2Fritmo2021_jp2%2Fritmo2021_0007.jp2",
+   "width": 2126,
+   "height": 2126
+  },
+  {
+   "n": 9,
+   "label": "8",
+   "image": "https://iiif.archive.org/image/iiif/3/ritmo2021p2%2Fritmo2021_jp2.zip%2Fritmo2021_jp2%2Fritmo2021_0008.jp2",
+   "width": 2126,
+   "height": 2126
+  },
+  {
+   "n": 10,
+   "label": "9",
+   "image": "https://iiif.archive.org/image/iiif/3/ritmo2021p2%2Fritmo2021_jp2.zip%2Fritmo2021_jp2%2Fritmo2021_0009.jp2",
+   "width": 2126,
+   "height": 2126
+  },
+  {
+   "n": 11,
+   "label": "10",
+   "image": "https://iiif.archive.org/image/iiif/3/ritmo2021p2%2Fritmo2021_jp2.zip%2Fritmo2021_jp2%2Fritmo2021_0010.jp2",
+   "width": 2126,
+   "height": 2126
+  },
+  {
+   "n": 12,
+   "label": "11",
+   "image": "https://iiif.archive.org/image/iiif/3/ritmo2021p2%2Fritmo2021_jp2.zip%2Fritmo2021_jp2%2Fritmo2021_0011.jp2",
+   "width": 2126,
+   "height": 2126
+  },
+  {
+   "n": 13,
+   "label": "12",
+   "image": "https://iiif.archive.org/image/iiif/3/ritmo2021p2%2Fritmo2021_jp2.zip%2Fritmo2021_jp2%2Fritmo2021_0012.jp2",
+   "width": 2126,
+   "height": 2126
+  },
+  {
+   "n": 14,
+   "label": "13",
+   "image": "https://iiif.archive.org/image/iiif/3/ritmo2021p2%2Fritmo2021_jp2.zip%2Fritmo2021_jp2%2Fritmo2021_0013.jp2",
+   "width": 2126,
+   "height": 2126
+  },
+  {
+   "n": 15,
+   "label": "14",
+   "image": "https://iiif.archive.org/image/iiif/3/ritmo2021p2%2Fritmo2021_jp2.zip%2Fritmo2021_jp2%2Fritmo2021_0014.jp2",
+   "width": 2126,
+   "height": 2126
+  },
+  {
+   "n": 16,
+   "label": "15",
+   "image": "https://iiif.archive.org/image/iiif/3/ritmo2021p2%2Fritmo2021_jp2.zip%2Fritmo2021_jp2%2Fritmo2021_0015.jp2",
+   "width": 2126,
+   "height": 2126
+  },
+  {
+   "n": 17,
+   "label": "16",
+   "image": "https://iiif.archive.org/image/iiif/3/ritmo2021p2%2Fritmo2021_jp2.zip%2Fritmo2021_jp2%2Fritmo2021_0016.jp2",
+   "width": 2126,
+   "height": 2126
+  },
+  {
+   "n": 18,
+   "label": "17",
+   "image": "https://iiif.archive.org/image/iiif/3/ritmo2021p2%2Fritmo2021_jp2.zip%2Fritmo2021_jp2%2Fritmo2021_0017.jp2",
+   "width": 2126,
+   "height": 2126
+  },
+  {
+   "n": 19,
+   "label": "18",
+   "image": "https://iiif.archive.org/image/iiif/3/ritmo2021p2%2Fritmo2021_jp2.zip%2Fritmo2021_jp2%2Fritmo2021_0018.jp2",
+   "width": 2126,
+   "height": 2126
+  },
+  {
+   "n": 20,
+   "label": "19",
+   "image": "https://iiif.archive.org/image/iiif/3/ritmo2021p2%2Fritmo2021_jp2.zip%2Fritmo2021_jp2%2Fritmo2021_0019.jp2",
+   "width": 2126,
+   "height": 2126
+  }
+ ],
+ "text": {
+  "es": [
+   "[Cover page with stylized box graphic and code-like title elements]",
+   "[Blank page]",
+   "<ritmo 2021/>",
+   "Textos, concepto y dirección general:\nLuis Fernando Medina Cardona\n\nMaquetación final:\nDaniela Tatiana Reyes Buendía\n\nDirector del Centro de\nDivulgación y medios:\nFederico Demmer Colmenares\n\n[Concebido y realizado por]::\n</espam>: Espacio de Producción Abierta\nde Medios Grupo de investigación-creación\n\n</ritmo 2021/>",
+   "Facultad de Artes, Universidad\nNacional de Colombia (sede Bogotá)\n\nDecano:\nMiguel Antonio Huertas Sánchez\n\nVicedecana de Investigación\ny Extensión:\nJenny Astrid Vargas Sánchez\n\n<ritmo 2021/>\n\nProyecto beneficiado por la\nconvocatoria de proyectos de\ninvestigación-creación 2020\n\n{copyleft 2021-2025}",
+   "<Ritmo 2021/>: un proyecto que indaga en la\nprogramación estética [] = {\n\n/* «Ritmo 2021: producción de un corto audiovisual experimental usando\ntécnicas de programación» es un proyecto de investigación creación de la\nEscuela de Cine y Televisión de la Facultad de Artes de la Universidad\nNacional de Colombia, sede Bogotá. El proyecto se clasifica dentro del\ncampo de la programación estética y busca generar un corto animado\nexperimental usando exclusivamente un lenguaje de programación para\ncrear tanto las imágenes como el sonido. Así, Ritmo 2021 se aparta de la\nproducción audiovisual habitual y abre la caja negra de nuestra sociedad\nmoderna: el código subyacente en los artefactos mediáticos que nos\nrodean. Este gesto explora las posibilidades de la imagen numérica y\nsintética, aquella que no requiere el registro de la realidad que nos\ncircunda, solo la materialidad y agencia de líneas de programación\nescritas para ser leídas y visualizadas. */\n\nPagina = [0];",
+   "<\":ospa/>\n\n/* Ritmo 2021 es un proyecto del grupo de\ninvestigación-creación </espam>: Espacio de\nProducción Abierta de Medios, de la Facultad de\nArtes de la Universidad Nacional de Colombia. El\ngrupo interpreta la metáfora de lo abierto y libre\ndesde tres ejes entrecruzados: el uso de\ntecnologías abiertas para la creación, la\ndistribución abierta de artefactos mediáticos y la\ncolaboración entre disciplinas. Estos ejes son\ninterpretados por Ritmo 2021 de una manera\nintegral porque utiliza el lenguaje de código\nabierto Processing para el prototipado de la pieza\naudiovisual, publica todos los resultados en\nacceso abierto y procura modelos de producción\nhorizontales. En conclusión, el proyecto es un\nconjunto de prácticas que se inscriben en el marco\ndel conocimiento, la ciencia y las estrategias\nabiertas y de open GLAM (lo abierto para galerías,\nbibliotecas, archivos y museos) */\n\n}\n\nPagina = [1];",
+   "*/ Ritmo 2021 surgió como\nproceso pedagógico del curso\nProgramación para Arte, de la Universidad\nNacional de Colombia, a inicios del 2020.\n[...contexto de pandemia y de movilización social...] [ritmo]\nPagina = [2];\nDe la materialidad del filme a la materialidad del código",
+   "El\noctal\na\nlos\nzaje sin\n\n[...]\n\n*/ El postulado\nanterior tiene varios niveles de\ndiálogo entre la pieza referente y el\nprototipo audiovisual obtenido. En primer\nlugar, encontramos una tecnología de medios\nespecífica: el cinematógrafo hace cien años y los\ndispositivos de cómputo en la actualidad. En\nsegundo lugar, está la\nabstracción: las formas\n<absolutas>> en Richter y\nlas capas de abstracciones\nlingüísticas actuales que\npermiten que un código\nescrito sea ejecutado en\nuna placa de silicio.\nFinalmente, desde una\nperspectiva histórica,\nel estrecho vínculo\nentre máquinas de cálculo y de imagen, que tiene\nantecedentes notables como el telar de Jacquard\ndel siglo XIX o el computador primigenio Z1 de\nlos años 1930, se problematiza de nuevo en\nun caso sencillo como el corto\naudiovisual materializado en\nRitmo 2021.*/\n\n}\n\nPagina = [3];",
+   "[...las formas...]\n[ritmo]",
+   "2021\ny una pieza editorial tipo\nsostiene en sus manos. To\nson publicados de manera\nlas posibilidades estétic\ncada medio específico. [1\nproceso de investigación-c\ntranscodificación del sof\nprototipo, esta vez episte\nde narrativa transmedia.",
+   "[] = {\n\n/* El corto abstracto\nque se produjo en este proyecto\nde investigación-creación se denomina\nprototipo y refleja una lógica más afín al\nsoftware como artefacto creativo, el cual\nnunca está terminado y evoluciona en una serie de\nversiones incrementales.\nAdicional a lo anterior,\nla cultura de las redes se\nrefleja en todo el proyecto\nno solo como instrumento o\nplataforma para que el\nproceso se lleve a cabo,\ncabo,\nsi no en la estructura de\nla obra producida. Así,\nRitmo 2021 es más que un\ncorto abstracto\nexperimental obtenido a partir de Processing,\nes una red de artefactos mediáticos\ninterconectados que giran alrededor\nde esta pieza audiovisual. */\n\nPagina = [6];\nUna red de artefactos y prototipos interconectados",
+   "/* En esta red, la idea de una obra monolítica\ny con una narrativa unificada es reemplazada\npor artefactos como la pieza audiovisual\ncentral, ponencias, conferencias, artículos\nacadémicos, posibles aplicaciones para móviles\ny una pieza editorial tipo fanzine, como la que\nsostiene en sus manos. Todos estos artefactos\nson publicados de manera abierta, aprovechando\nlas posibilidades estéticas y narrativas de\ncada medio específico. De esta manera, el\nproceso de investigación-creación aprovecha la\ntranscodificación del software y ofrece otro\nprototipo, esta vez epistemológico: una especie\nde narrativa transmedia donde cada artefacto\nsugiere a los demás y revela una parte de todo\nel proceso, el cual se completa al recorrer\ntodos los artefactos. */\n\n}\n\nPagina = [7];",
+   "El fanzine como experimento de\ndivulgación académica [] = {\n\n/* Desde el principio, el proyecto Ritmo 2021 concibió una\npieza editorial experimental para comunicar sus\nresultados. Si bien el corto audiovisual constituye el\nnúcleo del proyecto, como se ha descrito, también es la\nexcusa para tejer una red de artefactos, tales como\nponencias y artículos académicos, que son el vehículo\nnormal para la comunicación de resultados de proyectos de\ninvestigación, los cuales privilegian un discurso escrito\ndirigido a pares académicos. Sin embargo, dentro de la\npostura abierta del grupo </espam>, se proponen otras\nformas de divulgación para un público por fuera de la\nacademia que jueguen con la materialidad del texto\nimpreso. Por esta razón, se decidió usar un dispositivo\ninspirado en la libertad de las publicaciones\ncontraculturales tipo fanzine. */\n\n}\n\nPagina = [8];",
+   "/* Estás páginas componen una especie de fanzine\nacadémico. Por coherencia conceptual, la publicación\nfue diseñada en software libre, mostrando las\nposibilidades de estas herramientas. Como directriz\ngráfica, el universo geométrico del corto audiovisual\ny la estética del código de programación son usados.\nFinalmente, y como apuesta editorial, otra\ntecnología, la risografía, provee los colores que\nsuperan la tensión entre lo análogo y digital para\nconstituir una plataforma de experimentación\neditorial. En este sentido, esta publicación opera\ncomo mecanismo de divulgación académica y también\ncomo pieza en sí misma, permettant atisbar nuevos\nhorizontes donde las artes aporten a la diversidad de\nun ecosistema de comunicación científica y creativa\nmás rico y abierto. */\n\n}\n\nPagina = [9];",
+   "/*Impreso en la máquina Riso del Centro\nde Divulgación y Medios, Facultad de\nArtes - Universidad Nacional de\nColombia (sede Bogotá).*/\n\nTécnico operativo:\nÁngelo Alfonso Viracacha\n\n[drawing of geometric shapes]",
+   "[drawing of geometric shapes]\n\n/*Para la composición se\nusaron las tipografías:\nSource Code Pro y\nUbuntu Mono Maquetado en\nel software libre Scribus*/\n\n{copyleft 2021-2025}\n\n<ritmo 2021/>",
+   "Riso+ es una colección de\npublicaciones experimentales que\ntrazan redes entre formatos,\ncontenidos y materialidades. De las\npublicaciones grises a la escala de\ngrises, Riso+ busca ofrecer un\ntaller/laboratorio para extender el\nejercicio editorial más allá de las\nconvenciones de la divulgación\nacadémica impresa tradicional. En\nRiso+, una tecnología de\nreproducción facilita un encuentro\nde técnicas, habilidades y errores\nque promueve la diversidad de\nsaberes y prácticas indisciplinares\nen la comunidad universitaria y la\nsociedad en general.\n\nCentro de Divulgación y Medios, Facultad de Artes.\nUniversidad Nacional de Colombia, sede Bogotá.",
+   "[drawing of a wireframe box in the bottom right corner]",
+   "M\"as ritmos medi\"aticos en:\nhttps://espam.hotglue.me/ritmo2021\nritmo/ >\n< 2021"
+  ],
+  "en": [
+   "[Cover page with stylized box graphic and code-like title elements]",
+   "[Blank page]",
+   "<ritmo 2021/>",
+   "Texts, concept and general direction:\nLuis Fernando Medina Cardona\n\nFinal layout:\nDaniela Tatiana Reyes Buendía\n\nDirector of the Center for\nDissemination and Media:\nFederico Demmer Colmenares\n\n[Conceived and produced by]::\n</espam>: Open Media Production Space\nResearch-Creation Group\n\n</ritmo 2021/>",
+   "Faculty of Arts, Universidad\nNacional de Colombia (Bogotá campus)\n\nDean:\nMiguel Antonio Huertas Sánchez\n\nVice Dean of Research\nand Extension:\nJenny Astrid Vargas Sánchez\n\n<ritmo 2021/>\n\nProject funded by the\n2020 research-creation\nprojects call for proposals\n\n{copyleft 2021-2025}",
+   "<Ritmo 2021/>: a project that explores aesthetic\nprogramming [] = {\n\n/* \"Ritmo 2021: production of an experimental audiovisual short using\nprogramming techniques\" is a research-creation project of the\nSchool of Film and Television of the Faculty of Arts at the\nUniversidad Nacional de Colombia, Bogotá campus. The project falls\nwithin the field of aesthetic programming and seeks to generate an\nexperimental animated short using exclusively a programming language to\ncreate both the images and the sound. Thus, Ritmo 2021 departs from\nusual audiovisual production and opens the black box of our modern\nsociety: the underlying code in the media artifacts that surround\nus. This gesture explores the possibilities of numerical and synthetic\nimage, one that does not require the recording of the reality that\nsurrounds us, only the materiality and agency of lines of programming\nwritten to be read and visualized. */\n\nPagina = [0];",
+   "<\":ospa/>\n\n/* Ritmo 2021 is a project by the\nresearch-creation group </espam>: Open Media\nProduction Space, from the Faculty of\nArts of the Universidad Nacional de Colombia. The\ngroup interprets the metaphor of the open and free\nthrough three intersecting axes: the use of\nopen technologies for creation, the open\ndistribution of media artifacts, and collaboration\nbetween disciplines. These axes are\ninterpreted by Ritmo 2021 in a comprehensive way\nbecause it uses the open-source language\nProcessing for prototyping the audiovisual\npiece, publishes all results in\nopen access, and pursues horizontal\nproduction models. In conclusion, the project is a\nset of practices that fall within the framework\nof knowledge, science, and open strategies\nand open GLAM (openness for galleries,\nlibraries, archives, and museums) */\n\n}\n\nPagina = [1];",
+   "*/ Ritmo 2021 emerged as a\npedagogical process of the course\nProgramming for Art, at the Universidad\nNacional de Colombia, in early 2020.\n[...pandemic and social mobilization context...] [ritmo]\nPagina = [2];\nFrom the materiality of film to the materiality of code",
+   "The\noctal\nto\nlear- ning without\n\n[...]\n\n*/ The previous postulate\nhas several levels of\ndialogue between the reference piece and the\nobtained audiovisual prototype. First,\nwe find a specific media technology:\nthe cinematographer a hundred years ago and\ncomputing devices today. Secondly, there is\nabstraction: the <<absolute>> forms\nin Richter and\nthe layers of current linguistic\nabstractions that allow\nwritten code to be executed on\na silicon board. Finally, from a\nhistorical perspective,\nthe close link\nbetween calculation and image machines,\nwhich has notable antecedents like the 19th-century\nJacquard loom or the primitive Z1 computer\nfrom the 1930s, is problematized anew in\na simple case like the audiovisual short\nmaterialized in\nRitmo 2021.*/\n\n}\n\nPagina = [3];",
+   "[...forms...]\n[ritmo]",
+   "2021\nand a fanzine-type editorial piece\nyou hold in your hands. All\nare published openly\nthe aesthetic possibilities\neach specific medium. [1\nresearch-creation process\ntranscoding of software\nprototype, this epistemological time\nof transmedia narrative.",
+   "[] = {\n\n/* The abstract short\nproduced in this research-creation\nproject is called a prototype and reflects a logic\nmore akin to software as a creative artifact, which\nis never finished and evolves in a series of\nincremental versions.\nIn addition to the above,\nnetwork culture is\nreflected throughout the project\nnot only as an instrument or\nplatform for the\nprocess to take place,\nplace,\nbut in the structure of\nthe work produced. Thus,\nRitmo 2021 is more than an\nabstract experimental short\nobtained from Processing,\nit is a network of interconnected\nmedia artifacts that revolve\naround this audiovisual piece. */\n\nPagina = [6];\nAn interconnected network of artifacts and prototypes",
+   "/* In this network, the idea of a monolithic\nwork with a unified narrative is replaced\nby artifacts such as the central audiovisual\npiece, papers, lectures, academic articles,\npossible mobile applications, and a fanzine-type\neditorial piece, like the one you are holding\nin your hands. All these artifacts are published\nopenly, taking advantage of the aesthetic and\nnarrative possibilities of each specific medium.\nIn this way, the research-creation process takes\nadvantage of software transcoding and offers\nanother prototype, this time epistemological:\na kind of transmedia narrative where each\nartifact suggests the others and reveals a part\nof the whole process, which is completed by\njourneying through all the artifacts. */\n\n}\n\nPagina = [7];",
+   "The fanzine as an experiment in\nacademic dissemination [] = {\n\n/* From the beginning, the Ritmo 2021 project conceived an\nexperimental editorial piece to communicate its\nresults. Although the audiovisual short constitutes the\ncore of the project, as has been described, it is also the\nexcuse to weave a network of artifacts, such as\npapers and academic articles, which are the normal\nvehicle for communicating the results of research projects,\npreferring a written discourse directed at academic peers.\nHowever, within the open stance of the </espam> group,\nother forms of dissemination are proposed for an audience\noutside of academia that play with the materiality of printed\ntext. For this reason, it was decided to use a device\ninspired by the freedom of countercultural\nfanzine-type publications. */\n\n}\n\nPagina = [8];",
+   "/* These pages make up a kind of academic\nfanzine. For conceptual coherence, the publication\nwas designed using free software, showcasing the\npossibilities of these tools. As a graphic guideline,\nthe geometric universe of the audiovisual short\nand the aesthetics of programming code are used.\nFinally, and as an editorial bet, another\ntechnology, risography, provides the colors that\novercome the tension between the analog and digital to\nconstitute a platform for editorial\nexperimentation. In this sense, this publication operates\nas a mechanism for academic dissemination and also\nas a piece in itself, allowing glimpses of new\nhorizons where the arts contribute to the diversity of\na richer and more open scientific and creative\ncommunication ecosystem. */\n\n}\n\nPagina = [9];",
+   "/*Printed on the Riso machine of the Center\nfor Dissemination and Media, Faculty of\nArts - Universidad Nacional de\nColombia (Bogotá campus).*/\n\nOperational technician:\nÁngelo Alfonso Viracacha\n\n[drawing of geometric shapes]",
+   "[drawing of geometric shapes]\n\n/*The fonts used for\ntypesetting were:\nSource Code Pro and\nUbuntu Mono Layout in\nthe free software Scribus*/\n\n{copyleft 2021-2025}\n\n<ritmo 2021/>",
+   "Riso+ is a collection of\nexperimental publications that\ntrace networks between formats,\ncontents, and materialities. From gray\npublications to grayscale,\nRiso+ seeks to offer a\nworkshop/laboratory to extend the\neditorial exercise beyond the\nconventions of traditional printed\nacademic dissemination. In\nRiso+, a reproduction technology\nfacilitates an encounter\nof techniques, skills, and errors\nthat promotes the diversity of\nknowledge and undisciplinary practices\nin the university community and\nsociety in general.\n\nCenter for Dissemination and Media, Faculty of Arts.\nUniversidad Nacional de Colombia, Bogotá campus.",
+   "[drawing of a wireframe box in the bottom right corner]",
+   "M\"ore media rhyt\"hms at:\nhttps://espam.hotglue.me/ritmo2021\nritmo/ >\n< 2021"
+  ],
+  "pt": [
+   "[Capa com gráfico de caixa estilizado e elementos de título semelhantes a código]",
+   "[Página em branco]",
+   "<ritmo 2021/>",
+   "Textos, conceito e direção geral:\nLuis Fernando Medina Cardona\n\nEditoração final:\nDaniela Tatiana Reyes Buendía\n\nDiretor do Centro de\nDivulgação e Mídia:\nFederico Demmer Colmenares\n\n[Concebido e realizado por]::\n</espam>: Espaço de Produção Aberta\nde Mídia Grupo de pesquisa-criação\n\n</ritmo 2021/>",
+   "Faculdade de Artes, Universidade\nNacional da Colômbia (campus Bogotá)\n\nDecano:\nMiguel Antonio Huertas Sánchez\n\nVice-decana de Pesquisa\ne Extensão:\nJenny Astrid Vargas Sánchez\n\n<ritmo 2021/>\n\nProjeto beneficiado pela\nchamada de projetos de\npesquisa-criação 2020\n\n{copyleft 2021-2025}",
+   "<Ritmo 2021/>: um projeto que investiga a\nprogramação estética [] = {\n\n/* «Ritmo 2021: produção de um curta-metragem audiovisual experimental usando\ntécnicas de programação» é um projeto de pesquisa-criação da\nEscola de Cinema e Televisão da Faculdade de Artes da Universidade\nNacional de Colômbia, campus Bogotá. O projeto classifica-se dentro do\ncampo da programação estética e busca gerar um curta animado\nexperimental usando exclusivamente uma linguagem de programação para\ncriar tanto as imagens quanto o som. Assim, Ritmo 2021 afasta-se da\nprodução audiovisual habitual e abre a caixa-preta da nossa sociedade\nmoderna: o código subjacente nos artefatos midiáticos que nos\nrodeiam. Este gesto explora as possibilidades da imagem numérica e\nsintética, aquela que não requer o registro da realidade que nos\ncircunda, apenas a materialidade e agência de linhas de programação\nescritas para serem lidas e visualizadas. */\n\nPagina = [0];",
+   "<\":ospa/>\n\n/* Ritmo 2021 é um projeto do grupo de\npesquisa-criação </espam>: Espaço de\nProdução Aberta de Mídia, da Faculdade de\nArtes da Universidade Nacional da Colômbia. O\ngrupo interpreta a metáfora do aberto e livre\na partir de três eixos entrecruzados: o uso de\ntecnologias abertas para a criação, a\ndistribuição aberta de artefatos midiáticos e a\ncolaboração entre disciplinas. Esses eixos são\ninterpretados por Ritmo 2021 de maneira\nintegral porque utiliza a linguagem de código\naberto Processing para a prototipagem da peça\naudiovisual, publica todos os resultados em\nacesso aberto e busca modelos de produção\nhorizontais. Em conclusão, o projeto é um\nconjunto de práticas que se inscreven no âmbito\ndo conhecimento, da ciência e das estratégias\nabertas e do open GLAM (o aberto para galerias,\nbibliotecas, arquivos e museus) */\n\n}\n\nPagina = [1];",
+   "*/ Ritmo 2021 surgiu como\nprocesso pedagógico do curso\nProgramação para Arte, da Universidade\nNacional da Colômbia, no início de 2020.\n[...contexto de pandemia e de mobilização social...] [ritmo]\nPagina = [2];\nDa materialidade do filme à materialidade do código",
+   "O\noctal\nao\naprendi-\nzagem sem\n\n[...]\n\n*/ O postulado\nanterior tem vários níveis de\ndiálogo entre a peça referente e o\nprotótipo audiovisual obtido. Em primeiro\nlugar, encontramos uma tecnologia de mídia\nespecífica: o cinematógrafo há cem anos e os\ndispositivos de computação na atualidade.\nEm segundo lugar, está a\nabstração: as formas\n<<absolutas>> em Richter e\nas camadas de abstrações\nlinguísticas atuais que\npermitem que um código\nescrito seja executado em\nuna placa de silício.\nFinalmente, a partir de uma\nperspectiva histórica,\no estreito vínculo\nentre máquinas de cálculo e de imagem, que tem\nantecedentes notáveis como o tear de Jacquard\ndo século XIX ou o computador primitivo Z1 dos\nanos 1930, é problematizado novamente em\num caso simples como o curta\naudiovisual materializado em\nRitmo 2021.*/\n\n}\n\nPagina = [3];",
+   "[...as formas...]\n[ritmo]",
+   "2021\ne uma peça editorial do tipo\nque segura nas mãos. To-\ndos são publicados de maneira\nas possibilidades estéticas\ncada meio específico. [1\nprocesso de pesquisa-c\ntranscodificação do soft-\nprotótipo, esta vez episte-\nde narrativa transmidiática.",
+   "[] = {\n\n/* O curta abstrato\nque se produziu neste projeto\nde pesquisa-criação denomina-se\nprotótipo e reflete uma lógica mais afim ao\nsoftware como artefato criativo, o qual\nnunca está terminado e evolui em uma série de\nversões incrementais.\nAlém do anterior,\na cultura das redes se\nreflete em todo o projeto\nnão só como instrumento ou\nplataforma para que o\nprocesso se realize,\nrealize,\nmas sim na estrutura da\nobra produzida. Assim,\nRitmo 2021 é mais do que um\ncurta abstrato\nexperimental obtido a partir de Processing,\né uma rede de artefatos midiáticos\ninterconectados que giram em torno\ndesta peça audiovisual. */\n\nPagina = [6];\nUma rede de artefatos e protótipos interconectados",
+   "/* Nesta rede, a ideia de uma obra monolítica\ne com uma narrativa unificada é substituída\npor artefatos como a peça audiovisual\ncentral, palestras, conferências, artigos\nacadêmicos, possíveis aplicativos para celulares\ne uma peça editorial tipo fanzine, como a que\nsegura nas mãos. Todos estes artefatos\nsão publicados de maneira aberta,\naproveitando as possibilidades estéticas e\nnarrativas de cada meio específico. Desta\nforma, o processo de pesquisa-criação\naproveita a transcodificação do software e\noferece outro protótipo, desta vez\nepistemológico: uma espécie de narrativa\ntransmidiática onde cada artefato sugere\nos demais e revela uma parte de todo o\nprocesso, o qual se completa ao percorrer\ntodos os artefatos. */\n\n}\n\nPagina = [7];",
+   "O fanzine como experimento de\ndivulgação acadêmica [] = {\n\n/* Desde o princípio, o projeto Ritmo 2021 concebeu uma\npeça editorial experimental para comunicar seus\nresultados. Embora o curta audiovisual constitua o\nnúcleo do projeto, como foi descrito, também é a\nexcusa para tecer uma rede de artefatos, tais como\npalestras e artigos acadêmicos, que são o veículo\nnormal para a comunicação de resultados de projetos de\npesquisa, os quais privilegiam um discurso escrito\ndirigido a pares acadêmicos. No entanto, dentro da\npostura aberta do grupo </espam>, propõem-se outras\nformas de divulgação para um público fora da\nacademia que brinquem com a materialidade do texto\nimpresso. Por esta razão, decidiu-se usar um dispositivo\ninspirado na liberdade das publicações\ncontraculturais tipo fanzine. */\n\n}\n\nPagina = [8];",
+   "/* Estas páginas compõem uma espécie de fanzine\nacadêmico. Por coerência conceitual, a publicação\nfoi desenhada em software livre, mostrando as\npossibilidades dessas ferramentas. Como diretriz\ngráfica, o universo geométrico do curta audiovisual\ne a estética do código de programação são usados.\nFinalmente, e como aposta editorial, outra\ntecnologia, a risografia, fornece as cores que\nsuperam a tensão entre o análogo e o digital para\nconstituir uma plataforma de experimentação\neditorial. Nesse sentido, esta publicação opera\ncomo mecanismo de divulgação acadêmica e também\ncomo peça em si mesma, permitindo vislumbrar\nnovos horizontes onde as artes contribuam para a\ndiversidade de um ecossistema de comunicação\ncientífica e criativa mais rico e aberto. */\n\n}\n\nPagina = [9];",
+   "/*Impresso na máquina Riso do Centro\nde Divulgação e Mídia, Faculdade de\nArtes - Universidade Nacional da\nColômbia (campus Bogotá).*/\n\nTécnico operativo:\nÁngelo Alfonso Viracacha\n\n[desenho de formas geométricas]",
+   "[desenho de formas geométricas]\n\n/*Para a composição se\nusaram as tipografias:\nSource Code Pro e\nUbuntu Mono Editorado no\nsoftware livre Scribus*/\n\n{copyleft 2021-2025}\n\n<ritmo 2021/>",
+   "Riso+ é uma coleção de\npublicações experimentais que\ntraçam redes entre formatos,\nconteúdos e materialidades. Das\npublicações cinzas à escala de\ncinza, Riso+ busca oferecer um\natelier/laboratório para estender o\nexercício editorial além das\nconvenções da divulgação\nacadêmica impressa tradicional. Em\nRiso+, uma tecnologia de\nreprodução facilita um encontro\nde técnicas, habilidades e erros\nque promove a diversidade de\nsaberes e práticas indisciplinares\nna comunidade universitária e na\nsociedade em geral.\n\nCentro de Divulgação e Mídia, Faculdade de Artes.\nUniversidade Nacional da Colômbia, campus Bogotá.",
+   "[desenho de uma caixa em aramado no canto inferior direito]",
+   "M\"ais ritmos midi\"aticos em:\nhttps://espam.hotglue.me/ritmo2021\nritmo/ >\n< 2021"
+  ],
+  "fr": [
+   "[Page de couverture avec graphique de boîte stylisé et éléments de titre semblables à du code]",
+   "[Page blanche]",
+   "<ritmo 2021/>",
+   "Textes, concept et direction générale :\nLuis Fernando Medina Cardona\n\nMise en page finale :\nDaniela Tatiana Reyes Buendía\n\nDirecteur du Centre de\nDiffusion et des Médias :\nFederico Demmer Colmenares\n\n[Conçu et réalisé par]::\n</espam> : Espace de Production Ouverte\ndes Médias Groupe de recherche-création\n\n</ritmo 2021/>",
+   "Faculté des Arts, Université\nNationale de Colombie (campus Bogota)\n\nDoyen :\nMiguel Antonio Huertas Sánchez\n\nVice-doyenne de la Recherche\net de l'Extension :\nJenny Astrid Vargas Sánchez\n\n<ritmo 2021/>\n\nProjet lauréat de l'appel\nà projets de recherche-création\n2020\n\n{copyleft 2021-2025}",
+   "<Ritmo 2021/> : un projet qui explore la\nprogrammation esthétique [] = {\n\n/* « Ritmo 2021 : production d'un court métrage audiovisuel expérimental utilisant\ndes techniques de programmation » est un projet de recherche-création de l'\nÉcole de Cinéma et de Télévision de la Faculté des Arts de l'Université\nNationale de Colombie, campus Bogota. Le projet s'inscrit dans le\nchamp de la programmation esthétique et cherche à générer un court-métrage animé\nexpérimental en utilisant exclusivement un langage de programmation pour\ncréer à la fois les images et le son. Ainsi, Ritmo 2021 s'écarte de la\nproduction audiovisuelle habituelle et ouvre la boîte noire de notre société\nmoderne : le code sous-jacent dans les artefacts médiatiques qui nous\nentourent. Ce geste explore les possibilités de l'image numérique et\nsynthétique, celle qui ne requiert pas l'enregistrement de la réalité qui nous\ncirconscrit, seulement la matérialité et l'agence de lignes de programmation\nécrites pour être lues et visualisées. */\n\nPagina = [0];",
+   "<\":ospa/>\n\n/* Ritmo 2021 est un projet du groupe de\nrecherche-création </espam> : Espace de\nProduction Ouverte des Médias, de la Faculté\ndes Arts de l'Université Nationale de Colombie. Le\ngroupe interprète la métaphore de l'ouvert et du libre\nà travers trois axes entrecroisés : l'utilisation de\ntechnologies ouvertes pour la création, la\ndistribution ouverte d'artefacts médiatiques et la\ncolaboration entre disciplines. Ces axes sont\ninterprétés par Ritmo 2021 d'une manière\nintégrale car il utilise le langage de code\nouvert Processing pour le prototypage de la pièce\naudiovisuelle, publie tous les résultats en\naccès ouvert et privilégie des modèles de production\nhorizontaux. En conclusion, le projet est un\nensemble de pratiques qui s'inscrivent dans le cadre\ndu savoir, de la science et des stratégies\nouvertes et de l'open GLAM (l'ouvert pour les galeries,\nles bibliothèques, les archives et les musées) */\n\n}\n\nPagina = [1];",
+   "*/ Ritmo 2021 a surgi comme\nprocessus pédagogique du cours\nProgrammation pour l'Art, de l'Université\nNationale de Colombie, au début de 2020.\n[...contexte de pandémie et de mobilisation sociale...] [ritmo]\nPagina = [2];\nDe la matérialité du film à la matérialité du code",
+   "L'\noctal\nà\nles\nsage san\n\n[...]\n\n*/ Le postulat\nprécédent a plusieurs niveaux de\ndialogue entre la pièce référente et le\nprototype audiovisuel obtenu. En\npremier lieu, nous trouvons une technologie de médias\nspécifique : le cinématographe il y a cent ans et les\ndispositifs informatiques actuels. En\nsecond lieu, il y a l'\nabstraction : les formes\n<< absolues >> chez Richter et\nles couches d'abstractions\nlinguistiques actuelles qui\npermettent qu'un code\nécrit soit exécuté sur\nune plaque de silicium.\nEnfin, d'une\nperspective historique,\nle lien étroit\nentre machines de calcul et d'image,\nqui a des\nantécédents notables comme le métier à tisser de\nJacquard au XIXe siècle ou l'ordinateur primitif Z1 des\nannées 1930, est problématisé à nouveau dans\nun cas simple comme le court-métrage\naudiovisuel matérialisé dans\nRitmo 2021.*/\n\n}\n\nPagina = [3];",
+   "[...les formes...]\n[ritmo]",
+   "2021\net une pièce éditoriale de type\nqu'vous tenez entre vos mains. To\nsont publiés de manière\nles possibilités esthéti\nchaque média spécifique. [1\nprocessus de recherche-c\ntranscodification du logi\nprototype, cette fois épisté\nde narration transmedia.",
+   "[] = {\n\n/* Le court-métrage abstrait\nqui a été produit dans ce projet\nde recherche-création est appelé\nprototype et reflète une logique plus proche du\nlogiciel en tant qu'artefact créatif, lequel\nn'est jamais achevé et évolue dans une série de\nversions incrémentales.\nEn plus de ce qui précède,\nla culture des réseaux se\nreflète dans tout le projet\nnon seulement comme instrument ou\nplateforme pour que le\nprocessus soit mené à bien,\nmené à bien,\nmais dans la structure de\nl'œuvre produite. Ainsi,\nRitmo 2021 est plus qu'un\ncourt-métrage abstrait\nexpérimental obtenu à partir de Processing,\nc'est un réseau d'artefacts médiatiques\ninterconnectés qui tournent autour\nde cette pièce audiovisuelle. */\n\nPagina = [6];\nUn réseau d'artefacts et de prototypes interconnectés",
+   "/* Dans ce réseau, l'idée d'une œuvre monolithique\navec une narration unifiée est remplacée\npar des artefacts tels que la pièce audiovisuelle\ncentrale, des interventions, des conférences, des articles\nacadémiques, d'éventuelles applications mobiles\net une pièce éditoriale de type fanzine, comme celle\nque vous tenez entre vos mains. Tous ces artefacts\nsont publiés de manière ouverte, en tirant parti\ndes possibilités esthétiques et narratives de\nchaque média spécifique. De cette façon, le\nprocessus de recherche-création tire parti de la\ntranscodification du logiciel et offre un autre\nprototype, cette fois épistémologique : une sorte\nde narration transmedia où chaque artefact\nsuggère les autres et révèle une partie de tout\nle processus, qui se complète en parcourant\ntous les artefacts. */\n\n}\n\nPagina = [7];",
+   "Le fanzine comme expérience de\nvulgarisation académique [] = {\n\n/* Dès le début, le projet Ritmo 2021 a conçu une\npièce éditoriale expérimentale pour communiquer ses\nrésultats. Bien que le court-métrage audiovisuel constitue le\nnoyau du projet, comme cela a été décrit, il est aussi l'\nexcuse pour tisser un réseau d'artefacts, tels que\ndes interventions et des articles académiques, qui sont le véhicule\nnormal pour la communication de résultats de projets de\nrecherche, lesquels privilégient un discours écrit\ndirigé vers des pairs académiques. Cependant, dans\nla posture ouverte du groupe </espam>, on propose d'autres\nformes de vulgarisation pour un public en dehors de l'\nacademia qui jouent avec la matérialité du texte\nimprimé. Pour cette raison, il a été décidé d'utiliser un dispositif\ninspiré par la liberté des publications\ncontre-culturelles de type fanzine. */\n\n}\n\nPagina = [8];",
+   "/* Ces pages composent une sorte de fanzine\nacadémique. Par cohérence conceptuelle, la publication\na été conçue dans un logiciel libre, montrant les\npossibilités de ces outils. Comme directive\ngraphique, l'univers géométrique du court-métrage\naudiovisuel et l'esthétique du code de programmation sont utilisés.\nEnfin, et comme pari éditorial, une autre\ntechnologie, la risographie, fournit les couleurs qui\nsurmontent la tension entre l'analogue et le numérique pour\nconstituer une plateforme d'expérimentation\néditoriale. En ce sens, cette publication opère\ncomme mécanisme de vulgarisation académique et aussi\ncomme pièce en soi, permettant d'entrevoir de nouveaux\nhorizons où les arts contribuent à la diversité d'\nun écosystème de communication scientifique et créative\nplus riche et ouvert. */\n\n}\n\nPagina = [9];",
+   "/*Imprimé sur la machine Riso du Centre\nde Diffusion et des Médias, Faculté des\nArtes - Universidad Nacional de\nColombia (campus Bogota).*/\n\nTechnicien opérationnel :\nÁngelo Alfonso Viracacha\n\n[dessin de formes géométriques]",
+   "[dessin de formes géométriques]\n\n/*Pour la composition on\na utilisé les typographies :\nSource Code Pro et\nUbuntu Mono Maquetté dans\nle logiciel libre Scribus*/\n\n{copyleft 2021-2025}\n\n<ritmo 2021/>",
+   "Riso+ est une collection de\npublications expérimentales qui\ntracent des réseaux entre formats,\ncontenus et matérialités. Des\npublications grises à l'échelle de\ngris, Riso+ cherche à offrir un\natelier/laboratoire pour étendre l'\nexercice éditorial au-delà des\nconventions de la vulgarisation\nacadémique imprimée traditionnelle. Dans\nRiso+, une technologie de\nreproduction facilite une rencontre\nde techniques, de compétences et d'erreurs\nqui promeut la diversité des\nsavoirs et des pratiques indisciplinaires\ndans la communauté universitaire et la\nsociété en général.\n\nCentre de Diffusion et des Médias, Faculté des Arts.\nUniversité Nationale de Colombie, campus Bogota.",
+   "[dessin d'une boîte filaire dans le coin inférieur droit]",
+   "Plus de rythmes médiatiques sur :\nhttps://espam.hotglue.me/ritmo2021\nritmo/ >\n< 2021"
+  ],
+  "de": [
+   "[Cover page with stylized box graphic and code-like title elements]",
+   "[Blank page]",
+   "<ritmo 2021/>",
+   "Texte, Konzept und Gesamtleitung:\nLuis Fernando Medina Cardona\n\nFinales Layout:\nDaniela Tatiana Reyes Buendía\n\nLeiter des Zentrums für\nÖffentlichkeitsarbeit und Medien:\nFederico Demmer Colmenares\n\n[Konzipiert und umgesetzt von]::\n</espam>: Espacio de Producción Abierta\nde Medios Forschung-Kreation-Gruppe\n\n</ritmo 2021/>",
+   "Fakultät der Künste, Nationale\nUniversität von Kolumbien (Standort Bogotá)\n\nDekan:\nMiguel Antonio Huertas Sánchez\n\nVizedekanin für Forschung\nund Weiterbildung:\nJenny Astrid Vargas Sánchez\n\n<ritmo 2021/>\n\nProjekt gefördert durch die\nAusschreibung für Forschung-Kreation-Projekte\n2020\n\n{copyleft 2021-2025}",
+   "<Ritmo 2021/>: ein Projekt, das die ästhetische\nProgrammierung untersucht [] = {\n\n/* „Ritmo 2021: Produktion eines experimentellen audiovisuellen Kurzfilms unter\nVerwendung von Programmiertechniken“ ist ein Forschung-Kreation-Projekt der\nSchule für Kino und Fernsehen der Fakultät der Künste der Nationalen\nUniversität von Kolumbien, Standort Bogotá. Das Projekt lässt sich dem\nBereich der ästhetischen Programmierung zuordnen und zielt darauf ab, einen\nexperimentellen animierten Kurzfilm zu erstellen, bei dem ausschließlich\neine Programmiersprache verwendet wird, um sowohl die Bilder als auch den\nTon zu erzeugen. Damit entfernt sich Ritmo 2021 von der\ngewöhnlichen audiovisuellen Produktion und öffnet die Blackbox unserer modernen\nGesellschaft: den Code, der den uns umgebenden Medienartefakten\nzugrunde liegt. Diese Geste erforscht die Möglichkeiten des numerischen und\nsynthetischen Bildes, jusjenigen, das keine Aufzeichnung der uns\numgebenden Realität erfordert, sondern nur die Materialität und Agentur von\nProgrammierzeilen, die geschrieben wurden, um gelesen und visualisiert\nzu werden. */\n\nPagina = [0];",
+   "<\":ospa/>\n\n/* Ritmo 2021 ist ein Projekt der\nForschung-Kreation-Gruppe </espam>: Espacio de\nProducción Abierta de Medios der Fakultät der\nKünste der Nationalen Universität von Kolumbien.\nDie Gruppe interpretiert die Metapher des Offenen\nund Freien über drei sich kreuzende Achsen:\nVerwendung offener Technologien für die\nSchöpfung, offene Verteilung von Medienartefakten\nund disziplinübergreifende Zusammenarbeit.\nDiese Achsen werden von Ritmo 2021 auf\nganzheitliche Weise interpretiert, da es die\nOpen-Source-Programmiersprache Processing für\ndas Prototyping des audiovisuellen Werks\nverwendet, alle Ergebnisse im Open Access\npublikiert und horizontale Produktionsmodelle\nanstrebt. Zusammenfassend ist das Projekt eine\nReihe von Praktiken, die sich in den Rahmen von\nWissen, Wissenschaft und offenen Strategien sowie\ndes open GLAM (Offenheit für Galerien,\nBibliotheken, Archive und Museen) einfügen */\n\n}\n\nPagina = [1];",
+   "*/ Ritmo 2021 entstand als\npädagogischer Prozess im Kurs\nProgrammierung für Kunst an der Nationalen\nUniversität von Kolumbien Anfang 2020.\n[...Pandemie- und Sozialmobilisierungskontext...] [ritmo]\nPagina = [2];\nVon der Materialität des Films zur Materialität des Codes",
+   "Das\nOktale\nzu den\nZählung ohne\n\n[...]\n\n*/ Das\nvorherige Postulat\nweist verschiedene Ebenen des\nDialogs zwischen dem Referenzwerk und dem\nerhaltenen audiovisuellen Prototypen auf.\nErstens finden wir eine spezifische\nMedientechnologie: den Kinematographen vor\nhundert Jahren und die\nRechengeräte der Gegenwart.\nZweitens gibt es die\nAbstraktion: die\n<absoluten>> Formen bei\nRichter und die\nheutigen Schichten von\nsprachlichen Abstraktionen,\ndie es ermöglichen,\ndass geschriebener Code\nauf einer Siliziumplatte\nausgeführt wird.\nSchließlich, aus einer\nhistorischen Perspektive,\nwird die enge Verbindung\nzwischen Rechen- und Bildmaschinen, die bemerkenswerte\nVorläufer wie den Jacquard-Webstuhl des 19.\nJahrhunderts oder den frühen Z1-Computer\nder 1930er Jahre hat, an einem einfachen Fall\nwie dem in Ritmo 2021 materialisierten\naudiovisuellen Kurzfilm erneut\nproblematisiert.*/\n\n}\n\nPagina = [3];",
+   "[...die Formen...]\n[ritmo]",
+   "2021\nund ein redaktionelles Stück vom Typ\nhalten Sie in Ihren Händen. Alle\nwerden auf offene Weise\ndie ästhetischen Möglichkeiten\njedes spezifischen Mediums. [1\nForschung-Kreation-Prozess\nTranskodierung der Software\nPrototyp, diesmal epistemisch\nder transmedialen Erzählung.",
+   "[] = {\n\n/* Der abstrakte Kurzfilm,\nwelcher in diesem Forschung-Kreation-Projekt\nproduziert wurde, wird als Prototyp bezeichnet\nund spiegelt eine Logik wider, die eher der Software\nals kreativem Artefakt entspricht, welches\nniemals fertig ist und sich in einer Reihe von\ninkrementellen Versionen weiterentwickelt.\nZusätzlich zum Vorherigen\nwird die Netzkultur im\ngesamten Projekt widergespiegelt,\nnicht nur als Instrument oder\nPlattform zur Durchführung des\nProzesses, Prozesses,\nsondern in der Struktur des\nproduzierten Werks. So\nist Ritmo 2021 mehr als ein\nabstrakter experimenteller\nKurzfilm aus Processing,\nes ist ein Netz miteinander verbundener\nMedienartefakte, die um dieses\naudiovisuelle Stück kreisen. */\n\nPagina = [6];\nEin Netz miteinander verbundener Artefakte und Prototypen",
+   "/* In diesem Netz wird die Idee eines monolithischen\nWerks mit einer einheitlichen Erzählung durch\nArtefakte wie das audiovisuelle Kernstück,\nVorträge, Konferenzen, akademische Artikel,\nmögliche mobile Anwendungen und eine redaktionelle\nFanzine-Artige Stück ersetzt, wie das, welches\nSie in Ihren Händen halten. All diese Artefakte\nwerden offen publiziert, wobei die ästhetischen\nund narrativen Möglichkeiten jedes spezifischen\nMediums genutzt werden. Auf diese Weise nutzt\nder Forschung-Kreation-Prozess die Transkodierung\nder Software und bietet einen weiteren Prototypen\nan, diesmal einen epistemologischen: eine Art\ntransmediale Erzählung, bei der jedes Artefakt\ndie anderen andeutet und einen Teil des\ngesamten Prozesses offenbart, der sich durch\ndas Durchlaufen aller Artefakte vervollständigt. */\n\n}\n\nPagina = [7];",
+   "Das Fanzine als Experiment der\nakademischen Vermittlung [] = {\n\n/* Von Anfang an konzipierte das Projekt Ritmo 2021 ein\nexperimentelles redaktionelles Stück, um seine\nErgebnisse zu kommunizieren. Obwohl der\naudiovisuelle Kurzfilm den Kern des Projekts\ndarstellt, wie beschrieben wurde, ist er auch\ndie Ausrede, um ein Netz von Artefakten zu\nknüpfen, wie Vorträge und akademische Artikel,\nwelche das normale Fahrzeug für die Kommunikation\nvon Forschungsprojektergebnissen sind, die einen\nan akademische Kollegen gerichteten geschriebenen\nDiskurs bevorzugen. Innerhalb der offenen Haltung\nder Gruppe </espam> werden jedoch andere\nFormen der Vermittlung für ein Publikum außerhalb\nder Akademie vorgeschlagen, die mit der\nMaterialität des gedruckten Textes spielen.\nAus diesem Grund wurde beschlossen, ein\nGerät zu verwenden, das von der Freiheit der\ngegenkulturellen Publikationen vom Typ Fanzine\ninspiriert ist. */\n\n}\n\nPagina = [8];",
+   "/* Diese Seiten bilden eine Art akademisches\nFanzine. Aus konzeptioneller Kohärenz wurde die\nPublikation in freier Software gestaltet, was die\nMöglichkeiten dieser Werkzeuge zeigt. Als grafische\nRichtlinie werden das geometrische Universum des\naudiovisuellen Kurzfilms und die Ästhetik des\nProgrammiercodes verwendet. Schließlich, und als\nredaktioneller Einsatz, liefert eine andere\nTechnologie, die Risographie, die Farben, welche\ndie Spannung zwischen dem Analogen und dem\nDigitalen überwinden, um eine Plattform für\nredaktionelle Experimente zu bilden. In diesem\nSinne fungiert diese Publikation als Mechanismus\nakademischer Vermittlung und auch als Stück an\nsich, das neue Horizonte erahnen lässt, in denen\ndie Künste zur Vielfalt eines reicheren und\noffeneren wissenschaftlichen und kreativen\nKommunikationsökosystems beitragen. */\n\n}\n\nPagina = [9];",
+   "/*Gedruckt auf der Riso-Maschine des Zentrums\nfür Öffentlichkeitsarbeit und Medien, Fakultät\nder Künste – Nationale Universität von\nKolumbien (Standort Bogotá).*/\n\nTechnischer Betriebsleiter:\nÁngelo Alfonso Viracacha\n\n[drawing of geometric shapes]",
+   "[drawing of geometric shapes]\n\n/*Für die Satzgestaltung wurden\ndie Schriften verwendet:\nSource Code Pro und\nUbuntu Mono Gayoutet in\nder freien Software Scribus*/\n\n{copyleft 2021-2025}\n\n<ritmo 2021/>",
+   "Riso+ ist eine Sammlung\nexperimenteller Publikationen, die Netze\nzwischen Formaten, Inhalten und\nMaterialitäten ziehen. Von grauen\nPublikationen bis hin zu Graustufen\nversucht Riso+, eine Werkstatt/ein Labor\nzubieten, um die redaktionelle Praxis über\ndie Konventionen der traditionellen\ngedruckten akademischen Vermittlung\nhinaus zu erweitern. Bei Riso+ erleichtert\neine Reproduktionstechnologie das\nZusammentreffen von Techniken, Fährigkeiten\nund Fehlern, was die Vielfalt von Wissen\nund disziplinübergreifenden Praktiken in\nder Universitätsgemeinschaft und der\nGesellschaft im Allgemeinen fördert.\n\nZentrum für Öffentlichkeitsarbeit und Medien, Fakultät der Künste.\nNationale Universität von Kolumbien, Standort Bogotá.",
+   "[drawing of a wireframe box in the bottom right corner]",
+   "M\"ehr medienr\"ythmen unter:\nhttps://espam.hotglue.me/ritmo2021\nritmo/ >\n< 2021"
+  ],
+  "it": [
+   "[Cover page with stylized box graphic and code-like title elements]",
+   "[Blank page]",
+   "<ritmo 2021/>",
+   "Testi, concetto e direzione generale:\nLuis Fernando Medina Cardona\n\nImpaginazione finale:\nDaniela Tatiana Reyes Buendía\n\nDirettore del Centro de\nDivulgación y medios:\nFederico Demmer Colmenares\n\n[Concepito e realizzato da]::\n</espam>: Espacio de Producción Abierta\nde Medios Gruppo di ricerca-creazione\n\n</ritmo 2021/>",
+   "Facoltà di Arti, Università\nNazionale della Colombia (sede Bogotà)\n\nDecano:\nMiguel Antonio Huertas Sánchez\n\nVicedecana di Ricerca\ne Estensione:\nJenny Astrid Vargas Sánchez\n\n<ritmo 2021/>\n\nProgetto finanziato dal\nbando per progetti di\nricerca-creazione 2020\n\n{copyleft 2021-2025}",
+   "<Ritmo 2021/>: un progetto che indaga la\nprogrammazione estetica [] = {\n\n/* «Ritmo 2021: produzione di un cortometraggio audiovisivo sperimentale usando\ntecniche di programmazione» è un progetto di ricerca-creazione della\nScuola di Cinema e Televisione della Facoltà di Arti dell'Università\nNazionale della Colombia, sede Bogotà. Il progetto si classifica nel\ncampo della programmazione estetica e cerca di generare un cortometraggio animato\nsperimentale usando esclusivamente un linguaggio di programmazione per\ncreare sia le immagini che il suono. In questo modo, Ritmo 2021 si allontana dalla\nproduzione audiovisiva abituale e apre la scatola nera della nostra società\nmoderna: il codice sottostante agli anfratti mediatici che ci\ncircondano. Questo gesto esplora le possibilità dell'immagine numerica e\nsintetica, quella che non richiede la registrazione della realtà che ci\ncircoscrive, solo la materialità e l'agenzia di linee di programmazione\nscritte per essere lette e visualizzate. */\n\nPagina = [0];",
+   "<\":ospa/>\n\n/* Ritmo 2021 è un progetto del gruppo di\nricerca-creazione </espam>: Espacio de\nProducción Abierta de Medios, della Facoltà di\nArti dell'Università Nazionale della Colombia. Il\ngruppo interpreta la metafora dell'aperto e libero\nda tre assi intersecati: l'uso di\ntecnologie aperte per la creazione, la\ndistribuzione aperta di artefatti mediatici e la\ncollaborazione tra discipline. Questi assi sono\ninterpretati da Ritmo 2021 in modo\nintegrale perché utilizza il linguaggio di codice\naperto Processing per la prototipazione del pezzo\naudiovisivo, pubblica tutti i risultati in\naccesso aperto e ricerca modelli di produzione\norizzontali. In conclusione, il progetto è un\ninsieme di pratiche che si iscrivono nel quadro\ndella conoscenza, della scienza e delle strategie\naperte e di open GLAM (l'aperto per gallerie,\nbiblioteche, archivi e musei) */\n\n}\n\nPagina = [1];",
+   "*/ Ritmo 2021 è sorto come\nprocesso pedagogico del corso\nProgrammazione per Arte, dell'Università\nNazionale della Colombia, all'inizio del 2020.\n[...contesto di pandemia e di mobilitazione sociale...] [ritmo]\nPagina = [2];\nDalla materialità del film alla materialità del codice",
+   "Il\nottale\na\ni\napprendi\n senza\n\n[...]\n\n*/ Il postulato\nprecedente ha diversi livelli di\ndialogo tra il pezzo di riferimento e il\nprototipo audiovisivo ottenuto. In primo\nluogo, troviamo una tecnologia di media\nspecifica: il cinematografo cento anni fa e i\ndispositivi di calcolo al giorno d'oggi. In\nsecondo luogo, c'è l'\nastrazione: le forme\n<assolute>> in Richter e\ngli strati di astrazioni\nlinguistiche attuali che\npermettono che un codice\nscritto sia eseguito su\nuna piastra di silicio.\nInfine, da una\nprospettiva storica,\nil stretto legame\ntra macchine di calcolo e di immagine, che ha\nprecedenti notevoli come il telaio di Jacquard\ndel XIX secolo o il computer primigenio Z1 degli\nanni '30, si ripropone come problema in\nun caso semplice come il corto\naudiovisivo materializzato in\nRitmo 2021.*/\n\n}\n\nPagina = [3];",
+   "[...le forme...]\n[ritmo]",
+   "2021\ne un pezzo editoriale di tipo\nsostiene tra le mani. Tutti\nsono pubblicati in modo\nle possibilità estetiche\nogni mezzo specifico. [1\nprocesso di ricerca-creazione\ntrascodificazione del soft\nprototipo, questa volta epistemic\ndi narrativa transmedia.",
+   "[] = {\n\n/* Il corto astratto\nche è stato prodotto in questo progetto\ndi ricerca-creazione si chiama\nprototipo e riflette una logica più vicina al\nsoftware come artefatto creativo, il quale\nnon è mai finito ed evolve in una serie di\nversioni incrementali.\nOltre a quanto sopra,\nla cultura delle reti si\nriflette in tutto il progetto\nnon solo come strumento o\npiattaforma affinché il\nprocesso si compia,\ncompiasi,\nma nella struttura dell'\nopera prodotta. Così,\nRitmo 2021 è più di un\ncorto astratto\nsperimentale ottenuto a partire da Processing,\nè una rete di artefatti mediatici\ninterconnessi che girano attorno\na questo pezzo audiovisivo. */\n\nPagina = [6];\nUna rete di artefatti e prototipi interconnessi",
+   "/* In questa rete, l'idea di un'opera monolitica\ne con una narrativa unificata è sostituita\nda artefatti come il pezzo audiovisivo\ncentrale, interventi, conferenze, articoli\naccademici, possibili applicazioni per cellulari\ne un pezzo editoriale tipo fanzine, come quello\nche tieni tra le mani. Tutti questi artefatti\nsono pubblicati in modo aperto, sfruttando\nle possibilità estetiche e narrative di\nogni mezzo specifico. In questo modo, il\nprocesso di ricerca-creazione sfrutta la\ntrascodificazione del software e offre un altro\nprototipo, questa volta epistemologico: una specie\ndi narrativa transmedia in cui ogni artefatto\nsuggerisce gli altri e rivela una parte di tutto\nil processo, il quale si completa percorrendo\ntutti gli artefatti. */\n\n}\n\nPagina = [7];",
+   "Il fanzine come esperimento di\ndivulgazione accademica [] = {\n\n/* Fin dall'inizio, il progetto Ritmo 2021 ha concepito un\npezzo editoriale sperimentale per comunicare i suoi\nrisultati. Sebbene il cortometraggio audiovisivo costituisca il\nnucleo del progetto, come è stato descritto, è anche la\nscusa per tessere una rete di artefatti, come\ninterventi e articoli accademici, che sono il veicolo\nnormale per la comunicazione di risultati di progetti di\nricerca, i quali privilegiano un discorso scritto\ndiretto a pari accademici. Tuttavia, all'interno della\npostura aperta del gruppo </espam>, si propongono altre\nforme di divulgazione per un pubblico al di fuori dell'\naccademia che giochino con la materialità del testo\nstampato. Per questa ragione, si è deciso di usare un dispositivo\nispirato alla libertà delle pubblicazioni\ncontraculturali di tipo fanzine. */\n\n}\n\nPagina = [8];",
+   "/* Queste pagine compongono una specie di fanzine\naccademico. Per coerenza concettuale, la pubblicazione\nè stata progettata in software libero, mostrando le\npossibilità di questi strumenti. Come linea guida\ngrafica, l'universo geometrico del corto audiovisivo\ne l'estetica del codice di programmazione sono usati.\nInfine, e come scommessa editoriale, un'altra\ntecnologia, la risografia, fornisce i colori che\nsuperano la tensione tra l'analogo e il digitale per\ncostituire una piattaforma di sperimentazione\neditoriale. In questo senso, questa pubblicazione opera\ncome meccanismo di divulgazione accademica e anche\ncome pezzo in sé stesso, permettendo di intravedere nuovi\norizzonti in cui le arti contribuiscano alla diversità di\nun ecosistema di comunicazione scientifica e creativa\npiù ricco e aperto. */\n\n}\n\nPagina = [9];",
+   "/*Stampato sulla macchina Riso del Centro\nde Divulgación y Medios, Facoltà di\nArti - Università Nazionale della\nColombia (sede Bogotà).*/\n\nTecnico operativo:\nÁngelo Alfonso Viracacha\n\n[drawing of geometric shapes]",
+   "[drawing of geometric shapes]\n\n/*Per la composizione sono\nstati usati i font:\nSource Code Pro e\nUbuntu Mono Impaginato in\nsoftware libero Scribus*/\n\n{copyleft 2021-2025}\n\n<ritmo 2021/>",
+   "Riso+ è una collezione di\npubblicazioni sperimentali che\ntracciano reti tra formati,\ncontenuti e materialità. Dalle\npubblicazioni grigie alla scala di\ngrigi, Riso+ cerca di offrire un\nlaboratorio per estendere l'\nesercizio editoriale oltre le\nconvenzioni della divulgazione\naccademica stampata tradizionale. In\nRiso+, una tecnologia di\nriproduzione facilita un incontro\ndi tecniche, abilità ed errori\nche promuove la diversità di\nsaperi e pratiche indisciplinari\nnella comunità universitaria e nella\nsocietà in generale.\n\nCentro de Divulgación y Medios, Facoltà di Arti.\nUniversità Nazionale della Colombia, sede Bogotà.",
+   "[drawing of a wireframe box in the bottom right corner]",
+   "P\"iu ritmi medi\"atici su:\nhttps://espam.hotglue.me/ritmo2021\nritmo/ >\n< 2021"
+  ],
+  "ja": [
+   "[スタイizedな箱のグラフィックとコード風のタイトル要素がある表紙]",
+   "[白紙]",
+   "<ritmo 2021/>",
+   "テキスト、コンセプト、総合ディレクション：\nLuis Fernando Medina Cardona\n\n最終レイアウト：\nDaniela Tatiana Reyes Buendía\n\n情報・メディアセンター長：\nFederico Demmer Colmenares\n\n[企画・制作]::\n</espam>: Espacio de Producción Abierta\nde Medios 創作研究グループ\n\n</ritmo 2021/>",
+   "コロンビア国立大学芸術学部（ボゴタキャンパス）\n\n学部長：\nMiguel Antonio Huertas Sánchez\n\n研究・拡張担当副学部長：\nJenny Astrid Vargas Sánchez\n\n<ritmo 2021/>\n\n2020年度創作研究プロジェクト公募採択事業\n\n{copyleft 2021-2025}",
+   "<Ritmo 2021/>: 美学的プログラミングを探求するプロジェクト [] = {\n\n/* 「Ritmo 2021：プログラミング手法を用いた実験的短編映像作品の制作」は、コロンビア国立大学芸術学部映画テレビ学科の創作研究プロジェクトである。本プロジェクトは美学的プログラミングの分野に分類され、プログラミング言語のみを用いて映像と音声の両方を生成し、実験的なアニメーション短編の制作を目指すものである。このように、Ritmo 2021は従来の映像制作から脱却し、我々を取り巻くメディア機器の根底にあるコード、すなわち現代社会のブラックボックスをこじ開ける。この試みは、周囲の現実を記録する必要がなく、読み込み、視覚化されるために書かれたプログラミング行の物質性とエージェンシーのみを必要とする、数値的かつ合成的な映像の可能性を探求するものである。 */\n\nPagina = [0];",
+   "<\":ospa/>\n\n/* Ritmo 2021は、コロンビア国立大学芸術学部の創作研究グループ </espam>: Espacio de Producción Abierta de Mediosによるプロジェクトである。同グループは、「オープンで自由であること」のメタファーを、創作のためのオープンな技術の使用、メディア成果物のオープンな流通、そして分野間のコラボレーションという3つの交差する軸から解釈している。これらの軸は、ビジュアル作品のプロトタイピングにオープンソース言語であるProcessingを使用し、すべての成果物をオープンアクセスで公開し、水平的な制作モデルを追求するという方法で、Ritmo 2021に統合的に取り入れられている。要するに、本プロジェクトは、知識、科学、オープンの戦略、そしてオープンGLAM（ギャラリー、ライブラリー、アーカイブ、ミュージアムのためのオープン化）の枠組みに位置づけられる一連の実践である。 */\n\n}\n\nPagina = [1];",
+   "*/ Ritmo 2021は、コロンビア国立大学の「芸術のためのプログラミング」コースの教育プロセスとして、2020年初期に立ち上がった。\n[...パンデミックと社会運動の文脈...] [ritmo]\nPagina = [2];\n映画の物質性からコードの物質性へ",
+   "The\noctal\nto\nthe\n... [パンデミックと社会運動の文脈]\n\n[...]\n\n*/ 前述の前提には、参照作品と得られた映像プロトタイプとの間に、いくつかの対話のレベルが存在する。第一に、特定のメディアテクノロジーである。100年前の映画と、現在のコンピュータデバイスである。第二に、抽象化である。リヒターにおける「絶対的」な形と、書かれたコードがシリコンプレート上で実行されることを可能にする現在の言語的抽象化のレイヤーである。最後に、歴史的視点から見ると、19世紀のジャガード織機や1930年代の初期コンピュータZ1といった顕著な前例を持つ、計算機と画像機の密接な結びつきが、Ritmo 2021で具体化された短編映像というシンプルな事例において、再び問題提起されている。*/\n\n}\n\nPagina = [3];",
+   "[...形について...]\n[ritmo]",
+   "2021\nand an editorial piece type\nhands in your. To\nare published in a manner\nthe aesthetic possibilities\neach specific medium. [1\nresearch-creation process\ntranscoding of software\nprototype, this time epistemic\nof transmedia narrative.",
+   "[] = {\n\n/* この創作研究プロジェクトで制作された抽象短編はプロトタイプと呼ばれ、決して完成することがなく、一連のインクリメンタルなバージョンで進化していく、クリエイティブな成果物としてのソフトウェアにより近い論理を反映している。\nそれに加えて、\nネット文化がプロジェクト全体に反映されている。\nそれはプロセスを実行するための\n道具やプラットフォームとしてだけでなく、\n制作された作品の構造そのものにおいても\n反映されている。したがって、\nRitmo 2021はProcessingから得られた\n実験的な抽象短編にとどまらず、\nこの映像作品を中心に据えて相互に接続された、\nメディア成果物のネットワークである。 */\n\nPagina = [6];\n相互に接続された成果物とプロトタイプのネットワーク",
+   "/* このネットワークでは、単一的で統一された物語を持つ作品という概念は、中心となる映像作品、研究発表、カンファレンス、学術論文、モバイル向けのアプリの可能性、そして手に持っているようなファンジン型の編集物といった成果物に置き換えられる。これらすべての成果物は、各メディア特有の美的・物語的可能性を生かしながら、オープンに公開されている。このように、創作研究プロセスはソフトウェアのトランスコードを活用し、もう一つのプロトタイプ、すなわち認識論的プロトタイプを提供する。それは一種のトランスメディア・ストーリーテリングであり、それぞれの成果物が他の成果物を暗示し、プロセス全体の断片を明らかにすることで、すべての成果物を巡ることでプロセスが完結する。 */\n\n}\n\nPagina = [7];",
+   "学術的普及の実験としてのファンジン [] = {\n\n/* 当初より、Ritmo 2021プロジェクトは、その成果を伝えるための実験的な編集物を構想していた。映像作品がプロジェクトの核心を成す一方で、それは前述の通り、発表や学術論文といった成果物のネットワークを紡ぐ口実でもある。これらは、学術的ピアに向けた書店の discurso（ディスコース）を特権化する、研究プロジェクトの成果発表の通常の手段である。しかしながら、</espam>グループのオープンなスタンスに基づき、印刷されたテキストの物質性と戯れながら、アカデミアの外の一般大衆に向けた別の普及形態が提案されている。この理由から、カウンターカルチャーのファンジン出版物の自由さにインスピレーションを得たデバイスを使用することが決定された。 */\n\n}\n\nPagina = [8];",
+   "/* これらのページは一種の学術的ファンジンを構成している。概念的な一貫性を持たせるため、本出版物はフリーソフトウェアでデザインされ、これらツールの可能性を示している。グラフィックのガイドラインとして、映像作品の幾何学的宇宙とプログラミングコードの美学が使用されている。最後に、編集上の試みとして、別の技術であるリソグラフが、アナログとデジタルの緊張関係を乗り越えて編集実験のプラットフォームを構築するための色を提供している。この意味で、本出版物は学術的普及のメカニズムとして機能すると同時に、それ自体がひとつの作品として機能し、芸術がより豊かでオープンな科学的・創造的コミュニケーション生態系の多様性に貢献する新たな地平を垣間見せている。 */\n\n}\n\nPagina = [9];",
+   "/*情報・メディアセンター、芸術学部 - コロンビア国立大学（ボゴタキャンパス）のリソグラフマシンで印刷。*/\n\nオペレーティングテクニシャン：\nÁngelo Alfonso Viracacha\n\n[幾何学模様のドローイング]",
+   "[幾何学模様のドローイング]\n\n/*レイアウトには以下のフォントが使用された：\nSource Code Pro および\nUbuntu Mono\nフリーソフトウェアのScribusでレイアウト*/\n\n{copyleft 2021-2025}\n\n<ritmo 2021/>",
+   "Riso+ は、フォーマット、コンテンツ、物質性の間にネットワークを描き出す実験的出版物のコレクションである。グレーパブリケーションズからグレースケールに至るまで、Riso+は従来の印刷された学術的普及の慣習を越えて編集の営みを拡張するための工房／実験室を提供することを目指している。Riso+では、ひとつの複製技術が技術、スキル、エラーの出会いを促進し、大学コミュニティおよび社会全体における、分野の枠を超えた知識と実践の多様性を推進する。\n\n情報・メディアセンター、芸術学部\nコロンビア国立大学、ボゴタキャンパス。",
+   "[右下隅にあるワイヤーフレームの箱のドローイング]",
+   "その他のメディアリズム：\nhttps://espam.hotglue.me/ritmo2021\nritmo/ >\n< 2021"
+  ],
+  "zh": [
+   "[带有风格化方框图形和类代码标题元素的封面]",
+   "[空白页]",
+   "<ritmo 2021/>",
+   "文本、概念与总体指导：\nLuis Fernando Medina Cardona\n\n最终排版：\nDaniela Tatiana Reyes Buendía\n\n传播与媒体中心主任：\nFederico Demmer Colmenares\n\n[构思与制作]::\n</espam>：开放媒体制作空间\n创作-研究小组\n\n</ritmo 2021/>",
+   "艺术学院，哥伦比亚国立大学\n（波哥大校区）\n\n院长：\nMiguel Antonio Huertas Sánchez\n\n研究与推广副院长：\nJenny Astrid Vargas Sánchez\n\n<ritmo 2021/>\n\n获2020年创作-研究项目\n征集活动资助的项目\n\n{copyleft 2021-2025}",
+   "<Ritmo 2021/>：一个探究美学编程的项目 [] = {\n\n/* 《Ritmo 2021：使用编程技术制作实验性短片》是哥伦比亚国立大学波哥大校区艺术学院电影与电视系的一个创作-研究项目。该项目归类于美学编程领域，旨在纯粹使用编程语言来创作图像和声音，从而生成一部实验性动画短片。因此，Ritmo 2021 脱离了常规的视听制作，并打开了我们现代社会的黑箱：即环绕我们的媒体人工制品中潜在的代码。这一姿态探索了数字与合成图像的可能性，这种图像不需要对我们周围的现实进行记录，只需要编写好以供读取和可视化的代码行的物质性和能动性。 */\n\nPagina = [0];",
+   "<\":ospa/>\n\n/* Ritmo 2021 是哥伦比亚国立大学艺术学院创作-研究小组 </espam>（开放媒体制作空间）的一个项目。该小组从三个交织的轴心来诠释开放与自由的隐喻：使用开放技术进行创作、媒体人工制品开放分发以及跨学科合作。Ritmo 2021 以整体的方式诠释了这些轴心，因为它使用开源编程语言 Processing 来制作视听作品的原型，以开放获取方式发布所有结果，并倡导水平式的生产模式。总之，该项目是一组符合知识、科学、开放策略以及开放 GLAM（面向画廊、图书馆、档案馆和博物馆的开放理念）框架的实践。 */\n\n}\n\nPagina = [1];",
+   "*/ Ritmo 2021 萌生于 2020 年初哥伦比亚国立大学艺术编程课程的教学过程。\n[...疫情与社会动员的背景...] [ritmo]\nPagina = [2];\n从胶片的物质性到代码的物质性",
+   "El\noctal\na\nlos\nzaje sin\n\n[...]\n\n*/ 上述论点在参考作品与所获得的视听原型之间具有多个层面的对话。首先，我们发现了一种特定的媒体技术：一百年前的电影摄影机与当今的计算设备。其次是抽象：里希特的<<绝对>>形式与当前语言抽象层，这些层允许将编写的代码在硅片上执行。最后，从历史角度来看，计算设备与图像设备之间的紧密联系——它有着诸如19世纪的雅卡尔提花机或20世纪30年代的早期计算机Z1等显著前身——在 Ritmo 2021 中具体化的微型视听短片这样一个简单案例中再次被提出并 problematized（问题化）。*/\n\n}\n\nPagina = [3];",
+   "[...这些形式...]\n[ritmo]",
+   "2021\ny una pieza editorial tipo\nsostiene en sus manos. To\nson publicados de manera\nlas posibilidades estétic\ncada medio específico. [1\nproceso de investigación-c\ntranscodificación del sof\nprototipo, esta vez episte\nde narrativa transmedia.",
+   "[] = {\n\n/* 本创作-研究项目中制作的抽象短片被称为原型，它反映了一种更接近作为创作人工软件的逻辑，该软件永远不会完成，而是在一系列增量版本中不断演进。\n除此之外，网络文化在整个项目中得到了体现，它不仅作为实施过程的工具或平台，而且体现在所产生作品的结构中。因此，Ritmo 2021 不仅仅是一部从 Processing 中获取的抽象实验短片，它是一个围绕着这部视听作品旋转的、相互连接的媒体人工制品网络。 */\n\nPagina = [6];\n相互连接的人工制品与原型网络",
+   "/* 在这个网络中，单一且具有统一叙事的作品的概念被诸如中央视听作品、论文、会议、学术文章、可能的移动应用程序以及您手中这本类 fanzine（独立杂志）式的编辑作品等人工制品所取代。所有这些人工制品都以开放的方式发布，利用了每个特定媒介的美学和叙事可能性。通过这种方式，创作-研究过程利用了软件的代码转换，并提供了另一个原型，这次是认识论上的原型：一种跨媒介叙事的雏形，其中每个人工制品都暗示着其他人工制品，并揭示了整个过程的一部分，而这个过程在遍历所有人工制品时得以完整。 */\n\n}\n\nPagina = [7];",
+   "作为学术传播实验的 fanzine [] = {\n\n/* 从一开始，Ritmo 2021 项目就构思了一件实验性的编辑作品来传达其研究成果。尽管视听短片构成了项目核心，正如所描述的那样，它也是编织人工制品网络（例如学术论文和文章，这是传达研究项目成果的常规载体，它们偏爱面向学术同行的书面论述）的借口。然而，在 </espam> 小组的开放立场内，为学术界之外的公众提出了其他传播形式，这些形式玩味着印刷文本的物质性。出于这个原因，决定采用一种受 fanzine 类型反文化出版物自由度启发的设计。 */\n\n}\n\nPagina = [8];",
+   "/* 这些页面构成了某种学术 fanzine。出于概念连贯性，该出版物采用自由软件设计，展示了这些工具的可能性。作为图形指导，使用了视听短片的几何世界和编程代码的美学。最后，作为一种编辑押注，另一种技术——Risograph（孔版印刷）——提供了超越模拟与数字之间紧张关系的色彩，构成了一个编辑实验平台。从这个意义上讲，本出版物既充当学术传播机制，又本身就是一件作品，让人得以瞥见新的地平线，使艺术能够为一个更丰富、更开放的科学与创意传播生态系统的多样性做出贡献。 */\n\n}\n\nPagina = [9];",
+   "/*印刷于艺术学院传播与媒体中心（波哥大校区）的 Riso 机器。*/\n\n操作技术员：\nÁngelo Alfonso Viracacha\n\n[几何形状图]",
+   "[几何形状图]\n\n/*排版使用了以下字体：\nSource Code Pro 与\nUbuntu Mono 排版于\n自由软件 Scribus*/\n\n{copyleft 2021-2025}\n\n<ritmo 2021/>",
+   "Riso+ 是一个实验性出版物合集，它在格式、内容和物质性之间勾勒出网络。从灰色出版物到灰度，Riso+ 旨在提供一个工坊/实验室，将编辑实践延伸到传统印刷学术传播的常规之外。在 Riso+ 中，一种复制技术促进了技术、技能和错误的相遇，从而促进了大学社区及整个社会中跨学科知识与实践的多样性。\n\n艺术学院传播与媒体中心。\n哥伦比亚国立大学，波哥大校区。",
+   "[右下角的线框盒图]",
+   "更多媒体节奏在：\nhttps://espam.hotglue.me/ritmo2021\nritmo/ >\n< 2021"
+  ],
+  "ko": [
+   "[정형화된 박스 그래픽과 코드 같은 제목 요소가 있는 표지]",
+   "[빈 페이지]",
+   "<ritmo 2021/>",
+   "텍스트, 개념 및 총괄 디렉토리:\nLuis Fernando Medina Cardona\n\n최종 레이아웃:\nDaniela Tatiana Reyes Buendía\n\n홍보 및 매체 센터장:\nFederico Demmer Colmenares\n\n[기획 및 제작]::\n</espam>: Espacio de Producción Abierta\nde Medios 연구창작 소모임\n\n</ritmo 2021/>",
+   "콜롬비아 국립대학교 예술대학\n(보고타 캠퍼스)\n\n학장:\nMiguel Antonio Huertas Sánchez\n\n연구 및 확장 부학장:\nJenny Astrid Vargas Sánchez\n\n<ritmo 2021/>\n\n2020년 연구창작 프로젝트\n공모전 선정작\n\n{copyleft 2021-2025}",
+   "<Ritmo 2021/>: 미학적 프로그래밍을 탐구하는 프로젝트 [] = {\n\n/* «리듬 2021: 프로그래밍 기법을 활용한 실험적 단편 시청각 제작»은 콜롬비아 국립대학교 보고타 캠퍼스 예술대학 영화텔레비전스쿨의 연구창작 프로젝트입니다. 이 프로젝트는 미학적 프로그래밍 분야에 속하며, 오직 프로그래밍 언어만을 사용하여 이미지와 사운드를 모두 생성하는 실험적 단편 애니메이션 제작을 목표로 합니다. 이로써 리듬 2021은 기존의 시청각 제작 방식에서 벗어나 우리를 둘러싼 미디어 매공물에 내재된 코드, 즉 현대 사회의 블랙박스를 엽니다. 이 제스처는 우리를 둘러싼 현실의 기록을 필요로 하지 않고, 읽히고 시각화되도록 작성된 프로그래밍 라인의 물질성과 에이전시만을 필요로 하는 수치적 및 합성적 이미지의 가능성을 탐구합니다. */\n\nPagina = [0];",
+   "<\":ospa/>\n\n/* 리듬 2021은 콜롬비아 국립대학교 예술대학의 연구창작 소모임 </espam>: Espacio de Producción Abierta de Medios의 프로젝트입니다. 이 소모임은 개방과 자유의 은유를 세 가지 교차하는 축, 즉 창작을 위한 개방형 기술 사용, 미디어 매공물의 개방형 배포, 그리고 학문 간 협업을 통해 해석합니다. 이러한 축들은 리듬 2021에 의해 통합적인 방식으로 해석되는데, 시청각 작품의 프로토타이핑을 위해 오픈소스 프로그래밍 언어인 Processing을 사용하고, 모든 결과를 오픈 액세스로 발행하며, 수평적 제작 모델을 지향하기 때문입니다. 결론적으로 이 프로젝트는 지식, 과학, 개방형 전략 및 open GLAM(갤러리, 도서관, 아카이브, 박물관을 위한 개방)의 틀 안에서 이루어지는 일련의 실천들입니다. */\n\n}\n\nPagina = [1];",
+   "*/ 리듬 2021은 2020년 초, 콜롬비아 국립대학교 예술을 위한 프로그래밍 수업의 교육적 과정으로 시작되었습니다.\n[...팬데믹 및 사회 운동의 맥락...] [ritmo]\nPagina = [2];\n영화의 물질성에서 코드의 물질성으로",
+   "The\noctal\nto\nthe\nlearning without\n\n[...]\n\n*/ 앞서 언급한 명제에는 준거 작품과 얻어진 시청각 프로토타이핑 사이에 여러 수준의 대화가 존재합니다. 첫째, 특정 미디어 기술이 있습니다. 100년 전의 시네마토그래프와 오늘날의 컴퓨팅 장치입니다. 둘째, 추상화가 있습니다. 리히터의 <<절대적>> 형태와, 작성된 코드가 실리콘 플레이트에서 실행될 수 있도록 하는 현대적 언어적 추상화 레이어들입니다. 마지막으로 역사적 관점에서, 19세기 자카드 직기나 1930년대 원시 컴퓨터 Z1과 같은 주목할 만한 선례를 가진 계산 기계와 이미지 기계 사이의 긴밀한 연결고리가, 리듬 2021에서 구현된 시청각 단편과 같은 단순한 사례를 통해 다시 한번 문제화됩니다.*/\n\n}\n\nPagina = [3];",
+   "[...형태들...]\n[ritmo]",
+   "2021\n그리고 당신 손에 든\n편집물 형태의 피스.\n공개적으로 발행되어\n각각의 미디어가 가진\n미학적 가능성 [...]\n연구창작 과정 [...]\n소프트웨어의\n전환, 이번에는 인식론적\n프로토타입, 일종의\n매체간 서사.",
+   "[] = {\n\n/* 이 연구창작 프로젝트에서 제작된 추상 단편은 프로토타입이라 불리며, 결코 완성되지 않고 일련의 점진적 버전으로 진화하는 창작물로서의 소프트웨어에 더 가까운 논리를 반영합니다.\n이와 더불어,\n네트워크 문화는\n단순한 도구나\n프로세스가 진행되는\n플랫폼으로서뿐만 아니라,\n생산된 작품의\n구조 자체에도\n프로젝트 전반에 걸쳐\n반영됩니다. 따라서,\n리듬 2021은 Processing에서\n도출된 실험적 추상 단편\n그 이상이며, 이 시청각\n작품을 중심으로 회전하는\n상호 연결된 미디어 매공물의\n네트워크입니다. */\n\nPagina = [6];\n상호 연결된 매공물과 프로토타입의 네트워크",
+   "/* 이 네트워크에서, 단일화된 서사를 가진 거대 작품이라는 개념은 중앙 시청각 피스, 논문, 학술대회 발표, 학술 논문, 모바일 애플리케이션 가능성, 그리고 당신이 손에 든 것과 같은 fanzine 형태의 편집물 같은 매공물들로 대체됩니다. 이 모든 매공물은 각 특정 매체가 가진 미학적 및 서사적 가능성을 활용하여 개방된 방식으로 발행됩니다. 이런 방식으로 연구창작 과정은 소프트웨어의 전환을 활용하여 또 다른 프로토타입, 즉 인식론적 프로토타입을 제공합니다. 각 매공물이 다른 매공물들을 암시하고 전체 과정의 일부분을 드러내며, 모든 매공물을 탐색할 때 비로소 완성되는 일종의 매체간 서사입니다. */\n\n}\n\nPagina = [7];",
+   "학술 홍보 실험으로서의 판진 [] = {\n\n/* 처음부터 리듬 2021 프로젝트는 그 결과를 소통하기 위한 실험적 편집 피스를 구상했습니다. 시청각 단편이 프로젝트의 핵을 이루는 동안, 기술된 바와 같이 이는 학술 연구 결과 소통을 위한 정상적인 수단인 논문이나 학술 논문과 같은 매공물 네트워크를 엮어내는 구실이기도 합니다. 이들은 학술 동료들을 겨냥한 서사적 담론을 우선시합니다. 그러나 </espam> 소모임의 개방적 태도 안에서, 인쇄된 텍스트의 물질성을 가지고 노는 아카데미 외부의 대중을 위한 다른 형태의 홍보가 제안됩니다. 이러한 이유로 반문화적 판진 발행물의 자유로움에서 영감을 받은 장치를 사용하기로 결정했습니다. */\n\n}\n\nPagina = [8];",
+   "/* 이 페이지들은 일종의 학술 판진을 구성합니다. 개념적 일관성을 위해 이 출판물은 자유 소프트웨어로 디자인되어 이러한 도구들의 가능성을 보여줍니다. 그래픽 지침으로서 시청각 단편의 기하학적 우주와 프로그래밍 코드의 미학이 사용됩니다. 마지막으로 편집적 시도로서 또 다른 기술인 리소그래피가 아날로그와 디지털 사이의 긴장을 극복하고 편집 실험 플랫폼을 구성하는 색상들을 제공합니다. 이러한 의미에서 이 출판물은 학술 홍보 메커니즘으로 작동하는 동시에 그 자체로 하나의 피스가 되며, 예술이 더 풍부하고 개방적인 과학적 및 창조적 소통 생태계의 다양성에 기여하는 새로운 지평을 엿볼 수 있게 합니다. */\n\n}\n\nPagina = [9];",
+   "/*콜롬비아 국립대학교 보고타 캠퍼스\n예술대학 홍보 및 매체 센터의\nRiso 기계에서 인쇄됨.*/\n\n운영 기술자:\nÁngelo Alfonso Viracacha\n\n[기하학적 도형 드로잉]",
+   "[기하학적 도형 드로잉]\n\n/*조성을 위해 사용된\n서체:\nSource Code Pro 및\nUbuntu Mono 자유 소프트웨어\nScribus로 레이아웃됨*/\n\n{copyleft 2021-2025}\n\n<ritmo 2021/>",
+   "Riso+는 형식, 콘텐츠, 물질성 간의 네트워크를 그리는 실험적 출판물 컬렉션입니다. 회색 문헌에서 그레이스케일(회조)에 이르기까지, Riso+는 전통적인 인쇄 학술 홍보의 관습을 넘어 편집 실천을 확장할 수 있는 워크숍/연구실을 제공하고자 합니다. Riso+에서는 복제 기술이 기술, 기능, 오류의 만남을 촉진하여 대학 사회와 사회 일반의 다양한 지식과 비학문적 실천을 장려합니다.\n\n콜롬비아 국립대학교 예술대학 홍보 및 매체 센터, 보고타 캠퍼스.",
+   "[오른쪽 하단 모서리의 와이어프레임 박스 드로잉]",
+   "더 많은 미디어 리듬 보기:\nhttps://espam.hotglue.me/ritmo2021\nritmo/ >\n< 2021"
+  ],
+  "ar": [
+   "[صفحة الغلاف مع رسم صندوق منمق وعناصر عنوان تشبه الشفرة البرمجية]",
+   "[صفحة فارغة]",
+   "<ritmo 2021/>",
+   "النصوص، المفهوم والإدارة العامة:\nLuis Fernando Medina Cardona\n\nالتصميم النهائي للتخطيط:\nDaniela Tatiana Reyes Buendía\n\nمدير مركز\nالنشر والوسائط:\nFederico Demmer Colmenares\n\n[مُصوَّر ومُنَفَّذ بواسطة]::\n</espam>: فضاء الإنتاج المفتوح\nللوسائط مجموعة البحث والإبداع\n\n</ritmo 2021/>",
+   "كلية الفنون، جامعة\nكولومبيا الوطنية (فرع بوغوتا)\n\nالعميد:\nMiguel Antonio Huertas Sánchez\n\nنائبة عميد البحث\nوالامتداد:\nJenny Astrid Vargas Sánchez\n\n<ritmo 2021/>\n\nمشروع مدعوم من\nمسابقة مشاريع\nالبحث والإبداع 2020\n\n{copyleft 2021-2025}",
+   "<Ritmo 2021/>: مشروع يبحث في\nالبرمجة الجمالية [] = {\n\n/* «إيقاع 2021: إنتاج فيلم قصير تجريبي باستخدام\nتقنيات البرمجة» هو مشروع بحث وإبداع صادر عن\nمدرسة السينما والتلفزيون التابعة لكلية الفنون في جامعة\nكولومبيا الوطنية، فرع بوغوتا. يُصنَّف المشروع ضمن\nمجال البرمجة الجمالية ويهدف إلى إنتاج فيلم قصير متحرك\nتجريبي باستخدام لغة برمجة حصرياً\nلإنشاء كل من الصور والصوت. هكذا، يبتعد Ritmo 2021 عن\nالإنتاج السمعي البصري المعتاد ويفتح الصندوق الأسود\nلمجتمعنا الحديث: الشفرة الكامنة وراء المصنوعات الإعلامية التي\nتحيط بنا. يستكشف هذا الفعل إمكانيات الصورة الرقمية\nوالاصطناعية، تلك التي لا تتطلب تسجيل الواقع المحيط\nبنا، بل فقط مادية وفاعلية أسطر البرمجة\nالمكتوبة لتُقْرَأ وتُعْرَض بصرياً. */\n\nPagina = [0];",
+   "<\":ospa/>\n\n/* Ritmo 2021 هو مشروع لمجموعة\nالبحث والإبداع </espam>: فضاء\nالإنتاج المفتوح للوسائط، التابع لكلية\nالفنون في جامعة كولومبيا الوطنية. تفسر\nالمجموعة استعارة الانفتاح والحرية\nمن خلال ثلاثة محاور متقاطعة: استخدام\nتقنيات مفتوحة للإبداع، والتوزيع\nالمفتوح للمصنوعات الإعلامية، والتعاون\nبين التخصصات. تُفسَّر هذه المحاور من\nقبل Ritmo 2021 بطريقة شاملة\nلأنه يستخدم لغة البرمجة مفتوحة المصدر\nProcessing لنمذجة القطعة\nالسمعية البصرية، وينشر جميع النتائج وصولاً\nمفتوحاً ويسعى نحو نماذج إنتاج\nأفقية. في الختام، المشروع هو\nمجموعة من الممارسات التي تندرج في إطار\nالمعرفة، والعلم، والاستراتيجيات\nالمفتوحة و(المتاحف، والمكتبات، والأرشيفات، والمعارض الفنية المفتوحة - open GLAM) */\n\n}\n\nPagina = [1];",
+   "*/ نشأ Ritmo 2021 كعملية\nتربوية ضمن مساق\nالبرمجة للفن، في جامعة\nكولومبيا الوطنية، في أوائل عام 2020.\n[...سياق الجائحة والحراك الاجتماعي...] [ritmo]\nPagina = [2];\nمن مادية الفيلم إلى مادية الشفرة",
+   "El\noctal\na\nlos\nzaje sin\n\n[...]\n\n*/ الفرضية\nالسابقة لها مستويات متعددة من\nالحوار بين القطعة المرجعية\nوالنموذج الأولي السمعي البصري المُحتَوَى. في المقام\nالأول، نجد تكنولوجيا وسائل إعلام\nمحددة: السينما قبل مئة عام و\nأجهزة الحوسبة في الوقت الحاضر.\nفي المقام الثاني، يوجد\nالتجريد: الأشكال\n<<المطلقة>> عند ريختر\nوطبقات التجريدات\nاللغوية الحالية التي\nتسمح بتنفيذ شفرة\nمكتوبة على رقاقة سيليكون.\nأخيراً، من منظور تاريخي،\nتُطرح العلاقة الوثيقة\nبين آلات الحساب والصورة، التي لها\nسوابق بارزة مثل نول جاكار\nمن القرن التاسع عشر أو حاسوب Z1 البدائي\nمن ثلاثينيات القرن العشرين، مجدداً كإشكالية\nفي حالة بسيطة مثل الفيلم القصير\nالسمعي البصري المُجسَّد في\nRitmo 2021.*/\n\n}\n\nPagina = [3];",
+   "[...الأشكال...]\n[ritmo]",
+   "2021\nوقطعة تحريرية من نوع\nتمسكها بيديك. الكل\nيُنشَر بطريقة\nالإمكانيات الجمالية\nلكل وسيلة محددة. [1\nعملية البحث والإبد-\nتحويل البرمجيات إلى\nنموذج أولي، هذه المرة إبستيمو-\nللسرد عبر الوسائط المتعددة.",
+   "[] = {\n\n/* الفيلم القصير المجرد\nالذي تم إنتاجه في هذا المشروع\nللبحث والإبداع يُسمى\nنموذجاً أولياً ويعكس منطقاً أقرب إلى\nالبرمجيات كمصنوع إبداعي، وهو\nأمر لا ينتهي أبداً ويتطور عبر سلسلة من\nالإصدارات التصاعدية.\nبالإضافة إلى ما سبق،\nتتجسد ثقافة الشبكات\nفي المشروع بأكمله\nليس فقط كأداة أو\nمنصة لإتمام\nالعملية،\nبل في بنيَة\nالعمل المُنتَج. هكذا،\nRitmo 2021 هو أكثر من مجرد\nفيلم قصير تجريبي مجرد\nمُستمد من Processing،\nإنه شبكة من المصنوعات الإعلامية\nالمترابطة التي تدور\nحول هذه القطعة السمعية البصرية. */\n\nPagina = [6];\nشبكة من المصنوعات والنماذج الأولية المترابطة",
+   "/* في هذه الشبكة، تُستبدل فكرة العمل الأحادي\nذو السرد الموحد بمصنوعات مثل\nقطعة الوسائط البصرية المركزية، وأوراق العمل،\nوالمؤتمرات، والمقالات الأكاديمية، والتطبيقات\nالمحتملة للهواتف المحمولة، وقطعة تحريرية من نوع فنزين،\nمثل التي تمسكها بيديك. كل هذه المصنوعات\nتُنشر بطريقة مفتوحة، مستفيدةً من\nالإمكانيات الجمالية والسردية\nلكل وسيلة محددة. وبهذه الطريقة، تستفيد عملية\nالبحث والإبداع من تحويل البرمجيات\nوتقدم نموذجاً أولياً آخر، وهذه المرة معرفياً:\nنوعاً من السرد عبر الوسائط حيث يقترح\nكل مصنوع الآخرين ويكشف عن جزء من\nالعملية بأكملها، والتي تكتمل عند تصفح\nجميع المصنوعات. */\n\n}\n\nPagina = [7];",
+   "الفنزين كتجربة للنشر\nالأكاديمي [] = {\n\n/* منذ البداية، تخيل مشروع Ritmo 2021\nقطعة تحريرية تجريبية لتوصيل\nنتائجه. ورغم أن الفيلم القصير السمعي البصري يشكل\nجوهر المشروع، كما وصفنا، إلا أنه يشكل أيضاً\nذريعة لنسج شبكة من المصنوعات، مثل\nأوراق العمل والمقالات الأكاديمية، وهي الوسيلة\nالعادية لتوصيل نتائج مشاريع\nالبحث، والتي تفضل الخطاب المكتوب\nالموجه للأقران الأكاديميين. ومع ذلك، ضمن\nالموقف المفتوح لمجموعة </espam>، تُقترَح أشكال أخرى\nمن النشر لجمهور خارج\nالأكاديميا بحيث تتلاعب بمادية النص\nالمطبوع. ولهذا السبب، تقرر استخدام وسيلة\nمستوحاة من حرية المنشورات\nالثقافية المضادة من نوع الفنزين. */\n\n}\n\nPagina = [8];",
+   "/* تؤلف هذه الصفحات نوعاً من الفنزين\nالأكاديمي. ومن باب الاتساق المفاهيمي، صُمِّمَ المنشور\nباستخدام برمجيات حرة، لتسليط الضوء على\nإمكانيات هذه الأدوات. وكإرشادات\nتصميمية، يُستخدَم العالم الهندسي للفيلم القصير السمعي البصري\nوجماليات شفرة البرمجة.\nوأخيراً، كرهان تحريري، توفر تكنولوجيا\nأخرى، وهي الطباعة المبرقشة (الريزوجراف)، الألوان التي\nتتجاوز التوتر بين ما هو تناظري وما هو رقمي\nلتشكل منصة للتجريب\nالتحريري. وفي هذا السياق، يعمل هذا\nالمنشور كآلية للنشر الأكاديمي وكذلك\nكقطعة بحد ذاتها، مما يتيح لمحبي الاستطلاع لمس\nآفاق جديدة تساهم فيها الفنون في تنوع\nنظام بيئي للتواصل العلمي والإبداعي\nأكثر ثراءً وانفتاحاً. */\n\n}\n\nPagina = [9];",
+   "/*مطبوع على آلة ريزو الخاصة بمركز\nالنشر والوسائط، كلية\nالفنون - جامعة كولومبيا\nالوطنية (فرع بوغوتا).*/\n\nالفني التشغيلي:\nÁngelo Alfonso Viracacha\n\n[رسم لأشكال هندسية]",
+   "[رسم لأشكال هندسية]\n\n/*للصفحة استُخدِمت\nالخطوط:\nSource Code Pro و\nUbuntu Mono بتصميم في\nبرنامج النشر الحر Scribus*/\n\n{copyleft 2021-2025}\n\n<ritmo 2021/>",
+   "Riso+ هي مجموعة من\nالمنشورات التجريبية التي\nترسم شبكات بين الأشكال،\nوالمحمُولَات، والماديات. من المنشورات\nالرمادية إلى تدرج الرمادي، تسعى Riso+\nلتوفير ورشة/مختبر لتوسيع\nالممارسة التحريرية إلى ما بعد\nتقاليد النشر الأكاديمي المطبوع التقليدي.\nفي Riso+، تسهل تقنية\nالاستنساخ التقاء\nالتقنيات، والمهارات، والأخطاء\nمما يعزز تنوع\nالمعارف والممارسات غير الانضباطية\nفي المجتمع الجامعي والمجتمع\nبأكمله.\n\nمركز النشر والوسائط، كلية الفنون.\nجامعة كولومبيا الوطنية، فرع بوغوتا.",
+   "[رسم لصندوق شبكي سلكي في الزاوية السفلية اليمنى]",
+   "المزيد من الإيقاعات الإعلامية في:\nhttps://espam.hotglue.me/ritmo2021\nritmo/ >\n< 2021"
+  ]
+ },
+ "flags": [],
+ "review": {
+  "approved": true,
+  "notes": ""
+ },
+ "processing": {
+  "model": "gemini-3.5-flash-lite",
+  "requests_used": 32,
+  "processed_at": "2026-12-09T00:25:24+00:00",
+  "zine_check": {
+   "verdict": "zine",
+   "reason": "The item is explicitly described as an academic fanzine created as part of a research-creation project."
+  },
+  "ungrounded_dropped": [],
+  "screen": {
+   "hate": {
+    "found": false,
+    "reason": ""
+   },
+   "right_wing": {
+    "found": false,
+    "reason": ""
+   }
+  }
+ }
+}

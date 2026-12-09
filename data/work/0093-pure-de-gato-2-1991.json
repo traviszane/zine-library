@@ -1,0 +1,210 @@
+{
+ "id": "0093-pure-de-gato-2-1991",
+ "status": "reading",
+ "started_at": "2026-12-09T00:25:24+00:00",
+ "entry": {
+  "id": "0093-pure-de-gato-2-1991",
+  "title": "Pure De Gato 2",
+  "maker": "Alejandro",
+  "publisher": "",
+  "city": "",
+  "country": "Argentina",
+  "coverage_raw": "Argentina",
+  "original_language": "es",
+  "language_raw": "spa",
+  "year": "1991",
+  "date_raw": "1991-01-01T00:00:00Z",
+  "license": {
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "code": "cc0",
+   "name": "CC0 1.0 (public domain dedication)",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/0093-pure-de-gato-2-1991",
+  "manifest_url": "https://iiif.archive.org/iiif/3/0093-pure-de-gato-2-1991/manifest.json",
+  "page_count": 22,
+  "subjects": [
+   "zines",
+   "fanzine",
+   "counterculture",
+   "anarchism",
+   "music"
+  ],
+  "collections": [
+   "zines_inbox",
+   "zines",
+   "fav-locust_furnace"
+  ],
+  "description_raw": "Fanzine hecho en Argentina",
+  "flags": [],
+  "collected_at": "2026-11-29T06:25:25+00:00",
+  "digitized_by": "HD LAB - CONICET"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/0093-pure-de-gato-2-1991%2F0093-pure-de-gato-2-1991_jp2.zip%2F0093-pure-de-gato-2-1991_jp2%2F0093-pure-de-gato-2-1991_0000.jp2",
+   "width": 2028,
+   "height": 3133
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/0093-pure-de-gato-2-1991%2F0093-pure-de-gato-2-1991_jp2.zip%2F0093-pure-de-gato-2-1991_jp2%2F0093-pure-de-gato-2-1991_0001.jp2",
+   "width": 2198,
+   "height": 3239
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/0093-pure-de-gato-2-1991%2F0093-pure-de-gato-2-1991_jp2.zip%2F0093-pure-de-gato-2-1991_jp2%2F0093-pure-de-gato-2-1991_0002.jp2",
+   "width": 2047,
+   "height": 3142
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/0093-pure-de-gato-2-1991%2F0093-pure-de-gato-2-1991_jp2.zip%2F0093-pure-de-gato-2-1991_jp2%2F0093-pure-de-gato-2-1991_0003.jp2",
+   "width": 3134,
+   "height": 2039
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/0093-pure-de-gato-2-1991%2F0093-pure-de-gato-2-1991_jp2.zip%2F0093-pure-de-gato-2-1991_jp2%2F0093-pure-de-gato-2-1991_0004.jp2",
+   "width": 3124,
+   "height": 2022
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/0093-pure-de-gato-2-1991%2F0093-pure-de-gato-2-1991_jp2.zip%2F0093-pure-de-gato-2-1991_jp2%2F0093-pure-de-gato-2-1991_0005.jp2",
+   "width": 507,
+   "height": 783
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/0093-pure-de-gato-2-1991%2F0093-pure-de-gato-2-1991_jp2.zip%2F0093-pure-de-gato-2-1991_jp2%2F0093-pure-de-gato-2-1991_0006.jp2",
+   "width": 2057,
+   "height": 3157
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/0093-pure-de-gato-2-1991%2F0093-pure-de-gato-2-1991_jp2.zip%2F0093-pure-de-gato-2-1991_jp2%2F0093-pure-de-gato-2-1991_0007.jp2",
+   "width": 2018,
+   "height": 3129
+  },
+  {
+   "n": 9,
+   "label": "8",
+   "image": "https://iiif.archive.org/image/iiif/3/0093-pure-de-gato-2-1991%2F0093-pure-de-gato-2-1991_jp2.zip%2F0093-pure-de-gato-2-1991_jp2%2F0093-pure-de-gato-2-1991_0008.jp2",
+   "width": 2044,
+   "height": 3141
+  },
+  {
+   "n": 10,
+   "label": "9",
+   "image": "https://iiif.archive.org/image/iiif/3/0093-pure-de-gato-2-1991%2F0093-pure-de-gato-2-1991_jp2.zip%2F0093-pure-de-gato-2-1991_jp2%2F0093-pure-de-gato-2-1991_0009.jp2",
+   "width": 2032,
+   "height": 3130
+  },
+  {
+   "n": 11,
+   "label": "10",
+   "image": "https://iiif.archive.org/image/iiif/3/0093-pure-de-gato-2-1991%2F0093-pure-de-gato-2-1991_jp2.zip%2F0093-pure-de-gato-2-1991_jp2%2F0093-pure-de-gato-2-1991_0010.jp2",
+   "width": 2065,
+   "height": 3151
+  },
+  {
+   "n": 12,
+   "label": "11",
+   "image": "https://iiif.archive.org/image/iiif/3/0093-pure-de-gato-2-1991%2F0093-pure-de-gato-2-1991_jp2.zip%2F0093-pure-de-gato-2-1991_jp2%2F0093-pure-de-gato-2-1991_0011.jp2",
+   "width": 2039,
+   "height": 3133
+  },
+  {
+   "n": 13,
+   "label": "12",
+   "image": "https://iiif.archive.org/image/iiif/3/0093-pure-de-gato-2-1991%2F0093-pure-de-gato-2-1991_jp2.zip%2F0093-pure-de-gato-2-1991_jp2%2F0093-pure-de-gato-2-1991_0012.jp2",
+   "width": 2023,
+   "height": 3127
+  },
+  {
+   "n": 14,
+   "label": "13",
+   "image": "https://iiif.archive.org/image/iiif/3/0093-pure-de-gato-2-1991%2F0093-pure-de-gato-2-1991_jp2.zip%2F0093-pure-de-gato-2-1991_jp2%2F0093-pure-de-gato-2-1991_0013.jp2",
+   "width": 2015,
+   "height": 3120
+  },
+  {
+   "n": 15,
+   "label": "14",
+   "image": "https://iiif.archive.org/image/iiif/3/0093-pure-de-gato-2-1991%2F0093-pure-de-gato-2-1991_jp2.zip%2F0093-pure-de-gato-2-1991_jp2%2F0093-pure-de-gato-2-1991_0014.jp2",
+   "width": 2035,
+   "height": 3138
+  },
+  {
+   "n": 16,
+   "label": "15",
+   "image": "https://iiif.archive.org/image/iiif/3/0093-pure-de-gato-2-1991%2F0093-pure-de-gato-2-1991_jp2.zip%2F0093-pure-de-gato-2-1991_jp2%2F0093-pure-de-gato-2-1991_0015.jp2",
+   "width": 3181,
+   "height": 2113
+  },
+  {
+   "n": 17,
+   "label": "16",
+   "image": "https://iiif.archive.org/image/iiif/3/0093-pure-de-gato-2-1991%2F0093-pure-de-gato-2-1991_jp2.zip%2F0093-pure-de-gato-2-1991_jp2%2F0093-pure-de-gato-2-1991_0016.jp2",
+   "width": 2045,
+   "height": 3149
+  },
+  {
+   "n": 18,
+   "label": "17",
+   "image": "https://iiif.archive.org/image/iiif/3/0093-pure-de-gato-2-1991%2F0093-pure-de-gato-2-1991_jp2.zip%2F0093-pure-de-gato-2-1991_jp2%2F0093-pure-de-gato-2-1991_0017.jp2",
+   "width": 2022,
+   "height": 3125
+  },
+  {
+   "n": 19,
+   "label": "18",
+   "image": "https://iiif.archive.org/image/iiif/3/0093-pure-de-gato-2-1991%2F0093-pure-de-gato-2-1991_jp2.zip%2F0093-pure-de-gato-2-1991_jp2%2F0093-pure-de-gato-2-1991_0018.jp2",
+   "width": 507,
+   "height": 782
+  },
+  {
+   "n": 20,
+   "label": "19",
+   "image": "https://iiif.archive.org/image/iiif/3/0093-pure-de-gato-2-1991%2F0093-pure-de-gato-2-1991_jp2.zip%2F0093-pure-de-gato-2-1991_jp2%2F0093-pure-de-gato-2-1991_0019.jp2",
+   "width": 2027,
+   "height": 3125
+  },
+  {
+   "n": 21,
+   "label": "20",
+   "image": "https://iiif.archive.org/image/iiif/3/0093-pure-de-gato-2-1991%2F0093-pure-de-gato-2-1991_jp2.zip%2F0093-pure-de-gato-2-1991_jp2%2F0093-pure-de-gato-2-1991_0020.jp2",
+   "width": 508,
+   "height": 785
+  },
+  {
+   "n": 22,
+   "label": "21",
+   "image": "https://iiif.archive.org/image/iiif/3/0093-pure-de-gato-2-1991%2F0093-pure-de-gato-2-1991_jp2.zip%2F0093-pure-de-gato-2-1991_jp2%2F0093-pure-de-gato-2-1991_0021.jp2",
+   "width": 2033,
+   "height": 3130
+  }
+ ],
+ "batches": {},
+ "synthesis": null,
+ "translations": {},
+ "requests_used": 0,
+ "updated_at": "2026-12-09T00:25:35+00:00",
+ "errors": {
+  "fetch": [
+   "2026-12-09T00:25:35+00:00 HTTPStatusError: HTTP 400 for https://iiif.archive.org/image/iiif/3/0093-pure-de-gato-2-1991%2F0093-pure-de-gato-2-1991_jp2.zip%2F0093-pure-de-gato-2-1991_jp2%2F0093-pure-de-gato-2-1991_0005.jp2/full/!1400,1400/0/default.jpg"
+  ]
+ }
+}
