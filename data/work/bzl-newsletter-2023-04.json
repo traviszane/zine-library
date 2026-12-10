@@ -1,0 +1,532 @@
+{
+ "id": "bzl-newsletter-2023-04",
+ "status": "done",
+ "started_at": "2026-12-10T04:12:00+00:00",
+ "entry": {
+  "id": "bzl-newsletter-2023-04",
+  "title": "texts Barnard Zine Library Newsletter, April 2023",
+  "maker": "Barnard Zine Library",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "en",
+  "language_raw": "eng",
+  "year": "2023",
+  "date_raw": "2023-04-01T00:00:00Z",
+  "license": {
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "code": "by-nc",
+   "name": "CC BY-NC 4.0",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/bzl-newsletter-2023-04",
+  "manifest_url": "https://iiif.archive.org/iiif/3/bzl-newsletter-2023-04/manifest.json",
+  "page_count": 8,
+  "subjects": [
+   "zines",
+   "newsletters",
+   "zine libraries",
+   "drag zines"
+  ],
+  "collections": [
+   "newsletters_inbox",
+   "newsletters",
+   "magazine_rack",
+   "fav-jaymanan"
+  ],
+  "description_raw": "This month we share a newsletter edited by Alekhya Maram BC '25, who reports on March classes, April events, this month's \"We've Got a Zine for That\" theme (drag zines), new-to-us Library of Congress subject headings, Instagram highlights, and a review of SAFA (South Asian Feminism(s) Alliance) Zine 2020: (Trans)Plant. Each zine library staffer shares what's bringing them joy right now. Two of our anti-capitalists are loving Succession!",
+  "flags": [],
+  "collected_at": "2026-12-06T21:24:25+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/bzl-newsletter-2023-04%2FApril%20%2723%20Newsletter_jp2.zip%2FApril%20%2723%20Newsletter_jp2%2FApril%20%2723%20Newsletter_0000.jp2",
+   "width": 2481,
+   "height": 3509
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/bzl-newsletter-2023-04%2FApril%20%2723%20Newsletter_jp2.zip%2FApril%20%2723%20Newsletter_jp2%2FApril%20%2723%20Newsletter_0001.jp2",
+   "width": 2481,
+   "height": 3509
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/bzl-newsletter-2023-04%2FApril%20%2723%20Newsletter_jp2.zip%2FApril%20%2723%20Newsletter_jp2%2FApril%20%2723%20Newsletter_0002.jp2",
+   "width": 2481,
+   "height": 3509
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/bzl-newsletter-2023-04%2FApril%20%2723%20Newsletter_jp2.zip%2FApril%20%2723%20Newsletter_jp2%2FApril%20%2723%20Newsletter_0003.jp2",
+   "width": 2481,
+   "height": 3509
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/bzl-newsletter-2023-04%2FApril%20%2723%20Newsletter_jp2.zip%2FApril%20%2723%20Newsletter_jp2%2FApril%20%2723%20Newsletter_0004.jp2",
+   "width": 2481,
+   "height": 3509
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/bzl-newsletter-2023-04%2FApril%20%2723%20Newsletter_jp2.zip%2FApril%20%2723%20Newsletter_jp2%2FApril%20%2723%20Newsletter_0005.jp2",
+   "width": 2481,
+   "height": 3509
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/bzl-newsletter-2023-04%2FApril%20%2723%20Newsletter_jp2.zip%2FApril%20%2723%20Newsletter_jp2%2FApril%20%2723%20Newsletter_0006.jp2",
+   "width": 2481,
+   "height": 3509
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/bzl-newsletter-2023-04%2FApril%20%2723%20Newsletter_jp2.zip%2FApril%20%2723%20Newsletter_jp2%2FApril%20%2723%20Newsletter_0007.jp2",
+   "width": 2481,
+   "height": 3509
+  }
+ ],
+ "batches": {
+  "0": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "This is a newsletter published by the Barnard Zine Library about zines and zine-related events."
+   },
+   "topics": [
+    "Queer & Feminist",
+    "Personal & Diary"
+   ],
+   "vibes": [
+    "playful",
+    "earnest",
+    "hopeful"
+   ],
+   "origin": {
+    "publisher": "Barnard Zine Library",
+    "collective": "Barnard Zine Library",
+    "city": "New York",
+    "country": "United States",
+    "year": "2023",
+    "evidence": [
+     "page 1: 'BARNARD ZINE LIBRARY NEWSLETTER'",
+     "metadata: 'maker: Barnard Zine Library'",
+     "metadata: 'year: 2023'"
+    ]
+   },
+   "facts": [
+    "Page 1: The newsletter is titled Barnard Zine Library Newsletter for April 2023.",
+    "Page 2: The letter is written by Alekhya.",
+    "Page 3: A photography zine workshop is led by zine assistant Grace Li.",
+    "Page 3: The Scholaztic Zine Fair is hosted for Barnard and Columbia affiliates.",
+    "Page 4: Sam Trollo authored the zine Dead Lesbian Syndrome."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "1": "[collage: BARNARD ZINE LIBRARY NEWSLETTER]\nAPRIL '23\nWho's afraid of Drag\nStory Hour?\n[drawing of a bear wearing sunglasses and a lab coat reading A RLY COOL ZINE, holding scissors]\nFollow us on\nInstagram\n@barnardzinelibrary",
+    "2": "Dear You-\n2\nIt's finally Spring!!! [drawing of a sun]\nI've been in awe of the sunshine, greenery, and general air of positivity radiating from everyone I know--it's such a marked and wonderful difference from the January & February Blues. I've decided to dedicate this month's letter to Spring and the many joys it brings.\nWith that said, here are my favorite Spring...\nMovies\n• Emma (2020): With it's gorgeous pastel color palate, incredible outfits, incisive humor, and flawed but charming heroine, Autumn de Wilde's adaptation of Jane Austen's Emma is the *perfect* spring movie.\nSongs\n• Half Moon (Janis Joplin): Half Moon is one of my favorite songs on Janis Joplin's incredible album Pearl. It's refreshingly funky and fun, and so enlivening.\n• Kick It To Me (Sammy Rae & the Friends): Another funky song for Spring! Kick It To Me is a song about getting over bad times, and front-woman Sammy Rae's infectious enthusiasm and stunning vocals make it such a joy to listen to.\nActivities\n• Going to a cafe/bookstore, grabbing a nice drink, and people watching! (I would recommend visiting Bluestockings or Yu & Me Books!)\n• Picnics/walks in the park! Claudia, our amazing zine tech, recommends visiting the Brooklyn Botanic Garden to see the cherry blossoms in full bloom. Check out Cherry Watch, the BBG's cherry blossom tracker to determine the best time to visit!\nHappy Spring! - Alekhya",
+    "3": "Events\n@ the Zine Lib\n3\nPhotography Zines: Cyanotype Prints\nApril 14, 2023 1:00-3:00 PM\nThis month, we're hosting a photography zine workshop led by zine assistant Grace Li (EC '24). Learn about cyanotype printing, photo zines, and image curation/sequencing. All materials will be provided. Be sure to register here!\nScholaztic Zine Fair!!!\nApril 28, 2023 12:00-3:00 PM\nThe Barnard Zine Library is hosting an academic zine fair for Barnard and Columbia affiliates who made a zine for a class, or for any reason, during the 2022/23 academic year. Zine makers will trade, sell, and present their work.\nZine My Research: Part II!\nApril 21, 2023 3:00-5:00 PM\nZine My Research (or how I learned to stop worrying, and turn my 10-page paper into a perzine) is a fun way to transform an academic paper or other project into an accessible work you can share with your loved ones and frenemies. join to save your spot !\nZine Library Classes & Collaborations\nThe Zine Library was involved in supporting several classes this past month, including: Educational Foundations (Professor Natalia Ortiz), Underground Iberia (Professor Almudena Marin Cobos), and Here/There: Migrant Narratives (Professor Duygu Ula). We also ran a zine workshop--Applications in Climate & Society -- in collaboration with Professors Clarisa Diaz, Andrew Kruczkiewicz, & Roop Singh.\nIn addition, the Zine Library hosted an event to honor the legacy of Jen Angel, an independent media activist and zinester who died as a result of a robbery-assault in February. She was an anarchist, social justice activist, and a community baker whose life, spirit, and radical commitment touched thousands of people.",
+    "4": "Instagram\nHighlight\n4\nCheck out Dead Lesbian Syndrome, a zine in which author Sam Trollo explores the \"dead lesbian\" trope--the phenomenon that gay characters in media aren't allowed to live happily ever after.\nTrollo shares the harmful ideas that the trope perpetuates and explores the stakes for the younger generations of LGBTQ+ people viewing these representations of queerness. Trollo also details the origins of the trope and the impacts that lesbian pulp fiction had on it.\n(Click to open post!)",
+    "5": "\"We've got a zine\nfor that! \"\nZines on...\nDRAG!\nIn the Stacks\nPlanet Drag King by Edith Olivia (Zines E35d)\nEdith Olivia, self-proclaimed \"leezie butch pervert girlfriend\" fills her zine with clip art, photographs, and illustrations about queer identity, sexuality, drag kings, feminism, and gender. Included are poems, prose, and articles about dating and sleeping with women, queer heroes and activists, and identifying as transgender and/or genderqueer. Issue two features poetry from other contributors and a list of sexy things. Issue three contains hand-drawn illustrations.\nFrom the Archives\nSssy Btch by Ruby Voyager (Zines V69s)\nRuby L.L. Voyager writes about sex, capitalism, kink, trauma, drag, sub/dom relationships, and trans femininity in this collaged and text-heavy zine. The zine contains reprints of personal writing and articles about gender and sexuality, as well as clip art and vintage erotic illustrations. Issue 2 contains writing about this Los Angeles-based \"animalistic approach to the drag genre.\"\nClick here for EVEN MORE zines on drag!",
+    "6": "New-to-Us\nLibrary of Congress\nSubject Headings\n6\n• Filipino American college\n  students\n• Food sovereignty\n• Hockey\n• Minority library employees\n• National Joint Conference of\n  Librarians of Color\n• Premature infants\n• Richmond, Va.\n• Saint Petersburg (Fla.)\n• Winter"
+   }
+  },
+  "1": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "not_zine",
+    "reason": "This is a library newsletter published by the Barnard Zine Library."
+   },
+   "topics": [
+    "Queer & Feminist",
+    "Art & Comics"
+   ],
+   "vibes": [
+    "earnest",
+    "cozy"
+   ],
+   "origin": {
+    "publisher": "Barnard Zine Library",
+    "collective": "",
+    "city": "New York, NY",
+    "country": "",
+    "year": "2023",
+    "evidence": [
+     "page 8: 'Written & Published by the Barnard Zine Library in New York, NY 2023'"
+    ]
+   },
+   "facts": [
+    "page 7: The reviewed zine is SAFA Zine: 2020 (Trans)Plant by the South Asian Feminism(s) Alliance.",
+    "page 8: The newsletter was compiled by Alekhya Maram BC '25 and Jenna Freedman.",
+    "page 8: It was designed by Nayla Delgado BC '24.",
+    "page 8: Graphics were created by Suze Myers BC '16 and Canva.",
+    "page 8: It was written and published by the Barnard Zine Library in New York, NY in 2023."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": "None"
+   },
+   "texts": {
+    "7": "[Page number: 7]\nZine Review\nSAFA ZINE: 2020\n(TRANS)PLANT\n(Zines C873s 2020)\nThis lovely compilation zine by the South Asian Feminism(s) Alliance contains visual art, poems, and prose pieces that paint a picture of the South Asian-American experience.\nThis issue is about nature and the environment, and covers topics such as climate justice, racism, sensuality, and environmental degradation.\nIt includes make-up looks inspired by Earth, several photo-collages, a visual art piece depicting a semi-nude woman facing off a snake, poems, and more. Be sure to check out their other zines as well!!",
+    "8": "[Black banner with white text] What's bringing the zine library staff joy this month?\n[Handwritten-style notes on pink background]\nfinally being able to wear dresses again!-- Alekhya\nbacchanal -- Alex\nnew season of Succession -- Claudia\nwarm weather and a sunny archive workroom at 9am -- Grace\ncollaborating with Personal Librarian Gina Levitan on a Zine My Research reprise while shopping at H-Mart -- Jenna\nsuccession coming back-- Nayla\nCredits\n* Compiled by Alekhya Maram BC '25 & Jenna Freedman\n* Designed by Nayla Delgado BC '24\n* Graphics by Suze Myers BC '16 & Canva\n* Written & Published by the Barnard Zine Library in New York, NY 2023\nSign up for our announcements list by emailing zines@barnard.edu!"
+   }
+  }
+ },
+ "synthesis": {
+  "is_zine": {
+   "verdict": "zine",
+   "reason": "This is a newsletter published and created by the Barnard Zine Library about zines, events, and library updates."
+  },
+  "topics": [
+   "Queer & Feminist",
+   "Personal & Diary"
+  ],
+  "vibes": [
+   "playful",
+   "earnest",
+   "hopeful"
+  ],
+  "origin": {
+   "publisher": "Barnard Zine Library",
+   "collective": "Barnard Zine Library",
+   "city": "New York, NY",
+   "country": "",
+   "year": "2023"
+  },
+  "original_language": "en",
+  "description_en": "The April 2023 newsletter from the Barnard Zine Library, sharing spring highlights, zine reviews, and library events.",
+  "about_en": "This April 2023 newsletter was written, published, and compiled by the Barnard Zine Library in New York, NY, with contributions from student staff members like Alekhya Maram and Jenna Freedman. It shares seasonal reflections, upcoming zine workshops and fairs, Instagram highlights on queer zines, and staff joys. The issue captures the vibrant campus and library community moment in spring 2023.",
+  "description_original": "",
+  "about_original": "",
+  "ungrounded_dropped": [
+   "country='United States'"
+  ]
+ },
+ "translations": {
+  "es": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "[collage: BOLETÍN DE LA BIBLIOTECA DE ZINES DE BARNARD]\nABRIL '23\n¿Quién le teme a Drag\nStory Hour?\n[dibujo de un oso con gafas de sol y bata de laboratorio leyendo UN ZINE RE GUAY, sosteniendo tijeras]\nSíguenos en\nInstagram\n@barnardzinelibrary",
+      "2": "Queride tode-\n2\n¡¡¡Por fin es Primavera!!! [dibujo de un sol]\nHe estado alucinando con la luz del sol, el verde de las plantas y ese aire general de buena vibra que irradia todo el mundo que conozco; es un cambio tan marcado y maravilloso respecto a la depre de enero y febrero. He decidido dedicar la cartita de este mes a la primavera y a todas las alegrías que trae.\nDicho eso, aquí están mis... favoritas de la primavera\nPelículas\n• Emma (2020): Con su preciosa paleta de colores pasteles, vestuarios increíbles, humor incisivo y una protagonista imperfecta pero encantadora, la adaptación de Autumn de Wilde de la novela Emma de Jane Austen es la película de primavera *perfecta*.\nCanciones\n• Half Moon (Janis Joplin): Half Moon es una de mis canciones favoritas del increíble álbum Pearl de Janis Joplin. Es refrescantemente funky y divertida, y te da la vida.\n• Kick It To Me (Sammy Rae & the Friends): ¡Otra canción funky para la primavera! Kick It To Me es una canción sobre superar malos momentos, y el entusiasmo contagioso y la voz alucinante de la vocalista Sammy Rae hacen que sea un placer escucharla.\nActividades\n• ¡Ir a una cafetería o librería, pedirte una buena bebida y mirar a la gente! (¡Recomendaría visitar Bluestockings o Yu & Me Books!)\n• ¡Pícnics y paseos por el parque! Claudia, nuestra increíble técnica de zines, recomienda visitar el Jardín Botánico de Brooklyn para ver los cerezos en plena floración. ¡Échale un vistazo a Cherry Watch, el rastreador de cerezos del BBG, para averiguar cuál es el mejor momento para ir!\n¡Feliz primavera! - Alekhya",
+      "3": "Eventos\nen la Lib de Zines\n3\nZines de fotografía: Impresión en cianotipia\n14 de abril de 2023 1:00-3:00 PM\nEste mes vamos a organizar un taller de zines de fotografía dirigido por la asistente de zines Grace Li (EC '24). Aprende sobre impresión en cianotipia, fanzines fotográficos y curaduría y secuenciación de imágenes. Se proporcionarán todos los materiales. ¡Asegúrate de registrarte aquí!\n¡¡¡Feria de Zines Scholaztic!!!\n28 de abril de 2023 12:00-3:00 PM\nLa Biblioteca de Zines de Barnard organiza una feria académica de zines para estudiantes de Barnard y Columbia que hayan hecho un zine para una clase, o por cualquier motivo, durante el año académico 2022/23. Les creadores de zines intercambiarán, venderán y presentarán su trabajo.\n¡Haz un Zine de mi Investigación: Parte II!\n21 de abril de 2023 3:00-5:00 PM\nHaz un Zine de mi Investigación (o cómo aprendí a dejar de preocuparme y convertir mi trabajo de 10 páginas en un perzine) es una forma divertida de transformar un trabajo académico u otro proyecto en una obra accesible que puedas compartir con tus seres queridos y enemigos íntimos. ¡únete para apartar tu lugar!\nClases y Colaboraciones de la Biblioteca de Zines\nLa Biblioteca de Zines participó apoyando varias clases este último mes, entre ellas: Fundamentos Educativos (profesora Natalia Ortiz), Iberia Subterránea (profesora Almudena Marin Cobos) y Aquí/Allá: Narrativas Migrantes (profesora Duygu Ula). También impartimos un taller de zines -- Aplicaciones en Clima y Sociedad -- en colaboración con les profesores Clarisa Diaz, Andrew Kruczkiewicz y Roop Singh.\nAdemás, la Biblioteca de Zines organizó un evento para honrar el legado de Jen Angel, activista de medios independientes y zinester que murió a consecuencia de un asalto con robo en febrero. Era anarquista, activista por la justicia social y panadera comunitaria cuya vida, espíritu y compromiso radical tocaron a miles de personas.",
+      "4": "Destacado\nde Instagram\n4\nÉchale un vistazo a Dead Lesbian Syndrome, un zine en el que la autora Sam Trollo explora el tropo de la \"lesbiana muerta\", el fenómeno por el cual a los personajes gais en los medios no se les permite tener un final feliz.\nTrollo comparte las ideas dañinas que perpetúa este tropo y explora lo que está en juego para las generaciones más jóvenes de personas LGBTQ+ que ven estas representaciones de la diversidad queer. Trollo también detalla los orígenes del tropo y los impactos que la ficción pulp lésbica tuvo en él.\n(¡Haz clic para abrir la publicación!)",
+      "5": "\"¡Tenemos un zine\npara eso!\"\n¡Zines sobre\nDRAG!\nEn las estanterías\nPlanet Drag King por Edith Olivia (Zines E35d)\nEdith Olivia, autoproclamada \"novia pervertida butch leezie\", llena su zine con imágenes de archivo, fotografías e ilustraciones sobre identidad queer, sexualidad, drag kings, feminismo y género. Se incluyen poemas, prosa y artículos sobre citas y acostarse con mujeres, héroes y activistas queer, y la identificación como transgénero y/o género queer. El segundo número incluye poesía de otres colaboradores y una lista de cosas sexis. El tercer número contiene ilustraciones dibujadas a mano.\nDe los archivos\nSssy Btch por Ruby Voyager (Zines V69s)\nRuby L.L. Voyager escribe sobre sexo, capitalismo, BDSM, trauma, drag, relaciones amo/sumisa y feminidad trans en este zine collage y cargado de texto. El zine contiene reimpresiones de escritos personales y artículos sobre género y sexualidad, así como imágenes de archivo e ilustraciones eróticas de época. El número 2 contiene escritos sobre este \"enfoque animalista del género drag\" originario de Los Ángeles.\n¡Haz clic aquí para ver AÚN MÁS zines sobre drag!",
+      "6": "Nuevos para nosotres\nEncabezados de Materia de\nla Biblioteca del Congreso\n6\n• Estudiantes universitarios\n  filipinoamericanos\n• Soberanía alimentaria\n• Hockey\n• Empleados de bibliotecas minoritarios\n• Conferencia Nacional Conjunta de\n  Bibliotecarios de Color\n• Bebés prematuros\n• Richmond, Va.\n• San Petersburgo (Fla.)\n• Invierno",
+      "7": "[Número de página: 7]\nReseña de Zine\nSAFA ZINE: 2020\n(TRANS)PLANT\n(Zines C873s 2020)\nEste encantador zine recopilatorio de la Alianza de Feminismo(s) del Sur de Asia contiene arte visual, poemas y piezas en prosa que pintan un retrato de la experiencia surasiático-americana.\nEste número trata sobre la naturaleza y el medio ambiente, y abarca temas como la justicia climática, el racismo, la sensualidad y la degradación ambiental.\nIncluye maquillajes inspirados en la Tierra, varios fotocollages, una obra de arte visual que representa a una mujer seminudada enfrentándose a una serpiente, poemas y mucho más. ¡¡Asegúrate de echarle un vistazo a sus otros zines también!!",
+      "8": "[Bandera negra con texto blanco] ¿Qué le da alegría al personal de la biblioteca de zines este mes?\n[Notas estilo manuscrito sobre fondo rosa]\npor fin poder usar vestidos otra vez!-- Alekhya\nbacchanal -- Alex\nnueva temporada de Succession -- Claudia\nel clima cálido y una soleada sala de trabajo del archivo a las 9 am -- Grace\ncolaborar con la bibliotecaria personal Gina Levitan en una reposición de Haz un Zine de mi Investigación mientras compramos en H-Mart -- Jenna\nque regrese succession-- Nayla\nCréditos\n* Compilado por Alekhya Maram BC '25 & Jenna Freedman\n* Diseñado por Nayla Delgado BC '24\n* Gráficos por Suze Myers BC '16 & Canva\n* Escrito y publicado por la Biblioteca de Zines de Barnard en Nueva York, NY 2023\n¡Suscríbete a nuestra lista de anuncios enviando un correo a zines@barnard.edu!"
+     }
+    }
+   }
+  },
+  "pt": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "[colagem: BARNARD ZINE LIBRARY NEWSLETTER]\nABRIL '23\nQuem tem medo da\nDrag Story Hour?\n[desenho de um urso usando óculos escuros e jaleco de laboratório lendo A RLY COOL ZINE, segurando tesouras]\nSiga a gente no\nInstagram\n@barnardzinelibrary",
+      "2": "Queride Você-\n2\nFinalmente chegou a Primavera!!! [desenho de um sol]\nEu tenho ficado embasbacade com a luz do sol, o verde e aquele clima geral de positividade emanando de todo mundo que eu conheço--é uma diferença tão marcante e maravilhosa em relação à bad de janeiro e fevereiro. Decidi dedicar a carta deste mês à Primavera e às muitas alegrias que ela traz.\nDito isso, aqui estão os meus favoritos da Primavera...\nFilmes\n• Emma (2020): Com sua paleta de cores pastéis deslumbrante, figurinos incríveis, humor incisivo e uma heroína falha mas charmosa, a adaptação de Autumn de Wilde para o livro Emma de Jane Austen é o filme de primavera *perfeito*.\nMúsicas\n• Half Moon (Janis Joplin): Half Moon é uma das minhas músicas favoritas no álbum incrível Pearl da Janis Joplin. É revigorantemente funkeira, divertida e traz muita vida.\n• Kick It To Me (Sammy Rae & the Friends): Outra música funkeira para a Primavera! Kick It To Me é uma música sobre superar tempos difíceis, e o entusiasmo contagiante e os vocais deslumbrantes da vocalista Sammy Rae fazem dela uma delícia de ouvir.\nAtividades\n• Ir a um café/livraria, pegar uma bebida boa e ficar vendo a vida passar! (Eu recomendaria visitar a Bluestockings ou a Yu & Me Books!)\n• Piqueniques/passeios no parque! Claudia, nossa técnica de zines incrível, recomenda visitar o Brooklyn Botanic Garden para ver as cerejeiras em flor. Dê uma olhada no Cherry Watch, o rastreador de cerejeiras do BBG para descobrir a melhor época para visitar!\nBoa Primavera! - Alekhya",
+      "3": "Eventos\nna Bib de Zines\n3\nZines de Fotografia: Cianotipia\n14 de abril de 2023 13:00-15:00\nEste mês, vamos sediar um workshop de zines de fotografia liderado pela assistente de zines Grace Li (EC '24). Aprenda sobre impressão cianotípica, foto zines e curadoria/sequenciamento de imagens. Todos os materiais serão fornecidos. Não se esqueça de se inscrever aqui!\nFeira de Zines Scholaztic!!!\n28 de abril de 2023 12:00-15:00\nO Barnard Zine Library está sediando uma feira acadêmica de zines para afiliades de Barnard e Columbia que fizeram um zine para uma aula, ou por qualquer motivo, durante o ano letivo de 2022/23. Criadores de zines vão trocar, vender e apresentar seus trabalhos.\nZine Minha Pesquisa: Parte II!\n21 de abril de 2023 15:00-17:00\nZine Minha Pesquisa (ou como aprendi a parar de me preocupar e transformar meu trabalho de 10 páginas em um perzine) é um jeito divertido de transformar um trabalho acadêmico ou outro projeto em uma obra acessível que você pode compartilhar com quem você ama e seus inimigos íntimos. participe para garantir sua vaga !\nAulas e Colaborações da Biblioteca de Zines\nA Biblioteca de Zines esteve envolvida no apoio a várias aulas no mês passado, incluindo: Fundações Educacionais (Professora Natalia Ortiz), Ibéria Subterrânea (Professora Almudena Marin Cobos) e Aqui/Lá: Narrativas de Migrantes (Professora Duygu Ula). Nós também realizamos um workshop de zines--Aplicações em Clima & Sociedade -- em colaboração com os Professores Clarisa Diaz, Andrew Kruczkiewicz e Roop Singh.\nAlém disso, a Biblioteca de Zines sediou um evento para homenagear o legado de Jen Angel, ativista de mídia independente e zinester que morreu em decorrência de um assalto com agressão em fevereiro. Ela era anarquista, ativista de justiça social e padeira comunitária cuja vida, espírito e compromisso radical tocaram milhares de pessoas.",
+      "4": "Destaque do\nInstagram\n4\nConfira Dead Lesbian Syndrome, um zine no qual o autor Sam Trollo explora o tropo da \"lésbica morta\"--o fenômeno de que personagens gays na mídia não têm permissão para viver felizes para sempre.\nTrollo compartilha as ideias nocivas que o tropo perpetua e explora o que está em jogo para as gerações mais jovens de pessoas LGBTQ+ ao assistirem a essas representações de queiritude. Trollo também detalha as origens do tropo e os impactos que a ficção pulp lésbica teve nele.\n(Clique para abrir a postagem!)",
+      "5": "\"A gente tem um zine\npara isso!\"\nZines sobre...\nDRAG!\nNas Prateleiras\nPlanet Drag King por Edith Olivia (Zines E35d)\nEdith Olivia, autoproclamada \"namorada pervertida butch leezie\", enche seu zine com recortes, fotografias e ilustrações sobre identidade queer, sexualidade, drag kings, feminismo e gênero. Estão incluídos poemas, prosa e artigos sobre namorar e dormir com mulheres, heróis e ativistas queer, e se identificar como transgênero e/ou gênero queer. A edição dois traz poesias de outres colaboradores e uma lista de coisas sensuais. A edição três contém ilustrações feitas à mão.\nDos Arquivos\nSssy Btch por Ruby Voyager (Zines V69s)\nRuby L.L. Voyager escreve sobre sexo, capitalismo, kink, trauma, drag, relacionamentos sub/dom e feminilidade trans neste zine colado e cheio de texto. O zine contém reedições de escritos pessoais e artigos sobre gênero e sexualidade, além de recortes e ilustrações eróticas vintage. A edição 2 contém textos sobre essa \"abordagem animalesca ao gênero drag\" baseada em Los Angeles.\nClique aqui para AINDA MAIS zines sobre drag!",
+      "6": "Novos para Nós\nCabeçalhos de Assunto da\nBiblioteca do Congresso\n6\n• Estudantes universitários\n  fili-pino-americanos\n• Soberania alimentar\n• Hóquei\n• Funcionários de bibliotecas\n  minoritários\n• Conferência Nacional Conjunta\n  de Bibliotecários de Cor\n• Bebês prematuros\n• Richmond, Va.\n• São Petersburgo (Flórida)\n• Inverno",
+      "7": "[Número da página: 7]\nResenha de Zine\nSAFA ZINE: 2020\n(TRANS)PLANT\n(Zines C873s 2020)\nEste adorável zine de compilação da South Asian Feminism(s) Alliance contém arte visual, poemas e textos em prosa que pintam um retrato da experiência sul-asiática-americana.\nEsta edição é sobre a natureza e o meio ambiente, e cobre tópicos como justiça climática, racismo, sensualidade e degradação ambiental.\nEle inclui maquiagens inspiradas na Terra, várias colagens de fotos, uma obra de arte visual retratando uma mulher seminuamente enfrentando uma cobra, poemas e muito mais. Não deixe de conferir os outros zines deles também!!",
+      "8": "[Banner preto com texto branco] O que está trazendo alegria para a equipe da biblioteca de zines este mês?\n[Notas em estilo manuscrito em fundo rosa]\nfinalmente poder usar vestidos de novo!-- Alekhya\nbacchanal -- Alex\nnova temporada de Succession -- Claudia\nclima quente e uma sala de arquivos ensolarada às 9h -- Grace\ncolaborar com a Bibliotecária Pessoal Gina Levitan em uma reedição do Zine Minha Pesquisa enquanto faz compras no H-Mart -- Jenna\nsuccession voltando-- Nayla\nCréditos\n* Compilado por Alekhya Maram BC '25 & Jenna Freedman\n* Projetado por Nayla Delgado BC '24\n* Gráficos por Suze Myers BC '16 & Canva\n* Escrito e Publicado pela Barnard Zine Library em Nova York, NY 2023\nInscreva-se na nossa lista de avisos enviando um e-mail para zines@barnard.edu!"
+     }
+    }
+   }
+  },
+  "fr": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "[collage : BARNARD ZINE LIBRARY NEWSLETTER]\nAVRIL '23\nQui a peur de\nDrag Story Hour ?\n[dessin d'un ours portant des lunettes de soleil et une blouse de labo lisant UN ZINE SUPER COOL, tenant des ciseaux]\nSuivez-nous sur\nInstagram\n@barnardzinelibrary",
+      "2": "Cher·e Toi-\n2\nC'est enfin le Printemps !!! [dessin d'un soleil]\nJe suis en admiration devant le soleil, la verdure et l'ambiance générale de positivité qui se dégage de tout le monde que je connais -- c'est une différence tellement marquée et merveilleuse par rapport à la déprime de janvier et février. J'ai décidé de consacrer la lettre de ce mois-ci au Printemps et aux nombreuses joies qu'il apporte.\nCela dit, voici mes Printemps...\nFilms préférés\n• Emma (2020) : Avec sa magnifique palette de couleurs pastel, ses tenues incroyables, son humour percutant et son héroïne imparfaite mais charmante, l'adaptation par Autumn de Wilde du roman de Jane Austen Emma est le film de printemps *parfait*.\nChansons\n• Half Moon (Janis Joplin) : Half Moon est l'une de mes chansons préférées sur l'album incroyable Pearl de Janis Joplin. Elle est rafraîchissante, funky et fun, et tellement stimulante.\n• Kick It To Me (Sammy Rae & the Friends) : Une autre chanson funky pour le Printemps ! Kick It To Me est une chanson sur le fait de surmonter les moments difficiles, et l'enthousiasme contagieux de la chanteuse principale Sammy Rae ainsi que ses superbes vocaux en font un pur bonheur à écouter.\nActivités\n• Aller dans un café/librairie, prendre une bonne boisson et observer les gens ! (Je recommanderais de visiter Bluestockings ou Yu & Me Books !)\n• Pique-niques/balades dans le parc ! Claudia, notre formidable technicienne de zines, recommande de visiter le Brooklyn Botanic Garden pour voir les cerisiers en fleurs. Jetez un œil à Cherry Watch, le suivi des cerisiers en fleurs du BBG pour déterminer le meilleur moment pour visiter !\nJoyeux Printemps ! - Alekhya",
+      "3": "Événements\nà la Biblio de Zines\n3\nZines de photographie : Impressions cyanotypes\n14 avril 2023 de 13h00 à 15h00\nCe mois-ci, nous accueillons un atelier de zines de photographie dirigé par l'assistante de zines Grace Li (EC '24). Apprenez-en plus sur l'impression cyanotype, les photo-zines et la curation/séquençage d'images. Tout le matériel sera fourni. Assurez-vous de vous inscrire ici !\nFoire aux Zines Scholaztic !!!\n28 avril 2023 de 12h00 à 15h00\nLa Barnard Zine Library organise une foire aux zines académiques pour les affilié·es de Barnard et Columbia qui ont créé un zine pour un cours, ou pour n'importe quelle raison, au cours de l'année académique 2022/23. Les créateur·ices de zines échangeront, vendront et présenteront leur travail.\nZine My Research : Partie II !\n21 avril 2023 de 15h00 à 17h00\nZine My Research (ou comment j'ai appris à ne plus m'en faire et à transformer mon article de 10 pages en perzine) est une façon amusante de transformer un article académique ou un autre projet en une œuvre accessible que vous pouvez partager avec vos proches et vos frenemies. Rejoignez-nous pour réserver votre place !\nCours & Collaborations de la Biblio de Zines\nLa Biblio de Zines a contribué à soutenir plusieurs cours ce mois dernier, notamment : Educational Foundations (Professeure Natalia Ortiz), Underground Iberia (Professeure Almudena Marin Cobos), et Here/There: Migrant Narratives (Professeure Duygu Ula). Nous avons également animé un atelier de zines -- Applications in Climate & Society -- en collaboration avec les professeur·es Clarisa Diaz, Andrew Kruczkiewicz et Roop Singh.\nDe plus, la Biblio de Zines a accueilli un événement pour honorer l'héritage de Jen Angel, militante des médias indépendants et zinester décédée des suites d'une agression lors d'un vol en février. C'était une anarchiste, une militante pour la justice sociale et une boulangère communautaire dont la vie, l'esprit et l'engagement radical ont touché des milliers de personnes.",
+      "4": "À la une sur\nInstagram\n4\nDécouvrez Dead Lesbian Syndrome, un zine dans lequel l'auteur Sam Trollo explore le trope de la « lesbienne morte » -- le phénomène selon lequel les personnages gais dans les médias n'ont pas le droit de vivre heureux jusqu'à la fin des temps.\nTrollo partage les idées néfastes que ce trope perpétue et explore les enjeux pour les jeunes générations de personnes LGBTQ+ qui voient ces représentations de la queeritude. Trollo détaille également les origines du trope et les impacts qu'ont eus les pulps lesbiens sur celui-ci.\n(Cliquez pour ouvrir la publication !)",
+      "5": "\"On a un zine\npour ça !\"\nDes zines sur...\nLE DRAG !\nDans les Rayons\nPlanet Drag King par Edith Olivia (Zines E35d)\nEdith Olivia, autoproclamée \"copine perverse butch leezie\" remplit son zine de clip-arts, de photographies et d'illustrations sur l'identité queer, la sexualité, les drag kings, le féminisme et le genre. Sont inclus des poèmes, de la prose et des articles sur les rendez-vous galants et le fait de coucher avec des femmes, des héros et militants queer, et le fait de s'identifier comme transgenre et/ou genderqueer. Le deuxième numéro présente de la poésie d'autres contributeur·ices et une liste de choses sexy. Le troisième numéro contient des illustrations dessinées à la main.\nDes Archives\nSssy Btch par Ruby Voyager (Zines V69s)\nRuby L.L. Voyager écrit sur le sexe, le capitalisme, le BDSM, le traumatisme, le drag, les relations sub/dom et la féminité trans dans ce zine collégial et riche en texte. Le zine contient des rééditions d'écrits personnels et d'articles sur le genre et la sexualité, ainsi que des clip-arts et des illustrations érotiques vintage. Le numéro 2 contient des écrits sur cette \"approche animaliste du genre drag\" originaire de Los Angeles.\nCliquez ici pour ENCORE PLUS de zines sur le drag !",
+      "6": "Nouveaux\nSujets de la\nLibrary of Congress\n6\n• Étudiant·es d'université amérindien·nes des Philippines\n• Souveraineté alimentaire\n• Hockey\n• Employé·es de bibliothèque minoritaires\n• Conférence nationale conjointe des bibliothécaires de couleur\n• Nourrissons prématurés\n• Richmond, Va.\n• Saint-Pétersbourg (Floride)\n• Hiver",
+      "7": "[Numéro de page : 7]\nCritique de Zine\nSAFA ZINE : 2020\n(TRANS)PLANT\n(Zines C873s 2020)\nCe charmant zine de compilation par la South Asian Feminism(s) Alliance contient de l'art visuel, des poèmes et des morceaux de prose qui dressent un portrait de l'expérience sud-asiatique-américaine.\nCe numéro traite de la nature et de l'environnement, et aborde des sujets tels que la justice climatique, le racisme, la sensualité et la dégradation environnementale.\nIl comprend des looks de maquillage inspirés de la Terre, plusieurs photo-collages, une œuvre d'art visuel représentant une femme semi-nue affrontant un serpent, des poèmes et plus encore. N'oubliez pas de jeter un œil à leurs autres zines également !!",
+      "8": "[Bannière noire avec texte blanc] Qu'est-ce qui apporte de la joie au personnel de la bibliothèque de zines ce mois-ci ?\n[Notes de style manuscrit sur fond rose]\nle fait de pouvoir enfin porter des robes à nouveau ! -- Alekhya\nbacchanal -- Alex\nla nouvelle saison de Succession -- Claudia\nle temps chaud et un local d'archives ensoleillé à 9h -- Grace\ncollaborer avec la bibliothécaire personnelle Gina Levitan sur une reprise de Zine My Research tout en faisant ses courses chez H-Mart -- Jenna\nsuccession qui revient -- Nayla\nCrédits\n* Compilé par Alekhya Maram BC '25 & Jenna Freedman\n* Conçu par Nayla Delgado BC '24\n* Graphismes par Suze Myers BC '16 & Canva\n* Rédigé et publié par la Barnard Zine Library à New York, NY 2023\nInscrivez-vous à notre liste d'annonces en envoyant un e-mail à zines@barnard.edu !"
+     }
+    }
+   }
+  },
+  "de": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "[collage: BARNARD ZINE LIBRARY NEWSLETTER]\nAPRIL '23\nWer hat Angst vor Drag\nStory Hour?\n[drawing of a bear wearing sunglasses and a lab coat reading A RLY COOL ZINE, holding scissors]\nFolgt uns auf\nInstagram\n@barnardzinelibrary",
+      "2": "Liebe Alle-\n2\nEndlich ist es Frühling!!! [drawing of a sun]\nIch bin total hin und weg von dem Sonnenschein, dem Grün und der allgegenwärtigen Positivität, die alle ausstrahlen, die ich kenne – das ist ein so krasser und wunderbarer Unterschied zu dem Januar- & Februar-Blues. Ich habe beschlossen, den Brief dieses Monats dem Frühling und den vielen Freuden zu widmen, die er bringt.\nApropos, hier sind meine Lieblingssachen im Frühling...\nFilme\n• Emma (2020): Mit ihrer gorgeous Pastellfarbpalette, den unglaublich coolen Outfits, dem bissigen Humor und einer fehlerhaften, aber charmanten Heldin ist Autumn de Wildes Adaption von Jane Austens Emma der *perfekte* Frühlingsfilm.\nSongs\n• Half Moon (Janis Joplin): Half Moon ist einer meiner Lieblingssongs auf Janis Joplins genialem Album Pearl. Er ist erfrischend funky und macht Spaß, total belebend.\n• Kick It To Me (Sammy Rae & the Friends): Noch ein funkansteckender Song für den Frühling! Kick It To Me handelt davon, schlechte Zeiten hinter sich zu lassen, und Frontfrau Sammy Raes ansteckende Begeisterung und umwerfende Vocals machen es zu einer solchen Freude, zuzuhören.\nAktivitäten\n• In ein Café/einen Buchladen gehen, ein nice Getränk holen und Leute beobachten! (Ich würde empfehlen, bei Bluestockings oder Yu & Me Books vorbeizuschauen!)\n• Picknicks/Spaziergänge im Park! Claudia, unsere amazing Zine-Tech, empfiehlt einen Besuch im Brooklyn Botanic Garden, um die Kirschblüte in voller Pracht zu sehen. Checkt Cherry Watch, den Kirschblüten-Tracker des BBG, um den besten Zeitpunkt für den Besuch rauszufinden!\nHappy Spring! - Alekhya",
+      "3": "Events\n@ der Zine Lib\n3\nFotografie-Zines: Zyanotypie-Drucke\n14. April 2023 13:00-15:00 Uhr\nDiesen Monat veranstalten wir einen Fotografie-Zine-Workshop unter der Leitung von Zine-Assistentin Grace Li (EC '24). Lernt mehr über Zyanotypie-Druck, Foto-Zines und Image-Curation/Sequencing. Alle Materialien werden gestellt. Meldet euch unbedingt hier an!\nScholaztic Zine Fair!!!\n28. April 2023 12:00-15:00 Uhr\nDie Barnard Zine Library veranstaltet eine akademische Zine-Messe für Barnard- und Columbia-Angehörige, die im akademischen Jahr 2022/23 für eine Klasse oder aus irgendeinem anderen Grund ein Zine gemacht haben. Zine-Macher*innen tauschen, verkaufen und präsentieren ihre Arbeiten.\nZine My Research: Teil II!\n21. April 2023 15:00-17:00 Uhr\nZine My Research (oder wie ich lernte, mir keine Sorgen mehr zu machen und meine 10-seitige Arbeit in ein Perzine zu verwandeln) ist eine spaßige Art, ein akademisches Paper oder ein anderes Projekt in ein zugängliches Werk zu verwandeln, das ihr mit euren Lieben und Frenemies teilen könnt. Seid dabei, um euren Platz zu sichern!\nZine-Bibliothekskurse & Kollaborationen\nDie Zine-Bibliothek hat im vergangenen Monat mehrere Kurse unterstützt, darunter: Educational Foundations (Professorin Natalia Ortiz), Underground Iberia (Professorin Almudena Marin Cobos) und Here/There: Migrant Narratives (Professorin Duygu Ula). Außerdem haben wir in Zusammenarbeit mit den Professor*innen Clarisa Diaz, Andrew Kruczkiewicz und Roop Singh einen Zine-Workshop veranstaltet – Applications in Climate & Society.\nAußerdem veranstaltete die Zine-Bibliothek eine Veranstaltung zu Ehren von Jen Angel, einer unabhängigen Medienaktivistin und Zinester, die im Februar infolge eines Raubüberfalls starb. Sie war Anarchistin, Aktivistin für soziale Gerechtigkeit und Gemeinschaftsbäckerin, deren Leben, Geist und radikales Engagement Tausende von Menschen berührten.",
+      "4": "Instagram\nHighlight\n4\nCheckt Dead Lesbian Syndrome, ein Zine, in dem die Autorin Sam Trollo das „dead lesbian“-Trope erforscht – das Phänomen, dass queere Charaktere in Medien nicht glücklich bis ans Ende ihrer Tage leben dürfen.\nTrollo teilt die schädlichen Ideen, die das Trope aufrechterhält, und untersucht die Einsätze für jüngere Generationen von LGBTQ+ Menschen, die diese Repräsentationen von Queerness sehen. Trollo geht auch auf die Ursprünge des Tropes ein und welche Auswirkungen lesbische Groschenromane (Pulp Fiction) darauf hatten.\n(Zum Öffnen des Posts klicken!)",
+      "5": "\"Wir haben ein Zine\ndafür!\"\nZines über...\nDRAG!\nIn den Regalen\nPlanet Drag King von Edith Olivia (Zines E35d)\nEdith Olivia, selbsternannte „leezie butch pervert girlfriend“, füllt ihr Zine mit Cliparts, Fotos und Illustrationen über queere Identität, Sexualität, Drag Kings, Feminismus und Gender. Enthalten sind Gedichte, Prosa und Artikel über Dating und Sex mit Frauen, queere Held*innen und Aktivist*innen sowie die Identifizierung als transgender und/oder genderqueer. Ausgabe zwei enthält Poesie von anderen Mitwirkenden und eine Liste sexy Dinge. Ausgabe drei enthält handgezeichnete Illustrationen.\nAus den Archiven\nSssy Btch von Ruby Voyager (Zines V69s)\nRuby L.L. Voyager schreibt in diesem collagierten und textlastigen Zine über Sex, Kapitalismus, Kink, Trauma, Drag, Sub/Dom-Beziehungen und trans Femininität. Das Zine enthält Nachdrucke persönlicher Texte und Artikel über Gender und Sexualität sowie Cliparts und Vintage-Erotikillustrationen. Ausgabe 2 enthält Texte über diesen in Los Angeles ansässigen „animalistischen Ansatz zum Drag-Genre“.\nKlickt hier für NOCH MEHR Zines über Drag!",
+      "6": "Neu für uns\nLibrary of Congress\nSchlagworte\n6\n• Filipino-amerikanische\n  College-Studierende\n• Ernährungssouveränität\n• Eishockey\n• Minderheiten-Bibliotheksangestellte\n• National Joint Conference of\n  Librarians of Color\n• Frühgeborene\n• Richmond, Va.\n• Sankt Petersburg (Fla.)\n• Winter",
+      "7": "[Page number: 7]\nZine-Review\nSAFA ZINE: 2020\n(TRANS)PLANT\n(Zines C873s 2020)\nDieses lovely Kompilations-Zine der South Asian Feminism(s) Alliance enthält visuelle Kunst, Gedichte und Prosastücke, die ein Bild der südasiatisch-amerikanischen Erfahrung zeichnen.\nDiese Ausgabe dreht sich um Natur und Umwelt und behandelt Themen wie Klimagerechtigkeit, Rassismus, Sinnlichkeit und Umweltzerstörung.\nSie enthält Make-up-Looks, inspiriert von der Erde, mehrere Fotocollagen, ein visuelles Kunstwerk, das eine halbnackte Frau zeigt, die sich einer Schlange entgegenstellt, Gedichte und mehr. Checkt unbedingt auch ihre anderen Zines aus!!",
+      "8": "[Black banner with white text] Was dem Team der Zine-Bibliothek diesen Monat Freude bereitet?\n[Handwritten-style notes on pink background]\nendlich wieder Kleider tragen zu können! -- Alekhya\nbacchanal -- Alex\nneue Staffel von Succession -- Claudia\nwetter warm und ein sonniger Archiv-Arbeitsraum um 9 Uhr morgens -- Grace\ndie Zusammenarbeit mit Personal Librarian Gina Levitan an einer Neuauflage von Zine My Research beim Shoppen im H-Mart -- Jenna\nsuccession ist zurück -- Nayla\nCredits\n* Zusammengestellt von Alekhya Maram BC '25 & Jenna Freedman\n* Design von Nayla Delgado BC '24\n* Grafiken von Suze Myers BC '16 & Canva\n* Geschrieben & Veröffentlicht von der Barnard Zine Library in New York, NY 2023\nMeldet euch für unseren Ankündigungs-Verteiler an, indem ihr eine E-Mail an zines@barnard.edu schickt!"
+     }
+    }
+   }
+  },
+  "it": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "[collage: BARNARD ZINE LIBRARY NEWSLETTER]\nAPRIL '23\nWho's afraid of Drag\nStory Hour?\n[drawing of a bear wearing sunglasses and a lab coat reading A RLY COOL ZINE, holding scissors]\nFollow us on\nInstagram\n@barnardzinelibrary",
+      "2": "Dear You-\n2\nIt's finally Spring!!! [drawing of a sun]\nI've been in awe of the sunshine, greenery, and general air of positivity radiating from everyone I know--it's such a marked and wonderful difference from the January & February Blues. I've decided to dedicate this month's letter to Spring and the many joys it brings.\nWith that said, here are my favorite Spring...\nMovies\n• Emma (2020): With it's gorgeous pastel color palate, incredible outfits, incisive humor, and flawed but charming heroine, Autumn de Wilde's adaptation of Jane Austen's Emma is the *perfect* spring movie.\nSongs\n• Half Moon (Janis Joplin): Half Moon is one of my favorite songs on Janis Joplin's incredible album Pearl. It's refreshingly funky and fun, and so enlivening.\n• Kick It To Me (Sammy Rae & the Friends): Another funky song for Spring! Kick It To Me is a song about getting over bad times, and front-woman Sammy Rae's infectious enthusiasm and stunning vocals make it such a joy to listen to.\nActivities\n• Going to a cafe/bookstore, grabbing a nice drink, and people watching! (I would recommend visiting Bluestockings or Yu & Me Books!)\n• Picnics/walks in the park! Claudia, our amazing zine tech, recommends visiting the Brooklyn Botanic Garden to see the cherry blossoms in full bloom. Check out Cherry Watch, the BBG's cherry blossom tracker to determine the best time to visit!\nHappy Spring! - Alekhya",
+      "3": "Events\n@ the Zine Lib\n3\nPhotography Zines: Cyanotype Prints\nApril 14, 2023 1:00-3:00 PM\nThis month, we're hosting a photography zine workshop led by zine assistant Grace Li (EC '24). Learn about cyanotype printing, photo zines, and image curation/sequencing. All materials will be provided. Be sure to register here!\nScholaztic Zine Fair!!!\nApril 28, 2023 12:00-3:00 PM\nThe Barnard Zine Library is hosting an academic zine fair for Barnard and Columbia affiliates who made a zine for a class, or for any reason, during the 2022/23 academic year. Zine makers will trade, sell, and present their work.\nZine My Research: Part II!\nApril 21, 2023 3:00-5:00 PM\nZine My Research (or how I learned to stop worrying, and turn my 10-page paper into a perzine) is a fun way to transform an academic paper or other project into an accessible work you can share with your loved ones and frenemies. join to save your spot !\nZine Library Classes & Collaborations\nThe Zine Library was involved in supporting several classes this past month, including: Educational Foundations (Professor Natalia Ortiz), Underground Iberia (Professor Almudena Marin Cobos), and Here/There: Migrant Narratives (Professor Duygu Ula). We also ran a zine workshop--Applications in Climate & Society -- in collaboration with Professors Clarisa Diaz, Andrew Kruczkiewicz, & Roop Singh.\nIn addition, the Zine Library hosted an event to honor the legacy of Jen Angel, an independent media activist and zinester who died as a result of a robbery-assault in February. She was an anarchist, social justice activist, and a community baker whose life, spirit, and radical commitment touched thousands of people.",
+      "4": "Instagram\nHighlight\n4\nCheck out Dead Lesbian Syndrome, a zine in which author Sam Trollo explores the \"dead lesbian\" trope--the phenomenon that gay characters in media aren't allowed to live happily ever after.\nTrollo shares the harmful ideas that the trope perpetuates and explores the stakes for the younger generations of LGBTQ+ people viewing these representations of queerness. Trollo also details the origins of the trope and the impacts that lesbian pulp fiction had on it.\n(Click to open post!)",
+      "5": "\"We've got a zine\nfor that! \"\nZines on...\nDRAG!\nIn the Stacks\nPlanet Drag King by Edith Olivia (Zines E35d)\nEdith Olivia, self-proclaimed \"leezie butch pervert girlfriend\" fills her zine with clip art, photographs, and illustrations about queer identity, sexuality, drag kings, feminism, and gender. Included are poems, prose, and articles about dating and sleeping with women, queer heroes and activists, and identifying as transgender and/or genderqueer. Issue two features poetry from other contributors and a list of sexy things. Issue three contains hand-drawn illustrations.\nFrom the Archives\nSssy Btch by Ruby Voyager (Zines V69s)\nRuby L.L. Voyager writes about sex, capitalism, kink, trauma, drag, sub/dom relationships, and trans femininity in this collaged and text-heavy zine. The zine contains reprints of personal writing and articles about gender and sexuality, as well as clip art and vintage erotic illustrations. Issue 2 contains writing about this Los Angeles-based \"animalistic approach to the drag genre.\"\nClick here for EVEN MORE zines on drag!",
+      "6": "New-to-Us\nLibrary of Congress\nSubject Headings\n6\n• Filipino American college\n  students\n• Food sovereignty\n• Hockey\n• Minority library employees\n• National Joint Conference of\n  Librarians of Color\n• Premature infants\n• Richmond, Va.\n• Saint Petersburg (Fla.)\n• Winter",
+      "7": "[Numero di pagina: 7]\nZine Review\nSAFA ZINE: 2020\n(TRANS)PLANT\n(Zines C873s 2020)\nThis lovely compilation zine by the South Asian Feminism(s) Alliance contains visual art, poems, and prose pieces that paint a picture of the South Asian-American experience.\nThis issue is about nature and the environment, and covers topics such as climate justice, racism, sensuality, and environmental degradation.\nIt includes make-up looks inspired by Earth, several photo-collages, a visual art piece depicting a semi-nude woman facing off a snake, poems, and more. Be sure to check out their other zines as well!!",
+      "8": "[Striscia nera con testo bianco] What's bringing the zine library staff joy this month?\n[Note in stile manoscritto su sfondo rosa]\nfinally being able to wear dresses again!-- Alekhya\nbacchanal -- Alex\nnew season of Succession -- Claudia\nwarm weather and a sunny archive workroom at 9am -- Grace\ncollaborating with Personal Librarian Gina Levitan on a Zine My Research reprise while shopping at H-Mart -- Jenna\nsuccession coming back-- Nayla\nCredits\n* Compiled by Alekhya Maram BC '25 & Jenna Freedman\n* Designed by Nayla Delgado BC '24\n* Graphics by Suze Myers BC '16 & Canva\n* Written & Published by the Barnard Zine Library in New York, NY 2023\nSign up for our announcements list by emailing zines@barnard.edu!"
+     }
+    }
+   }
+  },
+  "ja": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "[コラージュ: BARNARD ZINE LIBRARY NEWSLETTER]\n2023年4月号\nドラッグ・ストーリー・アワーを\n恐れるのは誰だ？\n[サングラスと白衣を着て「A RLY COOL ZINE」を読みながらハサミを持っているクマのイラスト]\nInstagramをフォローしてね\n@barnardzinelibrary",
+      "2": "やあ！\n2\nやっと春になった！！！[太陽のイラスト]\n日差し、緑、そして知人たちから溢れ出るポジティブな空気に圧倒されっぱなし。1月と2月のブルーな気分から、めちゃくちゃ素敵にがらっと変わったよね。今月のレターは、春と、春がもたらすたくさんの喜びをテーマにすることにした。\nというわけで、私のお気に入りの春の……\n映画\n• エマ（2020）：極上のパステルカラーのパレット、信じられないほど素敵な衣装、痛烈なユーモア、そして欠点はありつつも魅力的な主人公、オータム・デ・ワイルドによるジェーン・オースティンの『エマ』の映画化は、まさに*完璧*な春の映画。\n曲\n• ハーフ・ムーン（ジャニス・ジョップリン）：ハーフ・ムーンは、ジャニス・ジョップリンの最高なアルバム『パール』の中でもお気に入りの曲の一つ。最高にファンキーで楽しくて、すごく元気が出る。\n• キック・イット・トゥ・ミー（サミー・レイ＆ザ・フレンズ）：春にぴったりのもう一つのファンキーな曲！キック・イット・トゥ・ミーは、つらい時期を乗り越える歌で、フロントウーマンのサミー・レイの感染力のある熱量と圧倒的なボーカルのおかげで、聴いていてめちゃくちゃ楽しい。\nアクティビティ\n• カフェや本屋さんに行って、美味しい飲み物を買って、人間観察！ （ブルーストッキングスやユー＆ミー・ブックスに行くのがおすすめ！）\n• ピクニックや公園での散歩！私たちのすてきなジン・テックのクラウディアは、ブルックリン植物園に行って満開の桜を見ることをおすすめしてる。BBGの桜チェッカー「チェリー・ウォッチ」をチェックして、最高の訪問時期を決めよう！\nハッピー・スプリング！ - アレキヤ",
+      "3": "イベント\n@ ザイン・リブ\n3\n写真ジン：サイアノタイプ・プリント\n2023年4月14日 午後1:00〜3:00\n今月は、ジン・アシスタントのグレース・リー（EC '24）がリードする写真ジンのワークショップを開催します。サイアノタイプ印刷、フォトジン、画像のキュレーション／シーケンスについて学びましょう。材料はすべて用意されています。こちらからの登録をお忘れなく！\nホラズティック・ジン・フェア！！！\n2023年4月28日 午後12:00〜3:00\nバーナード・ジン・ライブラリーは、2022/23学年度に授業のため、あるいはどんな理由であれジンを作ったバーナードおよびコロンビアの系列会社を対象とした、アカデミック・ジン・フェアを開催します。ジン製作者たちが作品のトレード、販売、発表を行います。\nジン・マイ・リサーチ：パートII！\n2023年4月21日 午後3:00〜5:00\nジン・マイ・リサーチ（または、私が心配するのをいかにしてやめ、10ページの論文をパージンに変えたか）は、学術論文やその他のプロジェクトを、愛する人たちやフレネミーと共有できるアクセスしやすい作品へと変身させる楽しい方法です。参加して自分の席をキープしよう！\nジン・ライブラリーの授業＆コラボレーション\nジン・ライブラリーは、先月、以下のクラスを含むいくつかの授業をサポートしました：教育基礎論（ナタリア・オルティス教授）、アンダーグラウンド・イベリア（アルムデナ・マリン・コボス教授）、ここ／あそこ：移民の語り（ドゥイグル・ウラ教授）。また、クラリサ・ディアス教授、アンドリュー・クルチキェビッチ教授、ループ・シン教授とのコラボレーションによるジン・ワークショップ――気候と社会における応用――も実施しました。\nさらに、ジン・ライブラリーは、2月に強盗暴行の結果亡くなった独立系メディアの活動家でジン作家のジェン・エンジェルの功績を称えるイベントを開催しました。彼女は無政府主義者、社会正義の活動家であり、その人生、精神、ラディカルな献身が何千もの人々に触れたコミュニティ・ベイカーでした。",
+      "4": "Instagram\nハイライト\n4\n『デッド・レズビアン・シンドローム』をチェック。著者のサム・トロロが「デッド・レズビアン」のトロップ――メディア内のゲイのキャラクターがハッピーエンドを許されないという現象――を探求しているジン。\nトロロは、そのトロップが永続させている有害なアイデアを共有し、このクィア性の表現を目撃するLGBTQ+の人々の若い世代にとっての賭け金を探求している。また、トロロはそのトロップの起源や、レズビアンのパルプ小説がそれに与えた影響についても詳しく述べている。\n（クリックして投稿を開く！）",
+      "5": "「それにぴったりの\nジンがあるよ！」\nジン特集…\nドラッグ！\n書架より\nエディス・オリヴィア著『プラネット・ドラッグ・キング』（Zines E35d）\n自称「レジーなブッチの変態ガールフレンド」であるエディス・オリヴィアは、クィアのアイデンティティ、セクシュアリティ、ドラッグキング、フェミニズム、ジェンダーに関するクリップアート、写真、イラストでジンを埋め尽くしている。女性とのデートや寝ることについての詩や散文、記事、クィアの英雄や活動家、トランスジェンダーおよび／またはジェンダー・クィアとしてのアイデンティティについての内容が含まれている。第2号には他の寄稿者による詩とセクシーなもののリストが掲載されている。第3号には手描きのイラストが含まれている。\nアーカイブより\nルビー・ボイジャー著『スッシー・ビッチ』（Zines V69s）\nルビー・L・L・ボイジャーは、このコラージュとテキストが詰まったジンの中で、セックス、資本主義、キンク、トラウマ、ドラッグ、サブ／ドムの関係、そしてトランスのフェミニニティについて書いている。ジンには、個人的な文章やジェンダーとセクシュアリティに関する記事の再録のほか、クリップアートやヴィンテージのエロティックなイラストが含まれている。第2号には、このロサンゼルスを拠点とする「ドラッグのジャンルに対する動物的なアプローチ」についての文章が掲載されている。\nドラッグに関するさらなるジンを見るにはここをクリック！",
+      "6": "新着\nアメリカ議会図書館\n件名標目\n6\n• フィリピン系アメリカ人の大学生\n• 食糧主権\n• ホッケー\n• 少数派の図書館従業員\n• 全米有色人種図書館員会議\n• 未熟児\n• バージニア州リッチモンド\n• フロリダ州セントピーターズバーグ\n• 冬",
+      "7": "[ページ番号: 7]\nジン・レビュー\nサファ・ジン：2020年\n（トランス）プラント\n（Zines C873s 2020）\n南アジア・フェミニズムズ・アライアンスによるこの愛らしいコンピレーション・ジンには、南アジア系アメリカ人の経験を描き出すビジュアルアート、詩、散文が収められています。\nこの号は自然と環境をテーマにしており、気候正義、人種差別、官能性、環境破壊などのトピックを取り上げています。\n地球にインスパイアされたメイクのルック、いくつかのフォトコラージュ、ヘビに向き合うセミヌードの女性を描いたビジュアルアート作品、詩などが含まれています。彼らの他のジンもぜひチェックしてみてください！！",
+      "8": "[白い文字が入った黒いバナー] 今月、ジン・ライブラリーのスタッフに喜びをもたらしているものは？\n[ピンクの背景の手書き風ノート]\nまたワンピースが着られるようになったこと！――アレキヤ\nバッカナール――アレックス\n『サクセッション』の新シーズン――クラウディア\n暖かい気候と午前9時の日の当たるアーカイブ作業部屋――グレース\nHマートで買い物しながらパーソナル・ライブラリーのジーナ・レヴィタンと『ジン・マイ・リサーチ』の再演でコラボすること――ジェナ\nサクセッションの復活――ナイラ\nクレジット\n* 編者：アレキヤ・マラム BC '25 ＆ ジェナ・フリードマン\n* デザイン：ナイラ・デルガド BC '24\n* グラフィック：スーズ・マイアーズ BC '16 ＆ カンバ\n* 執筆・発行：ニューヨーク州ニューヨークのバーナード・ジン・ライブラリー 2023年\nzines@barnard.eduにメールを送ってアナウンスメント・リストに登録しよう！"
+     }
+    }
+   }
+  },
+  "zh": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "[collage: BARNARD ZINE LIBRARY NEWSLETTER]\nAPRIL '23\n谁怕变装\n故事时间？\n[drawing of a bear wearing sunglasses and a lab coat reading A RLY COOL ZINE, holding scissors]\n快来关注我们的\nInstagram\n@barnardzinelibrary",
+      "2": "致你——\n2\n终于迎来春天啦！！！ [drawing of a sun]\n我一直对阳光、绿意，以及我认识的每个人身上散发出的那种满满的积极气息赞叹不已——这跟一月和二月的忧郁情绪比起来，简直是天壤之别，太美妙了。我决定把本月的信献给春天以及它带来的种种快乐。\n话虽如此，以下是我最喜欢的春季……\n电影\n• 艾玛 (2020)：凭借华丽的粉彩色调、不可思议的服装、犀利的幽默，以及虽有缺点但迷人的女主角，奥黛姆·德·维尔德对简·奥斯汀《艾玛》的改编绝对是*完美*的春季电影。\n歌曲\n• 半月 (珍妮·乔普林)：《半月》是我在珍妮·乔普林不可思议的专辑《珍珠》中最喜欢的歌曲之一。它清新动感又好玩，超级振奋人心。\n• 对我放马过来 (萨米·雷与朋友乐队)：又一首适合春天的放克风歌曲！《M15》是一首关于走出低谷的歌，主唱萨米·雷那极具感染力的热情和惊艳的嗓音让听歌变成了一种纯粹的享受。\n活动\n• 去咖啡馆/书店，买杯好喝的饮料，然后看人来人往！（我推荐去 Bluestockings 或者是 Yu & Me Books！）\n• 去公园野餐/散步！克劳迪娅，我们超棒的zine技术员，建议去布鲁克林植物园看盛开的樱花。来看看 BBG 的樱花追踪器 Cherry Watch，挑个最佳时间去吧！\n春天快乐！- 阿莱克娅",
+      "3": "活动\n@ 杂志图书馆\n3\n摄影Zine：蓝晒印相\n2023年4月14日 下午1:00-3:00\n本月，我们将举办一场由zine助理格蕾丝·李（EC '24）主讲的摄影zine工作坊。了解蓝晒印相、照片zine以及图片策划/排版。所有材料均会提供。务必在此注册！\nScholaztic Zine 市集！！！\n2023年4月28日 下午12:00-3:00\n巴纳德Zine图书馆正在为在 2022/23 学年期间因课程或任何原因制作了zine的巴纳德和哥伦比亚大学联属成员举办一场学术zine市集。Zine创作者们将交换、出售和展示他们的作品。\n把我的研究做成Zine：第二部分！\n2023年4月21日 下午3:00-5:00\n把我的研究做成Zine（或者我如何学会不再焦虑并把我的10页论文变成个人zine）是将学术论文或其他项目转化为易于理解的作品的有趣方式，你可以与挚爱和相爱相杀的对头们分享。快来加入以保留你的名额！\nZine图书馆课程与合作\n过去的一个月里，Zine图书馆参与支持了好几门课程，包括：教育基础（娜塔莉亚·奥尔蒂斯教授）、地下伊比利亚（阿尔穆德纳·马林·科博斯教授），以及此地/彼地：移民叙事（杜伊古·乌拉教授）。我们还与克拉丽莎·迪亚兹、安德鲁·克鲁奇凯维奇和鲁普·辛格教授合作，举办了一个zine工作坊——气候与社会的应。\n此外，Zine图书馆举办了一场活动，以纪念独立媒体活动家兼zinester詹·安杰尔的遗志，她在二月份的一次抢劫袭击中不幸身亡。她是一名无政府主义者、社会正义活动家和社区面包师，她的一生、精神和激进的奉献精神触动了成千上万的人。",
+      "4": "Instagram\n精选\n4\n来看看《死去的男同性恋综合症》，这是一本zine，作者萨姆·特罗洛在其中探讨了“死去的男同性恋”这个老梗——即媒体中的同性恋角色不被允许获得幸福美满结局的现象。\n特罗洛分享了这个老梗延续下来的有害观念，并探讨了年轻一代 LGBTQ+ 人群在观看这些酷儿形象时的利害关系。特罗洛还详细阐述了该老梗的起源以及女同性恋通俗小说对它的影响。\n（点击打开帖子！）",
+      "5": "\"我们有相关\n的zine！\"\n关于……\n变装的Zine！\n书架上\nEdith Olivia 的《Planet Drag King》（Zines E35d）\nEdith Olivia 自称为“leezie butch pervert girlfriend”（利兹系酷儿变态女朋友），她的zine里塞满了关于酷儿身份、性欲、变装国王、女权主义和性别的剪贴画、照片和插图。其中包含诗歌、散文，以及关于和女性约会及上床、酷儿英雄与活动家，以及认同为跨性别者和/或性别酷儿的文章。第二期收录了其他投稿人的诗歌和一份性感事物清单。第三期包含手绘插图。\n档案室\nRuby Voyager 的《Sssy Btch》（Zines V69s）\nRuby L.L. Voyager 在这本拼贴且文字密集的zine中撰写了关于性、资本主义、重口味、创伤、变装、s/m关系和跨性别女性气质的内容。该zine包含个人文章的重印版以及关于性别和性别的文章，还有剪贴画和复古情色插图。第二期包含关于这种总部位于洛杉矶的“对变装流派的动物性方”的文章。\n点击此处获取更多关于变装的zine！",
+      "6": "我们新增的\n国会图书馆\n主题词\n6\n• 菲律宾裔美国大学生\n• 食品主权\n• 曲棍球\n• 少数族裔图书馆员工\n• 全国多元文化图书馆员联合会议\n• 早产儿\n• 弗吉尼亚州里士满\n• 圣彼得堡（佛罗里达州）\n• 冬季",
+      "7": "[Page number: 7]\nZine 评论\nSAFA ZINE: 2020\n(TRANS)PLANT\n(Zines C873s 2020)\n这本由南亚女性主义者联盟（South Asian Feminism(s) Alliance）推出的可爱合集zine包含了视觉艺术、诗歌和散文作品，勾勒出南亚裔美国人的经历。\n这一期关乎自然和环境，涵盖了气候正义、种族主义、感官体验和环境退化等主题。\n它包括受地球启发的妆容、几幅照片拼贴画、一幅描绘半裸女子与蛇对峙的视觉艺术作品、诗歌等等。千万别错过他们的其他zine！！",
+      "8": "[Black banner with white text] 本月是什么让zine图书馆的工作人员感到快乐？\n[Handwritten-style notes on pink background]\n终于又能穿裙子了！——阿莱克娅\nbacchanal 音乐节 —— 亚历克斯\n《继承之战》新一季 —— 克劳迪娅\n温暖的天气和早上9点阳光灿烂的档案室工作室 —— 格蕾丝\n与个人图书馆员吉娜·莱维坦合作重现“把我的研究做成Zine”，同时在 H-Mart 购物 —— 珍娜\n《继承之战》回归 —— 内拉\n致谢\n* 由 Alekhya Maram BC '25 & Jenna Freedman 汇编\n* 由 Nayla Delgado BC '24 设计\n* 图形由 Suze Myers BC '16 & Canva 提供\n* 由纽约巴纳德 Zine 图书馆于 2023 年撰写并出版\n发送电子邮件至 zines@barnard.edu 注册我们的公告列表！"
+     }
+    }
+   }
+  },
+  "ko": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "[콜라주: 바너드 진 라이브러리 뉴스레터]\n23년 4월\n드래그 스토리 아워가\n두렵니?\n[선글라스와 연구 가운을 입고 A RLY COOL ZINE을 읽으며 가위를 든 곰 그림]\n인스타그램에서\n팔로우하기\n@barnardzinelibrary",
+      "2": "안녕 너에게-\n2\n드디어 봄이야!!! [태양 그림]\n햇살, 초록빛, 그리고 내가 아는 모든 이들에게서 뿜어져 나오는 전반적인 긍정의 기운에 감탄하고 있어—1월과 2월의 우울증과는 엄청나고 멋지게 다른 모습이지. 이번 달 편지는 봄과 봄이 가져다주는 수많은 기쁨에 바치기로 했어.\n그렇다는 말이고, 내 최애 봄...\n영화\n• 엠마 (2020): 화려한 파스텔톤 색감, 엄청난 의상, 날카로운 유머, 결점은 있지만 매력적인 주인공까지, 오토 드 와일드가 각색한 제인 오스틴의 엠마는 *완벽한* 봄 영화야.\n노래\n• 하프 문 (재니스 조플린): 하프 문은 재니스 조플린의 엄청난 앨범 Pearl에 수록된 내가 제일 좋아하는 곡 중 하나야. 상큼하게 펑키하고 재미있으며, 정말 활기를 북돋아 주지.\n• 킥 잇 투 미 (새미 레이 & 더 프렌즈): 봄을 위한 또 다른 펑키한 노래! 킥 잇 투 미는 나쁜 시절을 극복하는 것에 관한 노래인데, 프론트우먼 새미 레이의 전염성 있는 열정과 놀라운 보컬 덕분에 듣는 것만으로도 너무 즐거워.\n활동\n• 카페나 서점에 가서, 맛있는 음료를 사고, 사람 구경하기! (블루스타킹스나 유 & 미 북스를 방문하는 걸 추천해!)\n• 공원에서 피크닉/산책하기! 우리의 멋진 진 테크니션인 클라우디아가 만개한 벚꽃을 보러 브루클린 식물원에 방문하는 걸 추천했어. 방문하기 가장 좋은 시기를 알기 위해 BBG의 벚꽃 트래커인 체리 워치를 확인해 봐!\n행복한 봄 보내! - 알렉히야",
+      "3": "이벤트\n진 도서관에서\n3\n사진 진: 시아노타이프 프린트\n2023년 4월 14일 오후 1:00-3:00\n이번 달에는 진 어시스턴트 그레이스 리(EC '24)가 이끄는 사진 진 워크숍을 개최해. 시아노타이프 프린팅, 포토 진, 그리고 이미지 큐레이션/시퀀싱에 대해 배워보자. 모든 재료는 제공될 거야. 여기서 꼭 신청해!\n숄래스틱 진 페어!!!\n2023년 4월 28일 오후 12:00-3:00\n바너드 진 라이브러리는 2022/23 학년도 동안 수업을 위해, 또는 어떤 이유로든 진을 만든 바너드 및 컬럼비아 소속원들을 위한 아카데믹 진 페어를 개최합니다. 진 제작자들이 서로의 작품을 교환, 판매, 발표할 거야.\n내 연구를 진으로: 파트 II!\n2023년 4월 21일 오후 3:00-5:00\n내 연구를 진으로 (혹은 내가 어떻게 걱정을 떨쳐내고 10페이지짜리 리포트를 퍼진으로 바꿨는가)는 학술 논문이나 기타 프로젝트를 사랑하는 이들과 앙숙들에게 공유할 수 있는 접근하기 쉬운 작품으로 변환하는 재미있는 방법이야. 자리를 예약하려면 참여해 !\n진 라이브러리 수업 & 협업\n진 라이브러리는 지난달에 다음과 같은 여러 수업을 지원했어: 교육 기초 (나탈리아 오르티스 교수), 언더그라운드 이베리아 (알무데나 마린 코보스 교수), 그리고 여기/저기: 이주민 서사 (두이구 울라 교수). 또한 클라리사 디아즈, 앤드루 크루치키비치, Roop Singh 교수들과 협업하여 '기후 및 사회에서의 응용' 진 워크숍도 진행했어.\n게다가 진 라이브러리는 2월에 강도 폭행 사건으로 사망한 독립 미디어 활동가이자 진스터인 젠 엔젤의 업적을 기리기 위한 행사를 개최했어. 그녀는 아나키스트, 사회 정의 활동가, 그리고 그녀의 삶, 정신, 그리고 급진적 헌신으로 수천 명의 사람들에게 감동을 준 지역사회 제빵사였어.",
+      "4": "인스타그램\n하이라이트\n4\n저자 샘 트롤로가 미디어 속 게이 캐릭터들이 해피엔딩을 맞이할 수 없다는 현상인 \"죽은 레즈비언\" 클리셰를 탐구하는 진, 죽은 레즈비언 증후군을 확인해 봐.\n트롤로는 이 클리셰가 영속화하는 해로운 아이디어를 공유하고, 퀴어니즘의 이러한 재현을 지켜보는 젊은 세대 LGBTQ+ 사람들에게 걸린 판돈을 탐구해. 트롤로는 또한 이 클리셰의 기원과 레즈비언 펄프 픽션이 그것에 미친 영향들을 자세히 설명해.\n(게시물을 열려면 클릭!)",
+      "5": "\"그에 딱 맞는\n진이 있어요!\"\n진 추천...\n드래그!\n서가에서\n에디스 올리비아의 플래닛 드래그 킹 (Zines E35d)\n자칭 \"리이지 부치 변태 여자친구\"인 에디스 올리비아는 퀴어 정체성, 섹슈얼리티, 드래그 킹, 페미니즘, 그리고 젠더에 관한 클립아트, 사진, 삽화로 그녀의 진을 채워 넣었어. 여성과의 데이트 및 잠자리, 퀴어 영웅과 활동가, 트랜스젠더 및/또는 젠더퀘어 정체성에 관한 시, 산문, 기사들이 포함되어 있어. 2호에는 다른 기고가들의 시와 섹시한 것들의 목록이 실려 있어. 3호에는 직접 그린 삽화들이 들어있어.\n아카이브에서\n루비 보이저의 스시 비치 (Zines V69s)\n루비 L.L. 보이저는 이 콜라주되고 텍스트가 가득한 진에서 섹스, 자본주의,  kink, 트라우마, 드래그, 서브/돔 관계, 그리고 트랜스 여성성에 대해 써 내려갔어. 이 진에는 젠더와 섹슈얼리티에 관한 개인적인 글과 기사의 재인쇄본뿐만 아니라 클립아트와 빈티지 에로틱 일러스트레이션이 담겨 있어. 2호에는 로스앤젤레스를 기반으로 한 이 \"드래그 장르에 대한 동물적 접근법\"에 대한 글이 포함되어 있어.\n드래그에 관한 훨씬 더 많은 진을 보려면 여기를 클릭하세요!",
+      "6": "새로 도입된\n미의회도서관\n주제어\n6\n• 필리핀계 미국인 대학생\n• 식량 주권\n• 하키\n• 소수계 도서관 직원\n• 전미 유색인종 도서관인 연합회\n• 미숙아\n• 버지니아주 리치먼드\n• 세인트피터즈버그 (플로리다주)\n• 겨울",
+      "7": "[페이지 번호: 7]\n진 리뷰\n사파 진: 2020\n(TRANS)PLANT\n(Zines C873s 2020)\n남아시아 페미니즘 연합(South Asian Feminism(s) Alliance)이 만든 이 사랑스러운 컴필레이션 진에는 남아시아계 미국인의 경험을 그려내는 시각 예술, 시, 그리고 산문 작품들이 담겨 있어.\n이번 호는 자연과 환경에 관한 것으로, 기후 정의, 인종차별, 관능미, 그리고 환경 파괴 같은 주제들을 다루고 있어.\n지구에서 영감을 받은 메이크업 룩, 여러 장의 포토 콜라주, 뱀에 맞서는 준노출 상태의 여성을 묘사한 시각 예술 작품, 시 등이 포함되어 있어. 그들의 다른 진들도 꼭 확인해 봐!!",
+      "8": "[흰색 글씨가 적힌 검은색 배너] 이번 달 진 도서관 스태프들에게 기쁨을 주는 것은?\n[분홍색 배경의 손글씨 스타일 메모]\n드디어 원피스를 다시 입을 수 있게 된 것!-- 알렉히야\n바카날 -- 알렉스\n석세션 새 시즌 -- 클라우디아\n따뜻한 날씨와 오전 9시의 햇살 가득한 아카이브 작업실 -- 그레이스\nH마트에서 장을 보면서 퍼스널 사서 지나 레비탄과 '내 연구를 진으로' 리프라이즈를 협업하는 것 -- 제나\n석세션이 돌아오는 것-- 나일라\n크레딧\n* 엮은이: 알렉히야 마람 BC '25 & 제나 프리드먼\n* 디자인: 나일라 델가도 BC '24\n* 그래픽: 수제 마이어스 BC '16 & 캔바\n* 작성 및 발행: 뉴욕주 뉴욕 바너드 진 라이브러리 2023\nzines@barnard.edu로 이메일을 보내 공지 메일링 리스트에 가입하세요!"
+     }
+    }
+   }
+  },
+  "ar": {
+   "parts": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   ],
+   "done": {
+    "0": {
+     "texts": {
+      "1": "[قصاصة فنية: نشرة مكتبة زاين بارنارد]\nأبريل '23\nمن خايف من ساعة\nقصص الدراج؟\n[رسم لدب يرتدي نظارات شمسية ومعطف مختبر وهو يقرأ زايناً كول قوي، ويحمل مقصاً]\nتابعونا على\nإنستغرام\n@barnardzinelibrary",
+      "2": "عزيزي القارئ-\n2\nأخيراً جا الربيع!!! [رسم لشمس]\nأنا منبهرة بالشمس، والخضرة، وجو الإيجابية العام اللي طالع من كل حد أعرفه--فرق كبير وحلو أوي عن كآبة يناير وفبراير. قررت أخصص رسالة الشهر ده للربيع والبهجة الكثيرة اللي بيجيبها.\nوبما إن الكلام جاب بعضه، دي مفضلاتي الربيعية...\nالأفلام\n• إيما (2020): بألوانه الباستيل الرهيبة، وملابسه الخرافية، وفكاهته اللاذعة، وبطلته اللي فيها عيوب بس ساحرة، اقتباس أوتوم دي وايلد لرواية جين أوستن إيما هو فيلم الربيع *المثالي*.\nالأغاني\n• هاف مون (جانيس جوبلين): هاف مون واحدة من أغاني المفضلة عندي في ألبوم جانيس جوبلين الخرافي بيرل. منعشة، فنانة، ومبهجة جداً، وبتديك طاقة حيوية.\n• كيك إيت تو مي (سامي راي آند ذا فريندز): أغنية تانية فنانة للربيع! كيك إيت تو مي بتتكلم عن تجاوز الأوقات الصعبة، وحماس فرونت-وومان سامي راي المعدي وصوتها الرهيب بيخلي سماعها متعة حقيقية.\nالأنشطة\n• نروح مقهى أو مكتبة، نشرب مشروب حلو، ونتفرج على الناس! (أنصح بزيارة بلستوكينجز أو يو آند مي بوكس!)\n• نزهات وتمشيات في الحديقة! كلوديا، فنية الزاين الرهيبة بتاعتنا، بتنصح بزيارة حديقة بروكلين النباتية عشان تشوفوا أزهار الكرز وهي متفتحة على الآخر. شيكوا على تشيري واتش، متعقب أزهار الكرز في بي بي جي عشان تعرفوا أحسن وقت تزوروا فيه!\nعيد ربيع سعيد! - أليخيا",
+      "3": "الفعاليات\nفي مكتبة الزاين\n3\nزاينات التصوير الفوتوغرافي: مطبوعات السيانوتييب\n14 أبريل 2023 1:00-3:00 عصراً\nالشهر ده، بنستضيف ورشة عمل لزاينات التصوير الفوتوغرافي بتقودها مساعدة الزاين غريس لي (إي سي '24). اتعلموا عن طباعة السيانوتييب، زاينات الصور، وتنسيق وتتابع الصور. كل المواد هتكون متوفرة. تأكدوا من التسجيل هنا!\nمعرض زاينات سكولاستيك!!!\n28 أبريل 2023 12:00-3:00 عصراً\nمكتبة زاين بارنارد مستضيفة معرض زاينات أكاديمي لطلبة بارنارد وكولومبيا اللي عملوا زاين لمادة، أو لأي سبب، خلال العام الدراسي 2022/23. صناع الزاين هيتبادلوا، يبيعوا، ويعرضوا شغلهم.\nزاين بحثي: الجزء التاني!\n21 أبريل 2023 3:00-5:00 عصراً\nزاين بحثي (أو إزاي تعلمت أبطّل قلق وأحول ورقتي أبو 10 صفحات لبيرازين) طريقة حلوة لتحويل ورقة أكاديمية أو مشروع تاني لشغل متاح تقدر تشاركه مع حبايبك وأعدائك اللدودين. انضموا عشان تحجزوا مكانكم !\nفصول وتعاونات مكتبة الزاين\nمكتبة الزاين شاركت في دعم كذا فصل الشهر اللي فات، ومنهم: الأسس التعليمية (البروفيسورة ناتاليا أورتيز)، أبيريا السريّة (البروفيسورة ألمودينا مارين كوبوس)، وهنا/هناك: سرديات المهاجرين (البروفيسورة دويغو أولا). وعملنا كمان ورشة زاين -- التطبيقات في المناخ والمجتمع -- بالتعاون مع البروفيسورات كليسا دياز، أندرو كروزكيفيتش، ورووب سينغ.\nبالإضافة لكده، مكتبة الزاين استضافت فعالية عشان تكرم إرث جين أنجل، ناشطة الإعلام المستقل وصانعة الزاين اللي ماتت نتيجة هجوم سرقة في فبراير. كانت أناركية، ناشطة عدالة اجتماعية، وخبازة مجتمعية حياتها، روحها، والتزامها الراديكالي لمس آلاف الناس.",
+      "4": "أبرز ما في\nالإنستغرام\n4\nاتفرجوا على متلازمة السحاقية الميتة، زاين المؤلفة سام س‌ترولو بتستكشف فيه تروب \"السحاقية الميتة\"--الظاهرة اللي بتقول إن الشخصيات المثلية في الإعلام ممنوع يعيشوا مبسوطين للنهاية.\nترولو بتشارك الأفكار الضارة اللي التروب ده بيديمها وبتستكشف المخاطر للأجيال الأصغر من الناس إل جي بي تي كيو+ وهما بيتفرجوا على التمثيلات دي للمثلية. ترولو بتفصل كمان أصول التروب والتأثيرات اللي سابلتها خيال اللب البوليسي سابقتها عليها.\n(دوسوا عشان تفتحوا البوست!)",
+      "5": "\"عندنا زاين\nعن ده! \"\nزاينات عن...\nالدراج!\nفي الرفوف\nبلانيت دراج كينج بواسطة إديث أوليفيا (زاينات إي35دي)\nإديث أوليفيا، اللي بتطلق على نفسها \"صديقة متشبهة بالرجال ليزي بيرفرت\" بتملي زاينها بقصاصات فنية، صور، ورسومات عن الهوية المثلية، والجنسانية، ودراج كينج، والنسوية، والجندر. وفيه أشعار، نثريات، ومقالات عن المواعدة والنوم مع الستات، أبطال مثليين وناشطين، والتعريف كأشخاص متحولين جنسياً و/أو جندرياً. الإصدار التاني فيه شعر من مساهمين تانيين وقائمة بأشياء مثيرة. الإصدار التالت فيه رسومات مرسومة باليد.\nمن الأرشيف\nسيسي بتش بواسطة روبي فوييجر (زاينات في69إس)\nروبي إل. إل. فوييجر بتكتب عن الجنس، الرأسمالية، الكينك، الصدمة، الدراج، علاقات السوب/دوم، والأنوثة المتحولة في الزاين ده المليان قصاصات ونصوص. الزاين فيه إعادات نشر لكتابات شخصية ومقالات عن الجندر والجنسانية، وكمان قصاصات فنية ورسومات إيروتيكية قديمة. الإصدار 2 فيه كتابات عن \"النهج الحيواني لجرأة الدراج\" ده اللي مقره لوس أنجلوس.\nدوس هنا عشان تلاقي زايناً أكتر بكتير عن الدراج!",
+      "6": "رؤوس الموضوعات الجديدة\nعلينا في مكتبة\nكونغرس الولايات المتحدة\n6\n• طلاب الجامعات الفلبينية الأمريكية\n• السيادة الغذائية\n• الهوكي\n• موظفو المكتبات الأقلية\n• المؤتمر الوطني المشترك لأمناء مكتبات اللون\n• الأطفال الرضع المبتسرين\n• ريتشموند، فرجينيا\n• سانت بطرسبرغ (فلوريدا)\n• الشتاء",
+      "7": "[رقم الصفحة: 7]\nمراجعة زاين\nسافا زاين: 2020\n(ترانس)بلانت\n(زاينات سي873إس 2020)\nزاين التجميع الجميل ده من تحالف النسوية (النسويات) في جنوب آسيا فيه فن بصري، أشعار، ونصوص نثرية بترسم صورة للتجربة الآسيوية الجنوبية الأمريكية.\nالإصدار ده بيتكلم عن الطبيعة والبيئة، وبغطي مواضيع زي عدالة المناخ، العنصرية، الإحساس، والتدهور البيئي.\nوفيه لوكات مكياج مستوحاة من الأرض، كذا كولاج صور، قطعة فنية بصرية بتصور ست شبه عارية بتواجه ثعبان، أشعار، وأكتر. تأكدوا من تصفح زايناتهم التانية كمان!!",
+      "8": "[لافتة سوداء بنص أبيض] إيه اللي بيجيب السعادة لطاقم مكتبة الزاين الشهر ده؟\n[ملاحظات بشكل خط اليد على خلفية وردية]\nأخيراً عرفت ألبس فساتين تاني!-- أليخيا\nباكانال -- ألكس\nالموسم الجديد من سُكسيشن -- كلوديا\nالجو الدافي وأوضة شغل الأرشيف المشمسة الساعة 9 الصبح -- غريس\nالتعاون مع أمينة المكتبة الشخصية جينا ليفيتان على إعادة عرض زاين بحثي بينما بنتسوق في إيص-مارت -- جينا\nسُكسيشن راجع تاني-- نيلا\nالاعتمادات\n* جمع بواسطة أليخيا مارام بي سي '25 و جينا فريدمان\n* تصميم بواسطة نيلا دلغادو بي سي '24\n* رسومات بواسطة سوز مايرز بي سي '16 و كانفا\n* كتب ونشر بواسطة مكتبة زاين بارنارد في نيويورك، نيويورك 2023\nسجلوا في قائمة الإعلانات بتاعتنا بإرسال إيميل لـ zines@barnard.edu!"
+     }
+    }
+   }
+  }
+ },
+ "requests_used": 16,
+ "updated_at": "2026-12-10T04:14:06+00:00",
+ "flags": [
+  "zine check: some page batches said not_zine"
+ ],
+ "screen": {
+  "hate": {
+   "found": false,
+   "reason": ""
+  },
+  "right_wing": {
+   "found": false,
+   "reason": ""
+  }
+ },
+ "notes": {
+  "es": {
+   "description": "El boletín de abril de 2023 de la Barnard Zine Library, con lo más destacado de la primavera, reseñas de fanzines y eventos de la biblioteca.",
+   "about": "Este boletín de abril de 2023 fue escrito, publicado y recopilado por la Barnard Zine Library en Nueva York, con colaboraciones de estudiantes como Alekhya Maram y Jenna Freedman. Comparte reflexiones de la temporada, próximos talleres y ferias de fanzines, publicaciones destacadas en Instagram sobre fanzines queer y alegrías del personal. El número captura el vibrante momento de la comunidad del campus y de la biblioteca en la primavera de 2023."
+  },
+  "pt": {
+   "description": "A newsletter de abril de 2023 da Barnard Zine Library, compartilhando destaques da primavera, resenhas de zines e eventos da biblioteca.",
+   "about": "Esta newsletter de abril de 2023 foi escrita, publicada e compilada pela Barnard Zine Library em Nova York, com contribuições de membros da equipe de estudantes como Alekhya Maram e Jenna Freedman. Ela compartilha reflexões sazonais, oficinas e feiras de zines futuras, destaques do Instagram sobre zines queer e alegrias da equipe. A edição capta o momento vibrante da comunidade do campus e da biblioteca na primavera de 2023."
+  },
+  "fr": {
+   "description": "La lettre d'information d'avril 2023 de la Barnard Zine Library, partageant les temps forts du printemps, des critiques de zines et des événements de la bibliothèque.",
+   "about": "Cette lettre d'information d'avril 2023 a été écrite, publiée et compilée par la Barnard Zine Library à New York, avec des contributions de membres du personnel étudiant comme Alekhya Maram et Jenna Freedman. Elle partage des réflexions saisonnières, des ateliers et foires de zines à venir, des moments forts Instagram sur les zines queer et les joies de l'équipe. Ce numéro capture le moment vibrant de la communauté du campus et de la bibliothèque au printemps 2023."
+  },
+  "de": {
+   "description": "Der Newsletter der Barnard Zine Library vom April 2023 mit Frühlings-Highlights, Zine-Rezensionen und Bibliotheksveranstaltungen.",
+   "about": "Dieser Newsletter vom April 2023 wurde von der Barnard Zine Library in New York geschrieben, veröffentlicht und zusammengestellt, mit Beiträgen von studentischen Mitarbeitern wie Alekhya Maram und Jenna Freedman. Er teilt saisonale Reflexionen, kommende Zine-Workshops und -Messen, Instagram-Highlights über Queer-Zines und Freuden des Teams. Die Ausgabe fängt die lebendige Stimmung der Campus- und Bibliotheksgemeinschaft im Frühling 2023 ein."
+  },
+  "it": {
+   "description": "La newsletter di aprile 2023 della Barnard Zine Library, con i punti salienti della primavera, recensioni di zine ed eventi della biblioteca.",
+   "about": "Questa newsletter di aprile 2023 è stata scritta, pubblicata e compilata dalla Barnard Zine Library a New York, con contributi di membri dello staff studentesco come Alekhya Maram e Jenna Freedman. Condivide riflessioni stagionali, prossimi workshop e fiere di zine, momenti salienti di Instagram sulle zine queer e le gioie dello staff. Il numero cattura il vivace momento della comunità del campus e della biblioteca nella primavera del 2023."
+  },
+  "ja": {
+   "description": "バーナード・ジン・ライブラリーの2023年4月ニュースレター。春のハイライト、ジンのレビュー、図書館のイベントを紹介しています。",
+   "about": "この2023年4月のニュースレターは、ニューヨークのバーナード・ジン・ライブラリーが執筆、発行、編集し、アレキヤ・マラムやジェナ・フリードマンといった学生スタッフの協力を得て作成されました。季節のふり返り、今後のジンのワークショップやフェア、クィアジンに関するインスタグラムのハイライト、スタッフの喜びなどが共有されています。この号は、2023年春のキャンパスと図書館コミュニティの活気ある瞬間をとらえています。"
+  },
+  "zh": {
+   "description": "巴纳德zine图书馆2023年4月通讯，分享春季亮点、zine书评和图书馆活动。",
+   "about": "这份2023年4月的通讯由位于纽约的巴纳德zine图书馆撰写、出版和汇编，并得到了Alekhya Maram和Jenna Freedman等学生员工的贡献。它分享了季节性思考、即将到来的zine工作坊和市集、关于酷儿zine的Instagram亮点以及员工的快乐。这一期捕捉了2023年春季充满活力的校园和图书馆社区时刻。"
+  },
+  "ko": {
+   "description": "봄 하이라이트, 진 리뷰, 도서관 행사를 담은 바너드 진 라이브러리의 2023년 4월 뉴스레터.",
+   "about": "이 2023년 4월 뉴스레터는 뉴욕의 바너드 진 라이브러리가 작성, 발행, 편집했으며 알레키야 마람과 제나 프리드먼 같은 학생 스태프들의 기여가 담겨 있습니다. 계절에 대한 단상, 다가오는 진 워크숍과 페어, 퀴어 진에 관한 인스타그램 하이라이트, 스태프들의 소소한 기쁨을 공유합니다. 이 호는 2023년 봄 캠퍼스와 도서관 커뮤니티의 활기찬 순간을 포착하고 있습니다."
+  },
+  "ar": {
+   "description": "النشرة الإخبارية لشبر أبريل 2023 الصادرة عن مكتبة بارنارد للزين، وتشارك أبرز أحداث الربيع ومراجعات الزين وفعاليات المكتبة.",
+   "about": "تم كتابة ونشر وتجميع هذه النشرة الإخبارية لشهر أبريل 2023 بواسطة مكتبة بارنارد للزين في نيويورك، بمساهمات من أعضاء فريق العمل الطلاب مثل أليخيا مارام وجينا فريدمان. تشارك النشرة التأملات الموسمية وورش العمل ومعارض الزين القادمة وأبرز منشورات إنستغرام حول زين الكوير وأفراح طاقم العمل. يجسد هذا الإصدار اللحظة النابضة بالحياة لمجتمع الحرم الجامعي والمكتبة في ربيع 2023."
+  }
+ }
+}
