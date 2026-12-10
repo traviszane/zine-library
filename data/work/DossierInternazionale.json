@@ -1,0 +1,504 @@
+{
+ "id": "DossierInternazionale",
+ "status": "reading",
+ "started_at": "2026-12-10T10:03:18+00:00",
+ "entry": {
+  "id": "DossierInternazionale",
+  "title": "Dossier Internazionale",
+  "maker": "Centro di Documentazione Antinucleare Antimperialista",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "",
+  "language_raw": "",
+  "year": "",
+  "date_raw": "",
+  "license": {
+   "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "code": "cc0",
+   "name": "CC0 1.0 (public domain dedication)",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/DossierInternazionale",
+  "manifest_url": "https://iiif.archive.org/iiif/3/DossierInternazionale/manifest.json",
+  "page_count": 56,
+  "subjects": [
+   "1997",
+   "europa",
+   "antimperialismo",
+   "antinucleare",
+   "centri sociali",
+   "autonomia",
+   "archivio_grafton9",
+   "Radical Archives"
+  ],
+  "collections": [
+   "grafton9",
+   "folkscanomy",
+   "zines",
+   "radical-archives",
+   "patron-library-collection",
+   "fav-dang24",
+   "fav-jxn_ptrxn",
+   "fav-marieke_kuypers",
+   "fav-ruido_y_contexto"
+  ],
+  "description_raw": "Dossier Internazionale del Centro di Documentazione Antinucleare Antimperialista SPECIALE EUROPA",
+  "flags": [],
+  "collected_at": "2026-12-01T10:15:39+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0000.jp2",
+   "width": 2444,
+   "height": 3444
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0001.jp2",
+   "width": 2432,
+   "height": 3443
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0002.jp2",
+   "width": 2471,
+   "height": 3468
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0003.jp2",
+   "width": 2474,
+   "height": 3468
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0004.jp2",
+   "width": 2471,
+   "height": 3471
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0005.jp2",
+   "width": 2471,
+   "height": 3473
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0006.jp2",
+   "width": 2456,
+   "height": 3498
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0007.jp2",
+   "width": 2456,
+   "height": 3500
+  },
+  {
+   "n": 9,
+   "label": "8",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0008.jp2",
+   "width": 2462,
+   "height": 3459
+  },
+  {
+   "n": 10,
+   "label": "9",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0009.jp2",
+   "width": 2459,
+   "height": 3459
+  },
+  {
+   "n": 11,
+   "label": "10",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0010.jp2",
+   "width": 2506,
+   "height": 3541
+  },
+  {
+   "n": 12,
+   "label": "11",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0011.jp2",
+   "width": 2503,
+   "height": 3542
+  },
+  {
+   "n": 13,
+   "label": "12",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0012.jp2",
+   "width": 2441,
+   "height": 3461
+  },
+  {
+   "n": 14,
+   "label": "13",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0013.jp2",
+   "width": 2444,
+   "height": 3462
+  },
+  {
+   "n": 15,
+   "label": "14",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0014.jp2",
+   "width": 2450,
+   "height": 3468
+  },
+  {
+   "n": 16,
+   "label": "15",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0015.jp2",
+   "width": 2450,
+   "height": 3467
+  },
+  {
+   "n": 17,
+   "label": "16",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0016.jp2",
+   "width": 2462,
+   "height": 3466
+  },
+  {
+   "n": 18,
+   "label": "17",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0017.jp2",
+   "width": 2465,
+   "height": 3466
+  },
+  {
+   "n": 19,
+   "label": "18",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0018.jp2",
+   "width": 2468,
+   "height": 3458
+  },
+  {
+   "n": 20,
+   "label": "19",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0019.jp2",
+   "width": 2468,
+   "height": 3458
+  },
+  {
+   "n": 21,
+   "label": "20",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0020.jp2",
+   "width": 2474,
+   "height": 3468
+  },
+  {
+   "n": 22,
+   "label": "21",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0021.jp2",
+   "width": 2477,
+   "height": 3471
+  },
+  {
+   "n": 23,
+   "label": "22",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0022.jp2",
+   "width": 2447,
+   "height": 3459
+  },
+  {
+   "n": 24,
+   "label": "23",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0023.jp2",
+   "width": 2450,
+   "height": 3458
+  },
+  {
+   "n": 25,
+   "label": "24",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0024.jp2",
+   "width": 2465,
+   "height": 3464
+  },
+  {
+   "n": 26,
+   "label": "25",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0025.jp2",
+   "width": 2462,
+   "height": 3464
+  },
+  {
+   "n": 27,
+   "label": "26",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0026.jp2",
+   "width": 2435,
+   "height": 3461
+  },
+  {
+   "n": 28,
+   "label": "27",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0027.jp2",
+   "width": 2435,
+   "height": 3461
+  },
+  {
+   "n": 29,
+   "label": "28",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0028.jp2",
+   "width": 2450,
+   "height": 3462
+  },
+  {
+   "n": 30,
+   "label": "29",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0029.jp2",
+   "width": 2447,
+   "height": 3461
+  },
+  {
+   "n": 31,
+   "label": "30",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0030.jp2",
+   "width": 2444,
+   "height": 3470
+  },
+  {
+   "n": 32,
+   "label": "31",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0031.jp2",
+   "width": 2444,
+   "height": 3468
+  },
+  {
+   "n": 33,
+   "label": "32",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0032.jp2",
+   "width": 2468,
+   "height": 3462
+  },
+  {
+   "n": 34,
+   "label": "33",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0033.jp2",
+   "width": 2465,
+   "height": 3462
+  },
+  {
+   "n": 35,
+   "label": "34",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0034.jp2",
+   "width": 2471,
+   "height": 3464
+  },
+  {
+   "n": 36,
+   "label": "35",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0035.jp2",
+   "width": 2474,
+   "height": 3467
+  },
+  {
+   "n": 37,
+   "label": "36",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0036.jp2",
+   "width": 2456,
+   "height": 3464
+  },
+  {
+   "n": 38,
+   "label": "37",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0037.jp2",
+   "width": 2459,
+   "height": 3466
+  },
+  {
+   "n": 39,
+   "label": "38",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0038.jp2",
+   "width": 2462,
+   "height": 3466
+  },
+  {
+   "n": 40,
+   "label": "39",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0039.jp2",
+   "width": 2462,
+   "height": 3464
+  },
+  {
+   "n": 41,
+   "label": "40",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0040.jp2",
+   "width": 2447,
+   "height": 3454
+  },
+  {
+   "n": 42,
+   "label": "41",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0041.jp2",
+   "width": 2447,
+   "height": 3454
+  },
+  {
+   "n": 43,
+   "label": "42",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0042.jp2",
+   "width": 2450,
+   "height": 3464
+  },
+  {
+   "n": 44,
+   "label": "43",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0043.jp2",
+   "width": 2450,
+   "height": 3466
+  },
+  {
+   "n": 45,
+   "label": "44",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0044.jp2",
+   "width": 2441,
+   "height": 3459
+  },
+  {
+   "n": 46,
+   "label": "45",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0045.jp2",
+   "width": 2441,
+   "height": 3461
+  },
+  {
+   "n": 47,
+   "label": "46",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0046.jp2",
+   "width": 2468,
+   "height": 3464
+  },
+  {
+   "n": 48,
+   "label": "47",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0047.jp2",
+   "width": 2468,
+   "height": 3464
+  },
+  {
+   "n": 49,
+   "label": "48",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0048.jp2",
+   "width": 2453,
+   "height": 3458
+  },
+  {
+   "n": 50,
+   "label": "49",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0049.jp2",
+   "width": 2453,
+   "height": 3458
+  },
+  {
+   "n": 51,
+   "label": "50",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0050.jp2",
+   "width": 2444,
+   "height": 3458
+  },
+  {
+   "n": 52,
+   "label": "51",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0051.jp2",
+   "width": 2444,
+   "height": 3458
+  },
+  {
+   "n": 53,
+   "label": "52",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0052.jp2",
+   "width": 2465,
+   "height": 3462
+  },
+  {
+   "n": 54,
+   "label": "53",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0053.jp2",
+   "width": 2468,
+   "height": 3462
+  },
+  {
+   "n": 55,
+   "label": "54",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0054.jp2",
+   "width": 2477,
+   "height": 3466
+  },
+  {
+   "n": 56,
+   "label": "55",
+   "image": "https://iiif.archive.org/image/iiif/3/DossierInternazionale%2Fdossier-internazionale-antimperialista-1997_jp2.zip%2Fdossier-internazionale-antimperialista-1997_jp2%2Fdossier-internazionale-antimperialista-1997_0055.jp2",
+   "width": 2477,
+   "height": 3467
+  }
+ ],
+ "batches": {
+  "0": {
+   "language": "it",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is a self-published political dossier created by an independent documentation center."
+   },
+   "topics": [
+    "Politics & DIY"
+   ],
+   "vibes": [
+    "gritty",
+    "urgent",
+    "defiant"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "CENTRO DI DOCUMENTAZIONE ANTINUCLEARE ANTIMPERIALISTA",
+    "city": "",
+    "country": "",
+    "year": "1987",
+    "evidence": [
+     "page 1: 'CENTRO DI DOCUMENTAZIONE ANTINUCLEARE ANTIMPERIALISTA'",
+     "page 1: 'GIUGNO 87'"
+    ]
+   },
+   "facts": [
+    "The publication is titled 'DOSSIER INTERNAZIONALE' (page 1).",
+    "It is published by the 'CENTRO DI DOCUMENTAZIONE ANTINUCLEARE ANTIMPERIALISTA' (page 1).",
+    "This issue is 'SPECIALE EUROPA' number 10, dated June 1987 (page 1).",
+    "Page 4 contains an interview with members of AG KNAST (carcer collective) from Berlin about the autonomous movement in West Germany."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": "None"
+   },
+   "texts": {
+    "1": "[Cover: pink background with black text and collaged illustrations, including a person in a gas mask, a nuclear power plant, a missile, a panda, a person with long hair, and an anti-nuclear symbol] DOSSIER INTERNAZIONALE DEL CENTRO DI DOCUMENTAZIONE ANTINUCLEARE ANTIMPERIALISTA SPECIALE EUROPA N° 10 GIUGNO 87",
+    "2": "[Boxed header] INTRODUZIONE [Boxed subheader] SEGNALI DI FUMO\n\nIl finire dell' anno trascorso e i primi mesi di questo 1987 hanno segnato profondamente l'immagine che di se' vuole dare l' Europa Ufficiale, l' Europa Unita, l' Europa del capitale internazionalizzato.\nIl vento caldo, che provoca brividi lungo la schiena di padroni ed istituzioni, delle lotte ha sbatacchiato le imposte di tutti gli stati, e' strabordato dalle finestre, ha spazzolato viali e piazze d' Europa.\nUn vento che ha soffiato per giorni e mesi a ondate successive e diverse, ma tanto potenti da superare di slancio barriere linguistiche, dogane e confini.\nPensiamo alla generosa e ricca lotta degli studenti medi ed universitari di Francia, che ha saputo rompere una pace sociale che faticosamente il governo socialista aveva costruito passando sopra i siderurgici della Lorena, sopra i portuali bretoni, sopra gli operai Renault e che era stata consegnata come lascito all'integralismo liberistico di Chirac. Una lotta che ha dimostrato che e' ancora possibile vincere. Se sia una vittoria di Pirro o apra un terreno nuovo per l'iniziativa operaia e proletaria non sta a noi dirlo: certamente ci sentiamo di affermare che quella lotta ha influenzato e spinto i giovani di Germania, Italia, Spagna e, perche' no, d'Algeria alla critica pratica delle rispettive pianificazioni educative statuali.\nCi riferiamo alla miriade di iniziative contro le produzioni di morte civili e militari che hanno punteggiato le Lander tedesche con grandi manifestazioni, alle azioni dirette contro siti e fabbriche e agli oltre 2000 atti di sabotaggio avvenuti negli ultimi due anni. Ci riferiamo alla ripresa antinucleare francese fattasi piu' pericolosa fuoriuscita di sodio (e altro!) dal fiore all'occhiello del piano nucleare francese qual'e' il Superphenix di Malville. Ci riferiamo a tutte quelle iniziative che attorno all'anniversario di Cernobyl hanno unito idealmente e materialmente il popolo antinucleare antimperialista europeo.\nSegnali di fumo positivi salgono, dunque, dai vari stati europei; non sono certo il fuoco che brucera' la prateria (anche perche' crediamo non ci sia un solo fuoco capace di cio', oggi), ma portano inconfondibilmente il segno di una nuova omogeneita' raggiunta dai comportamenti dei movimenti antiistituzionali ed antagonisti. Una omogeneita' ed una convergenza di obiettivi che non e' frutto di una soggettivita' definita (tanto meno del \"grande vecchio\") e che nessuna organizzazione storica o di recente formazione puo' avocare a se', ma che viene a determinarsi come effetto (e al tempo stesso anticipazione) di quei processi di internazionalizzazione-integrazione della forma produttiva e riproduttiva che ha assunto la odierna struttura del capitale.\n- 2 -",
+    "3": "Di cio' (ahi noi!) segnaliamo un riflesso istituzionale: la velocizzazione dell'adeguamento e consonanza delle politiche repressive dei singoli stati europei, il cui punto di arrivo-partenza e' il recentissimo vertice dei ministri degli interni tenutosi a Bruxelles e a Parigi. Di fatto, dopo l'omogeinizzazione della struttura carceraria avviata 15 anni or sono, tutti i paesi hanno introdotto in forme rispondenti alle esigenze, poste dalle insorgenze di classe ed etniche specifiche, una \"legislazione d'emergenza\", che si fa un baffo degli altisonanti richiami alla civilta' del diritto che i reciproci gruppi di intellettuali si scambiano. Un adeguamento legislativo che introduce e valorizza il pentitismo in Spagna e Francia (come gia' sperimentato in Gran Bretagna, Germania, nonche' Italia) e che con la nuova legge antiterrorismo tedesca giunge ad appiattire i disordini di piazza e le azioni dirette (anche i picchettaggi) contro aziende o istituzioni al reato di \"sovversione sociale, associazione sovversiva, banda armata\" (ma guarda un po'!).\nA questo proposito, purtroppo, la risposta e la solidarieta' di classe e' assai limitata, ridotta com'e' ad appannaggio di ristretti circuiti specialistici: tanto piu' la socializzazione dell'informazione ci pare importante.\nQuesto dossier presenta una miscellanea di argomenti, di cui qui sopra abbiamo accennato, nell'intento di produrre un arricchimento informativo collettivo. Diversamente dai precedenti dossier, questa volta, proponiamo una serie di materiali-giornali-riviste in circolazione all'estero, ma sono anche il risultato di un autonomo sforzo analitico intrapreso da compagni interni ad esperienze di movimento in Europa.\nRiceveremo con piacere suggerimenti e critiche. Buona lettura.\n[Collage illustration featuring a fist holding a star and a ribbon reading 'EUROPA']\n- 3 -",
+    "4": "[Top right corner] GERMANIA\n[Boxed header] IL MOVIMENTO AUTONOMO NELLA R.F.T.\n\nNegli ultimi giorni hanno visitato Euskadi diversi membri di AG KNAST (collettivo carcere) di Berlino. Questo collettivo lavora da diversi anni nel campo antirepressivo, specialmente in tutto quello che e' in rapporto con la polizia, la giustizia ed i carceri, cercando di analizzare, documentare ed informare sulle azioni, metodi e trasformazioni di questi apparati statali.\nI partecipanti al collettivo hanno campi di azione diversi: lotta contro il razzismo e la discriminazione, antimilitarismo, contro lo stato nucleare, lavoro culturale tra le minoranze, droga e femminismo.\nTutto questo nella loro ottica ed in una prospettiva di sinistra radicale autonoma. Con loro abbiamo parlato. Questi sono i loro punti di vista.\n\nDOMANDA: Potresti parlarci sulle origini della formazione del movimento radicale autonomo e a che tradizioni si riallaccia?\nRISPOSTA: Alla fine degli anni 70, quando spariscono o perdono forza i partiti e i movimenti strettamente m-l, esisteva un movimento anti-imperialista diffuso che si riferiva ai paesi del terzo mondo, ai movimenti di lotta armata che li si sviluppavano, ma senza una relazione diretta con la lotta nella propria metropoli. C'erano anche gruppi che sviluppavano la lotta armata nella metropoli, ma questi movimenti non si ponevano il problema di come cambiare la situazione da un punto di vista anti-capitalista. E' alla fine degli anni 70 che questa situazione con la nascita dei gruppi autonomi che pongono direttamente il problema della lotta al capitalismo, alle produzioni di morte, al nucleare civile e militare. Questi gruppi promuovono anche lotte antiimperialiste, antiyankees, di solidarieta' con i popoli del cosiddetto terzo mondo ma promuovendo a loro volta la lotta radicale, di massa nella stessa metropoli. Il momento preciso di nascita di questo movimento e' consistito in una azione di massa sviluppata a Brema, nel nord della Germania, quando il giuramento alla bandiera in uno stadio da parte di un contingente di reclute, diecimila persone attaccarono violentemente con pietre la polizia militare. Questa azione ha avuto una grandissima eco e molte gente si e' posta il problema della necessita' di sviluppare azioni dirette contro il militarismo e le distinte forme di repressione.\nIn secondo luogo, per delineare cos'e' il movimento autonomo, diremo che e' un movimento totalmente antistatuale, senza rapporti con il sindacato, con la socialdemocrazia, con il parlamentarismo, con i verdi. Non pratichiamo tattiche di negoziazione con lo stato perche' tutte le esperienze che abbiamo fatto in questi ultimi dieci o quindici anni hanno dimostrato che i gruppi radicali che\n- 4 -",
+    "5": "[Top right corner] GERMANIA\n\nhanno iniziato a negoziare sono diventati parlamentaristi e riformisti, prestando il fianco al tentativo di integrazione che lo stato attua verso i movimenti radicali e\n[Collage illustration of a crowd protesting with raised arms]\nantirepressivi. Questa e' l'origine della nostra definizione come movimento antistatuale e antiistituzionale.\nIn terzo luogo va detto che la classe operaia tedesca ha sofferto una grande trasformazione nella sua composizione sociale. Gia' durante il nazismo si era formato uno strato di operai qualificati tedeschi con certi privilegi ed un'altro strato di operai immigrati forzati, obbligati a svolgere i lavori peggiori. Una situazione di questo tipo esiste tutt'oggi, ma con sempre maggior estensione esiste il lavoro precario di alcuni mesi per i giovani, senza contratto, e dopo diversi mesi di disoccupazione bisogna cercare un'altro lavoro precario, spesso in un'altra regione. Questa tattica e' impiegata dalle imprese per impedire che si organizzino, si coordinino e sviluppino azioni di sabotaggio, di resistenza, che sia creata, in sostanza, una nuova organizzazione operaia e per pagarli meno, addirittura meno del salario minimo. Il movimento autonomo si pone anche questo problema della classe lavoratrice, in tutti i suoi apetti, cercando di analizzare la realta' sociale, di capire cos'e' il capitale (che e' molto cambiato rispetto ad alcuni anni fa), che tattiche sviluppa e dove possiamo noi incidere o intervenire.\nQuesti tre punti possono aiutare a comprendere il carattere eterogeneo del movimento autonomo, nel quale c'e' gente piu' militante e altri che agiscono in modo molto indipendente.\n\nDOMANDA: Potete spiegare la vostra partecipazione al movimento antinucleare, dato che talvolta e' quello che ha una maggior eco nei mezzi di informazione?\nRISPOSTA: Il movimento antinucleare e' formato da gruppi politicamente molto differenziati, che hanno in principio un solo tema in comune: la chiusura di tutte le installazioni nucleari. Dietro questa parola d'ordine si dispiega un insieme di associazioni, iniziative e gruppi, dal riformismo borghese all'antistatualismo militante. La frazione riformista borghese vede nel potenziale distruttivo dell'atomo una irrazionalita' pericolosa per il genere umano e cerca di contestare i produttori di energia con una nuova razionalita' alternativa ed ecologista. Si deve convincere\n- 5 -",
+    "6": "[Top right corner] GERMANIA\n\nla maggioranza della popolazione e, conseguentemente, imporre con metodi parlamentari l'abbandono dell'energia nucleare. Da questi presupposti fanno discendere che il movimento deve mantenersi dentro le regole del giuoco democratico-borghesi.\nLa frazione antistatuale del movimento, che considera il programma nucleare come espressione della razionalita' capitalista - costi quello che costi se si ottengono degli utili - vede la democrazia parlamentare come una forma capitalistica di gestione sociale. Percio' le \"maggioranze\" non sono un mezzo efficace per imporre la paralizzazione delle installazioni nucleari. All'interno di questa frazione vi sono, al di la' di una comune concezione extraparlamentare, strategie differenti. La parte non-violenta conta di obbligare alla capitolazione i poteri reali per mezzo di azioni di massa, fino ad arrivare allo sciopero generale. Si rifiuta la violenza anche se non vi e' troppo accordo sulla sua definizione - per alcuni, ad esempio, il sabotaggio e' legittimo. Il settore attivista del movimento antinucleare vede nella violenza un modo legittimo per scontrarsi con lo stato. Impiegare o meno metodi violenti e' una questione tattica determinata dallo stato delle lotte in corso. Percio' e' decisivo quali siano i rapporti di forza e l'obbiettivo da raggiungere. Dato che nelle manifestazioni, di massa la superiorita' della polizia e' evidente, questo settore tende attualmente a realizzare azioni diffuse e a praticare il sabotaggio su larga scala.\n\nDOMANDA: Esistono piattaforme di lavoro stabili del movimento autonomo?\n\nRISPOSTA: Non ci sono piattaforme stabili, senza che questo significhi che cambiano da un giorno all'altro. Per esempio, il movimento di occupazione delle case e' terminato per la repressione poliziesca e anche perche' il movimento aveva perso forza in quel terreno. In cambio, negli ultimi mesi sta' prendendo forza il movimento antinucleare nel sud della Germania, una regione abbastanza conservatrice, dove lo stato vuole costruire una fabbrica di riprocessamento di materiali nucleari, con l'utilizzazione del plutonio, usato per la costruzione di ordigni nucleari e che e' teoricamente proibito nella RFA. Li' sono cominciate nuove lotte della\n- 6 -"
+   }
+  }
+ },
+ "synthesis": null,
+ "translations": {},
+ "requests_used": 6,
+ "updated_at": "2026-12-10T10:05:33+00:00",
+ "errors": {
+  "read:1": [
+   "2026-12-10T10:05:33+00:00 RateLimitError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+  ]
+ }
+}

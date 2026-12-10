@@ -1,0 +1,141 @@
+{
+ "id": "z_lxxxxviiij",
+ "status": "reading",
+ "started_at": "2026-12-10T10:05:33+00:00",
+ "entry": {
+  "id": "z_lxxxxviiij",
+  "title": "#99 Were the Inventors of the Alphabet Literate?",
+  "maker": "Morgan Stern",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "en",
+  "language_raw": "eng",
+  "year": "2025",
+  "date_raw": "2025-08-22T00:00:00Z",
+  "license": {
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "code": "by-sa",
+   "name": "CC BY-SA 4.0",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/z_lxxxxviiij",
+  "manifest_url": "https://iiif.archive.org/iiif/3/z_lxxxxviiij/manifest.json",
+  "page_count": 9,
+  "subjects": [
+   "zine",
+   "zines",
+   "alphabet",
+   "early development of the alphabet",
+   "archaeology",
+   "history",
+   "ancient history",
+   "egypt",
+   "ancient egypt",
+   "canaan",
+   "serabit el-khadim",
+   "orly goldwasser",
+   "flinders petrie",
+   "lahun",
+   "hyksos",
+   "scarabs",
+   "proto-sinaitic",
+   "early canaanite scripts",
+   "brian colless",
+   "josette elayi",
+   "kuntillet ajrud",
+   "ze'ev meshel",
+   "starcky tablet",
+   "egypto-canaanite",
+   "Jewish history",
+   "Hebrew"
+  ],
+  "collections": [
+   "zines_inbox",
+   "zines",
+   "fav-heaven_hope",
+   "fav-ssandokan"
+  ],
+  "description_raw": "It's a densely ambitious takedown and rebuild of early alphabetic scholarship! Evidence from the Serabit el-Khadim mines on the Sinai peninsula is the main course. But proto-Sinaitic evidence is supplemented with more Canaanite script from overlooked corners of archaeology. This is a big one, folks. ",
+  "flags": [],
+  "collected_at": "2026-12-06T03:04:27+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/z_lxxxxviiij%2Fz_lxxxxviiij_jp2.zip%2Fz_lxxxxviiij_jp2%2Fz_lxxxxviiij_0000.jp2",
+   "width": 695,
+   "height": 1175
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/z_lxxxxviiij%2Fz_lxxxxviiij_jp2.zip%2Fz_lxxxxviiij_jp2%2Fz_lxxxxviiij_0001.jp2",
+   "width": 840,
+   "height": 1255
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/z_lxxxxviiij%2Fz_lxxxxviiij_jp2.zip%2Fz_lxxxxviiij_jp2%2Fz_lxxxxviiij_0002.jp2",
+   "width": 820,
+   "height": 1255
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/z_lxxxxviiij%2Fz_lxxxxviiij_jp2.zip%2Fz_lxxxxviiij_jp2%2Fz_lxxxxviiij_0003.jp2",
+   "width": 780,
+   "height": 1160
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/z_lxxxxviiij%2Fz_lxxxxviiij_jp2.zip%2Fz_lxxxxviiij_jp2%2Fz_lxxxxviiij_0004.jp2",
+   "width": 781,
+   "height": 1149
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/z_lxxxxviiij%2Fz_lxxxxviiij_jp2.zip%2Fz_lxxxxviiij_jp2%2Fz_lxxxxviiij_0005.jp2",
+   "width": 845,
+   "height": 1222
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/z_lxxxxviiij%2Fz_lxxxxviiij_jp2.zip%2Fz_lxxxxviiij_jp2%2Fz_lxxxxviiij_0006.jp2",
+   "width": 814,
+   "height": 1235
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/z_lxxxxviiij%2Fz_lxxxxviiij_jp2.zip%2Fz_lxxxxviiij_jp2%2Fz_lxxxxviiij_0007.jp2",
+   "width": 848,
+   "height": 1243
+  },
+  {
+   "n": 9,
+   "label": "8",
+   "image": "https://iiif.archive.org/image/iiif/3/z_lxxxxviiij%2Fz_lxxxxviiij_jp2.zip%2Fz_lxxxxviiij_jp2%2Fz_lxxxxviiij_0008.jp2",
+   "width": 3301,
+   "height": 2550
+  }
+ ],
+ "batches": {},
+ "synthesis": null,
+ "translations": {},
+ "requests_used": 0,
+ "updated_at": "2026-12-10T10:05:37+00:00",
+ "errors": {
+  "fetch": [
+   "2026-12-10T10:05:37+00:00 HTTPStatusError: HTTP 400 for https://iiif.archive.org/image/iiif/3/z_lxxxxviiij%2Fz_lxxxxviiij_jp2.zip%2Fz_lxxxxviiij_jp2%2Fz_lxxxxviiij_0000.jp2/full/!1400,1400/0/default.jpg"
+  ]
+ }
+}

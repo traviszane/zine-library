@@ -1,0 +1,277 @@
+{
+ "id": "bzlnewsletter-202307",
+ "status": "translating",
+ "started_at": "2026-12-10T10:02:33+00:00",
+ "entry": {
+  "id": "bzlnewsletter-202307",
+  "title": "texts Barnard Zine Library Newsletter, July 2023",
+  "maker": "Barnard Zine Library",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "en",
+  "language_raw": "eng",
+  "year": "2023",
+  "date_raw": "2023-07-01T00:00:00Z",
+  "license": {
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "code": "by-nc",
+   "name": "CC BY-NC 4.0",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/bzlnewsletter-202307",
+  "manifest_url": "https://iiif.archive.org/iiif/3/bzlnewsletter-202307/manifest.json",
+  "page_count": 8,
+  "subjects": [
+   "zines",
+   "zine libraries",
+   "barnard zine library",
+   "tattoos",
+   "LCSH"
+  ],
+  "collections": [
+   "newsletters_inbox",
+   "newsletters",
+   "magazine_rack"
+  ],
+  "description_raw": "This month's newsletter includes some exciting staff news, an unexciting Instagram post, and a July \"We've Got a Zine for That\" theme reveal: tattoo*. We share the latest new-to-us Library of Congress Subject Headings and highlight Hear Us Emerging Sisters (HUES) zine from 1996. Finally, zine library staff divulge what's bringing them joy this month (spoiler: #OrcaUprising).This is the first issue edited by rising sophomore Alex Owens.",
+  "flags": [],
+  "collected_at": "2026-12-06T21:24:33+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/bzlnewsletter-202307%2FBZLNewsletter202307_jp2.zip%2FBZLNewsletter202307_jp2%2FBZLNewsletter202307_0000.jp2",
+   "width": 2481,
+   "height": 3509
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/bzlnewsletter-202307%2FBZLNewsletter202307_jp2.zip%2FBZLNewsletter202307_jp2%2FBZLNewsletter202307_0001.jp2",
+   "width": 2481,
+   "height": 3509
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/bzlnewsletter-202307%2FBZLNewsletter202307_jp2.zip%2FBZLNewsletter202307_jp2%2FBZLNewsletter202307_0002.jp2",
+   "width": 2481,
+   "height": 3509
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/bzlnewsletter-202307%2FBZLNewsletter202307_jp2.zip%2FBZLNewsletter202307_jp2%2FBZLNewsletter202307_0003.jp2",
+   "width": 2481,
+   "height": 3509
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/bzlnewsletter-202307%2FBZLNewsletter202307_jp2.zip%2FBZLNewsletter202307_jp2%2FBZLNewsletter202307_0004.jp2",
+   "width": 2481,
+   "height": 3509
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/bzlnewsletter-202307%2FBZLNewsletter202307_jp2.zip%2FBZLNewsletter202307_jp2%2FBZLNewsletter202307_0005.jp2",
+   "width": 2481,
+   "height": 3509
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/bzlnewsletter-202307%2FBZLNewsletter202307_jp2.zip%2FBZLNewsletter202307_jp2%2FBZLNewsletter202307_0006.jp2",
+   "width": 2481,
+   "height": 3509
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/bzlnewsletter-202307%2FBZLNewsletter202307_jp2.zip%2FBZLNewsletter202307_jp2%2FBZLNewsletter202307_0007.jp2",
+   "width": 2481,
+   "height": 3509
+  }
+ ],
+ "batches": {
+  "0": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is an independent library newsletter published in a DIY zine format."
+   },
+   "topics": [
+    "Queer & Feminist",
+    "Personal & Diary"
+   ],
+   "vibes": [
+    "playful",
+    "earnest",
+    "nostalgic"
+   ],
+   "origin": {
+    "publisher": "Barnard Zine Library",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "2023",
+    "evidence": [
+     "page 1: 'BARNARD ZINE LIBRARY NEWSLETTER'",
+     "page 1: 'July'23'"
+    ]
+   },
+   "facts": [
+    "page 2 mentions summer zine assistants Alex Owens and Erinma Onyewuchi and Jenna",
+    "page 2 mentions a Pre-College class titled The Perzine Is Political",
+    "page 3 mentions the course runs through July 13, 2023",
+    "page 5 highlights tattoos as a zine theme with a zine by Nynxia Farey"
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "1": "[collage: title banner] BARNARD ZINE LIBRARY NEWSLETTER\nJuly'23\nMAYBE SUMMER WILL\nCOME THIS MONTH?!?\n[collage: bear wearing sunglasses and holding a zine reading 'A RLY COOL ZINE']\nFollow us on\nInstagram\n@barnardzinelibrary",
+    "2": "2\nDear You-\nWhat are your big summer plans?\nRight now, we're all about the\nsix high school students in\nour Pre-College class The\nPerzine Is Political.\nAn important topic of discussion is making\nschool fun and overthrowing the ten-page\npaperarchy.\nMeanwhile, Claudia just returned from\nGainesville, FL after working on a project with\nthe Civic Media Center, which was their first\nzine library. [drawing of blue heart] Later this summer, they'll\nattend the Zine Librarians unConference in San\nFrancisco.\nBut for the moment, summer zine assistants Alex\nOwens and Erinma Onyewuchi, along with Claudia\nand me, are helping support zine researchers\nfrom Germany, Hong Kong, and the UK.\nJenna",
+    "3": "3\nEvents @ the Zine Lib\nThe Perzine Is Political\nAs referenced in our intro, our zine librarian is\nhosting a Pre-College course titled The Perzine is\nPolitical. The course runs through July I3, 2023.\n[collage: photo of zine library stack with sign 'The Perzine Is Political' and book cover 'GIRL ZINES making media doing feminism']\nStudents are readings zines, academic articles,\nand excerpts from Girl Zines: Making Media, Doing\nFeminism by Alison Piepmeier.",
+    "4": "4\nInstagram Highlight\nThis month we\nhighlighted zines we\npurchased at\nBluestockings when we\nwere tabling at the\nLower East Side Pride\nBook Crawl.\nWe also tabled at the\nevents, giving away\ncopies of the Barnard\nZine Library Zine and\nother zines and\nstickers from our swag-\nbrary.\nWe are excited to have\nErinma leading our\nsocial media this\nsummer!\n(Click to open post!)",
+    "5": "5\n\"We've got a zine\nfor that!\"\nZines on...\nTATTOOS\nSome of top subject\nheadings\nused to describe the\nzines are\nTattooed People\nTattoo Artists\nWomen Tattoo\nArtists\nTattooing\nAfrican-\nAmerican\nWomen\n[collage: zine cover titled 'DID THAT HURT? Self-advocacy for a safe and awesome tattoo experience by Nynxia Farey']\nClick here to learn more about our\ntattoo zines!",
+    "6": "6\nNew-to-Us Library of Congress\nSubject Headings\n- Beetles\n- Haiku\n- Horses\n- Internet searching\n- Lobel, Arnold\n- Lucid dreams\n- Musical theater\n- Noise\n- People with bipolar disorder\n  (replaces Manic-depressive persons)\n- Pet adoption\n- Sexual freedom\n- Silence\n- Silence in music\n- Trachea--Intubation"
+   }
+  },
+  "1": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "not_zine",
+    "reason": "This is a library newsletter and publication review."
+   },
+   "topics": [
+    "Queer & Feminist",
+    "Photography"
+   ],
+   "vibes": [
+    "nostalgic",
+    "earnest",
+    "playful"
+   ],
+   "origin": {
+    "publisher": "Barnard Zine Library staff",
+    "collective": "Barnard Zine Library",
+    "city": "New York, NY",
+    "country": "",
+    "year": "2023",
+    "evidence": [
+     "page 8: 'Written & Published by Barnard Zine Library staff in New York, NY 2023'"
+    ]
+   },
+   "facts": [
+    "page 7: HUES (Hear Us Emerging Sisters) is from Winter 1996.",
+    "page 8: Compiled by Alex Owens BC '26.",
+    "page 8: Designed by Nayla Delgado BC '24.",
+    "page 8: Graphics by Suze Myers BC'16, Canva, & the Noun Project.",
+    "page 8: Written & Published by Barnard Zine Library staff in New York, NY 2023."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": "None"
+   },
+   "texts": {
+    "7": "[Title banner: Zine Review] 7\n\n[Underlined heading: Hear Us Emerging Sisters (HUES): Winter 1996]\n\n[Image of magazine cover: HUES, A Woman's Guide, Power and Attitude, Winter 1996, featuring four women of color]\n\nHues' (Hear Us Emerging Sisters) Winter 1996 provides guidance for women about any topic that could be on their minds. From choosing the right tattoo to credit cards, this issue packs original photography, retro graphic design, and explorative articles into 8 by 11 heaven!\n\nThis work considers and forefronts the experience and curiosities of women of color in its numerous articles, submitted essays, and advertisements. If you are looking for a piece of the nineties with timeless issues that apply to today look no further than HUES! Check out this issue or the whole series on CLIO! - Erinma",
+    "8": "[Black banner with white text: What's bringing the zine library staff joy this month?]\n\ngetting new headphones - Alex\n\nbike trails and spanish moss - Claudia\n\nconnecting with ghanaian artists - Erinma\n\nthe orca uprising - Jenna\n\n[Header: Credits]\n\n* Compiled by Alex Owens BC '26\n\n* Designed by Nayla Delgado BC '24\n\n* Graphics by Suze Myers BC'16, Canva, & the Noun Project\n\n* Written & Published by Barnard Zine Library staff in New York, NY 2023\n\nSign up for our announcements list by emailing zines@barnard.edu!"
+   }
+  }
+ },
+ "synthesis": {
+  "is_zine": {
+   "verdict": "zine",
+   "reason": "It is an independent library newsletter published in a DIY zine format."
+  },
+  "topics": [
+   "Queer & Feminist",
+   "Personal & Diary"
+  ],
+  "vibes": [
+   "playful",
+   "earnest",
+   "nostalgic"
+  ],
+  "origin": {
+   "publisher": "Barnard Zine Library staff",
+   "collective": "Barnard Zine Library",
+   "city": "New York, NY",
+   "country": "",
+   "year": "2023"
+  },
+  "original_language": "en",
+  "description_en": "The July 2023 newsletter from the Barnard Zine Library features staff updates, zine themes, and reviews.",
+  "about_en": "This July 2023 newsletter was written and published by the Barnard Zine Library staff in New York, NY. Compiled by Alex Owens and designed by Nayla Delgado, it highlights summer zine projects, tattoo-themed zines, new Library of Congress Subject Headings, and a review of the 1996 zine HUES.",
+  "description_original": "",
+  "about_original": "",
+  "ungrounded_dropped": []
+ },
+ "translations": {},
+ "requests_used": 6,
+ "updated_at": "2026-12-10T10:03:18+00:00",
+ "flags": [
+  "zine check: some page batches said not_zine"
+ ],
+ "screen": {
+  "hate": {
+   "found": false,
+   "reason": ""
+  },
+  "right_wing": {
+   "found": false,
+   "reason": ""
+  }
+ },
+ "notes": {
+  "es": {
+   "description": "El boletín de julio de 2023 de la Barnard Zine Library incluye novedades del personal, temas de fanzines y reseñas.",
+   "about": "Este boletín de julio de 2023 fue escrito y publicado por el personal de la Barnard Zine Library en Nueva York, NY. Recopilado por Alex Owens y diseñado por Nayla Delgado, destaca proyectos de fanzines de verano, fanzines con temática de tatuajes, los nuevos encabezados de materia de la Biblioteca del Congreso y una reseña del fanzine HUES de 1996."
+  },
+  "pt": {
+   "description": "O boletim de julho de 2023 da Barnard Zine Library apresenta atualizações da equipe, temas de zines e resenhas.",
+   "about": "Este boletim de julho de 2023 foi escrito e publicado pela equipe da Barnard Zine Library em Nova York, NY. Compilado por Alex Owens e projetado por Nayla Delgado, ele destaca projetos de zines de verão, zines com temática de tatuagem, novos cabeçalhos de assunto da Biblioteca do Congresso e uma resenha do zine HUES de 1996."
+  },
+  "fr": {
+   "description": "La lettre d'information de juillet 2023 de la Barnard Zine Library propose des actualites de l' equipe, des themes de fanzines et des critiques.",
+   "about": "Cette lettre d'information de juillet 2023 a ete redigee et publiee par l'equipe de la Barnard Zine Library a New York, NY. Compilee par Alex Owens et concue par Nayla Delgado, elle met en valeur des projets de fanzines d' ete, des fanzines sur le theme du tatouage, de nouvelles vedettes-matieres de la Bibliotheque du Congres et une critique du fanzine HUES de 1996."
+  },
+  "de": {
+   "description": "Der Newsletter vom Juli 2023 der Barnard Zine Library bietet Neuigkeiten zum Team, Zine-Themen und Besprechungen.",
+   "about": "Dieser Newsletter vom Juli 2023 wurde vom Team der Barnard Zine Library in New York, NY, geschrieben und herausgegeben. Zusammengestellt von Alex Owens und gestaltet von Nayla Delgado, hebt er sommerliche Zine-Projekte, Zines zum Thema Tattoos, neue Schlagwörter der Library of Congress und eine Besprechung des Zines HUES aus dem Jahr 1996 hervor."
+  },
+  "it": {
+   "description": "La newsletter di luglio 2023 della Barnard Zine Library include aggiornamenti sullo staff, temi di fanzine e recensioni.",
+   "about": "Questa newsletter di luglio 2023 è stata scritta e pubblicata dallo staff della Barnard Zine Library a New York, NY. Compilata da Alex Owens e progettata da Nayla Delgado, mette in evidenza progetti di fanzine estivi, fanzine a tema tatuaggi, le nuove intestazioni di soggetto della Library of Congress e una recensione della fanzine HUES del 1996."
+  },
+  "ja": {
+   "description": "Barnard Zine Libraryの2023年7月のニュースレターには、スタッフの近況、ジンのテーマ、レビューが掲載されています。",
+   "about": "この2023年7月のニュースレターは、ニューヨーク州ニューヨークのBarnard Zine Libraryスタッフによって執筆および発行されました。アレックス・オーウェンスが編集し、ネイラ・デルガドがデザインを手がけ、夏のジンプロジェクト、タトゥーをテーマにしたジン、米国議会図書館の新しい件名標目、そして1996年のジン「HUES」のレビューを紹介しています。"
+  },
+  "ko": {
+   "description": "Barnard Zine Library의 2023년 7월 소식지에는 스태프 소식, 진 주제, 리뷰가 담겨 있습니다.",
+   "about": "이 2023년 7월 소식지는 뉴욕주 뉴욕에 있는 Barnard Zine Library 스태프가 쓰고 발행했습니다. 알렉스 오웬스(Alex Owens)가 엮고 나일라 델가도(Nayla Delgado)가 디자인했으며, 여름 진 프로젝트, 타투를 주제로 한 진, 미국의회도서관의 새로운 주제명 표목, 그리고 1996년 진 'HUES'에 대한 리뷰를 소개합니다."
+  },
+  "ar": {
+   "description": "تتضمن نشرة يوليو 2023 الصادرة عن Barnard Zine Library أخبار الموظفين وموضوعات المجلات المستقلة والمراجعات.",
+   "about": "كتبت هذه النشرة الصادرة في يوليو 2023 ونشرها موظفو Barnard Zine Library في نيويورك، بولاية نيويورك. وقد جمعها أليكس أووينز وصممتها نايلا ديلغادو، وهي تسلط الضوء على مشاريع المجلات الصيفية، والمجلات التي تحمل طابع الوشم، ورؤوس الموضوعات الجديدة لمكتبة الكونغرس، ومراجعة لمجلة HUES لعام 1996."
+  }
+ },
+ "errors": {
+  "notes": [
+   "2026-12-10T10:03:18+00:00 untranslated notes for ['zh']"
+  ]
+ }
+}

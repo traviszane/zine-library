@@ -1,6 +1,6 @@
 {
  "id": "Flipside311982",
- "status": "reading",
+ "status": "failed",
  "started_at": "2026-12-09T06:16:59+00:00",
  "entry": {
   "id": "Flipside311982",
@@ -572,12 +572,13 @@
  },
  "synthesis": null,
  "translations": {},
- "requests_used": 5,
- "updated_at": "2026-12-10T04:10:32+00:00",
+ "requests_used": 9,
+ "updated_at": "2026-12-10T10:02:21+00:00",
  "errors": {
   "read:1": [
    "2026-12-09T06:18:02+00:00 ValueError: Gemini blocked the reply (block_reason=None, finish_reason=RECITATION)",
-   "2026-12-10T04:10:32+00:00 ValueError: Gemini blocked the reply (block_reason=None, finish_reason=RECITATION)"
+   "2026-12-10T04:10:32+00:00 ValueError: Gemini blocked the reply (block_reason=None, finish_reason=RECITATION)",
+   "2026-12-10T10:02:21+00:00 RateLimitError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
   ]
  }
 }

@@ -597,7 +597,7 @@
  "synthesis": null,
  "translations": {},
  "requests_used": 4,
- "updated_at": "2026-12-10T04:11:59+00:00",
+ "updated_at": "2026-12-10T10:02:30+00:00",
  "errors": {
   "read:0": [
    "2026-12-04T11:27:48+00:00 JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
@@ -610,7 +610,8 @@
    "2026-12-08T03:47:05+00:00 HTTPStatusError: HTTP 400 for https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-s%2FNutKnee-Reader-portrait-s_jp2.zip%2FNutKnee-Reader-portrait-s_jp2%2FNutKnee-Reader-portrait-s_0021.jp2/full/!1400,1400/0/default.jpg",
    "2026-12-09T00:25:08+00:00 HTTPStatusError: HTTP 400 for https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-s%2FNutKnee-Reader-portrait-s_jp2.zip%2FNutKnee-Reader-portrait-s_jp2%2FNutKnee-Reader-portrait-s_0021.jp2/full/!1400,1400/0/default.jpg",
    "2026-12-09T06:08:53+00:00 HTTPStatusError: HTTP 400 for https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-s%2FNutKnee-Reader-portrait-s_jp2.zip%2FNutKnee-Reader-portrait-s_jp2%2FNutKnee-Reader-portrait-s_0021.jp2/full/!1400,1400/0/default.jpg",
-   "2026-12-10T04:11:59+00:00 HTTPStatusError: HTTP 400 for https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-s%2FNutKnee-Reader-portrait-s_jp2.zip%2FNutKnee-Reader-portrait-s_jp2%2FNutKnee-Reader-portrait-s_0021.jp2/full/!1400,1400/0/default.jpg"
+   "2026-12-10T04:11:59+00:00 HTTPStatusError: HTTP 400 for https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-s%2FNutKnee-Reader-portrait-s_jp2.zip%2FNutKnee-Reader-portrait-s_jp2%2FNutKnee-Reader-portrait-s_0021.jp2/full/!1400,1400/0/default.jpg",
+   "2026-12-10T10:02:30+00:00 HTTPStatusError: HTTP 400 for https://iiif.archive.org/image/iiif/3/nut-knee-reader-portrait-s%2FNutKnee-Reader-portrait-s_jp2.zip%2FNutKnee-Reader-portrait-s_jp2%2FNutKnee-Reader-portrait-s_0021.jp2/full/!1400,1400/0/default.jpg"
   ]
  }
 }
