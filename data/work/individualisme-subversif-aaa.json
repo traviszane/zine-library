@@ -190,13 +190,14 @@
  "synthesis": null,
  "translations": {},
  "requests_used": 0,
- "updated_at": "2026-12-11T06:58:00+00:00",
+ "updated_at": "2026-12-11T11:09:52+00:00",
  "errors": {
   "fetch": [
    "2026-12-09T06:18:04+00:00 HTTPStatusError: HTTP 400 for https://iiif.archive.org/image/iiif/3/individualisme-subversif-aaa%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2.zip%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2%2FINDIVIDUALISME%20SUBVERSIF_AAA_0000.jp2/full/!1400,1400/0/default.jpg",
    "2026-12-10T04:11:51+00:00 HTTPStatusError: HTTP 400 for https://iiif.archive.org/image/iiif/3/individualisme-subversif-aaa%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2.zip%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2%2FINDIVIDUALISME%20SUBVERSIF_AAA_0000.jp2/full/!1400,1400/0/default.jpg",
    "2026-12-10T10:02:22+00:00 HTTPStatusError: HTTP 400 for https://iiif.archive.org/image/iiif/3/individualisme-subversif-aaa%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2.zip%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2%2FINDIVIDUALISME%20SUBVERSIF_AAA_0000.jp2/full/!1400,1400/0/default.jpg",
-   "2026-12-11T06:58:00+00:00 HTTPStatusError: HTTP 400 for https://iiif.archive.org/image/iiif/3/individualisme-subversif-aaa%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2.zip%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2%2FINDIVIDUALISME%20SUBVERSIF_AAA_0000.jp2/full/!1400,1400/0/default.jpg"
+   "2026-12-11T06:58:00+00:00 HTTPStatusError: HTTP 400 for https://iiif.archive.org/image/iiif/3/individualisme-subversif-aaa%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2.zip%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2%2FINDIVIDUALISME%20SUBVERSIF_AAA_0000.jp2/full/!1400,1400/0/default.jpg",
+   "2026-12-11T11:09:52+00:00 HTTPStatusError: HTTP 400 for https://iiif.archive.org/image/iiif/3/individualisme-subversif-aaa%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2.zip%2FINDIVIDUALISME%20SUBVERSIF_AAA_jp2%2FINDIVIDUALISME%20SUBVERSIF_AAA_0000.jp2/full/!1400,1400/0/default.jpg"
   ]
  }
 }
