@@ -201,13 +201,14 @@
  "synthesis": null,
  "translations": {},
  "requests_used": 0,
- "updated_at": "2026-12-10T10:00:23+00:00",
+ "updated_at": "2026-12-11T06:37:15+00:00",
  "errors": {
   "fetch": [
    "2026-12-09T00:25:35+00:00 HTTPStatusError: HTTP 400 for https://iiif.archive.org/image/iiif/3/0093-pure-de-gato-2-1991%2F0093-pure-de-gato-2-1991_jp2.zip%2F0093-pure-de-gato-2-1991_jp2%2F0093-pure-de-gato-2-1991_0005.jp2/full/!1400,1400/0/default.jpg",
    "2026-12-09T06:08:45+00:00 HTTPStatusError: HTTP 400 for https://iiif.archive.org/image/iiif/3/0093-pure-de-gato-2-1991%2F0093-pure-de-gato-2-1991_jp2.zip%2F0093-pure-de-gato-2-1991_jp2%2F0093-pure-de-gato-2-1991_0005.jp2/full/!1400,1400/0/default.jpg",
    "2026-12-10T04:09:25+00:00 HTTPStatusError: HTTP 400 for https://iiif.archive.org/image/iiif/3/0093-pure-de-gato-2-1991%2F0093-pure-de-gato-2-1991_jp2.zip%2F0093-pure-de-gato-2-1991_jp2%2F0093-pure-de-gato-2-1991_0005.jp2/full/!1400,1400/0/default.jpg",
-   "2026-12-10T10:00:23+00:00 HTTPStatusError: HTTP 400 for https://iiif.archive.org/image/iiif/3/0093-pure-de-gato-2-1991%2F0093-pure-de-gato-2-1991_jp2.zip%2F0093-pure-de-gato-2-1991_jp2%2F0093-pure-de-gato-2-1991_0005.jp2/full/!1400,1400/0/default.jpg"
+   "2026-12-10T10:00:23+00:00 HTTPStatusError: HTTP 400 for https://iiif.archive.org/image/iiif/3/0093-pure-de-gato-2-1991%2F0093-pure-de-gato-2-1991_jp2.zip%2F0093-pure-de-gato-2-1991_jp2%2F0093-pure-de-gato-2-1991_0005.jp2/full/!1400,1400/0/default.jpg",
+   "2026-12-11T06:37:15+00:00 HTTPStatusError: HTTP 400 for https://iiif.archive.org/image/iiif/3/0093-pure-de-gato-2-1991%2F0093-pure-de-gato-2-1991_jp2.zip%2F0093-pure-de-gato-2-1991_jp2%2F0093-pure-de-gato-2-1991_0005.jp2/full/!1400,1400/0/default.jpg"
   ]
  }
 }
