@@ -1,0 +1,1208 @@
+{
+ "id": "quiet-subway-volume-two-zine",
+ "status": "done",
+ "started_at": "2026-12-12T01:18:10+00:00",
+ "entry": {
+  "id": "quiet-subway-volume-two-zine",
+  "title": "Quiet Subway Volume Two Zine",
+  "maker": "Lorenzo Sanjuan, Misha Sklar, Zhenya Sklar",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "en",
+  "language_raw": "eng",
+  "year": "2026",
+  "date_raw": "2026-01-17T00:00:00Z",
+  "license": {
+   "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "code": "pd",
+   "name": "Public Domain Mark",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/quiet-subway-volume-two-zine",
+  "manifest_url": "https://iiif.archive.org/iiif/3/quiet-subway-volume-two-zine/manifest.json",
+  "page_count": 44,
+  "subjects": [
+   "artsbirthday",
+   "subway series"
+  ],
+  "collections": [
+   "zines_inbox",
+   "zines"
+  ],
+  "description_raw": "On Saturday, January 17, 2026, we continued the tradition begun the previous year with subway noise, transforming the subway into a moving instrument. Ahead of the performance, artists and musicians were invited to create visual responses to the idea of quiet noise, drawing inspiration from the silent-film era and films produced at Vitagraph Studios in Brooklyn. This year’s journey began at Coney Island Station on the Q line and traveled northward along the Brighton Line, concluding at Avenue M Station, near the iconic chimney that anchors the area’s cinematic history. The performance wove together field recordings, live improvisation, and collaborative noise, turning the subway’s hum into a single celebratory piece. subway quiet volume two — Art’s Birthday 1,000,063rd subway series by Misha, Zhenya & Lorenzo Sound artists: Omen Project, Marija Kovačević, Serhiy Ruskyy, Awkward Silence, Shiloh Blue, and Lorenzo Sanjuán. Visual collaborators: Zhenya Sklar, Matt Miller, Benjamin Levitt,Ray Weitzenberg, David Beyers, Brian Gibson Kish, Chuck Bettis, Dani Morgenstern, F. Davelman, Federico Balducci, Noxmade, Jonathan Franco, soldoutartshow, magazinnik, Terminally Alive Human, Manya Kotlin, Marcia Bassett, Smiley Bird, and Tracy Cregan. Photos by Anton Foton Video editing by Juan Paredes with footage by Ralf Beuschlein, Felix Davelman, Michael Magazinnik, Yakov Sklar, Peter Whitney (Jaguarpsychosis), and Zhenya Sklar. Special thanks to all the artists.",
+  "flags": [],
+  "collected_at": "2026-12-04T11:04:58+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/quiet-subway-volume-two-zine%2Fquiet%20subway%20volume%20two%20zine_jp2.zip%2Fquiet%20subway%20volume%20two%20zine_jp2%2Fquiet%20subway%20volume%20two%20zine_0000.jp2",
+   "width": 2026,
+   "height": 1951
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/quiet-subway-volume-two-zine%2Fquiet%20subway%20volume%20two%20zine_jp2.zip%2Fquiet%20subway%20volume%20two%20zine_jp2%2Fquiet%20subway%20volume%20two%20zine_0001.jp2",
+   "width": 2026,
+   "height": 1951
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/quiet-subway-volume-two-zine%2Fquiet%20subway%20volume%20two%20zine_jp2.zip%2Fquiet%20subway%20volume%20two%20zine_jp2%2Fquiet%20subway%20volume%20two%20zine_0002.jp2",
+   "width": 2026,
+   "height": 1951
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/quiet-subway-volume-two-zine%2Fquiet%20subway%20volume%20two%20zine_jp2.zip%2Fquiet%20subway%20volume%20two%20zine_jp2%2Fquiet%20subway%20volume%20two%20zine_0003.jp2",
+   "width": 2026,
+   "height": 1951
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/quiet-subway-volume-two-zine%2Fquiet%20subway%20volume%20two%20zine_jp2.zip%2Fquiet%20subway%20volume%20two%20zine_jp2%2Fquiet%20subway%20volume%20two%20zine_0004.jp2",
+   "width": 2026,
+   "height": 1951
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/quiet-subway-volume-two-zine%2Fquiet%20subway%20volume%20two%20zine_jp2.zip%2Fquiet%20subway%20volume%20two%20zine_jp2%2Fquiet%20subway%20volume%20two%20zine_0005.jp2",
+   "width": 2026,
+   "height": 1951
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/quiet-subway-volume-two-zine%2Fquiet%20subway%20volume%20two%20zine_jp2.zip%2Fquiet%20subway%20volume%20two%20zine_jp2%2Fquiet%20subway%20volume%20two%20zine_0006.jp2",
+   "width": 2026,
+   "height": 1951
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/quiet-subway-volume-two-zine%2Fquiet%20subway%20volume%20two%20zine_jp2.zip%2Fquiet%20subway%20volume%20two%20zine_jp2%2Fquiet%20subway%20volume%20two%20zine_0007.jp2",
+   "width": 2026,
+   "height": 1951
+  },
+  {
+   "n": 9,
+   "label": "8",
+   "image": "https://iiif.archive.org/image/iiif/3/quiet-subway-volume-two-zine%2Fquiet%20subway%20volume%20two%20zine_jp2.zip%2Fquiet%20subway%20volume%20two%20zine_jp2%2Fquiet%20subway%20volume%20two%20zine_0008.jp2",
+   "width": 2026,
+   "height": 1951
+  },
+  {
+   "n": 10,
+   "label": "9",
+   "image": "https://iiif.archive.org/image/iiif/3/quiet-subway-volume-two-zine%2Fquiet%20subway%20volume%20two%20zine_jp2.zip%2Fquiet%20subway%20volume%20two%20zine_jp2%2Fquiet%20subway%20volume%20two%20zine_0009.jp2",
+   "width": 2026,
+   "height": 1951
+  },
+  {
+   "n": 11,
+   "label": "10",
+   "image": "https://iiif.archive.org/image/iiif/3/quiet-subway-volume-two-zine%2Fquiet%20subway%20volume%20two%20zine_jp2.zip%2Fquiet%20subway%20volume%20two%20zine_jp2%2Fquiet%20subway%20volume%20two%20zine_0010.jp2",
+   "width": 2026,
+   "height": 1951
+  },
+  {
+   "n": 12,
+   "label": "11",
+   "image": "https://iiif.archive.org/image/iiif/3/quiet-subway-volume-two-zine%2Fquiet%20subway%20volume%20two%20zine_jp2.zip%2Fquiet%20subway%20volume%20two%20zine_jp2%2Fquiet%20subway%20volume%20two%20zine_0011.jp2",
+   "width": 2026,
+   "height": 1951
+  },
+  {
+   "n": 13,
+   "label": "12",
+   "image": "https://iiif.archive.org/image/iiif/3/quiet-subway-volume-two-zine%2Fquiet%20subway%20volume%20two%20zine_jp2.zip%2Fquiet%20subway%20volume%20two%20zine_jp2%2Fquiet%20subway%20volume%20two%20zine_0012.jp2",
+   "width": 2026,
+   "height": 1951
+  },
+  {
+   "n": 14,
+   "label": "13",
+   "image": "https://iiif.archive.org/image/iiif/3/quiet-subway-volume-two-zine%2Fquiet%20subway%20volume%20two%20zine_jp2.zip%2Fquiet%20subway%20volume%20two%20zine_jp2%2Fquiet%20subway%20volume%20two%20zine_0013.jp2",
+   "width": 2026,
+   "height": 1951
+  },
+  {
+   "n": 15,
+   "label": "14",
+   "image": "https://iiif.archive.org/image/iiif/3/quiet-subway-volume-two-zine%2Fquiet%20subway%20volume%20two%20zine_jp2.zip%2Fquiet%20subway%20volume%20two%20zine_jp2%2Fquiet%20subway%20volume%20two%20zine_0014.jp2",
+   "width": 2026,
+   "height": 1951
+  },
+  {
+   "n": 16,
+   "label": "15",
+   "image": "https://iiif.archive.org/image/iiif/3/quiet-subway-volume-two-zine%2Fquiet%20subway%20volume%20two%20zine_jp2.zip%2Fquiet%20subway%20volume%20two%20zine_jp2%2Fquiet%20subway%20volume%20two%20zine_0015.jp2",
+   "width": 2026,
+   "height": 1951
+  },
+  {
+   "n": 17,
+   "label": "16",
+   "image": "https://iiif.archive.org/image/iiif/3/quiet-subway-volume-two-zine%2Fquiet%20subway%20volume%20two%20zine_jp2.zip%2Fquiet%20subway%20volume%20two%20zine_jp2%2Fquiet%20subway%20volume%20two%20zine_0016.jp2",
+   "width": 2026,
+   "height": 1951
+  },
+  {
+   "n": 18,
+   "label": "17",
+   "image": "https://iiif.archive.org/image/iiif/3/quiet-subway-volume-two-zine%2Fquiet%20subway%20volume%20two%20zine_jp2.zip%2Fquiet%20subway%20volume%20two%20zine_jp2%2Fquiet%20subway%20volume%20two%20zine_0017.jp2",
+   "width": 2026,
+   "height": 1951
+  },
+  {
+   "n": 19,
+   "label": "18",
+   "image": "https://iiif.archive.org/image/iiif/3/quiet-subway-volume-two-zine%2Fquiet%20subway%20volume%20two%20zine_jp2.zip%2Fquiet%20subway%20volume%20two%20zine_jp2%2Fquiet%20subway%20volume%20two%20zine_0018.jp2",
+   "width": 2026,
+   "height": 1951
+  },
+  {
+   "n": 20,
+   "label": "19",
+   "image": "https://iiif.archive.org/image/iiif/3/quiet-subway-volume-two-zine%2Fquiet%20subway%20volume%20two%20zine_jp2.zip%2Fquiet%20subway%20volume%20two%20zine_jp2%2Fquiet%20subway%20volume%20two%20zine_0019.jp2",
+   "width": 2026,
+   "height": 1951
+  },
+  {
+   "n": 21,
+   "label": "20",
+   "image": "https://iiif.archive.org/image/iiif/3/quiet-subway-volume-two-zine%2Fquiet%20subway%20volume%20two%20zine_jp2.zip%2Fquiet%20subway%20volume%20two%20zine_jp2%2Fquiet%20subway%20volume%20two%20zine_0020.jp2",
+   "width": 2026,
+   "height": 1951
+  },
+  {
+   "n": 22,
+   "label": "21",
+   "image": "https://iiif.archive.org/image/iiif/3/quiet-subway-volume-two-zine%2Fquiet%20subway%20volume%20two%20zine_jp2.zip%2Fquiet%20subway%20volume%20two%20zine_jp2%2Fquiet%20subway%20volume%20two%20zine_0021.jp2",
+   "width": 2026,
+   "height": 1951
+  },
+  {
+   "n": 23,
+   "label": "22",
+   "image": "https://iiif.archive.org/image/iiif/3/quiet-subway-volume-two-zine%2Fquiet%20subway%20volume%20two%20zine_jp2.zip%2Fquiet%20subway%20volume%20two%20zine_jp2%2Fquiet%20subway%20volume%20two%20zine_0022.jp2",
+   "width": 2026,
+   "height": 1951
+  },
+  {
+   "n": 24,
+   "label": "23",
+   "image": "https://iiif.archive.org/image/iiif/3/quiet-subway-volume-two-zine%2Fquiet%20subway%20volume%20two%20zine_jp2.zip%2Fquiet%20subway%20volume%20two%20zine_jp2%2Fquiet%20subway%20volume%20two%20zine_0023.jp2",
+   "width": 2026,
+   "height": 1951
+  },
+  {
+   "n": 25,
+   "label": "24",
+   "image": "https://iiif.archive.org/image/iiif/3/quiet-subway-volume-two-zine%2Fquiet%20subway%20volume%20two%20zine_jp2.zip%2Fquiet%20subway%20volume%20two%20zine_jp2%2Fquiet%20subway%20volume%20two%20zine_0024.jp2",
+   "width": 2026,
+   "height": 1951
+  },
+  {
+   "n": 26,
+   "label": "25",
+   "image": "https://iiif.archive.org/image/iiif/3/quiet-subway-volume-two-zine%2Fquiet%20subway%20volume%20two%20zine_jp2.zip%2Fquiet%20subway%20volume%20two%20zine_jp2%2Fquiet%20subway%20volume%20two%20zine_0025.jp2",
+   "width": 2026,
+   "height": 1951
+  },
+  {
+   "n": 27,
+   "label": "26",
+   "image": "https://iiif.archive.org/image/iiif/3/quiet-subway-volume-two-zine%2Fquiet%20subway%20volume%20two%20zine_jp2.zip%2Fquiet%20subway%20volume%20two%20zine_jp2%2Fquiet%20subway%20volume%20two%20zine_0026.jp2",
+   "width": 2026,
+   "height": 1951
+  },
+  {
+   "n": 28,
+   "label": "27",
+   "image": "https://iiif.archive.org/image/iiif/3/quiet-subway-volume-two-zine%2Fquiet%20subway%20volume%20two%20zine_jp2.zip%2Fquiet%20subway%20volume%20two%20zine_jp2%2Fquiet%20subway%20volume%20two%20zine_0027.jp2",
+   "width": 2026,
+   "height": 1951
+  },
+  {
+   "n": 29,
+   "label": "28",
+   "image": "https://iiif.archive.org/image/iiif/3/quiet-subway-volume-two-zine%2Fquiet%20subway%20volume%20two%20zine_jp2.zip%2Fquiet%20subway%20volume%20two%20zine_jp2%2Fquiet%20subway%20volume%20two%20zine_0028.jp2",
+   "width": 2026,
+   "height": 1951
+  },
+  {
+   "n": 30,
+   "label": "29",
+   "image": "https://iiif.archive.org/image/iiif/3/quiet-subway-volume-two-zine%2Fquiet%20subway%20volume%20two%20zine_jp2.zip%2Fquiet%20subway%20volume%20two%20zine_jp2%2Fquiet%20subway%20volume%20two%20zine_0029.jp2",
+   "width": 2026,
+   "height": 1951
+  },
+  {
+   "n": 31,
+   "label": "30",
+   "image": "https://iiif.archive.org/image/iiif/3/quiet-subway-volume-two-zine%2Fquiet%20subway%20volume%20two%20zine_jp2.zip%2Fquiet%20subway%20volume%20two%20zine_jp2%2Fquiet%20subway%20volume%20two%20zine_0030.jp2",
+   "width": 2026,
+   "height": 1951
+  },
+  {
+   "n": 32,
+   "label": "31",
+   "image": "https://iiif.archive.org/image/iiif/3/quiet-subway-volume-two-zine%2Fquiet%20subway%20volume%20two%20zine_jp2.zip%2Fquiet%20subway%20volume%20two%20zine_jp2%2Fquiet%20subway%20volume%20two%20zine_0031.jp2",
+   "width": 2026,
+   "height": 1951
+  },
+  {
+   "n": 33,
+   "label": "32",
+   "image": "https://iiif.archive.org/image/iiif/3/quiet-subway-volume-two-zine%2Fquiet%20subway%20volume%20two%20zine_jp2.zip%2Fquiet%20subway%20volume%20two%20zine_jp2%2Fquiet%20subway%20volume%20two%20zine_0032.jp2",
+   "width": 2026,
+   "height": 1951
+  },
+  {
+   "n": 34,
+   "label": "33",
+   "image": "https://iiif.archive.org/image/iiif/3/quiet-subway-volume-two-zine%2Fquiet%20subway%20volume%20two%20zine_jp2.zip%2Fquiet%20subway%20volume%20two%20zine_jp2%2Fquiet%20subway%20volume%20two%20zine_0033.jp2",
+   "width": 2026,
+   "height": 1951
+  },
+  {
+   "n": 35,
+   "label": "34",
+   "image": "https://iiif.archive.org/image/iiif/3/quiet-subway-volume-two-zine%2Fquiet%20subway%20volume%20two%20zine_jp2.zip%2Fquiet%20subway%20volume%20two%20zine_jp2%2Fquiet%20subway%20volume%20two%20zine_0034.jp2",
+   "width": 2026,
+   "height": 1951
+  },
+  {
+   "n": 36,
+   "label": "35",
+   "image": "https://iiif.archive.org/image/iiif/3/quiet-subway-volume-two-zine%2Fquiet%20subway%20volume%20two%20zine_jp2.zip%2Fquiet%20subway%20volume%20two%20zine_jp2%2Fquiet%20subway%20volume%20two%20zine_0035.jp2",
+   "width": 2026,
+   "height": 1951
+  },
+  {
+   "n": 37,
+   "label": "36",
+   "image": "https://iiif.archive.org/image/iiif/3/quiet-subway-volume-two-zine%2Fquiet%20subway%20volume%20two%20zine_jp2.zip%2Fquiet%20subway%20volume%20two%20zine_jp2%2Fquiet%20subway%20volume%20two%20zine_0036.jp2",
+   "width": 2026,
+   "height": 1951
+  },
+  {
+   "n": 38,
+   "label": "37",
+   "image": "https://iiif.archive.org/image/iiif/3/quiet-subway-volume-two-zine%2Fquiet%20subway%20volume%20two%20zine_jp2.zip%2Fquiet%20subway%20volume%20two%20zine_jp2%2Fquiet%20subway%20volume%20two%20zine_0037.jp2",
+   "width": 2026,
+   "height": 1951
+  },
+  {
+   "n": 39,
+   "label": "38",
+   "image": "https://iiif.archive.org/image/iiif/3/quiet-subway-volume-two-zine%2Fquiet%20subway%20volume%20two%20zine_jp2.zip%2Fquiet%20subway%20volume%20two%20zine_jp2%2Fquiet%20subway%20volume%20two%20zine_0038.jp2",
+   "width": 2026,
+   "height": 1951
+  },
+  {
+   "n": 40,
+   "label": "39",
+   "image": "https://iiif.archive.org/image/iiif/3/quiet-subway-volume-two-zine%2Fquiet%20subway%20volume%20two%20zine_jp2.zip%2Fquiet%20subway%20volume%20two%20zine_jp2%2Fquiet%20subway%20volume%20two%20zine_0039.jp2",
+   "width": 2026,
+   "height": 1951
+  },
+  {
+   "n": 41,
+   "label": "40",
+   "image": "https://iiif.archive.org/image/iiif/3/quiet-subway-volume-two-zine%2Fquiet%20subway%20volume%20two%20zine_jp2.zip%2Fquiet%20subway%20volume%20two%20zine_jp2%2Fquiet%20subway%20volume%20two%20zine_0040.jp2",
+   "width": 2026,
+   "height": 1951
+  },
+  {
+   "n": 42,
+   "label": "41",
+   "image": "https://iiif.archive.org/image/iiif/3/quiet-subway-volume-two-zine%2Fquiet%20subway%20volume%20two%20zine_jp2.zip%2Fquiet%20subway%20volume%20two%20zine_jp2%2Fquiet%20subway%20volume%20two%20zine_0041.jp2",
+   "width": 2026,
+   "height": 1951
+  },
+  {
+   "n": 43,
+   "label": "42",
+   "image": "https://iiif.archive.org/image/iiif/3/quiet-subway-volume-two-zine%2Fquiet%20subway%20volume%20two%20zine_jp2.zip%2Fquiet%20subway%20volume%20two%20zine_jp2%2Fquiet%20subway%20volume%20two%20zine_0042.jp2",
+   "width": 2026,
+   "height": 1951
+  },
+  {
+   "n": 44,
+   "label": "43",
+   "image": "https://iiif.archive.org/image/iiif/3/quiet-subway-volume-two-zine%2Fquiet%20subway%20volume%20two%20zine_jp2.zip%2Fquiet%20subway%20volume%20two%20zine_jp2%2Fquiet%20subway%20volume%20two%20zine_0043.jp2",
+   "width": 2026,
+   "height": 1951
+  }
+ ],
+ "batches": {
+  "0": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "This is an independent music and art zine documenting a subway sound performance."
+   },
+   "topics": [
+    "Art & Comics",
+    "Music & Punk"
+   ],
+   "vibes": [
+    "gritty",
+    "weird"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "Brooklyn",
+    "country": "",
+    "year": "2026",
+    "evidence": [
+     "page 3: 'Vitagraph Studios in Brooklyn'",
+     "page 3: 'Saturday, January 17, 2026'"
+    ]
+   },
+   "facts": [
+    "Page 3 states the performance took place on Saturday, January 17, 2026.",
+    "Page 3 states the journey began at Coney Island Station on the Q line and concluded at Avenue M Station.",
+    "Page 3 mentions inspiration from the silent-film era and Vitagraph Studios in Brooklyn.",
+    "Page 3 titles the work 'subway quiet volume two — Art's Birthday 1,000,063rd'."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": "None"
+   },
+   "texts": {
+    "1": "[Cover: yellow background with a central black and yellow circular emblem featuring the letter Q and text]",
+    "2": "[Photo of a cassette tape with a yellow sleeve and a button pin beside it]",
+    "3": "On Saturday, January 17, 2026, we continued the tradition begun the previous year with subway noise, transforming the subway into a moving instrument. Ahead of the performance, artists and musicians were invited to create visual responses to the idea of quiet noise, drawing inspiration from the silent-film era and films produced at Vitagraph Studios in Brooklyn. This year's journey began at Coney Island Station on the Q line and traveled northward along the Brighton Line, concluding at Avenue M Station, near the iconic chimney that anchors the area's cinematic history. The performance wove together field recordings, live improvisation, and collaborative noise, turning the subway's hum into a single celebratory piece.\n\nsubway quiet volume two\n— Art's Birthday 1,000,063rd",
+    "4": "[Spread background featuring large white text and folded paper strips with photo thumbnails]",
+    "5": "[Spread background featuring large white text and folded paper strips with photo thumbnails] \n\npp. 40-41\nWHO IS WHO",
+    "6": "[Grayscale image of a zig-zag cut and patterned paper texture]\n\n6"
+   }
+  },
+  "1": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "The publication is identified in metadata as a subway series zine created by independent artists and musicians."
+   },
+   "topics": [
+    "Art & Comics",
+    "Photography"
+   ],
+   "vibes": [
+    "weird",
+    "dreamy",
+    "gritty"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "Lorenzo Sanjuan, Misha Sklar, Zhenya Sklar",
+    "city": "",
+    "country": "",
+    "year": "2026",
+    "evidence": [
+     "metadata: 'maker': 'Lorenzo Sanjuan, Misha Sklar, Zhenya Sklar'",
+     "metadata: 'year': '2026'"
+    ]
+   },
+   "facts": [],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "7": "EXT. DAY. VIEW FROM THE SHORE OF A MOUNTAIN LAKE SURROUNDED BY TALL PINE TREES GENTLY SWAYING IN THE WIND.\n\nA man resembling my paternal grandfather, but someone else entirely, approaches the water. His pace is steady as he wades in; he shows no sign of noticing the fact that he is walking into a lake. He has never been as singularly focused as he is at this moment.\n\nThe mud on the bottom of the lake sucks at his loafers as he walks steadily toward the deep center of the lake. Buried now to his knees, he can walk no further. His head disappears below the surface.\n\nThe water is too dark to see the intensity of expression growing on his face. Years pass. Tectonic vibrations ooze through the earth into his body. He nods his head as his eyes blink away the algae forever.",
+    "8": "[Black and white photograph of people waiting on a subway platform at Stillwell Av, with a number 8 in the bottom left corner]",
+    "9": "[Four-panel black and white photographic collage showing bare trees, subway tracks and trains, and industrial chimneys, with a number 9 in the bottom right corner]",
+    "10": "[Black and white abstract architectural or signage photograph with linear light patterns, with a number 10 in the bottom left corner]",
+    "11": "[Black and white surreal drawing of a winding creature with multiple eyes and open mouths against a striped wavy background, with a number 11 in the bottom right corner]",
+    "12": "[Black and white photograph of a person in a dark coat standing before a textured wall holding a violin, with a number 12 in the bottom left corner]"
+   }
+  },
+  "2": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is an independently produced art and performance zine series documenting a subway art project."
+   },
+   "topics": [
+    "Art & Comics",
+    "Music & Punk"
+   ],
+   "vibes": [
+    "gritty",
+    "weird",
+    "chaotic"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "2026",
+    "evidence": [
+     "metadata: 'year': '2026'"
+    ]
+   },
+   "facts": [],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "13": "[photograph of the upper and lower portions of a violin neck and scroll in negative or shadow style] 13",
+    "14": "14 [grid of nine photographic stills showing a train, machinery details, construction, an ear with an earplug, a hospital or clinic room, geometric architectural details, a decibel meter, water splashing, earplugs, and ventilation grates]",
+    "15": "[collage of historical photographs of people and newspaper text blocks overlaid] agentspire enemy agents to keep the American defense nations down the leadership forces of the European and U.S. forces. The invasion carries [...] its release, the film generated a controversy rivaling The Birth of a Nation because it was considered to be militant propaganda. Producer Stuart Blackton believed that the U.S. should join the Allies involved in World War I overseas, and that its release the film generated a controversy rivaling The Birth of a Nation because it was considered to be militant propaganda. Producer Stuart Blackton believed that the U.S. should join the Allies involved in World War I overseas...",
+    "16": "WE HEAR YOU [advertisement on subway wall] 16 [black and white photo inside a subway car with passengers, one foreground figure wearing a mask made of netting or mesh with objects attached]",
+    "17": "FREEDOM [handwritten] Awkward silence. Staring at paintings awkward silence of being understood awkward silence of turning the corner awkward silence of being a deadbolt awkward silence of paper airplanes [photograph of a woman with arms crossed] [photograph of laundry hanging between buildings] [photograph of a jacket and clothing on a bed] ACCUSED [handwritten] Awkward silence of too many awkward silence of too few awkward silence of air bubbles awkward silence of open draw awkward silence of wind chimes [photograph of a woman pointing] 17",
+    "18": "18 [grid of four black and white photos of a person with blonde hair, collar, and scissors or a tool attached to their face/nose, posed in different settings including behind wire mesh and in a cage]"
+   }
+  },
+  "3": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "The metadata identifies this as part of a subway noise zine series."
+   },
+   "topics": [
+    "Art & Comics",
+    "Music & Punk"
+   ],
+   "vibes": [
+    "weird",
+    "gritty"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "2026",
+    "evidence": [
+     "metadata: 'year': '2026'",
+     "page 23: '2026'"
+    ]
+   },
+   "facts": [
+    "Page 23: artwork by Zhenya Sklar dated 2026."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "19": "[silent games games games games games games games games games games games games games games games 19 silent silent silent silent]",
+    "20": "[20 black and white photo of tall ship battle at sea]",
+    "21": "[collage of silhouetted figures and legs] [na es 40] 21",
+    "22": "\"SUBWAY QUIET\"",
+    "23": "ZHENYA SKLAR * [crossed out symbol] 2026",
+    "24": "24"
+   }
+  },
+  "4": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "The publication is part of a subway art and noise zine series created by independent artists and musicians."
+   },
+   "topics": [
+    "Art & Comics",
+    "Music & Punk"
+   ],
+   "vibes": [
+    "gritty",
+    "weird",
+    "chaotic"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "2026",
+    "evidence": [
+     "metadata: year: 2026"
+    ]
+   },
+   "facts": [
+    "Page 30 features the handwritten caption THE IMAGE SPEAKS TO ME IN DATA LOVE, MAKE VINYL NOT WAR."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "25": "[drawing of abstract geometric landscape and moon with number 25 in bottom right corner]",
+    "26": "[photocollage of a drum set and cymbals with number 26 in bottom left corner]",
+    "27": "[drawing of multi-eyed face in bowler hat with text: 💔OH! and number 27 in bottom right corner]",
+    "28": "[photograph inside a subway car with two people recording sound and number 28 in bottom left corner]",
+    "29": "[photocollage of subway car interiors with text snippets and number 29 in bottom right corner]",
+    "30": "MAKE VINYL. HEAR [inside vinyl graphic] [handwritten text at bottom]: THE IMAGE SPEAKS TO ME IN DATA LOVE, MAKE VINYL NOT WAR [number 30 in bottom left corner]"
+   }
+  },
+  "5": {
+   "language": "eng",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is an independent art and music zine documenting a subway sound performance."
+   },
+   "topics": [
+    "Art & Comics",
+    "Music & Punk"
+   ],
+   "vibes": [
+    "gritty",
+    "nostalgic",
+    "weird"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "Lorenzo Sanjuan, Misha Sklar, Zhenya Sklar",
+    "city": "",
+    "country": "",
+    "year": "2026",
+    "evidence": [
+     "metadata: 'maker': 'Lorenzo Sanjuan, Misha Sklar, Zhenya Sklar'",
+     "metadata: 'year': '2026'"
+    ]
+   },
+   "facts": [
+    "page 35: Features a sign reading 'SUBWAY QUIET VOLUME TWO' inside a subway car."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": "none"
+   },
+   "texts": {
+    "31": "[collage of a butterfly made of fabric with black spots and text]-the man in the box-office knows",
+    "32": "[black and white photograph inside a subway car with people and equipment]",
+    "33": "[black and white photograph looking into a large dark tunnel or pipe with audio equipment on a pile of gravel]",
+    "34": "[collage of black and white abstract patterns, tree branches, and concrete stairs]",
+    "35": "[black and white photograph of four men sitting on a subway train with a sign reading 'SUBWAY QUIET VOLUME TWO']",
+    "36": "[black and white photograph of people on a snowy subway platform with a train approaching]"
+   }
+  },
+  "6": {
+   "language": "eng",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is a collaborative DIY art and sound zine documenting a subway performance project."
+   },
+   "topics": [
+    "Art & Comics",
+    "Music & Punk"
+   ],
+   "vibes": [
+    "gritty",
+    "chaotic",
+    "earnest"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "Misha, Zhenya & Lorenzo",
+    "city": "",
+    "country": "",
+    "year": "2026",
+    "evidence": [
+     "page 42: 'subway series S Q Misha, Zhenya & Lorenzo'",
+     "metadata: '2026'"
+    ]
+   },
+   "facts": [
+    "Page 42 states the publication is 'subway quiet volume two — Art’s Birthday 1,000,063rd'.",
+    "Page 42 lists Misha, Zhenya & Lorenzo as creators of the subway series.",
+    "Page 42 lists sound artists including Omen Project, Marija Kovačević, Serhiy Ruskyy, Awkward Silence, Shiloh Blue, and Lorenzo Sanjuán."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "37": "[photo of a box and pins with faces] 37",
+    "38": "[QR code] 38",
+    "39": "[abstract collage in black and white] 39",
+    "40": "1 Omen Project {Project Vitagraph} Mr. Pickerill is a musician, poet, and multimedia artist from the Great Plains. His long-running Omen Project (since 1997) explores nuclear war and classical epic across performance, sound, and visual media. He lives and works in New York. 2 Marija Kovačević {Music for Broken Violins} Serbian-born, a violinist based in New York City Marija Kovačević works in classical, experimental, and improvised music and theater. Her project is an exploration of sonic textures with broken violins, bows and their fragments. 3 Awkward Silence {freedom acused} Misha Sklar is an NYC-based architect and artist who once wanted to be a firefighter and now makes fires and sonic obstructions. 21-24 Work~Home Commuting & Subway Quiet by Zhenya Sklar Born in Odessa, Ukraine, she has lived in New York City since 1989. Her work has been exhibited internationally. 6 Apparition (Bridget Riley) by Matt Miller 7 gas liquid solid by Benjamin Levitt 10 Atlantic Avenue-Pacific Street by Ray Weitzenberg 11 Blob Head Silent Noise by David Beyers 14 Experiential Exercises by Brian Gibson Kish 15 QuietNoise by Chuck Bettis 18 Danny Boy by Dani Morgenstern 40",
+    "41": "4 Serhiy Ruskyy {NEWS CART} An ongoing project of resistance to gravity: craving terms and conditions, S-space as A-void, a realm of consolation in defeat—seamless deadlines. Cheers to vague beginnings. 5 Shiloh Blue {Throat} Shiloh Janowick is an NYC-based sound artist concerned with embodying the causal force of chaos. Her primary methods are listening and response. 6 Lorenzo Sanjuan {LNIAB X for John Bunny} Explores perception before conviction, creating worlds where noise, light, and intuition coexist. Shaped by Huesca, Barcelona, Tokyo, and New York, the work flows through curiosity, unearthing, and transformation. 19 Silent Games by F.Davelman 20 Captain Blood (1924) by Federico Balducci 25 Interval by Noxmade 26 Shhh! by Jonathan Franco 27 Just Charles by soldoutartshow 30 The image speaks to me in data love by magazinnik 31 The man in the box office knows by Manya Kotlin 34 Stills from Caffenol developed Super 8 by Marcia Bassett 35 Legends on the Q by smileybird 38 Time 2B Quiet by Terminally Alive Human 39 Too Many Husbands by Tracy Cregan 41",
+    "42": "subway quiet volume two — Art’s Birthday 1,000,063rd subway series S Q Misha, Zhenya & Lorenzo Sound artists: Omen Project, Marija Kovačević, Serhiy Ruskyy, Awkward Silence, Shiloh Blue, and Lorenzo Sanjuán. Visual collaborators: Zhenya Sklar, Matt Miller, Benjamin Levitt, Ray Weitzenberg, David Beyers, Brian Gibson Kish, Chuck Bettis, Dani Morgenstern, F. Davelman, Federico Balducci, Noxmade, Jonathan Franco, soldoutartshow, magazinnik, Terminally Alive Human, Manya Kotlin, Marcia Bassett, Smiley Bird, and Tracy Cregan. Photos by Anton Foton Video editing by Juan Paredes with footage by Ralf Beuschlein, Felix Davelman, Michael Magazinnik, Yakov Sklar, Peter Whitney (Jaguarpsychosis), and Zhenya Sklar. Special thanks to all the artists. Long live art! [circular text: Long live art! Хай живе мистецтво! ¡Viva el arte! 芸術万歳! Živela umetnost! Živetnos]"
+   }
+  },
+  "7": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is an independent small-press publication featuring DIY art and music projects."
+   },
+   "topics": [
+    "Art & Comics",
+    "Music & Punk"
+   ],
+   "vibes": [
+    "playful",
+    "weird"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "2026",
+    "evidence": [
+     "metadata: 2026"
+    ]
+   },
+   "facts": [
+    "page 43 mentions 1,000,063rd Art's Birthday subway quiet volume two"
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "43": "1,000,063rd Art's Birthday subway quiet volume two [repeating pattern in a circle] [envelope containing a record and white paper insert] arte! Vive",
+    "44": "[QR code on yellow background]"
+   }
+  }
+ },
+ "synthesis": {
+  "is_zine": {
+   "verdict": "zine",
+   "reason": "This is an independent collaborative zine documenting a subway noise performance and art project."
+  },
+  "topics": [
+   "Art & Comics",
+   "Music & Punk"
+  ],
+  "vibes": [
+   "gritty",
+   "weird",
+   "chaotic"
+  ],
+  "origin": {
+   "publisher": "",
+   "collective": "Misha, Zhenya & Lorenzo",
+   "city": "Brooklyn",
+   "country": "",
+   "year": "2026"
+  },
+  "original_language": "en",
+  "description_en": "A DIY art and sound zine documenting a collaborative noise performance on the New York subway.",
+  "about_en": "Created by Misha, Zhenya, and Lorenzo for Art's Birthday 2026, this zine documents a moving sound performance along the Q line from Coney Island to Avenue M in Brooklyn. It features contributions from numerous sound artists and visual collaborators, drawing inspiration from silent-film history and Vitagraph Studios. The project transforms the everyday hum of the subway into a collaborative, celebratory sonic instrument.",
+  "description_original": "",
+  "about_original": "",
+  "ungrounded_dropped": []
+ },
+ "translations": {
+  "es": {
+   "texts": {
+    "1": "[Portada: fondo amarillo con un emblema circular central en negro y amarillo que presenta la letra Q y texto]",
+    "2": "[Foto de una cinta de casete con funda amarilla y un pin de chapa al lado]",
+    "3": "El sábado 17 de enero de 2026, continuamos la tradición iniciada el año anterior con ruido de metro, transformando el metro en un instrumento en movimiento. Antes de la actuación, artistas y músicos fueron invitados a crear respuestas visuales a la idea del ruido silencioso, inspirándose en la era del cine mudo y las películas producidas en los estudios Vitagraph en Brooklyn. El viaje de este año comenzó en la estación de Coney Island en la línea Q y viajó hacia el norte por la línea Brighton, concluyendo en la estación de la Avenida M, cerca de la emblemática chimenea que ancla la historia cinematográfica de la zona. La actuación entretejió grabaciones de campo, improvisación en vivo y ruido colaborativo, convirtiendo el zumbido del metro en una sola pieza de celebración.\n\nmetro silencioso volumen dos\n— Cumpleaños del Arte 1.000.063",
+    "4": "[Fondo del pliegue con texto blanco grande y tiras de papel dobladas con miniaturas de fotos]",
+    "5": "[Fondo del pliegue con texto blanco grande y tiras de papel dobladas con miniaturas de fotos] \n\npágs. 40-41\nQUIÉN ES QUIÉN",
+    "6": "[Imagen en escala de grises de un corte en zigzag y textura de papel estampada]\n\n6",
+    "7": "EXT. DÍA. VISTA DESDE LA ORILLA DE UN LAGO DE MONTAÑA RODEADO DE ALTOS PINOS QUE SE MECEN SUAVEMENTE CON EL VIENTO.\n\nUn hombre que se parece a mi abuelo paterno, pero que es alguien completamente distinto, se acerca al agua. Su paso es firme mientras se adentra; no muestra señales de notar el hecho de que está caminando hacia un lago. Nunca ha estado tan singularmente concentrado como en este momento.\n\nEl lodo del fondo del lago succiona sus mocasines mientras camina con paso firme hacia el centro profundo del lago. Enterrado ya hasta las rodillas, no puede caminar más. Su cabeza desaparece bajo la superficie.\n\nEl agua está demasiado oscura para ver la intensidad de la expresión que crece en su rostro. Los años pasan. Vibraciones tectónicas se filtran a través de la tierra hacia su cuerpo. Asiente con la cabeza mientras sus ojos parpadean para alejar las algas para siempre.",
+    "8": "[Fotografía en blanco y negro de personas esperando en elandén de una estación de metro en Stillwell Av, con un número 8 en la esquina inferior izquierda]",
+    "9": "[Collage fotográfico en blanco y negro de cuatro paneles que muestra árboles desprovistos de hojas, vías y trenes de metro, y chimeneas industriales, con un número 9 en la esquina inferior derecha]",
+    "10": "[Fotografía abstracta arquitectónica o de señalización en blanco y negro con patrones de luz lineales, con un número 10 en la esquina inferior izquierda]",
+    "11": "[Dibujo surrealista en blanco y negro de una criatura serpenteante con múltiples ojos y bocas abiertas sobre un fondo rayado ondulado, con un número 11 en la esquina inferior derecha]",
+    "12": "[Fotografía en blanco y negro de una persona con abrigo oscuro de pie ante una pared texturizada sosteniendo un violín, con un número 12 en la esquina inferior izquierda]",
+    "13": "[fotografía de las porciones superior e inferior del clavijero y el fleje de un violín en estilo negativo o de sombra] 13",
+    "14": "14 [cuadrícula de nueve fotogramas que muestran un tren, detalles de maquinaria, construcción, una oreja con un tapón para los oídos, una habitación de hospital o clínica, detalles arquitectónicos geométricos, un sonómetro, salpicaduras de agua, tapones para los oídos y rejillas de ventilación]",
+    "15": "[collage de fotografías históricas de personas y bloques de texto de periódicos superpuestos] agentspire enemy agents to keep the American defense nations down the leadership forces of the European and U.S. forces. The invasion carries [...] its release, the film generated a controversy rivaling The Birth of a Nation because it was considered to be militant propaganda. Producer Stuart Blackton believed that the U.S. should join the Allies involved in World War I overseas, and that its release the film generated a controversy rivaling The Birth of a Nation because it was considered to be militant propaganda. Producer Stuart Blackton believed that the U.S. should join the Allies involved in World War I overseas...",
+    "16": "TE ESCUCHAMOS [anuncio en la pared del metro] 16 [foto en blanco y negro dentro de un vagón de metro con pasajeros, una figura en primer plano que lleva una máscara hecha de red o malla con objetos adheridos]",
+    "17": "LIBERTAD [a mano] Silencio incómodo. Mirando fijamente las pinturas silencio incómodo de ser entendido silencio incómodo de doblar la esquina silencio incómodo de ser un cerrojo silencio incómodo de aviones de papel [fotografía de una mujer con los brazos cruzados] [fotografía de ropa tendida entre edificios] [fotografía de una chaqueta y ropa en una cama] ACUSADO [a mano] Silencio incómodo de demasiados silencio incómodo de muy pocos silencio incómodo de burbujas de aire silencio incómodo de cajón abierto silencio incómodo de carillones de viento [fotografía de una mujer señalando] 17",
+    "18": "18 [cuadrícula de cuatro fotos en blanco y negro de una persona con cabello rubio, cuello y tijeras o una herramienta adherida a su cara/nariz, posada en diferentes escenarios, incluyendo detrás de una malla de alambre y en una jaula]",
+    "19": "[juegos silenciosos juegos juegos juegos juegos juegos juegos juegos juegos juegos juegos juegos juegos juegos juegos 19 silencioso silencioso silencioso silencioso]",
+    "20": "[20 foto en blanco y negro de una batalla de grandes veleros en el mar]",
+    "21": "[collage de figuras silueteadas y piernas] [na es 40] 21",
+    "22": "\"METRO SILENCIOSO\"",
+    "23": "ZHENYA SKLAR * [símbolo tachado] 2026",
+    "24": "24",
+    "25": "[dibujo de paisaje geométrico abstracto y luna con el número 25 en la esquina inferior derecha]",
+    "26": "[fotocolares de una batería y platillos con el número 26 en la esquina inferior izquierda]",
+    "27": "[dibujo de rostro con múltiples ojos y bombín con el texto: 💔OH! y el número 27 en la esquina inferior derecha]",
+    "28": "[fotografía dentro de un vagón de metro con dos personas grabando sonido y el número 28 en la esquina inferior izquierda]",
+    "29": "[fotocolares de interiores de vagones de metro con fragmentos de texto y el número 29 en la esquina inferior derecha]",
+    "30": "HAZ VINILO. ESCUCHA [gráfico interior de vinilo] [texto a mano abajo]: LA IMAGEN ME HABLA EN DATOS AMOR, HAZ VINILO NO LA GUERRA [número 30 en la esquina inferior izquierda]",
+    "31": "[collage de una mariposa hecha de tela con puntos negros y texto]-el hombre de la taquilla sabe",
+    "32": "[fotografía en blanco y negro dentro de un vagón de metro con personas y equipo]",
+    "33": "[fotografía en blanco y negro mirando hacia un túnel o tubería grande y oscura con equipo de audio sobre un montón de grava]",
+    "34": "[collage de patrones abstractos en blanco y negro, ramas de árboles y escaleras de hormigón]",
+    "35": "[fotografía en blanco y negro de cuatro hombres sentados en un tren de metro con un cartel que dice 'SUBWAY QUIET VOLUME TWO']",
+    "36": "[fotografía en blanco y negro de personas en un andén de metro nevado con un tren acercándose]",
+    "37": "[foto de una caja y pines con rostros] 37",
+    "38": "[Código QR] 38",
+    "39": "[collage abstracto en blanco y negro] 39",
+    "40": "1 Omen Project {Project Vitagraph} Mr. Pickerill es músico, poeta y artista multimedia de las Grandes Llanuras. Su longevo proyecto Omen Project (desde 1997) explora la guerra nuclear y la épica clásica a través del performance, el sonido y los medios visuales. Vive y trabaja en Nueva York. 2 Marija Kovačević {Music for Broken Violins} Nacida en Serbia, violinista radicada en la ciudad de Nueva York, Marija Kovačević trabaja en música clásica, experimental e improvisada y en el teatro. Su proyecto es una exploración de texturas sonoras con violines rotos, arcos y sus fragmentos. 3 Awkward Silence {freedom acused} Misha Sklar es una artista y arquitecta radicada en Nueva York que alguna vez quiso ser bombera y ahora hace fuegos y obstrucciones sonoras. 21-24 Work~Home Commuting & Subway Quiet por Zhenya Sklar Nacida en Odesa, Ucrania, ha vivido en la ciudad de Nueva York desde 1989. Su obra ha sido expuesta internacionalmente. 6 Apparition (Bridget Riley) por Matt Miller 7 gas liquid solid por Benjamin Levitt 10 Atlantic Avenue-Pacific Street por Ray Weitzenberg 11 Blob Head Silent Noise por David Beyers 14 Experiential Exercises por Brian Gibson Kish 15 QuietNoise por Chuck Bettis 18 Danny Boy por Dani Morgenstern 40",
+    "41": "4 Serhiy Ruskyy {NEWS CART} Un proyecto continuo de resistencia a la gravedad: anhelando términos y condiciones, el espacio-S como A-vacío, un reino de consuelo en la derrota—plazos sin costuras. ¡Salud por los comienzos vagos! 5 Shiloh Blue {Throat} Shiloh Janowick es una artista sonora radicada en la ciudad de Nueva York preocupada por encarnar la fuerza causal del caos. Sus métodos principales son la escucha y la respuesta. 6 Lorenzo Sanjuan {LNIAB X for John Bunny} Explora la percepción antes de la convicción, creando mundos donde el ruido, la luz y la intuición coexisten. Moldeada por Huesca, Barcelona, Tokio y Nueva York, la obra fluye a través de la curiosidad, el desenterramiento y la transformación. 19 Silent Games por F. Davelman 20 Captain Blood (1924) por Federico Balducci 25 Interval por Noxmade 26 Shhh! por Jonathan Franco 27 Just Charles por soldoutartshow 30 The image speaks to me in data love por magazinnik 31 The man in the box office knows por Manya Kotlin 34 Stills from Caffenol developed Super 8 por Marcia Bassett 35 Legends on the Q por smileybird 38 Time 2B Quiet por Terminally Alive Human 39 Too Many Husbands por Tracy Cregan 41",
+    "42": "metro silencioso volumen dos — Cumpleaños del Arte 1.000.063 serie de metro S Q Misha, Zhenya y Lorenzo Artistas sonoros: Omen Project, Marija Kovačević, Serhiy Ruskyy, Awkward Silence, Shiloh Blue y Lorenzo Sanjuán. Colaboradores visuales: Zhenya Sklar, Matt Miller, Benjamin Levitt, Ray Weitzenberg, David Beyers, Brian Gibson Kish, Chuck Bettis, Dani Morgenstern, F. Davelman, Federico Balducci, Noxmade, Jonathan Franco, soldoutartshow, magazinnik, Terminally Alive Human, Manya Kotlin, Marcia Bassett, Smiley Bird y Tracy Cregan. Fotos de Anton Foton Edición de video de Juan Paredes con metraje de Ralf Beuschlein, Felix Davelman, Michael Magazinnik, Yakov Sklar, Peter Whitney (Jaguarpsychosis) y Zhenya Sklar. Un agradecimiento especial a todos los artistas. ¡Viva el arte! [texto circular: Long live art! Хай живе мистецтво! ¡Viva el arte! 芸術万歳! Živela umetnost! Živetnos]",
+    "43": "1.000.063 Cumpleaños del Arte metro silencioso volumen dos [patrón repetitivo en círculo] [sobre que contiene un disco e inserción de papel blanco] arte! Vive",
+    "44": "[Código QR sobre fondo amarillo]"
+   }
+  },
+  "pt": {
+   "texts": {
+    "1": "[Capa: fundo amarelo com um emblema circular central preto e amarelo com a letra Q e texto]",
+    "2": "[Foto de uma fita cassete com capa amarela e um broche de botão ao lado]",
+    "3": "No sábado, 17 de janeiro de 2026, continuamos a tradição iniciada no ano anterior com ruído de metrô, transformando o metrô em um instrumento em movimento. Antes da apresentação, artistas e músicos foram convidados a criar respostas visuais para a ideia de ruído silencioso, inspirando-se na era do cinema mudo e nos filmes produzidos nos estúdios Vitagraph no Brooklyn. A jornada deste ano começou na Estação Coney Island na linha Q e viajou para o norte ao longo da linha Brighton, concluindo na Estação Avenue M, perto da chaminé icônica que ancora a história cinemática da área. A apresentação entrelaçou gravações de campo, improvisação ao vivo e ruído colaborativo, transformando o zumbido do metrô em uma única peça comemorativa.\n\nmetrô silencioso volume dois\n— Aniversário da Arte 1.000.063",
+    "4": "[Fundo de página dupla com texto branco grande e tiras de papel dobradas com miniaturas de fotos]",
+    "5": "[Fundo de página dupla com texto branco grande e tiras de papel dobradas com miniaturas de fotos] \n\npágs. 40-41\nQUEM É QUEM",
+    "6": "[Imagem em escala de cinza de um corte em zigue-zague e textura de papel estampada]\n\n6",
+    "7": "EXT. DIA. VISTA DA MARGEM DE UM LAGO DE MONTANHA CERCADO POR PINHEIROS ALTOS QUE BALANÇAM SUAVEMENTE AO VENTO.\n\nUm homem que se parece com meu avô paterno, mas que é outra pessoa totalmente diferente, aproxima-se da água. O passo dele é firme enquanto entra; ele não mostra nenhum sinal de notar o fato de estar caminhando para dentro de um lago. Ele nunca esteve tão singularmente focado quanto está neste momento.\n\nO lodo no fundo do lago suga seus mocassins enquanto ele caminha firmemente em direção ao centro profundo do lago. Soterrado agora até os joelhos, ele não pode andar mais. Sua cabeça desaparece abaixo da superfície.\n\nA água está escura demais para ver a intensidade da expressão crescendo em seu rosto. Os anos passam. Vibrações tectônicas escoam através da terra para o seu corpo. Ele acena com a cabeça enquanto seus olhos piscam para afastar as algas para sempre.",
+    "8": "[Fotografia em preto e branco de pessoas esperando em uma plataforma de metrô em Stillwell Av, com o número 8 no canto inferior esquerdo]",
+    "9": "[Colagem fotográfica em preto e branco de quatro painéis mostrando árvores nuas, trilhos e trens de metrô, e chaminés industriais, com o número 9 no canto inferior direito]",
+    "10": "[Fotografia abstrata arquitetônica ou de sinalização em preto e branco com padrões de luz lineares, com o número 10 no canto inferior esquerdo]",
+    "11": "[Desenho surrealista em preto e branco de uma criatura sinuosa com múltiplos olhos e bocas abertas contra um fundo listrado ondulado, com o número 11 no canto inferior direito]",
+    "12": "[Fotografia em preto e branco de uma pessoa em um casaco escuro em pé diante de uma parede texturizada segurando um violino, com o número 12 no canto inferior esquerdo]",
+    "13": "[fotografia das porções superior e inferior do braço e voluta de um violino em estilo negativo ou de sombra] 13",
+    "14": "14 [grade de nove fotogramas mostrando um trem, detalhes de maquinário, construção, uma orelha com um protetor auricular, uma sala de hospital ou clínica, detalhes arquitetônicos geométricos, um medidor de decibéis, água espirrando, protetores auriculares e grades de ventilação]",
+    "15": "[colagem de fotografias históricas de pessoas e blocos de texto de jornal sobrepostos] agentspire enemy agents to keep the American defense nations down the leadership forces of the European and U.S. forces. The invasion carries [...] its release, the film generated a controversy rivaling The Birth of a Nation because it was considered to be militant propaganda. Producer Stuart Blackton believed that the U.S. should join the Allies involved in World War I overseas, and that its release the film generated a controversy rivaling The Birth of a Nation because it was considered to be militant propaganda. Producer Stuart Blackton believed that the U.S. should join the Allies involved in World War I overseas...",
+    "16": "NÓS OUVIMOS VOCÊ [anúncio na parede do metrô] 16 [foto em preto e branco dentro de um vagão de metrô com passageiros, uma figura em primeiro plano usando uma máscara feita de rede ou malha com objetos presos]",
+    "17": "LIBERDADE [à mão] Silêncio constrangedor. Olhando fixamente para pinturas silêncio constrangedor de ser compreendido silêncio constrangedor de dobrar a esquina silêncio constrangedor de ser uma tranca silêncio constrangedor de aviões de papel [fotografia de uma mulher com os braços cruzados] [fotografia de roupa pendurada entre edifícios] [fotografia de uma jaqueta e roupas em uma cama] ACUSADO [à mão] Silêncio constrangedor de excesso silêncio constrangedor de escassez silêncio constrangedor de bolhas de ar silêncio constrangedor de gaveta aberta silêncio constrangedor de sinos dos ventos [fotografia de uma mulher apontando] 17",
+    "18": "18 [grade de quatro fotos em preto e branco de uma pessoa com cabelo louro, gola e tesoura ou uma ferramenta presa ao rosto/nariz, posada em vários cenários, incluindo atrás de tela de arame e em uma gaiola]",
+    "19": "[jogos silenciosos jogos jogos jogos jogos jogos jogos jogos jogos jogos jogos jogos jogos jogos jogos 19 silencioso silencioso silencioso silencioso]",
+    "20": "[20 foto em preto e branco de batalha de navios altos no mar]",
+    "21": "[colagem de figuras silueteadas e pernas] [na es 40] 21",
+    "22": "\"METRÔ SILENCIOSO\"",
+    "23": "ZHENYA SKLAR * [símbolo riscado] 2026",
+    "24": "24",
+    "25": "[desenho de paisagem geométrica abstrata e lua com o número 25 no canto inferior direito]",
+    "26": "[fotocolagem de uma bateria e pratos com o número 26 no canto inferior esquerdo]",
+    "27": "[desenho de rosto de vários olhos em chapéu coco com texto: 💔OH! e número 27 no canto inferior direito]",
+    "28": "[fotografia dentro de um vagão de metrô com duas pessoas gravando som e número 28 no canto inferior esquerdo]",
+    "29": "[fotocolagem de interiores de vagões de metrô com trechos de texto e número 29 no canto inferior direito]",
+    "30": "FAÇA VINIL. OUÇA [gráfico interno de vinil] [texto à mão embaixo]: A IMAGEM FALA COMIGO EM DADOS AMOR, FAÇA VINIL, NÃO A GUERRA [número 30 no canto inferior esquerdo]",
+    "31": "[colagem de uma borboleta feita de tecido com manchas pretas e texto]-o homem da bilheteria sabe",
+    "32": "[fotografia em preto e branco dentro de um vagão de metrô com pessoas e equipamentos]",
+    "33": "[fotografia em preto e branco olhando para dentro de um túnel ou cano grande e escuro com equipamento de áudio em uma pilha de cascalho]",
+    "34": "[colagem de padrões abstratos em preto e branco, galhos de árvores e escadas de concreto]",
+    "35": "[fotografia em preto e branco de quatro homens sentados em um trem de metrô com uma placa lendo 'SUBWAY QUIET VOLUME TWO']",
+    "36": "[fotografia em preto e branco de pessoas em uma plataforma de metrô nevada com um trem se aproximando]",
+    "37": "[foto de uma caixa e broches com rostos] 37",
+    "38": "[Código QR] 38",
+    "39": "[colagem abstrata em preto e branco] 39",
+    "40": "1 Omen Project {Project Vitagraph} Mr. Pickerill é um músico, poeta e artista multimídia das Grandes Planícies. Seu projeto de longa data Omen Project (desde 1997) explora a guerra nuclear e a épica clássica através da performance, som e mídia visual. Ele vive e trabalha em Nova York. 2 Marija Kovačević {Music for Broken Violins} Nascida na Sérvia, violinista baseada na cidade de Nova York, Marija Kovačević trabalha com música clássica, experimental e improvisada e teatro. Seu projeto é uma exploração de texturas sonoras com violinos quebrados, arcos e seus fragmentos. 3 Awkward Silence {freedom acused} Misha Sklar é uma artista e arquiteta baseada em Nova York que um dia quis ser bombeira e agora faz fogueiras e obstruções sonoras. 21-24 Work~Home Commuting & Subway Quiet por Zhenya Sklar Nascida em Odessa, Ucrânia, ela vive na cidade de Nova York desde 1989. Seu trabalho foi exibido internacionalmente. 6 Apparition (Bridget Riley) por Matt Miller 7 gas liquid solid por Benjamin Levitt 10 Atlantic Avenue-Pacific Street por Ray Weitzenberg 11 Blob Head Silent Noise por David Beyers 14 Experiential Exercises por Brian Gibson Kish 15 QuietNoise por Chuck Bettis 18 Danny Boy por Dani Morgenstern 40",
+    "41": "4 Serhiy Ruskyy {NEWS CART} Um projeto contínuo de resistência à gravidade: desejando termos e condições, o espaço-S como A-vazio, um reino de consolo na derrota—prazos perfeitos. Um brinde a começos vagos! 5 Shiloh Blue {Throat} Shiloh Janowick é uma artista sonora baseada em Nova York preocupada em encarnar a força causal do caos. Seus métodos principais são a escuta e a resposta. 6 Lorenzo Sanjuan {LNIAB X for John Bunny} Explora a percepção antes da convicção, criando mundos onde ruído, luz e intuição coexistem. Moldada por Huesca, Barcelona, Tóquio e Nova York, a obra flui através da curiosidade, da escavação e da transformação. 19 Silent Games por F. Davelman 20 Captain Blood (1924) por Federico Balducci 25 Interval por Noxmade 26 Shhh! por Jonathan Franco 27 Just Charles por soldoutartshow 30 The image speaks to me in data love por magazinnik 31 The man in the box office knows por Manya Kotlin 34 Stills from Caffenol developed Super 8 por Marcia Bassett 35 Legends on the Q por smileybird 38 Time 2B Quiet por Terminally Alive Human 39 Too Many Husbands por Tracy Cregan 41",
+    "42": "metrô silencioso volume dois — Aniversário da Arte 1.000.063 série de metrô S Q Misha, Zhenya e Lorenzo Artistas sonoros: Omen Project, Marija Kovačević, Serhiy Ruskyy, Awkward Silence, Shiloh Blue e Lorenzo Sanjuán. Colaboradores visuais: Zhenya Sklar, Matt Miller, Benjamin Levitt, Ray Weitzenberg, David Beyers, Brian Gibson Kish, Chuck Bettis, Dani Morgenstern, F. Davelman, Federico Balducci, Noxmade, Jonathan Franco, soldoutartshow, magazinnik, Terminally Alive Human, Manya Kotlin, Marcia Bassett, Smiley Bird e Tracy Cregan. Fotos por Anton Foton Edição de vídeo por Juan Paredes com filmagem de Ralf Beuschlein, Felix Davelman, Michael Magazinnik, Yakov Sklar, Peter Whitney (Jaguarpsychosis) e Zhenya Sklar. Agradecimentos especiais a todos os artistas. Longa vida à arte! [texto circular: Long live art! Хай живе мистецтво! ¡Viva el arte! 芸術万歳! Živela umetnost! Živetnos]",
+    "43": "1.000.063 Aniversário da Arte metrô silencioso volume dois [padrão repetitivo em um círculo] [envelope contendo um disco e folha de inserção de papel branco] arte! Vive",
+    "44": "[Código QR em fundo amarelo]"
+   }
+  },
+  "fr": {
+   "texts": {
+    "1": "[Couverture : fond jaune avec un emblème circulaire central noir et jaune présentant la lettre Q et du texte]",
+    "2": "[Photo d'une cassette audio avec une pochette jaune et un badge à côté]",
+    "3": "Le samedi 17 janvier 2026, nous avons poursuivi la tradition commencée l'année précédente avec du bruit de métro, transformant le métro en un instrument en mouvement. Avant la performance, artistes et musiciens ont été invités à créer des réponses visuelles à l'idée de bruit silencieux, en s'inspirant de l'ère du cinéma muet et des films produits aux studios Vitagraph à Brooklyn. Le voyage de cette année a commencé à la station Coney Island sur la ligne Q et a remonté vers le nord le long de la ligne Brighton, pour s'achever à la station Avenue M, près de la cheminée emblématique qui ancre l'histoire cinématographique de la région. La performance a entrelacé des enregistrements de terrain, de l'improvisation en direct et du bruit collaboratif, transformant le bourdonnement du métro en une seule pièce de célébration.\n\nmétro silencieux volume deux\n— Anniversaire de l'Art 1 000 063e",
+    "4": "[Fond de double page avec du grand texte blanc et des bandes de papier pliées avec des vignettes photo]",
+    "5": "[Fond de double page avec du grand texte blanc et des bandes de papier pliées avec des vignettes photo] \n\npp. 40-41\nQUI EST QUI",
+    "6": "[Image en nuances de gris d'une coupe en zigzag et d'une texture de papier à motifs]\n\n6",
+    "7": "EXT. JOUR. VUE DEPUIS LE RIVAGE D'UN LAC DE MONTAGNE ENTOURÉ DE GRANDS PINS QUI SE BALANCENT DOUCEMENT DANS LE VENT.\n\nUn homme ressemblant à mon grand-père paternel, mais qui est quelqu'un d'entièrement différent, s'approche de l'eau. Son rythme est régulier alors qu'il y entre ; il ne montre aucun signe de remarquer le fait qu'il marche dans un lac. Il n'a jamais été aussi singulièrement concentré qu'en ce moment.\n\nLa boue au fond du lac aspire ses mocassins alors qu'il marche régulièrement vers le centre profond du lac. Enseveli maintenant jusqu'aux genoux, il ne peut plus avancer. Sa tête disparaît sous la surface.\n\nL'eau est trop sombre pour voir l'intensité de l'expression qui grandit sur son visage. Les années passent. Des vibrations tectoniques suintent à travers la terre dans son corps. Il hoche la tête tandis que ses yeux clignent pour chasser les algues pour toujours.",
+    "8": "[Photographie en noir et blanc de personnes attendant sur un quai de métro à Stillwell Av, avec un numéro 8 dans le coin inférieur gauche]",
+    "9": "[Collage photographique en noir et blanc à quatre panneaux montrant des arbres dénudés, des voies et des trains de métro, et des cheminées industrielles, avec un numéro 9 dans le coin inférieur droit]",
+    "10": "[Photographie architecturale ou de signalisation abstraite en noir et blanc avec des motifs lumineux linéaires, avec un numéro 10 dans le coin inférieur gauche]",
+    "11": "[Dessin surréaliste en noir et blanc d'une créature sinueuse aux multiples yeux et bouches ouvertes sur fond rayé ondulé, avec un numéro 11 dans le coin inférieur droit]",
+    "12": "[Photographie en noir et blanc d'une personne en manteau sombre debout devant un mur texturé tenant un violon, avec un numéro 12 dans le coin inférieur gauche]",
+    "13": "[photographie des portions supérieure et inférieure du manche et de la volute d'un violon en style négatif ou ombragé] 13",
+    "14": "14 [grille de neuf photogrammes montrant un train, des détails de machinerie, de la construction, une oreille avec un bouchon d'oreille, une salle d'hôpital ou de clinique, des détails architecturaux géométriques, un sonomètre, des éclaboussures d'eau, des bouchons d'oreille et des grilles de ventilation]",
+    "15": "[collage de photographies historiques de personnes et de blocs de texte de journaux superposés] agentspire enemy agents to keep the American defense nations down the leadership forces of the European and U.S. forces. The invasion carries [...] its release, the film generated a controversy rivaling The Birth of a Nation because it was considered to be militant propaganda. Producer Stuart Blackton believed that the U.S. should join the Allies involved in World War I overseas, and that its release the film generated a controversy rivaling The Birth of a Nation because it was considered to be militant propaganda. Producer Stuart Blackton believed that the U.S. should join the Allies involved in World War I overseas...",
+    "16": "NOUS VOUS ENTENDONS [publicité sur le mur du métro] 16 [photo en noir et blanc à l'intérieur d'une rame de métro avec des passagers, une figure au premier plan portant un masque en filet ou en maillage avec des objets attachés]",
+    "17": "LIBERTÉ [manuscrit] Silence gênant. Regarder fixement des peintures silence gênant d'être compris silence gênant de tourner le coin silence gênant d'être un verrou silence gênant d'avions en papier [photographie d'une femme les bras croisés] [photographie de linge suspendu entre des bâtiments] [photographie d'une veste et de vêtements sur un lit] ACCUSÉ [manuscrit] Silence gênant de trop silence gênant de trop peu silence gênant de bulles d'air silence gênant de tiroir ouvert silence gênant de carillons éoliens [photographie d'une femme pointant du doigt] 17",
+    "18": "18 [grille de quatre photos en noir et blanc d'une personne aux cheveux blonds, col et ciseaux ou un outil attaché à son visage/nez, posant dans divers décors, y compris derrière un grillage métallique et dans une cage]",
+    "19": "[jeux silencieux jeux jeux jeux jeux jeux jeux jeux jeux jeux jeux jeux jeux jeux jeux 19 silencieux silencieux silencieux silencieux]",
+    "20": "[20 photo en noir et blanc de bataille de grands voiliers en mer]",
+    "21": "[collage de silhouettes de personnages et de jambes] [na es 40] 21",
+    "22": "\"MÉTRO SILENCIEUX\"",
+    "23": "ZHENYA SKLAR * [symbole barré] 2026",
+    "24": "24",
+    "25": "[dessin de paysage géométrique abstrait et lune avec le numéro 25 dans le coin inférieur droit]",
+    "26": "[photocollage d'une batterie et de cymbales avec le numéro 26 dans le coin inférieur gauche]",
+    "27": "[dessin de visage aux multiples yeux coiffé d'un chapeau melon avec le texte : 💔OH! et le numéro 27 dans le coin inférieur droit]",
+    "28": "[photographie à l'intérieur d'une rame de métro avec deux personnes enregistrant du son et le numéro 28 dans le coin inférieur gauche]",
+    "29": "[photocollage d'intérieurs de rames de métro avec des fragments de texte et le numéro 29 dans le coin inférieur droit]",
+    "30": "FAITES DU VINYLE. ÉCOUTEZ [graphique intérieur en vinyle] [texte manuscrit en bas] : L'IMAGE ME PARLE EN DONNÉES AMOUR, FAITES DU VINYLE, PAS LA GUERRE [numéro 30 dans le coin inférieur gauche]",
+    "31": "[collage d'un papillon en tissu avec des points noirs et du texte]-l'homme du guichet sait",
+    "32": "[photographie en noir et blanc à l'intérieur d'une rame de métro avec des personnes et du matériel]",
+    "33": "[photographie en noir et blanc regardant dans un grand tunnel ou tuyau sombre avec du matériel audio sur un tas de gravier]",
+    "34": "[collage de motifs abstraits en noir et blanc, de branches d'arbres et d'escaliers en béton]",
+    "35": "[photographie en noir et blanc de quatre hommes assis dans une rame de métro avec un panneau portant la mention 'SUBWAY QUIET VOLUME TWO']",
+    "36": "[photographie en noir et blanc de personnes sur un quai de métro enneigé avec un train qui approche]",
+    "37": "[photo d'une boîte et de badges avec des visages] 37",
+    "38": "[Code QR] 38",
+    "39": "[collage abstrait en noir et blanc] 39",
+    "40": "1 Omen Project {Project Vitagraph} M. Pickerill est un musicien, poète et artiste multimédia des Grandes Plaines. Son projet de longue date Omen Project (depuis 1997) explore la guerre nucléaire et l'épopée classique à travers la performance, le son et les médias visuels. Il vit et travaille à New York. 2 Marija Kovačević {Music for Broken Violins} Née en Serbie, violoniste basée à New York, Marija Kovačević travaille dans la musique classique, expérimentale et improvisée ainsi que dans le théâtre. Son projet est une exploration de textures sonores avec des violons cassés, des archets et leurs fragments. 3 Awkward Silence {freedom acused} Misha Sklar est une artiste et architecte basée à New York qui a un jour voulu être pompière et qui crée maintenant des feux et des obstructions sonores. 21-24 Work~Home Commuting & Subway Quiet par Zhenya Sklar Née à Odessa, en Ukraine, elle vit à New York depuis 1989. Son travail a été exposé internationalement. 6 Apparition (Bridget Riley) par Matt Miller 7 gas liquid solid par Benjamin Levitt 10 Atlantic Avenue-Pacific Street par Ray Weitzenberg 11 Blob Head Silent Noise par David Beyers 14 Experiential Exercises par Brian Gibson Kish 15 QuietNoise par Chuck Bettis 18 Danny Boy par Dani Morgenstern 40",
+    "41": "4 Serhiy Ruskyy {NEWS CART} Un projet continu de résistance à la gravité : aspirant à des termes et conditions, l'espace-S en tant que A-vide, un royaume de consolation dans la défaite — des échéances sans raccord. Santé aux débuts vagues ! 5 Shiloh Blue {Throat} Shiloh Janowick est une artiste sonore basée à New York préoccupée par l'incarnation de la force causale du chaos. Ses méthodes principales sont l'écoute et la réponse. 6 Lorenzo Sanjuan {LNIAB X for John Bunny} Explore la perception avant la conviction, créant des mondes où bruit, lumière et intuition coexistent. Façonnée par Huesca, Barcelone, Tokyo et New York, l'œuvre circule à travers la curiosité, la mise au jour et la transformation. 19 Silent Games par F. Davelman 20 Captain Blood (1924) par Federico Balducci 25 Interval par Noxmade 26 Shhh! par Jonathan Franco 27 Just Charles par soldoutartshow 30 The image speaks to me in data love par magazinnik 31 The man in the box office knows par Manya Kotlin 34 Stills from Caffenol developed Super 8 par Marcia Bassett 35 Legends on the Q par smileybird 38 Time 2B Quiet par Terminally Alive Human 39 Too Many Husbands par Tracy Cregan 41",
+    "42": "métro silencieux volume deux — Anniversaire de l'Art 1 000 063e série de métro S Q Misha, Zhenya & Lorenzo Artistes sonores : Omen Project, Marija Kovačević, Serhiy Ruskyy, Awkward Silence, Shiloh Blue et Lorenzo Sanjuán. Collaborateurs visuels : Zhenya Sklar, Matt Miller, Benjamin Levitt, Ray Weitzenberg, David Beyers, Brian Gibson Kish, Chuck Bettis, Dani Morgenstern, F. Davelman, Federico Balducci, Noxmade, Jonathan Franco, soldoutartshow, magazinnik, Terminally Alive Human, Manya Kotlin, Marcia Bassett, Smiley Bird et Tracy Cregan. Photos par Anton Foton Montage vidéo par Juan Paredes avec des images de Ralf Beuschlein, Felix Davelman, Michael Magazinnik, Yakov Sklar, Peter Whitney (Jaguarpsychosis) et Zhenya Sklar. Un merci spécial à tous les artistes. Longue vie à l'art ! [texte circulaire : Long live art! Хай живе мистецтво! ¡Viva el arte! 芸術万歳! Živela umetnost! Živetnos]",
+    "43": "1 000 063e Anniversaire de l'Art métro silencieux volume deux [motif répété en cercle] [enveloppe contenant un disque et un feuillet en papier blanc] art ! Vive",
+    "44": "[Code QR sur fond jaune]"
+   }
+  },
+  "de": {
+   "texts": {
+    "1": "[Umschlag: gelber Hintergrund mit einem zentralen schwarz-gelben kreisförmigen Emblem mit dem Buchstaben Q und Text]",
+    "2": "[Foto einer Kassette mit gelber Hülle und einem Ansteckbutton daneben]",
+    "3": "Am Samstag, dem 17. Januar 2026, führten wir die im Vorjahr begonnene Tradition mit U-Bahn-Lärm fort und verwandelten die U-Bahn in ein fahrendes Instrument. Vor der Performance wurden Künstler und Musiker eingeladen, visuelle Reaktionen auf die Idee des leisen Lärms zu schaffen, inspiriert von der Stummfilmära und Filmen aus den Vitagraph Studios in Brooklyn. Die diesjährige Reise begann an der Station Coney Island auf der Q-Linie und führte nordwärts entlang der Brighton-Linie bis zur Station ganz in der Nähe des ikonischen Schornsteins, der die Kinogeschichte der Gegend prägt. Die Performance verwebte Field Recordings, Live-Improvisation und kollaborativen Lärm und verwandelte das Summen der U-Bahn in ein einziges feierliches Stück.\n\nsubway quiet volume two\n— Art's Birthday 1.000.063ter",
+    "4": "[Doppelseiten-Hintergrund mit großem weißen Text und gefalteten Papierstreifen mit Foto-Miniaturen]",
+    "5": "[Doppelseiten-Hintergrund mit großem weißen Text und gefalteten Papierstreifen mit Foto-Miniaturen] \n\nS. 40-41\nWER IST WER",
+    "6": "[Graustufenbild eines zickzackgeschnittenen und gemusterten Papierformats]\n\n6",
+    "7": "EXT. TAG. BLICK VOM UFER EINES GEBIRGSEES, UMGEBEN VON HOHEN KIEFERN, DIE SICH SANFT IM WIND WIEGEN.\n\nEin Mann, der meinem väterlichen Großvater ähnelt, aber jemand völlig anderes ist, nähert sich dem Wasser. Sein Schritt ist gleichmäßig, als er hineinwatet; er zeigt keinerlei Zeichen davon zu bemerken, dass er in einen See hineingeht. Er war noch nie so zielgerichtet wie in diesem Moment.\n\nDer Schlamm am Grund des Sees saugt an seinen Loafern, während er stetig auf die tiefe Mitte des Sees zugeht. Bis zu den Knien versunken, kann er nicht weitergehen. Sein Kopf verschwindet unter der Oberfläche.\n\nDas Wasser ist zu dunkel, um die Intensität des Gesichtsausdrucks zu sehen, der auf seinem Gesicht wächst. Jahre vergehen. Tektonische Vibrationen dringen durch die Erde in seinen Körper. Er nickt mit dem Kopf, während seine Augen die Algen für immer wegblinzeln.",
+    "8": "[Schwarz-Weiß-Fotografie von Menschen, die an der Stillwell Av auf einem U-Bahn-Bahnsteig warten, mit einer Nummer 8 in der unteren linken Ecke]",
+    "9": "[Vierteilige schwarz-weiß Foto-Collage, die kahle Bäume, U-Bahn-Gleise und -Züge sowie Industrieschornsteine zeigt, mit einer Nummer 9 in der unteren rechten Ecke]",
+    "10": "[Schwarz-Weiß abstraktes Architektur- oder Schildermotiv mit linearen Lichtmustern, mit einer Nummer 10 in der unteren linken Ecke]",
+    "11": "[Schwarz-Weiß surreale Zeichnung einer gewundenen Kreatur mit mehreren Augen und offenen Mäulern vor gestreiftem, wellenförmigem Hintergrund, mit einer Nummer 11 in der unteren rechten Ecke]",
+    "12": "[Schwarz-Weiß-Foto einer Person in einem dunklen Mantel, die vor einer strukturierten Wand steht und eine Geige hält, mit einer Nummer 12 in der unteren linken Ecke]",
+    "13": "[Foto des oberen und unteren Teils eines Geigenhalses und Wirbelkastens im Negativ- oder Schattenstil] 13",
+    "14": "14 [Raster aus neun Foto-Stills, die einen Zug, Maschinendetails, Baustelle, ein Ohr mit Ohrenstöpsel, einen Krankenhaus- oder Klinikraum, geometrische Architekturdetails, ein Dezibelmessgerät, spritzendes Wasser, Ohrenstöpsel und Lüftungsgitter zeigen]",
+    "15": "[Collage historischer Fotografien von Menschen und überlagerten Zeitungstextblöcken] agentspire enemy agents to keep the American defense nations down the leadership forces of the European and U.S. forces. The invasion carries [...] its release, the film generated a controversy rivaling The Birth of a Nation because it was considered to be militant propaganda. Producer Stuart Blackton believed that the U.S. should join the Allies involved in World War I overseas, and that its release the film generated a controversy rivaling The Birth of a Nation because it was considered to be militant propaganda. Producer Stuart Blackton believed that the U.S. should join the Allies involved in World War I overseas...",
+    "16": "WIR HÖREN EUCH [Werbung an der U-Bahn-Wand] 16 [Schwarz-Weiß-Foto im Inneren eines U-Bahn-Wagens mit Fahrgästen, eine Vordergrundfigur trägt eine Maske aus Netz oder Gitter mit angebrachten Objekten]",
+    "17": "FREIHEIT [handgeschrieben] Unangenehmes Schweigen. Das Anstarren von Gemälden unangenehmes Schweigen des Verstandenwerdens unangenehmes Schweigen beim Umbiegen der Ecke unangenehmes Schweigen ein Riegel zu sein unangenehmes Schweigen von Papierfliegern [Foto einer Frau mit verschränkten Armen] [Foto von Wäsche, die zwischen Gebäuden hängt] [Foto einer Jacke und Kleidung auf einem Bett] BESCHULDIGT [handgeschrieben] Unangenehmes Schweigen von zu vielen unangenehmes Schweigen von zu wenigen unangenehmes Schweigen von Luftblasen unangenehmes Schweigen von offenen Schubladen unangenehmes Schweigen von Windspielen [Foto einer Frau, die zeigt] 17",
+    "18": "18 [Raster aus vier Schwarz-Weiß-Fotos einer Person mit blondem Haar, Kragen und einer Schere oder einem Werkzeug im Gesicht/an der Nase, in verschiedenen Umgebungen posierend, darunter hinter Maschendrahtzaun und in einem Käfig]",
+    "19": "[stille spiele spiele spiele spiele spiele spiele spiele spiele spiele spiele spiele spiele spiele spiele spiele 19 still still still still]",
+    "20": "[20 Schwarz-Weiß-Foto einer Großsegler-Seeschlacht]",
+    "21": "[Collage von silhouettierten Figuren und Beinen] [na es 40] 21",
+    "22": "\"SUBWAY QUIET\"",
+    "23": "ZHENYA SKLAR * [durchgestrichenes Symbol] 2026",
+    "24": "24",
+    "25": "[Zeichnung einer abstrakten geometrischen Landschaft und des Mondes mit der Nummer 25 in der unteren rechten Ecke]",
+    "26": "[Fotocollage eines Schlagzeugs und Becken mit der Nummer 26 in der unteren linken Ecke]",
+    "27": "[Zeichnung eines vieläugigen Gesichts mit Melone mit Text: 💔OH! und Nummer 27 in der unteren rechten Ecke]",
+    "28": "[Foto im Inneren eines U-Bahn-Wagens mit zwei Personen, die Ton aufnehmen, und Nummer 28 in der unteren linken Ecke]",
+    "29": "[Fotocollage von U-Bahn-Wagen-Innenräumen mit Textfetzen und Nummer 29 in der unteren rechten Ecke]",
+    "30": "MACH VINYL. HÖR [innen Vinyl-Grafik] [handgeschriebener Text unten]: DAS BILD SPRICHT IN DATEN LIEBE ZU MIR, MACH VINYL STATT KRIEG [Nummer 30 in der unteren linken Ecke]",
+    "31": "[Collage eines Stoffschmetterlings mit schwarzen Punkten und Text]-der Mann an der Kasse weiß Bescheid",
+    "32": "[Schwarz-Weiß-Fotografie im Inneren eines U-Bahn-Wagens mit Menschen und Equipment]",
+    "33": "[Schwarz-Weiß-Fotografie mit Blick in einen großen dunklen Tunnel oder ein Rohr mit Audiogeräten auf einem Kieshaufen]",
+    "34": "[Collage aus schwarz-weißen abstrakten Mustern, Baumzweigen und Betontreppen]",
+    "35": "[Schwarz-Weiß-Fotografie von vier Männern, die in einer U-Bahn sitzen, mit einem Schild mit der Aufschrift 'SUBWAY QUIET VOLUME TWO']",
+    "36": "[Schwarz-Weiß-Fotografie von Menschen auf einem verschneiten U-Bahn-Bahnsteig mit einem heranfahrenden Zug]",
+    "37": "[Foto einer Schachtel und Anstecknadeln mit Gesichtern] 37",
+    "38": "[QR-Code] 38",
+    "39": "[abstrakte Collage in Schwarz-Weiß] 39",
+    "40": "1 Omen Project {Project Vitagraph} Mr. Pickerill ist Musiker, Poet und Multimedia-Künstler aus den Great Plains. Sein langlebiges Omen Project (seit 1997) erforscht Atomkrieg und klassisches Epos durch Performance, Sound und visuelle Medien. Er lebt und arbeitet in New York. 2 Marija Kovačević {Music for Broken Violins} In Serbien geboren, lebt die Geigerin Marija Kovačević in New York City und arbeitet in den Bereichen klassische, experimentelle und improvisierte Musik und Theater. Ihr Projekt ist eine Erkundung klanglicher Texturen mit kaputten Geigen, Bögen und deren Fragmenten. 3 Awkward Silence {freedom acused} Misha Sklar ist Architekt und Künstler aus NYC, der einmal Feuerwehrmann werden wollte und heute Brände und akustische Blockaden macht. 21-24 Work~Home Commuting & Subway Quiet von Zhenya Sklar In Odessa, Ukraine geboren, lebt sie seit 1989 in New York City. Ihre Arbeiten wurden international ausgestellt. 6 Apparition (Bridget Riley) von Matt Miller 7 gas liquid solid von Benjamin Levitt 10 Atlantic Avenue-Pacific Street von Ray Weitzenberg 11 Blob Head Silent Noise von David Beyers 14 Experiential Exercises von Brian Gibson Kish 15 QuietNoise von Chuck Bettis 18 Danny Boy von Dani Morgenstern 40",
+    "41": "4 Serhiy Ruskyy {NEWS CART} Ein fortlaufendes Projekt des Widerstands gegen die Schwerkraft: Sehnsucht nach Bedingungen, S-Raum als A-void, ein Reich des Trostes in der Niederlage—nahtlose Fristen. Prost auf vage Anfänge. 5 Shiloh Blue {Throat} Shiloh Janowick ist eine in NYC lebende Soundkünstlerin, die sich mit der Verkörperung der kausalen Kraft des Chaos beschäftigt. Ihre primären Methoden sind das Zuhören und die Antwort. 6 Lorenzo Sanjuan {LNIAB X for John Bunny} Erforscht Wahrnehmung vor Verurteilung und erschafft Welten, in denen Lärm, Licht und Intuition koexistieren. Geprägt von Huesca, Barcelona, Tokio und New York, fließt das Werk durch Neugier, Entdeckung und Transformation. 19 Silent Games von F. Davelman 20 Captain Blood (1924) von Federico Balducci 25 Interval von Noxmade 26 Shhh! von Jonathan Franco 27 Just Charles von soldoutartshow 30 The image speaks to me in data love von magazinnik 31 The man in the box office knows von Manya Kotlin 34 Stills von Caffenol entwickelten Super 8 von Marcia Bassett 35 Legends on the Q von smileybird 38 Time 2B Quiet von Terminally Alive Human 39 Too Many Husbands von Tracy Cregan 41",
+    "42": "subway quiet volume two — Art’s Birthday 1.000.063ter subway series S Q Misha, Zhenya & Lorenzo Soundkünstler: Omen Project, Marija Kovačević, Serhiy Ruskyy, Awkward Silence, Shiloh Blue und Lorenzo Sanjuán. Visuelle Mitarbeiter: Zhenya Sklar, Matt Miller, Benjamin Levitt, Ray Weitzenberg, David Beyers, Brian Gibson Kish, Chuck Bettis, Dani Morgenstern, F. Davelman, Federico Balducci, Noxmade, Jonathan Franco, soldoutartshow, magazinnik, Terminally Alive Human, Manya Kotlin, Marcia Bassett, Smiley Bird und Tracy Cregan. Fotos von Anton Foton Video-Editing von Juan Paredes mit Filmmaterial von Ralf Beuschlein, Felix Davelman, Michael Magazinnik, Yakov Sklar, Peter Whitney (Jaguarpsychosis) und Zhenya Sklar. Besonderer Dank an alle Künstler. Es lebe die Kunst! [kreisförmiger Text: Long live art! Хай живе мистецтво! ¡Viva el arte! 芸術万歳! Živela umetnost! Živetnos]",
+    "43": "1.000.063ster Art's Birthday subway quiet volume two [sich wiederholendes Muster in einem Kreis] [Umschlag mit einer Schallplatte und weißem Papiereinleger] arte! Vive",
+    "44": "[QR-Code auf gelbem Hintergrund]"
+   }
+  },
+  "it": {
+   "texts": {
+    "1": "[Copertina: sfondo giallo con un emblema circolare centrale nero e giallo con la lettera Q e del testo]",
+    "2": "[Foto di una musicassetta con custodia gialla e una spilla accanto]",
+    "3": "Sabato 17 gennaio 2026, abbiamo continuato la tradizione iniziata l'anno precedente con i rumori della metropolitana, trasformandola in uno strumento in movimento. Prima della performance, artisti e musicisti sono stati invitati a creare risposte visive all'idea di rumore silenzioso, traendo ispirazione dall'era del cinema muto e dai film prodotti ai Vitagraph Studios di Brooklyn. Il viaggio di quest'anno è iniziato alla stazione di Coney Island sulla linea Q e si è diretto verso nord lungo la Brighton Line, concludendosi alla stazione vicina al famosissimo cimena che ancora la storia cinematografica della zona. La performance ha intrecciato registrazioni sul campo, improvvisazione dal vivo e rumore collaborativo, trasformando il ronzio della metropolitana in un unico pezzo celebrativo.\n\nsubway quiet volume two\n— Art's Birthday 1.000.063esimo",
+    "4": "[Sfondo della doppia pagina con grande testo bianco e strisce di carta piegate con miniature di foto]",
+    "5": "[Sfondo della doppia pagina con grande testo bianco e strisce di carta piegate con miniature di foto] \n\npp. 40-41\nCHI È CHI",
+    "6": "[Immagine in scala di grigi di una trama di carta tagliata a zigzag e decorata]\n\n6",
+    "7": "EST. GIORNO. VISTA DALLA RIVA DI UN LAGO MONTANO CIRCONDATO DA ALTI PINI CHE OSCILLANO LEGGERMENTE NEL VENTO.\n\nUn uomo che somiglia a mio nonno paterno, ma che è qualcun altro del tutto, si avvicina all'acqua. Il suo passo è fermo mentre guadagna la riva; non mostra alcun segno di accorgersi del fatto che sta camminando dentro un lago. Non è mai stato così concentrato come in questo momento.\n\nIl fango sul fondo del lago risucchia i suoi mocassini mentre cammina deciso verso il centro profondo del lago. Sommerso ormai fino alle ginocchia, non può avanzare oltre. La sua testa scompare sotto la superficie.\n\nL'acqua è troppo scura per vedere l'intensità dell'espressione che cresce sul suo volto. Gli anni passano. Vibrazioni tettoniche filtrano attraverso la terra nel suo corpo. Annuisce con la testa mentre i suoi occhi sbattono via le alghe per sempre.",
+    "8": "[Fotografia in bianco e nero di persone che aspettano su una banchina della metropolitana a Stillwell Av, con un numero 8 nell'angolo in basso a sinistra]",
+    "9": "[Collage fotografico in bianco e nero a quattro pannelli che mostra alberi spogli, binari e treni della metropolitana e ciminiere industriali, con un numero 9 nell'angolo in basso a destra]",
+    "10": "[Fotografia astratta in bianco e nero di architettura o segnaletica con motivi di luce lineare, con un numero 10 nell'angolo in basso a sinistra]",
+    "11": "[Disegno surrealista in bianco e nero di una creatura sinuosa con occhi multipli e bocche aperte su uno sfondo a onde striate, con un numero 11 nell'angolo in basso a destra]",
+    "12": "[Fotografia in bianco e nero di una persona con un cappotto scuro in piedi davanti a un muro strutturato che tiene in mano un violino, con un numero 12 nell'angolo in basso a sinistra]",
+    "13": "[fotografia della parte superiore e inferiore del manico e del riccio di un violino in stile negativo o ombra] 13",
+    "14": "14 [griglia di nove fotogrammi che mostrano un treno, dettagli di macchinari, costruzione, un orecchio con tappo per le orecchie, una stanza di ospedale o clinica, dettagli architettonici geometrici, un fonometro, spruzzi d'acqua, tappi per le orecchie e griglie di ventilazione]",
+    "15": "[collage di fotografie storiche di persone e blocchi di testo di giornale sovrapposti] agentspire enemy agents to keep the American defense nations down the leadership forces of the European and U.S. forces. The invasion carries [...] its release, the film generated a controversy rivaling The Birth of a Nation because it was considered to be militant propaganda. Producer Stuart Blackton believed that the U.S. should join the Allies involved in World War I overseas, and that its release the film generated a controversy rivaling The Birth of a Nation because it was considered to be militant propaganda. Producer Stuart Blackton believed that the U.S. should join the Allies involved in World War I overseas...",
+    "16": "TI SENTIAMO [pubblicità sul muro della metropolitana] 16 [foto in bianco e nero all'interno di un vagone della metropolitana con passeggeri, una figura in primo piano indossa una maschera fatta di rete o maglia con oggetti attaccati]",
+    "17": "LIBERTÀ [scritto a mano] Imbarazzante silenzio. Fissare i dipinti imbarazzante silenzio dell'essere compresi imbarazzante silenzio di voltare l'angolo imbarazzante silenzio dell'essere un catenaccio imbarazzante silenzio di aeroplanini di carta [fotografia di una donna con le braccia conserte] [fotografia di bucato steso tra gli edifici] [fotografia di una giacca e vestiti su un letto] ACCUSATO [scritto a mano] Imbarazzante silenzio del troppo imbarazzante silenzio del troppo poco imbarazzante silenzio di bolle d'aria imbarazzante silenzio del cassetto aperto imbarazzante silenzio di scacciasoli [fotografia di una donna che indica] 17",
+    "18": "18 [griglia di quattro foto in bianco e nero di una persona con capelli biondi, colletto e forbici o uno strumento attaccato al viso/naso, in posa in diversi contesti tra cui dietro una rete metallica e in una gabbia]",
+    "19": "[giochi silenziosi giochi giochi giochi giochi giochi giochi giochi giochi giochi giochi giochi giochi giochi giochi 19 silenzioso silenzioso silenzioso silenzioso]",
+    "20": "[20 foto in bianco e nero di una battaglia navale di velieri]",
+    "21": "[collage di figure sagomate e gambe] [na es 40] 21",
+    "22": "\"SUBWAY QUIET\"",
+    "23": "ZHENYA SKLAR * [simbolo barrato] 2026",
+    "24": "24",
+    "25": "[disegno di paesaggio geometrico astratto e luna con il numero 25 nell'angolo in basso a destra]",
+    "26": "[fotocollage di una batteria e piatti con il numero 26 nell'angolo in basso a sinistra]",
+    "27": "[disegno di volto con molti occhi e bombetta con testo: 💔OH! e numero 27 nell'angolo in basso a destra]",
+    "28": "[fotografia all'interno di un vagone della metropolitana con due persone che registrano suoni e numero 28 nell'angolo in basso a sinistra]",
+    "29": "[fotocollage di interni di vagoni della metropolitana con frammenti di testo e numero 29 nell'angolo in basso a destra]",
+    "30": "FACOL VINILE. ASCOLTA [all'interno della grafia in vinile] [testo scritto a mano in basso]: L'IMMAGINE MI PARLA IN DATI AMORE, FACOL VINILE NON GUERRA [numero 30 nell'angolo in basso a sinistra]",
+    "31": "[collage di una farfalla di stoffa con pois neri e testo]-l'uomo alla biglietteria lo sa",
+    "32": "[fotografia in bianco e nero all'interno di un vagone della metropolitana con persone e attrezzatura]",
+    "33": "[fotografia in bianco e nero che guarda in un grande tunnel o tubo scuro con attrezzatura audio su un mucchio di ghiaia]",
+    "34": "[collage di motivi astratti in bianco e nero, rami di alberi e scale di cemento]",
+    "35": "[fotografia in bianco e nero di quattro uomini seduti su un treno della metropolitana con un cartello con la scritta 'SUBWAY QUIET VOLUME TWO']",
+    "36": "[fotografia in bianco e nero di persone su una banchina innevata della metropolitana con un treno in arrivo]",
+    "37": "[foto di una scatola e spille con volti] 37",
+    "38": "[codice QR] 38",
+    "39": "[collage astratto in bianco e nero] 39",
+    "40": "1 Omen Project {Project Vitagraph} Mr. Pickerill è un musicista, poeta e artista multimediale delle Grandi Pianure. Il suo longevo Omen Project (dal 1997) esplora la guerra nucleare e l'epica classica attraverso performance, suono e media visivi. Vive e lavora a New York. 2 Marija Kovačević {Music for Broken Violins} Nata in Serbia, la violinista con sede a New York City Marija Kovačević lavora nella musica classica, sperimentale e improvvisata e nel teatro. Il suo progetto è un'esplorazione di texture sonore con violini rotti, archetti e i loro frammenti. 3 Awkward Silence {freedom acused} Misha Sklar è un architetto e artista di NYC che un tempo voleva fare il pompiere e ora crea incendi e ostruzioni sonore. 21-24 Work~Home Commuting & Subway Quiet di Zhenya Sklar Nata a Odessa, in Ucraina, vive a New York City dal 1989. Il suo lavoro è stato esposto a livello internazionale. 6 Apparition (Bridget Riley) di Matt Miller 7 gas liquid solid di Benjamin Levitt 10 Atlantic Avenue-Pacific Street di Ray Weitzenberg 11 Blob Head Silent Noise di David Beyers 14 Experiential Exercises di Brian Gibson Kish 15 QuietNoise di Chuck Bettis 18 Danny Boy di Dani Morgenstern 40",
+    "41": "4 Serhiy Ruskyy {NEWS CART} Un progetto in corso di resistenza alla gravità: sete di termini e condizioni, S-space come A-void, un regno di consolazione nella sconfitta—scadenze senza interruzioni. Un brindisi a inizi vaghi. 5 Shiloh Blue {Throat} Shiloh Janowick è un'artista sonora di NYC interessata a incarnare la forza causale del caos. I suoi metodi principali sono l'ascolto e la risposta. 6 Lorenzo Sanjuan {LNIAB X for John Bunny} Esplora la percezione prima della condanna, creando mondi in cui rumore, luce e intuizione coesistono. Formato da Huesca, Barcellona, Tokyo e New York, il lavoro scorre attraverso la curiosità, la riscoperta e la trasformazione. 19 Silent Games di F. Davelman 20 Captain Blood (1924) di Federico Balducci 25 Interval di Noxmade 26 Shhh! di Jonathan Franco 27 Just Charles di soldoutartshow 30 The image speaks to me in data love di magazinnik 31 The man in the box office knows di Manya Kotlin 34 Fotogrammi da Super 8 sviluppato con Caffenol di Marcia Bassett 35 Legends on the Q di smileybird 38 Time 2B Quiet di Terminally Alive Human 39 Too Many Husbands di Tracy Cregan 41",
+    "42": "subway quiet volume two — Art’s Birthday 1.000.063esimo subway series S Q Misha, Zhenya & Lorenzo Artisti sonori: Omen Project, Marija Kovačević, Serhiy Ruskyy, Awkward Silence, Shiloh Blue e Lorenzo Sanjuán. Collaboratori visivi: Zhenya Sklar, Matt Miller, Benjamin Levitt, Ray Weitzenberg, David Beyers, Brian Gibson Kish, Chuck Bettis, Dani Morgenstern, F. Davelman, Federico Balducci, Noxmade, Jonathan Franco, soldoutartshow, magazinnik, Terminally Alive Human, Manya Kotlin, Marcia Bassett, Smiley Bird e Tracy Cregan. Foto di Anton Foton Montaggio video di Juan Paredes con riprese di Ralf Beuschlein, Felix Davelman, Michael Magazinnik, Yakov Sklar, Peter Whitney (Jaguarpsychosis) e Zhenya Sklar. Un ringraziamento speciale a tutti gli artisti. Lunga vita all'arte! [testo circolare: Long live art! Хай живе мистецтво! ¡Viva el arte! 芸術万歳! Živela umetnost! Živetnos]",
+    "43": "1.000.063esimo Art's Birthday subway quiet volume two [motivo ripetuto in cerchio] [busta contenente un disco e inserto di carta bianca] arte! Vive",
+    "44": "[Codice QR su sfondo giallo]"
+   }
+  },
+  "ja": {
+   "texts": {
+    "1": "[表紙：中央に文字とQの文字が入った黒と黄色の円形エンブレムがある黄色い背景]",
+    "2": "[黄色いスリーブに入ったカセットテープと、その傍らにあるバッジの写真]",
+    "3": "2026年1月17日土曜日、私たちは前年からの地下鉄の騒音による伝統を引き継ぎ、地下鉄を動く楽器へと変貌させた。パフォーマンスに先立ち、アーティストや音楽家たちが招かれ、サイレント映画の時代やブルックリンのビタグラフ・スタジオで制作された映画からインスピレーションを得て、「静かなノイズ」というアイデアに対する視覚的なレスポンスを制作した。今年の旅はQ線のコニーアイランド駅から始まり、ブライトン線に沿って北上し、その地域の映画の歴史を支える象徴的な煙突の近くで終了した。このパフォーマンスは、フィールドレコーディング、ライブ即興、そして協同のノイズを織り合わせ、地下鉄の低音をひとつの祝祭的な作品へと変えた。\n\nsubway quiet volume two\n— アートの誕生日 1,000,063回目",
+    "4": "[大きな白い文字と写真のサムネイルが付いた折りたたまれたペーパーの帯がある見開き背景]",
+    "5": "[大きな白い文字と写真のサムネイルが付いた折りたたまれたペーパーの帯がある見開き背景] \n\np. 40-41\n誰が誰か",
+    "6": "[ジグザグカットとパターンのある紙の質感のグレースケール画像]\n\n6",
+    "7": "EXT. 昼。風に優しく揺れる高い松の木々に囲まれた山の湖の岸からの眺め。\n\n私の父方の祖父に似ているが、全く別人である男が水辺に近づく。彼はしっかりとした足取りで水の中へ入っていく；自分が湖に入っているという事実法に気づいている様子は見られない。彼はこの瞬間のようにはっきりと集中したことがかつてなかった。\n\n湖底の泥が彼のローファーを吸い込み、彼は湖の深い中心へと着実に歩いていく。今や膝まで埋まり、彼はこれ以上進むことができない。彼の頭は水面の下へと消えていく。\n\n水は暗すぎて、彼の顔に広がる表情の激しさを見ることができない。何年もの月日が流れる。地殻変動の振動が地球を通って彼の体に染み込む。彼は目を永遠にまばたきさせながら、藻類を追い払い、頭を縦に振る。",
+    "8": "[左下隅に数字の8がある、スティルウェル・アベニューの地下鉄プラットフォームで待つ人々の白黒写真]",
+    "9": "[右下隅に数字の9がある、枯れ木、地下鉄の線路と列車、工業用煙突を描いた4分割の白黒写真コラージュ]",
+    "10": "[左下隅に数字の10がある、直線的な光のパターンのある抽象的な建築または看板の白黒写真]",
+    "11": "[右下隅に数字の11がある、縞模様の波状の背景に対して複数の目と開いた口を持つ曲がりくねった生き物の白黒シュルレアリスムの絵画]",
+    "12": "[左下隅に数字の12がある、テクスチャーのある壁の前に立ちヴァイオリンを持った、黒いコートを着た人物の白黒写真]",
+    "13": "[ネガまたは影のスタイルでのヴァイオリンのネックとスクロールの上部と下部の写真] 13",
+    "14": "14 [列車、機械の詳細、工事、耳栓をした耳、病院やクリニックの部屋、幾何学的な建築の詳細、デシベルメーター、飛び散る水、耳栓、通気孔を示す9つの写真スチールのグリッド]",
+    "15": "[人々の歴史的写真と重ね合わされた新聞のテキストブロックのコラージュ] agentspire enemy agents to keep the American defense nations down the leadership forces of the European and U.S. forces. The invasion carries [...] its release, the film generated a controversy rivaling The Birth of a Nation because it was considered to be militant propaganda. Producer Stuart Blackton believed that the U.S. should join the Allies involved in World War I overseas, and that its release the film generated a controversy rivaling The Birth of a Nation because it was considered to be militant propaganda. Producer Stuart Blackton believed that the U.S. should join the Allies involved in World War I overseas...",
+    "16": "WE HEAR YOU [地下鉄の壁の広告] 16 [乗客のいる地下鉄車両内の白黒写真、前景の人物はネットまたはメッシュで作られた仮面をかぶり、オブジェクトが取り付けられている]",
+    "17": "自由 [手書き] 気まずい沈黙。絵画を見つめる気まずい沈黙 理解されていることの気まずい沈黙 曲がり角を曲がる気まずい沈黙 デッドボルトであることの気まずい沈黙 紙飛行機の気まずい沈黙 [腕を組んだ女性の写真] [建物の間に干された洗濯物の写真] [ベッドの上のジャケットと衣類の写真] 非難 [手書き] 多すぎることの気まずい沈黙 少なすぎることの気まずい沈黙 気泡の気まずい沈黙 開いた引き出しの気まずい沈黙 風鈴の気まずい沈黙 [指を差す女性の写真] 17",
+    "18": "18 [金網の後ろや檻の中など、さまざまな環境でポーズをとる、金髪の髪、襟、そして顔/鼻にハサミや道具を付けた人物の4つの白黒写真のグリッド]",
+    "19": "[サイレント ゲームズ ゲームズ ゲームズ ゲームズ ゲームズ ゲームズ ゲームズ ゲームズ ゲームズ ゲームズ ゲームズ ゲームズ ゲームズ ゲームズ 19 サイレント サイレント サイレント サイレント]",
+    "20": "[20 海上での大型帆船の戦闘の白黒写真]",
+    "21": "[シルエットの人物と脚のコラージュ] [na es 40] 21",
+    "22": "\"SUBWAY QUIET\"",
+    "23": "ZHENYA SKLAR * [取り消し線付きのシンボル] 2026",
+    "24": "24",
+    "25": "[右下隅に数字の25がある、抽象的な幾何学的風景と月の絵]",
+    "26": "[左下隅に数字の26がある、ドラムセットとシンバルのフォトコラージュ]",
+    "27": "[右下隅に数字の27がある、山高帽をかぶった多眼の顔の絵、テキスト：💔OH!]",
+    "28": "[左下隅に数字の28がある、音声を録音する2人の人物がいる地下鉄車両内の写真]",
+    "29": "[右下隅に数字の29がある、テキストのスニペットがある地下鉄車両のインテリアのフォトコラージュ]",
+    "30": "レコードを作れ。聴け [ビニールグラフィック内] [下部の手書きテキスト]：画像はデータ愛で私に語りかける、戦争ではなくレコードを作れ [左下隅の数字30]",
+    "31": "[黒い斑点とテキストのあるファブリックで作られた蝶のコラージュ]-切符売場の男は知っている",
+    "32": "[人々と言い伝えのある地下鉄車両内の白黒写真]",
+    "33": "[砂利の山に置かれたオーディオ機器と一緒に、大きくて暗いトンネルやパイプの中を覗き込む白黒写真]",
+    "34": "[白黒の抽象模様、木の枝、コンクリートの階段のコラージュ]",
+    "35": "['SUBWAY QUIET VOLUME TWO'と書かれた看板がある、地下鉄に座る4人の男の白黒写真]",
+    "36": "[列車が近づいてくる雪の降る地下鉄プラットフォームの人々の白黒写真]",
+    "37": "[箱と顔のピンの写真] 37",
+    "38": "[QRコード] 38",
+    "39": "[白黒の抽象的なコラージュ] 39",
+    "40": "1 オメン・プロジェクト {プロジェクト・ビタグラフ} ミスター・ピッカリルは、グレートプレーンズ出身の音楽家、詩人、マルチメディアアーティストである。彼の長寿プロジェクトであるオメン・プロジェクト（1997年〜）は、パフォーマンス、サウンド、ビジュアルメディアを通じて核戦争と古典叙事詩を探求している。彼はニューヨークに住み、活動している。 2 マリヤ・コヴァチェヴィッチ {壊れたヴァイオリンのための音楽} セルビア生まれ、ニューヨーク市を拠点とするヴァイオリニストのマリヤ・コヴァチェヴィッチは、クラシック、実験音楽、即興音楽、演劇の分野で活動している。彼女のプロジェクトは、壊れたヴァイオリン、弓、その破片を用いた音響のテクスチャーの探求である。 3 オークワード・サイレンス {フリーダム・アキュースト} ミシャ・スカラーは、かつて消防士になりたかったが、現在は火事と音響の障害物を作り出しているNYCを拠点とする建築家兼アーティストである。 21-24 Work~Home Commuting & Subway Quiet ジェニア・スカラー作 ウクライナのオデッサ生まれ、1989年からニューヨーク市に住んでいる。彼女の作品は国際的に展示されている。 6 アパリション（ブリジット・ライリー） マット・ミラー作 7 ガス・リキッド・ソリッド ベンジャミン・レヴィット作 10 アトランティック・アベニュー＝パシフィック・ストリート レイ・ヴァイツェンバーグ作 11 ブロブ・ヘッド・サイレント・ノイズ デヴィッド・バイヤーズ作 14 エクスペリエンシャル・エクササイズ ブライアン・ギブソン・キッシュ作 15 クワイエット・ノイズ チャック・ベティス作 18 ダニー・ボーイ ダニ・モルゲンシュテルン作 40",
+    "41": "4 セルヒイ・ルスキー {ニュース・カート} 重力への抵抗の進行中のプロジェクト：規約を切望し、A-voidとしてのSスペース、敗北における慰めの一領域―シームレスな期限。曖昧な始まりに乾杯。 5 シロ・ブルー {スロート} シロ・ヤノウィックは、カオスの因果力を体現することに関心を持つ、NYCを拠点とするサウンドアーティストである。彼女の主要な方法はリスニングとレスポンスである。 6 ロレンソ・サンファン {ジョン・バニーのためのLNIAB X} 確信の前に知覚を探求し、ノイズ、光、直感が共存する世界を作り出す。ウエスカ、バルセロナ、東京、ニューヨークに形作られ、作品は好奇心、発掘、変容を通じて流れる。 19 サイレント・ゲームズ F.ダヴェルマン作 20 キャプテン・ブラッド（1924年） フェデリコ・バルドゥッチ作 25 インターバル ノックスメイド作 26 シッ！ ジョナサン・フランコ作 27 ジャスト・チャールズ soldoutartshow作 30 画像はデータ愛で私に語りかける マガズィンニク作 31 切符売場の男は知っている マニャ・コトリン作 34 カフェノール現像されたスーパー8からのスチル マーシア・バセット作 35 レジェンド・オン・ザ・Q スマイリーバード作 38 タイム・2B・クワイエット ターミナル・アライブ・ヒューマン作 39 多すぎる夫たち トレイシー・クレガン作 41",
+    "42": "subway quiet volume two — アートの誕生日 1,000,063回目 subway series S Q ミシャ、ゼニア ＆ ロレンソ サウンドアーティスト：オメン・プロジェクト、マリヤ・コヴァチェヴィッチ、セルヒイ・ルスキー、オークワード・サイレンス、シロ・ブルー、ロレンソ・サンファン。 ビジュアルコラボレーター：ゼニア・スカラー、マット・ミラー、ベンジャミン・レヴィット、レイ・ヴァイツェンバーグ、デヴィッド・バイヤーズ、ブライアン・ギブソン・キッシュ、チャック・ベティス、ダニ・モルゲンシュテルン、F.ダヴェルマン、フェデリコ・バルドゥッチ、ノックスメイド、ジョナサン・フランコ、soldoutartshow、マガズィンニク、ターミナル・アライブ・ヒューマン、マニャ・コトリン、マーシア・バセット、スマイリー・バード、トレイシー・クレガン。 写真：アントン・フォトン ビデオ編集：ファン・パレデス、フッテージ提供：ラルフ・ボイシュライン、フェリックス・ダヴェルマン、マイケル・マガズィンニク、ヤコフ・スカラー、ピーター・ホイットニー（ジャガーサイコシス）、ゼニア・スカラー。 すべてのアーティストに特別な感謝を。アート万歳！ [円形のテキスト：Long live art! Хай живе мистецтво! ¡Viva el arte! 芸術万歳! Živela umetnost! Živetnos]",
+    "43": "1,000,063回目のアートの誕生日 subway quiet volume two [円の中の繰り返しのパターン] [レコードと白い紙のインサートが入った封筒] arte! Vive",
+    "44": "[黄色い背景のQRコード]"
+   }
+  },
+  "zh": {
+   "texts": {
+    "1": "[封面：黄色背景，中间有一个黑黄相间的圆形徽章，上面有字母 Q 和文字]",
+    "2": "[磁带照片，配有黄色纸套和一个徽章别针]",
+    "3": "2026年1月17日，星期六，我们延续了前一年的传统，用地铁的噪音将地铁变成了一场移动的乐器演奏。演出前，艺术家和音乐家们受邀创作视觉作品，以回应安静噪音的理念，从中汲取对无声电影时代以及布鲁克林维塔格拉夫制片厂（Vitagraph Studios）出品电影的灵感。今年的旅程从 Q 线的科尼岛站（Coney Island Station）开始，沿布莱顿线（Brighton Line）向北行驶，终点站为 M 大街站（Avenue M Station），靠近该地区电影历史的地标性烟囱。演出将田野录音、即兴现场和合作噪音交织在一起，将地铁的嗡嗡声变成了一首单一的庆祝曲目。\n\n地铁安静第二卷\n— 艺术生日 1,000,063 周年",
+    "4": "[跨页背景，带有大号白字和折叠纸条，附有照片缩略图]",
+    "5": "[跨页背景，带有大号白字和折叠纸条，附有照片缩略图] \n\n第 40-41 页\n谁是谁",
+    "6": "[锯齿剪裁和图案纸张纹理的灰度图像]\n\n6",
+    "7": "外景。白天。从群山环抱的湖岸望去，高大的松树在微风中轻轻摇曳。\n\n一个长相酷似我 paternal 爷爷、但完全是另一个人的男人走近水边。他迈着稳健的步伐涉水而入；对于自己正在走入湖中的事实，他毫无察觉。他从未像此时此刻这般全神贯注。\n\n湖底的烂泥紧紧吸住他的乐福鞋，他坚定地朝湖心深处走去。水已经没到膝盖，他再也无法前行。他的头消失在水面之下。\n\n水太深、太黑，看不清他脸上愈发浓烈的表情。岁月流逝。构造振动通过大地渗入他的身体。他点点头，双眼永远地眨掉了水藻。",
+    "8": "[黑白照片，人们在斯蒂尔韦尔大道（Stillwell Av）地铁站台上等待，左下角有数字 8]",
+    "9": "[四宫格黑白摄影拼贴，展示了枯树、地铁轨道与列车以及工业烟囱，右下角有数字 9]",
+    "10": "[黑白抽象建筑或标牌摄影，带有线性光斑图案，左下角有数字 10]",
+    "11": "[黑白超现实主义画作，背景是条纹波浪纹，画面中是一只多眼多嘴、身体盘旋的生物，右下角有数字 11]",
+    "12": "[黑白照片，一个穿着深色大衣的人站在纹理墙壁前手持小提琴，左下角有数字 12]",
+    "13": "[小提琴琴颈及琴头上下部分的负片或阴影风格照片] 13",
+    "14": "14 [由九幅摄影静帧组成的网格，分别展示了列车、机械细节、施工、塞着耳塞的耳朵、医院或诊所房间、几何建筑细节、分贝仪、水花、耳塞和通风栅格]",
+    "15": "[历史人物照片和新闻文本块叠加的拼贴画] 间谍煽动敌方特工以压制美国国防力量，削弱欧洲及美军的领导力量。入侵行动带来了 [...] 其上映后，该片引发了堪比《一个国家的诞生》的争议，因为它被认为是军国主义宣传。制片人斯图尔特·布莱克顿（Stuart Blackton）认为美国应该加入海外第一次世界大战的盟军，并且该片上映后引发了堪比《一个国家的诞生》的争议，因为它被认为是军国主义宣传。制片人斯图尔特·布莱克顿认为美国应该加入海外第一次世界大战的盟军...",
+    "16": "我们听到你的声音 [地铁墙上的广告] 16 [地铁车厢内部的黑白照片，乘客中有一个前景人物戴着由网眼制成并挂着物品的面具]",
+    "17": "自由 [手写] 尴尬的沉默。盯着画作看，那种被理解的尴尬沉默，转过街角的尴尬沉默，成为死锁的尴尬沉默，纸飞机的尴尬沉默 [戴着手套交叉双臂的女性照片] [建筑之间挂着洗衣服的照片] [床上的夹克和衣物照片] 指控 [手写] 太多时的尴尬沉默，太少时的尴尬沉默，气泡的尴尬沉默，抽屉大开的尴尬沉默，风铃的尴尬沉默 [手指前方的女性照片] 17",
+    "18": "18 [四张黑白照片构成的网格，照片中一人金发、带着衣领，脸上/鼻子上附着剪刀或工具，在铁丝网后和笼子里等不同场景中摆姿势]",
+    "19": "[无声游戏 游戏 游戏 游戏 游戏 游戏 游戏 游戏 游戏 游戏 游戏 游戏 游戏 游戏 游戏 游戏 19 无声 无声 无声 无声]",
+    "20": "[20 海上高船海战黑白照片]",
+    "21": "[剪影人物和腿部的拼贴画] [na es 40] 21",
+    "22": "“地铁安静”",
+    "23": "热尼亚·斯克拉尔 (ZHENYA SKLAR) * [划掉的符号] 2026",
+    "24": "24",
+    "25": "[抽象几何风景与月亮的绘画，右下角有数字 25]",
+    "26": "[架子鼓和镲片的照片拼贴，左下角有数字 26]",
+    "27": "[戴圆顶礼帽的多眼脸部画作，带有文字：💔哦！，右下角有数字 27]",
+    "28": "[地铁车厢内部照片，两人正在录音，左下角有数字 28]",
+    "29": "[带有文本片段的地铁车厢内部照片拼贴，右下角有数字 29]",
+    "30": "制作黑胶唱片。聆听 [黑胶唱片内侧图形] [底部的手写文字]：图像用数据与我对话 爱，做黑胶，不要战争 [左下角数字 30]",
+    "31": "[由带黑斑的面料制成的蝴蝶拼贴画和文字]-售票处的人知道",
+    "32": "[地铁车厢内部的黑白照片，里面有人和设备]",
+    "33": "[黑白照片，望向一个堆着碎石和音频设备的大型黑暗隧道或管道]",
+    "34": "[黑白抽象图案、树枝和水泥楼梯的拼贴画]",
+    "35": "[黑白照片，四名男子坐在地铁列车上，标牌上写着“地铁安静第二卷”]",
+    "36": "[黑白照片，人们在下雪的地铁站台上，一辆列车正在进站]",
+    "37": "[带有面孔的盒子和别针的照片] 37",
+    "38": "[二维码] 38",
+    "39": "[黑白抽象拼贴] 39",
+    "40": "1 恶兆项目 (Omen Project) {维塔格拉夫计划 Project Vitagraph} 皮克利先生 (Mr. Pickerill) 是一位来自大平原的音乐家、诗人兼多媒体艺术家。他长期运行的恶兆项目（始于 1997 年）通过表演、声音和视觉媒介探讨核战争与古典史诗。他现居纽约并从事创作。 2 马里娅·科瓦切维奇 (Marija Kovačević) {破碎小提琴的音乐 Music for Broken Violins} 生于塞尔维亚，现居纽约的小提琴家马里娅·科瓦切维奇涉足古典、实验、即兴音乐和戏剧领域。她的项目是用破碎的小提琴、琴弓及其碎片探索声音质感。 3 尴尬的沉默 (Awkward Silence) {自由 指控} 米沙·斯克拉尔 (Misha Sklar) 是一位常驻纽约的建筑师和艺术家，曾梦想成为一名消防员，如今则制造火灾和声音障碍。 21-24 工作~回家 通勤与地铁安静 作者：热尼亚·斯克拉尔 (Zhenya Sklar) 出生于乌克兰敖德萨，1989 年起定居纽约市。她的作品曾在国际上展出。 6 显现（布里奇特·赖利） 作者：马特·米勒 (Matt Miller) 7 气 液 固 作者：本杰明·莱维特 (Benjamin Levitt) 10 大西洋大道-太平洋街 作者：雷·维岑贝格 (Ray Weitzenberg) 11 斑点头无声噪音 作者：大卫·拜尔斯 (David Beyers) 14 体验练习 作者：布莱恩·吉布森·基什 (Brian Gibson Kish) 15 安静噪音 作者：查克·贝蒂斯 (Chuck Bettis) 18 丹尼男孩 作者：达尼·摩根斯特恩 (Dani Morgenstern) 40",
+    "41": "4 谢尔吉·鲁斯基 (Serhiy Ruskyy) {新闻车 NEWS CART} 一个持续对抗重力的项目：渴望条款与条件，作为绝对虚无的 S 空间，战败后的慰藉领域——无缝的截止日期。为模糊的开端干杯。 5 西洛·布鲁 (Shiloh Blue) {喉咙 Throat} 西洛·雅诺维克 (Shiloh Janowick) 是一位常驻纽约的声音艺术家，致力于将混乱的因果力量具象化。她的主要方法是聆听与回应。 6 洛伦佐·圣胡安 (Lorenzo Sanjuan) {约翰·邦尼的 LNIAB X} 探索信念之前的感知，创造一个噪音、光线和直觉共存的世界。受韦斯卡、巴塞罗那、东京和纽约的影响，作品在好奇、发掘和转化中流淌。 19 无声游戏 作者：F.达维尔曼 (F.Davelman) 20 铁血船长 (1924) 作者：费德里科·巴尔杜奇 (Federico Balducci) 25 间隔 作者：Noxmade 26 嘘！ 作者：乔纳森·弗兰科 (Jonathan Franco) 27 恰好查尔斯 作者：soldoutartshow 30 图像用数据与我对话 作者：magazinnik 31 售票处的人知道 作者：曼娅·科特林 (Manya Kotlin) 34 卡菲醇显影超 8 毫米静帧 作者：马西亚·巴塞特 (Marcia Bassett) 35 Q 线传奇 作者：smileybird 38 是时候安静了 作者：绝症存活人类 (Terminally Alive Human) 39 太多丈夫 作者：特雷西·克雷根 (Tracy Cregan) 41",
+    "42": "地铁安静第二卷 — 艺术生日 1,000,063 周年 地铁系列 S Q 米沙、热尼亚和洛伦佐 声音艺术家：恶兆项目 (Omen Project)、马里娅·科瓦切维奇 (Marija Kovačević)、谢尔吉·鲁斯基 (Serhiy Ruskyy)、尴尬的沉默 (Awkward Silence)、西洛·布鲁 (Shiloh Blue) 和洛伦佐·圣胡安 (Lorenzo Sanjuán)。 视觉合作者：热尼亚·斯克拉尔 (Zhenya Sklar)、马特·米勒 (Matt Miller)、本杰明·莱维特 (Benjamin Levitt)、雷·维岑贝格 (Ray Weitzenberg)、大卫·拜尔斯 (David Beyers)、布莱恩·吉布森·基什 (Brian Gibson Kish)、查克·贝蒂斯 (Chuck Bettis)、达尼·摩根斯特恩 (Dani Morgenstern)、F.达维尔曼 (F. Davelman)、费德里科·巴尔杜奇 (Federico Balducci)、Noxmade、乔纳森·弗兰科 (Jonathan Franco)、soldoutartshow、magazinnik、绝症存活人类 (Terminally Alive Human)、曼娅·科特林 (Manya Kotlin)、马西亚·巴塞特 (Marcia Bassett)、笑脸鸟 (Smiley Bird) 和特雷西·克雷根 (Tracy Cregan)。 摄影：安东·福顿 (Anton Foton) 视频剪辑：胡安·帕雷德斯 (Juan Paredes)，素材提供：拉尔夫·博施莱因 (Ralf Beuschlein)、费利克斯·达维尔曼 (Felix Davelman)、迈克尔·马加兹尼克 (Michael Magazinnik)、雅科夫·斯科拉尔 (Yakov Sklar)、彼得·惠特尼 (Peter Whitney, Jaguarpsychosis) 和热尼亚·斯克拉尔 (Zhenya Sklar)。 特别感谢所有艺术家。艺术万岁！ [环形文字：艺术万岁！ Хай живе мистецтво! ¡Viva el arte! 芸術万歳! Živela umetnost! Živetnos]",
+    "43": "1,000,063 周年艺术生日 地铁安静第二卷 [圆圈中的重复图案] [包含一张唱片和白色纸质插页的信封] 艺术！万岁",
+    "44": "[黄底二维码]"
+   }
+  },
+  "ko": {
+   "texts": {
+    "1": "[표지: 중앙에 문자 Q와 텍스트가 들어간 원형의 흑-황 엠블럼이 있는 노란색 배경]",
+    "2": "[노란색 슬리브에 담긴 카세트 테이프와 그 옆에 놓인 버튼 핀 사진]",
+    "3": "2026년 1월 17일 토요일, 우리는 전해의 전통을 이어 지하철 소음과 함께 지하철을 움직이는 악기로 탈바꿈시켰습니다. 공연에 앞서, 아티스트와 뮤지션들은 무성영화 시대와 브루클린의 비타그래프 스튜디오(Vitagraph Studios)에서 제작된 영화들에서 영감을 받아 '조용한 소음'이라는 개념에 대한 시각적 화답을 창작하도록 초대받았습니다. 올해의 여정은 Q선의 코니 아일랜드 역(Coney Island Station)에서 시작되어 브라이튼 선을 따라 북쪽으로 이동하여, 이 지역의 시네마틱 역사를 지탱하는 상징적인 굴뚝 근처의 M 애비뉴 역(Avenue M Station)에서 마무리되었습니다. 이번 공연은 필드 녹음, 라이브 즉흥 연주, 그리고 협업적 소음을 하나로 엮어, 지하철의 웅장한 웅성거림을 하나의 축제적인 작품으로 바꾸어 놓았습니다.\n\n지하철 조용한 볼륨 투\n— 아트의 생일 1,000,063회",
+    "4": "[거대한 흰색 텍스트와 사진 썸네일이 있는 접힌 종이 스트립이 특징인 스프레드 배경]",
+    "5": "[거대한 흰색 텍스트와 사진 썸네일이 있는 접힌 종이 스트립이 특징인 스프레드 배경] \n\n40-41쪽\n누가 누구인가",
+    "6": "[지그재그로 자른 패턴 종이 질감의 그레이스케일 이미지]\n\n6",
+    "7": "외야. 낮. 바람에 부드럽게 흔들리는 키 큰 소나무들로 둘러싸인 산정 호수 기슭에서 바라본 풍경.\n\n친할아버지를 닮았지만 전혀 딴판인 한 남자가 물가로 다가간다. 그는 물속으로 걸어 들어가며 안정된 걸음걸이를 보이고; 자기가 지금 호수로 걸어 들어가고 있다는 사실을 알아차리는 기색은 전혀 없다. 그는 지금 이 순간만큼은 그 어느 때보다 오롯이 집중되어 있다.\n\n호수 바닥의 진흙이 그의 로퍼를 빨아들이는 동안 그는 호수의 깊은 중심을 향해 묵묵히 걸어간다. 이제 무릎까지 묻힌 채, 그는 더 이상 나아갈 수 없다. 그의 머리가 수면 아래로 사라진다.\n\n물이 너무 어두워 그의 얼굴에 번져가는 강렬한 표정을 볼 수는 없다. 세월이 흐른다. 지각의 진동이 대지를 타고 그의 몸으로 스며든다. 그는 눈 깜짝할 사이 조류를 영원히 씻어내며 고개를 끄덕인다.",
+    "8": "[스틸웰 아베(Stillwell Av) 지하철 승강장에서 사람들이 기다리는 흑백 사진, 왼쪽 하단에 숫자 8이 있음]",
+    "9": "[앙상한 나무, 지하철 선로와 열차, 산업용 굴뚝을 보여주는 4분할 흑백 사진 콜라주, 오른쪽 하단에 숫자 9가 있음]",
+    "10": "[선형 광 패턴이 있는 흑백 추상 건축 또는 간판 사진, 왼쪽 하단에 숫자 10이 있음]",
+    "11": "[줄무늬 물결 배경을 등지고 여러 개의 눈과 벌어진 입을 가진 꼬여 있는 생물의 초현실적 흑백 드로잉, 오른쪽 하단에 숫자 11이 있음]",
+    "12": "[질감 있는 벽 앞에 서서 바이올린을 들고 있는 어두운 코트를 입은 사람의 흑백 사진, 왼쪽 하단에 숫자 12가 있음]",
+    "13": "[네거티브 또는 그림자 스타일의 바이올린 넥과 스크롤의 상단 및 하단 부분 사진] 13",
+    "14": "14 [열차, 기계 세부 묘사, 공사 현장, 귀마개를 한 귀, 병원 또는 진료실, 기하학적 건축 디테일, 데시벨 미터, 물 튀김, 귀마개, 환기 그릴을 보여주는 9개의 사진 스틸 그리드]",
+    "15": "[사람들의 역사적 사진과 신문 텍스트 블록이 겹쳐진 콜라주] 스파이가 미국 방위 국가를 무너뜨리기 위해 적의 스파이를 침투시키고 유럽 및 미국 군대의 지도력 세력을 약화시키다. 침략은 [...] 개봉 후, 이 영화는 그 내용이 군국주의적 선전으로 간주되었기 때문에 《국가의 탄생》에 필적하는 논란을 불러일으켰다. 제작자 스튜어트 블랙턴(Stuart Blackton)은 미국이 해외의 제1차 세계대전 연합군에 가입해야 한다고 믿었으며, 개봉 후 이 영화는 군국주의적 선전으로 간주되었기 때문에 《국가의 탄생》에 필적하는 논란을 불러일으켰다. 제작자 스튜어트 블랙턴은 미국이 해외의 제1차 세계대전 연합군에 가입해야 한다고 믿었다...",
+    "16": "우리는 너의 말을 듣는다 [지하철 벽의 광고] 16 [승객들이 타고 있는 지하철 객실 안의 흑백 사진, 전경의 한 인물이 그물망 또는 메시로 만들어진 마스크에 물건들을 매달아 착용하고 있음]",
+    "17": "자유 [손글씨] 어색한 침묵. 그림을 응시하는 어색한 침묵 이해받는 어색한 침묵 모퉁이를 돌 때의 어색한 침묵 데드볼트가 되는 어색한 침묵 종이비행기의 어색한 침묵 [팔짱을 낀 여성의 사진] [건물 사이에 널려 있는 빨래 사진] [침대 위의 재킷과 의류 사진] 고발됨 [손글씨] 너무 많은 어색한 침묵 너무 적은 어색한 침묵 공기 방울의 어색한 침묵 열린 서랍의 어색한 침묵 풍경의 어색한 침묵 [가리키고 있는 여성의 사진] 17",
+    "18": "18 [금발 머리, 칼라를 하고 얼굴/코에 가위나 도구가 부착된 사람이 철망 뒤와 새장을 포함한 다양한 환경에서 포즈를 취하고 있는 흑백 사진 4장의 그리드]",
+    "19": "[묵음 게임 게임 게임 게임 게임 게임 게임 게임 게임 게임 게임 게임 게임 게임 게임 게임 19 묵음 묵음 묵음 묵음]",
+    "20": "[20 바다에서 벌어지는 범선 전투의 흑백 사진]",
+    "21": "[실루엣 처리된 인물들과 다리들의 콜라주] [na es 40] 21",
+    "22": "\"지하철 조용\"",
+    "23": "제냐 스클라(ZHENYA SKLAR) * [취소선 기호] 2026",
+    "24": "24",
+    "25": "[오른쪽 하단에 숫자 25가 있는 추상적인 기하학적 풍경과 달의 드로잉]",
+    "26": "[왼쪽 하단에 숫자 26이 있는 드럼 세트와 심벌즈의 포토콜라주]",
+    "27": "[중절모를 쓰고 여러 개의 눈이 달린 얼굴 드로잉, 텍스트: 💔오!, 오른쪽 하단에 숫자 27이 있음]",
+    "28": "[소리를 녹음하는 두 사람이 있는 지하철 객실 내부 사진, 왼쪽 하단에 숫자 28이 있음]",
+    "29": "[텍스트 조각들이 있는 지하철 객실 내부 포토콜라주, 오른쪽 하단에 숫자 29가 있음]",
+    "30": "바이닐을 만들어라. 듣다 [바이닐 내부 그래픽] [하단의 손글씨 텍스트]: 이미지는 데이터로 내게 말한다 사랑, 전쟁이 아니라 바이닐을 만들어라 [왼쪽 하단의 숫자 30]",
+    "31": "[검은 반점이 있는 패브릭으로 만든 나비 콜라주]-매표소 직원은 알고 있다",
+    "32": "[사람들과 장비가 있는 지하철 객실 내부에 대한 흑백 사진]",
+    "33": "[자갈 더미 위에 오디오 장비가 놓인 채 크고 어두운 터널이나 파이프 안을 들여다보는 흑백 사진]",
+    "34": "[흑백 추상 패턴, 나뭇가지, 콘크리트 계단의 콜라주]",
+    "35": "['SUBWAY QUIET VOLUME TWO'라고 적힌 표지판이 있는 지하철 열차에 앉아 있는 네 명의 남자에 대한 흑백 사진]",
+    "36": "[열차가 진입하는 눈 내리는 지하철 승강장의 사람들 흑백 사진]",
+    "37": "[얼굴이 그려진 핀들과 상자 사진] 37",
+    "38": "[QR 코드] 38",
+    "39": "[흑백의 추상적 콜라주] 39",
+    "40": "1 오멘 프로젝트 {비타그래프 프로젝트} 피커릴(Mr. Pickerill)은 그레이트플레인스 출신의 뮤지션이자 시인이며 멀티미디어 아티스트입니다. 1997년부터 이어져 온 그의 오랜 오멘 프로젝트는 퍼포먼스, 사운드, 시각 매체를 통해 핵전쟁과 고전 서사시를 탐구합니다. 그는 뉴욕에서 거주하며 활동하고 있습니다. 2 마리야 코바체비치 {부서진 바이올린을 위한 음악} 세르비아 출신으로 뉴욕시에 거주하는 바이올리니스트 마리야 코바체비치는 클래식, 실험, 즉흥 음악 및 연극 분야에서 활동합니다. 그녀의 프로젝트는 부서진 바이올린, 활, 그리고 그 조각들을 이용한 음향 질감의 탐구입니다. 3 어색한 침묵 {자유 고발됨} 미샤 스클라(Misha Sklar)는 뉴욕을 기반으로 활동하는 건축가이자 아티스트로, 한때 소방관이 되고 싶어 했으며 현재는 불과 음향적 장애물을 만들어냅니다. 21-24 일~집 통근 및 지하철 조용 작가: 제냐 스클라(Zhenya Sklar) 우크라이나 오데사 출생, 1989년부터 뉴욕시에 거주 중. 그녀의 작품은 국제적으로 전시되었습니다. 6 환영 (브리짓 라일리) 작가: 맷 밀러(Matt Miller) 7 기체 액체 고체 작가: 베냐민 레비트(Benjamin Levitt) 10 애틀랜틱 아베뉴-퍼시픽 스트리트 작가: 레이 바이첸베르그(Ray Weitzenberg) 11 블롭 헤드 사운디 노이즈 작가: 데이비드 베이어스(David Beyers) 14 체험 운동 작가: 브라이언 깁슨 키시(Brian Gibson Kish) 15 조용한 소음 작가: 척 베티스(Chuck Bettis) 18 대니 보이 작가: 다니 모르겐슈테른(Dani Morgenstern) 40",
+    "41": "4 세르히 루스키 {뉴스 카트} 중력에 대한 저항의 진행 중인 프로젝트: 약관을 갈망하며, 무효로서의 S-공간, 패배 속의 위로의 영역—끊김 없는 마감일. 모호한 시작을 위하여. 5 실로 블루 {목구멍} 실로 야노윅(Shiloh Janowick)은 혼돈의 인과적 힘을 구현하는 데 관심이 있는 뉴욕 기반의 사운드 아티스트입니다. 그녀의 주요 방법은 듣기와 응답입니다. 6 로렌조 산주안 {존 버니를 위한 LNIAB X} 확신 이전의 인식을 탐구하며, 소음, 빛, 직관이 공존하는 세상을 창조합니다. 우에스카, 바르셀로나, 도쿄, 뉴욕의 영향을 받아 이 작품은 호기심, 발굴, 변환을 통해 흐릅니다. 19 무음 게임 작가: F.다벨만(F.Davelman) 20 캡틴 블러드 (1924) 작가: 페데리코 발두치(Federico Balducci) 25 간격 작가: 넥스메이드(Noxmade) 26 쉿! 작가: 조나단 프랑코(Jonathan Franco) 27 단지 찰스 작가: soldoutartshow 30 이미지는 데이터로 내게 말한다 작가: magazinnik 31 매표소 직원은 안다 작가: 마냐 코틀린(Manya Kotlin) 34 카페놀로 현상된 슈퍼 8 필름 스틸 작가: 마르시아 바셋(Marcia Bassett) 35 Q의 전설들 작가: 스마일리버드(smileybird) 38 조용히 할 시간 작가: 종말론적으로 살아남은 인간(Terminally Alive Human) 39 너무 많은 남편들 작가: 트레이시 크레건(Tracy Cregan) 41",
+    "42": "지하철 조용한 볼륨 투 — 아트의 생일 1,000,063회 지하철 시리즈 S Q 미샤, 제냐 & 로렌조 사운드 아티스트: 오멘 프로젝트, 마리야 코바체비치, 세르히 루스키, 어색한 침묵, 실로 블루, 로렌조 산주안. 시각 협업자: 제냐 스클라, 맷 밀러, 베냐민 레비트, 레이 바이첸베르غ, 데이비드 베이어스, 브라이언 깁슨 키시, 척 베티스, 다니 모르겐슈테른, F. 다벨만, 페德리코 발두치, 넥스메이드, 조纳단 프랑코, soldoutartshow, magazinnik, 종말론적으로 살아남은 인간, 마냐 코틀린, 마르시아 바셋, 스마일리 버드, 트레이시 크레건. 사진: 안톤 포톤(Anton Foton) 비디오 편집: 후안 파레데스(Juan Paredes), 영상 제공: 랄프 보슈라인(Ralf Beuschlein), 펠릭스 다벨만(Felix Davelman), 마이클 마가즈닉(Michael Magazinnik), 야코프 스클라(Yakov Sklar), 피터 휘트니(Peter Whitney, Jaguarpsychosis), 제냐 스클라. 모든 아티스트에게 특별한 감사를 전합니다. 예술이여 영원하라! [원형 텍스트: 예술이여 영원하라! Хай живе мистецтво! ¡Viva el arte! 芸術万歳! Živela umetnost! Živetnos]",
+    "43": "1,000,063회 아트의 생일 지하철 조용한 볼륨 투 [원 모양의 반복 패턴] [레코드와 흰색 종이 인서트가 들어 있는 봉투] 예술! 만세",
+    "44": "[노란색 배경의 QR 코드]"
+   }
+  },
+  "ar": {
+   "texts": {
+    "1": "[الغلاف: خلفية صفراء عليها شعار دائري مركزي باللونين الأسود والأصفر يحمل حرف Q ومصاحب لنص]",
+    "2": "[صورة لشريط كاسيت مع غلاف أصفر ودبوس زر بجانبه]",
+    "3": "يوم السبت، 17 يناير 2026، واصلنا التقليد الذي بدأ في العام السابق مع أصوات مترو الأنفاق، محولين مترو الأنفاق إلى آلة موسيقية متحركة. قبيل العرض، دُعي الفنانون والموسيقيون لابتكار استجابات بصريّة لفكرة الضوضاء الهادئة، مستوحين الإلهام من عصر السينما الصامتة والأفلام التي أنتجتها استوديوهات فيتاغراف (Vitagraph Studios) في بروكلين. رحلة هذا العام بدأت من محطة كوني آيلاند (Coney Island Station) على خط Q وتوجّهت شمالاً على طول خط برايتون (Brighton Line)، لتنتهي عند محطة أفينيو إم (Avenue M Station)، بالقرب من المدخنة الشهيرة التي ترتكز عليها التاريخ السينمائي للمنطقة. نسج العرض معاً تسجيلات ميدانية، وارتجالاً حياً، وضوضاءً تعاونية، محولاً همهمة المترو إلى قطعة احتفالية واحدة.\n\nضوضاء مترو الأنفاق الهادئة المجلد الثاني\n— عيد ميلاد الفن 1,000,063",
+    "4": "[خلفية الصفحة المزدوجة تضم نصاً أبيض كبيراً وأشرطة ورقية مطوية مع صور مصغرة]",
+    "5": "[خلفية الصفحة المزدوجة تضم نصاً أبيض كبيراً وأشرطة ورقية مطوية مع صور مصغرة] \n\nص 40-41\nمن هو من",
+    "6": "[صورة بالرمادي المتدرج لقَطْع متعرج وملمس ورق منقوش]\n\n6",
+    "7": "خارجي. نهار. منظر من شاطئ بحيرة جبلية محاطة بأشجار صنوبر شاهقة تتأرجح برفق في الرياح.\n\nرجل يشبه جدي لأبي، ولكنه شخص مختلف تماماً، يقترب من الماء. خطوته ثابتة وهو يخوض في الماء؛ لا يظهر عليه أي إشارة تدل على ملاحظته لحقيقة أنه يمشي داخل بحيرة. لم يكن قط مركزاً بالدرجة التي هو عليها في هذه اللحظة.\n\nطين قاع البحيرة يمتص حذاءه الخفيف بينما يمشي بخطى ثابتة نحو مركز البحيرة العيق. غارقا الآن حتى ركبتيه، لا يمكنه التقدم أكثر. رأسه يختفي تحت السطح.\n\nالماء مظلم للغاية بحيث لا يمكن رؤية حدة التعبيرات المتصاعدة على وجهه. تمر السنين. الاهتزازات التكتونية تتسرب عبر الأرض إلى جسده. يهز رأسه بينما ترف عيناه مبعدة الطحالب للأبد.",
+    "8": "[صورة بالأبيض والأسود لأشخاص ينتظرون على رصيف مترو الأنفاق في ستيلويل أفينيو (Stillwell Av)، مع الرقم 8 في الزاوية اليسرى السفلى]",
+    "9": "[كولاج تصويري بالأبيض والأسود من أربع لوحات يظهر أشجاراً عارية، وقضبان وقطارات مترو الأنفاق، ومداخن صناعية، مع الرقم 9 في الزاوية اليمنى السفلى]",
+    "10": "[صورة معمارية أو لوحة إرشادية تجريدية بالأبيض والأسود مع أنماط إضاءة خطية، مع الرقم 10 في الزاوية اليسرى السفلى]",
+    "11": "[رسم سريالي بالأبيض والأسود لمخلوق متعرج ذي عيون متعددة وأفواه مفتوحة على خلفية مخططة ومموجة، مع الرقم 11 في الزاوية اليمنى السفلى]",
+    "12": "[صورة بالأبيض والأسود لشخص يرتدي معطفاً داكناً يقف أمام جدار ذي ملمس وهو يحمل آلة كمان، مع الرقم 12 في الزاوية اليسرى السفلى]",
+    "13": "[صورة للجزأين العلوي والسفلي لعنق الكمان ورأس الحافظة بأسلوب سلبي أو ظلي] 13",
+    "14": "14 [شبكة من تسع لقطات فوتوغرافية تظهر قطاراً، وتفاصيل الآلات، وأعمال البناء، وأذناً بها سدادة أذن، أو غرفة مستشفى أو عيادة، وتفاصيل معمارية هندسية، ومقياس ديسيبل، وتناثر المياه، وسدادات الأذن، وشبكات التهوية]",
+    "15": "[كولاج لصور تاريخية لأشخاص وكتل نصية من الصحف متراكبة] عملاء تجسس أعداء يحافظون على تراجع قوات الدفاع الأمريكية وقوات القيادة للقوات الأوروبية والأمريكية. يحمل الغزو [...] إطلاقه، وقد أثار الفيلم جدلاً ينافس فيلم ولادة أمة (The Birth of a Nation) لأنه اعتبر الدعاية عسكرية. اعتقد المنتِج ستيوارت بلاكتون (Stuart Blackton) أن الولايات المتحدة يجب أن تنضم إلى الحلفاء المشاركين في الحرب العالمية الأولى في الخارج، وعند إطلاقه أثار الفيلم جدلاً ينافس فيلم ولادة أمة لأنه اعتبر دعاية عسكرية. اعتقد المنتِج ستيوارت بلاكتون أن الولايات المتحدة يجب أن تنضم إلى الحلفاء المشاركين في الحرب العالمية الأولى في الخارج...",
+    "16": "نحن نسمعك [إعلان على جدار مترو الأنفاق] 16 [صورة بالأبيض والأسود داخل عربة مترو الأنفاق مع ركاب، شخصية في المقدمة ترتدي قناعاً مصنوعاً من الشبك مع أشياء مرفقة]",
+    "17": "حرية [بخار اليد] صمت محرج. التحديق في اللوحات صمت محرج لفهم المرء صمت محرج عند انعطاف الزاوية صمت محرج لكونك مزلاجاً صمت محرج للورق الطائر [صورة لامرأة بذراعين متقاطعتين] [صورة لغسيل معلق بين المباني] [صورة لسترة وملابس على سرير] متهم [بخار اليد] صمت محرج للكثير من الصمت المحرج للقليل جداً صمت محرج لفقاعات الهواء صمت محرج لدرج مفتوح صمت محرج لأجراس الرياح [صورة لامرأة تشير] 17",
+    "18": "18 [شبكة من أربع صور بالأبيض والأسود لشخص شعر أشقر، وياقة، ومقص أو أداة مثبتة على وجهه/أنفه، بوضعيات في بيئات مختلفة تشمل خلف شبكة سلكية وفي قفص]",
+    "19": "[ألعاب صامتة ألعاب ألعاب ألعاب ألعاب ألعاب ألعاب ألعاب ألعاب ألعاب ألعاب ألعاب ألعاب ألعاب ألعاب ألعاب ألعاب 19 صامت صامت صامت صامت]",
+    "20": "[20 صورة بالأبيض والأسود لمعركة سفن شراعية ضخمة في البحر]",
+    "21": "[كولاج لشخصيات وأرجل ظلية] [na es 40] 21",
+    "22": "\"ضوضاء مترو الأنفاق الهادئة\"",
+    "23": "زينيا سكلار (ZHENYA SKLAR) * [رمز مشطوب] 2026",
+    "24": "24",
+    "25": "[رسم لمنظر طبيعي هندسي تجريدي وقمر مع الرقم 25 في الزاوية اليمنى السفلى]",
+    "26": "[كولاج فوتوغرافي لمجموعة طبول وصنوج مع الرقم 26 في الزاوية اليسرى السفلى]",
+    "27": "[رسم لوجه متعدد العيون يرتدي قبعة صلبة مع نص: 💔أوه! والرقم 27 في الزاوية اليمنى السفلى]",
+    "28": "[صورة داخل عربة مترو الأنفاق لشخصين يسجلان الصوت مع الرقم 28 في الزاوية اليسرى السفلى]",
+    "29": "[كولاج فوتوغرافي لداخل عربات مترو الأنفاق مع مقتطفات نصية والرقم 29 في الزاوية اليمنى السفلى]",
+    "30": "اصنع الفينيل. استمع [رسم داخل الفينيل] [نص بخار اليد في الأسفل]: الصورة تخاطبني بالبيانات حب، اصنع الفينيل لا الحرب [الرقم 30 في الزاوية اليسرى السفلى]",
+    "31": "[كولاج لفراشة مصنوعة من قماش بنقاط سوداء ونصوص]-الرجل في شباك التذاكر يعرف",
+    "32": "[صورة بالأبيض والأسود داخل عربة مترو الأنفاق مع أشخاص ومعدات]",
+    "33": "[صورة بالأبيض والأسود تنظر إلى نفق أو أنبوب مظلم كبير مع معدات صوتية على كومة من الحصى]",
+    "34": "[كولاج لأنماط تجريدية بالأبيض والأسود، وفروع أشجار، ودرج خرساني]",
+    "35": "[صورة بالأبيض والأسود لأربعة رجال جالسين على قطار مترو الأنفاق مع لافتة تقرأ 'SUBWAY QUIET VOLUME TWO']",
+    "36": "[صورة بالأبيض والأسود لأشخاص على رصيف مترو أنفاق مثلج مع قطار يقترب]",
+    "37": "[صورة لصندوق ودبابيس بها وجوه] 37",
+    "38": "[رمز الاستجابة السريعة QR] 38",
+    "39": "[كولاج تجريدي بالأبيض والأسود] 39",
+    "40": "1 مشروع أومن (Omen Project) {مشروع فيتاغرافت (Project Vitagraph)} السيد بيكريل (Mr. Pickerill) هو موسيقي، وشاعر، وفنان وسائط متعددة من السهول الكبرى. يستكشف مشروعه المستمر منذ فترة طويلة (منذ عام 1997) الحرب النووية والملحمة الكلاسيكية عبر الأداء والصوت والوسائط البصرية. يعيش ويعمل في نيويورك. 2 ماريجا كوفاتشيفيتش (Marija Kovačević) {موسيقى لأجل كمنجات مكسورة (Music for Broken Violins)} وُلِدَت في صربيا، وهي عازفة كمان مقيمة في مدينة نيويورك، تعمل ماريجا كوفاتشيفيتش في الموسيقى الكلاسيكية، والتجريبية، والارتجالية والمسرح. مشروعها هو استكشاف للانسجة الصوتية باستخدام الكمنجات المكسورة، والأقواس وشظاياها. 3 الصمت المحرج (Awkward Silence) {متهم بالحرية} ميشا سكلار (Misha Sklar) هو مهندس معماري وفنان مقيم في مدينة نيويورك، أراد ذات مرة أن يصبح رجل إطفاء والآن يصنع الحرائق والعوائق الصوتية. 21-24 العمل ~ المنزل التنقل وضوضاء مترو الأنفاق الهادئة بواسطة زينيا سكلار (Zhenya Sklar) وُلِدَت في أوديسا بأوكرانيا، وتعيش في مدينة نيويورك منذ عام 1989. تم عرض أعمالها دولياً. 6 ظهور (بريجيت رايلي) بواسطة مات ميلر (Matt Miller) 7 غاز سائل صلب بواسطة بنيامين ليفيت (Benjamin Levitt) 10 أتلانتيك أفينيو-باسيفيك ستريت بواسطة راي وويتزنبرغ (Ray Weitzenberg) 11 ضوضاء صامتة لرأس البقعة بواسطة ديفيد بايرز (David Beyers) 14 تمارن تجريبية بواسطة برايان جيبسون كيش (Brian Gibson Kish) 15 ضوضاء هادئة بواسطة تشاك بيتیس (Chuck Bettis) 18 داني بوي بواسطة داني مورغنشترن (Dani Morgenstern) 40",
+    "41": "4 سيرهي روسكي (Serhiy Ruskyy) {عربة الأخبار (NEWS CART)} مشروع مستمر لمقاومة الجاذبية: التوق إلى الشروط والأحكام، مساحة S كفراغ A، مجال للتعزية في الهزيمة—مواعيد نهائية سلسة. نخب البدايات الغامضة. 5 شيلو بلو (Shiloh Blue) {الحلق (Throat)} شيلو جانويك (Shiloh Janowick) هي فنانة صوتية مقيمة في مدينة نيويورك مهتمة بتجسيد القوة السببية للفوضى. طرقها الرئيسية هي الاستماع والاستجابة. 6 لورنزو سان خوان (Lorenzo Sanjuan) {LNIAB X لجوني باني} يستكشف الإدراك قبل الإدانة، خالقاً عوالم تتعايش فيها الضوضاء، والضوء، والحدس. متأثراً بـ هويسكا، برشلونة، طوكيو، ونيويورك، يتدفق العمل عبر الفضول، والاكتشاف، والتحول. 19 ألعاب صامتة بواسطة ف. دافلمان (F.Davelman) 20 الكابتن بلود (1924) بواسطة فيديريكو بالدوتشي (Federico Balducci) 25 الفاصل الزمني بواسطة نوكسمايد (Noxmade) 26 ششش! بواسطة جوناثان فرانكو (Jonathan Franco) 27 فقط تشارلز بواسطة soldoutartshow 30 الصورة تخاطبني بالبيانات بواسطة magazinnik 31 الرجل في شباك التذاكر يعرف بواسطة مانيا كوتلين (Manya Kotlin) 34 لقطات من فيلم سوبر 8 مطور بالكافينول بواسطة مارسيا باسيت (Marcia Bassett) 35 أساطير على خط Q بواسطة سمايلي بيرد (smileybird) 38 وقت للهدوء بواسطة إنسان حي بشكل ميئوس منه (Terminally Alive Human) 39 أزواج أكثر من اللازم بواسطة تريسي كريجان (Tracy Cregan) 41",
+    "42": "ضوضاء مترو الأنفاق الهادئة المجلد الثاني — عيد ميلاد الفن 1,000,063 سلسلة مترو الأنفاق S Q ميشا، زينيا ولورنزو فنانو الصوت: مشروع أومن، ماريجا كوفاتشيفيتش، سيرهي روسكي، الصمت المحرج، شيلو بلو، ولورنزو سان خوان. المتعاونون البصريون: زينيا سكلار، مات ميلر، بنيامين ليفيت، راي وويتزنبرغ، ديفيد بايرز، برايان جيبسون كيش، تشاك بيتیس، داني مورغنشترن، ف. دافلمان، فيديريكو بالدوتشي، نوكسمايد، جوناثان فرانكو، soldoutartshow، magazinnik، إنسان حي بشكل ميئوس منه، مانيا كوتلين، مارسيا باسيت، سمايلي بيرد، وتريسي كريجان. الصور بواسطة أنطون فوتون (Anton Foton) تحرير الفيديو بواسطة خوان باريديس (Juan Paredes) مع لقطات من رالف بوشلاين (Ralf Beuschlein)، فيليكس دافلمان (Felix Davelman)، مايكل ماجازينيك (Michael Magazinnik)، ياكوف سكلار (Yakov Sklar)، بيتر ويتني (Peter Whitney / Jaguarpsychosis)، وزينيا سكلار. شكر خاص لجميع الفنانين. ليحيا الفن! [نص دائري: ليحيا الفن! Хай живе мистецтво! ¡Viva el arte! 芸術万歳! Živela umetnost! Živetnos]",
+    "43": "عيد ميلاد الفن 1,000,063 ضوضاء مترو الأنفاق الهادئة المجلد الثاني [نمط متكرر في دائرة] [ظرف يحتوي على اسطوانة وإدراج ورق أبيض] الفن! تحيا",
+    "44": "[رمز الاستجابة السريعة على خلفية صفراء]"
+   }
+  }
+ },
+ "requests_used": 15,
+ "updated_at": "2026-12-12T01:22:05+00:00",
+ "flags": [],
+ "screen": {
+  "hate": {
+   "found": false,
+   "reason": ""
+  },
+  "right_wing": {
+   "found": false,
+   "reason": ""
+  }
+ },
+ "notes": {
+  "es": {
+   "description": "Un fanzine de arte y sonido hecho a mano que documenta una actuación de ruido colaborativa en el metro de Nueva York.",
+   "about": "Creado por Misha, Zhenya y Lorenzo para el Art's Birthday 2026, este fanzine documenta una actuación sonora en movimiento a lo largo de la línea Q desde Coney Island hasta Avenue M en Brooklyn. Incluye contribuciones de numerosos artistas sonoros y colaboradores visuales, inspirándose en la historia del cine mudo y los estudios Vitagraph. El proyecto transforma el zumbido cotidiano del metro en un instrumento sónico colaborativo y festivo."
+  },
+  "pt": {
+   "description": "Um zine DIY de arte e som que documenta uma performance de ruído colaborativa no metrô de Nova York.",
+   "about": "Criado por Misha, Zhenya e Lorenzo para o Art's Birthday 2026, este zine documenta uma performance sonora em movimento ao longo da linha Q de Coney Island até a Avenue M no Brooklyn. Apresenta contribuições de vários artistas sonoros e colaboradores visuais, inspirando-se na história do cinema mudo e dos estúdios Vitagraph. O projeto transforma o zumbido cotidiano do metrô em um instrumento sonoro colaborativo e festivo."
+  },
+  "fr": {
+   "description": "Un fanzine DIY d'art et de son documentant une performance de bruit collaborative dans le métro de New York.",
+   "about": "Créé par Misha, Zhenya et Lorenzo pour l'Art's Birthday 2026, ce fanzine documente une performance sonore en mouvement le long de la ligne Q de Coney Island à Avenue M à Brooklyn. Il comprend des contributions de nombreux artistes sonores et collaborateurs visuels, en s'inspirant de l'histoire du cinéma muet et des studios Vitagraph. Le projet transforme le bourdonnement quotidien du métro en un instrument sonore collaboratif et festif."
+  },
+  "de": {
+   "description": "Ein DIY-Kunst- und Sound-Zin, das eine kollaborative Lärm-Performance in der New Yorker U-Bahn dokumentiert.",
+   "about": "Erstellt von Misha, Zhenya und Lorenzo für den Art's Birthday 2026, dokumentiert dieses Zin eine fahrende Sound-Performance entlang der Q-Linie von Coney Island bis zur Avenue M in Brooklyn. Es enthält Beiträge zahlreicher Soundkünstler und visueller Mitarbeiter und lässt sich von der Geschichte des Stummfilms und der Vitagraph Studios inspirieren. Das Projekt verwandelt das alltägliche Summen der U-Bahn in ein kollaboratives, feierliches Klanginstrument."
+  },
+  "it": {
+   "description": "Una fanzine DIY di arte e suono che documenta una performance rumorista collaborativa sulla metropolitana di New York.",
+   "about": "Creata da Misha, Zhenya e Lorenzo per l'Art's Birthday 2026, questa fanzine documenta una performance sonora in movimento lungo la linea Q da Coney Island ad Avenue M a Brooklyn. Presenta contributi di numerosi artisti del suono e collaboratori visivi, traendo ispirazione dalla storia del cinema muto e dai Vitagraph Studios. Il progetto trasforma il ronzio quotidiano della metropolitana in uno strumento sonoro collaborativo e celebrativo."
+  },
+  "ja": {
+   "description": "ニューヨークの地下鉄で行われたコラボレイティブなノイズ・パフォーマンスを記録した、DIYのアート＆サウンド・ジン。",
+   "about": "ミシャ、ゼーニャ、ロレンツォがアートズ・バースデイ2026のために制作したこのジンは、コニーアイランドからブルックリンのアベニューMまでQ線に沿って移動しながら行われたサウンド・パフォーマンスを記録しています。多数のサウンド・アーティストやヴィジュアル・コラボレーターによる寄稿が掲載されており、サイレント映画の歴史やヴィタグラフ・スタジオからインスピレーションを得ています。このプロジェクトは、地下鉄の日常的なハミングを、協同的でお祭り騒ぎのような音の楽器へと変貌させます。"
+  },
+  "zh": {
+   "description": "一本记录纽约地铁合作噪音表演的DIY艺术与声音杂志。",
+   "about": "由米沙、热尼亚和洛伦佐为2026年艺术生日创作，这本杂志记录了沿着布鲁克林从康尼岛到M大街的Q线进行的移动声音表演。它收录了众多声音艺术家和视觉合作者的作品，灵感来自默片历史和维塔格拉夫制片厂。该项目将地铁日常的嗡嗡声变成了合作且充满庆祝色彩的声学乐器。"
+  },
+  "ko": {
+   "description": "뉴욕 지하철에서 펼쳐진 협업 노이즈 퍼포먼스를 기록한 DIY 아트 및 사운드 진.",
+   "about": "미샤, 제냐, 로렌조가 2026년 예술의 생일을 위해 제작한 이 진은 코니 아일랜드에서 브루클린의 M 애비뉴까지 Q선을 따라 이동하며 진행된 사운드 퍼포먼스를 기록합니다. 수많은 사운드 아티스트와 시각 예술 협력자들의 기여가 담겨 있으며, 무성 영화의 역사와 비타그래프 스튜디오에서 영감을 받았습니다. 이 프로젝트는 지하철의 일상적인 웅웅거림을 협력적이고 축제적인 소리의 악기로 탈바꿈시킵니다."
+  },
+  "ar": {
+   "description": "مجلة مستقلة للفنون والصوت مصنوعة يدوياً توثق أداءً ضوضائياً تعاونياً في مترو أنفاق نيويورك.",
+   "about": "تم إنشاؤها بواسطة ميشا، وجينيا، ولورينزو بمناسبة عيد ميلاد الفن 2026، توثق هذه المجلة عرضاً صوتياً متحركاً على طول الخط Q من كوني آيلاند إلى شارع M في بروكلين. تضم مساهمات من العديد من الفنانين الصوتيين والمتعاونين البصريين، مستوحاة من تاريخ السينما الصامتة واستوديوهات فيتاغراف. يحول المشروع طنين مترو الأنفاق اليومي إلى آلة صوتية تعاونية احتفالية."
+  }
+ }
+}

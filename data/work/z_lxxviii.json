@@ -1,6 +1,6 @@
 {
  "id": "z_lxxviii",
- "status": "reading",
+ "status": "done",
  "started_at": "2026-12-10T04:16:30+00:00",
  "entry": {
   "id": "z_lxxviii",
@@ -142,11 +142,331 @@
    "height": 3301
   }
  ],
- "batches": {},
- "synthesis": null,
- "translations": {},
- "requests_used": 0,
- "updated_at": "2026-12-11T11:10:04+00:00",
+ "batches": {
+  "0": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "This is a self-published, independently numbered booklet featuring humorous lists of names."
+   },
+   "topics": [
+    "Queer & Feminist"
+   ],
+   "vibes": [
+    "funny",
+    "weird",
+    "playful"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "2025",
+    "evidence": [
+     "metadata: year: '2025'"
+    ]
+   },
+   "facts": [
+    "Page 1 states the issue number is Ladyfinger #78.",
+    "Page 1 states the title is Best Names For Babies & Transgender People Coming out in 2026."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "1": "Ladyfinger #78\n\nBEST NAMES\n\nFor Babies &\nTransgender People\nComing out in\n2026\n\n[drawing of babies sitting on a flower]",
+    "2": "1.\n\nAlpharetta\n\nArizola\n\nArsenah\n\nAthma\n\nBarrier\n\nBeachy\n\nBiffle\n\nBigamy\n\nBleba\n\nButroyce\n\n[line drawing at bottom]",
+    "3": "2.\n\nCarfy\n\nChestella\n\nClamance\n\nClewouise\n\nCloatie\n\nComer\n\nCootosa\n\nCoxie\n\nCozie\n\nCudella",
+    "4": "3.\n\nDewdrop Speed\n\nDewilda\n\nDimple\n\nDitha-Sprouse\n\nDodette\n\nDressa\n\nDrama\n\nDutha\n\nEl Vada\n\nElemena",
+    "5": "4.\n\nEmergine\n\nEmozene\n\nEulaween\n\nFalkia Diligence\n\nFlordie\n\nFluiter\n\nGelatina\n\nGomeria\n\nGowdylock\n\nGrosie",
+    "6": "5.\n\nHabbo Hanna\n\nHalcyon France\n\nHasseltine\n\nIsolene\n\nIties\n\nJohness\n\nKibble\n\nLarceny\n\nLavada Frenchie"
+   }
+  },
+  "1": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is a self-published small press booklet of collected historical names."
+   },
+   "topics": [
+    "Queer & Feminist"
+   ],
+   "vibes": [
+    "weird",
+    "nostalgic"
+   ],
+   "origin": {
+    "publisher": "ladyfingerpress",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "2025",
+    "evidence": [
+     "page 12: 'tumblr.com/ladyfingerpress'",
+     "page 12: '30Ju125'"
+    ]
+   },
+   "facts": [
+    "Page 12 states the selection was made by Morgan Stern.",
+    "Page 12 gives the date as 30Ju125.",
+    "Page 12 references ladyfingerpress on Tumblr.",
+    "Page 12 states it is adapted from Newbell Puckett 1920."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "7": "6.\n\nLoa DeLoach\n\nMeck\n\nMortina\n\nNomina\n\nNovella\n\nOgle\n\nOsceola\n\nOthera\n\nOva",
+    "8": "7.\n\nPonder\n\nPopless\n\nPrude\n\nQ'Milla New\n\nQuejette Snodgrass\n\nRedolia\n\nRet Needler\n\nRheufina\n\nRippi Jean",
+    "9": "8.\n\nSadonia\n\nSelecta\n\nSinnie\n\nSkiddy\n\nTensie\n\nThermal\n\nTimoxena\n\nTrugen\n\nTyphene",
+    "10": "9.\n\nU-Bell\n\nVadgir\n\nVastine\n\nVergie\n\nVolita\n\nVolumnia\n\nVoris\n\nWander\n\nWeeda",
+    "11": "10.\n\nWelthy\n\nWilliebill\n\nWilmoth\n\nWordna\n\nZita\n\nZuandry",
+    "12": "Z_LXXVIII\n\n30Ju125\n\nSelection by Morgan Stern\n\ntumblr.com/ladyfingerpress\n\nBest Names #III/IV\nAdapted from\nNewbell Puckett 1920\n\nThanks to my friend\nAnn Ching"
+   }
+  },
+  "2": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is a self-published small-press zine distributed online via Tumblr and numbered as an issue."
+   },
+   "topics": [
+    "Queer & Feminist"
+   ],
+   "vibes": [
+    "funny",
+    "weird"
+   ],
+   "origin": {
+    "publisher": "ladyfingerpress",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "2025",
+    "evidence": [
+     "page 13: 'tumblr.com/ladyfingerpress'",
+     "page 13: '30Jul25'"
+    ]
+   },
+   "facts": [
+    "page 13 states the selection is by Morgan Stern.",
+    "page 13 states it was adapted from Newbell Puckett 1920.",
+    "page 13 thanks friend Ann Ching.",
+    "page 13 gives the date 30Jul25.",
+    "page 13 lists it as Ladyfinger #78 and Best Names #IIII/IV."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "13": "Ladyfinger #78\nBEST NAMES\nFor Babies &\nTransgender People\nComing out in\n2026\n[drawing of cherubs on a flower]\nZ_LXXVIII\n30Jul25\nSelection by Morgan Stern\ntumblr.com/ladyfingerpress\nBest Names #IIII/IV\nAdapted from\nNewbell Puckett 1920\nThanks to my friend\nAnn Ching\n1.\nAlpharetta\nArizola\nArsenah\nAthma\nBarrier\nBeachy\nBiffle\nBigamy\nBleba\nButroyce\n2.\nCarfy\nChestella\nClamance\nClewouise\nCloatie\nDodette\nDressa\nDrama\nCootosa\nCoxie\nCozie\nCudella\n3.\nDewdrop Speed\nDewilda\nEmozene\nEmozene\nDimple\nDitha-Sprouse\nEl Vada\nEl Vada\nDutha\nElmena\n4.\nEmergine\nEmozene\nEulaween\nFalkia Dillgence\nFlordie\nFlruiter\nGelatina\nGomeria\nGowdylock\nGrosie\n5.\nHabbo Hanna\nHalcyon France\nHasseltine\nIsolene\nIties\nJohness\nKibble\nLarceny\nLavada Frenchie\n6.\nLoa Deloach\nMeck\nMortina\nNomina\nNovella\nOgle\nOsceola\nOthera\nOva",
+    "14": "7.\nPonder\nPopless\nPrude\nQ'Milla New\nQuejette Snodgrass\nRedolia\nRet Needler\nRheufina\nRippi Jean\n8.\nSadonia\nSelecta\nSinnie\nSkiddy\nTensie\nThermal\nTimoxena\nTrugen\nTyphene\n9.\nU-Bell\nVadgir\nVastine\nVergie\nVolita\nVolumnia\nVoris\nWander\nWeeda\n10.\nWelthy\nWilliebill\nWilmoth\nWordna\nZita\nZuandry"
+   }
+  }
+ },
+ "synthesis": {
+  "is_zine": {
+   "verdict": "zine",
+   "reason": "This is a self-published booklet featuring humorous lists of names."
+  },
+  "topics": [
+   "Queer & Feminist"
+  ],
+  "vibes": [
+   "funny",
+   "weird",
+   "playful"
+  ],
+  "origin": {
+   "publisher": "ladyfingerpress",
+   "collective": "",
+   "city": "",
+   "country": "",
+   "year": "2025"
+  },
+  "original_language": "en",
+  "description_en": "A humorous collection of unusual names for babies and transgender people coming out in 2026.",
+  "about_en": "This zine, titled Ladyfinger #78 and published by ladyfingerpress in 2025, features a selection by Morgan Stern. It adapts names from Newbell Puckett's 1920 work, with thanks to friend Ann Ching.",
+  "description_original": "",
+  "about_original": "",
+  "ungrounded_dropped": []
+ },
+ "translations": {
+  "es": {
+   "texts": {
+    "1": "Ladyfinger #78\n\nMEJORES NOMBRES\n\nPara Bebés &\nPersonas Transgénero\nQue salen del clóset en\n2026\n\n[dibujo de bebés sentados en una flor]",
+    "2": "1.\n\nAlpharetta\n\nArizola\n\nArsenah\n\nAthma\n\nBarrier\n\nBeachy\n\nBiffle\n\nBigamy\n\nBleba\n\nButroyce\n\n[dibujo de línea abajo]",
+    "3": "2.\n\nCarfy\n\nChestella\n\nClamance\n\nClewouise\n\nCloatie\n\nComer\n\nCootosa\n\nCoxie\n\nCozie\n\nCudella",
+    "4": "3.\n\nDewdrop Speed\n\nDewilda\n\nDimple\n\nDitha-Sprouse\n\nDodette\n\nDressa\n\nDrama\n\nDutha\n\nEl Vada\n\nElemena",
+    "5": "4.\n\nEmergine\n\nEmozene\n\nEulaween\n\nFalkia Diligence\n\nFlordie\n\nFluiter\n\nGelatina\n\nGomeria\n\nGowdylock\n\nGrosie",
+    "6": "5.\n\nHabbo Hanna\n\nHalcyon France\n\nHasseltine\n\nIsolene\n\nIties\n\nJohness\n\nKibble\n\nLarceny\n\nLavada Frenchie",
+    "7": "6.\n\nLoa DeLoach\n\nMeck\n\nMortina\n\nNomina\n\nNovella\n\nOgle\n\nOsceola\n\nOthera\n\nOva",
+    "8": "7.\n\nPonder\n\nPopless\n\nPrude\n\nQ'Milla New\n\nQuejette Snodgrass\n\nRedolia\n\nRet Needler\n\nRheufina\n\nRippi Jean",
+    "9": "8.\n\nSadonia\n\nSelecta\n\nSinnie\n\nSkiddy\n\nTensie\n\nThermal\n\nTimoxena\n\nTrugen\n\nTyphene",
+    "10": "9.\n\nU-Bell\n\nVadgir\n\nVastine\n\nVergie\n\nVolita\n\nVolumnia\n\nVoris\n\nWander\n\nWeeda",
+    "11": "10.\n\nWelthy\n\nWilliebill\n\nWilmoth\n\nWordna\n\nZita\n\nZuandry",
+    "12": "Z_LXXVIII\n\n30Jul25\n\nSelección por Morgan Stern\n\ntumblr.com/ladyfingerpress\n\nMejores Nombres #III/IV\nAdaptado de\nNewbell Puckett 1920\n\nGracias a mi amiga\nAnn Ching",
+    "13": "Ladyfinger #78\nMEJORES NOMBRES\nPara Bebés &\nPersonas Transgénero\nQue salen del clóset en\n2026\n[dibujo de querubines en una flor]\nZ_LXXVIII\n30Jul25\nSelección por Morgan Stern\ntumblr.com/ladyfingerpress\nMejores Nombres #IIII/IV\nAdaptado de\nNewbell Puckett 1920\nGracias a mi amiga\nAnn Ching\n1.\nAlpharetta\nArizola\nArsenah\nAthma\nBarrier\nBeachy\nBiffle\nBigamy\nBleba\nButroyce\n2.\nCarfy\nChestella\nClamance\nClewouise\nCloatie\nDodette\nDressa\nDrama\nCootosa\nCoxie\nCozie\nCudella\n3.\nDewdrop Speed\nDewilda\nEmozene\nEmozene\nDimple\nDitha-Sprouse\nEl Vada\nEl Vada\nDutha\nElmena\n4.\nEmergine\nEmozene\nEulaween\nFalkia Dillgence\nFlordie\nFlruiter\nGelatina\nGomeria\nGowdylock\nGrosie\n5.\nHabbo Hanna\nHalcyon France\nHasseltine\nIsolene\nIties\nJohness\nKibble\nLarceny\nLavada Frenchie\n6.\nLoa Deloach\nMeck\nMortina\nNomina\nNovella\nOgle\nOsceola\nOthera\nOva",
+    "14": "7.\nPonder\nPopless\nPrude\nQ'Milla New\nQuejette Snodgrass\nRedolia\nRet Needler\nRheufina\nRippi Jean\n8.\nSadonia\nSelecta\nSinnie\nSkiddy\nTensie\nThermal\nTimoxena\nTrugen\nTyphene\n9.\nU-Bell\nVadgir\nVastine\nVergie\nVolita\nVolumnia\nVoris\nWander\nWeeda\n10.\nWelthy\nWilliebill\nWilmoth\nWordna\nZita\nZuandry"
+   }
+  },
+  "pt": {
+   "texts": {
+    "1": "Ladyfinger #78\n\nMELHORES NOMES\n\nPara Bebês &\nPessoas Transgênero\nAssumindo-se em\n2026\n\n[desenho de bebês sentados em uma flor]",
+    "2": "1.\n\nAlpharetta\n\nArizola\n\nArsenah\n\nAthma\n\nBarrier\n\nBeachy\n\nBiffle\n\nBigamy\n\nBleba\n\nButroyce\n\n[desenho de linha na parte inferior]",
+    "3": "2.\n\nCarfy\n\nChestella\n\nClamance\n\nClewouise\n\nCloatie\n\nComer\n\nCootosa\n\nCoxie\n\nCozie\n\nCudella",
+    "4": "3.\n\nDewdrop Speed\n\nDewilda\n\nDimple\n\nDitha-Sprouse\n\nDodette\n\nDressa\n\nDrama\n\nDutha\n\nEl Vada\n\nElemena",
+    "5": "4.\n\nEmergine\n\nEmozene\n\nEulaween\n\nFalkia Diligence\n\nFlordie\n\nFluiter\n\nGelatina\n\nGomeria\n\nGowdylock\n\nGrosie",
+    "6": "5.\n\nHabbo Hanna\n\nHalcyon France\n\nHasseltine\n\nIsolene\n\nIties\n\nJohness\n\nKibble\n\nLarceny\n\nLavada Frenchie",
+    "7": "6.\n\nLoa DeLoach\n\nMeck\n\nMortina\n\nNomina\n\nNovella\n\nOgle\n\nOsceola\n\nOthera\n\nOva",
+    "8": "7.\n\nPonder\n\nPopless\n\nPrude\n\nQ'Milla New\n\nQuejette Snodgrass\n\nRedolia\n\nRet Needler\n\nRheufina\n\nRippi Jean",
+    "9": "8.\n\nSadonia\n\nSelecta\n\nSinnie\n\nSkiddy\n\nTensie\n\nThermal\n\nTimoxena\n\nTrugen\n\nTyphene",
+    "10": "9.\n\nU-Bell\n\nVadgir\n\nVastine\n\nVergie\n\nVolita\n\nVolumnia\n\nVoris\n\nWander\n\nWeeda",
+    "11": "10.\n\nWelthy\n\nWilliebill\n\nWilmoth\n\nWordna\n\nZita\n\nZuandry",
+    "12": "Z_LXXVIII\n\n30Jul25\n\nSeleção por Morgan Stern\n\ntumblr.com/ladyfingerpress\n\nMelhores Nomes #III/IV\nAdaptado de\nNewbell Puckett 1920\n\nObrigado à minha amiga\nAnn Ching",
+    "13": "Ladyfinger #78\nMELHORES NOMES\nPara Bebês &\nPessoas Transgênero\nAssumindo-se em\n2026\n[desenho de querubins em uma flor]\nZ_LXXVIII\n30Jul25\nSeleção por Morgan Stern\ntumblr.com/ladyfingerpress\nMelhores Nomes #IIII/IV\nAdaptado de\nNewbell Puckett 1920\nObrigado à minha amiga\nAnn Ching\n1.\nAlpharetta\nArizola\nArsenah\nAthma\nBarrier\nBeachy\nBiffle\nBigamy\nBleba\nButroyce\n2.\nCarfy\nChestella\nClamance\nClewouise\nCloatie\nDodette\nDressa\nDrama\nCootosa\nCoxie\nCozie\nCudella\n3.\nDewdrop Speed\nDewilda\nEmozene\nEmozene\nDimple\nDitha-Sprouse\nEl Vada\nEl Vada\nDutha\nElmena\n4.\nEmergine\nEmozene\nEulaween\nFalkia Dillgence\nFlordie\nFlruiter\nGelatina\nGomeria\nGowdylock\nGrosie\n5.\nHabbo Hanna\nHalcyon France\nHasseltine\nIsolene\nIties\nJohness\nKibble\nLarceny\nLavada Frenchie\n6.\nLoa Deloach\nMeck\nMortina\nNomina\nNovella\nOgle\nOsceola\nOthera\nOva",
+    "14": "7.\nPonder\nPopless\nPrude\nQ'Milla New\nQuejette Snodgrass\nRedolia\nRet Needler\nRheufina\nRippi Jean\n8.\nSadonia\nSelecta\nSinnie\nSkiddy\nTensie\nThermal\nTimoxena\nTrugen\nTyphene\n9.\nU-Bell\nVadgir\nVastine\nVergie\nVolita\nVolumnia\nVoris\nWander\nWeeda\n10.\nWelthy\nWilliebill\nWilmoth\nWordna\nZita\nZuandry"
+   }
+  },
+  "fr": {
+   "texts": {
+    "1": "Ladyfinger #78\n\nLES MEILLEURS PRÉNOMS\n\nPour Bébés &\nPersonnes Transgenres\nFaisant leur coming out en\n2026\n\n[dessin de bébés assis sur une fleur]",
+    "2": "1.\n\nAlpharetta\n\nArizola\n\nArsenah\n\nAthma\n\nBarrier\n\nBeachy\n\nBiffle\n\nBigamy\n\nBleba\n\nButroyce\n\n[dessin au trait en bas]",
+    "3": "2.\n\nCarfy\n\nChestella\n\nClamance\n\nClewouise\n\nCloatie\n\nComer\n\nCootosa\n\nCoxie\n\nCozie\n\nCudella",
+    "4": "3.\n\nDewdrop Speed\n\nDewilda\n\nDimple\n\nDitha-Sprouse\n\nDodette\n\nDressa\n\nDrama\n\nDutha\n\nEl Vada\n\nElemena",
+    "5": "4.\n\nEmergine\n\nEmozene\n\nEulaween\n\nFalkia Diligence\n\nFlordie\n\nFluiter\n\nGelatina\n\nGomeria\n\nGowdylock\n\nGrosie",
+    "6": "5.\n\nHabbo Hanna\n\nHalcyon France\n\nHasseltine\n\nIsolene\n\nIties\n\nJohness\n\nKibble\n\nLarceny\n\nLavada Frenchie",
+    "7": "6.\n\nLoa DeLoach\n\nMeck\n\nMortina\n\nNomina\n\nNovella\n\nOgle\n\nOsceola\n\nOthera\n\nOva",
+    "8": "7.\n\nPonder\n\nPopless\n\nPrude\n\nQ'Milla New\n\nQuejette Snodgrass\n\nRedolia\n\nRet Needler\n\nRheufina\n\nRippi Jean",
+    "9": "8.\n\nSadonia\n\nSelecta\n\nSinnie\n\nSkiddy\n\nTensie\n\nThermal\n\nTimoxena\n\nTrugen\n\nTyphene",
+    "10": "9.\n\nU-Bell\n\nVadgir\n\nVastine\n\nVergie\n\nVolita\n\nVolumnia\n\nVoris\n\nWander\n\nWeeda",
+    "11": "10.\n\nWelthy\n\nWilliebill\n\nWilmoth\n\nWordna\n\nZita\n\nZuandry",
+    "12": "Z_LXXVIII\n\n30Jul25\n\nSélection par Morgan Stern\n\ntumblr.com/ladyfingerpress\n\nMeilleurs Prénoms #III/IV\nAdapté de\nNewbell Puckett 1920\n\nMerci à mon amie\nAnn Ching",
+    "13": "Ladyfinger #78\nLES MEILLEURS PRÉNOMS\nPour Bébés &\nPersonnes Transgenres\nFaisant leur coming out en\n2026\n[dessin de chérubins sur une fleur]\nZ_LXXVIII\n30Jul25\nSélection par Morgan Stern\ntumblr.com/ladyfingerpress\nMeilleurs Prénoms #IIII/IV\nAdapté de\nNewbell Puckett 1920\nMerci à mon amie\nAnn Ching\n1.\nAlpharetta\nArizola\nArsenah\nAthma\nBarrier\nBeachy\nBiffle\nBigamy\nBleba\nButroyce\n2.\nCarfy\nChestella\nClamance\nClewouise\nCloatie\nDodette\nDressa\nDrama\nCootosa\nCoxie\nCozie\nCudella\n3.\nDewdrop Speed\nDewilda\nEmozene\nEmozene\nDimple\nDitha-Sprouse\nEl Vada\nEl Vada\nDutha\nElmena\n4.\nEmergine\nEmozene\nEulaween\nFalkia Dillgence\nFlordie\nFlruiter\nGelatina\nGomeria\nGowdylock\nGrosie\n5.\nHabbo Hanna\nHalcyon France\nHasseltine\nIsolene\nIties\nJohness\nKibble\nLarceny\nLavada Frenchie\n6.\nLoa Deloach\nMeck\nMortina\nNomina\nNovella\nOgle\nOsceola\nOthera\nOva",
+    "14": "7.\nPonder\nPopless\nPrude\nQ'Milla New\nQuejette Snodgrass\nRedolia\nRet Needler\nRheufina\nRippi Jean\n8.\nSadonia\nSelecta\nSinnie\nSkiddy\nTensie\nThermal\nTimoxena\nTrugen\nTyphene\n9.\nU-Bell\nVadgir\nVastine\nVergie\nVolita\nVolumnia\nVoris\nWander\nWeeda\n10.\nWelthy\nWilliebill\nWilmoth\nWordna\nZita\nZuandry"
+   }
+  },
+  "de": {
+   "texts": {
+    "1": "Ladyfinger #78\n\nBESTE NAMEN\n\nFür Babys &\nTransgender-Personen\nDie sich outen in\n2026\n\n[Zeichnung von Babys, die auf einer Blume sitzen]",
+    "2": "1.\n\nAlpharetta\n\nArizola\n\nArsenah\n\nAthma\n\nBarrier\n\nBeachy\n\nBiffle\n\nBigamy\n\nBleba\n\nButroyce\n\n[Strichzeichnung unten]",
+    "3": "2.\n\nCarfy\n\nChestella\n\nClamance\n\nClewouise\n\nCloatie\n\nComer\n\nCootosa\n\nCoxie\n\nCozie\n\nCudella",
+    "4": "3.\n\nDewdrop Speed\n\nDewilda\n\nDimple\n\nDitha-Sprouse\n\nDodette\n\nDressa\n\nDrama\n\nDutha\n\nEl Vada\n\nElemena",
+    "5": "4.\n\nEmergine\n\nEmozene\n\nEulaween\n\nFalkia Diligence\n\nFlordie\n\nFluiter\n\nGelatina\n\nGomeria\n\nGowdylock\n\nGrosie",
+    "6": "5.\n\nHabbo Hanna\n\nHalcyon France\n\nHasseltine\n\nIsolene\n\nIties\n\nJohness\n\nKibble\n\nLarceny\n\nLavada Frenchie",
+    "7": "6.\n\nLoa DeLoach\n\nMeck\n\nMortina\n\nNomina\n\nNovella\n\nOgle\n\nOsceola\n\nOthera\n\nOva",
+    "8": "7.\n\nPonder\n\nPopless\n\nPrude\n\nQ'Milla New\n\nQuejette Snodgrass\n\nRedolia\n\nRet Needler\n\nRheufina\n\nRippi Jean",
+    "9": "8.\n\nSadonia\n\nSelecta\n\nSinnie\n\nSkiddy\n\nTensie\n\nThermal\n\nTimoxena\n\nTrugen\n\nTyphene",
+    "10": "9.\n\nU-Bell\n\nVadgir\n\nVastine\n\nVergie\n\nVolita\n\nVolumnia\n\nVoris\n\nWander\n\nWeeda",
+    "11": "10.\n\nWelthy\n\nWilliebill\n\nWilmoth\n\nWordna\n\nZita\n\nZuandry",
+    "12": "Z_LXXVIII\n\n30Ju125\n\nAuswahl von Morgan Stern\n\ntumblr.com/ladyfingerpress\n\nBeste Namen #III/IV\nAdaptiert von\nNewbell Puckett 1920\n\nDank an meine Freundin\nAnn Ching",
+    "13": "Ladyfinger #78\nBESTE NAMEN\nFür Babys &\nTransgender-Personen\nDie sich outen in\n2026\n[Zeichnung von Putten auf einer Blume]\nZ_LXXVIII\n30Jul25\nAuswahl von Morgan Stern\ntumblr.com/ladyfingerpress\nBeste Namen #IIII/IV\nAdaptiert von\nNewbell Puckett 1920\nDank an meine Freundin\nAnn Ching\n1.\nAlpharetta\nArizola\nArsenah\nAthma\nBarrier\nBeachy\nBiffle\nBigamy\nBleba\nButroyce\n2.\nCarfy\nChestella\nClamance\nClewouise\nCloatie\nDodette\nDressa\nDrama\nCootosa\nCoxie\nCozie\nCudella\n3.\nDewdrop Speed\nDewilda\nEmozene\nEmozene\nDimple\nDitha-Sprouse\nEl Vada\nEl Vada\nDutha\nElmena\n4.\nEmergine\nEmozene\nEulaween\nFalkia Dillgence\nFlordie\nFlruiter\nGelatina\nGomeria\nGowdylock\nGrosie\n5.\nHabbo Hanna\nHalcyon France\nHasseltine\nIsolene\nIties\nJohness\nKibble\nLarceny\nLavada Frenchie\n6.\nLoa Deloach\nMeck\nMortina\nNomina\nNovella\nOgle\nOsceola\nOthera\nOva",
+    "14": "7.\nPonder\nPopless\nPrude\nQ'Milla New\nQuejette Snodgrass\nRedolia\nRet Needler\nRheufina\nRippi Jean\n8.\nSadonia\nSelecta\nSinnie\nSkiddy\nTensie\nThermal\nTimoxena\nTrugen\nTyphene\n9.\nU-Bell\nVadgir\nVastine\nVergie\nVolita\nVolumnia\nVoris\nWander\nWeeda\n10.\nWelthy\nWilliebill\nWilmoth\nWordna\nZita\nZuandry"
+   }
+  },
+  "it": {
+   "texts": {
+    "1": "Ladyfinger #78\n\nI MIGLIORI NOMI\n\nPer Bambini &\nPersone Transgender\nChe fanno coming out nel\n2026\n\n[disegno di bambini seduti su un fiore]",
+    "2": "1.\n\nAlpharetta\n\nArizola\n\nArsenah\n\nAthma\n\nBarrier\n\nBeachy\n\nBiffle\n\nBigamy\n\nBleba\n\nButroyce\n\n[disegno al tratto in fondo]",
+    "3": "2.\n\nCarfy\n\nChestella\n\nClamance\n\nClewouise\n\nCloatie\n\nComer\n\nCootosa\n\nCoxie\n\nCozie\n\nCudella",
+    "4": "3.\n\nDewdrop Speed\n\nDewilda\n\nDimple\n\nDitha-Sprouse\n\nDodette\n\nDressa\n\nDrama\n\nDutha\n\nEl Vada\n\nElemena",
+    "5": "4.\n\nEmergine\n\nEmozene\n\nEulaween\n\nFalkia Diligence\n\nFlordie\n\nFluiter\n\nGelatina\n\nGomeria\n\nGowdylock\n\nGrosie",
+    "6": "5.\n\nHabbo Hanna\n\nHalcyon France\n\nHasseltine\n\nIsolene\n\nIties\n\nJohness\n\nKibble\n\nLarceny\n\nLavada Frenchie",
+    "7": "6.\n\nLoa DeLoach\n\nMeck\n\nMortina\n\nNomina\n\nNovella\n\nOgle\n\nOsceola\n\nOthera\n\nOva",
+    "8": "7.\n\nPonder\n\nPopless\n\nPrude\n\nQ'Milla New\n\nQuejette Snodgrass\n\nRedolia\n\nRet Needler\n\nRheufina\n\nRippi Jean",
+    "9": "8.\n\nSadonia\n\nSelecta\n\nSinnie\n\nSkiddy\n\nTensie\n\nThermal\n\nTimoxena\n\nTrugen\n\nTyphene",
+    "10": "9.\n\nU-Bell\n\nVadgir\n\nVastine\n\nVergie\n\nVolita\n\nVolumnia\n\nVoris\n\nWander\n\nWeeda",
+    "11": "10.\n\nWelthy\n\nWilliebill\n\nWilmoth\n\nWordna\n\nZita\n\nZuandry",
+    "12": "Z_LXXVIII\n\n30Ju125\n\nSelezione di Morgan Stern\n\ntumblr.com/ladyfingerpress\n\nI migliori nomi #III/IV\nAdattato da\nNewbell Puckett 1920\n\nGrazie alla mia amica\nAnn Ching",
+    "13": "Ladyfinger #78\nI MIGLIORI NOMI\nPer Bambini &\nPersone Transgender\nChe fanno coming out nel\n2026\n[disegno di cherubini su un fiore]\nZ_LXXVIII\n30Jul25\nSelezione di Morgan Stern\ntumblr.com/ladyfingerpress\nI migliori nomi #IIII/IV\nAdattato da\nNewbell Puckett 1920\nGrazie alla mia amica\nAnn Ching\n1.\nAlpharetta\nArizola\nArsenah\nAthma\nBarrier\nBeachy\nBiffle\nBigamy\nBleba\nButroyce\n2.\nCarfy\nChestella\nClamance\nClewouise\nCloatie\nDodette\nDressa\nDrama\nCootosa\nCoxie\nCozie\nCudella\n3.\nDewdrop Speed\nDewilda\nEmozene\nEmozene\nDimple\nDitha-Sprouse\nEl Vada\nEl Vada\nDutha\nElmena\n4.\nEmergine\nEmozene\nEulaween\nFalkia Dillgence\nFlordie\nFlruiter\nGelatina\nGomeria\nGowdylock\nGrosie\n5.\nHabbo Hanna\nHalcyon France\nHasseltine\nIsolene\nIties\nJohness\nKibble\nLarceny\nLavada Frenchie\n6.\nLoa Deloach\nMeck\nMortina\nNomina\nNovella\nOgle\nOsceola\nOthera\nOva",
+    "14": "7.\nPonder\nPopless\nPrude\nQ'Milla New\nQuejette Snodgrass\nRedolia\nRet Needler\nRheufina\nRippi Jean\n8.\nSadonia\nSelecta\nSinnie\nSkiddy\nTensie\nThermal\nTimoxena\nTrugen\nTyphene\n9.\nU-Bell\nVadgir\nVastine\nVergie\nVolita\nVolumnia\nVoris\nWander\nWeeda\n10.\nWelthy\nWilliebill\nWilmoth\nWordna\nZita\nZuandry"
+   }
+  },
+  "ja": {
+   "texts": {
+    "1": "Ladyfinger #78\n\nベスト・ネーム\n\n赤ちゃん &\nトランスジェンダーの人たちへ\n2026年に\nカミングアウトする\n\n[花の上に座っている赤ちゃんの絵]",
+    "2": "1.\n\nAlpharetta\n\nArizola\n\nArsenah\n\nAthma\n\nBarrier\n\nBeachy\n\nBiffle\n\nBigamy\n\nBleba\n\nButroyce\n\n[下部の線画]",
+    "3": "2.\n\nCarfy\n\nChestella\n\nClamance\n\nClewouise\n\nCloatie\n\nComer\n\nCootosa\n\nCoxie\n\nCozie\n\nCudella",
+    "4": "3.\n\nDewdrop Speed\n\nDewilda\n\nDimple\n\nDitha-Sprouse\n\nDodette\n\nDressa\n\nDrama\n\nDutha\n\nEl Vada\n\nElemena",
+    "5": "4.\n\nEmergine\n\nEmozene\n\nEulaween\n\nFalkia Diligence\n\nFlordie\n\nFluiter\n\nGelatina\n\nGomeria\n\nGowdylock\n\nGrosie",
+    "6": "5.\n\nHabbo Hanna\n\nHalcyon France\n\nHasseltine\n\nIsolene\n\nIties\n\nJohness\n\nKibble\n\nLarceny\n\nLavada Frenchie",
+    "7": "6.\n\nLoa DeLoach\n\nMeck\n\nMortina\n\nNomina\n\nNovella\n\nOgle\n\nOsceola\n\nOthera\n\nOva",
+    "8": "7.\n\nPonder\n\nPopless\n\nPrude\n\nQ'Milla New\n\nQuejette Snodgrass\n\nRedolia\n\nRet Needler\n\nRheufina\n\nRippi Jean",
+    "9": "8.\n\nSadonia\n\nSelecta\n\nSinnie\n\nSkiddy\n\nTensie\n\nThermal\n\nTimoxena\n\nTrugen\n\nTyphene",
+    "10": "9.\n\nU-Bell\n\nVadgir\n\nVastine\n\nVergie\n\nVolita\n\nVolumnia\n\nVoris\n\nWander\n\nWeeda",
+    "11": "10.\n\nWelthy\n\nWilliebill\n\nWilmoth\n\nWordna\n\nZita\n\nZuandry",
+    "12": "Z_LXXVIII\n\n30Ju125\n\n選者：モーガン・スターン\n\ntumblr.com/ladyfingerpress\n\nベスト・ネーム #III/IV\n原作：\nニューベル・パケット 1920\n\n友人の\nアン・チンに感謝",
+    "13": "Ladyfinger #78\nベスト・ネーム\n赤ちゃん &\nトランスジェンダーの人たちへ\n2026年に\nカミングアウトする\n[花の上にいるキューピッドたちの絵]\nZ_LXXVIII\n30Jul25\n選者：モーガン・スターン\ntumblr.com/ladyfingerpress\nベスト・ネーム #IIII/IV\n原作：\nニューベル・パケット 1920\n友人の\nアン・チンに感謝\n1.\nAlpharetta\nArizola\nArsenah\nAthma\nBarrier\nBeachy\nBiffle\nBigamy\nBleba\nButroyce\n2.\nCarfy\nChestella\nClamance\nClewouise\nCloatie\nDodette\nDressa\nDrama\nCootosa\nCoxie\nCozie\nCudella\n3.\nDewdrop Speed\nDewilda\nEmozene\nEmozene\nDimple\nDitha-Sprouse\nEl Vada\nEl Vada\nDutha\nElmena\n4.\nEmergine\nEmozene\nEulaween\nFalkia Dillgence\nFlordie\nFlruiter\nGelatina\nGomeria\nGowdylock\nGrosie\n5.\nHabbo Hanna\nHalcyon France\nHasseltine\nIsolene\nIties\nJohness\nKibble\nLarceny\nLavada Frenchie\n6.\nLoa Deloach\nMeck\nMortina\nNomina\nNovella\nOgle\nOsceola\nOthera\nOva",
+    "14": "7.\nPonder\nPopless\nPrude\nQ'Milla New\nQuejette Snodgrass\nRedolia\nRet Needler\nRheufina\nRippi Jean\n8.\nSadonia\nSelecta\nSinnie\nSkiddy\nTensie\nThermal\nTimoxena\nTrugen\nTyphene\n9.\nU-Bell\nVadgir\nVastine\nVergie\nVolita\nVolumnia\nVoris\nWander\nWeeda\n10.\nWelthy\nWilliebill\nWilmoth\nWordna\nZita\nZuandry"
+   }
+  },
+  "zh": {
+   "texts": {
+    "1": "Ladyfinger #78\n\n最佳名字\n\n给婴儿和\n跨性别者\n在以下时间出柜：\n2026\n\n[画着坐在花上的婴儿]",
+    "2": "1.\n\nAlpharetta\n\nArizola\n\nArsenah\n\nAthma\n\nBarrier\n\nBeachy\n\nBiffle\n\nBigamy\n\nBleba\n\nButroyce\n\n[底部的线条画]",
+    "3": "2.\n\nCarfy\n\nChestella\n\nClamance\n\nClewouise\n\nCloatie\n\nComer\n\nCootosa\n\nCoxie\n\nCozie\n\nCudella",
+    "4": "3.\n\nDewdrop Speed\n\nDewilda\n\nDimple\n\nDitha-Sprouse\n\nDodette\n\nDressa\n\nDrama\n\nDutha\n\nEl Vada\n\nElemena",
+    "5": "4.\n\nEmergine\n\nEmozene\n\nEulaween\n\nFalkia Diligence\n\nFlordie\n\nFluiter\n\nGelatina\n\nGomeria\n\nGowdylock\n\nGrosie",
+    "6": "5.\n\nHabbo Hanna\n\nHalcyon France\n\nHasseltine\n\nIsolene\n\nIties\n\nJohness\n\nKibble\n\nLarceny\n\nLavada Frenchie",
+    "7": "6.\n\nLoa DeLoach\n\nMeck\n\nMortina\n\nNomina\n\nNovella\n\nOgle\n\nOsceola\n\nOthera\n\nOva",
+    "8": "7.\n\nPonder\n\nPopless\n\nPrude\n\nQ'Milla New\n\nQuejette Snodgrass\n\nRedolia\n\nRet Needler\n\nRheufina\n\nRippi Jean",
+    "9": "8.\n\nSadonia\n\nSelecta\n\nSinnie\n\nSkiddy\n\nTensie\n\nThermal\n\nTimoxena\n\nTrugen\n\nTyphene",
+    "10": "9.\n\nU-Bell\n\nVadgir\n\nVastine\n\nVergie\n\nVolita\n\nVolumnia\n\nVoris\n\nWander\n\nWeeda",
+    "11": "10.\n\nWelthy\n\nWilliebill\n\nWilmoth\n\nWordna\n\nZita\n\nZuandry",
+    "12": "Z_LXXVIII\n\n30Ju125\n\nSelection by Morgan Stern\n\ntumblr.com/ladyfingerpress\n\nBest Names #III/IV\nAdapted from\nNewbell Puckett 1920\n\nThanks to my friend\nAnn Ching",
+    "13": "Ladyfinger #78\n最佳名字\n给婴儿和\n跨性别者\n在以下时间出柜：\n2026\n[画着花上小爱神的画]\nZ_LXXVIII\n30Jul25\nSelection by Morgan Stern\ntumblr.com/ladyfingerpress\nBest Names #IIII/IV\nAdapted from\nNewbell Puckett 1920\nThanks to my friend\nAnn Ching\n1.\nAlpharetta\nArizola\nArsenah\nAthma\nBarrier\nBeachy\nBiffle\nBigamy\nBleba\nButroyce\n2.\nCarfy\nChestella\nClamance\nClewouise\nCloatie\nDodette\nDressa\nDrama\nCootosa\nCoxie\nCozie\nCudella\n3.\nDewdrop Speed\nDewilda\nEmozene\nEmozene\nDimple\nDitha-Sprouse\nEl Vada\nEl Vada\nDutha\nElmena\n4.\nEmergine\nEmozene\nEulaween\nFalkia Dillgence\nFlordie\nFlruiter\nGelatina\nGomeria\nGowdylock\nGrosie\n5.\nHabbo Hanna\nHalcyon France\nHasseltine\nIsolene\nIties\nJohness\nKibble\nLarceny\nLavada Frenchie\n6.\nLoa Deloach\nMeck\nMortina\nNomina\nNovella\nOgle\nOsceola\nOthera\nOva",
+    "14": "7.\nPonder\nPopless\nPrude\nQ'Milla New\nQuejette Snodgrass\nRedolia\nRet Needler\nRheufina\nRippi Jean\n8.\nSadonia\nSelecta\nSinnie\nSkiddy\nTensie\nThermal\nTimoxena\nTrugen\nTyphene\n9.\nU-Bell\nVadgir\nVastine\nVergie\nVolita\nVolumnia\nVoris\nWander\nWeeda\n10.\nWelthy\nWilliebill\nWilmoth\nWordna\nZita\nZuandry"
+   }
+  },
+  "ko": {
+   "texts": {
+    "1": "Ladyfinger #78\n\n베스트 네임즈\n\n아기와\n트랜스젠더를 위한\n2026년\n커밍아웃\n\n[꽃 위에 앉아 있는 아기들 그림]",
+    "2": "1.\n\nAlpharetta\n\nArizola\n\nArsenah\n\nAthma\n\nBarrier\n\nBeachy\n\nBiffle\n\nBigamy\n\nBleba\n\nButroyce\n\n[하단의 선화]",
+    "3": "2.\n\nCarfy\n\nChestella\n\nClamance\n\nClewouise\n\nCloatie\n\nComer\n\nCootosa\n\nCoxie\n\nCozie\n\nCudella",
+    "4": "3.\n\nDewdrop Speed\n\nDewilda\n\nDimple\n\nDitha-Sprouse\n\nDodette\n\nDressa\n\nDrama\n\nDutha\n\nEl Vada\n\nElemena",
+    "5": "4.\n\nEmergine\n\nEmozene\n\nEulaween\n\nFalkia Diligence\n\nFlordie\n\nFluiter\n\nGelatina\n\nGomeria\n\nGowdylock\n\nGrosie",
+    "6": "5.\n\nHabbo Hanna\n\nHalcyon France\n\nHasseltine\n\nIsolene\n\nIties\n\nJohness\n\nKibble\n\nLarceny\n\nLavada Frenchie",
+    "7": "6.\n\nLoa DeLoach\n\nMeck\n\nMortina\n\nNomina\n\nNovella\n\nOgle\n\nOsceola\n\nOthera\n\nOva",
+    "8": "7.\n\nPonder\n\nPopless\n\nPrude\n\nQ'Milla New\n\nQuejette Snodgrass\n\nRedolia\n\nRet Needler\n\nRheufina\n\nRippi Jean",
+    "9": "8.\n\nSadonia\n\nSelecta\n\nSinnie\n\nSkiddy\n\nTensie\n\nThermal\n\nTimoxena\n\nTrugen\n\nTyphene",
+    "10": "9.\n\nU-Bell\n\nVadgir\n\nVastine\n\nVergie\n\nVolita\n\nVolumnia\n\nVoris\n\nWander\n\nWeeda",
+    "11": "10.\n\nWelthy\n\nWilliebill\n\nWilmoth\n\nWordna\n\nZita\n\nZuandry",
+    "12": "Z_LXXVIII\n\n30Ju125\n\nSelection by Morgan Stern\n\ntumblr.com/ladyfingerpress\n\nBest Names #III/IV\nAdapted from\nNewbell Puckett 1920\n\nThanks to my friend\nAnn Ching",
+    "13": "Ladyfinger #78\n베스트 네임즈\n아기와\n트랜스젠더를 위한\n2026년\n커밍아웃\n[꽃 위에 있는 아기 천사들 그림]\nZ_LXXVIII\n30Jul25\nSelection by Morgan Stern\ntumblr.com/ladyfingerpress\nBest Names #IIII/IV\nAdapted from\nNewbell Puckett 1920\nThanks to my friend\nAnn Ching\n1.\nAlpharetta\nArizola\nArsenah\nAthma\nBarrier\nBeachy\nBiffle\nBigamy\nBleba\nButroyce\n2.\nCarfy\nChestella\nClamance\nClewouise\nCloatie\nDodette\nDressa\nDrama\nCootosa\nCoxie\nCozie\nCudella\n3.\nDewdrop Speed\nDewilda\nEmozene\nEmozene\nDimple\nDitha-Sprouse\nEl Vada\nEl Vada\nDutha\nElmena\n4.\nEmergine\nEmozene\nEulaween\nFalkia Dillgence\nFlordie\nFlruiter\nGelatina\nGomeria\nGowdylock\nGrosie\n5.\nHabbo Hanna\nHalcyon France\nHasseltine\nIsolene\nIties\nJohness\nKibble\nLarceny\nLavada Frenchie\n6.\nLoa Deloach\nMeck\nMortina\nNomina\nNovella\nOgle\nOsceola\nOthera\nOva",
+    "14": "7.\nPonder\nPopless\nPrude\nQ'Milla New\nQuejette Snodgrass\nRedolia\nRet Needler\nRheufina\nRippi Jean\n8.\nSadonia\nSelecta\nSinnie\nSkiddy\nTensie\nThermal\nTimoxena\nTrugen\nTyphene\n9.\nU-Bell\nVadgir\nVastine\nVergie\nVolita\nVolumnia\nVoris\nWander\nWeeda\n10.\nWelthy\nWilliebill\nWilmoth\nWordna\nZita\nZuandry"
+   }
+  },
+  "ar": {
+   "texts": {
+    "1": "Ladyfinger #78\n\nأفضل الأسماء\n\nللأطفال و\nالمتحولين جنسياً\nالذين سيعلنون عن هويتهم في\n2026\n\n[رسم لأطفال يجلسون على زهرة]",
+    "2": "1.\n\nAlpharetta\n\nArizola\n\nArsenah\n\nAthma\n\nBarrier\n\nBeachy\n\nBiffle\n\nBigamy\n\nBleba\n\nButroyce\n\n[رسم خطي في الأسفل]",
+    "3": "2.\n\nCarfy\n\nChestella\n\nClamance\n\nClewouise\n\nCloatie\n\nComer\n\nCootosa\n\nCoxie\n\nCozie\n\nCudella",
+    "4": "3.\n\nDewdrop Speed\n\nDewilda\n\nDimple\n\nDitha-Sprouse\n\nDodette\n\nDressa\n\nDrama\n\nDutha\n\nEl Vada\n\nElemena",
+    "5": "4.\n\nEmergine\n\nEmozene\n\nEulaween\n\nFalkia Diligence\n\nFlordie\n\nFluiter\n\nGelatina\n\nGomeria\n\nGowdylock\n\nGrosie",
+    "6": "5.\n\nHabbo Hanna\n\nHalcyon France\n\nHasseltine\n\nIsolene\n\nIties\n\nJohness\n\nKibble\n\nLarceny\n\nLavada Frenchie",
+    "7": "6.\n\nLoa DeLoach\n\nMeck\n\nMortina\n\nNomina\n\nNovella\n\nOgle\n\nOsceola\n\nOthera\n\nOva",
+    "8": "7.\n\nPonder\n\nPopless\n\nPrude\n\nQ'Milla New\n\nQuejette Snodgrass\n\nRedolia\n\nRet Needler\n\nRheufina\n\nRippi Jean",
+    "9": "8.\n\nSadonia\n\nSelecta\n\nSinnie\n\nSkiddy\n\nTensie\n\nThermal\n\nTimoxena\n\nTrugen\n\nTyphene",
+    "10": "9.\n\nU-Bell\n\nVadgir\n\nVastine\n\nVergie\n\nVolita\n\nVolumnia\n\nVoris\n\nWander\n\nWeeda",
+    "11": "10.\n\nWelthy\n\nWilliebill\n\nWilmoth\n\nWordna\n\nZita\n\nZuandry",
+    "12": "Z_LXXVIII\n\n30Ju125\n\nSelection by Morgan Stern\n\ntumblr.com/ladyfingerpress\n\nBest Names #III/IV\nAdapted from\nNewbell Puckett 1920\n\nThanks to my friend\nAnn Ching",
+    "13": "Ladyfinger #78\nأفضل الأسماء\nللأطفال و\nالمتحولين جنسياً\nالذين سيعلنون عن هويتهم في\n2026\n[رسم لملائكة أطفال على زهرة]\nZ_LXXVIII\n30Jul25\nSelection by Morgan Stern\ntumblr.com/ladyfingerpress\nBest Names #IIII/IV\nAdapted from\nNewbell Puckett 1920\nThanks to my friend\nAnn Ching\n1.\nAlpharetta\nArizola\nArsenah\nAthma\nBarrier\nBeachy\nBiffle\nBigamy\nBleba\nButroyce\n2.\nCarfy\nChestella\nClamance\nClewouise\nCloatie\nDodette\nDressa\nDrama\nCootosa\nCoxie\nCozie\nCudella\n3.\nDewdrop Speed\nDewilda\nEmozene\nEmozene\nDimple\nDitha-Sprouse\nEl Vada\nEl Vada\nDutha\nElmena\n4.\nEmergine\nEmozene\nEulaween\nFalkia Dillgence\nFlordie\nFlruiter\nGelatina\nGomeria\nGowdylock\nGrosie\n5.\nHabbo Hanna\nHalcyon France\nHasseltine\nIsolene\nIties\nJohness\nKibble\nLarceny\nLavada Frenchie\n6.\nLoa Deloach\nMeck\nMortina\nNomina\nNovella\nOgle\nOsceola\nOthera\nOva",
+    "14": "7.\nPonder\nPopless\nPrude\nQ'Milla New\nQuejette Snodgrass\nRedolia\nRet Needler\nRheufina\nRippi Jean\n8.\nSadonia\nSelecta\nSinnie\nSkiddy\nTensie\nThermal\nTimoxena\nTrugen\nTyphene\n9.\nU-Bell\nVadgir\nVastine\nVergie\nVolita\nVolumnia\nVoris\nWander\nWeeda\n10.\nWelthy\nWilliebill\nWilmoth\nWordna\nZita\nZuandry"
+   }
+  }
+ },
+ "requests_used": 9,
+ "updated_at": "2026-12-12T01:16:12+00:00",
  "errors": {
   "fetch": [
    "2026-12-10T04:16:36+00:00 HTTPStatusError: HTTP 400 for https://iiif.archive.org/image/iiif/3/z_lxxviii%2Fz_lxxviii_jp2.zip%2Fz_lxxviii_jp2%2Fz_lxxviii_0000.jp2/full/!1400,1400/0/default.jpg",
@@ -154,5 +474,54 @@
    "2026-12-11T06:58:10+00:00 HTTPStatusError: HTTP 400 for https://iiif.archive.org/image/iiif/3/z_lxxviii%2Fz_lxxviii_jp2.zip%2Fz_lxxviii_jp2%2Fz_lxxviii_0000.jp2/full/!1400,1400/0/default.jpg",
    "2026-12-11T11:10:04+00:00 HTTPStatusError: HTTP 400 for https://iiif.archive.org/image/iiif/3/z_lxxviii%2Fz_lxxviii_jp2.zip%2Fz_lxxviii_jp2%2Fz_lxxviii_0000.jp2/full/!1400,1400/0/default.jpg"
   ]
+ },
+ "flags": [],
+ "screen": {
+  "hate": {
+   "found": false,
+   "reason": ""
+  },
+  "right_wing": {
+   "found": false,
+   "reason": ""
+  }
+ },
+ "notes": {
+  "es": {
+   "description": "Una colección humorística de nombres inusuales para bebés y personas transgénero que saldrán del clóset en 2026.",
+   "about": "Este fanzine, titulado Ladyfinger #78 y publicado por ladyfingerpress en 2025, presenta una selección a cargo de Morgan Stern. Adapta nombres de la obra de Newbell Puckett de 1920, con agradecimientos a la amiga Ann Ching."
+  },
+  "pt": {
+   "description": "Uma coleção bem-humorada de nomes incomuns para bebês e pessoas transgênero que se assumirão em 2026.",
+   "about": "Este zine, intitulado Ladyfinger #78 e publicado pela ladyfingerpress em 2025, traz uma seleção de Morgan Stern. Ele adapta nomes da obra de Newbell Puckett de 1920, com agradecimentos à amiga Ann Ching."
+  },
+  "fr": {
+   "description": "Une collection humoristique de prénoms insolites pour bébés et de personnes transgenres qui feront leur coming-out en 2026.",
+   "about": "Ce fanzine, intitulé Ladyfinger #78 et publié par ladyfingerpress en 2025, présente une sélection de Morgan Stern. Il adapte des prénoms tirés de l'œuvre de Newbell Puckett de 1920, avec des remerciements à l'amie Ann Ching."
+  },
+  "de": {
+   "description": "Eine humorvolle Sammlung ungewöhnlicher Namen für Babys und trans Menschen, die sich 2026 outen.",
+   "about": "Dieses Zine mit dem Titel Ladyfinger #78, veröffentlicht von ladyfingerpress im Jahr 2025, enthält eine Auswahl von Morgan Stern. Es adaptiert Namen aus dem Werk von Newbell Puckett aus dem Jahr 1920, mit Dank an die Freundin Ann Ching."
+  },
+  "it": {
+   "description": "Una collezione umoristica di nomi insoliti per neonati e persone transgender che farannocoming out nel 2026.",
+   "about": "Questa fanzine, intitolata Ladyfinger #78 e pubblicata da ladyfingerpress nel 2025, presenta una selezione a cura di Morgan Stern. Adatta i nomi dall'opera del 1920 di Newbell Puckett, con un ringraziamento all'amica Ann Ching."
+  },
+  "ja": {
+   "description": "2026年にカミングアウトする赤ちゃんやトランスジェンダーのための珍しい名前を集めたユーモラスなコレクション。",
+   "about": "『Ladyfinger #78』と題され、2025年にladyfingerpressから出版されたこのジンは、モーガン・スターンによるセレクションを特徴としています。1920年のニューベル・パケットの作品から名前を翻案しており、友人のアン・チンに感謝を捧げています。"
+  },
+  "zh": {
+   "description": "一本幽默的小册子，收录了2026年出生的婴儿以及出柜的跨性别者的不寻常名字。",
+   "about": "这本名为《Ladyfinger #78》的小册子由ladyfingerpress于2025年出版，收录了摩根·斯特恩精选的内容。它改编自纽贝尔·帕克特1920年的作品中的名字，并特别感谢了友人安·程。"
+  },
+  "ko": {
+   "description": "2026년에 커밍아웃하는 아기와 트랜스젠더를 위한 특이한 이름들을 모은 유머러스한 컬렉션.",
+   "about": "ladyfingerpress가 2025년에 출판한 'Ladyfinger #78'이라는 제목의 이 진은 모건 스턴의 선별을 담고 있습니다. 친구 앤 칭에 대한 감사의 마음을 담아 뉴벨 푸켓의 1920년작에서 이름을 각색했습니다."
+  },
+  "ar": {
+   "description": "مجموعة فكاهية من الأسماء غير العادية للأطفال والأشخاص المتحولين جنسياً الذين سيعلنون عن هويتهم في عام 2026.",
+   "about": "تتميز هذه المجلات المستقلة، التي تحمل عنوان Ladyfinger #78 والتي نشرتها ladyfingerpress في عام 2025، مختارات من إعداد مورغان ستيرن. وهي تقتبس أسماء من عمل نيوبيل بوكيت لعام 1920، مع الشكر للصديقة آن تشينغ."
+  }
  }
 }

@@ -1,6 +1,6 @@
 {
  "id": "z_lxxxxviiij",
- "status": "reading",
+ "status": "done",
  "started_at": "2026-12-10T10:05:33+00:00",
  "entry": {
   "id": "z_lxxxxviiij",
@@ -128,16 +128,291 @@
    "height": 2550
   }
  ],
- "batches": {},
- "synthesis": null,
- "translations": {},
- "requests_used": 0,
- "updated_at": "2026-12-11T11:10:05+00:00",
+ "batches": {
+  "0": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is a self-published, small-press booklet discussing historical linguistics with DIY typography and drawings."
+   },
+   "topics": [],
+   "vibes": [
+    "weird",
+    "earnest"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "2025",
+    "evidence": [
+     "metadata: '2025'"
+    ]
+   },
+   "facts": [
+    "page 1: The zine is titled Ladyfinger #99 and authored by Morgan Stern."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "1": "Ladyfinger #99\n\nWere The\nInventors of\nThe Alphabet\nLiterate?\n\n[drawing of an ancient stone tool or monument with glyphs]\n\nMorgan Stern",
+    "2": "1. Q\nThe alphabet was invented\nby Kebeded. He was a big guy\nin the Sinai long ago, says\nOrly Goldwasser (2010).\nThe letter q - qoph -\nwas a certain kind of pin\nback then, sometimes and\nincidentally, she argues,\nand sometimes w was a pin,\ntoo (2012).\nBut if you look at a lot\nof ancient pins and qs, you\nmight say \"these are the\nsame thing.\" I do. It's not\nincidental, it's total.\n\n[drawing of letter q] [drawing of ancient artifact] Loom wts\nWomen's\nWork,\nCoronna",
+    "3": "[drawing of three Egyptian hieroglyphs at the top]\n2. R\nKebeded was the manager at\nthe Serabit el-Khadem mines,\nwhere they took turquoise and\nleft inscriptions. One of\ntheir glyphs looks kinda like\na human head, so they call it\nthe letter r - resh, which\nmeans head.\nBut it only looks a little\nbit like a head, and not at\nall like any other r anywhere.\nIt's no missing link.\nOther rs elsewhere don't vary.\nIn other words, they didn't\ndevelop. Maybe the letter, its\nname, and its shape were\nborrowed directly from Egypt.\nDownload Jsesh. Search for rs.",
+    "4": "[drawing of a column-like hieroglyph at the top]\n3. s\nThere's no s - samek -\nyet at Serabit, it seems.\nBut there is one later at\nmy fave, Kuntillet Ajrud.\n\n[drawing of inscription line with MESHEL marked below]\nIt looks like an Egyptian\ndjed pillar, and samek means\nsupport column: a match.\nBut there's a swoopy, loopy\ntail detail to the sameks at\nKA. Could it be a rope?\nLike for hitching to a post?\nIf so, maybe that's how s's\nshape mutates from an erect\nspine to a closed loop -\nin Semitic and Greek scripts.",
+    "5": "4. S\nThere's another link\nmissing for S - sh - shin. [drawing of letter shin]\nShin means tooth, but the\nletter doesn't look like\nteeth anywhere except\nilliterate forgeries like\nthe Starcky tablet and\nElayi's arrowheads.\nSerabit doesn't supply a\nmore toothsome example.\nSome say the S there is a\nbow. An oddly curvy bow\nfrom a not-very-common\nhieroglyph.\nI think it's mammaform\nsupport for Brian Colless's\nweighty but uncomfortable\ntheory early S was breasts.",
+    "6": "5. W\nI didn't finish my point\non item 1. It's that w - waw -\nis never a pin. Goldwasser's\nexamples that look like her\ntoggle-pins from Avaris also\nlook like Egyptian wsr,\nhieroglyph P8. And.\nThere's another wsr glyph:\nF12. This looks like the\nother form of waw! [drawing of a wsr-like glyph]\nEspecially when you look at\nsimplified forms of it in a\ntotally ignored genre of\nEgypto-Canaanite evidence,\nthe Hyksos scarabs. See\nPetrie's Lahun 2, p. LXIV.\n\n[drawing of 5 Hyksos scarab impressions with numbers 206, 208, 207, 208, 209]"
+   }
+  },
+  "1": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is a self-published, small-press work distributed via Tumblr with DIY formatting."
+   },
+   "topics": [
+    "Politics & DIY"
+   ],
+   "vibes": [
+    "defiant",
+    "earnest"
+   ],
+   "origin": {
+    "publisher": "LadyfingerPress",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "2025",
+    "evidence": [
+     "page 8: 'tumblr.com/LadyfingerPress'",
+     "page 8: '22Aug2025'"
+    ]
+   },
+   "facts": [
+    "page 8: Authored by Morgan Stern.",
+    "page 8: Published on August 22, 2025 under CCBYSA.",
+    "page 8: Associated with tumblr.com/LadyfingerPress."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": "none"
+   },
+   "texts": {
+    "7": "6. Conclusion\nHow could they do this\nwithout substantial Egyptian\nliteracy? Redundant\ncorrelation over different\nforms says something. It says\nthe line dividing Egyptian\nand Canaanite should connect\nthem instead. It says the\ninvention of the alphabet was\nnot an uneducated\nimprovisation.\n\nThere's more code to crack\nat Serabit. If you like\ncrossword puzzles, give a\nSunday or two to proto-\nSinaitic. And if you find\nsomething, my guess is it'll\nbe against the Goldwasser\nhypothesis.\n[drawing of hieroglyph in cartouche]",
+    "8": "z_lxxxxviiij 22Aug2025 CCBYSA\n              Morgan Stern\ntumblr.com/LadyfingerPress\n\nGoldwasser 2010 Bib Arch Rev\n2012 Jnl Anc Egy Interconnex\nSofroniew 2011 apud Coronna\ndoi.org/10.4000/pallas.2155\nMeshel 2012 Kuntillet pg 102\nElayi 2005 Phoenician Arrowh.\n                      SEL 22 pp 35-45\nStarcky tablet is KAI #227\ncheck Naveh 1970 Dev Aramaic\n(credulous: fakery claim ours)\nPetrie 1923 Lahun II ERA 1920\nColless on S: any of his\n\nThis issue is dedicated to\npious fantasist M S Bar-Ron,\nwho sucks. whose 2025 paper\nsucks.",
+    "9": "[spread showing pages 5, 6, 7, 8, 9 with text oriented in multiple directions and illustrations]"
+   }
+  }
+ },
+ "synthesis": {
+  "is_zine": {
+   "verdict": "zine",
+   "reason": "It is a self-published, small-press booklet discussing historical linguistics with DIY typography and drawings."
+  },
+  "topics": [
+   "Sci-Fi & Weird",
+   "Politics & DIY"
+  ],
+  "vibes": [
+   "weird",
+   "earnest",
+   "defiant"
+  ],
+  "origin": {
+   "publisher": "LadyfingerPress",
+   "collective": "",
+   "city": "",
+   "country": "",
+   "year": "2025"
+  },
+  "original_language": "en",
+  "description_en": "A densely ambitious takedown and rebuild of early alphabetic scholarship and ancient linguistics by Morgan Stern.",
+  "about_en": "Published on August 22, 2025, by Morgan Stern under LadyfingerPress, this zine dives deep into early alphabetic scholarship and ancient archaeological evidence from Sinai and Canaan. It questions established theories like the Goldwasser hypothesis with hand-drawn glyphs and sharp commentary.",
+  "description_original": "",
+  "about_original": "",
+  "ungrounded_dropped": []
+ },
+ "translations": {
+  "es": {
+   "texts": {
+    "1": "Ladyfinger #99\n\n¿Eran los Inventores del\nAlfabeto\nAlfabetizados?\n\n[dibujo de una antigua herramienta de piedra o monumento con glifos]\n\nMorgan Stern",
+    "2": "1. Q\nEl alfabeto fue inventado\npor Kebeded. Era un tipo grandote\nen el Sinaí hace mucho, dice\nOrly Goldwasser (2010).\nLa letra q - qoph -\nera cierto tipo de alfiler\nen ese entonces, a veces y\nde paso, arguye ella,\n𝑦 a veces w era un alfiler,\ntambién (2012).\nPero si miras un montón\nde alfileres y q antiguas,\npodrías decir \"son la\nmisma huevada\". Yo lo digo.\nNo es de paso, es total.\n\n[dibujo de letra q] [dibujo de artefacto antiguo] Pesas de telar\nTrabajo de\nmujeres,\nCoronna",
+    "3": "[dibujo de tres jeroglíficos egipcios arriba]\n2. R\nKebeded era el capataz en\nlas minas de Serabit el-Khadem,\ndonde sacaban turquesa y\ndejaban inscripciones. Uno de\nsus glifos se parece medio\na una cabeza humana, así que\nle dicen la letra r - resh, que\nsignifica cabeza.\nPero solo se parece un poquito\na una cabeza, y nada\na ninguna otra r en ninguna parte.\nNo es ningún eslabón perdido.\nOtras r en otros lados no varían.\nO sea, no evolucionaron. Tal vez\nla letra, su nombre y su forma\nfueron tomados prestados directamente de Egipto.\nDescarga Jsesh. Busca r.",
+    "4": "[dibujo de un jeroglífico parecido a una columna arriba]\n3. s\nTodavía no hay s - samek -\nen Serabit, al parecer.\nPero sí hay una después en\nmi fav, Kuntillet Ajrud.\n\n[dibujo de línea de inscripción con MESHEL marcado abajo]\nSe parece a un pilar\ndyed egipcio, y samek significa\ncolumna de soporte: calza.\nPero hay un detalle de cola\ncurvada y en bucle en las samek de\nKA. ¿Podría ser una soga?\n¿Como para amarrar a un poste?\nSi es así, quizás así es como\nla forma de la s muta de una columna\nerecta a un bucle cerrado -\nen escrituras semíticas y griegas.",
+    "5": "4. S\nHay otro eslabón\nperdido para S - sh - shin. [drawing of letter shin]\nShin significa diente, pero la\nletra no se parece en nada a\ndientes en ninguna parte excepto\nen falsificaciones analfabetas como\nla tablilla de Starcky y\nlas puntas de flecha de Elayi.\nSerabit no aporta un\nejemplo más dentudo.\nAlgunos dicen que la S ahí es un\narco. Un arco extrañamente curvo\nde un jeroglífico no muy común.\nCreo que es un soporte mamiforme\npara la pesada pero incómoda\nteoría de Brian Colless de que la S temprana eran pechos.",
+    "6": "5. W\nNo terminé mi punto\ndel ítem 1. Es que w - waw -\nnunca es un alfiler. Los ejemplos\nde Goldwasser que parecen sus\nalfileres con argolla de Avaris también\nse parecen al wsr egipcio,\ngeroglífico P8. Y.\nHay otro jeroglífico wsr:\n¡F12! ¡Este se parece a la\notra forma de waw! [dibujo de un glifo parecido a wsr]\nEspecialmente cuando miras las\nformas simplificadas de este en un\ngénero totalmente ignorado de\nevidencia egipcio-cananea,\nlos escarabeos hicsos.\nVer Lahun 2 de Petrie, p. LXIV.\n\n[dibujo de 5 impresiones de escarabeos hicsos con los números 206, 208, 207, 208, 209]",
+    "7": "6. Conclusión\n¿Cómo pudieron hacer esto\nsin una alfabetización egipcia\nconsiderable? La correlación\nredundante en distintas\nformas dice algo. Dice\nque la línea que divide lo egipcio\ny lo cananeo debería conectarlos\nen su lugar. Dice que la\ninvestigación del alfabeto no fue\nuna improvisación\ninculta.\n\nHay más código por descifrar\nen Serabit. Si te gustan\nlos crucigramas, dedícale\nun domingo o dos al proto-\nsinaítico. Y si encuentras\nalgo, mi tincada es que irá\ncontra la hipótesis de Goldwasser.\n[dibujo de jeroglífico en cartucho]",
+    "8": "z_lxxxxviiij 22Ago2025 CCBYSA\n              Morgan Stern\ntumblr.com/LadyfingerPress\n\nGoldwasser 2010 Bib Arch Rev\n2012 Jnl Anc Egy Interconnex\nSofroniew 2011 apud Coronna\ndoi.org/10.4000/pallas.2155\nMeshel 2012 Kuntillet pág 102\nElayi 2005 Phoenician Arrowh.\n                      SEL 22 págs 35-45\nLa tablilla de Starcky es KAI #227\nver Naveh 1970 Dev Aramaic\n(crédulos: reclamo de falsificación nuestro)\nPetrie 1923 Lahun II ERA 1920\nColless sobre S: cualquiera de los suyos\n\nEste número está dedicado al\nfantasioso piadoso M S Bar-Ron,\nque vale callampa. cuyo artículo de 2025\nes una mierda.",
+    "9": "[pliego que muestra las páginas 5, 6, 7, 8, 9 con texto orientado en múltiples direcciones e ilustraciones]"
+   }
+  },
+  "pt": {
+   "texts": {
+    "1": "Ladyfinger #99\n\nOs Inventores do\nAlfabeto\nEram Alfabetizados?\n\n[desenho de uma antiga ferramenta de pedra ou monumento com glifos]\n\nMorgan Stern",
+    "2": "1. Q\nO alfabeto foi inventado\npor Kebeded. Ele era um cara\ngrande no Sinai há muito tempo,\ndiz Orly Goldwasser (2010).\nA letra q - qoph -\nera um certo tipo de alfinete\nnaquela época, às vezes e\npor acaso, ela argumenta,\ne às vezes w era um alfinete\ntambém (2012).\nMas se você olhar pra um monte\nde alfinetes e q antigos,\nvocê pode dizer \"isso é a\nmesma merda\". Eu digo. Não é\npor acaso, é total.\n\n[desenho da letra q] [desenho de artefato antigo] Pesos de tear\nTrabalho de\nmulheres,\nCoronna",
+    "3": "[desenho de três hieróglifos egípcios no topo]\n2. R\nKebeded era o gerente nas\nminas de Serabit el-Khadem,\nonde tiravam turquesa e\ndeixavam inscrições. Um de\nseus glifos parece meio\ncom uma cabeça humana, então\nchamam de letra r - resh, que\nsignifica cabeça.\nMas só parece um pouquinho\ncom cabeça, e nem um pouco\ncom qualquer outro r em lugar nenhum.\nNão é elo perdido nenhum.\nOutros r por aí não variam.\nOu seja, não se desenvolveram.\nTalvez a letra, seu nome e\nsua forma foram emprestados\ndiretamente do Egito.\nBaixe o Jsesh. Procure por r.",
+    "4": "[desenho de um hieróglifo em forma de coluna no topo]\n3. s\nAinda não tem s - samek -\nlá em Serabit, parece.\nMas tem uma depois na\nminha fav, Kuntillet Ajrud.\n\n[desenho de linha de inscrição com MESHEL marcado abaixo]\nParece um pilar\ndjed egípcio, e samek significa\ncoluna de suporte: combina.\nMas tem um detalhe de rabo\ncurvado e enrolado nos samek de\nKA. Poderia ser uma corda?\nTipo para amarrar num poste?\nSe sim, talvez seja assim que\na forma do s muta de uma coluna\nereta para um laço fechado -\nem escritas semíticas e gregas.",
+    "5": "4. S\nTem outro elo\nperdido para S - sh - shin. [drawing of letter shin]\nShin significa dente, mas a\nletra não parece com\ndentes em lugar nenhum exceto\nem falsificações analfabetas como\na tabuleta de Starcky e\nas pontas de seta de Elayi.\nSerabit não fornece um\nexemplo mais dentuço.\nAlguns dizem que o S lá é um\narco. Um arco estranhamente curvo\nde um hieróglifo não muito comum.\nAcho que é suporte mamiforme\npara a pesada mas incômoda\nteoria de Brian Colless de que o S inicial eram peitos.",
+    "6": "5. W\nEu não terminei meu ponto\nsobre o item 1. É que w - waw -\nnunca é um alfinete. Os exemplos\nda Goldwasser que parecem seus\nalfinetes de engate de Avaris também\nparecem o wsr egípcio,\nhieróglifo P8. E.\nTem outro hieróglifo wsr:\nF12. Esse parece com a\noutra forma de waw! [desenho de um glifo parecido com wsr]\nEspecialmente quando você olha\npara formas simplificadas dele em um\ngênero totalmente ignorado de\nevidência egípcio-cananeia,\nos escaravelhos hicsos.\nVeja o Lahun 2 de Petrie, p. LXIV.\n\n[desenho de 5 impressões de escaravelhos hicsos com os números 206, 208, 207, 208, 209]",
+    "7": "6. Conclusão\nComo eles poderiam fazer isso\nsem alfabetização egípcia\nsubstancial? Correlação\nredundante sobre diferentes\nformas diz alguma coisa. Diz\nque a linha dividindo o Egito\ne Canaã deveria conectá-los\nem vez disso. Diz que a\ninvenção do alfabeto não foi\numa improvisação\nburra.\n\nTem mais código pra decifrar\nem Serabit. Se você curte\npalavras-cruzadas, dedique\num domingo ou dois ao proto-\nsinaítico. E se você achar\nalguma coisa, meu palpite é que vai\ncontra a hipótese de Goldwasser.\n[desenho de hieróglifo em cartucho]",
+    "8": "z_lxxxxviiij 22Ago2025 CCBYSA\n              Morgan Stern\ntumblr.com/LadyfingerPress\n\nGoldwasser 2010 Bib Arch Rev\n2012 Jnl Anc Egy Interconnex\nSofroniew 2011 apud Coronna\ndoi.org/10.4000/pallas.2155\nMeshel 2012 Kuntillet p 102\nElayi 2005 Phoenician Arrowh.\n                      SEL 22 pp 35-45\nTabuleta de Starcky é KAI #227\nconfira Naveh 1970 Dev Aramaic\n(credulof: alegação de falsificação é nossa)\nPetrie 1923 Lahun II ERA 1920\nColless sobre S: qualquer um dos dele\n\nEsta edição é dedicada ao\nfantasioso piedoso M S Bar-Ron,\nque é uma caca. cujo artigo de 2025\né uma bosta.",
+    "9": "[página dupla mostrando as páginas 5, 6, 7, 8, 9 com texto orientado em várias direções e ilustrações]"
+   }
+  },
+  "fr": {
+   "texts": {
+    "1": "Ladyfinger #99\n\nEst-ce que les\nInventeurs de\nl'Alphabet\nSavaient Lire ?\n\n[dessin d'un ancien outil en pierre ou d'un monument avec des glyphes]\n\nMorgan Stern",
+    "2": "1. Q\nL'alphabet a été inventé\npar Kebeded. C'était un grand\ngars dans le Sinaï il y a longtemps,\ndit Orly Goldwasser (2010).\nLa lettre q - qoph -\nétait une certaine sorte d'épingle\nà l'époque, parfois et\npar coïncidence, soutient-elle,\net parfois w était une épingle\naussi (2012).\nMais si tu regardes plein\nd'épingles anciennes et de q, tu\npeux dire \"c'est la\nmême connerie\". Moi je le dis.\nC'est pas fortuit, c'est total.\n\n[dessin de la lettre q] [dessin d'un artefact ancien] Poids de tisserand\nTravail de\nfemmes,\nCoronna",
+    "3": "[dessin de trois hiéroglyphes égyptiens en haut]\n2. R\nKebeded était le contremaître aux\nmines de Serabit el-Khadem,\noù ils prenaient de la turquoise et\nlaissaient des inscriptions. Un de\nleurs glyphes ressemble un peu\nà une tête humaine, alors ils\nl'appellent la lettre r - resh, qui\nsignifie tête.\nMais ça ressemble juste un tout petit\npeu à une tête, et pas du tout\nà n'importe quel autre r nulle part.\nCe n'est aucun chaînon manquant.\nD'autres r ailleurs ne varient pas.\nEn d'autres termes, ils n'ont pas\névolué. Peut-être que la lettre,\nson nom et sa forme ont été\nempruntés directement à l'Égypte.\nTélécharge Jsesh. Cherche des r.",
+    "4": "[dessin d'un hiéroglyphe en forme de colonne en haut]\n3. s\nIl n'y a pas encore de s - samek -\nà Serabit, semble-t-il.\nMais il y en a une plus tard dans\nma fav, Kuntillet Ajrud.\n\n[dessin de ligne d'inscription avec MESHEL marqué en dessous]\nÇa ressemble à un pilier\ndjed égyptien, et samek signifie\ncolonne de support : ça colle.\nMais il y a un détail de queue\nincurvée et bouclée sur les samek à\nKA. Serait-ce une corde ?\nGenre pour attacher à un poteau ?\nSi c'est le cas, c'est peut-être comme ça\nque la forme du s mute d'une colonne\nérigée en boucle fermée -\ndans les écritures sémitiques et grecques.",
+    "5": "4. S\nIl y a un autre chaînon\nmanquant pour S - sh - shin. [drawing of letter shin]\nShin signifie dent, mais la\nletre ne ressemble pas à des\ndents nulle part sauf dans des\nfausses notes analphabètes comme\nla tablette de Starcky et\nles pointes de flèche d'Elayi.\nSerabit ne fournit pas\nplus d'exemple dentu.\nCertains disent que le S là-bas est un\narc. Un arc bizarrement courbé\nd'un hiéroglyphe pas très commun.\nJe pense que c'est un soutien\nmamiforme pour la théorie lourde\nmais inconfortable de Brian Colless selon laquelle le S initial étaient des seins.",
+    "6": "5. W\nJe n'ai pas fini mon point\nsur l'item 1. C'est que w - waw -\nn'est jamais une épingle. Les exemples\nde Goldwasser qui ressemblent à ses\népingles à bascule d'Avaris\nressemblent aussi au wsr égyptien,\nhiéroglyphe P8. Et.\nIl y a un autre hiéroglyphe wsr :\nF12. Celui-là ressemble à\nl'autre forme de waw ! [dessin d'un glyphe ressemblant à wsr]\nSurtout quand on regarde\nles formes simplifiées de celui-ci dans un\ngenre totalement ignoré de\npreuves égypto-cananéennes,\nles scarabées hyksôs.\nVoir Lahun 2 de Petrie, p. LXIV.\n\n[dessin de 5 empreintes de scarabées hyksôs avec les numéros 206, 208, 207, 208, 209]",
+    "7": "6. Conclusion\nComment ont-ils pu faire ça\nsans une littératie égyptienne\nconséquente ? Une corrélation\nredondante sur différentes\nformes dit quelque chose. Ça dit\nque la ligne séparant l'Égypte\net Canaan devrait plutôt\nles relier. Ça dit que\nl'invention de l'alphabet n'était\npas une improvisation\nignare.\n\nIl y a d'autres codes à craquer\nà Serabit. Si tu aimes\nles mots croisés, donne un\ndimanche ou deux au proto-\nsinaïtique. Et si tu trouves\nquelque chose, je parie que ça ira\ncontre l'hypothèse de Goldwasser.\n[dessin de hiéroglyphe dans un cartouche]",
+    "8": "z_lxxxxviiij 22Août2025 CCBYSA\n              Morgan Stern\ntumblr.com/LadyfingerPress\n\nGoldwasser 2010 Bib Arch Rev\n2012 Jnl Anc Egy Interconnex\nSofroniew 2011 apud Coronna\ndoi.org/10.4000/pallas.2155\nMeshel 2012 Kuntillet p 102\nElayi 2005 Phoenician Arrowh.\n                      SEL 22 pp 35-45\nLa tablette de Starcky est KAI #227\nvoir Naveh 1970 Dev Aramaic\n(crédules : allégation de faux pour nous)\nPetrie 1923 Lahun II ERA 1920\nColless sur S : n'importe lequel des siens\n\nCe numéro est dédié au\nfarfelu pieux M S Bar-Ron,\nqui est nul. dont l'article de 2025\nest à chier.",
+    "9": "[double page montrant les pages 5, 6, 7, 8, 9 avec du texte orienté dans plusieurs directions et des illustrations]"
+   }
+  },
+  "de": {
+   "texts": {
+    "1": "Ladyfinger #99\n\nWaren Die\nErfinder Des\nAlphabets\nAlphabetisiert?\n\n[Zeichnung eines antiken Steinwerkzeugs oder Denkmals mit Glyphen]\n\nMorgan Stern",
+    "2": "1. Q\nDas Alphabet wurde von\nKebeded erfunden. Er war ein schwerer\nTyp im Sinai vor langer Zeit, sagt\nOrly Goldwasser (2010).\nDer Buchstabe q - qoph -\nwar damals eine bestimmte Art von Nadel,\nmanchmal und\nbeiläufig, argumentiert sie,\nund manchmal war w auch eine Nadel\n(2012).\nAber wenn man sich eine Menge\nalter Nadeln und qs ansieht,\nkönnte man sagen \"das ist\ndasselbe.\" Tue ich. Das ist nicht\nbeiläufig, das ist total.\n\n[Zeichnung des Buchstaben q] [Zeichnung eines antiken Artefakts] Webgewichte\nFrauen-\nArbeit,\nCoronna",
+    "3": "[Zeichnung von drei ägyptischen Hieroglyphen oben]\n2. R\nKebeded war der Manager in den\nMinen von Serabit el-Khadem,\nwo sie Türkis nahmen und\nInschriften hinterließen. Eine ihrer\nGlyphen sieht ein bisschen aus\nwie ein menschlicher Kopf, deshalb nennen sie\nsie den Buchstaben r - resh, was\nKopf bedeutet.\nAber er sieht nur ein bisschen\nnach einem Kopf aus und überhaupt\nnicht nach einem anderen r irgendwo.\nDas ist kein missing link.\nAndere rs anderswo variieren nicht.\nMit anderen Worten, sie haben sich nicht\nentwickelt. Vielleicht wurden der Buchstabe,\nsein Name und seine Form\ndirekt aus Ägypten entlehnt.\nLade Jsesh herunter. Suche nach rs.",
+    "4": "[Zeichnung einer säulenartigen Hieroglyphe oben]\n3. s\nEs gibt noch kein s - samek -\nbei Serabit, wie es scheint.\nAber es gibt später eines bei\nmeinem Liebling, Kuntillet Ajrud.\n\n[Zeichnung einer Inschriftenzeile mit darunter markiertem MESHEL]\nEs sieht aus wie eine ägyptische\nDjed-Säule, und samek bedeutet\nStützsäule: ein Match.\nAber da ist ein schwungvoller,\nschleifiger Schweifdetail zu den sameks bei\nKA. Könnte es ein Seil sein?\nWie zum Anbinden an einen Pfosten?\nWenn ja, vielleicht mutiert so die Form\ns von einer aufrechten\nWirbelsäule zu einer geschlossenen Schleife -\nin semitischen und griechischen Schriften.",
+    "5": "4. S\nEs gibt ein weiteres Glied\ndas für S fehlt - sh - shin. [Zeichnung des Buchstaben shin]\nShin bedeutet Zahn, aber der\nBuchstabe sieht nirgendwo nach\nZähnen aus, außer bei\nunalphabetisierten Fälschungen wie\nder Starcky-Tafel und\nElayis Pfeilspitzen.\nSerabit liefert kein\nzahnigeres Beispiel.\nEinige sagen, das S dort ist ein\nBogen. Ein seltsam kurviger Bogen\nvon einer nicht sehr gewöhnlichen\nHieroglyphe.\nIch denke, es ist eine brustförmige\nStütze für Brian Colless'\ngewichtige, aber unbequeme\nTheorie, das frühe S seien Brüste gewesen.",
+    "6": "5. W\nIch habe meinen Punkt zu\nNummer 1 nicht fertiggestellt. Er ist, dass w - waw -\nniemals eine Nadel ist. Goldwassers\nBeispiele, die wie ihre\nGewandnadeln aus Avaris aussehen,\nsehen auch wie ägyptisches wsr aus,\nHieroglyphe P8. Und.\nEs gibt eine andere wsr-Glyphe:\nF12. Diese sieht aus wie die\nandere Form von waw! [Zeichnung einer wsr-ähnlichen Glyphe]\nBesonders wenn man sich\nvereinfachte Formen davon ansieht in einem\nvöllig ignorierten Genre ägyptisch-kanaanäischer Evidenz,\nden Skarabäen der Hyksos. Siehe\nPetries Lahun 2, S. LXIV.\n\n[Zeichnung von 5 Hyksos-Skarabäusabdrücken mit den Nummern 206, 208, 207, 208, 209]",
+    "7": "6. Fazit\nWie konnten sie das tun\nohne nennenswerte ägyptische\nAlphabetisierung? Redundante\nKorrelation über verschiedene\nFormen hinweg besagt etwas. Sie besagt,\ndass die Linie, die ägyptisch und\nkanaanäisch trennt, sie stattdessen\nverbinden sollte. Sie besagt, dass die\nErfindung des Alphabets keine ungebildete\nImprovisation war.\n\nEs gibt noch mehr Code zu knacken\nin Serabit. Wenn du\nKreuzworträtsel magst,\ngib dem protosinaitischen\neinen Sonntag oder zwei. Und wenn du\netwas findest, tippe ich darauf, dass es\ngegen die Goldwasser-\nHypothese sein wird.\n[Zeichnung einer Hieroglyphe in einer Kartusche]",
+    "8": "z_lxxxxviiij 22Aug2025 CCBYSA\n              Morgan Stern\ntumblr.com/LadyfingerPress\n\nGoldwasser 2010 Bib Arch Rev\n2012 Jnl Anc Egy Interconnex\nSofroniew 2011 apud Coronna\ndoi.org/10.4000/pallas.2155\nMeshel 2012 Kuntillet S. 102\nElayi 2005 Phoenician Arrowh.\n                      SEL 22 S. 35-45\nStarcky-Tafel ist KAI #227\nprüfe Naveh 1970 Dev Aramaic\n(gutgläubig: Fälschungsbehauptung unsere)\nPetrie 1923 Lahun II ERA 1920\nColless zu S: irgendeine seiner\n\nDiese Ausgabe ist dem\nfrommen Phantasten M S Bar-Ron\ngewidmet, der scheiße ist. dessen Papier von 2025\nscheiße ist.",
+    "9": "[Spread mit den Seiten 5, 6, 7, 8, 9, Text in mehrere Richtungen ausgerichtet und Illustrationen]"
+   }
+  },
+  "it": {
+   "texts": {
+    "1": "Ladyfinger #99\n\nErano Gli\nInventori Dell'\nAlfabeto\nLetterati?\n\n[disegno di un antico strumento in pietra o monumento con glifi]\n\nMorgan Stern",
+    "2": "1. Q\nL'alfabeto è stato inventato\nda Kebeded. Era un tipo grosso\nnel Sinai tanto tempo fa,\ndice Orly Goldwasser (2010).\nLa lettera q - qoph -\nera un certo tipo di spilla\nallora, a volte e\nper inciso, sostiene lei,\ne a volte w era una spilla,\nanche (2012).\nMa se guardi un montón\ndi spille antiche e di q, potresti\ndire \"queste sono la\nstessa cosa.\" Io lo faccio. Non è\nincidentale, è totale.\n\n[disegno della lettera q] [disegno di antico reperto] Pesi da telaio\nLavoro\nFemminile,\nCoronna",
+    "3": "[disegno di tre geroglifici egizi in alto]\n2. R\nKebeded era il manager delle\nminiere di Serabit el-Khadem,\ndove prendevano turchese e\nlasciavano iscrizioni. Uno dei\nloro glifi assomiglia un po'\na una testa umana, quindi lo chiamano\nla lettera r - resh, che\nsignifica testa.\nMa assomiglia solo un pochino\na una testa, e per niente\na nessun altro r da nessuna parte.\nNon è alcun anello mancante.\nAltri r altrove non variano.\nIn altre parole, non si sono\nsviluppati. Forse la lettera, il\nsuo nome e la sua forma sono\nstati presi in prestito direttamente dall'Egitto.\nScarica Jsesh. Cerca le r.",
+    "4": "[disegno di un geroglifico a forma di colonna in alto]\n3. s\nNon c'è nessun s - samek -\nancora a Serabit, pare.\nMa ce n'è uno più tardi nel\nmio preferito, Kuntillet Ajrud.\n\n[disegno di linea di iscrizione con MESHEL segnato sotto]\nSembra un pilastro\ndjed egizio, e samek significa\ncolonna di supporto: una corrispondenza.\nMa c'è un dettaglio di coda sinuoso\ne arricciato nei samek a\nKA. Potrebbe essere una corda?\nTipo per legare a un palo?\nSe è così, forse è così che la forma\ndi s muta da una spina\neretta a un cappello chiuso -\nin scritture semitiche e greche.",
+    "5": "4. S\nC'è un altro anello\nmancante per S - sh - shin. [disegno della lettera shin]\nShin significa dente, ma la\nlettera non sembra\ndenti da nessuna parte tranne\nin falsi illetterati come\nla tavoletta di Starcky e\nle punte di freccia di Elayi.\nSerabit non fornisce un\nesempio più dentato.\nAlcuni dicono che la S lì sia un\narco. Un arco stranamente curvo\nda un geroglifico non molto comune.\nPenso che sia un supporto mammiforme\nper la pesante ma scomoda\nteoria di Brian Colless secondo cui la S iniziale erano seni.",
+    "6": "5. W\nNon ho finito il mio punto\nsul punto 1. È che w - waw -\nnon è mai una spilla. Gli esempi\ndi Goldwasser che sembrano le sue\nspille a doppio uncino di Avaris\nsembrano anche il wsr egizio,\ngeroglifico P8. E.\nC'è un altro glifo wsr:\nF12. Questo assomiglia all'\naltra forma di waw! [disegno di un glifo simile a wsr]\nSpecialmente quando guardi\nle forme semplificate di esso in un\ngenere totalmente ignorato di\nevidenza egizio-cananea,\ni scarabei degli Hyksos. Vedi\nLahun 2 di Petrie, pag. LXIV.\n\n[disegno di 5 impressioni di scarabei degli Hyksos con i numeri 206, 208, 207, 208, 209]",
+    "7": "6. Conclusione\nCome potevano fare questo\nsenza una sostanziale\nalfabetizzazione egizia?\nLa correlazione ridondante\nsu forme diverse dice qualcosa. Dice\nche la linea che divide l'egizio\ne il cananeo dovrebbe invece\ncollegarli. Dice che l'\ninvenzione dell'alfabeto non è stata\nun'improvvisazione non istruita.\n\nC'è altro codice da decifrare\na Serabit. Se ti piacciono\ni cruciverba, dedica una\ndomenica o due al proto-\nsinaitico. E se trovi\nqualcosa, la mia scommessa è che sarà\ncontro l'ipotesi di Goldwasser.\n[disegno di geroglifico in cartiglio]",
+    "8": "z_lxxxxviiij 22Aug2025 CCBYSA\n              Morgan Stern\ntumblr.com/LadyfingerPress\n\nGoldwasser 2010 Bib Arch Rev\n2012 Jnl Anc Egy Interconnex\nSofroniew 2011 apud Coronna\ndoi.org/10.4000/pallas.2155\nMeshel 2012 Kuntillet pag 102\nElayi 2005 Phoenician Arrowh.\n                      SEL 22 pp 35-45\nLa tavoletta di Starcky è KAI #227\ncontrolla Naveh 1970 Dev Aramaic\n(credulone: pretesa di falsificazione nostra)\nPetrie 1923 Lahun II ERA 1920\nColless su S: uno qualsiasi dei suoi\n\nQuesto numero è dedicato al\npietoso fantasista M S Bar-Ron,\nche fa schifo. il cui articolo del 2025\nfa schifo.",
+    "9": "[diffusione che mostra le pagine 5, 6, 7, 8, 9 con testo orientato in più direzioni e illustrazioni]"
+   }
+  },
+  "ja": {
+   "texts": {
+    "1": "レディフィンガー #99\n\nアルファベットの\n発明者たちは\n読み書きが\nできたのか？\n\n[象形文字が刻まれた古代の石器またはモニュメントの絵]\n\nモーガン・スターン",
+    "2": "1. Q\nアルファベットを発明したのは\nケベデだ。彼は大柄な男で\n昔々シナイにいた、と\nオーリー・ゴールドワッサーは言う（2010）。\n文字q - コフ -\n当時はある種のピンで、\n時々そして\n偶然にも、と彼女は主張する、\nそして時々wもピンだった、\n同じく（2012）。\nだがたくさんの古いピンとqを見れば、\n「これらは同じものだ」と\n言うかもしれない。私はそう思う。それは\n偶然ではなく、完全なものだ。\n\n[文字qの絵] [古代の人工物の絵] 織機の重り\n女の\n仕事、\nコロナ",
+    "3": "[上部に3つのエジプトヒエログリフの絵]\n2. R\nケベデはサラビット・エル・ハーデムの\n鉱山のマネージャーであり、\nそこで彼らはターコイズを採掘し\n碑文を残した。彼らの文字の一つは\n人間の頭にちょっと似ているので、\n彼らはそれを文字r - レシュと呼ぶ、\nそれは頭を意味する。\nだが頭にはほんの少ししか似ておらず、\n他のいかなるrにも\nまったく似ていない。\nミッシングリンクではない。\n他の場所の他のrは変化しない。\n言い換えれば、それらは発展しなかった。\nおそらく文字、その\n名前、そしてその形は\nエジプトから直接借用されたのだろう。\nJseshをダウンロードしろ。rを探せ。",
+    "4": "[上部に円柱のようなヒエログリフの絵]\n3. s\nサラビットにはまだ\ns - サメク -\nはないようだ。\nだが後になって私の大好きな\nクンティレット・アジュルードに一つある。\n\n[下にMESHELとマークされた碑文の行の絵]\nそれはエジプトの\nジェド柱のように見える、そしてサメクは\n支柱を意味する：一致だ。\nだがKAのサメクには\n曲がりくねった尻尾のディテールがある。\nもしかしてロープか？\n柱に繋ぐためのような？\nもしそうなら、それがsの形が\n直立した背骨から閉じた輪へと\n変異する方法なのかもしれない -\nセム語およびギリシャ語の文字において。",
+    "5": "4. S\nS - sh - シンのミッシングリンクが\nもう一つある。[文字シンの絵]\nシンは歯を意味するが、\n文字は歯のようには見えない、\nスターッキー碑文や\nエライの矢じりのような\n非識字者の偽造品を除いては。\nサラビットはもっと\n歯らしい例を提供してくれない。\nそこのSは弓だと言う者もいる。\nあまり一般的ではない\nヒエログリフからの妙に曲がりくねった弓。\n私は、初期のSは乳房だったという\nブライアン・コレスの重量級だが不愉快な理論のための\n乳房状の支えだと思う。",
+    "6": "5. W\n項目1での私の主張を終えていなかった。\nそれはw - ワウ -\n決してピンではないということだ。\nアバリスのトグルピンに似ているという\nゴールドワッサーの例は、\nエジプトのwsr、\nヒエログリフP8にも似ている。そして。\n別のwsrヒエログリフがある：\nF12。これは\nワウのもう一つの形に似ている！[wsrに似たヒエログリフの絵]\n完全に無視されてきた\nエジプト・カナン的証拠のジャンル、\nヒクソスのスカラベにおける\nその簡略化された形を見ると特にそうだ。\nペトリーのラフン2、64ページを見よ。\n\n[数字206、208、207、208、209がある5つのヒクソスのスカラベの印影の絵]",
+    "7": "6. 結論\n彼らはどうやってこれを成し遂げたのか\n実質的なエジプトの\n読み書き能力なしで？\n異なる形式にわたる冗長な相関関係は\n何かを語っている。それは\nエジプトとカナンの境界線は\n代わりにそれらをつなぐべきだと語っている。\nそれはアルファベットの発明が\n素人の即興ではなかったことを\n語っている。\n\nサラビットで解読すべきコードがまだある。\nクロスワードパズルが好きなら、\nプロト・シナイ文字に日曜日を\n1、2日捧げてみろ。\nそして何かを見つけたら、\n私の推測ではそれはゴールドワッサーの\n仮説に反するものだろう。\n[カルトーシュに入ったヒエログリフの絵]",
+    "8": "z_lxxxxviiij 22Aug2025 CCBYSA\n              モーガン・スターン\ntumblr.com/LadyfingerPress\n\nGoldwasser 2010 Bib Arch Rev\n2012 Jnl Anc Egy Interconnex\nSofroniew 2011 apud Coronna\ndoi.org/10.4000/pallas.2155\nMeshel 2012 Kuntillet pg 102\nElayi 2005 Phoenician Arrowh.\n                      SEL 22 pp 35-45\nStarcky tablet is KAI #227\ncheck Naveh 1970 Dev Aramaic\n(信じやすい：偽造の主張は我々のもの)\nPetrie 1923 Lahun II ERA 1920\nColless on S: any of his\n\nこの号を\nクソ野郎である\n信心深い空想家M・S・バー＝ロンに捧げる。彼の2025年の論文は\nクソだ。",
+    "9": "[ページ5、6、7、8、9を示す見開きページで、複数の方向に向けられたテキストとイラストがある]"
+   }
+  },
+  "zh": {
+   "texts": {
+    "1": "Ladyfinger #99\n\n字母的发明者\n识字吗？\n\n[绘制的带有象形文字的古代石器或纪念碑]\n\nMorgan Stern",
+    "2": "1. Q\n字母表是由\nKebeded 发明的。据 Orly Goldwasser (2010) 称，他很久以前是西奈半岛的一个大人物。\n字母 q - qoph -\n在那时是一种特定的大头针，她认为，有时顺便说一句，\n有时 w 也是一个大头针\n(2012)。\n但如果你看很多\n古代的大头针和 q，你\n可能会说“这些是\n同一个东西。”我这么认为。这不是\n顺便一提，这是完全一样的。\n\n[绘制的字母 q] [drawing of ancient artifact] 织布重物\n女性的\n工作，\nCoronna",
+    "3": "[顶部绘制的三个埃及象形文字]\n2. R\nKebeded 是塞拉比特埃尔卡德姆 (Serabit el-Khadem)\n矿山的经理，\n他们在那里开采绿松石并\n留下铭文。他们的一个\n象形文字看起来有点像\n人头，所以他们称之为\n字母 r - resh，意思\n是头。\n但它看起来只有一点点\n像头，而且一点也不\n像其他任何地方的 r。\n它根本不是什么缺失的环节。\n其他地方的 r 不会变。\n换句话说，它们没有\n演变。也许这个字母、它的\n名字和它的形状是\n直接从埃及借用来的。\n下载 Jsesh。搜索 r。",
+    "4": "[顶部绘制的类似圆柱的象形文字]\n3. s\n看起来在塞拉比特\n还没有 s - samek。\n但后来在我最喜欢的\n库恩蒂莱特阿杰鲁德 (Kuntillet Ajrud) 有一个。\n\n[绘制的铭文行，下方标记有 MESHEL]\n它看起来像埃及的\n杰德柱 (djed pillar)，而且 samek 意思是\n支撑柱：绝配。\n但 KA 的 samek 上有一个优美、弯曲的\n尾部细节。会是一根绳子吗？\n就像绑在柱子上用的那种？\n如果是这样，也许这就是 s 的形状\n如何从直立的\n脊柱突变成一个闭合的圆环 -\n在闪米特语和希腊语脚本中。",
+    "5": "4. S\nS - sh - shin 的另一个环节\n缺失了。[绘制的字母 shin]\nShin 的意思是牙齿，但这个\n字母看起来一点也不像\n牙齿，除了像\n斯塔基泥板 (Starcky tablet) 和\n埃拉伊箭头 (Elayi's arrowheads) 那样的文盲伪造品。\n塞拉比特没有提供\n更多像牙齿的例子。\n有人说那里的 S 是一个\n弓。一个来自不太常见的\n象形文字的奇怪弯曲的弓。\n我认为这是对布莱恩科利斯 (Brian Colless)\n分量十足但不太舒服的\n理论的乳房形状支持，该理论认为早期的 S 是乳房。",
+    "6": "5. W\n我还没有说完我在\n第 1 项中的观点。那就是 w - waw -\n绝不是大头针。Goldwasser 的\n那些看起来像她在阿瓦里斯 (Avaris) 的双环针的例子\n也看起来像埃及的 wsr，\n象形文字 P8。还有。\n另一个 wsr 象形文字：\nF12。这看起来像\nwaw 的另一种形式！[绘制的类似 wsr 的象形文字]\n特别是当你看到\n完全被忽视的埃及-迦南证据流派中\n它的简化形式时，\n喜克索斯圣甲虫 (Hyksos scarabs)。见\n皮特里的拉洪 2，第 LXIV 页。\n\n[绘制的 5 个喜克索斯圣甲虫印记，带有数字 206、208、207、208、209]",
+    "7": "6. 结论\n在没有大量埃及\n识字能力的情况下，他们怎么能\n做到这一点？不同\n形式之间的冗余\n相关性说明了一些问题。它说明\n划分埃及和迦南的\n界线反而应该将它们连接起来。\n它说明字母表的发展\n不是一种未受教育的\n即兴创作。\n\n塞拉比特还有更多的密码\n需要破解。如果你喜欢\n填字游戏，花上一两个\n星期天来研究原西奈语\n(proto-Sinaitic)。如果你发现了\n什么，我猜它会\n违背 Goldwasser\n假说。\n[cartouche 中的象形文字绘制]",
+    "8": "z_lxxxxviiij 22Aug2025 CCBYSA\n              Morgan Stern\ntumblr.com/LadyfingerPress\n\nGoldwasser 2010 Bib Arch Rev\n2012 Jnl Anc Egy Interconnex\nSofroniew 2011 apud Coronna\ndoi.org/10.4000/pallas.2155\nMeshel 2012 Kuntillet pg 102\nElayi 2005 Phoenician Arrowh.\n                      SEL 22 pp 35-45\nStarcky tablet is KAI #227\ncheck Naveh 1970 Dev Aramaic\n(credulous: fakery claim ours)\nPetrie 1923 Lahun II ERA 1920\nColless on S: any of his\n\n本期献给\n虔诚的空想家 M S Bar-Ron，\n他真烂。他的 2025 年论文\n真烂。",
+    "9": "[展示第 5、6、7、8、9 页的跨页，文字朝向多个方向并配有插图]"
+   }
+  },
+  "ko": {
+   "texts": {
+    "1": "Ladyfinger #99\n\n알파벳의 발명가들은\n글을 읽을 줄 알았을까?\n\n[상형문자가 새겨진 고대 석기 또는 기념물의 그림]\n\nMorgan Stern",
+    "2": "1. Q\n알파벳은 케베데드(Kebeded)가\n발명했다. 올리 골드바서(Orly Goldwasser, 2010)에 따르면, 그는 아주 오래전 시나이반도의 거물이었다.\n문자 q - qoph -\n는 당시 특정한 종류의 핀이었고,\n가끔 우연히도 그렇다고 그녀는 주장하며,\n가끔 w도 핀이었다\n(2012).\n하지만 고대 핀들과 q들을 많이 보면,\n\"이것들은 같은 거야\"\n라고 말할지도 모른다. 나도 그렇다. 이건\n우연이 아니라 전면적인 일치다.\n\n[문자 q의 그림] [drawing of ancient artifact] 직기 추\n여성의\n일,\nCoronna",
+    "3": "[상단에 세 개의 이집트 상형문자 그림]\n2. R\n케베데드는 터키오스를 채굴하고\n비문을 남겼던 세라비트 엘카뎀(Serabit el-Khadem) 광산의 관리인이었다.\n그들의 상형문자 중 하나가\n사람의 머리처럼 생겨서, 사람을 뜻하는\nresh라는 문자 r이라고 부른다.\n하지만 그건 머리처럼\n아주 살짝 보일 뿐이고,\n어디의 다른 r과도 전혀 닮지 않았다.\n그건 미싱 링크가 아니다.\n다른 곳의 r들은 변하지 않는다.\n다시 말해, 그것들은 발달하지 않았다.\n어쩌면 그 문자와 그\n이름, 그리고 그 모양은\n이집트에서 직접 빌려온 것일지도 모른다.\nJsesh를 다운로드하라. r을 검색하라.",
+    "4": "[상단에 기둥 같은 상형문자 그림]\n3. s\n세라비트에는 아직 s - samek -\n가 없는 것 같다.\n하지만 내가 가장 좋아하는\n쿤틸레트 아지루드(Kuntillet Ajrud)에는 나중에 하나가 있다.\n\n[아래에 MESHEL이라고 표시된 비문 줄의 그림]\n그것은 이집트의\n제드 기둥(djed pillar)처럼 보이고, samek은\n지지 기둥을 의미한다: 딱 맞아떨어진다.\n하지만 KA의 samek에는 휙 휘어지고 꼬부라진\n꼬리 디테일이 있다.\n말뚝에 묶기 위한 밧줄 같은 걸까?\n만약 그렇다면, 어쩌면 그것이 s의 모양이\n곧게 선 척추에서\n닫힌 고리로 돌연변이하는 방식일지도 모른다 -\n셈어 및 그리스어 문자에서.",
+    "5": "4. S\nS - sh - shin에 대한 또 다른 링크가\n빠져 있다. [문자 shin의 그림]\nShin은 이를 의미하지만, 이\n문자는 스타키 서판(Starcky tablet)이나\n엘라이의 화살촉(Elayi's arrowheads) 같은 문맹의 위조품을\n제외하면 어디에서도 이빨처럼\n생기지 않았다.\n세라비트는 더 치아 같은\n예를 제공하지 않는다.\n거기의 S는 활이라고 말하는 사람들도 있다.\n별로 흔치 않은 상형문자에서 유래한\n이상하게 구부러진 활.\n나는 그것이 초기 S가 유방이었다는\n브라이언 콜리스(Brian Colless)의 묵직하지만 불편한\n이론을 위한 유방 모양의\n지지대라고 생각한다.",
+    "6": "5. W\n나는 1번 항목에서의 내 요점을\n끝내지 않았다. 즉 w - waw -\n는 결코 핀이 아니라는 것이다. 아바리스(Avaris)의\n토글핀처럼 보이는 Goldwasser의\n예들도 이집트의 wsr,\n상형문자 P8처럼 보인다. 그리고.\n또 다른 wsr 상형문자가 있다:\nF12. 이건 waw의 다른 형태처럼 보인다! [wsr과 유사한 상형문자의 그림]\n완전히 무시당하는\n이집트-가나안 증거 장르에서\n그것의 단순화된 형태를 보면\n특히 그렇다, 힉소스 스카라베(Hyksos scarabs).\n피트리의 라훈 2, p. LXIV를 보라.\n\n[숫자 206, 208, 207, 208, 209가 있는 5개의 힉소스 스카라베 인상(impressions) 그림]",
+    "7": "6. 결론\n그들은 상당한 이집트\n문해력 없이 어떻게 이걸 해낼 수\n있었을까? 서로 다른\n형태에 걸친 중복적\n상관관계는 무언가를 말해준다. 그것은\n이집트와 가나안을 가르는\n선이 대신 그들을 연결해야 한다는 것을 말해준다.\n그것은 알파벳의 발명이\n교육받지 못한\n즉흥 연주가 아니었음을 말해준다.\n\n세라비트에는 풀어야 할 코드가 더 있다.\n십자말풀이를 좋아한다면,\n원시 시나이어(proto-Sinaitic)에\n일요일 하루 이틀을 투자해 보라.\n그리고 무언가를 발견한다면,\n내 생각엔 그건 Goldwasser\n가설에 반하는 것일 거다.\n[카르투슈 안의 상형문자 그림]",
+    "8": "z_lxxxxviiij 22Aug2025 CCBYSA\n              Morgan Stern\ntumblr.com/LadyfingerPress\n\nGoldwasser 2010 Bib Arch Rev\n2012 Jnl Anc Egy Interconnex\nSofroniew 2011 apud Coronna\ndoi.org/10.4000/pallas.2155\nMeshel 2012 Kuntillet pg 102\nElayi 2005 Phoenician Arrowh.\n                      SEL 22 pp 35-45\nStarcky tablet is KAI #227\ncheck Naveh 1970 Dev Aramaic\n(credulous: fakery claim ours)\nPetrie 1923 Lahun II ERA 1920\nColless on S: any of his\n\n이 호는\n꺼져라 마땅한\n독실한 공상가 M S Bar-Ron에게 바친다. 그의 2025년 논문은\n쓰레기다.",
+    "9": "[여러 방향으로 향한 텍스트와 삽화가 있는 5, 6, 7, 8, 9페이지를 보여주는 스프레드]"
+   }
+  },
+  "ar": {
+   "texts": {
+    "1": "Ladyfinger #99\n\nهل كان مخترعو\nالأبجدية\nيعرفون القراءة والكتابة؟\n\n[رسم لأداة حجرية قديمة أو نصب تذكاري عليه رسوم هيروغليفية]\n\nMorgan Stern",
+    "2": "1. Q\nتم اختراع الأبجدية\nبواسطة Kebeded. لقد كان شخصية مهمة\nفي سيناء منذ زمن طويل، كما تقول\nأورلي غولدفاسر (2010).\nالحرف q - qoph -\nكان نوعاً معيناً من الدبابيس\nفي ذلك الوقت، وأحياناً\nوبالمناسبة، كما تقول،\nوأحياناً كان w دبابيس أيضاً\n(2012).\nولكن إذا نظرت إلى الكثير\nمن الدبابيس القديمة والحروف q، فقد\nتقول \"هذه هي\nنفس الشيء.\" أنا أقول ذلك. الأمر ليس\nمجرد مصادفة، إنه تطابق تام.\n\n[رسم للحرف q] [drawing of ancient artifact] أثقال النول\nأعمال\nالنساء،\nCoronna",
+    "3": "[رسم لثلاث علامات هيروغليفية مصرية في الأعلى]\n2. R\nكان Kebeded هو المدير في\nمناجم سرابيت الخادم،\nحيث أخذوا الفيروز\nوتركوا النقوش. أحد\nرموزهم الهيروغليفية يبدو نوعاً ما مثل\nرأس بشري، لذلك يطلقون عليه\nالحرف r - resh، والذي\nيعني رأس.\nولكنه يبدو أشبه بالرأس قليلاً فقط،\nولا يشبه على الإطلاق\nأي حرف r آخر في أي مكان.\nإنه ليس الحلقة المفقودة.\nحروف r الأخرى في أي مكان لا تتغير.\nبمعنى آخر، لم تتطور.\nربما الحرف، و\nاسمه، وشكله تم\nاستعارتها مباشرة من مصر.\nقم بتنزيل Jsesh. ابحث عن حروف r.",
+    "4": "[رسم لهيروغليفية تشبه العمود في الأعلى]\n3. s\nلا يوجد حرف s - samek -\nحتى الآن في السرابيت، على ما يبدو.\nولكن يوجد واحد لاحقاً في\nمكاني المفضل، كونتيلت عجلود.\n\n[رسم لخط نقش مع الإشارة إلى MEShel أدناه]\nيبدو وكأنه\nعمود جيد (djed) مصري، و samek تعني\nعمود دعم: مطابقة تماماً.\nولكن هناك تفصيل ذيل ملتف\nومقوس لحروف samek في\nKA. هل يمكن أن يكون حبلاً؟\nمثل تلك المستخدمة للربط بعمود؟\nإذا كان الأمر كذلك، ربما هكذا يتحول شكل حرف s\nمن عمود فقري منتصب\nإلى حلقة مغلقة -\nفي الكتابات السامية واليونانية.",
+    "5": "4. S\nهناك حلقة أخرى\nمفقودة للحرف S - sh - shin. [رسم للحرف shin]\nShin تعني سن، لكن\nالحرف لا يبدو مثل\nالأسنان في أي مكان باستثناء\nالمزيفات الجاهلة مثل\nلوح ستاركي (Starcky) و\nسهام إيلاي (Elayi).\nسرابيت لا تقدم\nمثالاً أكثر تشابهاً بالأسنان.\nيقول البعض أن حرف S هناك هو\nقوس. قوس منحني بشكل غريب\nمأخوذ من هيروغليفية\nليست شائعة جداً.\nأعتقد أنه دعم يشبه الثدي\nلنظرية برايان كوليس (Brian Colless)\nالوزينة ولكن غير المريحة\nبأن الحرف S المبكر كان أثداء.",
+    "6": "5. W\nلم أُنهِ نقطتي\nفي البند 1. وهي أن حرف w - waw -\nليس دبوساً أبداً. أمثلة غولدفاسر\nالتي تبدو مثل\nدبابيس التبديل الخاصة بها من أفاريس\nتبدو أيضاً مثل wsr المصرية،\nالهيروغليفية P8. وهناك.\nهيروغليفية wsr أخرى:\nF12. هذا يبدو وكأنه\nالشكل الآخر لـ waw! [رسم لهيروغليفية تشبه wsr]\nخاصة عندما تنظر إلى\nأشكالها المبسطة في نوع\nمهمل تماماً من الأدلة المصرية الكنعانية،\nجعرانات الهكسوس. انظر\nبيتري لاهون 2، ص LXIV.\n\n[رسم لـ 5 انطباعات لجعران الهكسوس مع الأرقام 206، 208، 207، 208، 209]",
+    "7": "6. الخلاصة\nكيف يمكنهم فعل هذا\nبدون معرفة واسعة\nبالقراءة والكتابة المصرية؟ الارتباط\nالمتكرر عبر الأشكال\nالمختلفة يوضح شيئاً ما. إنه يقول\nإن الخط الفاصل بين المصري\nوالكنعاني يجب أن يربطهما بدلاً من ذلك.\nإنه يقول إن اختراع\nالأبجدية لم يكن\nارتجالاً غير متعلم.\n\nهناك المزيد من الشفرات التي يجب فكها\nفي سرابيت. إذا كنت تحب\nكلمات متقاطعة، فامنح\nيحداً أو يومين للأبجدية السينائية\nالأولية. وإذا وجدت\nشيئاً ما، تخמיני هو أنه سيكون\nضد فرضية غولدفاسر.\n[رسم لهيروغليفية في خرطوشة]",
+    "8": "z_lxxxxviiij 22Aug2025 CCBYSA\n              Morgan Stern\ntumblr.com/LadyfingerPress\n\nGoldwasser 2010 Bib Arch Rev\n2012 Jnl Anc Egy Interconnex\nSofroniew 2011 apud Coronna\ndoi.org/10.4000/pallas.2155\nMeshel 2012 Kuntillet pg 102\nElayi 2005 Phoenician Arrowh.\n                      SEL 22 pp 35-45\nStarcky tablet is KAI #227\ncheck Naveh 1970 Dev Aramaic\n(credulous: fakery claim ours)\nPetrie 1923 Lahun II ERA 1920\nColless on S: any of his\n\nهذا العدد مهدى إلى\nالكاتب الخيالي التقني\nM S Bar-Ron،\nالذي هو سيء. إن وراقته لعام 2025\nسيئة.",
+    "9": "[صفحة ممتدة تعرض الصفحات 5، 6، 7، 8، 9 مع نص موجه في اتجاهات متعددة ورسوم توضيحية]"
+   }
+  }
+ },
+ "requests_used": 8,
+ "updated_at": "2026-12-12T01:17:19+00:00",
  "errors": {
   "fetch": [
    "2026-12-10T10:05:37+00:00 HTTPStatusError: HTTP 400 for https://iiif.archive.org/image/iiif/3/z_lxxxxviiij%2Fz_lxxxxviiij_jp2.zip%2Fz_lxxxxviiij_jp2%2Fz_lxxxxviiij_0000.jp2/full/!1400,1400/0/default.jpg",
    "2026-12-11T06:58:11+00:00 HTTPStatusError: HTTP 400 for https://iiif.archive.org/image/iiif/3/z_lxxxxviiij%2Fz_lxxxxviiij_jp2.zip%2Fz_lxxxxviiij_jp2%2Fz_lxxxxviiij_0000.jp2/full/!1400,1400/0/default.jpg",
    "2026-12-11T11:10:05+00:00 HTTPStatusError: HTTP 400 for https://iiif.archive.org/image/iiif/3/z_lxxxxviiij%2Fz_lxxxxviiij_jp2.zip%2Fz_lxxxxviiij_jp2%2Fz_lxxxxviiij_0000.jp2/full/!1400,1400/0/default.jpg"
   ]
+ },
+ "flags": [],
+ "screen": {
+  "hate": {
+   "found": false,
+   "reason": ""
+  },
+  "right_wing": {
+   "found": false,
+   "reason": ""
+  }
+ },
+ "notes": {
+  "es": {
+   "description": "Una ambiciosa y densa deconstrucción y reconstrucción de la erudición alfabética temprana y la lingüística antigua por Morgan Stern.",
+   "about": "Publicado el 22 de agosto de 2025 por Morgan Stern bajo LadyfingerPress, este fanzine se adentra en la erudición alfabética temprana y la evidencia arqueológica antigua del Sinaí y Canaán. Cuestiona teorías establecidas como la hipótesis de Goldwasser con glifos dibujados a mano y comentarios incisivos."
+  },
+  "pt": {
+   "description": "Uma derrubada e reconstrução densamente ambiciosa da primeira erudição alfabética e linguística antiga por Morgan Stern.",
+   "about": "Publicado em 22 de agosto de 2025 por Morgan Stern sob o selo LadyfingerPress, este zine mergulha fundo na erudição alfabética inicial e em evidências arqueológicas antigas do Sinai e de Canaã. Ele questiona teorias estabelecidas, como a hipótese de Goldwasser, com glifos desenhados à mão e comentários afiados."
+  },
+  "fr": {
+   "description": "Une démolition et reconstruction dense et ambitieuse des débuts de l'érudition alphabétique et de la linguistique ancienne par Morgan Stern.",
+   "about": "Publié le 22 août 2025 par Morgan Stern sous LadyfingerPress, ce fanzine plonge profondément dans l'érudition alphabétique ancienne et les preuves archéologiques du Sinaï et de Canaan. Il remet en question des théories établies comme l'hypothèse de Goldwasser à l'aide de glyphes dessinés à main levée et de commentaires acerbes."
+  },
+  "de": {
+   "description": "Eine dicht ambitionierte Demontage und Neugestaltung der frühen alphabetischen Gelehrsamkeit und antiken Linguistik von Morgan Stern.",
+   "about": "Veröffentlicht am 22. August 2025 von Morgan Stern unter LadyfingerPress, taucht dieses Zine tief in die frühe alphabetische Gelehrsamkeit und antike archäologische Funde aus dem Sinai und Kanaan ein. Es hinterfragt etablierte Theorien wie die Goldwasser-Hypothese mit handgezeichneten Glyphen und scharfem Kommentar."
+  },
+  "it": {
+   "description": "Una densa e ambiziosa demolizione e ricostruzione della prima erudizione alfabetica e della linguistica antica a opera di Morgan Stern.",
+   "about": "Pubblicato il 22 agosto 2025 da Morgan Stern per LadyfingerPress, questo zine esplora a fondo la prima erudizione alfabetica e le antiche prove archeologiche provenienti da Sinai e Canaan. Mette in discussione teorie consolidate come l'ipotesi di Goldwasser con glifi disegnati a mano e commenti taglienti."
+  },
+  "ja": {
+   "description": "モーガン・スターンによる、初期のアルファベット研究と古代言語学に対する、密度が高く野心的な解体と再構築。",
+   "about": "2025年8月22日にモーガン・スターンがレディフィンガー・プレスから刊行したこのzineは、初期のアルファベット研究とシナイやカナンからの古代の考古学的証拠に深く切り込んでいます。手描きのグリフと鋭い解説で、ゴルドワッサー仮説などの定説に疑問を投げかけています。"
+  },
+  "zh": {
+   "description": "摩根·斯特恩对早期字母学和古代语言学进行的一次密集而雄心勃勃的推倒与重构。",
+   "about": "该zine由摩根·斯特恩于2025年8月22日在LadyfingerPress独立出版，深入探讨了西奈山和迦南的早期字母学研究与古代考古证据。它通过手绘字形和犀利的评论，对戈德瓦瑟假说等既定理论提出了质疑。"
+  },
+  "ko": {
+   "description": "모건 스턴이 초기 알파벳 학문과 고대 언어학을 조밀하고 야심 차게 해체하고 재구축한 작품.",
+   "about": "2025년 8월 22일 모건 스턴이 레이디핑거프레스를 통해 발행한 이 진은 시나이와 가나안의 초기 알파벳 학문과 고대 고고학적 증거를 깊이 파고듭니다. 손으로 그린 상형문자와 날카로운 논평을 통해 골드바서 가설 같은 기존 이론에 의문을 제기합니다."
+  },
+  "ar": {
+   "description": "تفكيك وإعادة بناء مكثفة وطموحة للدراسات الأبجدية المبكرة واللسانيات القديمة بقلم مورغان ستيرن.",
+   "about": "نُشر في 22 أغسطس 2025 بواسطة مورغان ستيرن تحت ةLadyfingerPress، يتعمق هذا المنشور في الدراسات الأبجدية المبكرة والأدلة الأثرية القديمة من سيناء وكنعان. إنه يشكك في النظريات الراسخة مثل فرضية غولدفاسر باستخدام رسوم رمزية مرسومة باليد وتعليقات حادة."
+  }
  }
 }

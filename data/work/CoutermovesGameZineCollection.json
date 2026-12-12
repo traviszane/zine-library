@@ -1,0 +1,306 @@
+{
+ "id": "CoutermovesGameZineCollection",
+ "status": "translating",
+ "started_at": "2026-12-12T01:17:19+00:00",
+ "entry": {
+  "id": "CoutermovesGameZineCollection",
+  "title": "Coutermoves Game Zine Collection",
+  "maker": "",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "en",
+  "language_raw": "English",
+  "year": "",
+  "date_raw": "",
+  "license": {
+   "url": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "code": "by-nc-sa",
+   "name": "CC BY-NC-SA 4.0",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/CoutermovesGameZineCollection",
+  "manifest_url": "https://iiif.archive.org/iiif/3/CoutermovesGameZineCollection/manifest.json",
+  "page_count": 12,
+  "subjects": [
+   "Zine",
+   "zines",
+   "games",
+   "wargames",
+   "boardgames",
+   "dice",
+   "rpgs",
+   "pdf",
+   "microgames"
+  ],
+  "collections": [
+   "zines_inbox",
+   "zines",
+   "fav-alexandre_marcondes",
+   "fav-bob_blanchett",
+   "fav-ke11in"
+  ],
+  "description_raw": "Countermoves is a games creation and distribution project. One of the public manifestations of the Countermoves project is the zine/publication. Countermoves is a Free zine that can be gotten either in printed form or in a printable format off the net that you can print at home. It is published under the Creative Commons BY-ND-NC License that allows you to copy and share the zine with whoever your wish. Each issue includes at least one complete game ready to play, most have two or three.",
+  "flags": [],
+  "collected_at": "2026-11-30T16:53:58+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/CoutermovesGameZineCollection%2FCountermovesVol2Issue2_jp2.zip%2FCountermovesVol2Issue2_jp2%2FCountermovesVol2Issue2_0000.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/CoutermovesGameZineCollection%2FCountermovesVol2Issue2_jp2.zip%2FCountermovesVol2Issue2_jp2%2FCountermovesVol2Issue2_0001.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/CoutermovesGameZineCollection%2FCountermovesVol2Issue2_jp2.zip%2FCountermovesVol2Issue2_jp2%2FCountermovesVol2Issue2_0002.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/CoutermovesGameZineCollection%2FCountermovesVol2Issue2_jp2.zip%2FCountermovesVol2Issue2_jp2%2FCountermovesVol2Issue2_0003.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/CoutermovesGameZineCollection%2FCountermovesVol2Issue2_jp2.zip%2FCountermovesVol2Issue2_jp2%2FCountermovesVol2Issue2_0004.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/CoutermovesGameZineCollection%2FCountermovesVol2Issue2_jp2.zip%2FCountermovesVol2Issue2_jp2%2FCountermovesVol2Issue2_0005.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/CoutermovesGameZineCollection%2FCountermovesVol2Issue2_jp2.zip%2FCountermovesVol2Issue2_jp2%2FCountermovesVol2Issue2_0006.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/CoutermovesGameZineCollection%2FCountermovesVol2Issue2_jp2.zip%2FCountermovesVol2Issue2_jp2%2FCountermovesVol2Issue2_0007.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 9,
+   "label": "8",
+   "image": "https://iiif.archive.org/image/iiif/3/CoutermovesGameZineCollection%2FCountermovesVol2Issue2_jp2.zip%2FCountermovesVol2Issue2_jp2%2FCountermovesVol2Issue2_0008.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 10,
+   "label": "9",
+   "image": "https://iiif.archive.org/image/iiif/3/CoutermovesGameZineCollection%2FCountermovesVol2Issue2_jp2.zip%2FCountermovesVol2Issue2_jp2%2FCountermovesVol2Issue2_0009.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 11,
+   "label": "10",
+   "image": "https://iiif.archive.org/image/iiif/3/CoutermovesGameZineCollection%2FCountermovesVol2Issue2_jp2.zip%2FCountermovesVol2Issue2_jp2%2FCountermovesVol2Issue2_0010.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 12,
+   "label": "11",
+   "image": "https://iiif.archive.org/image/iiif/3/CoutermovesGameZineCollection%2FCountermovesVol2Issue2_jp2.zip%2FCountermovesVol2Issue2_jp2%2FCountermovesVol2Issue2_0011.jp2",
+   "width": 2550,
+   "height": 3301
+  }
+ ],
+ "batches": {
+  "0": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is a self-published microgames and wargames zine."
+   },
+   "topics": [
+    "Sci-Fi & Weird",
+    "Politics & DIY"
+   ],
+   "vibes": [
+    "playful",
+    "earnest"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "2004",
+    "evidence": [
+     "page 2: 'April 2004'"
+    ]
+   },
+   "facts": [
+    "Published in April 2004 on page 2.",
+    "Edited by Tom Higgins according to page 2.",
+    "Published under a Creative Commons License on page 2.",
+    "Features the game The Way of the Warrior ver 1.2 by Gottardo Zancani starting on page 4."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": "None"
+   },
+   "texts": {
+    "1": "[upside-down cover image: photo of people holding a book and text Countermoves The Game Zine, Small Games for Big Fun]",
+    "2": "COUNTERMOVES\nVolume 2 Issue 2\nApril 2004\n\nEditor in Chief\nTom Higgins\n\nContributors\nStephan Beal, Trevor Blake, Devlyn\nDavis, Tom Higgins, Lloyd Krassner,\nWalter O'Hara, Andrew Plotkin,\nGottardo Zancani\n\nEmail\narticlesub@wsmf.org\ngamesub@wsmf.org\n\nArticle Submissions\nGame Submissions\n\nWeb Site\ncountermoves.sourceforge.net\n\nThis work is published under a\nCreative Commons License\n\nBY Attribution.\nCountermoves permits others to\ncopy, distribute, display, and\nperform the work. In return, licensees\nmust give the original author credit.\n\nND NoDerivativeWorks\nCountermoves permits others to\ncopy, distribute, display and\nperform only unaltered copies of the work\n-- not derivative works based on it.\n\nNC Noncommercial.\nCountermoves permits others to\ncopy, distribute, display, and\nperform the work. In return, licensees\nmay not use the work for commercial\npurposes -- unless they get the\nlicensor's permission.\n\nRights to individual articles and\ngames are held by their authors.\nFor more information on this license\nhead to\nhttp://www.creativecommons.org\n\n[drawing of a printing press]\n\nIn This\nIssue\n\nEditorial Rantings\n\nThe MDC2002 4th Place Winner\nWay Of The Warrior\n\nWerewolf\n\nEnd Notes\n\nEnd Notes\nBy Tom Higgins\n\nGiven the length of time\nbetween the last issue and\nthis many of you will be\nwondering when the next\naction packed issue of\nCountermoves will be out.\nWell that is a dam good\nquestion. The best answer i\ncan give is to simply visit the\nweb site from time to time\nand see what is stirring.\n\nIf things are moving too slow\nfor you then remember some\nof the realities of zine\npublishing I spoke of in the\nintro of this issue.\n\nRemember the Countermoves chant..\n\n\" games games games games playing games rolling dice\nflipping cards moving chits resolving conflict flipping\ncards rolling dice moving chits playing games games\ngames\"\n\n'Nuff Said.......\n\nSending in articles and games for inclusion will certainly help the zine\ncome out more often. If there is enough material I can have an issue\nout much quicker than if I have to go searching for them.",
+    "3": "Editorial\nRanting\n\nThese are the choices we are\ngiven, these are the decisions\nwe have to make. Do we fight,\ndo we seek peace, do we wait\nin hopes of a better solution.\n\nThis issue finds itself well over a year past its original deadline of February\n2003. One year and few months have past since that first paragraph was\nwritten and this second one was drafted.\n\nThe choices we are given, and the choices we make for ourselves, certainly\nhad a do with the delay. In doing up a zine such as this there is always\nthe want to do more, to publish faster, to go an extra few features more than\nthe last issue....\n\nThe choices we are given, and the choices we make for ourselves, certainly\nhad a do with the delay. In doing up a zine such as this there is always\nthe want to do more, to publish faster, to go an extra few features more than\nthe last issue....\n\nA wise person once told me that \"Less Is More\". He was on to something. So\nin the time during the original layout and my sitting down to finish this issue\noff once and for all several realities have come home to roost.\n\n1) You can not do a zine without articles.\n2) No matter how much people want to see it more often, you can not put out issues\nthat do not exist.\n3) Never count your chickens before they hatch, which in this context means never\ncount your articles until they are written.\n4) Good things take time, people will wait for them.\n\nAnd so we have our new schedule\nfor Countermoves publications.\nThey will happen when there are\nenough articles to fill the space and\nthey will be presented to the public\nwhen they are in a shape and form\nthat pleases at least one set of\neyes, mine.\n\nAs Orson Wells put it \"We will serve\nno wine before its time.\"\n\n* Les Loups-Garou de Thiercelieux -- a French publication. Has a number\nof additional character cards, including the \"Cupid\" described above.\n\nCommercial Editions of Werewolf\n\n* Are You A Werewolf? -- published by Looney Labs. Just werewolf,\nvillager, seer, and moderator cards; rules basically as described on this\npage. Looney Labs events tend to degenerate into werewolf late at night.\nFriday night at Origins 2002, we had four games running with 52 people\ntotal..\n\nAnd I might as well give my opinion about this sort of thing:\n\nI did not invent this game, so I have no right to permit or forbid people from\npublishing commercial versions of it, or otherwise making money off of it. As\nfar as I'm concerned, it's folk culture, as much as hopscotch or chess. Even\nif it was invented in 1986 folks work fast.; the word gets around.\n\nOn the other hand -- if you publish a version which is called \"werewolf\", as\nopposed to \"Mafia\" or some other theme, it would be cool if you noted my\nname. I don't insist. I'm just asking. Because I am the sole inventor of the\nidea of having this game be about werewolves... and while that gives me no\nrights of ownership, it does mean that the chain of causality flows back\nthrough me.\n\nIt's kind of a weird feeling, actually. I am your memetic lycanthropic Eve!\n\nFor more information on Werewolf, variants and history please visit\nhttp://www.eblong.com/zarf/werewolf.html",
+    "4": "The Way of the Warrior ver 1.2\nby Gottardo Zancani\n\nThe Way of the Warrior (WoW) is a solo system to simulate small tactical war\noperations. Is not aimed at a specific period: the base version of the rules is set on\nWWII but is quite easy to introduce new periods/themes.\n\nCampaign Setup\nSelect one of the available nationalities for your units if this is the first mission:\nGerman, US, Russian, Italian and Finland are available for the WWII.\nSelect one theater of the operations in the [Theater of Operations] Table where your\nnationality is present and use the other nationality specified in the in the table for the\nenemy forces.\n\nGame Sequence\nThe basic flow of the game is the following:\n- Mission briefing: determine the objectives of the mission\n- Equipment: choose your team\n- Mission:\n- Event determination\n- Encounter phase\n- Advance to next zone\n- Post-mission debriefing: experience gain\n\nMission Briefing\nDescription: each mission has a final objective that must be reached; the approach to\nthe objective is made of a series of steps that must be followed.\nTarget approach: create 3+1D3 mission steps by rolling 2D6 in the [Steps Table].\nEach row will list a series of steps that must be crossed over: write each step in the\n[Mission Track].\nObjective: roll 2D6 in the [Objective Table] to determine the mission objective. Write\nthe objective steps in the [Mission Track].\n\nEquipment\nDescription: select your men or re-equip your existing team members.\nIf this is the first mission then [Team Table] relative to your nationality will specify\nhow many CP you have at your disposal. You must select at least 3 men in the\n[Team Table] using these CP (unused CP can be save for later use). the max team\nsize is given in the [Team Table]. Every man is described in terms of Quality, CP cost\nand weapon.\nEvery soldier also has 4 grenades.\n\nIf you've already played a mission then you have 2CP available (1CP if you've\naborted the last mission) to select some reinforcements, plus any saved CP; the max",
+    "5": "team size is still the one given in the [Team Table]. You can freely change weapon\nfor Veteran/Private while Green must use their starting weapon.\nYou can give to a new member a Medical expertise (used to treat the wounded\nsoldiers) by adding 1/2CP (depending on the nationality) to the base cost.\n\nRange\nThe Encounter phase you will be acting in one of the three possible ranges: Short,\nMedium, Long. You can change the range during the Movement sub-phase; the\nrange level can be incremented/decremented of one level.\nEvery weapon provide a Fire Factor depending on the range: the [Weapon List] table\nspecify the Short/Medium/Long range FF.\n\nFormation\nYour team is normally on Column formation (road); when facing the enemy you can\nchoose between Line formation or Open order formation.\nLine formation make possible the creation of a Fire Group.\nOpen Order formation gives your men a positive modifier when fired at.\nYou can change formation during the movement sub-phase.\n\nMission\nMark in the Mission Track the current position of your Squad: step #1.\nThe mission is over when the final step is free of enemies or if you abort it: if you\nabort a mission you won't get any experience points\nUntil you've reached and achieved the mission objective follow the sequence\n1. Check the weather effects when applicable\n2. If you're on the last step if the Mission Track then keep track of the final enemy\nforces and goto 5\n3. Roll 2D6 in the Event table corresponding to the terrain of the current position in\nthe Mission Track\n4. If no encounter is selected then go to 11, otherwise determine the enemy patrol\ncomposition in the [Patrol Table] and/or keep track of the enemy forces indicated\nin the Event Table.\n5. Surprise Check: test morale for all men involved (including the enemy forces);\nGreen that fail are pinned, others that fail suffer a +1 modifier for the fire on the\nnext fire phase and cannot move.\n6. Movement phase: your group can change formation or change range (only if ALL\nmen can move); alternatively single soldiers can remove the Pinned status.\n7. Fire Phase: all legible soldiers can fire. If on Line formation you can create a Fire\nGroup\n8. Enemy Action phase.\n9. Route phase: check morale (also for the enemy forces) if the group suffered a Kill\nresult in this turn. Enemy units that fails will leave the field; any soldier of your\nteam that fails is Pinned. A team member with Medical experience can treat a\nWounded soldier in this phase.\n10. If the enemy forces have been defeated goto 11, otherwise return to 6 and start\na new turn.\n11. Advance your position in the Mission Track and go back to 1.",
+    "6": "Weather Effect\nSome missions and/or theater of operation will indicate if a special weather condition\nis applicable. In this case you must roll a dice in the [Weather Effect] table and apply\nthe results.\n\nMorale Test\nTo test the morale roll 1D6:\nGreen have a morale of 3\nPrivate have a morale of 4\nVeteran have a morale of 5\nIf the roll is <= to the soldier's morale the test is successful.\n\nFire Phase\nIn this phase your team can attack the enemy forces. Single soldiers can fire\nindividually. if the team is in Line formation up to 3 men can create a Fire Group\n(please note that some weapons cannot be used on a Fire Group). For a Fire Group\nadd up the Fire Factors of all involved soldiers, otherwise use the FF of the soldier\nfiring and then select a target.\nRoll a D6 and cross reference in the [Fire Table] the dice roll with the FF, considering\nall the modifiers that apply to the case. The final result is one of the following:\n- NONE: no effect\n- P: the target is Pinned. In the next Fire phase this soldier won't be able to fire (will\nonly recover the Pinned status).\n- W: one man is wounded; a wounded soldier that suffers a second wound result is\nKilled.\n- K: the target is killed.\n\nInstead of firing a standard grenade you can deploy Smoke (remove one Grenade).\nSmoke will give some cover for the next 2 turns.\n\nEnemy Action\nIf an enemy soldier is pinned remove this status.\nAn enemy patrol not in cover (light or heavy) will advance toward your team with a\nresult of 1-2 on a D6 roll.\nIf the enemy soldier has a Grenade it will use it as soon as possible.\nIf the enemy soldier has a Pistol roll 1D6: on a 1-4 result he'll use the weapon for your\nTeam and roll a D6. Apply the modifiers (if any) and determine the result in the Fire\nTable. In case of a Pinned result the soldier won't be able to fire in the next phase\neven if removes the Pinned status in the movement phase); mark this restriction in\nthe Team roster.\n\nMedical treatment\nスイーツ A soldier with Medical experience can try to first aid a wounded team member; on a\nresult of 1-4 on a D6 the treatment is successful: the selected character is still\nwounded (ie. is newly wounded) but doesn't suffer the +2 roll modifier in the\nfire phase. Only one first aid attempt can be done on a single character. If the\ntreatment is unsuccessful mark the wound as not curable (no more treatment\nattempts are possible)."
+   }
+  },
+  "1": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "Countermoves is a microgame zine project distributed independently."
+   },
+   "topics": [
+    "Art & Comics"
+   ],
+   "vibes": [
+    "playful",
+    "gritty"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "Countermoves",
+    "city": "",
+    "country": "",
+    "year": "2004",
+    "evidence": [
+     "page 7: 'Countermoves April 2004'",
+     "metadata: 'Countermoves is a games creation and distribution project.'"
+    ]
+   },
+   "facts": [
+    "Countermoves issue published in April 2004 (page 7).",
+    "Includes the game Werewolf by Andrew Plotkin, cards by Walter O'Hara (page 7)."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "7": "Werewolf\nby Andrew Plotkin\nCards by Walter O'Hara\n\nWerewolf is a simple game for a large group of people (seven or more.). It\nrequires no equipment besides some bits of paper; you can play it just\nsitting in a circle. I'd call it a party game, except that it's a game of\naccusations, lying, bluffing, second-guessing, assassination, and mob\nhysteria.\n\nI really like it. But then I go to some strange parties.\n\nSetting Up\n\nAssemble a group of players. An odd number is best, although not\nabsolutely mandatory. There should beat least seven players; nine or eleven\nis better.\n\nMake up a set of cards, one for each player, with a role written on each\none:\n\n* One \"Moderator\"\n* Two \"Werewolf\"\n* One \"Village seer\"\n* All the rest \"Villager\"\n\nShuffle the cards and hand them out, face down. Each player should look\nat his card, but must keep it secret. Only the moderator reveals his card and\nshows himself to be the moderator.\n\nAlternatively, the group can choose a moderator in advance; the\nmoderator then takes the \"Moderator\" card, shuffles the rest, and hands\nthem out face-down.\n\nTwo players are now secretly werewolves. They are trying to slaughter\neveryone in the village. Everyone else is an innocent human villager; but\none of the villagers secretly has the Second Sight, the seer, and can detect\nthe taint of lycanthropy.\n\nThe Game: Night and Day\n\nThe game proceeds in alternating night and day phases. We begin with\nnight.\n\nAt night, the moderator tells all the players \"Close your eyes.\" Everyone\nshould.\n\nPage 14 Countermoves April 2004\n\n[Team Table: German]\nMax team members: 5\nStarting CP: 8\n\nQuality CP Weapon\nVeteran 4 Rifle\nVeteran 4 SMG\nPrivate 2 Rifle\nPrivate 2 SMG\nPrivate 2 Flame-thrower\nGreen 1 Rifle\nGreen 1 SMG\n\nWeapon\nPistol\nPrecision Rifle\nRifle\nSMG\nLMG\nFlame-thrower\nGrenade\n\nFF\n1/-/-\n1/3/4\n2/2/1\n3/2/2\n3/2/2\n8/1/-\n6/-/-\n\nNotes\nNo fire group\n\n2 attacks/turn\nNo fire group\nNo fire group\nNo fire group; any result of 6 is\nto be considered a dud (no\neffect)\n\n[Team Table: Italian]\nMax team members: 5\nStarting CP: 7\n\nQuality CP Weapon\nVeteran 4 Rifle\nVeteran 4 SMG\nPrivate 2 Rifle\nPrivate 2 SMG\nPrivate 2 SMG\nGreen 1 Rifle\nGreen 1 SMG\n\nWeapon\nPistol\nPrecision Rifle\nRifle\nSMG\nLMG\nGrenade\n\nFF\n1/-/-\n1/3/4\n2/1/1\n3/1/-\n3/2/2\n6/-/-\n\nNotes\nNo fire group\n\n2 attacks/turn\nNo fire group; any result of 6 is\nto be considered a dud (no\neffect)\n\n[Team Table: Finland]\nMax team members: 5\nStarting CP: 9\n\nQuality CP Weapon\nVeteran 4 Rifle\nVeteran 4 SMG\nPrivate 2 Rifle\nPrivate 2 SMG\nPrivate 2 Flame-thrower\nGreen 1 Rifle\nGreen 1 SMG\n\nWeapon\nPistol\nPrecision Rifle\nRifle\nSMG\nLMG\nFlame-thrower\nGrenade\n\nFF\n1/3/4\n1/3/4\n2/2/1\n3/2/2\n3/1/-\n8/1/-\n6/-/-\n\nNotes\nNo fire group\n\n2 attacks/turn\nNo fire group\nNo fire group\nNo fire group; any result of 6 is\nto be considered a dud (no\neffect)\n\nAdd 1 CP to the cost to give Medical experience to a new team member.\n\nPage 7 Countermoves April 2004",
+    "8": "[Team Table: American]\nMax team members: 5\nStarting CP: 8\n\nQuality CP Weapon\nVeteran 5 Rifle\nVeteran 5 SMG\nPrivate 3 Rifle\nPrivate 3 SMG\nPrivate 3 Flame-thrower\nGreen 1 Rifle\nGreen 1 SMG\n\nWeapon\nPistol\nPrecision Rifle\nRifle\nSMG\nLMG\nFlame-thrower\nGrenade\n\nFF\n1/-/-\n1/3/4\n3/2/2\n4/2/-\n3/2/2\n8/1/-\n6/-/-\n\nNotes\nNo fire group\n\n2 attacks/turn\nNo fire group\nNo fire group\nNo fire group; any result of 6 is\nto be considered a dud (no\neffect)\n\n[Team Table: Russian]\nMax team members: 7\nStarting CP: 9\n\nQuality CP Weapon\nVeteran 4 Rifle\nVeteran 4 SMG\nPrivate 2 Rifle\nPrivate 2 SMG\nPrivate 2 Flame-thrower\nGreen 1 Rifle\nGreen 1 SMG\n\nWeapon\nPistol\nPrecision Rifle\nRifle\nSMG\nLMG\nFlame-thrower\nGrenade\n\nFF\n1/-/-\n1/3/4\n2/1/1\n3/1/-\n3/2/2\n8/1/-\n6/-/-\n\nNotes\nNo fire group\n\n2 attacks/turn\nNo fire group\nNo fire group\nNo fire group; any result of 6 is\nto be considered a dud (no\neffect)\n\nAdd 1 CP to the cost to give Medical experience to a new team member.\nAdd 2 CP to the cost to give Medical experience to a new team member.\nNational trait: russians can create a Fire Group with 5 soldiers.\n\nWay of the Warrior\nMission Track\nName\nQuality State\nWeapon\nFF\nGrenades\nNotes\n[grid lines]\n\nPage 8 Countermoves April 2004",
+    "9": "[Fire Table]\n\nDR/FF\n≤0\n1\n2\n3\n4\n5\n6+\n\n0\nW\n1\nP\n2\nP\n3\nP\n4\nP\n5\nP\n6\n-\n\n1\nW\nW\nW\nW\nW\nW\nP\n\n2\nW\nK\nP\nP\nP\nP\nP\n\n3\nK\nK\nW\nP\nP\nP\nP\n\n4\nK\nK\nK\nW\nP\nP\nP\n\n5\nK\nK\nK\nW\nW\nP\nP\n\n6\nK\nK\nK\nW\nW\nW\nP\n\n7\nK\nK\nK\nW\nW\nW\nW\n\n8\n2K\nK\nK\nW\nW\nW\n2P\n\n9\n2K\nK\nK\nK\nW\nW\n2P\n\n10+\n2K\n2K\nK\nK\nK\n2W\n2P\n\nK: one man is killed\nW: one man is wounded\nP: one man is pinned (and cannot attack in the next phase)\n\nModifiers:\n+1\nFirer is a Green\nFire Group contains at least one Green, unless\na Veteran is also present\n\n+1\nIf firer or member of a Fire Group failed the\nSurprise Check\n\n+1\ntarget is on light cover\n+2\ntarget is no heavy cover\nWood wall (Light cover)\n\n+1\nfirer is moving (changing formation)\n-1\ntarget is moving (changing range or removing\nthe Pinned marker)\n\n+1\nsmoke at Short/Medium Range (not applicable\nto flame-thrower and mortar)\n\n+2\nsmoke at Long Range Range (not applicable to\nflame-thrower and mortar)\n\n-x\nPersonal experience modifier\n\n+2\nfirer is pinned\n+1\nOpen Order\n+2\nfirer or member of a Fire Group is wounded\n-1\nTarget has a flame-thrower\n-1\npistol used in single fire\n? col.\nWeather effects\n\n[Patrol Table]\n\n2D6*\nPatrol\nWeapons\n\n2\nA small group of veterans\nRifle*(V) SMG(V) SMG(p)\n\n3\nA small group lead by a NCO\nRifle*(V) SMG(P) SMG(G)\n\n4\nTwo engineers at work\nFlame-thrower(P) SMG(P)\n\n5\nA couple of soldiers\nRifle*(V) SMG(P)\n\n6\nA couple of soldiers\nRifle*(P) SMG(G)\n\n7\nA couple of soldiers\nRifle*(P) Rifle(P)\n\n8\nA couple of soldiers\nRifle*(P) SMG*(P)\n\n9\nA couple of soldiers\nRifle(P) Rifle(G)\n\n10\nA couple of soldiers\nSMG*(P) SMG(G)\n\n11\nA couple of recruits\nRifle*(G) Rifle(G)\n\n12\nAn officer with two recruits\nPistol(P) Rifle*(G) Rifle(G)\n\n13+\nNone\n\nEnemy forces are listed as Weapon(Quality). An asterisk near the Weapon means that the enemy has a Grenade.\nReplace the Flame-thrower with a SMG* if this weapon is not present in the Team table of the enemy forces.\n\n*Wheater can influence this roll.\n\n[Objective Table: Europe]\n\n2D6*\nSteps\nEnemy Forces\nRange\n\n11-13\nControl bridge\nRoad\nBridge\nSmall Building\nRifle*(P) SMG(V)\nMedium\n\n14-16\nCapture commander\nRoad\nPistol (P) SMG*(V)\nMedium\n\n21-23\nControl road\nRoad\nCrossing\nSMG*(P) Rifle*(P)\nMedium\n\n24-26\nControl Building\nRoad\nSmall Building\nBuilding\nWheat Field\nLMG (P) SMG*(P)\nMedium\n\n31-33\nControl Hill 621\nSlope\nHill\nRoad\nRifle*(P) Rifle(P)\nHMG(P) Rifle*(P)\nMedium\n\n34-36\nEliminate roadblock\nRoad\nBlock (Light Cover)\nSlope\nSMG(P)\nMedium\n\n41-43\nEliminate HMG\nSlope\nWood wall (Light cover)\nPrecision Rifle (v) with\n-1 to dice roll\nRifle*(P) Rifle(G)\nFlame-thrower(P)\nRifle*(P) Rifle(P)\nMortar(P)\nLong\n\n44-46\nEliminate Sniper\nRoad\nTower (building)\nMedium\n\n51-53\nEliminate bunker\nHill\nBunker\nEntrenchment (light\ncover)\nLong\n\n54-56\nEliminate entrenchment\nOrchard\nEntrenchment\nPistol(P) Rifle(G)\nRifle(G)\nMedium\n\n61-63\nEliminate Radio Station\nRoad\nSmall Building\nRadio Station (Building)\nWheat Field\nSmall building\nPrison (small building)\nMedium\n\n64-66\nFree Prisoners\n\n[Weather Effect Table]\n\nWheater\nEffects\n\nClear\nNo effects\n\nSnow\nCombat: 1 column shift to left\nRoll 2D6\n2: the weather is going better - the weather\ncondition is now Clear (no more weather\nrolls for the rest of the mission).\n11-12: the weather is worsening - the weather\ncondition is now Blizzard\n\nBlizzard\nCombat: 2 column shift to left.\n+3 modifier to the Patrol roll\nFor every Wounded Team member roll 2D6: on a\nresult of 2 or 3 the man is killed.\nRoll 2D6\n10-11: the weather is going better - the weather\ncondition is now Snow\n12: the team is lost on the blizzard - move back\none step in the Mission track.\n\n*Roll 2 dices and read as tens and units (e.g. 5 and 3 = 53)\n\nPage 9 Countermoves April 2004",
+    "10": "[Steps Table: Europe]\n\n2D6*\nSteps\n\n11-13\nRoad\nRiver\nCliff\n\n14-16\nRoad\n\n21-23\nRoad\nBridge Control post\n\n24-26\nRoad\n\n31-33\nRoad\nHill\n\n34-36\nRoad\nCrossing\n\n41-43\nRoad\n\n44-46\n<roll 1D3 times in the Village Table>\n<roll 2+1D3 times in the Town Table>\n\n51-53\nWheat Field\n\n54-56\nWheat Field\nOrchard\nHedge\n\n61-63\nWheat field\nFarm\n\n64-66\nRoad\nWood\n\n*Roll 2 dices and read as tens and units (e.g. 5 and 3 = 53)\n\n[Village Table]\n\n1D6\nSteps\n\n1\nVillage Street\n\n2\nVillage Street\nSquare\n\n3\nVillage Street\nChurch (Building)\nSquare\n\n4\nVillage Street\nTown Hall (Building)\nVillage Street\n\n5-6\nShop (Small Building)\nShop (Small Building)\nHouse (Small Building)\n\n[Town Table]\n\n1D6\nSteps\n\n1\nTown Street\nTown Street\nSmall Building\n\n2\nTown Street\nFactory (Building)\nSquare\n\n3\nTown Hall (Building)\nTown Street\n\n4\nTown Street\nShop (Small Building)\nShop (Building)\nHouse (Building)\n\n[Event Table: Europe]\n\nTerrain\nCover\nEvent (2D6)\n\nBridge\nControl\nPost\nM\n7-8: Patrol\n9: Patrol (-1)\n\nBunker\nCliff\nCrossing\nH\n4: Patrol (+1)\n5: Patrol\n11: Hostile civilian - Rifle(G)\n\nFarm\nL\n4: Patrol\n5: Patrol (+1)\n\n Hill Top\nL\n4: Patrol\n5: Patrol (+1)\n\nOrchard\nL\n4: Patrol\n5: Patrol (+1)\n\nRiver\n\n4: Patrol\n5: Patrol (+1)\n\nRoad\n\n11: Patrol (+1)\n12: Shortcut - Skip the next step.\n\nSlope\nSmall\nBuilding\nL\n2: Sniper - Precision Rifle (P) [Long Range]\n3: Patrol (-1)\n4: Patrol\n\nSquare\n\n3: Patrol (-1)\n4: Patrol\n5: Patrol\n\nTown\nStreet\n\n2: Bad Intelligence - move one step back in the Mission Track\n5: Patrol\n11: Local informer - move one step forward in the Mission Track\n12: Patrol (+1)\n\nVillage\nStreet\nWheat\nField\n\n2: LMG (G)\n4: Mortar(P) [Long Range]\n12: Shortcut - Skip the next step.\n\nWood\nL\n2: Bad Intelligence - move one step back in the Mission Track\n3: ambush - SMG(V) SMG(P) [Short Range]\n5: Ravine - Provide heavy cover. Repeat the step.\n9: Clearing - No more cover. Repeat the step.\n10: Patrol\n\nEnemy forces are listed as Weapon(Quality). An asterisk near the Weapon means that the enemy has a Grenade.\nReplace the Flame-thrower with a SMG* if this weapon is not present in the Team table of the enemy forces.\n\nPatrol: roll a dice in the Patrol Table to determine the composition of the group. A optional number between\nparenthesis represent a dice roll modifier in the Patrol Table.\nUnless specified the range is set to Medium.\n\nPage 10 Countermoves April 2004",
+    "11": "[BeachHead Mission]\n\nBeachHead Steps\n\n#\nEvent\n\nLanding Craft (LC)\n1\n2: LC hit - Roll 1 fire attack on the Fire Table on the column 6, ignoring\nthe Pinned results\n3: Sand Bank - add 2 additional Shadow Water steps\n4: Sand Bank - add 1 additional Shadow Water step\n11: LC hit - Roll 1 fire attack on the Fire Table on the column 3,\nignoring the Pinned results and add 2 additional Shadow Water steps\n12: LC sunken - skip next step\n\nShallow Water\n1\n2: Safe corridor - skip next step\n1D3+1\n3: Repeat the step if you get a Pinned result.\n4: Repeat the step if you get a Pinned result.\n10: Near miss - the team stops and wait. Repeat the step\n11: Enemy Fire - Roll 1D2 fire attacks on the Fire Table on the column\n12: Enemy Fire - Roll 2 fire attacks on the Fire Table on the column\n\nEnemy Beach\n1\n2: Safe corridor - skip next step\n3-5: Shell Hole - provide Light Cover in the next step\n8-9: Enemy position - Rifle*(P)\n10: Enemy position - Rifle*(P) SMG(P)\n11: Minefield\n12: Enemy position - HMG(P) entrenched (Light Cover)\n\nRegrouping\n1\n4: patrol - Rifle*(P) SMG(P)\n10: patrol - SMG*(P) SMG(G) [Short Range]\n\n[drawing of soldiers landing on a beach]\n\nPage 6 Countermoves April 2004",
+    "12": "The moderator says \"Werewolves, open your eyes.\" The two\nwerewolves do so, and look around to recognize each other. The moderator\nshould also note who the werewolves are.\n\nThe moderator says \"Werewolves, pick someone to kill.\" The two\nwerewolves silently agree on one villager to tear limb from limb. It is critical\nthat they remain silent. The other players are sitting there with their eyes\nclosed, and the werewolves don't want to give themselves away. Sign\nlanguage is appropriate, or just pointing, nodding, raising eyebrows, and so\non.\n\nWhen the werewolves have agreed on a victim, and the moderator\nunderstands who they picked, the moderator says \"Werewolves, close your\neyes.\"\n\nThe moderator says \"seer, open your eyes. seer, pick someone to ask\nabout.\" The seer opens his eyes and silently points at another player. Again,\nit is critical that this be entirely silent -- because the seer doesn't want to\nreveal his identity to the werewolves.\n\nThe moderator silently signs thumbs-up if the seer pointed at a werewolf,\nand thumbs-down if the seer pointed at an innocent villager. The moderator\nthen says \"seer, close your eyes.\"\n\nThe moderator says \"Everybody open your eyes; it's daytime. And you\nhave been torn apart by werewolves.\"\n\nHe indicates the person that the werewolves chose. That person is\nimmediately dead and out of the game. He reveals his card, showing what\nhe was, and leaves it face-up.\n\nNow it is day.\n\nDaytime is very simple; all the living players gather in the village and lynch\nsomebody.\nThe mob wants bloody justice.\n\nAs soon as a majority of players vote for a particular player to die, the\nmoderator says \"Ok, you're dead.\" That player then reveals his card, and\nthe rest of the players find out whether they've lynched a villager, a\nwerewolf, or the seer.\n\nThere are no restrictions on speech. Any living player can say anything\nthey want, truth, misdirection, nonsense, or barefaced lie.\n\nContrariwise, dead players may not speak at all. As soon as the sun\ncomes up and the moderator indicates that someone is dead, he may not\nspeak for the rest of the game. No dying soliloquies allowed.\n\nPage 15 Countermoves April 2004"
+   }
+  }
+ },
+ "synthesis": {
+  "is_zine": {
+   "verdict": "zine",
+   "reason": "It is an independently published microgame zine project distributed both in print and online."
+  },
+  "topics": [
+   "Sci-Fi & Weird",
+   "Politics & DIY"
+  ],
+  "vibes": [
+   "playful",
+   "earnest"
+  ],
+  "origin": {
+   "publisher": "",
+   "collective": "Countermoves",
+   "city": "",
+   "country": "",
+   "year": "2004"
+  },
+  "original_language": "en",
+  "description_en": "A game zine featuring complete microgames and wargames like The Way of the Warrior and Werewolf.",
+  "about_en": "Countermoves is a free game creation and distribution zine project edited by Tom Higgins. Published in April 2004, it includes independent rules for complete tabletop and party games like The Way of the Warrior by Gottardo Zancani and Werewolf by Andrew Plotkin.",
+  "description_original": "",
+  "about_original": "",
+  "ungrounded_dropped": []
+ },
+ "translations": {},
+ "requests_used": 5,
+ "updated_at": "2026-12-12T01:18:10+00:00",
+ "flags": [],
+ "screen": {
+  "hate": {
+   "found": false,
+   "reason": ""
+  },
+  "right_wing": {
+   "found": false,
+   "reason": ""
+  }
+ },
+ "notes": {
+  "es": {
+   "description": "Un fanzine de juegos con microjuegos completos y juegos de guerra como The Way of the Warrior y Werewolf.",
+   "about": "Countermoves es un proyecto gratuito de fanzines de creación y distribución de juegos editado por Tom Higgins. Publicado en abril de 2004, incluye reglas independientes para juegos de mesa y de fiesta completos como The Way of the Warrior de Gottardo Zancani y Werewolf de Andrew Plotkin."
+  },
+  "pt": {
+   "description": "Um zine de jogos com microjogos completos e jogos de guerra como The Way of the Warrior e Werewolf.",
+   "about": "Countermoves é um projeto gratuito de zine de criação e distribuição de jogos editado por Tom Higgins. Publicado em abril de 2004, ele inclui regras independentes para jogos de tabuleiro e de festa completos como The Way of the Warrior de Gottardo Zancani e Werewolf de Andrew Plotkin."
+  },
+  "fr": {
+   "description": "Un fanzine de jeux proposant des micro-jeux complets et des wargames tels que The Way of the Warrior et Werewolf.",
+   "about": "Countermoves est un projet de fanzine gratuit de création et de distribution de jeux édité par Tom Higgins. Publié en avril 2004, il comprend des règles indépendantes pour des jeux de société et de salon complets comme The Way of the Warrior de Gottardo Zancani et Werewolf d'Andrew Plotkin."
+  },
+  "de": {
+   "description": "Ein Spiele-Zine mit vollständigen Mikrospielen und Wargames wie The Way of the Warrior und Werewolf.",
+   "about": "Countermoves ist ein kostenloses Spiele-Erstellungs- und Vertriebs-Zine-Projekt, herausgegeben von Tom Higgins. Es wurde im April 2004 veröffentlicht und enthält unabhängige Regeln für vollständige Tisch- und Party Spiele wie The Way of the Warrior von Gottardo Zancani und Werewolf von Andrew Plotkin."
+  },
+  "it": {
+   "description": "Una zine di giochi con microgiochi completi e wargame come The Way of the Warrior e Werewolf.",
+   "about": "Countermoves è un progetto di zine gratuito sulla creazione e distribuzione di giochi curato da Tom Higgins. Pubblicato nell'aprile 2004, include regole indipendenti per giochi da tavolo e da festa completi come The Way of the Warrior di Gottardo Zancani e Werewolf di Andrew Plotkin."
+  },
+  "ja": {
+   "description": "The Way of the WarriorやWerewolfのような完全なマイクロゲームとウォーゲームを特集したゲームジンです。",
+   "about": "Countermovesは、トム・ヒiggins（Tom Higgins）が編集した無料のゲーム制作および配信ジンプロジェクトです。2004年4月に発行され、ゴッタルド・ザンカーニ（Gottardo Zancani）によるThe Way of the Warriorやアンドリュー・プロトキン（Andrew Plotkin）によるWerewolfのような、完全なテーブルトップゲームやパーティゲームのための独立したルールが含まれています。"
+  },
+  "ko": {
+   "description": "The Way of the Warrior 및 Werewolf와 같은 완전한 마이크로 게임과 워게임을 수록한 게임 진입니다.",
+   "about": "Countermoves는 톰 히긴스가 편집한 무료 게임 제작 및 배포 진 프로젝트입니다. 2004년 4월에 발행되었으며, 고르다르도 잔카니의 The Way of the Warrior와 앤드루 플로트킨의 Werewolf와 같은 완전한 탁상 게임 및 파티 게임을 위한 독립적인 규칙을 포함하고 있습니다."
+  },
+  "ar": {
+   "description": "مجلة ألعاب مصغرة تضم ألعاباً مصغرة وألعاب حرب كاملة مثل The Way of the Warrior وWerewolf.",
+   "about": "Countermoves هو مشروع مجلة مجاني لإنشاء الألعاب وتوزيعها بتم تحريره بواسطة توم هيغينز. نُشر في أبريل 2004، ويشمل قواعد مستقلة لألعاب الطاولة والحفلات الكاملة مثل The Way of the Warrior لجوتاردو زانكاني وWerewolf لأندرو بلوتكين."
+  }
+ },
+ "errors": {
+  "notes": [
+   "2026-12-12T01:18:10+00:00 untranslated notes for ['zh']"
+  ]
+ }
+}

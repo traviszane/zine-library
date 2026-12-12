@@ -1,6 +1,6 @@
 {
  "id": "tape-vhs-pocket-zine-maddie-2024",
- "status": "reading",
+ "status": "translating",
  "started_at": "2026-12-06T03:17:10+00:00",
  "entry": {
   "id": "tape-vhs-pocket-zine-maddie-2024",
@@ -105,11 +105,121 @@
    "height": 1350
   }
  ],
- "batches": {},
- "synthesis": null,
+ "batches": {
+  "0": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "This is a self-published cut-and-paste instructional guide booklet about VHS media preservation."
+   },
+   "topics": [
+    "Politics & DIY",
+    "Art & Comics"
+   ],
+   "vibes": [
+    "nostalgic",
+    "playful",
+    "earnest"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "T.A.P.E. Los Angeles",
+    "city": "",
+    "country": "",
+    "year": "2024",
+    "evidence": [
+     "metadata: 'T.A.P.E. Los Angeles VHS Pocket Zine 2024'",
+     "metadata: 'A zine created by T.A.P.E. Los Angeles about VHS & VHS-C Preservation.'"
+    ]
+   },
+   "facts": [
+    "Metadata states the zine was created by T.A.P.E. Los Angeles in 2024.",
+    "Metadata states it was created by T.A.P.E. volunteer and educator Maddie Kirkwood."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "1": "[Vertical film strip with letters T-A-P-E] T A P E [Collage: VHS tape, popcorn box, VCR] Pocket Guide to VHS",
+    "2": "Characteristics of VHS: Standard Technology: Shared the same magnetic recording tape technology as VHS-C, providing similar resolution and technical specifications. Traditional Size: Larger physical dimensions compared to VHS-C. Longer Recording Time: Offers longer recording times compared to VHS-C, suitable for recording extended events. Compatibility: Compatible with standard VCRs without the need for adapters. Widespread Usage: Widely used and recognized in the home video industry. Established Market Presence: Already established as the primary format for home videos in the 80s and 90s.",
+    "3": "Characteristics of VHS-C: Same Technology: Shared the same magnetic recording tape technology as VHS, providing similar resolution and technical specifications. Compact Size: Significantly smaller physical size compared to VHS. Shorter Recording Time: Offers shorter recording times compared to VHS, limiting recording capacity for longer events. Portable Design: Designed for use in camcorders requiring smaller and more portable tapes. Ease of Playback: Simplified playback process compared to Video8 and Hi8 formats, requiring only an adapter tape and a VCR for playback. Limited Technical Features: Lacks some advanced features like digital audio recording found in Hi8 tapes. Adapter Requirement: Requires a VHS-C adapter for playback in standard VCRs. Competitive Edge: Developed to compete with smaller camcorder tape formats like Video8 and Hi8 by offering convenience in playback and copying processes.",
+    "4": "How To Watch Your TAPES [Collage: VCR, VHS-C tape in adapter, RCA cables]",
+    "5": "Option 1: VHS-C Adapter Original Playback Method: Uses a VHS-C adapter to convert tapes for VCR playback. Requirements: Needs a standard VHS VCR or combo DVD/VHS player. Affordability: Adapters priced around $20 to $30, readily available online. Usage: Insert VHS-C tape, close the lid, and place it into the VCR. Adapter Types: Motorized: Operates with AA batteries, auto-stretches tape. Non-motorized: Manual tape stretching, may need reel tightening. Ease of Use: Both options straightforward; motorized preferred for beginners. Viewing Quality: Offers easy viewing of VHS-C tapes as intended. Option 2: Camcorder Usage: Requires a camcorder compatible with VHS-C tapes. Availability: Camcorders available on eBay from $20 to $100. Instant Viewing: Provides immediate playback on the camcorder screen. Connectivity: Utilizes RCA cables for TV or computer connection. Playback Process: Insert tape, rewind, and play. Television Connection: HDMI for newer TVs, RCA for older models. Convenience: Flexibility for viewing memories on various devices. IMPORTANT TIP: Hold onto the camcorder the tape was recorded on! For digitization and play back, this will give you the BEST replay quality",
+    "6": "Connecting Your VCR to Your TV (Using HDMI Converter) Find a cable with red, yellow, and white plugs (composite) or blue, green, white, and two red plugs (component). Connect the colored plugs to matching ports on your VCR. Plug the 3.5mm end (usually yellow) into your TV's analog video input. Connect the other ends to the TV's ports or adapter, noting the red plug placement. Switch your TV input to A/V, RCA, or Analog. Connecting Your VCR to Your TV (Using AV or RCA Inputs) Get a cable with red, yellow, and white plugs (composite) or blue, green, white, and two red plugs (component), and an HDMI cable. Purchase a composite-to-HDMI or component-to-HDMI adapter. Connect the colored plugs to matching ports on your VCR. Plug the other ends into the adapter's ports, noting the red plug placement. Attach the HDMI cable to the adapter and a free HDMI port on your TV. Plug the adapter's power cable into the wall. Switch your TV input to the HDMI port you used."
+   }
+  },
+  "1": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "This is a small-press informational pocket zine about VHS preservation produced by a non-profit organization."
+   },
+   "topics": [
+    "Politics & DIY"
+   ],
+   "vibes": [
+    "nostalgic",
+    "earnest"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "TAPE",
+    "city": "Los Angeles",
+    "country": "",
+    "year": "2024",
+    "evidence": [
+     "page 8: 'TAPE - a Los Angeles based 501(c)3 nonprofit'",
+     "metadata: year 2024"
+    ]
+   },
+   "facts": [
+    "page 8: TAPE is a Los Angeles based 501(c)3 nonprofit dedicated to facilitating support for analog media."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "7": "[collage: film strip at top]\nCaring for your TAPES\nDos:\nAlways rewind VHS tapes after use, preferably using a specialized machine. Store tapes in a dry, cool area away from humidity. Treat VHS tapes gently and avoid dropping them. Keep tapes away from magnets to prevent damage. Watch out for signs of deterioration, such as jumping images, black bars, loss of detail, and color shifts.\nDon'ts:\nDon't leave tapes near heat sources or in direct sunlight to prevent melting or degradation. Don't leave tapes paused for extended periods, as it can stretch the tape and cause damage. Don't store tapes in humid environments to prevent mold growth.",
+    "8": "[collage: background of various VHS tape covers]\nTAPE - a Los Angeles based 501(c)3 nonprofit dedicated to facilitating support for analog media through free digitizing, education, hands-on training, equipment rentals and volunteer opportunities.\n[QR code]"
+   }
+  }
+ },
+ "synthesis": {
+  "is_zine": {
+   "verdict": "zine",
+   "reason": "This is a self-published informational pocket guide about VHS media preservation created by a non-profit organization."
+  },
+  "topics": [
+   "Politics & DIY"
+  ],
+  "vibes": [
+   "nostalgic",
+   "earnest",
+   "playful"
+  ],
+  "origin": {
+   "publisher": "",
+   "collective": "T.A.P.E. Los Angeles",
+   "city": "Los Angeles",
+   "country": "",
+   "year": "2024"
+  },
+  "original_language": "en",
+  "description_en": "An instructional pocket guide about VHS and VHS-C preservation created by T.A.P.E. Los Angeles.",
+  "about_en": "Created in 2024 by volunteer and educator Maddie Kirkwood for T.A.P.E. Los Angeles, this zine summarizes key information about VHS and VHS-C preservation for the public. It comes from the non-profit's larger project to document the history of videotape and support analog media through education. T.A.P.E. is based in Echo Park at Whammy! Analog Media in Los Angeles.",
+  "description_original": "",
+  "about_original": "",
+  "ungrounded_dropped": []
+ },
  "translations": {},
- "requests_used": 0,
- "updated_at": "2026-12-11T11:10:03+00:00",
+ "requests_used": 5,
+ "updated_at": "2026-12-12T01:15:09+00:00",
  "errors": {
   "fetch": [
    "2026-12-06T03:17:13+00:00 HTTPStatusError: HTTP 400 for https://iiif.archive.org/image/iiif/3/tape-vhs-pocket-zine-maddie-2024%2FTAPE_VHS_PocketZine_Maddie_2024_jp2.zip%2FTAPE_VHS_PocketZine_Maddie_2024_jp2%2FTAPE_VHS_PocketZine_Maddie_2024_0000.jp2/full/!1400,1400/0/default.jpg",
@@ -122,6 +232,50 @@
    "2026-12-10T10:02:32+00:00 HTTPStatusError: HTTP 400 for https://iiif.archive.org/image/iiif/3/tape-vhs-pocket-zine-maddie-2024%2FTAPE_VHS_PocketZine_Maddie_2024_jp2.zip%2FTAPE_VHS_PocketZine_Maddie_2024_jp2%2FTAPE_VHS_PocketZine_Maddie_2024_0000.jp2/full/!1400,1400/0/default.jpg",
    "2026-12-11T06:58:10+00:00 HTTPStatusError: HTTP 400 for https://iiif.archive.org/image/iiif/3/tape-vhs-pocket-zine-maddie-2024%2FTAPE_VHS_PocketZine_Maddie_2024_jp2.zip%2FTAPE_VHS_PocketZine_Maddie_2024_jp2%2FTAPE_VHS_PocketZine_Maddie_2024_0000.jp2/full/!1400,1400/0/default.jpg",
    "2026-12-11T11:10:03+00:00 HTTPStatusError: HTTP 400 for https://iiif.archive.org/image/iiif/3/tape-vhs-pocket-zine-maddie-2024%2FTAPE_VHS_PocketZine_Maddie_2024_jp2.zip%2FTAPE_VHS_PocketZine_Maddie_2024_jp2%2FTAPE_VHS_PocketZine_Maddie_2024_0000.jp2/full/!1400,1400/0/default.jpg"
+  ],
+  "notes": [
+   "2026-12-12T01:15:09+00:00 untranslated notes for ['zh', 'ko']"
   ]
+ },
+ "flags": [],
+ "screen": {
+  "hate": {
+   "found": false,
+   "reason": ""
+  },
+  "right_wing": {
+   "found": false,
+   "reason": ""
+  }
+ },
+ "notes": {
+  "es": {
+   "description": "Una pequeña guía práctica sobre la conservación de VHS y VHS-C creada por T.A.P.E. Los Angeles.",
+   "about": "Creado en 2024 por la voluntaria y educadora Maddie Kirkwood para T.A.P.E. Los Angeles, este fanzine resume información clave sobre la conservación de VHS y VHS-C para el público. Proviene del proyecto más grande de la organización sin fines de lucro para documentar la historia de la cinta de video y apoyar los medios analógicos a través de la educación. T.A.P.E. tiene su sede en Echo Park, en Whammy! Analog Media, en Los Ángeles."
+  },
+  "pt": {
+   "description": "Um mini guia prático sobre a preservação de VHS e VHS-C criado por T.A.P.E. Los Angeles.",
+   "about": "Criado em 2024 pela voluntária e educadora Maddie Kirkwood para T.A.P.E. Los Angeles, este zine resume informações-chave sobre a preservação de VHS e VHS-C para o público. Ele vem do projeto maior da organização sem fins lucrativos para documentar a história da fita de vídeo e apoiar a mídia analógica por meio da educação. A T.A.P.E. está sediada em Echo Park, no Whammy! Analog Media, em Los Angeles."
+  },
+  "fr": {
+   "description": "Un petit guide pratique sur la conservation des formats VHS et VHS-C créé par T.A.P.E. Los Angeles.",
+   "about": "Créé en 2024 par la bénévole et éducatrice Maddie Kirkwood pour T.A.P.E. Los Angeles, ce fanzine résume les informations essentielles sur la conservation des VHS et VHS-C pour le grand public. Il s'inscrit dans le cadre d'un projet plus vaste de l'association à but non lucratif visant à documenter l'histoire de la bande vidéo et à soutenir les médias analogiques par l'éducation. T.A.P.E. est basé à Echo Park chez Whammy! Analog Media à Los Angeles."
+  },
+  "de": {
+   "description": "Ein praktischer Taschenratgeber zur Konservierung von VHS und VHS-C, erstellt von T.A.P.E. Los Angeles.",
+   "about": "Dieses Zine wurde 2024 von der Freiwilligen und Pädagogin Maddie Kirkwood für T.A.P.E. Los Angeles erstellt und fasst wichtige Informationen zur Konservierung von VHS und VHS-C für die Öffentlichkeit zusammen. Es stammt aus dem größeren Projekt der gemeinnützigen Organisation, die Geschichte des Videoband zu dokumentieren und analoge Medien durch Bildung zu unterstützen. T.A.P.E. hat seinen Sitz in Echo Park bei Whammy! Analog Media in Los Angeles."
+  },
+  "it": {
+   "description": "Una piccola guida pratica sulla conservazione di VHS e VHS-C creata da T.A.P.E. Los Angeles.",
+   "about": "Creato nel 2024 dalla volontaria ed educatrice Maddie Kirkwood per T.A.P.E. Los Angeles, questa zine riassume le informazioni chiave sulla conservazione di VHS e VHS-C per il pubblico. Proviene dal progetto più ampio dell'organizzazione no-profit per documentare la storia del nastro video e supportare i media analogici attraverso l'educazione. T.A.P.E. ha sede a Echo Park presso Whammy! Analog Media a Los Angeles."
+  },
+  "ja": {
+   "description": "T.A.P.E. Los Angelesが制作した、VHSおよびVHS-Cの保存に関する実用的なポケットガイド。",
+   "about": "ボランティアで教育者のマディ・カークウッドが2024年にT.A.P.E. Los Angelesのために制作したこのジンは、VHSとVHS-Cの保存に関する重要な情報を一般向けにまとめています。これは、ビデオテープの歴史を記録し、教育を通じてアナログメディアを支援するという非営利団体のより大きなプロジェクトの一環です。T.A.P.E.はロサンゼルスのエコー・パークにあるWhammy! Analog Mediaを拠点としています。"
+  },
+  "ar": {
+   "description": "دليل جيب عملي حول الحفاظ على أشرطة الفيديو VHS و VHS-C تم إنشاؤه بواسطة T.A.P.E. Los Angeles.",
+   "about": "تم إنشاؤه في عام 2024 بواسطة المتطوعة والتربوية مادي كيركوود لصالح T.A.P.E. Los Angeles، ويلخص هذا المنشور المعلومات الأساسية حول الحفاظ على أشرطة VHS و VHS-C للجمهور. وهو مستمد من المشروع الأكبر للمؤسسة غير الربحية توثيق تاريخ أشرطة الفيديو ودعم الوسائط التناظرية من خلال التعليم. يقع مقر T.A.P.E. في إيكو بارك في Whammy! Analog Media في لوس أنجلوس."
+  }
  }
 }
