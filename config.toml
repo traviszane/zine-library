@@ -96,6 +96,14 @@ institution_terms = [
 digitizers = ["HD LAB - CONICET", "HD LAB", "Internet Archive"]
 user_agent = "zine-library-collector/0.1 (+https://github.com/traviszane/zine-library; gemini-3.5-flash-lite)"
 
+[health]
+# `zines health` runs after every daily job and fails the run (GitHub then emails the owner) when:
+max_days_without_new_zines = 3  # no zine finished for this many days while the catalog has more
+min_requests_per_day = 50       # three days in a row under this many Gemini requests
+max_days_in_progress = 7        # a zine stays in progress longer than this
+max_failure_share = 0.4         # more than this share of the week's zines failed (3 or more)
+min_backlog = 30                # fewer than this many catalog entries left to process
+
 [publish]
 # Flags that don't hold a zine back (prefix match). The owner's choices, 2026-12-04:
 # - printed contact info (mailing addresses, band phone numbers) is normal in zines and already

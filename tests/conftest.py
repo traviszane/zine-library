@@ -195,7 +195,9 @@ class ScriptedGemini:
         self.fail_prompts = set(fail_prompts)
         self.untranslated_notes: set[str] = set()
         self.screen = {"hate": {"found": False, "reason": ""}, "right_wing": {"found": False, "reason": ""}}
-        self.short_translations = 0  # the next N translate replies stop after half the pages
+        self.short_translations = 0
+        self.blocked_pages: set[int] = set()  # read_pages batches containing these are "blocked"
+        self.overloaded = False  # every request raises RateLimitError  # the next N translate replies stop after half the pages
         self.calls: list[tuple[str, int]] = []  # (prompt_name, n_images)
         self.prompts: list[str] = []
 
@@ -204,8 +206,13 @@ class ScriptedGemini:
         self.prompts.append(prompt)
         if prompt_name in self.fail_prompts:
             return "not json at all"
+        if self.overloaded:
+            from zines.providers import RateLimitError
+            raise RateLimitError("503 UNAVAILABLE: high demand")
         if prompt_name == "read_pages":
             nums = [int(n) for n in re.search(r"They are pages ([\d, ]+)\s+of", prompt).group(1).split(",")]
+            if self.blocked_pages & set(nums):
+                raise ValueError("Gemini blocked the reply (block_reason=None, finish_reason=RECITATION)")
             return json.dumps({
                 "pages": [{"page": n, "text": f"p{n}: {self.page_text}"} for n in nums],
                 "language": "es", "is_zine": {"verdict": self.verdict, "reason": "test"},

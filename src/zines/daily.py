@@ -29,6 +29,7 @@ from .budget import Budget, CapReached, Ledger
 from .collect import append_jsonl, read_jsonl
 from .config import Config, load_config
 from .ia import IAClient, manifest_pages
+from .providers import RateLimitError
 
 ORIGIN_FIELDS = ("publisher", "collective", "city", "country", "year")
 
@@ -81,8 +82,11 @@ def translated(text: str, english: str, lang: str) -> bool:
     if not text or text == english.strip():
         return False
     if lang in NON_LATIN:
-        letters = [c for c in text if c.isalpha()]
-        if letters and sum(c.isascii() for c in letters) / len(letters) > 0.5:
+        # Count native-script characters against ASCII *words*, so a note full of English names
+        # and titles (one Chinese character vs. a whole Latin word) still counts as translated.
+        native = sum(1 for c in text if c.isalpha() and not c.isascii())
+        latin_words = len(re.findall(r"[A-Za-z]+", text))
+        if native < 4 or native < latin_words:
             return False
     return True
 
@@ -123,6 +127,14 @@ def screen_failures(result: dict) -> list[str]:
             for k in labels if result.get(k, {}).get("found")]
 
 
+def skipped_batch(nums: list[int], reason: str) -> dict:
+    """Stand-in for a page batch Gemini would not transcribe: no text, no opinions."""
+    return {"texts": {str(n): "" for n in nums}, "skipped": reason[-200:], "language": "",
+            "is_zine": {"verdict": "unsure", "reason": "pages not transcribed"}, "topics": [], "vibes": [],
+            "origin": {"publisher": "", "collective": "", "city": "", "country": "", "year": "", "evidence": []},
+            "facts": [], "content": {"explicit": False, "hateful": False, "personal_info": False, "notes": ""}}
+
+
 def _normalize_translation(tr: dict) -> dict:
     """Translation state is {"texts": {page: text}}. Older state kept {"parts", "done"}."""
     texts = tr.setdefault("texts", {})
@@ -159,6 +171,7 @@ class Job:
         self.targets = config.section("languages")["targets"]
         self.work_dir = config.path("work")
         self.library = config.path("library")
+        self.overloaded = 0  # Gemini "overloaded" errors this run
 
     # state
     def work_path(self, zid: str) -> Path:
@@ -182,7 +195,14 @@ class Job:
             w["requests_used"] = w.get("requests_used", 0) + (self.budget.used - before)
             self.save(w)
             raise
-        except Exception as exc:  # invalid JSON, schema mismatch, API error
+        except RateLimitError as exc:  # Gemini overloaded even after retries: not the zine's fault
+            w["requests_used"] = w.get("requests_used", 0) + (self.budget.used - before)
+            w.setdefault("transient_errors", []).append(f"{_now()} {step}: {str(exc)[:200]}")
+            self.overloaded += 1
+            self.save(w)
+            self.log(f"  {w['id']} {step}: Gemini overloaded, will retry next run")
+            return None
+        except Exception as exc:  # invalid JSON, schema mismatch, blocked reply, API error
             w["requests_used"] = w.get("requests_used", 0) + (self.budget.used - before)
             errs = w.setdefault("errors", {})
             errs.setdefault(step, []).append(f"{_now()} {type(exc).__name__}: {str(exc)[:300]}")
@@ -236,7 +256,20 @@ class Job:
                 "metadata": meta, "topics": self.cat["topics"], "vibes": self.cat["vibes"],
             }, "page_batch", images=images)
             if result is None:
-                return w["status"]
+                blocks = [e for e in w.get("errors", {}).get(f"read:{key}", []) if "blocked the reply" in e]
+                if len(blocks) < 2:
+                    return w["status"]
+                # Gemini refuses to transcribe these pages (e.g. a "recitation" block). Keep the
+                # zine: these pages show their scan with no text, the rest reads normally.
+                w["status"] = "reading"
+                w["batches"][key] = skipped_batch(nums, blocks[-1])
+                n_skipped = sum(1 for b in w["batches"].values() if b.get("skipped"))
+                if n_skipped * 2 > -(-len(pages) // size):
+                    w["status"] = "failed"
+                    self.save(w)
+                    return "failed"
+                self.save(w)
+                continue
             try:
                 result["texts"] = {str(n): t for n, t in _map_pages(nums, result.pop("pages")).items()}
             except ValueError as exc:
@@ -252,7 +285,7 @@ class Job:
         # 2. synthesis + grounding
         if w["synthesis"] is None:
             batches = [{k: b[k] for k in ("language", "is_zine", "topics", "vibes", "origin", "facts", "content")}
-                       for _, b in sorted(w["batches"].items(), key=lambda kv: int(kv[0]))]
+                       for _, b in sorted(w["batches"].items(), key=lambda kv: int(kv[0])) if not b.get("skipped")]
             joined = "\n\n".join(f"[page {i}]\n{t}" for i, t in enumerate(texts, 1))[:40000]
             hint = entry.get("original_language") or batches[0]["language"] if batches else ""
             result = self.call(w, "synthesize", "synthesize", {
@@ -551,6 +584,10 @@ def run(today: date | None = None, ia: IAClient | None = None, config: Config | 
         report["screened"] = job.screen_library()
         for item in queue:
             if budget.remaining == 0:
+                break
+            if job.overloaded >= 2:  # Gemini is having a bad day: keep the allowance for the next run
+                report["stopped"] = "Gemini overloaded"
+                log("stopped: Gemini overloaded; unfinished work is queued for the next run")
                 break
             w = item if "status" in item and "entry" in item else job.start(item)
             log(f"processing {w['id']} ({w['status']})")

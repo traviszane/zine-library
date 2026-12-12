@@ -1,7 +1,8 @@
 """Command line: zines <command>.
 
   zines collect            find and catalog zines on the Internet Archive
-  zines daily              read + translate up to 4 zines (Gemini, capped per day)
+  zines daily              read + translate zines until the daily Gemini cap
+  zines health             is the pipeline still producing zines? (exit 1 if not)
   zines summary [--base B] weekly pull request body for zines not yet on branch B
   zines build              build the static site + JSON feed into _site/
   zines serve [--port N]   serve _site/ locally
@@ -19,6 +20,7 @@ def main(argv: list[str] | None = None) -> int:
     sub = parser.add_subparsers(dest="cmd", required=True)
     sub.add_parser("collect")
     sub.add_parser("daily")
+    sub.add_parser("health")
     s = sub.add_parser("summary")
     s.add_argument("--base", default="origin/main")
     s.add_argument("--out")
@@ -38,6 +40,9 @@ def main(argv: list[str] | None = None) -> int:
         from . import daily
 
         print(json.dumps(daily.run(), indent=2, ensure_ascii=False))
+    elif args.cmd == "health":
+        from . import health
+        return health.main()
     elif args.cmd == "summary":
         from . import weekly
 

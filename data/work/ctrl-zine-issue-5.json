@@ -1,6 +1,6 @@
 {
  "id": "ctrl-zine-issue-5",
- "status": "failed",
+ "status": "translating",
  "started_at": "2026-12-07T03:59:59+00:00",
  "entry": {
   "id": "ctrl-zine-issue-5",
@@ -604,11 +604,13 @@
    "about": "Ctrl-ZINE 5호는 ZINEHEAD Press가 발행하고 2023년 3월 ~loghead가 엮은 협업 테크 진입니다. 스몰 웹을 기념하기 위해 Ctrl-c.club 커뮤니티에서 탄생했으며, bash 스크립트, RSS, finger 해킹에 관한 기사와 관리자 ~calamitous와의 인터뷰를 담고 있습니다."
   }
  },
- "errors": {
-  "notes": [
-   "2026-12-07T04:01:37+00:00 untranslated notes for ['ja', 'zh', 'ko']",
-   "2026-12-08T03:47:02+00:00 untranslated notes for ['zh']",
-   "2026-12-09T00:19:43+00:00 untranslated notes for ['zh']"
-  ]
- }
+ "past_errors": [
+  {
+   "notes": [
+    "2026-12-07T04:01:37+00:00 untranslated notes for ['ja', 'zh', 'ko']",
+    "2026-12-08T03:47:02+00:00 untranslated notes for ['zh']",
+    "2026-12-09T00:19:43+00:00 untranslated notes for ['zh']"
+   ]
+  }
+ ]
 }

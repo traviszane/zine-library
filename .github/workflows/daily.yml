@@ -56,6 +56,9 @@ jobs:
           git pull --rebase origin main
           git push origin HEAD:main
           echo "published=true" >> "$GITHUB_OUTPUT"
+      - name: Health check (fails the run, and GitHub emails the owner, if zines stop flowing)
+        if: ${{ always() }}
+        run: .venv/bin/zines health
       - name: Redeploy the site
         if: ${{ always() && steps.commit.outputs.published == 'true' }}
         env:

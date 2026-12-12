@@ -348,3 +348,43 @@ def test_failed_batched_translation_falls_back_to_one_language_per_request(proje
     assert record(project, "z1")["text"]["ar"][0].startswith("[Arabic]")
     requests = [p for p in gemini.prompts if p.startswith("Translate this independent zine")]
     assert len(requests) == 9  # after the failed batch (not recorded by the fake): one per language
+
+
+def test_cjk_note_full_of_english_names_counts_as_translated():
+    note = "Ctrl-ZINE Issue 5 是由 ZINEHEAD Press 出版、~loghead 于 2023 年 3 月编纂的科技小志，来自 Ctrl-c.club 社区。"
+    assert daily.translated(note, "Ctrl-ZINE Issue 5 is a tech zine.", "zh")
+    assert not daily.translated("Ctrl-ZINE Issue 5 is a tech zine from the Smol Web.", "x", "zh")
+
+
+def test_gemini_overload_does_not_fail_zines_and_ends_the_run(project, gemini, monkeypatch):
+    from zines import ai
+    monkeypatch.setattr(ai, "_sleep", lambda s: None)
+    write_config(project, provider="scripted", max_retries=0, base_delay=0, max_delay=0)
+    gemini.overloaded = True
+    ia = setup_zines(project, *[candidate(f"z{i}", pages=4) for i in range(5)])
+    for day in (1, 2, 3, 4):
+        report = run(ia, date(2026, 12, day))
+        assert report["stopped"] == "Gemini overloaded" and len(report["zines"]) == 2
+    statuses = {json.loads(p.read_text())["status"] for p in (project / "data/work").glob("*.json")}
+    assert statuses == {"reading"}  # never "failed" for an overload
+    gemini.overloaded = False
+    run(ia, date(2026, 12, 5))
+    assert (project / "library/zines/z0.json").exists() or (project / "library/zines/z1.json").exists()
+
+
+def test_pages_gemini_will_not_transcribe_are_skipped_not_fatal(project, gemini):
+    gemini.blocked_pages = {7}  # second batch of 18 pages (7-12)
+    ia = setup_zines(project, candidate("z1", pages=18))
+    run(ia, date(2026, 12, 1))
+    run(ia, date(2026, 12, 2))
+    z = record(project, "z1")
+    assert z["text"]["es"][6] == "" and z["text"]["es"][0].startswith("p1:") and z["text"]["es"][12].startswith("p13:")
+    assert z["review"]["approved"] is True
+
+
+def test_zine_mostly_blocked_fails(project, gemini):
+    gemini.blocked_pages = {1, 7}  # 2 of 3 batches
+    ia = setup_zines(project, candidate("z1", pages=18))
+    for day in (1, 2, 3):
+        run(ia, date(2026, 12, day))
+    assert json.loads((project / "data/work/z1.json").read_text())["status"] == "failed"

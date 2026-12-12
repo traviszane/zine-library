@@ -26,6 +26,7 @@ make test     # all tests, offline
 make collect  # search the Internet Archive -> data/catalog/ (incremental, polite)
 make daily    # read + translate until the daily cap, up to 10 zines (needs APP_PROVIDER=gemini; fake = dry run)
 make summary  # summary of zines added since a git ref (zines summary --base <ref>)
+.venv/bin/zines health  # is the pipeline still producing zines? (exit 1 + problems if not)
 make build    # site + JSON feed -> _site/
 make serve    # build, then serve _site/ at http://localhost:8000
 make preview  # local review: also shows held zines, marked
@@ -49,6 +50,7 @@ Real AI calls: `cp .env.example .env`, add `GEMINI_API_KEY`, then prefix a comma
 | `src/zines/geo.py` | Language and country normalization (pycountry) |
 | `src/zines/collect.py` | `zines collect`: search → license → non-zine filter → IIIF check → catalog |
 | `src/zines/daily.py` | `zines daily`: reading → synthesis + grounding → translation, with queue and cap |
+| `src/zines/health.py` | `zines health`: checks the pipeline after every daily run; fails the run (GitHub emails the owner) on a stall |
 | `src/zines/weekly.py` | Summary of zines added since a git ref (`zines summary`) |
 | `src/zines/library.py` | Published zines: per-language counts, shuffle, search |
 | `src/zines/site.py` | `zines build`: static site + JSON feed into `_site/` |
@@ -168,6 +170,22 @@ Page images for reading come from IIIF at `image_size`, or at `max` when the sca
 that box (IIIF answers HTTP 400 rather than upscale); on errors, `IAClient.image` falls back to
 `max`, then to the same file from archive.org's download service. A zine whose images fail in
 `max_fetch_failures` runs is marked failed so it stops taking a slot.
+
+## Failures and alerts
+
+- **Gemini overloaded** (503/429 after retries): not counted against the zine; the run stops after
+  two of these and keeps the allowance for the next run.
+- **Gemini refuses to transcribe a batch** ("blocked the reply", e.g. RECITATION or
+  PROHIBITED_CONTENT) twice: those pages are kept with no text (scan only) and the zine continues.
+  If more than half the batches are blocked, the zine fails.
+- **Other errors** (invalid JSON, untranslated notes, partial pages with nothing usable) count
+  toward `max_step_failures` per step; image downloads toward `max_fetch_failures`.
+- **`zines health`** runs at the end of every daily job (`[health]` in config.toml). It fails the run
+  when no zine finished in 3 days, requests stay under 50/day for 3 days, no run happened in 36
+  hours, a zine is in progress over 7 days, over 40% of the week's zines failed, or the catalog
+  backlog drops under 30. GitHub emails the owner about failed runs; the run summary lists the
+  problems. When it fires, read the summary, fix the cause, and reset affected
+  `data/work/<id>.json` files (`"status"` back to `reading`/`translating`).
 
 ## Branches and publishing
 
