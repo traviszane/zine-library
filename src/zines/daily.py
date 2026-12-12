@@ -321,7 +321,8 @@ class Job:
         orig = self.original_language(w)
         page_list = [{"page": i, "text": t} for i, t in enumerate(texts, 1)]
         blank = {p["page"] for p in page_list if not p["text"].strip()}
-        per_request = max(1, int(self.d.get("languages_per_request", 3)))
+        # A zine whose batched request failed falls back to one language per request.
+        per_request = max(1, int(w.get("languages_per_request") or self.d.get("languages_per_request", 3)))
         langs = [l for l in self.targets if l != orig]
         for lang in langs:
             _normalize_translation(w["translations"].setdefault(lang, {}))
@@ -342,6 +343,9 @@ class Job:
                 "pages": [p for p in page_list if p["page"] in part],
             }, "translation")
             if result is None:
+                if per_request > 1:
+                    w["languages_per_request"] = 1
+                    self.save(w)
                 return w["status"]
             progress = 0
             for item in result.get("translations", []):
@@ -358,6 +362,8 @@ class Job:
                 errs.append(f"{_now()} no usable pages for {group}")
                 if len(errs) >= int(self.d.get("max_step_failures", 3)):
                     w["status"] = "failed"
+                if per_request > 1:
+                    w["languages_per_request"] = 1
                 self.save(w)
                 return w["status"]
             asked = len(group) * len(part)

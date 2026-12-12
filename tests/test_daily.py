@@ -325,3 +325,26 @@ def test_zine_whose_images_never_download_stops_taking_a_slot(project, gemini):
     for day in range(1, 6):
         daily.run(today=date(2026, 12, day), ia=client, log=lambda *a: None)
     assert json.loads((project / "data/work/z1.json").read_text())["status"] == "failed"
+
+
+def test_failed_batched_translation_falls_back_to_one_language_per_request(project, gemini):
+    real = gemini.__class__.__call__
+    state = {"failed": False}
+
+    def flaky(self, prompt, **kw):
+        if kw["prompt_name"] == "translate" and not state["failed"]:
+            state["failed"] = True
+            return "not json"
+        return real(self, prompt, **kw)
+
+    import types
+    from zines.providers import PROVIDERS
+    PROVIDERS["scripted"] = types.MethodType(flaky, gemini)
+    ia = setup_zines(project, candidate("z1", pages=4))
+    run(ia)
+    w = json.loads((project / "data/work/z1.json").read_text())
+    assert w["languages_per_request"] == 1 and w["status"] == "translating"
+    run(ia, date(2026, 11, 30))
+    assert record(project, "z1")["text"]["ar"][0].startswith("[Arabic]")
+    requests = [p for p in gemini.prompts if p.startswith("Translate this independent zine")]
+    assert len(requests) == 9  # after the failed batch (not recorded by the fake): one per language
