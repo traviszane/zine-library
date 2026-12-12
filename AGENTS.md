@@ -154,14 +154,20 @@ Per zine, with state in `data/work/<id>.json`:
    `not_zine` → rejected before translation.
 2b. **Screen** (`screen`, text only): hate speech or right-wing politics → `excluded` before
    translation.
-3. **Translation** (`translate`): one request per target language except the original. The pages
-   are split into parts only when the estimated output (`chars / chars_per_token`) would exceed
-   `output_fill × max_output_tokens`.
+3. **Translation** (`translate`): `languages_per_request` (3) target languages per request, every
+   target except the original. Pages are split into parts only when the estimated output
+   (`chars / chars_per_token × languages`) would exceed `output_fill × max_output_tokens`. Partial
+   replies are kept; later requests ask only for the missing language/page pairs.
 4. The result goes to `library/zines/<id>.json`, with `flags`, `review.approved` (false when
    flagged) and `processing.screen`.
 
-A typical 20-page zine uses 4 + 1 + 1 + 1 + 9 = 16 requests (reading + synthesis + screen + notes +
-9 translations). Partial translation replies are kept; the missing pages become a new part.
+A typical 20-page zine uses 4 + 1 + 1 + 1 + 3 = 10 requests (reading + synthesis + screen + notes +
+3 translation requests), so the 100-request cap finishes about 8-10 zines a day.
+
+Page images for reading come from IIIF at `image_size`, or at `max` when the scan is smaller than
+that box (IIIF answers HTTP 400 rather than upscale); on errors, `IAClient.image` falls back to
+`max`, then to the same file from archive.org's download service. A zine whose images fail in
+`max_fetch_failures` runs is marked failed so it stops taking a slot.
 
 ## Branches and publishing
 

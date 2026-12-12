@@ -3,14 +3,24 @@
   "title": "Translation",
   "type": "object",
   "properties": {
-    "pages": {
+    "translations": {
       "type": "array",
       "items": {
         "type": "object",
-        "properties": {"page": {"type": "integer"}, "text": {"type": "string"}},
-        "required": ["page", "text"]
+        "properties": {
+          "language": {"type": "string"},
+          "pages": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {"page": {"type": "integer"}, "text": {"type": "string"}},
+              "required": ["page", "text"]
+            }
+          }
+        },
+        "required": ["language", "pages"]
       }
     }
   },
-  "required": ["pages"]
+  "required": ["translations"]
 }

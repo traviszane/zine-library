@@ -49,9 +49,11 @@
     document.querySelectorAll("[data-i18n]").forEach((n) => { n.textContent = t(n.dataset.i18n); });
     document.title = t("title");
   }
-  function iiif(service, px) {
+  // nativeW: the scan's own width. IIIF refuses to upscale (HTTP 400), so a scan narrower than
+  // the bucket is asked for at "max".
+  function iiif(service, px, nativeW) {
     const w = SIZES.find((s) => s >= px) || SIZES[SIZES.length - 1];
-    return `${service}/full/${w},/0/default.jpg`;
+    return nativeW && w >= nativeW ? `${service}/full/max/0/default.jpg` : `${service}/full/${w},/0/default.jpg`;
   }
   function targetPx(cssWidth) {
     const dpr = Math.min(window.devicePixelRatio || 1, 2);
@@ -68,21 +70,22 @@
     return `https://archive.org/download/${enc(parts[0])}/${enc(parts[1])}/${enc(parts.slice(2).join("/"))}&ext=jpg`;
   }
   // [url, delay before trying it (ms)]
-  function imageSources(service, px) {
+  function imageSources(service, px, nativeW) {
     const w = SIZES.find((s) => s >= px) || SIZES[SIZES.length - 1];
     const smaller = SIZES[Math.max(0, SIZES.indexOf(w) - 1)];
     const ia = archiveJpg(service);
+    const main = iiif(service, w, nativeW);
     return [
-      [iiif(service, w), 0], [ia, 0], [iiif(service, smaller), 1500],
-      [iiif(service, w) + "?retry=1", 4000], [ia && ia + "&retry=1", 8000],
-      [iiif(service, w) + "?retry=2", 15000], [ia && ia + "&retry=2", 25000],
+      [main, 0], [ia, 0], [iiif(service, smaller, nativeW), 1500],
+      [main + "?retry=1", 4000], [ia && ia + "&retry=1", 8000],
+      [main + "?retry=2", 15000], [ia && ia + "&retry=2", 25000],
     ].filter(([u]) => u);
   }
   // An <img> that walks through imageSources on errors. onStuck runs once the first two sources
   // fail (so a placeholder can show while retries continue); onLoad when an image arrives.
-  function sturdyImg(attrs, service, px, onStuck, onLoad) {
+  function sturdyImg(attrs, service, px, onStuck, onLoad, nativeW) {
     const img = el("img", attrs);
-    const srcs = imageSources(service, px);
+    const srcs = imageSources(service, px, nativeW);
     let i = 0, stuck = false, timer = null;
     const next = () => {
       if (i > 0 && !img.isConnected) return; // the reader moved on
@@ -260,7 +263,7 @@
       ["orig_lang", langName(z.original_language)], ["pages", `${z.page_count} ${t("pages")}`],
     ].filter(Boolean);
 
-    const coverImg = coverFor(z.pages[0].image, z.title, 220, "cover", "eager");
+    const coverImg = coverFor(z.pages[0].image, z.title, 220, "cover", "eager", z.pages[0].width);
     const header = el("header", { class: "zine-head" },
       el("div", { class: "cover-wrap tape" }, coverImg),
       el("div", { class: "zine-meta" },
@@ -298,10 +301,10 @@
 
   // A cover that never shows a broken image: a typeset paper cover waits underneath until the
   // scan arrives (and stays, if the scan never does).
-  function coverFor(service, title, cssWidth, cls, loading) {
+  function coverFor(service, title, cssWidth, cls, loading, nativeW) {
     const wrap = el("div", { class: "cover-box" }, el("span", { class: "cover-type", "aria-hidden": "true" }, title));
     const img = sturdyImg({ class: cls, alt: title, loading, decoding: "async" }, service, targetPx(cssWidth),
-      null, () => wrap.classList.add("loaded"));
+      null, () => wrap.classList.add("loaded"), nativeW);
     wrap.append(img);
     return wrap;
   }
@@ -350,7 +353,7 @@
           el("button", { class: "btn retry", onclick: (e) => { e.stopPropagation(); img.retry(); } }, "↻ ", t("retry")));
         holder.classList.add("stuck");
       },
-      () => holder.classList.remove("stuck"));
+      () => holder.classList.remove("stuck"), p.width);
     holder.append(img, note);
     return holder;
   }
@@ -402,7 +405,7 @@
     if (reader.mode === "text") return;
     const next = views()[reader.view + 1];
     if (!next) return;
-    next.forEach((n) => { const img = new Image(); img.decoding = "async"; img.src = iiif(reader.z.pages[n - 1].image, targetPx(cssWidth)); });
+    next.forEach((n) => { const img = new Image(); img.decoding = "async"; const p = reader.z.pages[n - 1]; img.src = iiif(p.image, targetPx(cssWidth), p.width); });
   }
   function attachSwipe(node) {
     let x0 = null, y0 = null;

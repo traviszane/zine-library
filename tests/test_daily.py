@@ -28,12 +28,13 @@ def test_full_zine_pages_topics_vibes_about_translations(project, gemini):
     ia = setup_zines(project, candidate("z1", pages=14))
     report = run(ia)
     z = record(project, "z1")
-    # 14 pages / 6 per batch = 3 reading requests, 1 synthesis, 1 notes, 9 translations (Spanish skipped)
+    # 14 pages / 6 per batch = 3 reading requests, 1 synthesis, 1 screen, 1 notes,
+    # 9 languages (Spanish skipped) / 3 per request = 3 translation requests
     names = [n for n, _ in gemini.calls]
-    assert names.count("read_pages") == 3 and names.count("synthesize") == 1 and names.count("translate") == 9
+    assert names.count("read_pages") == 3 and names.count("synthesize") == 1 and names.count("translate") == 3
     assert names.count("translate_notes") == 1
     assert [imgs for n, imgs in gemini.calls if n == "read_pages"] == [6, 6, 2]
-    assert report["requests_this_run"] == 15 == z["processing"]["requests_used"]
+    assert report["requests_this_run"] == 9 == z["processing"]["requests_used"]
     assert z["text"]["es"][0].startswith("p1: ") and len(z["text"]["es"]) == 14
     assert set(z["text"]) == {"es", "en", "pt", "fr", "de", "it", "ja", "zh", "ko", "ar"}
     assert z["text"]["ja"][3].startswith("[Japanese] p4:")
@@ -45,9 +46,11 @@ def test_full_zine_pages_topics_vibes_about_translations(project, gemini):
     assert z["city"] == "Rosario" and z["year"] == "1999"
     assert z["flags"] == [] and z["review"]["approved"] is True
     assert z["languages"] == sorted(["es", "en", "pt", "fr", "de", "it", "ja", "zh", "ko", "ar"])
-    # one language per translate request
+    # three languages per translate request, each language asked for once
     translate_prompts = [p for p in gemini.prompts if p.startswith("Translate this independent zine")]
-    assert len({p.split(" into ")[1].split(".")[0] for p in translate_prompts}) == 9
+    asked = [l["code"] for p in translate_prompts
+             for l in json.loads(p.split("Languages (code and name): ", 1)[1].split("\n", 1)[0])]
+    assert sorted(asked) == sorted(["en", "pt", "fr", "de", "it", "ja", "zh", "ko", "ar"])
 
 
 def test_grounding_blanks_guessed_fields(project, gemini):
@@ -109,13 +112,15 @@ def test_long_zine_is_split_to_fit_output_limit(project, gemini, monkeypatch):
     gemini.page_text = "x" * 900
     ia = setup_zines(project, candidate("long", pages=20))
     run(ia)
-    w = json.loads((project / "data/work/long.json").read_text())
-    parts = w["translations"]["en"]["parts"]
-    assert len(parts) > 1 and sorted(p for part in parts for p in part) == list(range(1, 21))
     z = record(project, "long")
     assert all(t.startswith("[English]") for t in z["text"]["en"]) and len(z["text"]["en"]) == 20
-    fr = [p for p in gemini.prompts if " into French." in p]
-    assert len(fr) == len(parts)
+    # each request's estimated output (3 languages) stays under output_fill x max_output_tokens
+    requests = [p for p in gemini.prompts if p.startswith("Translate this independent zine")]
+    assert len(requests) > 3
+    for p in requests:
+        langs = json.loads(p.split("Languages (code and name): ", 1)[1].split("\n", 1)[0])
+        pages = json.loads(p.split("Pages (JSON):\n", 1)[1].split("\n\nReturn JSON", 1)[0])
+        assert sum(len(x["text"]) + 40 for x in pages) / 2.5 * len(langs) <= 2000 * 0.75
 
 
 def test_untranslated_about_notes_are_retried_only_for_missing_languages(project, gemini):
@@ -153,23 +158,23 @@ def test_plan_parts_uses_output_fill(project):
 
 
 def test_daily_cap_stops_and_queues_then_resumes(project, gemini):
-    write_config(project, provider="scripted", cap=8)
+    write_config(project, provider="scripted", cap=6)
     ia = setup_zines(project, candidate("z1", pages=12))
     first = run(ia)
-    assert first["requests_this_run"] == 8 and "cap" in first["stopped"]
+    assert first["requests_this_run"] == 6 and "cap" in first["stopped"]
     assert first["queued"] == ["z1"]
     assert not (project / "library/zines/z1.json").exists()
     # Same day: nothing left in the allowance.
     again = run(ia)
     assert again["requests_this_run"] == 0
-    # Next day: resumes where it stopped (no re-reading), finishes (2 read + 1 synth + 1 screen + 1 notes + 9 translate = 14).
+    # Next day: resumes where it stopped (no re-reading), finishes (2 read + 1 synth + 1 screen + 1 notes + 3 translate = 8).
     nxt = run(ia, date(2026, 11, 30))
-    assert nxt["requests_this_run"] == 6
-    assert record(project, "z1")["processing"]["requests_used"] == 14
+    assert nxt["requests_this_run"] == 2
+    assert record(project, "z1")["processing"]["requests_used"] == 8
     usage = json.loads((project / "data/usage/requests.json").read_text())
-    assert usage == {"2026-11-29": 8, "2026-11-30": 6}
+    assert usage == {"2026-11-29": 6, "2026-11-30": 2}
     runs = (project / "data/usage/runs.jsonl").read_text().splitlines()
-    assert len(runs) == 3 and json.loads(runs[0])["requests_this_run"] == 8
+    assert len(runs) == 3 and json.loads(runs[0])["requests_this_run"] == 6
 
 
 def test_retries_count_toward_the_cap(project, gemini, monkeypatch):
@@ -221,9 +226,11 @@ def test_partial_translation_keeps_pages_and_queues_the_rest(project, gemini):
     report = run(ia)
     assert report["zines"][0]["status"] == "done"
     w = json.loads((project / "data/work/z1.json").read_text())
-    split = [tr["parts"] for tr in w["translations"].values() if len(tr["parts"]) > 1]
-    assert split == [[[1, 2, 3], [4, 5, 6]]]
     assert not w.get("errors")
+    # English came back with pages 1-3 only; it rides along with the next group for pages 4-6
+    requests = [p for p in gemini.prompts if p.startswith("Translate this independent zine")]
+    groups = [[l["code"] for l in json.loads(p.split("Languages (code and name): ", 1)[1].split("\n", 1)[0])] for p in requests]
+    assert groups == [["en", "pt", "fr"], ["en", "de", "it"], ["ja", "zh", "ko"], ["ar"]]
     text = record(project, "z1")["text"]
     assert len(text) == 10 and all(len(pages) == 6 and all(pages) for pages in text.values())
 
@@ -285,3 +292,36 @@ def test_finished_zines_without_a_screen_are_screened_and_hidden_if_they_fail(pr
     assert [z["id"] for z in library.published()] == ["ok"]
     bad = record(project, "bad")
     assert bad["review"]["approved"] is False and bad["flags"][-1].startswith("screen: right-wing politics")
+
+
+def test_small_scans_are_read_at_full_size(project):
+    job = daily.Job(load_config(), None, None)
+    assert job.image_size({"width": 80, "height": 95}) == "max"  # fits the test box (!100,100): IIIF won't upscale
+    assert job.image_size({"width": 2000, "height": 3000}) == "!100,100"
+
+
+def test_image_falls_back_to_full_size_then_archive_download():
+    from zines.ia import IAClient, archive_jpg
+
+    service = "https://iiif.archive.org/image/iiif/3/item%2FBook_jp2.zip%2FBook_jp2%2FBook_0001.jp2"
+    assert archive_jpg(service) == "https://archive.org/download/item/Book_jp2.zip/Book_jp2%2FBook_0001.jp2&ext=jpg"
+    asked = []
+
+    def fetch(url):
+        asked.append(url)
+        return (200, "image/jpeg", b"jpg") if url.startswith("https://archive.org/download/") else (400, "", b"")
+
+    client = IAClient(fetch, delay=0, sleep=lambda s: None, max_retries=0)
+    assert client.image(service, "!1400,1400") == (b"jpg", "image/jpeg")
+    assert [u.rsplit("/full/", 1)[-1] for u in asked[:2]] == ["!1400,1400/0/default.jpg", "max/0/default.jpg"]
+
+
+def test_zine_whose_images_never_download_stops_taking_a_slot(project, gemini):
+    from zines.ia import IAClient
+
+    ia = setup_zines(project, candidate("z1", pages=4))
+    client = IAClient(lambda url: (404, "", b"") if "default.jpg" in url or "download" in url else ia(url),
+                      delay=0, sleep=lambda s: None, max_retries=0)
+    for day in range(1, 6):
+        daily.run(today=date(2026, 12, day), ia=client, log=lambda *a: None)
+    assert json.loads((project / "data/work/z1.json").read_text())["status"] == "failed"

@@ -123,10 +123,20 @@ def screen_failures(result: dict) -> list[str]:
             for k in labels if result.get(k, {}).get("found")]
 
 
-def plan_parts(pages: list[dict], config: Config) -> list[list[int]]:
-    """Split pages so each part's estimated output fits the model's output limit."""
+def _normalize_translation(tr: dict) -> dict:
+    """Translation state is {"texts": {page: text}}. Older state kept {"parts", "done"}."""
+    texts = tr.setdefault("texts", {})
+    for part in (tr.pop("done", None) or {}).values():
+        texts.update(part.get("texts", {}))
+    tr.pop("parts", None)
+    return tr
+
+
+def plan_parts(pages: list[dict], config: Config, languages: int = 1) -> list[list[int]]:
+    """Split pages so each part's estimated output (for `languages` translations at once) fits
+    the model's output limit."""
     d = config.section("daily")
-    budget_tokens = config.max_output_tokens * float(d.get("output_fill", 0.75))
+    budget_tokens = config.max_output_tokens * float(d.get("output_fill", 0.75)) / max(1, languages)
     cpt = float(d.get("chars_per_token", 2.5))
     parts, current, size = [], [], 0.0
     for p in pages:
@@ -219,7 +229,7 @@ class Job:
             if key in w["batches"]:
                 continue
             chunk = pages[start:start + size]
-            images = [self.ia.image(p["image"], self.d.get("image_size", "!1400,1400")) for p in chunk]
+            images = [self.ia.image(p["image"], self.image_size(p)) for p in chunk]
             nums = [p["n"] for p in chunk]
             result = self.call(w, f"read:{key}", "read_pages", {
                 "page_count": len(chunk), "page_numbers": ", ".join(map(str, nums)), "total_pages": len(pages),
@@ -306,41 +316,54 @@ class Job:
                 return w["status"]
             self.save(w)
 
-        # 3b. page translation, one language per request
+        # 3b. page translation: several languages per request ([daily].languages_per_request).
+        # Partial replies are kept; the next request asks only for what is still missing.
         orig = self.original_language(w)
         page_list = [{"page": i, "text": t} for i, t in enumerate(texts, 1)]
-        for lang in self.targets:
-            if lang == orig:
-                continue
-            tr = w["translations"].setdefault(lang, {"parts": None, "done": {}})
-            if tr["parts"] is None:
-                tr["parts"] = plan_parts(page_list, self.config)
-            for i, part in enumerate(tr["parts"]):
-                if str(i) in tr["done"]:
+        blank = {p["page"] for p in page_list if not p["text"].strip()}
+        per_request = max(1, int(self.d.get("languages_per_request", 3)))
+        langs = [l for l in self.targets if l != orig]
+        for lang in langs:
+            _normalize_translation(w["translations"].setdefault(lang, {}))
+
+        def missing(lang: str) -> list[int]:
+            got = w["translations"][lang]["texts"]
+            return [p["page"] for p in page_list if p["page"] not in blank and str(p["page"]) not in got]
+
+        while todo := [l for l in langs if missing(l)]:
+            group = todo[:per_request]
+            wanted = sorted(set().union(*(missing(l) for l in group)))
+            part = plan_parts([p for p in page_list if p["page"] in wanted], self.config, len(group))[0]
+            step = f"translate:{group[0]}"
+            result = self.call(w, step, "translate", {
+                "source_language": geo.language_name(orig) if orig else "the original language",
+                "languages": [{"code": l, "name": geo.language_name(l)} for l in group],
+                "title": w["entry"]["title"],
+                "pages": [p for p in page_list if p["page"] in part],
+            }, "translation")
+            if result is None:
+                return w["status"]
+            progress = 0
+            for item in result.get("translations", []):
+                lang = geo.language_code(item.get("language", "")) or item.get("language", "")
+                if lang not in group:
                     continue
-                result = self.call(w, f"translate:{lang}:{i}", "translate", {
-                    "source_language": geo.language_name(orig) if orig else "the original language",
-                    "target_language": geo.language_name(lang), "title": w["entry"]["title"],
-                    "part": i + 1, "parts": len(tr["parts"]),
-                    "pages": [p for p in page_list if p["page"] in part],
-                }, "translation")
-                if result is None:
-                    return w["status"]
-                try:
-                    mapped = _map_pages(part, result["pages"])
-                except ValueError as exc:
-                    # A partial reply (the model stopped early): keep the pages it did translate and
-                    # queue the rest as a new, smaller part instead of throwing the work away.
-                    mapped = _returned_pages(part, result["pages"])
-                    if not mapped:
-                        w.setdefault("errors", {}).setdefault(f"translate:{lang}:{i}", []).append(str(exc))
-                        self.save(w)
-                        return w["status"]
-                    tr["parts"][i] = sorted(mapped)
-                    tr["parts"].append([n for n in part if n not in mapped])
-                    self.log(f"  {w['id']} translate:{lang}:{i}: kept {len(mapped)}/{len(part)} pages, rest queued")
-                tr["done"][str(i)] = {"texts": {str(k): v for k, v in mapped.items()}}
+                got = w["translations"][lang]["texts"]
+                for n, text in _returned_pages(part, item.get("pages", [])).items():
+                    if str(n) not in got:
+                        got[str(n)] = text
+                        progress += 1
+            if not progress:
+                errs = w.setdefault("errors", {}).setdefault(step, [])
+                errs.append(f"{_now()} no usable pages for {group}")
+                if len(errs) >= int(self.d.get("max_step_failures", 3)):
+                    w["status"] = "failed"
                 self.save(w)
+                return w["status"]
+            asked = len(group) * len(part)
+            if progress < asked:
+                self.log(f"  {w['id']} {step}: got {progress}/{asked} page translations, rest queued")
+            self.save(w)
 
         self.finish(w)
         return "done"
@@ -355,6 +378,16 @@ class Job:
         meta = w["entry"].get("original_language", "")
         model = geo.language_code((w.get("synthesis") or {}).get("original_language", ""))
         return meta or model
+
+    def image_size(self, page: dict) -> str:
+        """IIIF size for reading: the configured box, or "max" when the scan already fits inside it
+        (IIIF answers HTTP 400 rather than upscale)."""
+        size = self.d.get("image_size", "!1400,1400")
+        box = [int(n) for n in re.findall(r"\d+", size)]
+        w, h = page.get("width") or 0, page.get("height") or 0
+        if len(box) == 2 and w and h and w <= box[0] and h <= box[1]:
+            return "max"
+        return size
 
     def screen(self, w: dict, entry: dict, about: str, text: str) -> dict | None:
         meta = {k: entry.get(k) for k in ("title", "maker", "publisher", "subjects", "description_raw")}
@@ -435,10 +468,8 @@ class Job:
             description[orig] = syn.get("description_original") or ""
             about[orig] = syn["about_original"]
         for lang, tr in w["translations"].items():
-            merged: dict[int, str] = {}
-            for part in tr["done"].values():
-                merged.update({int(k): v for k, v in part["texts"].items()})
-            text[lang] = [merged.get(i, "") for i in range(1, len(texts) + 1)]
+            got = _normalize_translation(tr)["texts"]
+            text[lang] = [got.get(str(i), "") for i in range(1, len(texts) + 1)]
         origin = dict(syn["origin"])
         digitizers = {d.lower() for d in self.config.section("collect").get("digitizers", [])}
         if origin["publisher"].strip().lower() in digitizers:
@@ -522,7 +553,10 @@ def run(today: date | None = None, ia: IAClient | None = None, config: Config | 
             except CapReached:
                 raise
             except Exception as exc:  # e.g. the Internet Archive is briefly down: pause this zine only
-                w.setdefault("errors", {}).setdefault("fetch", []).append(f"{_now()} {type(exc).__name__}: {str(exc)[:300]}")
+                fetch = w.setdefault("errors", {}).setdefault("fetch", [])
+                fetch.append(f"{_now()} {type(exc).__name__}: {str(exc)[:300]}")
+                if len(fetch) >= int(job.d.get("max_fetch_failures", 5)):
+                    w["status"] = "failed"  # stop taking a slot in every run
                 job.save(w)
                 log(f"  {w['id']}: paused, {type(exc).__name__}: {str(exc)[:200]}")
                 status = w["status"]

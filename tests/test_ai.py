@@ -36,12 +36,12 @@ def test_fake_provider_text(project):
     assert ai.ask("hello", {"name": "world"}).strip() == "Hello from the fake provider!"
 
 
-TR = {"source_language": "Spanish", "target_language": "English", "title": "t", "part": 1, "parts": 1, "pages": []}
+TR = {"source_language": "Spanish", "languages": [{"code": "en", "name": "English"}], "title": "t", "pages": []}
 
 
 def test_fake_provider_json_validated(project):
     result = ai.ask("translate", TR, "translation")
-    assert result["pages"][1]["text"].startswith("Made in Rosario")
+    assert result["translations"][0]["pages"][1]["text"].startswith("Made in Rosario")
 
 
 def test_images_and_budget_reach_the_provider(project, monkeypatch):
@@ -74,26 +74,26 @@ def reply(monkeypatch):
     return box
 
 
-GOOD = {"pages": [{"page": 1, "text": "hi"}]}
+GOOD = {"translations": [{"language": "en", "pages": [{"page": 1, "text": "hi"}]}]}
 
 
 def test_valid_json_passes(project, reply):
     reply["text"] = json.dumps(GOOD)
-    assert ai.ask("translate", TR, "translation")["pages"][0]["text"] == "hi"
+    assert ai.ask("translate", TR, "translation")["translations"][0]["pages"][0]["text"] == "hi"
 
 
 def test_json_in_code_fence_is_accepted(project, reply):
     reply["text"] = "```json\n" + json.dumps(GOOD) + "\n```"
-    assert ai.ask("translate", TR, "translation")["pages"][0]["page"] == 1
+    assert ai.ask("translate", TR, "translation")["translations"][0]["pages"][0]["page"] == 1
 
 
 @pytest.mark.parametrize(
     "bad",
     [
-        {"page": []},  # missing field
-        {"pages": "x"},  # wrong type
-        {"pages": [{"page": "one", "text": "t"}]},  # wrong nested type
-        {"pages": [{"page": 1}]},  # missing nested field
+        {"translation": []},  # missing field
+        {"translations": "x"},  # wrong type
+        {"translations": [{"language": "en", "pages": [{"page": "one", "text": "t"}]}]},  # wrong nested type
+        {"translations": [{"language": "en", "pages": [{"page": 1}]}]},  # missing nested field
     ],
 )
 def test_invalid_json_rejected(project, reply, bad):

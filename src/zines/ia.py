@@ -103,12 +103,38 @@ class IAClient:
         return self.get_json(MANIFEST_URL.format(id=urllib.parse.quote(identifier)))
 
     def image(self, service: str, size: str = "!1400,1400") -> tuple[bytes, str]:
-        ctype, body = self.get(image_url(service, size))
-        return body, (ctype.split(";")[0] or "image/jpeg")
+        """A page image. Falls back to the full-size image (IIIF refuses to upscale scans smaller
+        than the requested box, with HTTP 400), then to the same file from archive.org's
+        download service."""
+        urls = [image_url(service, size)]
+        if size != "max":
+            urls.append(image_url(service, "max"))
+        if alt := archive_jpg(service):
+            urls.append(alt)
+        error: HTTPStatusError | None = None
+        for url in urls:
+            try:
+                ctype, body = self.get(url)
+                return body, (ctype.split(";")[0] if ctype and "retry-after" not in ctype else "") or "image/jpeg"
+            except HTTPStatusError as exc:
+                error = exc
+        raise error  # type: ignore[misc]
 
 
 def image_url(service: str, size: str) -> str:
     return f"{service}/full/{size}/0/default.jpg"
+
+
+def archive_jpg(service: str) -> str | None:
+    """The same page file from archive.org's download service, built from the IIIF image id
+    (<item>/<zip>/<file inside the zip>)."""
+    if "/iiif/3/" not in service:
+        return None
+    parts = urllib.parse.unquote(service.split("/iiif/3/", 1)[1]).split("/")
+    if len(parts) < 3:
+        return None
+    q = lambda s: urllib.parse.quote(s, safe="")
+    return f"https://archive.org/download/{q(parts[0])}/{q(parts[1])}/{q('/'.join(parts[2:]))}&ext=jpg"
 
 
 def manifest_pages(manifest: dict) -> list[dict]:

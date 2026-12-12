@@ -226,13 +226,17 @@ class ScriptedGemini:
         if prompt_name == "screen":
             return json.dumps(self.screen)
         if prompt_name == "translate":
-            target = re.search(r"into (.+?)\.\n", prompt).group(1)
+            langs = json.loads(prompt.split("Languages (code and name): ", 1)[1].split("\n", 1)[0])
             pages_json = prompt.split("Pages (JSON):\n", 1)[1].split("\n\nReturn JSON", 1)[0]
             pages = json.loads(pages_json)
-            if self.short_translations and len(pages) > 1:
-                self.short_translations -= 1
-                pages = pages[: len(pages) // 2]
-            return json.dumps({"pages": [{"page": p["page"], "text": f"[{target}] {p['text'][:20]}"} for p in pages]})
+            out = []
+            for i, l in enumerate(langs):
+                these = pages
+                if self.short_translations and len(pages) > 1 and i == 0:
+                    self.short_translations -= 1
+                    these = pages[: len(pages) // 2]
+                out.append({"language": l["code"], "pages": [{"page": p["page"], "text": f"[{l['name']}] {p['text'][:20]}"} for p in these]})
+            return json.dumps({"translations": out})
         if prompt_name == "translate_notes":
             langs = json.loads(prompt.split("Languages (code and name): ", 1)[1].split("\n", 1)[0])
             script = {"ja": ("日本語の説明", "日本語の紹介"), "zh": ("中文说明", "中文介绍"),
