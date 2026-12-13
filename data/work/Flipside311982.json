@@ -572,8 +572,8 @@
  },
  "synthesis": null,
  "translations": {},
- "requests_used": 10,
- "updated_at": "2026-12-13T05:14:37+00:00",
+ "requests_used": 14,
+ "updated_at": "2026-12-13T09:19:41+00:00",
  "past_errors": [
   {
    "read:1": [
@@ -587,5 +587,8 @@
   "read:1": [
    "2026-12-13T05:14:37+00:00 ValueError: Gemini blocked the reply (block_reason=None, finish_reason=RECITATION)"
   ]
- }
+ },
+ "transient_errors": [
+  "2026-12-13T09:19:41+00:00 read:1: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+ ]
 }

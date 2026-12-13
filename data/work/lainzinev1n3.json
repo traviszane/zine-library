@@ -413,14 +413,52 @@
    "height": 7016
   }
  ],
- "batches": {},
+ "batches": {
+  "0": {
+   "texts": {
+    "1": "",
+    "2": "",
+    "3": "",
+    "4": "",
+    "5": "",
+    "6": ""
+   },
+   "skipped": "2026-12-13T09:23:49+00:00 ValueError: Gemini blocked the reply (block_reason=None, finish_reason=RECITATION)",
+   "language": "",
+   "is_zine": {
+    "verdict": "unsure",
+    "reason": "pages not transcribed"
+   },
+   "topics": [],
+   "vibes": [],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "",
+    "evidence": []
+   },
+   "facts": [],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   }
+  }
+ },
  "synthesis": null,
  "translations": {},
- "requests_used": 1,
- "updated_at": "2026-12-13T05:41:06+00:00",
+ "requests_used": 6,
+ "updated_at": "2026-12-13T09:25:33+00:00",
  "errors": {
   "read:0": [
-   "2026-12-13T05:41:06+00:00 ValueError: Gemini blocked the reply (block_reason=None, finish_reason=RECITATION)"
+   "2026-12-13T05:41:06+00:00 ValueError: Gemini blocked the reply (block_reason=None, finish_reason=RECITATION)",
+   "2026-12-13T09:23:49+00:00 ValueError: Gemini blocked the reply (block_reason=None, finish_reason=RECITATION)"
   ]
- }
+ },
+ "transient_errors": [
+  "2026-12-13T09:25:33+00:00 read:1: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+ ]
 }
