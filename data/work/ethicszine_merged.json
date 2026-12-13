@@ -1,0 +1,409 @@
+{
+ "id": "ethicszine_merged",
+ "status": "done",
+ "started_at": "2026-12-13T05:38:10+00:00",
+ "entry": {
+  "id": "ethicszine_merged",
+  "title": "ethicszine_merged",
+  "maker": "CADS students",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "",
+  "language_raw": "english-handwritten",
+  "year": "2022",
+  "date_raw": "2022-05-13T00:00:00Z",
+  "license": {
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "code": "by",
+   "name": "CC BY 4.0",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/ethicszine_merged",
+  "manifest_url": "https://iiif.archive.org/iiif/3/ethicszine_merged/manifest.json",
+  "page_count": 10,
+  "subjects": [
+   "data",
+   "drafts",
+   "cobtent",
+   "ownership",
+   "licensing"
+  ],
+  "collections": [
+   "zines_inbox",
+   "zines",
+   "fav-j_boy",
+   "fav-wizardofduh"
+  ],
+  "description_raw": "A zine on drafts and the question of who owns your data, made for researchers. ",
+  "flags": [],
+  "collected_at": "2026-12-01T10:21:43+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/ethicszine_merged%2Fdraftsanddataownership_jp2.zip%2Fdraftsanddataownership_jp2%2Fdraftsanddataownership_0000.jp2",
+   "width": 2482,
+   "height": 3510
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/ethicszine_merged%2Fdraftsanddataownership_jp2.zip%2Fdraftsanddataownership_jp2%2Fdraftsanddataownership_0001.jp2",
+   "width": 2500,
+   "height": 3534
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/ethicszine_merged%2Fdraftsanddataownership_jp2.zip%2Fdraftsanddataownership_jp2%2Fdraftsanddataownership_0002.jp2",
+   "width": 2500,
+   "height": 3534
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/ethicszine_merged%2Fdraftsanddataownership_jp2.zip%2Fdraftsanddataownership_jp2%2Fdraftsanddataownership_0003.jp2",
+   "width": 2500,
+   "height": 3534
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/ethicszine_merged%2Fdraftsanddataownership_jp2.zip%2Fdraftsanddataownership_jp2%2Fdraftsanddataownership_0004.jp2",
+   "width": 2500,
+   "height": 3534
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/ethicszine_merged%2Fdraftsanddataownership_jp2.zip%2Fdraftsanddataownership_jp2%2Fdraftsanddataownership_0005.jp2",
+   "width": 2500,
+   "height": 3534
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/ethicszine_merged%2Fdraftsanddataownership_jp2.zip%2Fdraftsanddataownership_jp2%2Fdraftsanddataownership_0006.jp2",
+   "width": 2500,
+   "height": 3534
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/ethicszine_merged%2Fdraftsanddataownership_jp2.zip%2Fdraftsanddataownership_jp2%2Fdraftsanddataownership_0007.jp2",
+   "width": 2500,
+   "height": 3534
+  },
+  {
+   "n": 9,
+   "label": "8",
+   "image": "https://iiif.archive.org/image/iiif/3/ethicszine_merged%2Fdraftsanddataownership_jp2.zip%2Fdraftsanddataownership_jp2%2Fdraftsanddataownership_0008.jp2",
+   "width": 2500,
+   "height": 3534
+  },
+  {
+   "n": 10,
+   "label": "9",
+   "image": "https://iiif.archive.org/image/iiif/3/ethicszine_merged%2Fdraftsanddataownership_jp2.zip%2Fdraftsanddataownership_jp2%2Fdraftsanddataownership_0009.jp2",
+   "width": 2500,
+   "height": 3534
+  }
+ ],
+ "batches": {
+  "0": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is a self-published, DIY-style zine created by students about data privacy for researchers."
+   },
+   "topics": [
+    "Politics & DIY"
+   ],
+   "vibes": [
+    "urgent",
+    "defiant",
+    "earnest"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "CADS students",
+    "city": "",
+    "country": "",
+    "year": "2022",
+    "evidence": [
+     "metadata: 'maker: CADS students'",
+     "metadata: 'year: 2022'"
+    ]
+   },
+   "facts": [
+    "Page 1 lists the creators: Helene Stiesmark, Noela Streifeneder, and Zsofi Hercegh.",
+    "The metadata states it was made by CADS students in 2022."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "1": "READY TO GET DRAFTED? [upside down] DRAFTS OF DATA AND THE ISSUE OWNERSHIP [drawing of a military man with a G flag] HELENE STIESMARK NOELA STREIFENEDER ZSOFI HERCEGH",
+    "2": "To: theworldwideweb@email.com From: yourname@gmail.com Subject: Who owns my Data? If you've ever written an email, you're probably familiar with the concept of drafts. Maybe you've had to rethink your wording, prepare an email beforehand to add attachments to later or simply misclicked out of the \"compose email\" window; either way, whatever you've typed in so far gets saved as a draft for you to access later on. And since it hasn't been sent anywhere, you'd think the only person who can access it is you, right? Well... [drawing of a flag with a gun] here's the thing about DRAFTS...",
+    "3": "[drawing of soldier in the grass] DRAFTS Every researcher has them. Whether you're working on your monograph, writing articles, transcribing interviews, or piecing together an ethnographic description from your fieldnotes, chances are you're using one of the following programs to save your drafts: [icon] Google Docs [icon] Microsoft Word [icon] Grammarly but by uploading your data to these programs, how can you make sure your data stays yours?",
+    "4": "[stamp] DATA COLLECTION SERVICES ORDER TO READ TERMS AND CONDITIONS To: [redacted lines] July 18th 20XX SELECTIVE SERVICE NUMBERS 36 17 40 77 You are hereby directed to read the terms & conditions of the program you use to write your drafts. Yes, we know, it's annoying to read through roughly seventy pages of text that contains so much technical jargon it makes your head hurt. However, at least skim through to see if you can find the following terms: CONTENT OWNERSHIP vs. CONTENT LICENSING A lot of companies will use these interchangeably, but they DO NOT mean the same thing. While you, as a user of the program's services may retain \"ownership\" of your own content, given the choice of license you agree to in the terms of conditions, you may be giving away the right to: • resell • republish • rewrite • sub-license YOUR content, without the need of explicit approval. date & time your signature here",
+    "5": "\"the price of free (dom)\" [drawing of a tank] The truth of the matter is, that using any program that provides \"free\" services, automatically makes you, and whatever you produce, the product. Even if you decide to stop using the service or delete your account, providers like Google can continue to use the data you've provided. This makes it near impossible to ensure complete privacy over your content as soon as it has been uploaded to any programm using WiFi. [drawing of a flag] THIS DATA BELONGS TO US",
+    "6": "[drawing of a boot with 'PROS' label] • all you need is a device & access to the internet • central storage • better overview of data • less risk of data loss thanks to the \"autosave\" feature • convenient, quick & easy ACCESSABILITY [sic] PROS & CONS OF CLOUD SERVICES • weak security measure • no full privacy guarantee • possible no end-to-end encryption • possible to get locked out of your account/get restricted • haching [sic], data leakage [drawing of a boot with 'CONS' label]"
+   }
+  },
+  "1": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is a self-published, independently created educational zine on digital data privacy and ownership."
+   },
+   "topics": [
+    "Politics & DIY"
+   ],
+   "vibes": [
+    "urgent",
+    "earnest"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "CADS students",
+    "city": "",
+    "country": "",
+    "year": "2022",
+    "evidence": [
+     "metadata: 'maker': 'CADS students'",
+     "metadata: 'year': '2022'"
+    ]
+   },
+   "facts": [
+    "page 10: The work is licensed under a Creative Commons Attribution-NonCommercial 4.0 International License."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "7": "having learned all that, how CAN we PROTECT OUR DATA ? [drawing of tactical gear/backpack]",
+    "8": "There is no end-all solution BUT... here are some ideas: learn to encrypt our own data or pay for an encryption service use external harddrives and/or USB drives to store our data writing offline & saving files directly on your device use analog technology pay attention to terms of service & privacy policies; don't be lazy! [background of military camouflage]",
+    "9": "List of References Biersdorfer, J. D. 2017 Keeping Your Files Safe in Google's Cloud. New York Times. https://www.nytimes.com/2017/09/06/technology/personaltech/security-google-cloud.html, accessed on May 13 2022 Cloudian s.a. How You Can Maintain Secure Data Storage. Cloudian. https://cloudian.com/guides/data-protection/secure-data-storage/, accessed on May 12 2022 Donald 2018 Grammarly Review - User Content Ownership vs Licensing (or \"How You Got Owned\"). Essay: Scam. https://essayscam.org/forum/gt/grammarly-review-user-content-ownership-licensing-6266/, accessed on May 13 2022 Elkhatib, Yehia 2015 Explainer: where is 'the cloud' ... and who owns it?. The Conversation. https://theconversation.com/explainer-where-is-the-cloud-and-who-owns-it-51714#:~:text=The%20short%20answer%20is%20that%20to%20comply%20with%20legal%20regulations, accessed on May 13 2022",
+    "10": "Shelton, Martin 2019 Newsrooms, let's talk about Google Workspace. Freedom of the Press Foundation. https://freedom.press/training/blog/newsrooms-lets-talk-about-gsuite/, accessed May 12 2022 Winder, Davey 2012 Google Drive: The truth about data ownership. ITPro. https://www.itpro.co.uk/cloud/cloud-storage/364035/google-drive-the-truth-about-data-ownership, accessed on May 11 2022 This work is licensed under the Creative Commons Attribution-NonCommercial 4.0 International License. To view a copy of this license, visit http://creativecommons.org/licenses/by-nc/4.0/ or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA."
+   }
+  }
+ },
+ "synthesis": {
+  "is_zine": {
+   "verdict": "zine",
+   "reason": "It is a self-published, DIY-style zine created by students about data privacy for researchers."
+  },
+  "topics": [
+   "Politics & DIY"
+  ],
+  "vibes": [
+   "urgent",
+   "defiant",
+   "earnest"
+  ],
+  "origin": {
+   "publisher": "",
+   "collective": "CADS students",
+   "city": "",
+   "country": "",
+   "year": "2022"
+  },
+  "original_language": "en",
+  "description_en": "A zine on drafts and the question of who owns your data, made for researchers.",
+  "about_en": "This zine was created by CADS students in 2022. It explores drafts, data privacy, and the issue of ownership for researchers using cloud services.",
+  "description_original": "",
+  "about_original": "",
+  "ungrounded_dropped": []
+ },
+ "translations": {
+  "es": {
+   "texts": {
+    "1": "¿LISTO PARA EL ALISTAMIENTO? [del revés] BORRADORES DE DATOS Y LA PROPIEDAD DEL PROBLEMA [dibujo de un militar con una bandera con la G] HELENE STIESMARK NOELA STREIFENEDER ZSOFI HERCEGH",
+    "2": "Para: theworldwideweb@email.com De: tuNOMBRE@gmail.com Asunto: ¿De quién son mis datos? Si alguna vez has escrito un correo, probablemente estés familiarizado con el concepto de borradores. Tal vez has tenido que replantearte cómo redactar algo, preparar un correo de antemano para añadir archivos adjuntos más tarde o simplemente le diste sin querer a salir de la ventana de \"redactar correo\"; sea como sea, lo que sea que hayas escrito hasta el momento se guarda como borrador para que puedas acceder a él más tarde. Y como no se ha enviado a ninguna parte, pensarías que la única persona que puede acceder eres tú, ¿no? Bueno... [dibujo de una bandera con un arma] aquí está el problema con los BORRADORES...",
+    "3": "[dibujo de un soldado en la hierba] BORRADORES Todo investigador los tiene. Ya sea que estés trabajando en tu monografía, escribiendo artículos, transcribiendo entrevistas o armando una descripción etnográfica a partir de tus notas de campo, lo más probable es que estés usando uno de los siguientes programas para guardar tus borradores: [icon] Google Docs [icon] Microsoft Word [icon] Grammarly pero al subir tus datos a estos programas, ¿cómo puedes asegurarte de que tus datos sigan siendo tuyos?",
+    "4": "[sello] SERVICIOS DE RECOPILACIÓN DE DATOS ORDEN DE LEER LOS TÉRMINOS Y CONDICIONES Para: [líneas redactadas] 18 de julio de 20XX NÚMEROS DE SERVICIO SELECTIVO 36 17 40 77 Por la presente se le ordena leer los términos y condiciones del programa que utiliza para escribir sus borradores. Sí, ya sabemos que es un rollo leer unas setenta páginas de texto que contienen tanta jerga técnica que te duele la cabeza. Sin embargo, al menos échale un vistazo rápido para ver si encuentras los siguientes términos: PROPIEDAD DE CONTENIDO vs. LICENCIAMIENTO DE CONTENIDO Muchas empresas usan esto de forma indistinta, pero NO significan lo mismo. Aunque tú, como usuario de los servicios del programa, puedas conservar la \"propiedad\" de tu propio contenido, dada la opción de licencia que aceptas en los términos y condiciones, podrías estar regalando el derecho a: • revender • reeditar • reescribir • sublicenciar TU contenido, sin necesidad de autorización explícita. fecha y hora firma aquí",
+    "5": "\"el precio de la libertad\" [dibujo de un tanque] La pura verdad es que usar cualquier programa que ofrezca servicios \"gratis\" te convierte automáticamente a ti, y a lo que sea que produzcas, en el producto. Incluso si decides dejar de usar el servicio o borras tu cuenta, proveedores como Google pueden seguir usando los datos que has proporcionado. Esto hace que sea casi imposible garantizar una privacidad total sobre tu contenido tan pronto como se haya subido a cualquier programa que use WiFi. [dibujo de una bandera] ESTOS DATOS NOS PERTENECEN",
+    "6": "[dibujo de una bota con la etiqueta 'PROS'] • todo lo que necesitas es un dispositivo y acceso a internet • almacenamiento central • mejor panorama de los datos • menor riesgo de pérdida de datos gracias a la función de \"autoguardado\" • ACCESIBILIDAD cómoda, rápida y fácil [sic] PROS Y CONTRAS DE LOS SERVICIOS EN LA NUBE • medida de seguridad débil • sin garantía de privacidad total • posible falta de cifrado de extremo a extremo • posibilidad de que te bloqueen la cuenta o te la restrinjan • haching [sic], filtración de datos [dibujo de una bota con la etiqueta 'CONTRAS']",
+    "7": "habiendo aprendido todo eso, ¿CÓMO PODEMOS PROTEGER NUESTROS DATOS? [dibujo de equipo táctico/mochila]",
+    "8": "No hay una solución definitiva PERO... aquí van algunas ideas: aprender a cifrar nuestros propios datos o pagar por un servicio de cifrado usar discos duros externos y/o memorias USB para almacenar nuestros datos escribir offline y guardar los archivos directamente en tu dispositivo usar tecnología analógica prestar atención a los términos de servicio y políticas de privacidad; ¡no seas flojo! [fondo de camuflaje militar]",
+    "9": "Lista de referencias Biersdorfer, J. D. 2017 Keeping Your Files Safe in Google's Cloud. New York Times. https://www.nytimes.com/2017/09/06/technology/personaltech/security-google-cloud.html, consultado el 13 de mayo de 2022 Cloudian s.a. How You Can Maintain Secure Data Storage. Cloudian. https://cloudian.com/guides/data-protection/secure-data-storage/, consultado el 12 de mayo de 2022 Donald 2018 Grammarly Review - User Content Ownership vs Licensing (or \"How You Got Owned\"). Essay: Scam. https://essayscam.org/forum/gt/grammarly-review-user-content-ownership-licensing-6266/, consultado el 13 de mayo de 2022 Elkhatib, Yehia 2015 Explainer: where is 'the cloud' ... and who owns it?. The Conversation. https://theconversation.com/explainer-where-is-the-cloud-and-who-owns-it-51714#:~:text=The%20short%20answer%20is%20that%20to%20comply%20with%20legal%20regulations, consultado el 13 de mayo de 2022",
+    "10": "Shelton, Martin 2019 Newsrooms, let's talk about Google Workspace. Freedom of the Press Foundation. https://freedom.press/training/blog/newsrooms-lets-talk-about-gsuite/, consultado el 12 de mayo de 2022 Winder, Davey 2012 Google Drive: The truth about data ownership. ITPro. https://www.itpro.co.uk/cloud/cloud-storage/364035/google-drive-the-truth-about-data-ownership, consultado el 11 de mayo de 2022 Este trabajo cuenta con la licencia Creative Commons Atribución-NoComercial 4.0 Internacional. Para ver una copia de esta licencia, visita http://creativecommons.org/licenses/by-nc/4.0/ o envía una carta a Creative Commons, PO Box 1866, Mountain View, CA 94042, USA."
+   }
+  },
+  "pt": {
+   "texts": {
+    "1": "PRONTO PARA SER CONVOCADO? [de cabeça para baixo] RASCUNHOS DE DADOS E A TITULARIDADE DO PROBLEMA [desenho de um homem militar com uma bandeira com a letra G] HELENE STIESMARK NOELA STREIFENEDER ZSOFI HERCEGH",
+    "2": "Para: theworldwideweb@email.com De: seunome@gmail.com Assunto: De quem são os meus dados? Se você já escreveu um e-mail, provavelmente está familiarizado com o conceito de rascunhos. Talvez você tenha tido que repensar o texto, preparar um e-mail com antecedência para adicionar anexos depois ou simplesmente clicou sem querer fora da janela de \"escrever e-mail\"; de qualquer forma, tudo o que você digitou até agora é salvo como um rascunho para você acessar mais tarde. E como ele não foi enviado para lugar nenhum, você pensaria que a única pessoa que pode acessá-lo é você, certo? Bem... [desenho de uma bandeira com uma arma] aqui está o problema com os RASCUNHOS...",
+    "3": "[desenho de soldado na grama] RASCUNHOS Todo pesquisador tem os seus. Quer você esteja trabalhando na sua monografia, escrevendo artigos, transcrevendo entrevistas ou juntando uma descrição etnográfica a partir das suas notas de campo, é bem provável que esteja usando um dos seguintes programas para salvar seus rascunhos: [icon] Google Docs [icon] Microsoft Word [icon] Grammarly mas ao carregar seus dados nesses programas, como você pode garantir que seus dados continuem sendo seus?",
+    "4": "[carimbo] SERVIÇOS DE COLETA DE DADOS ORDEM PARA LER OS TERMOS E CONDIÇÕES Para: [linhas tarjadas] 18 de julho de 20XX NÚMEROS DE SERVIÇO MILITAR OBRIGATÓRIO 36 17 40 77 Você é por meio deste instruído a ler os termos e condições do programa que usa para escrever seus rascunhos. Sim, nós sabemos, é um saco ler cerca de setenta páginas de texto que contêm tanto jargão técnico que faz sua cabeça doer. No entanto, dê pelo menos uma olhada rápida para ver se consegue encontrar os seguintes termos: PROPRIEDADE DE CONTEÚDO vs. LICENCIAMENTO DE CONTEÚDO Muitas empresas usam isso de forma intercambiável, mas ELAS NÃO significam a mesma coisa. Embora você, como usuário dos serviços do programa, possa reter a \"propriedade\" do seu próprio conteúdo, dada a opção de licença com a qual você concorda nos termos e condições, você pode estar abrindo mão do direito de: • revender • republicar • reescrever • sublicenciar O SEU conteúdo, sem a necessidade de aprovação explícita. data e hora sua assinatura aqui",
+    "5": "\"o preço da liberdade\" [desenho de um tanque] A verdade é que usar qualquer programa que ofereça serviços \"gratuitos\" transforma automaticamente você, e o que quer que você produza, no produto. Mesmo que você decida parar de usar o serviço ou delete sua conta, provedores como Google podem continuar usando os dados que você forneceu. Isso torna quase impossível garantir total privacidade sobre o seu conteúdo assim que ele é carregado em qualquer programa que use Wi-Fi. [desenho de uma bandeira] ESTES DADOS PERTENCEM A NÓS",
+    "6": "[desenho de uma bota com o selo 'PRÓS'] • tudo o que você precisa é de um dispositivo e acesso à internet • armazenamento central • melhor panorama dos dados • menor risco de perda de dados graças ao recurso de \"salvamento automático\" • ACESSIBILIDADE conveniente, rápida e fácil [sic] PRÓS E CONTRAS DOS SERVIÇOS DE NUVEM • medida de segurança fraca • sem garantia de total privacidade • possível ausência de criptografia ponta a ponta • possibilidade de ser bloqueado da sua conta / ter o acesso restrito • haching [sic], vazamento de dados [desenho de uma bota com o selo 'CONTRAS']",
+    "7": "tendo aprendido tudo isso, como PODEMOS PROTEGER NOSSOS DADOS? [desenho de equipamento tático/mochila]",
+    "8": "Não existe uma solução definitiva MAS... aqui estão algumas ideias: aprender a criptografar nossos próprios dados ou pagar por um serviço de criptografia usar discos rígidos externos e/ou unidades USB para armazenar nossos dados escrever offline e salvar arquivos diretamente no seu dispositivo usar tecnologia analógica prestar atenção aos termos de serviço e políticas de privacidade; não seja preguiçoso! [fundo de camuflagem militar]",
+    "9": "Lista de Referências Biersdorfer, J. D. 2017 Keeping Your Files Safe in Google's Cloud. New York Times. https://www.nytimes.com/2017/09/06/technology/personaltech/security-google-cloud.html, acessado em 13 de maio de 2022 Cloudian s.a. How You Can Maintain Secure Data Storage. Cloudian. https://cloudian.com/guides/data-protection/secure-data-storage/, acessado em 12 de maio de 2022 Donald 2018 Grammarly Review - User Content Ownership vs Licensing (or \"How You Got Owned\"). Essay: Scam. https://essayscam.org/forum/gt/grammarly-review-user-content-ownership-licensing-6266/, acessado em 13 de maio de 2022 Elkhatib, Yehia 2015 Explainer: where is 'the cloud' ... and who owns it?. The Conversation. https://theconversation.com/explainer-where-is-the-cloud-and-who-owns-it-51714#:~:text=The%20short%20answer%20is%20that%20to%20comply%20with%20legal%20regulations, acessado em 13 de maio de 2022",
+    "10": "Shelton, Martin 2019 Newsrooms, let's talk about Google Workspace. Freedom of the Press Foundation. https://freedom.press/training/blog/newsrooms-lets-talk-about-gsuite/, acessado em 12 de maio de 2022 Winder, Davey 2012 Google Drive: The truth about data ownership. ITPro. https://www.itpro.co.uk/cloud/cloud-storage/364035/google-drive-the-truth-about-data-ownership, acessado em 11 de maio de 2022 Este trabalho está licenciado sob a Licença Creative Commons Atribuição-NãoComercial 4.0 Internacional. Para ver uma cópia desta licença, visite http://creativecommons.org/licenses/by-nc/4.0/ ou envie uma carta para Creative Commons, PO Box 1866, Mountain View, CA 94042, EUA."
+   }
+  },
+  "fr": {
+   "texts": {
+    "1": "PRÊT À ÊTRE INCORPORÉ ? [à l'envers] BROUILLONS DE DONNÉES ET PROPRIÉTÉ DU PROBLÈME [dessin d'un militaire avec un drapeau arborant un G] HELENE STIESMARK NOELA STREIFENEDER ZSOFI HERCEGH",
+    "2": "À : theworldwideweb@email.com De : votrenom@gmail.com Objet : À qui appartiennent mes données ? Si vous avez déjà écrit un e-mail, vous connaissez probablement le concept des brouillons. Peut-être avez-vous dû repenser votre formulation, préparer un e-mail à l'avance pour y ajouter des pièces jointes plus tard ou tout simplement cliqué par mégarde hors de la fenêtre « rédiger un e-mail » ; dans tous les cas, tout ce que vous avez tapé jusque-là est enregistré comme brouillon pour que vous puissiez y accéder plus tard. Et comme ça n'a été envoyé nulle part, vous vousisseriez que la seule personne qui peut y accéder, c'est vous, non ? Eh bien... [dessin d'un drapeau avec une arme] voici le problème avec les BROUILLONS...",
+    "3": "[dessin d'un soldat dans l'herbe] BROUILLONS Tous les chercheurs en ont. Que vous bossiez sur votre monographie, écriviez des articles, transcribiez des entretiens ou assembliez une description ethnographique à partir de vos carnets de terrain, il y a fort à parier que vous utilisez l'un des programmes suivants pour enregistrer vos brouillons : [icon] Google Docs [icon] Microsoft Word [icon] Grammarly mais en téléversant vos données sur ces programmes, comment pouvez-vous vous assurer que vos données restent les vôtres ?",
+    "4": "[tampon] SERVICES DE COLLECTE DE DONNÉES ORDRE DE LIRE LES TERMES ET CONDITIONS À : [lignes charcutées] 18 juillet 20XX NUMÉROS DE SÉLECTION MILITAIRE 36 17 40 77 Il vous est ordonné par la présente de lire les termes et conditions du programme que vous utilisez pour rédiger vos brouillons. Oui, on sait, c'en est chiant de lire environ soixante-dix pages de texte truffées de jargon technique au point de vous donner mal à la tête. Cependant, jetez-y au moins un coup d'œil rapide pour voir si vous y trouvez les termes suivants : PROPRIÉTÉ DU CONTENU vs. LICENCE DE CONTENU Pas mal d'entreprises utilisent ces termes de manière interchangeable, mais ils NE VEULENT PAS dire la même chose. Bien que vous, en tant qu'utilisateur des services du programme, puissiez conserver la « propriété » de votre propre contenu, compte tenu du choix de licence que vous acceptez dans les conditions générales, vous cédez peut-être le droit de : • revendre • republier • réécrire • sous-licencier VOTRE contenu, sans avoir besoin d'une approbation explicite. date et heure votre signature ici",
+    "5": "« le prix de la liberté » [dessin d'un char d'assaut] La vérité toute bête, c'est que l'utilisation de n'importe quel programme fournissant des services « gratuits » fait automatiquement de vous, et de tout ce que vous produisez, le produit. Même si vous décidez d'arrêter d'utiliser le service ou de supprimer votre compte, des fournisseurs comme Google peuvent continuer à utiliser les données que vous avez fournies. Cela rend presque impossible la garantie d'une confidentialité totale sur votre contenu dès qu'il a été téléchargé sur n'importe quel programme utilisant le Wi-Fi. [dessin d'un drapeau] CES DONNÉES NOUS APPARTTIENNENT",
+    "6": "[dessin d'une bottine avec l'étiquette 'POUR'] • tout ce dont vous avez besoin, c'est d'un appareil et d'un accès à Internet • stockage central • meilleure vue d'ensemble des données • moindre risque de perte de données grâce à la fonction de « sauvegarde automatique » • ACCESSIBILITÉ pratique, rapide et facile [sic] POUR ET CONTRE DES SERVICES CLOUD • mesure de sécurité faible • aucune garantie de confidentialité totale • absence potentielle de chiffrement de bout en bout • risque d'être bloqué de votre compte ou d'en voir l'accès restreint • haching [sic], fuite de données [dessin d'une bottine avec l'étiquette 'CONTRE']",
+    "7": "après avoir appris tout ça, COMMENT POUVONS-NOUS PROTÉGER NOS DONNÉES ? [dessin d'équipement tactique / sac à dos]",
+    "8": "Il n'y a pas de solution miracle MAIS... voici quelques idées : apprendre à chiffrer nos propres données ou payer pour un service de chiffrement utiliser des disques durs externes et/ou des clés USB pour stocker nos données écrire hors ligne et enregistrer les fichiers directement sur votre appareil utiliser une technologie analogique prêter attention aux conditions d'utilisation et aux politiques de confidentialité ; ne soyez pas feignants ! [fond de camouflage militaire]",
+    "9": "Liste de références Biersdorfer, J. D. 2017 Keeping Your Files Safe in Google's Cloud. New York Times. https://www.nytimes.com/2017/09/06/technology/personaltech/security-google-cloud.html, consulté le 13 mai 2022 Cloudian s.a. How You Can Maintain Secure Data Storage. Cloudian. https://cloudian.com/guides/data-protection/secure-data-storage/, consulté le 12 mai 2022 Donald 2018 Grammarly Review - User Content Ownership vs Licensing (or \"How You Got Owned\"). Essay: Scam. https://essayscam.org/forum/gt/grammarly-review-user-content-ownership-licensing-6266/, consulté le 13 mai 2022 Elkhatib, Yehia 2015 Explainer: where is 'the cloud' ... and who owns it?. The Conversation. https://theconversation.com/explainer-where-is-the-cloud-and-who-owns-it-51714#:~:text=The%20short%20answer%20is%20that%20to%20comply%20with%20legal%20regulations, consulté le 13 mai 2022",
+    "10": "Shelton, Martin 2019 Newsrooms, let's talk about Google Workspace. Freedom of the Press Foundation. https://freedom.press/training/blog/newsrooms-lets-talk-about-gsuite/, consulté le 12 mai 2022 Winder, Davey 2012 Google Drive: The truth about data ownership. ITPro. https://www.itpro.co.uk/cloud/cloud-storage/364035/google-drive-the-truth-about-data-ownership, consulté le 11 mai 2022 Ce travail est sous licence Creative Commons Attribution - Pas d'Utilisation Commerciale 4.0 International. Pour voir une copie de cette licence, visitez http://creativecommons.org/licenses/by-nc/4.0/ ou envoyez une lettre à Creative Commons, PO Box 1866, Mountain View, CA 94042, USA."
+   }
+  },
+  "de": {
+   "texts": {
+    "1": "BEREIT ZUR EINBERUFUNG? [auf dem Kopf stehend] ENTWÜRFE VON DATEN UND DIE THEMENHOHEIT [Zeichnung eines Militärs mit einer G-Flagge] HELENE STIESMARK NOELA STREIFENEDER ZSOFI HERCEGH",
+    "2": "An: theworldwideweb@email.com Von: yourname@gmail.com Betreff: Wem gehören meine Daten? Wenn du jemals eine E-Mail geschrieben hast, ist dir das Konzept von Entwürfen wahrscheinlich vertraut. Vielleicht musstest du deine Wortwahl überdenken, eine E-Mail im Voraus vorbereiten, um später Anhänge hinzuzufügen, oder du hast einfach aus Versehen das \"E-Mail verfassen\"-Fenster weggeklickt; so oder so, alles, was du bisher getippt hast, wird als Entwurf gespeichert, damit du später darauf zugreifen kannst. Und da es nirgendwohin gesendet wurde, würdest du denken, die einzige Person, die darauf zugreifen kann, bist du, oder? Tja... [Zeichnung einer Flagge mit einer Waffe] hier ist die Sache mit ENTWÜRFEN...",
+    "3": "[Zeichnung eines Soldaten im Gras] ENTWÜRFE Jede Forscherin und jeder Forscher hat sie. Egal ob du an deiner Monographie arbeitest, Artikel schreibst, Interviews transkribierst oder eine ethnografische Beschreibung aus deinen Feldnotizen zusammenstückelst, die Chancen stehen gut, dass du eines der folgenden Programme nutzt, um deine Entwürfe zu speichern: [Symbol] Google Docs [Symbol] Microsoft Word [Symbol] Grammarly aber wie kannst du, indem du deine Daten in diese Programme hochlädst, sicherstellen, dass deine Daten deine bleiben?",
+    "4": "[Stempel] DATENERFASSUNGSDIENSTE BEFEHL ZUM LESEN DER GESCHÄFTSBEDINGUNGEN An: [geschwärzte Zeilen] 18. Juli 20XX MUSTERUNGSLISTEN NUMMERN 36 17 40 77 Hiermit wirst du angewiesen, die Geschäftsbedingungen des Programms zu lesen, das du zum Schreiben deiner Entwürfe verwendest. Ja, wir wissen, es ist nervig, sich durch ungefähr siebzig Seiten Text zu wälzen, die so viel Fachchargon enthalten, dass dir der Kopf brummt. Blättere jedoch zumindest mal durch, um zu sehen, ob du die folgenden Begriffe finden kannst: INHALTSEIGENTUM vs. INHALTSLIZENZIERUNG Viele Unternehmen verwenden diese austauschbar, aber sie bedeuten NICHT dasselbe. Während du als Nutzer der Programmdienste das \"Eigentum\" an deinen eigenen Inhalten behältst, gibst du, je nach Lizenzwahl, der du in den Geschäftsbedingungen zustimmst, möglicherweise das Recht ab: • deine Inhalte weiterzuverkaufen • neu zu veröffentlichen • umzuschreiben • unterzulizenzieren, und zwar ohne die Notwendigkeit ausdrücklicher Genehmigung. Datum & Uhrzeit deine Unterschrift hier",
+    "5": "\"der Preis der Freiheit\" [Zeichnung eines Panzers] Die nackte Wahrheit ist, dass die Nutzung jedes Programms, das \"kostenlose\" Dienste anbietet, dich und alles, was du produzierst, automatisch zum Produkt macht. Selbst wenn du beschließt, den Dienst nicht mehr zu nutzen oder dein Konto zu löschen, können Anbieter wie Google die von dir bereitgestellten Daten weiterhin nutzen. Das macht es nahezu unmöglich, vollständige Privatsphäre über deine Inhalte zu gewährleisten, sobald sie in ein Programm hochgeladen wurden, das WLAN nutzt. [Zeichnung einer Flagge] DIESE DATEN GEHÖREN UNS",
+    "6": "[Zeichnung eines Stiefels mit der Aufschrift 'VORTEILE'] • alles was du brauchst ist ein Gerät & Internetzugang • zentrale Speicherung • bessere Übersicht über Daten • geringeres Risiko von Datenverlust dank der \"Auto-Speichern\"-Funktion • bequemer, schneller & einfacher ZUGANG [sic] VOR- UND NACHTEILE VON CLOUD-DIENSTEN • schwache Sicherheitsmaßnahme • keine vollständige Privatsphäre-Garantie • eventuell keine Ende-zu-Ende-Verschlüsselung • Möglichkeit, aus dem Konto ausgesperrt zu werden / eingeschränkt zu werden • Hacking [sic], Datenleck [Zeichnung eines Stiefels mit der Aufschrift 'NACHTEILE']",
+    "7": "nachdem wir das alles gelernt haben, WIE KÖNNEN wir UNSERE DATEN SCHÜTZEN? [Zeichnung von taktischer Ausrüstung/Rucksack]",
+    "8": "Es gibt keine absolute Lösung ABER... hier sind ein paar Ideen: lerne unsere eigenen Daten zu verschlüsseln oder zahle für einen Verschlüsselungsdienst nutze externe Festplatten und/oder USB-Sticks, um unsere Daten zu speichern offline schreiben & Dateien direkt auf deinem Gerät speichern analoge Technologie nutzen auf Nutzungsbedingungen & Datenschutzrichtlinien achten; sei nicht faul! [Hintergrund aus Militärtarnung]",
+    "9": "Literaturverzeichnis Biersdorfer, J. D. 2017 Keeping Your Files Safe in Google's Cloud. New York Times. https://www.nytimes.com/2017/09/06/technology/personaltech/security-google-cloud.html, abgerufen am 13. Mai 2022 Cloudian s.a. How You Can Maintain Secure Data Storage. Cloudian. https://cloudian.com/guides/data-protection/secure-data-storage/, abgerufen am 12. Mai 2022 Donald 2018 Grammarly Review - User Content Ownership vs Licensing (or \"How You Got Owned\"). Essay: Scam. https://essayscam.org/forum/gt/grammarly-review-user-content-ownership-licensing-6266/, abgerufen am 13. Mai 2022 Elkhatib, Yehia 2015 Explainer: where is 'the cloud' ... and who owns it?. The Conversation. https://theconversation.com/explainer-where-is-the-cloud-and-who-owns-it-51714#:~:text=The%20short%20answer%20is%20that%20to%20comply%20with%20legal%20regulations, abgerufen am 13. Mai 2022",
+    "10": "Shelton, Martin 2019 Newsrooms, let's talk about Google Workspace. Freedom of the Press Foundation. https://freedom.press/training/blog/newsrooms-lets-talk-about-gsuite/, abgerufen am 12. Mai 2022 Winder, Davey 2012 Google Drive: The truth about data ownership. ITPro. https://www.itpro.co.uk/cloud/cloud-storage/364035/google-drive-the-truth-about-data-ownership, abgerufen am 11. Mai 2022 Dieses Werk ist lizenziert unter der Creative Commons Namensnennung-NichtKommerziell 4.0 International Lizenz. Um eine Kopie dieser Lizenz zu sehen, besuche http://creativecommons.org/licenses/by-nc/4.0/ oder schicke einen Brief an Creative Commons, PO Box 1866, Mountain View, CA 94042, USA."
+   }
+  },
+  "it": {
+   "texts": {
+    "1": "PRONTO PER LA LEVA? [capovolto] BOZZE DI DATI E LA PROPRIETÀ DEL TEMA [disegno di un militare con una bandiera G] HELENE STIESMARK NOELA STREIFENEDER ZSOFI HERCEGH",
+    "2": "A: theworldwideweb@email.com Da: yourname@gmail.com Oggetto: Di chi sono i miei dati? Se hai mai scritto un'email, probabilmente hai familiarità con il concetto di bozze. Forse hai dovuto ripensare a come formulare le frasi, preparare un'email in anticipo per aggiungere allegati dopo o semplicemente hai cliccato per sbaglio fuori dalla finestra \"componi email\"; in ogni caso, tutto ciò che hai digitato finora viene salvato come bozza a cui potrai accedere in seguito. E siccome non è stata inviata da nessuna parte, penseresti che l'unica persona che può accedervi sia tu, giusto? Beh... [disegno di una bandiera con una pistola] ecco il punto sulle BOZZE...",
+    "3": "[disegno di un soldato nell'erba] BOZZE Ogni ricercatore le ha. Che tu stia lavorando alla tua monografia, scrivendo articoli, trascrivendo interviste o mettendo insieme una descrizione etnografica dai tuoi appunti sul campo, è probabile che tu stia usando uno dei seguenti programmi per salvare le tue bozze: [icona] Google Docs [icona] Microsoft Word [icona] Grammarly ma caricando i tuoi dati su questi programmi, come puoi assicurarti che i tuoi dati rimangano tuoi?",
+    "4": "[timbro] SERVIZI DI RACCOLTA DATI ORDINE DI LEGGERE I TERMINI E CONDIZIONI A: [righe censurate] 18 luglio 20XX NUMERI DI LEVA 36 17 40 77 Siete con la presente invitati a leggere i termini e le condizioni del programma che usate per scrivere le vostre bozze. Sì, lo sappiamo, è una palla leggere circa settanta pagine di testo che contengono così tanto gergo tecnico da farti scoppiare la testa. Comunque, date almeno una scorsa per vedere se riuscite a trovare i seguenti termini: PROPRIETÀ DEI CONTENUTI vs. LICENZA DEI CONTENUTI Molte aziende li usano in modo intercambiabile, ma NON significano la stessa cosa. Mentre tu, in quanto utente dei servizi del programma, puoi mantenere la \"proprietà\" dei tuoi contenuti, data la scelta della licenza che accetti nei termini e condizioni, potresti cedere il diritto di: • rivendere • ripubblicare • riscrivere • sublicenziare I TUOI contenuti, senza bisogno di esplicita approvazione. data e ora la tua firma qui",
+    "5": "\"il prezzo della libertà\" [disegno di un carro armato] La nuda verità è che usare qualsiasi programma che fornisce servizi \"gratuiti\" rende automaticamente te, e qualsiasi cosa tu produca, il prodotto. Anche se decidi di smettere di usare il servizio o di cancellare il tuo account, i fornitori come Google possono continuare a usare i dati che hai fornito. Questo rende quasi impossibile garantire la completa privacy sui tuoi contenuti non appena vengono caricati su qualsiasi programma che usa il WiFi. [disegno di una bandiera] QUESTI DATI APPARTENGONO A NOI",
+    "6": "[disegno di uno stivale con etichetta 'PRO'] • tutto ciò di cui hai bisogno è un dispositivo e accesso a internet • archiviazione centrale • migliore panoramica dei dati • minor rischio di perdita dati grazie alla funzione di \"salvataggio automatico\" • ACCESSIBILITÀ comoda, rapida e facile [sic] PRO E CONTRO DEI SERVIZI CLOUD • misura di sicurezza debole • nessuna garanzia di piena privacy • possibile assenza di crittografia end-to-end • possibilità di venire bloccati fuori dal proprio account/subire restrizioni • hacking [sic], perdita di dati [disegno di uno stivale con etichetta 'CONTRO']",
+    "7": "avendo imparato tutto questo, come POSSIAMO PROTEGGERE I NOSTRI DATI? [disegno di equipaggiamento tattico/zaino]",
+    "8": "Non esiste una soluzione definitiva MA... ecco alcune idee: imparare a crittografare i nostri dati o pagare per un servizio di crittografia usare hard drive esterni e/o chiavette USB per archiviare i nostri dati scrivere offline e salvare i file direttamente sul tuo dispositivo usare tecnologia analogica fare attenzione ai termini di servizio e alle politiche sulla privacy; non fare il pigro! [sfondo di camuffamento militare]",
+    "9": "Elenco delle Fonti Biersdorfer, J. D. 2017 Keeping Your Files Safe in Google's Cloud. New York Times. https://www.nytimes.com/2017/09/06/technology/personaltech/security-google-cloud.html, consultato il 13 maggio 2022 Cloudian s.a. How You Can Maintain Secure Data Storage. Cloudian. https://cloudian.com/guides/data-protection/secure-data-storage/, consultato il 12 maggio 2022 Donald 2018 Grammarly Review - User Content Ownership vs Licensing (or \"How You Got Owned\"). Essay: Scam. https://essayscam.org/forum/gt/grammarly-review-user-content-ownership-licensing-6266/, consultato il 13 maggio 2022 Elkhatib, Yehia 2015 Explainer: where is 'the cloud' ... and who owns it?. The Conversation. https://theconversation.com/explainer-where-is-the-cloud-and-who-owns-it-51714#:~:text=The%20short%20answer%20is%20that%20to%20comply%20with%20legal%20regulations, consultato il 13 maggio 2022",
+    "10": "Shelton, Martin 2019 Newsrooms, let's talk about Google Workspace. Freedom of the Press Foundation. https://freedom.press/training/blog/newsrooms-lets-talk-about-gsuite/, consultato il 12 maggio 2022 Winder, Davey 2012 Google Drive: The truth about data ownership. ITPro. https://www.itpro.co.uk/cloud/cloud-storage/364035/google-drive-the-truth-about-data-ownership, consultato il 11 maggio 2022 Quest'opera è concessa in licenza sotto la Creative Commons Attribuzione-NonCommercial 4.0 International License. Per visualizzare una copia di questa licenza, visita http://creativecommons.org/licenses/by-nc/4.0/ o invia una lettera a Creative Commons, PO Box 1866, Mountain View, CA 94042, USA."
+   }
+  },
+  "ja": {
+   "texts": {
+    "1": "赤紙の準備はいいか？ [上下逆さま] データのドラフトとイシュー・オナーシップ [Gの旗を持った軍人のイラスト] HELENE STIESMARK NOELA STREIFENEDER ZSOFI HERCEGH",
+    "2": "宛先: theworldwideweb@email.com 差出人: yourname@gmail.com 件名: 私のデータは誰のもの？ メールを書いたことがある人なら、下書き（ドラフト）という概念はお馴染みだろう。言葉遣いを考え直したり、後で添付ファイルを追加するために事前にメールを準備したり、あるいは単に「メール作成」ウィンドウの外をうっかりクリックしてしまったりしたことがあるかもしれない。どちらにせよ、これまでに打ち込んだものはすべて後からアクセスできるように下書きとして保存される。そしてどこにも送信されていないんだから、アクセスできるのは自分だけだと思うだろ？ まあ... [銃を持った旗のイラスト] ドラフトってやつにはこういう側面がある...",
+    "3": "[草むらの兵士のイラスト] ドラフト どんな研究者も持っている。単行本の執筆、論文の執筆、インタビューの文字起こし、あるいはフィールドノートからの民族誌的記述の組み立てなど、どんな作業をしているにせよ、下書きを保存するために以下のプログラムのいずれかを使っている可能性が高い： [アイコン] Google Docs [アイコン] Microsoft Word [アイコン] Grammarly だが、これらのプログラムにデータをアップロードすることで、自分のデータが自分のままでいることをどうやって保証できるというのか？",
+    "4": "[スタンプ] データ収集サービス 利用規約の閲覧命令 宛先: [伏字の線] 20XX年7月18日 徴兵番号 36 17 40 77 あなたはここに、下書きの執筆に使用するプログラムの利用規約を読むことを命じられる。そう、分かってる、頭が痛くなるような専門用語がぎっしり詰まった約70ページのテキストを目を通すのはめんどくさい。だが、以下の用語が見つかるかどうか、少なくともざっと目を通せ： コンテンツの所有権 vs. コンテンツのライセンス 多くの企業はこれらを同じ意味で使うが、意味は全く異なる。プログラムのサービスの利用者として、あなたは自分のコンテンツの「所有権」を保持しているかもしれないが、利用規約で同意するライセンスの選択によっては、以下の権利を手放している可能性がある： • 再販 • 再発行 • 書き換え • サブライセンス あなたのコンテンツを、明示的な承認なしに行うこと。 日付と時間 ここに署名",
+    "5": "「無料（フリーダム）の代償」 [戦車のイラスト] 実際のところ、「無料」のサービスを提供するプログラムを使うということは、あなたとあなたが作り出すものすべてが、自動的に「商品」になるということだ。サービスの利用を止めたりアカウントを削除したりしても、Googleのようなプロバイダはあなたが提供したデータを使用し続けることができる。これにより、WiFiを使用するプログラムにアップロードされた瞬間から、自分のコンテンツに対する完全なプライバシーを確保することはほぼ不可能になる。 [旗のイラスト] このデータは我々のものだ",
+    "6": "[「メリット」と書かれたブーツのイラスト] • 必要なのはデバイスとインターネットへのアクセスだけ • 一元管理 • データのより良い概要 • 「自動保存」機能のおかげでデータ紛失のリスクが少ない • 便利、迅速かつ簡単なアクセシビリティ [sic] クラウドサービスのメリットとデメリット • 弱いセキュリティ対策 • 完全なプライバシー保証なし • エンドツーエンドの暗号化がない可能性 • アカウントから締め出される/制限される可能性 • ハッキング [sic]、データ漏洩 [「デメリット」と書かれたブーツのイラスト]",
+    "7": "これらすべてを学んだ上で、私たちはどうやって**データを守る**ことができるのか？ [タクティカルギア/リュックサックのイラスト]",
+    "8": "完璧な解決策はない しかし...いくつかアイデアがある： 自分のデータを暗号化する方法を学ぶか、暗号化サービスにお金を払う 外付けハードドライブやUSBドライブを使ってデータを保存する オフラインで書いてファイルをデバイスに直接保存する アナログ技術を使う 利用規約とプライバシーポリシーに注意を払う；めんどくさがらないこと！ [軍用迷彩の背景]",
+    "9": "参考文献 Biersdorfer, J. D. 2017 Keeping Your Files Safe in Google's Cloud. New York Times. https://www.nytimes.com/2017/09/06/technology/personaltech/security-google-cloud.html, 2022年5月13日アクセス Cloudian s.a. How You Can Maintain Secure Data Storage. Cloudian. https://cloudian.com/guides/data-protection/secure-data-storage/, 2022年5月12日アクセス Donald 2018 Grammarly Review - User Content Ownership vs Licensing (or \"How You Got Owned\"). Essay: Scam. https://essayscam.org/forum/gt/grammarly-review-user-content-ownership-licensing-6266/, 2022年5月13日アクセス Elkhatib, Yehia 2015 Explainer: where is 'the cloud' ... and who owns it?. The Conversation. https://theconversation.com/explainer-where-is-the-cloud-and-who-owns-it-51714#:~:text=The%20short%20answer%20is%20that%20to%20comply%20with%20legal%20regulations, 2022年5月13日アクセス",
+    "10": "Shelton, Martin 2019 Newsrooms, let's talk about Google Workspace. Freedom of the Press Foundation. https://freedom.press/training/blog/newsrooms-lets-talk-about-gsuite/, 2022年5月12日アクセス Winder, Davey 2012 Google Drive: The truth about data ownership. ITPro. https://www.itpro.co.uk/cloud/cloud-storage/364035/google-drive-the-truth-about-data-ownership, 2022年5月11日アクセス この作品はクリエイティブ・コモンズ 表示 - 非営利 4.0 国際ライセンスの下に提供されている。このライセンスのコピーを表示するには、http://creativecommons.org/licenses/by-nc/4.0/ にアクセスするか、Creative Commons, PO Box 1866, Mountain View, CA 94042, USA まで手紙を送ること。"
+   }
+  },
+  "zh": {
+   "texts": {
+    "1": "准备好被征召了吗？ [倒过来] 数据的草稿与问题归属 [带有G字旗的军人涂鸦] 海伦·斯蒂斯马克 诺拉·斯特莱费内德 佐菲·赫尔采格",
+    "2": "收件人：theworldwideweb@email.com 发件人：yourname@gmail.com 主题：谁拥有我的数据？如果你写过电子邮件，你大概对“草稿”这个概念不陌生。也许你得重新斟酌字句，提前写好邮件以便稍后添加附件，或者只是不小心点出了“撰写邮件”的窗口；不管怎样，你到目前为止输入的内容都会被保存为草稿，方便你以后访问。既然它还没发送到任何地方，你可能会觉得唯一能访问它的人就是你，对吧？那么…… [带有枪支的旗帜涂鸦] 关于草稿，事情是这样的……",
+    "3": "[草地上的士兵涂鸦] 草稿 每个研究员都有。不管你是在写专著、撰写文章、转录访谈，还是从田野笔记中拼凑民族志描述，你大概率都在使用以下程序来保存你的草稿： [图标] Google Docs [图标] Microsoft Word [图标] Grammarly 但通过将数据上传到这些程序，你怎么能确保你的数据依然属于你呢？",
+    "4": "[印章] 数据收集服务 阅读条款与条件的命令 收件人：[涂黑的行] 20XX年7月18日 征兵编号 36 17 40 77 特此指示你阅读你用来编写草稿的程序的条款和条件。是的，我们知道，通读大约七十页充满让人头大的技术术语的文本很烦人。不过，至少浏览一下，看看能不能找到以下条款： 内容所有权 vs. 内容许可 许多公司会混用这两个词，但它们的意思完全不一样。虽然你作为程序服务的用户可能保留了你自己的内容“所有权”，但鉴于你在条款和条件中同意的许可选择，你可能正在放弃以下权利： • 转售 • 重新发布 • 重写 • 转许可 你的内容，而无需明确批准。 日期和时间 在此处签名",
+    "5": "“自由（代价）的价格” [坦克涂鸦] 事实的真相是，使用任何提供“免费”服务的程序，会自动让你以及你产出的任何东西变成产品。即使你决定停止使用该服务或删除你的账户，像谷歌这样的提供商也可以继续使用你提供的数据。一旦你的内容上传到任何使用Wi-Fi的程序，这就几乎不可能确保对内容的完全隐私。 [旗帜涂鸦] 这些数据属于我们",
+    "6": "[印有“优势”标签的靴子涂鸦] • 你所需要的只是一个设备和互联网接入 • 集中存储 • 更好的数据概览 • 多亏了“自动保存”功能，降低了数据丢失的风险 • 方便、快捷且易于 访问性 [原文如此] 云服务的优缺点 • 薄弱的安全措施 • 没有完全的隐私保证 • 可能没有端到端加密 • 可能会被锁定在账户之外/受到限制 • 黑客攻击 [原文如此]，数据泄露 [印有“劣势”标签的靴子涂鸦]",
+    "7": "了解了这一切之后，我们究竟该如何保护我们的数据？ [战术装备/背包涂鸦]",
+    "8": "没有一劳永逸的解决方案，但是……这里有一些想法： 学会加密我们自己的数据或付费购买加密服务 使用外置硬盘和/或USB驱动器来存储我们的数据 离线写作并将文件直接保存到你的设备上 使用模拟技术 注意服务条款和隐私政策；别犯懒！ [军事迷彩背景]",
+    "9": "参考文献列表 Biersdorfer, J. D. 2017 Keeping Your Files Safe in Google's Cloud. New York Times. https://www.nytimes.com/2017/09/06/technology/personaltech/security-google-cloud.html, 2022年5月13日访问 Cloudian s.a. How You Can Maintain Secure Data Storage. Cloudian. https://cloudian.com/guides/data-protection/secure-data-storage/, 2022年5月12日访问 Donald 2018 Grammarly Review - User Content Ownership vs Licensing (or \"How You Got Owned\"). Essay: Scam. https://essayscam.org/forum/gt/grammarly-review-user-content-ownership-licensing-6266/, 2022年5月13日访问 Elkhatib, Yehia 2015 Explainer: where is 'the cloud' ... and who owns it?. The Conversation. https://theconversation.com/explainer-where-is-the-cloud-and-who-owns-it-51714#:~:text=The%20short%20answer%20is%20that%20to%20comply%20with%20legal%20regulations, 2022年5月13日访问",
+    "10": "Shelton, Martin 2019 Newsrooms, let's talk about Google Workspace. Freedom of the Press Foundation. https://freedom.press/training/blog/newsrooms-lets-talk-about-gsuite/, 2022年5月12日访问 Winder, Davey 2012 Google Drive: The truth about data ownership. ITPro. https://www.itpro.co.uk/cloud/cloud-storage/364035/google-drive-the-truth-about-data-ownership, 2022年5月11日访问 本作品采用知识共享署名-非商业性使用 4.0 国际许可协议进行许可。要查看此许可协议的副本，请访问 http://creativecommons.org/licenses/by-nc/4.0/ 或致信 Creative Commons, PO Box 1866, Mountain View, CA 94042, USA。"
+   }
+  },
+  "ko": {
+   "texts": {
+    "1": "징집될 준비 됐나? [거꾸로] 데이터 초안과 소유권 이슈 [G 깃발을 든 군인 그림] 헬레네 슈티스마크 노엘라 슈트라이페네더 조피 헤르체그",
+    "2": "받는사람: theworldwideweb@email.com 보낸사람: yourname@gmail.com 제목: 내 데이터는 누가 소유하나요? 이메일을 한 번이라도 써봤다면, 임시보관함(초안) 개념에 대해 잘 알고 있을 것이다. 표현을 다시 고민했거나, 나중에 첨부파일을 넣으려고 미리 이메일을 작성해 뒀거나, 아니면 \"이메일 작성\" 창에서 실수로 잘못 눌렀을 수도 있다. 어쨌든 지금까지 타이핑한 내용은 나중에 확인할 수 있도록 임시보관함에 저장된다. 어디로 전송된 게 아니니까, 접속할 수 있는 사람은 오직 너뿐이라고 생각하겠지? 음... [총이 그려진 깃발] 임시보관함에 대해 알아야 할 진실은 이렇다...",
+    "3": "[풀밭에 있는 군인 그림] 초안 모든 연구원들에게는 초안이 있다. 단행본을 쓰든, 논문을 작성하든, 인터뷰를 녹취하든, 현지조사 노트에서 민족지학적 기술을 엮어내든, 다음 프로그램 중 하나를 사용해 초안을 저장하고 있을 가능성이 높다: [아이콘] Google Docs [icon] Microsoft Word [icon] Grammarly 하지만 데이터를 이 프로그램들에 업로드함으로써, 너는 네 데이터가 온전히 너의 것으로 유지된다는 걸 어떻게 보장할 수 있는가?",
+    "4": "[도장] 데이터 수집 서비스 약관 및 조건 읽기 명령 받는사람: [검은 줄 처리됨] 20XX년 7월 18일 징병 번호 36 17 40 77 너는 초안을 작성하는 데 사용하는 프로그램의 약관 및 조건을 읽을 것을 이에 지시받는다. 그래, 머리가 지끈거릴 정도로 전문 용어가 가득한 약관을 칠십 페이지 분량이나 읽는 게 짜증난다는 건 우리도 안다. 하지만 최소한 대충 훑어보기라도 해서 다음 용어들을 찾을 수 있는지 확인해라: 콘텐츠 소유권 vs. 콘텐츠 라이선싱 많은 기업들이 이 둘을 혼용해서 쓰지만, 의미는 전혀 다르다. 프로그램 서비스의 사용자로서 너 자신의 콘텐츠에 대한 \"소유권\"은 유지할지 몰라도, 약관에서 동의한 라이선스 선택에 따라 너는 다음의 권리를 포기하고 있을 수 있다: • 재판매 • 재발행 • 재작성 • 서브 라이선스 명시적인 승인 없이 너의 콘텐츠에 대한 권리를. 날짜 및 시간 여기에 서명",
+    "5": "\"공짜(자유)의 대가\" [탱크 그림] 사실 \"무료\" 서비스를 제공하는 어떤 프로그램을 쓰든, 너와 네가 만들어내는 모든 것은 자동으로 상품이 된다. 서비스 사용을 중단하거나 계정을 삭제하기로 결정하더라도, Google 같은 제공업체는 네가 제공한 데이터를 계속 사용할 수 있다. 이는 Wi-Fi를 사용하는 프로그램에 업로드되는 순간, 콘텐츠에 대한 완전한 프라이버시를 보장하는 것을 거의 불가능하게 만든다. [깃발 그림] 이 데이터는 우리의 것이다",
+    "6": "['PROS' 라벨이 붙은 부츠 그림] • 필요한 건 기기와 인터넷 접속뿐 • 중앙 집중식 저장 • 데이터에 대한 더 나은 개요 • \"자동 저장\" 기능 덕분에 데이터 손실 위험 감소 • 편리하고, 빠르고 쉬운 접근성 [sic] 클라우드 서비스의 장단점 • 취약한 보안 조치 • 완전한 프라이버시 보장 없음 • 종단간 암호화가 안 될 가능성 • 계정에서 차단되거나 제한될 가능성 • 해킹 [sic], 데이터 유출 ['CONS' 라벨이 붙은 부츠 그림]",
+    "7": "이 모든 걸 알게 된 이상, 우리는 어떻게 데이터를 보호할 수 있을까? [전술 장비/배낭 그림]",
+    "8": "만능 해결책은 없지만... 몇 가지 아이디어가 있다: 우리 자신의 데이터를 암호화하는 법을 배우거나 암호화 서비스 비용을 지불하기 데이터를 저장하기 위해 외장하드 및/또는 USB 드라이브 사용하기 오프라인에서 글을 쓰고 파일을 기기에 직접 저장하기 아날로그 기술 사용하기 서비스 약관 및 개인정보 처리방침에 주의 기울이기; 게으름 피우지 말 것! [군사 위장 무늬 배경]",
+    "9": "참고문헌 목록 Biersdorfer, J. D. 2017 Keeping Your Files Safe in Google's Cloud. New York Times. https://www.nytimes.com/2017/09/06/technology/personaltech/security-google-cloud.html, 2022년 5월 13일 접속 Cloudian s.a. How You Can Maintain Secure Data Storage. Cloudian. https://cloudian.com/guides/data-protection/secure-data-storage/, 2022년 5월 12일 접속 Donald 2018 Grammarly Review - User Content Ownership vs Licensing (or \"How You Got Owned\"). Essay: Scam. https://essayscam.org/forum/gt/grammarly-review-user-content-ownership-licensing-6266/, 2022년 5월 13일 접속 Elkhatib, Yehia 2015 Explainer: where is 'the cloud' ... and who owns it?. The Conversation. https://theconversation.com/explainer-where-is-the-cloud-and-who-owns-it-51714#:~:text=The%20short%20answer%20is%20that%20to%20comply%20with%20legal%20regulations, 2022년 5월 13일 접속",
+    "10": "Shelton, Martin 2019 Newsrooms, let's talk about Google Workspace. Freedom of the Press Foundation. https://freedom.press/training/blog/newsrooms-lets-talk-about-gsuite/, 2022년 5월 12일 접속 Winder, Davey 2012 Google Drive: The truth about data ownership. ITPro. https://www.itpro.co.uk/cloud/cloud-storage/364035/google-drive-the-truth-about-data-ownership, 2022년 5월 11일 접속 이 저작물은 크리에이티브 커먼즈 저작자표시-비영리 4.0 국제 라이선스에 따라 이용할 수 있습니다. 이 라이선스의 사본을 보려면 http://creativecommons.org/licenses/by-nc/4.0/ 를 방문하거나 Creative Commons, PO Box 1866, Mountain View, CA 94042, USA로 편지를 보내세요."
+   }
+  },
+  "ar": {
+   "texts": {
+    "1": "مستعد للتجنيد؟ [مقلوب] مسودات البيانات وملكية القضية [رسم لرجل عسكري مع علم G] هيلين ستيرسمارك نويلا ستريفينيدر زسوفي هيرسيغ",
+    "2": "إالى: theworldwideweb@email.com من: yourname@gmail.com الموضوع: من يملك بياناتي؟ إذا سبق لك كتابة بريد إلكتروني، فربما أنت مطلع على مفهوم المسودات. ربما اضطررت إلى إعادة صياغة كلماتك، أو إعداد بريد إلكتروني مسبقاً لإضافة مرفقات لاحقاً، أو ببساطة نقرت بالخطأ خارج نافذة \"إنشاء بريد إلكتروني\"؛ في كلتا الحالتين، كل ما كتبته حتى الآن يتم حفظه كمسودة لتتمكن من الوصول إليها لاحقاً. وبما أنه لم يتم إرساله إلى أي مكان، قد تعتقد أن الشخص الوحيد الذي يمكنه الوصول إليه هو أنت، أليس كذلك؟ حسناً... [رسم لعلم عليه مسدس] إليك الحقيقة حول المسودات...",
+    "3": "[رسم لجندي بين العشب] المسودات كل باحث لديه مسودات. سواء كنت تعمل على دراستك، أو تكتب مقالات، أو تفرغ مقابلات، أو تجمع وصفاً إثنوغرافياً من ملاحظاتك الميدانية، فمن المرجح أنك تستخدم أحد البرامج التالية لحفظ مسوداتك: [أيقونة] Google Docs [أيقونة] Microsoft Word [icon] Grammarly ولكن من خلال رفع بياناتك إلى هذه البرامج، كيف يمكنك التأكد من أن بياناتك تظل ملكاً لك؟",
+    "4": "[ختم] خدمات جمع البيانات أمر بقراءة الشروط والأحكام إلى: [خطوط ممحاة] 18 يوليو 20XX أرقام التجنيد الإجباري 36 17 40 77 بموجب هذا يتم توجيهك لقراءة الشروط والأحكام للبرنامج الذي تستخدمه لكتابة مسوداتك. نعم، نحن نعلم، إنه أمر مزعج أن تقرأ ما يقرب من سبعين صفحة من النصوص التي تحتوي على الكثير من المصطلحات التقنية لدرجة تجعل رأسك يؤلمك. ومع ذلك، قم بتصفحها على الأقل لمعرفة ما إذا كان بإمكانك العثور على الشروط التالية: ملكية المحتوى مقابل ترخيص المحتوى ستستخدم الكثير من الشركات هذين المصطلحين بالتبادل، لكنهما لا يعنيان نفس الشيء. بينما أنت، كمستخدم لخدمات البرنامج، قد تحتفظ \"بملكية\" محتواك الخاص، نظراً لخيار الترخيص الذي توافق عليه في الشروط والأحكام، قد تتنازل عن الحق في: • إعادة بيع • إعادة نشر • إعادة كتابة • ترخيص فرعي محتواك، دون الحاجة إلى موافقة صريحة. التاريخ والوقت توقيعك هنا",
+    "5": "\"ثمن المجان(ية)\" [رسم لدبابَة] الحقيقة هي أن استخدام أي برنامج يقدم خدمات \"مجانية\" يجعلك تلقائياً، وكل ما تنتجه، المنتج. حتى إذا قررت التوقف عن استخدام الخدمة أو حذف حسابك، يمكن لمقدمي الخدمات مثل جوجل الاستمرار في استخدام البيانات التي قدمتها. هذا يجعل من شبه المستحيل ضمان الخصوصية الكاملة على محتواك بمجرد تحميله إلى أي برنامج يستخدم الواي فاي. [رسم لعلم] هذه البيانات تخصنا",
+    "6": "[رسم لحذاء مكتوب عليه 'إيجابيات'] • كل ما تحتاجه هو جهاز والاتصال بالإنترنت • تخزين مركزي • نظرة عامة أفضل على البيانات • مخاطر أقل لفقدان البيانات بفضل ميزة \"الحفظ التلقائي\" • وصول مريح وسريع وسهل [هكذا] إيجابيات وسلبيات خدمات السحابة • تدابير أمان ضعيفة • لا يوجد ضمان خصوصية كامل • احتمال عدم وجود تشفير من طرف إلى طرف • احتمال التعرض للإقفال خارج حسابك/التقييد • القرصنة [هكذا]، تسرب البيانات [رسم لحذاء مكتوب عليه 'سلبيات']",
+    "7": "بعد معرفة كل ذلك، كيف يمكننا حماية بياناتنا؟ [رسم لمعدات تكتيكية/حقيبة ظهر]",
+    "8": "لا يوجد حل نهائي ولكن... إليك بعض الأفكار: تعلم تشفير بياناتنا بأنفسنا أو الدفع مقابل خدمة تشفير استخدام أقراص صلبة خارجية و/أو وحدات تخزين USB لتخزين بياناتنا الكتابة بلا اتصال بالإنترنت وحفظ الملفات مباشرة على جهازك استخدام التكنولوجيا التناظرية الانتباه إلى شروط الخدمة وسياسات الخصوصية؛ لا تكن كسولاً! [خلفية تمويه عسكري]",
+    "9": "قائمة المراجع Biersdorfer, J. D. 2017 Keeping Your Files Safe in Google's Cloud. New York Times. https://www.nytimes.com/2017/09/06/technology/personaltech/security-google-cloud.html, تم الوصول إليه في 13 مايو 2022 Cloudian s.a. How You Can Maintain Secure Data Storage. Cloudian. https://cloudian.com/guides/data-protection/secure-data-storage/, تم الوصول إليه في 12 مايو 2022 Donald 2018 Grammarly Review - User Content Ownership vs Licensing (or \"How You Got Owned\"). Essay: Scam. https://essayscam.org/forum/gt/grammarly-review-user-content-ownership-licensing-6266/, تم الوصول إليه في 13 مايو 2022 Elkhatib, Yehia 2015 Explainer: where is 'the cloud' ... and who owns it?. The Conversation. https://theconversation.com/explainer-where-is-the-cloud-and-who-owns-it-51714#:~:text=The%20short%20answer%20is%20that%20to%20comply%20with%20legal%20regulations, تم الوصول إليه في 13 مايو 2022",
+    "10": "Shelton, Martin 2019 Newsrooms, let's talk about Google Workspace. Freedom of the Press Foundation. https://freedom.press/training/blog/newsrooms-lets-talk-about-gsuite/, تم الوصول إليه في 12 مايو 2022 Winder, Davey 2012 Google Drive: The truth about data ownership. ITPro. https://www.itpro.co.uk/cloud/cloud-storage/364035/google-drive-the-truth-about-data-ownership, تم الوصول إليه في 11 مايو 2022 هذا العمل مرخص بموجب رخصة المشاع الإبداعي النسبة-غير تجاري 4.0 الدولية. لعرض نسخة من هذا الترخيص، قم زيارة http://creativecommons.org/licenses/by-nc/4.0/ أو أرسل رسالة إلى Creative Commons, PO Box 1866, Mountain View, CA 94042, USA."
+   }
+  }
+ },
+ "requests_used": 9,
+ "updated_at": "2026-12-13T05:39:38+00:00",
+ "flags": [],
+ "screen": {
+  "hate": {
+   "found": false,
+   "reason": ""
+  },
+  "right_wing": {
+   "found": false,
+   "reason": ""
+  }
+ },
+ "notes": {
+  "es": {
+   "description": "Un fanzine sobre borradores y la pregunta de quién es dueño de tus datos, hecho para investigadores.",
+   "about": "Este fanzine fue creado por estudiantes de CADS en 2022. Explora los borradores, la privacidad de datos y el problema de la propiedad para los investigadores que usan servicios en la nube."
+  },
+  "pt": {
+   "description": "Um fanzine sobre rascunhos e a questão de quem é dono dos seus dados, feito para pesquisadores.",
+   "about": "Este fanzine foi criado por estudantes de CADS em 2022. Ele explora rascunhos, privacidade de dados e a questão da propriedade para pesquisadores que usam serviços em nuvem."
+  },
+  "fr": {
+   "description": "Un fanzine sur les brouillons et la question de savoir à qui appartiennent vos données, fait pour les chercheurs.",
+   "about": "Ce fanzine a été créé par des étudiants de CADS en 2022. Il explore les brouillons, la confidentialité des données et la question de la propriété pour les chercheurs qui utilisent des services cloud."
+  },
+  "de": {
+   "description": "Ein Zine über Entwürfe und die Frage, wem deine Daten gehören, gemacht für Forschende.",
+   "about": "Dieses Zine wurde 2022 von CADS-Studierenden erstellt. Es beschäftigt sich mit Entwürfen, Datenschutz und der Eigentumsfrage für Forschende, die Cloud-Dienste nutzen."
+  },
+  "it": {
+   "description": "Una fanzine sulle bozze e sulla questione di chi possiede i tuoi dati, fatta per i ricercatori.",
+   "about": "Questa fanzine è stata creata dagli studenti di CADS nel 2022. Esplora le bozze, la privacy dei dati e il problema della proprietà per i ricercatori che utilizzano servizi cloud."
+  },
+  "ja": {
+   "description": "下書きと「誰のデータなのか」という疑問をテーマにした、研究者のためのジン。",
+   "about": "このジンは2022年にCADSの学生によって制作されました。下書き、データプライバシー、そしてクラウドサービスを利用する研究者にとっての所有権の問題を探求しています。"
+  },
+  "zh": {
+   "description": "一本关于草稿以及“谁拥有你的数据”这一问题的独立zine，为研究人员而作。",
+   "about": "这本zine由CADS的学生于2022年创作。它探讨了草稿、数据隐私以及使用云服务的研究人员所面临的所有权问题。"
+  },
+  "ko": {
+   "description": "초안과 데이터의 소유권에 대한 질문을 다룬, 연구자들을 위해 만든 진(zine).",
+   "about": "이 진은 2022년 CADS 학생들이 만들었습니다. 초안, 데이터 프라이버시, 그리고 클라우드 서비스를 사용하는 연구자들의 소유권 문제를 다루고 있습니다."
+  },
+  "ar": {
+   "description": "مجلة مستقلة (زين) عن المسودات ومسألة لمن تعود ملكية بياناتك، مصممة للباحثين.",
+   "about": "تم إنشاء هذه المجلة بواسطة طلاب CADS في عام 2022. وهي تستكشف المسودات، وخصوصية البيانات، ومسألة الملكية للباحثين الذين يستخدمون الخدمات السحابية."
+  }
+ }
+}

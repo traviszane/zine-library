@@ -1,0 +1,426 @@
+{
+ "id": "lainzinev1n3",
+ "status": "reading",
+ "started_at": "2026-12-13T05:39:38+00:00",
+ "entry": {
+  "id": "lainzinev1n3",
+  "title": "Lainzine Vol. 1 No. 3",
+  "maker": "Lainchan",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "en",
+  "language_raw": "eng",
+  "year": "2016",
+  "date_raw": "2016-05-01T00:00:00Z",
+  "license": {
+   "url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "code": "by-sa",
+   "name": "CC BY-SA 3.0",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/lainzinev1n3",
+  "manifest_url": "https://iiif.archive.org/iiif/3/lainzinev1n3/manifest.json",
+  "page_count": 52,
+  "subjects": [
+   "lainchan",
+   "lainzine",
+   "zine",
+   "creative writing",
+   "cryptography",
+   "TAILS",
+   "dark markets",
+   "economics"
+  ],
+  "collections": [
+   "zines_inbox",
+   "zines",
+   "fav-hassanmonther",
+   "fav-netdoll",
+   "fav-rat_witch",
+   "fav-tsarofhitustralya"
+  ],
+  "description_raw": "Third issue of Lainchan.org's zine.",
+  "flags": [],
+  "collected_at": "2026-12-03T15:56:42+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/lainzinev1n3%2Flainzine03_jp2.zip%2Flainzine03_jp2%2Flainzine03_0000.jp2",
+   "width": 4961,
+   "height": 7016
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/lainzinev1n3%2Flainzine03_jp2.zip%2Flainzine03_jp2%2Flainzine03_0001.jp2",
+   "width": 4961,
+   "height": 7016
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/lainzinev1n3%2Flainzine03_jp2.zip%2Flainzine03_jp2%2Flainzine03_0002.jp2",
+   "width": 4961,
+   "height": 7016
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/lainzinev1n3%2Flainzine03_jp2.zip%2Flainzine03_jp2%2Flainzine03_0003.jp2",
+   "width": 4961,
+   "height": 7016
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/lainzinev1n3%2Flainzine03_jp2.zip%2Flainzine03_jp2%2Flainzine03_0004.jp2",
+   "width": 4961,
+   "height": 7016
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/lainzinev1n3%2Flainzine03_jp2.zip%2Flainzine03_jp2%2Flainzine03_0005.jp2",
+   "width": 4961,
+   "height": 7016
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/lainzinev1n3%2Flainzine03_jp2.zip%2Flainzine03_jp2%2Flainzine03_0006.jp2",
+   "width": 4961,
+   "height": 7016
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/lainzinev1n3%2Flainzine03_jp2.zip%2Flainzine03_jp2%2Flainzine03_0007.jp2",
+   "width": 4961,
+   "height": 7016
+  },
+  {
+   "n": 9,
+   "label": "8",
+   "image": "https://iiif.archive.org/image/iiif/3/lainzinev1n3%2Flainzine03_jp2.zip%2Flainzine03_jp2%2Flainzine03_0008.jp2",
+   "width": 4961,
+   "height": 7016
+  },
+  {
+   "n": 10,
+   "label": "9",
+   "image": "https://iiif.archive.org/image/iiif/3/lainzinev1n3%2Flainzine03_jp2.zip%2Flainzine03_jp2%2Flainzine03_0009.jp2",
+   "width": 4961,
+   "height": 7016
+  },
+  {
+   "n": 11,
+   "label": "10",
+   "image": "https://iiif.archive.org/image/iiif/3/lainzinev1n3%2Flainzine03_jp2.zip%2Flainzine03_jp2%2Flainzine03_0010.jp2",
+   "width": 4961,
+   "height": 7016
+  },
+  {
+   "n": 12,
+   "label": "11",
+   "image": "https://iiif.archive.org/image/iiif/3/lainzinev1n3%2Flainzine03_jp2.zip%2Flainzine03_jp2%2Flainzine03_0011.jp2",
+   "width": 4961,
+   "height": 7016
+  },
+  {
+   "n": 13,
+   "label": "12",
+   "image": "https://iiif.archive.org/image/iiif/3/lainzinev1n3%2Flainzine03_jp2.zip%2Flainzine03_jp2%2Flainzine03_0012.jp2",
+   "width": 4961,
+   "height": 7016
+  },
+  {
+   "n": 14,
+   "label": "13",
+   "image": "https://iiif.archive.org/image/iiif/3/lainzinev1n3%2Flainzine03_jp2.zip%2Flainzine03_jp2%2Flainzine03_0013.jp2",
+   "width": 4961,
+   "height": 7016
+  },
+  {
+   "n": 15,
+   "label": "14",
+   "image": "https://iiif.archive.org/image/iiif/3/lainzinev1n3%2Flainzine03_jp2.zip%2Flainzine03_jp2%2Flainzine03_0014.jp2",
+   "width": 4961,
+   "height": 7016
+  },
+  {
+   "n": 16,
+   "label": "15",
+   "image": "https://iiif.archive.org/image/iiif/3/lainzinev1n3%2Flainzine03_jp2.zip%2Flainzine03_jp2%2Flainzine03_0015.jp2",
+   "width": 4961,
+   "height": 7016
+  },
+  {
+   "n": 17,
+   "label": "16",
+   "image": "https://iiif.archive.org/image/iiif/3/lainzinev1n3%2Flainzine03_jp2.zip%2Flainzine03_jp2%2Flainzine03_0016.jp2",
+   "width": 4961,
+   "height": 7016
+  },
+  {
+   "n": 18,
+   "label": "17",
+   "image": "https://iiif.archive.org/image/iiif/3/lainzinev1n3%2Flainzine03_jp2.zip%2Flainzine03_jp2%2Flainzine03_0017.jp2",
+   "width": 4961,
+   "height": 7016
+  },
+  {
+   "n": 19,
+   "label": "18",
+   "image": "https://iiif.archive.org/image/iiif/3/lainzinev1n3%2Flainzine03_jp2.zip%2Flainzine03_jp2%2Flainzine03_0018.jp2",
+   "width": 4961,
+   "height": 7016
+  },
+  {
+   "n": 20,
+   "label": "19",
+   "image": "https://iiif.archive.org/image/iiif/3/lainzinev1n3%2Flainzine03_jp2.zip%2Flainzine03_jp2%2Flainzine03_0019.jp2",
+   "width": 4961,
+   "height": 7016
+  },
+  {
+   "n": 21,
+   "label": "20",
+   "image": "https://iiif.archive.org/image/iiif/3/lainzinev1n3%2Flainzine03_jp2.zip%2Flainzine03_jp2%2Flainzine03_0020.jp2",
+   "width": 4961,
+   "height": 7016
+  },
+  {
+   "n": 22,
+   "label": "21",
+   "image": "https://iiif.archive.org/image/iiif/3/lainzinev1n3%2Flainzine03_jp2.zip%2Flainzine03_jp2%2Flainzine03_0021.jp2",
+   "width": 4961,
+   "height": 7016
+  },
+  {
+   "n": 23,
+   "label": "22",
+   "image": "https://iiif.archive.org/image/iiif/3/lainzinev1n3%2Flainzine03_jp2.zip%2Flainzine03_jp2%2Flainzine03_0022.jp2",
+   "width": 4961,
+   "height": 7016
+  },
+  {
+   "n": 24,
+   "label": "23",
+   "image": "https://iiif.archive.org/image/iiif/3/lainzinev1n3%2Flainzine03_jp2.zip%2Flainzine03_jp2%2Flainzine03_0023.jp2",
+   "width": 4961,
+   "height": 7016
+  },
+  {
+   "n": 25,
+   "label": "24",
+   "image": "https://iiif.archive.org/image/iiif/3/lainzinev1n3%2Flainzine03_jp2.zip%2Flainzine03_jp2%2Flainzine03_0024.jp2",
+   "width": 4961,
+   "height": 7016
+  },
+  {
+   "n": 26,
+   "label": "25",
+   "image": "https://iiif.archive.org/image/iiif/3/lainzinev1n3%2Flainzine03_jp2.zip%2Flainzine03_jp2%2Flainzine03_0025.jp2",
+   "width": 4961,
+   "height": 7016
+  },
+  {
+   "n": 27,
+   "label": "26",
+   "image": "https://iiif.archive.org/image/iiif/3/lainzinev1n3%2Flainzine03_jp2.zip%2Flainzine03_jp2%2Flainzine03_0026.jp2",
+   "width": 4961,
+   "height": 7016
+  },
+  {
+   "n": 28,
+   "label": "27",
+   "image": "https://iiif.archive.org/image/iiif/3/lainzinev1n3%2Flainzine03_jp2.zip%2Flainzine03_jp2%2Flainzine03_0027.jp2",
+   "width": 4961,
+   "height": 7016
+  },
+  {
+   "n": 29,
+   "label": "28",
+   "image": "https://iiif.archive.org/image/iiif/3/lainzinev1n3%2Flainzine03_jp2.zip%2Flainzine03_jp2%2Flainzine03_0028.jp2",
+   "width": 4961,
+   "height": 7016
+  },
+  {
+   "n": 30,
+   "label": "29",
+   "image": "https://iiif.archive.org/image/iiif/3/lainzinev1n3%2Flainzine03_jp2.zip%2Flainzine03_jp2%2Flainzine03_0029.jp2",
+   "width": 4961,
+   "height": 7016
+  },
+  {
+   "n": 31,
+   "label": "30",
+   "image": "https://iiif.archive.org/image/iiif/3/lainzinev1n3%2Flainzine03_jp2.zip%2Flainzine03_jp2%2Flainzine03_0030.jp2",
+   "width": 4961,
+   "height": 7016
+  },
+  {
+   "n": 32,
+   "label": "31",
+   "image": "https://iiif.archive.org/image/iiif/3/lainzinev1n3%2Flainzine03_jp2.zip%2Flainzine03_jp2%2Flainzine03_0031.jp2",
+   "width": 4961,
+   "height": 7016
+  },
+  {
+   "n": 33,
+   "label": "32",
+   "image": "https://iiif.archive.org/image/iiif/3/lainzinev1n3%2Flainzine03_jp2.zip%2Flainzine03_jp2%2Flainzine03_0032.jp2",
+   "width": 4961,
+   "height": 7016
+  },
+  {
+   "n": 34,
+   "label": "33",
+   "image": "https://iiif.archive.org/image/iiif/3/lainzinev1n3%2Flainzine03_jp2.zip%2Flainzine03_jp2%2Flainzine03_0033.jp2",
+   "width": 4961,
+   "height": 7016
+  },
+  {
+   "n": 35,
+   "label": "34",
+   "image": "https://iiif.archive.org/image/iiif/3/lainzinev1n3%2Flainzine03_jp2.zip%2Flainzine03_jp2%2Flainzine03_0034.jp2",
+   "width": 4961,
+   "height": 7016
+  },
+  {
+   "n": 36,
+   "label": "35",
+   "image": "https://iiif.archive.org/image/iiif/3/lainzinev1n3%2Flainzine03_jp2.zip%2Flainzine03_jp2%2Flainzine03_0035.jp2",
+   "width": 4961,
+   "height": 7016
+  },
+  {
+   "n": 37,
+   "label": "36",
+   "image": "https://iiif.archive.org/image/iiif/3/lainzinev1n3%2Flainzine03_jp2.zip%2Flainzine03_jp2%2Flainzine03_0036.jp2",
+   "width": 4961,
+   "height": 7016
+  },
+  {
+   "n": 38,
+   "label": "37",
+   "image": "https://iiif.archive.org/image/iiif/3/lainzinev1n3%2Flainzine03_jp2.zip%2Flainzine03_jp2%2Flainzine03_0037.jp2",
+   "width": 4961,
+   "height": 7016
+  },
+  {
+   "n": 39,
+   "label": "38",
+   "image": "https://iiif.archive.org/image/iiif/3/lainzinev1n3%2Flainzine03_jp2.zip%2Flainzine03_jp2%2Flainzine03_0038.jp2",
+   "width": 4961,
+   "height": 7016
+  },
+  {
+   "n": 40,
+   "label": "39",
+   "image": "https://iiif.archive.org/image/iiif/3/lainzinev1n3%2Flainzine03_jp2.zip%2Flainzine03_jp2%2Flainzine03_0039.jp2",
+   "width": 4961,
+   "height": 7016
+  },
+  {
+   "n": 41,
+   "label": "40",
+   "image": "https://iiif.archive.org/image/iiif/3/lainzinev1n3%2Flainzine03_jp2.zip%2Flainzine03_jp2%2Flainzine03_0040.jp2",
+   "width": 4961,
+   "height": 7016
+  },
+  {
+   "n": 42,
+   "label": "41",
+   "image": "https://iiif.archive.org/image/iiif/3/lainzinev1n3%2Flainzine03_jp2.zip%2Flainzine03_jp2%2Flainzine03_0041.jp2",
+   "width": 4961,
+   "height": 7016
+  },
+  {
+   "n": 43,
+   "label": "42",
+   "image": "https://iiif.archive.org/image/iiif/3/lainzinev1n3%2Flainzine03_jp2.zip%2Flainzine03_jp2%2Flainzine03_0042.jp2",
+   "width": 4961,
+   "height": 7016
+  },
+  {
+   "n": 44,
+   "label": "43",
+   "image": "https://iiif.archive.org/image/iiif/3/lainzinev1n3%2Flainzine03_jp2.zip%2Flainzine03_jp2%2Flainzine03_0043.jp2",
+   "width": 4961,
+   "height": 7016
+  },
+  {
+   "n": 45,
+   "label": "44",
+   "image": "https://iiif.archive.org/image/iiif/3/lainzinev1n3%2Flainzine03_jp2.zip%2Flainzine03_jp2%2Flainzine03_0044.jp2",
+   "width": 4961,
+   "height": 7016
+  },
+  {
+   "n": 46,
+   "label": "45",
+   "image": "https://iiif.archive.org/image/iiif/3/lainzinev1n3%2Flainzine03_jp2.zip%2Flainzine03_jp2%2Flainzine03_0045.jp2",
+   "width": 4961,
+   "height": 7016
+  },
+  {
+   "n": 47,
+   "label": "46",
+   "image": "https://iiif.archive.org/image/iiif/3/lainzinev1n3%2Flainzine03_jp2.zip%2Flainzine03_jp2%2Flainzine03_0046.jp2",
+   "width": 4961,
+   "height": 7016
+  },
+  {
+   "n": 48,
+   "label": "47",
+   "image": "https://iiif.archive.org/image/iiif/3/lainzinev1n3%2Flainzine03_jp2.zip%2Flainzine03_jp2%2Flainzine03_0047.jp2",
+   "width": 4961,
+   "height": 7016
+  },
+  {
+   "n": 49,
+   "label": "48",
+   "image": "https://iiif.archive.org/image/iiif/3/lainzinev1n3%2Flainzine03_jp2.zip%2Flainzine03_jp2%2Flainzine03_0048.jp2",
+   "width": 4961,
+   "height": 7016
+  },
+  {
+   "n": 50,
+   "label": "49",
+   "image": "https://iiif.archive.org/image/iiif/3/lainzinev1n3%2Flainzine03_jp2.zip%2Flainzine03_jp2%2Flainzine03_0049.jp2",
+   "width": 4961,
+   "height": 7016
+  },
+  {
+   "n": 51,
+   "label": "50",
+   "image": "https://iiif.archive.org/image/iiif/3/lainzinev1n3%2Flainzine03_jp2.zip%2Flainzine03_jp2%2Flainzine03_0050.jp2",
+   "width": 4961,
+   "height": 7016
+  },
+  {
+   "n": 52,
+   "label": "51",
+   "image": "https://iiif.archive.org/image/iiif/3/lainzinev1n3%2Flainzine03_jp2.zip%2Flainzine03_jp2%2Flainzine03_0051.jp2",
+   "width": 4961,
+   "height": 7016
+  }
+ ],
+ "batches": {},
+ "synthesis": null,
+ "translations": {},
+ "requests_used": 1,
+ "updated_at": "2026-12-13T05:41:06+00:00",
+ "errors": {
+  "read:0": [
+   "2026-12-13T05:41:06+00:00 ValueError: Gemini blocked the reply (block_reason=None, finish_reason=RECITATION)"
+  ]
+ }
+}
