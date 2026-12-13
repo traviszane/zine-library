@@ -1,7 +1,8 @@
 # Zine Room
 
-A hidden library that hands you a random independent zine from anywhere in the world, in your
-language. It's like finding a zine in a shop in a country you've never visited.
+Zines from all over the world, translated into your language. Pull one at random or browse the
+whole library, kind of like digging through the zine pile at a little shop in a city you're only
+visiting.
 
 - **Live site:** https://zineroom.traviszane.com/
 - **JSON feed:** [`data/catalog.json`](https://zineroom.traviszane.com/data/catalog.json) and

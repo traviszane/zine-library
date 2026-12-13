@@ -299,9 +299,9 @@
       el("a", { href: lic.url, rel: "license noopener", target: "_blank" }, lic.name), ". ",
       el("a", { href: z.source_url, rel: "noopener", target: "_blank" }, t("view_ia")), ". ",
       z.digitized_by ? `Scanned by ${z.digitized_by}. ` : null,
-      el("em", {}, "Translated by AI; may contain errors."),
+      el("em", {}, "Translated by AI, so there might be mistakes."),
       lang !== "en" ? [" ", el("span", { lang }, t("ai"))] : null,
-      lic.share_alike ? " Translations are shared under the same license." : null);
+      lic.share_alike ? " The translations use the same license." : null);
 
     const nav = el("div", { class: "zine-nav" },
       el("a", { href: returnTo, class: "btn ghost" }, "← ", returnTo === "#/library" ? t("back_library") : t("back")),
