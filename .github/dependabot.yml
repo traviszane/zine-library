@@ -1,0 +1,7 @@
+# Keeps the pinned GitHub Actions (exact commit SHAs) up to date with security fixes.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly

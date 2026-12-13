@@ -117,6 +117,14 @@ Real AI calls: `cp .env.example .env`, add `GEMINI_API_KEY`, then prefix a comma
     (owner, 2026-12-08): `sturdyImg` in `site/app.js` tries IIIF, then the same page file from
     archive.org's download service, then retries with backoff, showing the page's text meanwhile.
 16. **Site:** non-commercial, no ads, no analytics, no tracking, no third-party fonts or scripts.
+18. **Visitor safety.** Zine data comes from strangers (IA uploaders) and an AI model, so:
+    the site never uses `innerHTML`/`eval`; all text goes in as text (`el()` in `app.js`).
+    Links and images pass `safeUrl()` (same-site, or HTTPS on archive.org / creativecommons.org /
+    traviszane.com). `site.safe_zine()` checks ids, page image hosts and license URLs at build time
+    and rebuilds the IA links from the id. Both pages carry a strict Content-Security-Policy meta
+    tag (no inline scripts or styles; images only from self and archive.org); keep it, and update
+    it if a new source is ever truly needed. Workflows pin actions to commit SHAs (Dependabot
+    updates them) and give the Gemini key to the one step that uses it.
 17. **Branding:** Zine Room keeps its own riso back-room look, with ties to traviszane.com: the
     shared favicon, The Writer green (`--writer`) as a riso ink, Anton for the wordmark only, and an
     "a project by Travis Zane" footer link. Colors are tokens in `site/styles.css`; light mode

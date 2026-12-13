@@ -23,14 +23,14 @@ jobs:
   daily:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           fetch-depth: 0
       - name: Set the commit author
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
         with:
           python-version: "3.12"
       - run: make setup
@@ -38,11 +38,13 @@ jobs:
       - name: Collect new catalog entries (Internet Archive, incremental)
         run: make collect
       - name: Read and translate (Gemini, capped per day in config.toml)
-        if: ${{ env.GEMINI_API_KEY != '' }}
+        # The API key is given to this step only, not to setup, tests or the collector.
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           APP_PROVIDER: gemini
-        run: make daily
+        run: |
+          if [ -z "$GEMINI_API_KEY" ]; then echo "No GEMINI_API_KEY secret; skipping."; exit 0; fi
+          make daily
       - name: Commit to main
         id: commit
         # Always save progress and the request ledger, even if a step above failed.
@@ -64,5 +66,3 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: gh workflow run pages.yml --ref main
-    env:
-      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

@@ -12,8 +12,10 @@ Both files are validated against their schemas on every build.
 from __future__ import annotations
 
 import json
+import re
 import shutil
 from datetime import datetime, timezone
+from urllib.parse import quote, urlsplit, urlunsplit
 
 import jsonschema
 
@@ -24,6 +26,46 @@ FEED_VERSION = 1
 ZINE_FIELDS = ("id", "title", "maker", "publisher", "collective", "digitized_by", "city", "country", "year",
                "original_language", "languages", "topics", "vibes", "description", "about",
                "license", "source_url", "manifest_url", "page_count", "pages", "text")
+
+
+# --- safety: everything that reaches a visitor's browser as a link or image address -------------
+# Zine data comes from strangers (Internet Archive uploaders) and from an AI model. Text is always
+# shown as text by the site, but URLs become links and image sources, so they must point only
+# where we expect: the Internet Archive and Creative Commons, over HTTPS.
+SAFE_ID = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]{0,199}$")
+IMAGE_PREFIX = "https://iiif.archive.org/"
+LICENSE_HOSTS = {"creativecommons.org"}
+
+
+def safe_license_url(url: str) -> str:
+    parts = urlsplit(str(url or "").strip())
+    if parts.scheme not in ("http", "https") or parts.hostname not in LICENSE_HOSTS or parts.username or parts.port:
+        return ""
+    return urlunsplit(("https", parts.hostname, parts.path, parts.query, ""))
+
+
+def _dim(v):
+    return v if isinstance(v, int) and not isinstance(v, bool) and 0 < v < 100000 else None
+
+
+def safe_zine(z: dict) -> dict | None:
+    """A copy of the zine with only safe link/image addresses, or None if it can't be shown safely."""
+    zid = str(z.get("id", ""))
+    if not SAFE_ID.match(zid) or ".." in zid:
+        return None
+    pages = []
+    for p in z.get("pages") or []:
+        image = str(p.get("image", ""))
+        parts = urlsplit(image)
+        if (not image.startswith(IMAGE_PREFIX) or parts.hostname != "iiif.archive.org" or parts.port
+                or parts.username or any(c in image for c in "\"'<>`\\ \n\r\t")):
+            return None
+        pages.append({**p, "image": image, "width": _dim(p.get("width")), "height": _dim(p.get("height"))})
+    lic = dict(z.get("license") or {})
+    lic["url"] = safe_license_url(lic.get("url", ""))
+    return {**z, "id": zid, "pages": pages, "license": lic,
+            "source_url": f"https://archive.org/details/{quote(zid)}",
+            "manifest_url": f"https://iiif.archive.org/iiif/3/{quote(zid)}/manifest.json"}
 
 
 def credit(z: dict) -> dict:
@@ -79,6 +121,10 @@ def build(config: Config | None = None, include_held: bool = False) -> dict:
     src, out = config.path("site_src"), config.path("site_out")
     schemas = config.path("schemas")
     zines = library.load_all(config.path("library")) if include_held else library.published(config)
+    unsafe = [z.get("id") for z in zines if safe_zine(z) is None]
+    if unsafe:
+        print(f"skipped (unsafe ids or image addresses): {', '.join(map(str, unsafe))}")
+    zines = [s for z in zines if (s := safe_zine(z)) is not None]
     targets = config.section("languages")["targets"]
     cat = config.section("catalog")
 

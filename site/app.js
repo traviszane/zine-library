@@ -30,12 +30,27 @@
     const s = (window.I18N[lang] || {})[key] || window.I18N.en[key] || key;
     return vars ? s.replace(/\{(\w+)\}/g, (_, k) => vars[k]) : s;
   }
+  // Only these addresses may become a link or an image: same-site paths and hash routes, and
+  // HTTPS pages on the Internet Archive and Creative Commons. Anything else (javascript:, data:,
+  // other sites) is dropped, even if it somehow got into the zine data.
+  const SAFE_HOSTS = /^(?:[a-z0-9-]+\.)*(?:archive\.org|creativecommons\.org|traviszane\.com)$/;
+  function safeUrl(v) {
+    const s = String(v);
+    if (/^(?:#|data\/|\.\/)/.test(s) || /^[a-z0-9._-]+\.html$/i.test(s)) return s;
+    try {
+      const u = new URL(s);
+      return u.protocol === "https:" && !u.username && !u.password && SAFE_HOSTS.test(u.hostname) ? u.href : null;
+    } catch (e) { return null; }
+  }
   function el(tag, attrs, ...kids) {
     const n = document.createElement(tag);
     for (const [k, v] of Object.entries(attrs || {})) {
       if (v == null || v === false) continue;
       if (k === "class") n.className = v;
-      else if (k.startsWith("on")) n.addEventListener(k.slice(2), v);
+      else if (k === "style") n.style.cssText = v;  // CSSOM: allowed by the content security policy
+      else if (typeof v === "function") { if (k.startsWith("on")) n.addEventListener(k.slice(2), v); }
+      else if (k.startsWith("on")) continue;  // never an inline handler from a string
+      else if (k === "href" || k === "src") { const u = safeUrl(v); if (u) n.setAttribute(k, u); }
       else n.setAttribute(k, v === true ? "" : v);
     }
     for (const kid of kids.flat(Infinity)) if (kid != null && kid !== false) n.append(kid.nodeType ? kid : document.createTextNode(String(kid)));
@@ -52,6 +67,7 @@
   // nativeW: the scan's own width. IIIF refuses to upscale (HTTP 400), so a scan narrower than
   // the bucket is asked for at "max".
   function iiif(service, px, nativeW) {
+    if (!String(service).startsWith("https://iiif.archive.org/")) return "";
     const w = SIZES.find((s) => s >= px) || SIZES[SIZES.length - 1];
     return nativeW && w >= nativeW ? `${service}/full/max/0/default.jpg` : `${service}/full/${w},/0/default.jpg`;
   }
@@ -92,7 +108,7 @@
       if (i >= 2 && !stuck) { stuck = true; onStuck && onStuck(img); }
       if (i >= srcs.length) { i = 0; timer = setTimeout(next, 30000); return; } // keep trying, slowly
       const [u, delay] = srcs[i++];
-      timer = setTimeout(() => { img.src = u; }, delay);
+      timer = setTimeout(() => { const s = safeUrl(u); if (s) img.src = s; }, delay);
     };
     img.addEventListener("error", next);
     img.addEventListener("load", () => { clearTimeout(timer); onLoad && onLoad(img); });
@@ -108,7 +124,7 @@
 
   async function loadCatalog() {
     if (catalog) return catalog;
-    const r = await fetch("data/catalog.json", { credentials: "omit" });
+    const r = await fetch("data/catalog.json", { credentials: "same-origin" });
     catalog = await r.json();
     return catalog;
   }

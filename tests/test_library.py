@@ -21,7 +21,7 @@ def zine(zid, original="es", languages=None, topics=("Music & Punk",), vibes=("g
         "license": {"code": "by-sa", "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/", "share_alike": True},
         "source_url": f"https://archive.org/details/{zid}", "manifest_url": "m", "page_count": 1,
         "subjects": ["zines", "anarchism"],
-        "pages": [{"n": 1, "label": "0", "image": "https://iiif.test/image/x", "width": 10, "height": 14}],
+        "pages": [{"n": 1, "label": "0", "image": "https://iiif.archive.org/iiif/3/x%2Fp1.jp2", "width": 10, "height": 14}],
         "text": {lang: ["t"] for lang in langs}, "flags": list(flags),
         "review": {"approved": (not flags) if approved is None else approved, "notes": ""},
         "processing": {"screen": {"hate": {"found": False, "reason": ""}, "right_wing": {"found": False, "reason": ""}}},
