@@ -117,7 +117,13 @@ a:hover { color: var(--pink); }
 .lang-count { opacity: .7; font-size: 13px; }
 .filters { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 20px; }
 .pick span { display: block; font: 700 12px var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-soft); margin-bottom: 4px; }
-.pick select { width: 100%; font: 16px var(--sans); padding: 10px; border: 1.5px solid var(--ink); background: var(--field); color: var(--ink); border-radius: 2px; }
+.pick select { width: 100%; font: 16px var(--sans); padding: 10px 38px 10px 10px; border: 1.5px solid var(--ink); color: var(--ink); border-radius: 2px;
+  /* Our own chevron, drawn in the ink color, with room around it (the browser's arrow hugs the edge). */
+  -webkit-appearance: none; appearance: none; background-color: var(--field);
+  background-image: linear-gradient(45deg, transparent 50%, var(--ink) 50%), linear-gradient(135deg, var(--ink) 50%, transparent 50%);
+  background-position: calc(100% - 20px) 55%, calc(100% - 14px) 55%; background-size: 6px 6px; background-repeat: no-repeat; }
+[dir="rtl"] .pick select { padding: 10px 10px 10px 38px; background-position: 14px 55%, 20px 55%; }
+.pick select::-ms-expand { display: none; }
 .count { font: 14px var(--mono); color: var(--ink-soft); margin: 18px 0 10px; }
 .shuffle { font: 700 20px/1 var(--serif); padding: 16px 26px; border: 0; cursor: pointer; color: var(--ink); background: var(--yellow);
   box-shadow: 4px 4px 0 var(--ink), 4px 4px 0 1.5px var(--ink); border-radius: 2px; transition: transform .1s, box-shadow .1s; }

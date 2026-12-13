@@ -129,6 +129,10 @@ Real AI calls: `cp .env.example .env`, add `GEMINI_API_KEY`, then prefix a comma
     tag (no inline scripts or styles; images only from self and archive.org); keep it, and update
     it if a new source is ever truly needed. Workflows pin actions to commit SHAs (Dependabot
     updates them) and give the Gemini key to the one step that uses it.
+19. **Site copy is the owner's voice, not an AI's** (owner, 2026-12-13). Short, plain, a bit playful
+    ("read whatever you fancy!"). No AI tells: no "catches your eye", "dive in", "curated", "whether
+    you're…", "not just X but Y", tidy rule-of-three lists or em-dash flourishes. Translations
+    should keep the same casual tone. When in doubt, ask the owner for the wording.
 
 ## How `ask()` works
 
