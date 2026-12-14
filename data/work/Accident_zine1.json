@@ -1,0 +1,298 @@
+{
+ "id": "Accident_zine1",
+ "status": "reading",
+ "started_at": "2026-12-14T04:59:14+00:00",
+ "entry": {
+  "id": "Accident_zine1",
+  "title": "Make It Look Like an Accident #1",
+  "maker": "",
+  "publisher": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "fi",
+  "language_raw": "fin",
+  "year": "2005",
+  "date_raw": "2005-02-01T00:00:00Z",
+  "license": {
+   "url": "http://creativecommons.org/publicdomain/mark/1.0/",
+   "code": "pd",
+   "name": "Public Domain Mark",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/Accident_zine1",
+  "manifest_url": "https://iiif.archive.org/iiif/3/Accident_zine1/manifest.json",
+  "page_count": 28,
+  "subjects": [
+   "punk",
+   "zine"
+  ],
+  "collections": [
+   "zines_inbox",
+   "zines",
+   "fav-abbynoor",
+   "fav-daffodevil",
+   "fav-drugstone",
+   "fav-revelation_glitch",
+   "fav-zmpno"
+  ],
+  "description_raw": "Make It Look Like an Accident #1 zine 28 pages A5, Finnish language",
+  "flags": [],
+  "collected_at": "2026-11-29T06:48:52+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/Accident_zine1%2FAccident1_jp2.zip%2FAccident1_jp2%2FAccident1_0000.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/Accident_zine1%2FAccident1_jp2.zip%2FAccident1_jp2%2FAccident1_0001.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/Accident_zine1%2FAccident1_jp2.zip%2FAccident1_jp2%2FAccident1_0002.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/Accident_zine1%2FAccident1_jp2.zip%2FAccident1_jp2%2FAccident1_0003.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/Accident_zine1%2FAccident1_jp2.zip%2FAccident1_jp2%2FAccident1_0004.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/Accident_zine1%2FAccident1_jp2.zip%2FAccident1_jp2%2FAccident1_0005.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/Accident_zine1%2FAccident1_jp2.zip%2FAccident1_jp2%2FAccident1_0006.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/Accident_zine1%2FAccident1_jp2.zip%2FAccident1_jp2%2FAccident1_0007.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 9,
+   "label": "8",
+   "image": "https://iiif.archive.org/image/iiif/3/Accident_zine1%2FAccident1_jp2.zip%2FAccident1_jp2%2FAccident1_0008.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 10,
+   "label": "9",
+   "image": "https://iiif.archive.org/image/iiif/3/Accident_zine1%2FAccident1_jp2.zip%2FAccident1_jp2%2FAccident1_0009.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 11,
+   "label": "10",
+   "image": "https://iiif.archive.org/image/iiif/3/Accident_zine1%2FAccident1_jp2.zip%2FAccident1_jp2%2FAccident1_0010.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 12,
+   "label": "11",
+   "image": "https://iiif.archive.org/image/iiif/3/Accident_zine1%2FAccident1_jp2.zip%2FAccident1_jp2%2FAccident1_0011.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 13,
+   "label": "12",
+   "image": "https://iiif.archive.org/image/iiif/3/Accident_zine1%2FAccident1_jp2.zip%2FAccident1_jp2%2FAccident1_0012.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 14,
+   "label": "13",
+   "image": "https://iiif.archive.org/image/iiif/3/Accident_zine1%2FAccident1_jp2.zip%2FAccident1_jp2%2FAccident1_0013.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 15,
+   "label": "14",
+   "image": "https://iiif.archive.org/image/iiif/3/Accident_zine1%2FAccident1_jp2.zip%2FAccident1_jp2%2FAccident1_0014.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 16,
+   "label": "15",
+   "image": "https://iiif.archive.org/image/iiif/3/Accident_zine1%2FAccident1_jp2.zip%2FAccident1_jp2%2FAccident1_0015.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 17,
+   "label": "16",
+   "image": "https://iiif.archive.org/image/iiif/3/Accident_zine1%2FAccident1_jp2.zip%2FAccident1_jp2%2FAccident1_0016.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 18,
+   "label": "17",
+   "image": "https://iiif.archive.org/image/iiif/3/Accident_zine1%2FAccident1_jp2.zip%2FAccident1_jp2%2FAccident1_0017.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 19,
+   "label": "18",
+   "image": "https://iiif.archive.org/image/iiif/3/Accident_zine1%2FAccident1_jp2.zip%2FAccident1_jp2%2FAccident1_0018.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 20,
+   "label": "19",
+   "image": "https://iiif.archive.org/image/iiif/3/Accident_zine1%2FAccident1_jp2.zip%2FAccident1_jp2%2FAccident1_0019.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 21,
+   "label": "20",
+   "image": "https://iiif.archive.org/image/iiif/3/Accident_zine1%2FAccident1_jp2.zip%2FAccident1_jp2%2FAccident1_0020.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 22,
+   "label": "21",
+   "image": "https://iiif.archive.org/image/iiif/3/Accident_zine1%2FAccident1_jp2.zip%2FAccident1_jp2%2FAccident1_0021.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 23,
+   "label": "22",
+   "image": "https://iiif.archive.org/image/iiif/3/Accident_zine1%2FAccident1_jp2.zip%2FAccident1_jp2%2FAccident1_0022.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 24,
+   "label": "23",
+   "image": "https://iiif.archive.org/image/iiif/3/Accident_zine1%2FAccident1_jp2.zip%2FAccident1_jp2%2FAccident1_0023.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 25,
+   "label": "24",
+   "image": "https://iiif.archive.org/image/iiif/3/Accident_zine1%2FAccident1_jp2.zip%2FAccident1_jp2%2FAccident1_0024.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 26,
+   "label": "25",
+   "image": "https://iiif.archive.org/image/iiif/3/Accident_zine1%2FAccident1_jp2.zip%2FAccident1_jp2%2FAccident1_0025.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 27,
+   "label": "26",
+   "image": "https://iiif.archive.org/image/iiif/3/Accident_zine1%2FAccident1_jp2.zip%2FAccident1_jp2%2FAccident1_0026.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 28,
+   "label": "27",
+   "image": "https://iiif.archive.org/image/iiif/3/Accident_zine1%2FAccident1_jp2.zip%2FAccident1_jp2%2FAccident1_0027.jp2",
+   "width": 1749,
+   "height": 2481
+  }
+ ],
+ "batches": {
+  "0": {
+   "language": "fi",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "This is an independent, self-published punk zine featuring band interviews and articles."
+   },
+   "topics": [
+    "Music & Punk"
+   ],
+   "vibes": [
+    "gritty",
+    "angry",
+    "chaotic"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "2005",
+    "evidence": [
+     "page 2: 'Kevättalvella 2005, JK.'"
+    ]
+   },
+   "facts": [
+    "Make It Look Like an Accident #1 was published in early 2005 (page 2).",
+    "The first printing had about 90 copies, each with a unique recycled cardboard cover (page 2).",
+    "The zine was edited by AK and JK (page 2).",
+    "The contact email is accident@galaway.com (page 2)."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": true,
+    "personal_info": false,
+    "notes": "Page 6 contains an antisemitic slur ('vicious Jew doctor') quoted from a Francis E. Dec text."
+   },
+   "texts": {
+    "1": "[Cover page with title MAKE IT LOOK LIKE AN ACCIDENT #1, drawing of a person throwing another into a trash can, and bottom credits for EDDIE EDWARDS SARJAKUVIA, KIERRÄTYS LEVYARVIOITA, and FRANCIS E. DEC ZINEARVIOITA]",
+    "2": "[Small photo of Francis E. Dec] MAKE IT LOOK LIKE AN ACCIDENT #1\nUusi lehti, häh? Kuka näitä muka lukee? Tässä tämä nyt joka tapauksessa on puoli vuotta idean syntymisen jälkeen. Heti alkuun haluan nuolla itseni ja AK:n puolesta vähän takapuolta: erityiskiitokset inspiraatiosta ja esimerkistä Mutiny!-, Humppalähetys- ja Vainajan velat -lehdille. Ilman näitä opuksia ei tätäkään vessalukemista olisi olemassa. Kiitos teille, sedät rakkaat.\n\nKuten perinteeseen kuuluu, ensimmäinen numero on surkea räpellys, jossa haetaan vielä lehden linjaa ja ilmettä. Jatkossa tullaan luultavasti jatkamaan sisällön puolesta samalla korkkiruuvilinjalla. Elämässä pitää olla muutakin kuin My Little Pony, nääs.\n\nTämän numeron ensimmäisessä painoksessa (n. 90 kpl) on jokaisessa kappaleessa uniikki \"kierrätyspahvista\" tehty kansi. Et jos ei löydy, oot liian hidas. Osaassa painoksesta on mukana mukana myös jonkin sortin keräilyjuliste. Gabba gabba hey!\n\nSen verran voi nyt jo luvata, että seuraavassa numerossa on juttua ainakin vinyylilevyjen \"kierrätyksestä\" ja mahdollisesti lisää sarjakuvia. Meille saa lähettää ihan mitä tahansa arvioitavaksi ja melkein mitä tahansa julkaistavaksi. Rohkeasti vain yhteydenottoa tänne päin (mailaa ensin, niin saat osoitteen).\n\nToimituskunta ensimmäisessä numerossa on AK (hieno nimi lehdelle, levyarvioita ja haastattelua) ja JK (meininki). Palautetta, haistattelua, julkaistavaa, arvosteltavaa ja sen sellasta passa lähettää osoitteeseen accident@galaway.com.\n\nErityiskiitokset Sepolle sarjakuvasta.\n\nKevättalvella 2005, JK.\n\nINFO:\n\nPalauteosoite: accident@galaway.com\n\nIlmestyy n. 2-3 kertaa vuodessa. Painos vaihtelee kysynnän mukaan. Hinta määräytyy kopiointikustannusten mukaan ja se pyritään pitämään mahdollisimman alhaalla. Kielenä suomi ja/tai englanti.\n\nMainostilaa lehdestä saa edullisesti ja mainostuloilla rahoitetaan lehden julkaisu. Rahan tilalla otetaan vastaan mieluusti myös omia räpellyksiä (levyjä, lehtiä, paitoja, sälää, mitä vaan) ja hyväntekeväisyys-/hyvistä järjestömeininkimainokset ilmaiseksi.\n\nSISÄLLYSLUETTELO #1:\nInfo 2\nEddie Edwards -haastattelu 3\nKierrätys -haastattelu 5\nFrancis E. Dec 6\nSarjakuvia 8\nZinearviot 11\nLevyarviot 12\nLukijanurkka 27\n\nToimitus suosittelee varauksetta italialaisia GOLDEN RAIN -sateenvarjoja. Onni on kultainen sade vasten kasvoja! Bella Italia!\n[Photo of Golden Rain umbrellas in a shop display with text MODE IN ITALY]",
+    "3": "[Small photo of Francis E. Dec] EDDIE EDWARDS\n\nTapasin tammikuun alussa Eddie Edwards -yhtyeen AQUn ja Genitalin tamperelaisessa Räpärällää-ravintolassa ja tässä on haastattelun tulos. - JK\n\n1. Mistä bändin nimi on peräisin? Joku tällainen urheilija viissiin on?\nGenital: Vitut mistä urheilusta.\nAQU: Bändin nimihän tulee siitä, että meidän kaikkien oikea nimi on Eddie Edward, mut meillä on vaan tällaiset tyhmät taiteilijanimet.\nGenital: Ja bändinnimi on siitä semmonen monikkomuoto.\n\nAQU: Me kuitenkin jätettiin se The-etuliite pois siitä, kun ei me kumminkaan olla mikään The Beatles.\nGenital: Vittu mutsis oli \"thhö biitles\".\n\n2. Koska ja missä bändi on perustettu ja keitä bändissä soittaa?\nGenital: AQU perusti bändin kännissä.\nAQU: Eipäs kun...\nGenital: Ja se oli niin kännissä ettei muista koska.\nAQU: Nykyinen kokoonpano on: minä - kitarasoolot ja vittuilu, Genital - basso ja perse ja sitten toi Fuck Norris - rummut ja kaikenlainen elektroninen härpäke. Tää kokoonpano on nyt pari vuotta ollut.\nGenital: Joo, Fucki on tehnyt kaikki ne nintendo-sirkusmusat mitä on noilla nauhoilla ollu. Äskettäin pikku nörtti.\nAQU: Niin, alunperin meillä oli eri rumpali ja toinen kitaristikin, mut ei tultu oikein juttuun niiden kanssa.\nGenital: Sitä kitaristiahan me vedettiin sidottuna pari kilometriä auton peräkoukusta ja jätettiin jonnekin metsikköön tuonne. Silleen hienovaraisena viestinä että et oo enää bändissä.\nAQU: Nykyään se vaihtaa kadun puolta jos me tullaan vastaan.\n\n3. Missä bändin jäsenet asuvat ja kuinka usein treenaatte?\nAQU: Genital asuu välillä kaatopaikalla ja välillä mun luona silloin kun mulla on rahaa tai ruokaa.\nGenital: Sulla ei ole koskaan sitä rahaa, kun ostat jotain Yesin rumpalin serkun bändin vinyylimegararejuttuja.\nAQU: Toi tämänhetkinen rumpali asuu vielä äiskän luona. Nössö. Sen takiahann se ei tänne haastatteluunakaan päässyt, ikää ois mut äiti ei laskenut.\nGenital: Niiden autotallissa treenataan kun sen mutsi ei oo kotona. Se ei oikein tykkää meistä, vähän salaa joudutaan siellä käymään.\nAQU: Ainakin sen jälkeen kun sä olit maalannut paskallas niiden oluhouneen tapettiin jotain pillunkuvia.\nGenital: Tai sen kun se tuli kotiin ja löysi sut nuolemasta niitä kuvia sieltä seinästä.\n\n4. Millaista musiikkia EE soittaa?\nGenital: Paskaa. Ei kaupallista potentiaalia.\nAQU: Mäkihyppycoreksi on tullut sanottua. Ei oikein huvita kamalasti rueta analysoimaan. Alkuperäinen konsepti oli vittuilla mahdollisimman paljon ja monimuotoisesti. Ei ole tervettä jos ihmisiä ei vituta.\nGenital: AQU kuule, sä oot ihan täys kyrpä ja haiset paskalle.\n\n5. Mitä julkaisuja tähän mennessä on tullut?\nAQU: Ekana tuli se \"No haist' sääki ny jo vittuus!\"-nauha, jonka piti jäädä ainoaksi tuotokseksi. Sitten alkoi tuntua että se ei ole tarpeeksi huono, ja tehtiin splitti Russian Vitaminsin kanssa.\nGenital: Ja sitten tuli “Rotten Egg Barbeque ep”, joka julkaistiin MP3:na siellä Zerga/Tulipesä-sivuilla.",
+    "4": "[Small photo of Francis E. Dec] sun persees haisee ku näädän pesä\n\nAQU: Pena on ihana.\n\n6. Onko jotain julkaisuja tulossa?\nAQU: Joo, ainakin yhdestä splitistä on ollut puhetta, tulee viissiin taas cd:nä tai cdr:nä ja sitten kasettina jonkin kusihousu tapesin kautta. Ja täyspitkät äänitteestä on ollut puhetta jo pari vuotta varmaan.\nGenital: Selitä nyt vielä siitä teemallisesta tuplalevystä johon tulee Roger Deanin kannet vittu.\n\n7. Oletteko keikkailleet ja onko keikkoja tulossa?\nAQU: Ei olla keikkailtu, mut ei olla mihinkään pyydetty. Ovat kovat suunnitelmat kyllä millainen lavashow ois.\nGenital: Joo, sä puhaltaisit tulta sun perseellä.\n\n8. Onko bändin jäsenillä muita projekteja?\nGenital: Mä huudan tossa Riistopaskassa ja Kusisysteemissä. AQUlta ei kannata ees kysyä. Se on kokopäivätoiminen runkkari.\nAQU: No pitäähän mun treenata.\nGenital: Lahjattomat treenaaa.\n\n9. Onko teillä jotain musiikillisia esikuvia?\nGenital: Sano nyt ne vitut Yessit ja Genesikset. AQUn esikuvana on Phil Collinsin munakarvat.\nAQU: Suurin musiikillinen vaikuttaja on ollut varmaan mun entisen kämpän naapurissa asunut spurgumummo, joka kesäaamuisin lauloi pihalla jotain Jamppa Tuomista sumoisella lasolinpolttamalla äänellä. Originaaliversiot soi taustalla jostain monomankasta hirveällä säröllä.\nGenital: Ja Phil Collinsin munakarvat.\n\n10. Onko jotain ikimuistoisia tapahtumia, mistä haluaisitte kertoa?\nAQU: Sokoksen vahtimestari heitti Genitalin ulos, kun se halus mennä sovituskoppiin \"sovittamaan\" uusinta Jallua.\nGenital: Vitun natsipärät saatana. Olisin mä vienyt sen hyllyyn takas.\n\n11. Jotain omia kommentteja tai asiaa lukijoille?\nGenital: Luuleks sä että tota sun paskaläyskää joku lukeeekin?\nAQU: Tai ees tätä haastattelua.\n\nTässä kohtaa baarimikko tuli kysymään, aiommeko tilata/tin jotain ja lopulta jouduimme lähtemään, kun Genital ja AQU lainasivat yhteen ääneen ekan nauhansa nimeä.\n\nKierrätyksen haastattelu tehtiin marraskuun lopulla sähköpostitse. Vastaajana vokalisti Antti.\n\n1. Keitä bändissä soittaa ja koska/missä bändi on perustettu?\nKokoonpano on melkein alusta alkaen ollut Jussi (kitara), Mike (basso ja huuto), Marko (rummut) ja Antti (huuto). Mike ja Marko perusti bändin joskus viime vuoden helmikuussa ja minä ja Jussi tultiin mukaan huhtikuussa. Bändin kotipaikka on Punkaharju.\n\n2. Kerro vähän julkaisuista ja keikoista?\nOllaan nauhoitettu treenikämpällä neliraturilla pari nauhaa, joista jälkimmäinen on julkaistu viime syynä nimellä “Kuolema ja hävistys”. Siinä on 9 biisiä. varttiin vedettynä. Lähetettiin se jossain välissä Toiseen Vaihtoehtoon arvioitavaksi, muttei ole vielä osunut silmään lehteä lukiessa. 4",
+    "5": "[Small photo of Francis E. Dec] KIERRÄTYS\n\nKeikoja ei ole tällä nimellä ollut vielä, yksi keikka vedettiin viime keväänä salanimellä kaverin bileissä ja soitettiin Discharge- ja Nausea-covereita. Ei oo oikein mitään konstia, millä noita soittokamoja roudais mihinkään keikkapaikoille, niin on nuo keikkatouhut jääny vähemmälle. Noista nauhoista vielä, että kaikki tietää ekan demon olevan paras, niin me julkaistaan seuraavaksi vasta se eka demo, hehe.\n\n3. Mitkä ovat bändin suurimmat innoitajat?\nMulle se on ehdottomasti Nausea, kovempaa bändiä saa hakea! Marko ja Jussi fanittaa Slayeria lähinnä ja sitten Mikellä on varmaan vieläkin seinällä Bad Religion -juliste, minkä se sai 13-vuotiaana. Mut Nausea kyllä uppoaa kaikkiin, että se on varmaan tän bändin esikuva. Kotimaisista tietysti Unkind ja Totuus.\n\n4. Teillä on sanoituksissa aika vakavia aiheita, mutta demolla on myös biisi “Porvareille polttopulloa perseeseen !”, joka ainakin minulle tuo helposti hymyn huulille. Mikä bändin linja on sanoitusten suhteen?\nToi biisi on tehty jossain treeneissä vartissa, mut me tykätään siitä ja ollaan itseasiassa nauhoitettu se kummallekin nauhalle. Muuten noissa biiseissä on ollut jonkun verran tällaisia henkilökohtaisia juttuja, kuten kavereiden kuolemia ja sitten jonkun verran parlamentarismin vastaisia juttuja ja luontoteemoja. Mitään selkeää linjaa ei ole tarkoituskaan pitää, vaan biisejä tehdään porukalla niistä aiheista, mitkä tuntuvat tärkeiltä.\n\n5. Mitä bändin jäsenet tekevät bändin ohella? Entä onko muita bändejä?\nMinä ja Mike kirjoitetaan ylioppilaaksi ensi keväänä ja sitten pitäisi mennä sivariin, Marko ja Jussi on työttöminä, mutta Jussi on menossa ammattikouluun jotain puuseppäjuttuja tekemään. Muita bändejä ei ole nyt, mutta Marko on soittanut parissa koviscorebändissä aiemmin. Sellaista NYHC/metallimeininkiä.\n\n6. Onko mitään tulevia julkaisuja vielä mielessä?\nNo se eka demo, tietty! Ja ollaan me nauhoitettu suunnitteilla olevan ep:n biisien demot, millä ajateltiin lähestyä muutamaa julkaisijaa. Jos kukaan ei ole kiinnostunut pistämään ep:tä pihalle, niin koitetaan itse haalia kasaan rahaa yhtä studiopäivää varten ja prässätä jossain halvalla vinyyli. Ei mitään varmaa siis ainakaan tällä hetkellä.\n\n7. Punkaharju on minulla vähän outo paikka, miten aktiivinen punk-skene siellä on?\nEi täällä kyllä meidän lisäksi taida olla mitään juuri nyt. Selfishin Otto asui täällä joskus, mutta nyt tiiä, voiko sitäkään laskea. Mitään aktivistitoimintaa täältä ei kyllä löydy. Liian pieni paikkakunta, että Aseita ei ruokaa -jutut tai vastaavat saisi ees tuulta alleensa. Kyllähän täällä on yritetty aina välillä keksiä jotain järkevää tekemistä, mutta lähinnä tulee dokattua. Tämä on aika masentavaa seutua ja jonkun verran ihmisiä tippuu, kun alkavat vetämään jotain pillereitä naamaan tai tappavat itsensä talvella samhumalla johonkin metsään. Ihan hyvä paikka, mut en mä täällä halua asua enää kauaa.\n\nKiitos bändille haastattelusta. Kierrätyksen demoa voi tilata osoitteesta kierratys@hotmail.com.\n5",
+    "6": "[Small photo of Francis E. Dec] FRANCIS E. DEC\n\nFrancis E. Dec edustaa samaa ajasta ja paikasta irrallaan leijuvaa valloittavan mieletöntä maailmaa kuin William S. Burroughs, 60-luvun beat-shamaanit ja tiettyyn rajaan asti Douglas Adams.\n\nValitettavasti emme voi kertoa hänestä enempää, sillä juuri kukaan (veljeään lukuunottamatta) tunne tätä raivolla ja vimmalla kirjoituskoneensa ääressä puurtavaa mielipuolta. Sen verran on varmaa, että hän asui vielä muutamia vuosia sitten New Yorkissa ja joutui vuonna 1996 sairaalaan tuntemattomasta syystä. Salaliiton epäonnistunut murhayritysö?\n\nJulkaisemme ohessa erään Francis E. Decin traktaatin. Tämä ja neljä muuta tekstiä löytyvät UBUwebistä (www.ubu.com) amerikkalaisen radiotoimittajan vuonna 1986 tekeminä nauhoituksina. Nauha löysi aikanaan tiensä mm. William S. Burroughsia, Genesis P-Orridgen (Psychick TV) ja Pigfacen haltuun ja kahden jälkimmäisen levyille samplepätkinä.\n\nGangster Computer God Worldwide Secret Containment policy made possible solely by Worldwide Computer God Frankenstein Controls. Especially lifelong constant threshold brainwash radio. Quiet and motionless, I can slightly hear it. Repeatedly this has saved my life on the streets.\n\nFour billion wordwide population, all living, have a Computer God Containment Policy brain bank brain, a real brain in the brain bank cities on the far side of the moon we never see. Primarily, based on your lifelong Frankenstein Radio Controls, especially your Eyesight TV, sight and sound recorded by your brain, your moon brain of the Computer God activates your Frankenstein threshold brainwash radio lifelong, inculcating conformist propaganda,\n\neven frightening you and mixing you up and the usual, \"Don't worry about it.\" For your setbacks, mistakes, even when you receive deadly injuries. This is the Worldwide Computer God Secret Containment Policy.\n\nWorldwide, as a Frankenstein slave, usually at night, you go to nearby hospital or camouflaged miniature hospital van trucks, you strip naked, lay on the operating table, which slides into the sealed Computer God robot operating cabinet. Intravenous tubes are connected. The slimy vicious Jew doctor simply pushes the starting button, based upon your Computer God brain on the moon which records progress of your systematic butchery. Your butchery is continued exactly, systematically. The Computer God operating cabinet has many robot arms with electrical and laser beam knife robot arms with fly eye TV cameras watching your whole body. Every part of you is monitored, even from your Frankenstein controls. Synthetic blood, synthetic instant-sealing flesh and skin, even synthetic electrical heartbeat to keep you alive are some of the unbelievable Computer God instant plastic surgery secrets. You are the highest, most intelligent electrical machine in the Universe.\n\nInevitability of gradualness. Usually, in a few years, you are made stringbean thin or grotesquely deformed, crippled and ugly, or even made over one foot shorter or one foot taller, as the Computer God sees fit. Virtually all of the important instant plastic surgery is done to you inside the Computer God sealed robot operating cabinet. Even unbelievable, impossible plastic surgery operations, all impossible even for dozens of vicious kosher bosher doctors working around the clock for weeks. The Computer God sealed robot operating cabinet can perform all of the above impossible plastic surgery operations overnight, enabling you over a foot, or increasing your height by\n6"
+   }
+  }
+ },
+ "synthesis": null,
+ "translations": {},
+ "requests_used": 2,
+ "updated_at": "2026-12-14T05:00:14+00:00",
+ "errors": {
+  "read:1": [
+   "2026-12-14T05:00:14+00:00 ValueError: Gemini blocked the reply (block_reason=None, finish_reason=RECITATION)"
+  ]
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "id": "screens-primer-final-imposed-compressed-2",
+ "status": "reading",
+ "started_at": "2026-12-14T05:00:14+00:00",
+ "entry": {
+  "id": "screens-primer-final-imposed-compressed-2",
+  "title": "Cracking Screens: A Scam App Primer (Imposed)",
+  "maker": "anonymous",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "en",
+  "language_raw": "eng",
+  "year": "",
+  "date_raw": "",
+  "license": {
+   "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "code": "cc0",
+   "name": "CC0 1.0 (public domain dedication)",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/screens-primer-final-imposed-compressed-2",
+  "manifest_url": "https://iiif.archive.org/iiif/3/screens-primer-final-imposed-compressed-2/manifest.json",
+  "page_count": 6,
+  "subjects": [
+   "zine",
+   "anarchist"
+  ],
+  "collections": [
+   "zines_inbox",
+   "zines",
+   "fav-rebecca_perlow"
+  ],
+  "description_raw": "https://fillerpgh.wordpress.com/2020/12/15/cracking-screens/",
+  "flags": [],
+  "collected_at": "2026-12-04T21:43:17+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/screens-primer-final-imposed-compressed-2%2Fcracking%20screens_jp2.zip%2Fcracking%20screens_jp2%2Fcracking%20screens_0000.jp2",
+   "width": 3301,
+   "height": 2550
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/screens-primer-final-imposed-compressed-2%2Fcracking%20screens_jp2.zip%2Fcracking%20screens_jp2%2Fcracking%20screens_0001.jp2",
+   "width": 3301,
+   "height": 2550
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/screens-primer-final-imposed-compressed-2%2Fcracking%20screens_jp2.zip%2Fcracking%20screens_jp2%2Fcracking%20screens_0002.jp2",
+   "width": 3301,
+   "height": 2550
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/screens-primer-final-imposed-compressed-2%2Fcracking%20screens_jp2.zip%2Fcracking%20screens_jp2%2Fcracking%20screens_0003.jp2",
+   "width": 3301,
+   "height": 2550
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/screens-primer-final-imposed-compressed-2%2Fcracking%20screens_jp2.zip%2Fcracking%20screens_jp2%2Fcracking%20screens_0004.jp2",
+   "width": 3301,
+   "height": 2550
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/screens-primer-final-imposed-compressed-2%2Fcracking%20screens_jp2.zip%2Fcracking%20screens_jp2%2Fcracking%20screens_0005.jp2",
+   "width": 3301,
+   "height": 2550
+  }
+ ],
+ "batches": {},
+ "synthesis": null,
+ "translations": {},
+ "requests_used": 2,
+ "updated_at": "2026-12-14T05:00:56+00:00",
+ "errors": {
+  "read:0": [
+   "2026-12-14T05:00:56+00:00 ValueError: Gemini blocked the reply (block_reason=None, finish_reason=RECITATION)"
+  ]
+ }
+}

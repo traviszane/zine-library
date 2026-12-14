@@ -1,0 +1,487 @@
+{
+ "id": "hyphae-zine",
+ "status": "reading",
+ "started_at": "2026-12-14T04:46:08+00:00",
+ "entry": {
+  "id": "hyphae-zine",
+  "title": "Hyphae: Some threads of information related to The Mushroom Farm",
+  "maker": "Liz Henry",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "en",
+  "language_raw": "eng",
+  "year": "2019",
+  "date_raw": "2019-07-01T00:00:00Z",
+  "license": {
+   "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "code": "cc0",
+   "name": "CC0 1.0 (public domain dedication)",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/hyphae-zine",
+  "manifest_url": "https://iiif.archive.org/iiif/3/hyphae-zine/manifest.json",
+  "page_count": 36,
+  "subjects": [
+   "zines",
+   "history",
+   "california",
+   "coast",
+   "agriculture",
+   "information",
+   "internet"
+  ],
+  "collections": [
+   "zines_inbox",
+   "zines",
+   "fav-artsed4all"
+  ],
+  "description_raw": "A zine for DWeb Camp in 2019. A place exists in our imaginations alongside all its histories that have gone before and all its future possibilities. We can extend our awareness of the land and our relationship to it, like sending out roots and leaves which will gather nutrients and sunlight and eventually become part of the soil again.",
+  "flags": [],
+  "collected_at": "2026-12-02T17:16:52+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/hyphae-zine%2Fhyphae-take2_jp2.zip%2Fhyphae-take2_jp2%2Fhyphae-take2_0000.jp2",
+   "width": 3301,
+   "height": 2550
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/hyphae-zine%2Fhyphae-take2_jp2.zip%2Fhyphae-take2_jp2%2Fhyphae-take2_0001.jp2",
+   "width": 3301,
+   "height": 2550
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/hyphae-zine%2Fhyphae-take2_jp2.zip%2Fhyphae-take2_jp2%2Fhyphae-take2_0002.jp2",
+   "width": 3301,
+   "height": 2550
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/hyphae-zine%2Fhyphae-take2_jp2.zip%2Fhyphae-take2_jp2%2Fhyphae-take2_0003.jp2",
+   "width": 3301,
+   "height": 2550
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/hyphae-zine%2Fhyphae-take2_jp2.zip%2Fhyphae-take2_jp2%2Fhyphae-take2_0004.jp2",
+   "width": 3301,
+   "height": 2550
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/hyphae-zine%2Fhyphae-take2_jp2.zip%2Fhyphae-take2_jp2%2Fhyphae-take2_0005.jp2",
+   "width": 3301,
+   "height": 2550
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/hyphae-zine%2Fhyphae-take2_jp2.zip%2Fhyphae-take2_jp2%2Fhyphae-take2_0006.jp2",
+   "width": 3301,
+   "height": 2550
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/hyphae-zine%2Fhyphae-take2_jp2.zip%2Fhyphae-take2_jp2%2Fhyphae-take2_0007.jp2",
+   "width": 3301,
+   "height": 2550
+  },
+  {
+   "n": 9,
+   "label": "8",
+   "image": "https://iiif.archive.org/image/iiif/3/hyphae-zine%2Fhyphae-take2_jp2.zip%2Fhyphae-take2_jp2%2Fhyphae-take2_0008.jp2",
+   "width": 3301,
+   "height": 2550
+  },
+  {
+   "n": 10,
+   "label": "9",
+   "image": "https://iiif.archive.org/image/iiif/3/hyphae-zine%2Fhyphae-take2_jp2.zip%2Fhyphae-take2_jp2%2Fhyphae-take2_0009.jp2",
+   "width": 3301,
+   "height": 2550
+  },
+  {
+   "n": 11,
+   "label": "10",
+   "image": "https://iiif.archive.org/image/iiif/3/hyphae-zine%2Fhyphae-take2_jp2.zip%2Fhyphae-take2_jp2%2Fhyphae-take2_0010.jp2",
+   "width": 3301,
+   "height": 2550
+  },
+  {
+   "n": 12,
+   "label": "11",
+   "image": "https://iiif.archive.org/image/iiif/3/hyphae-zine%2Fhyphae-take2_jp2.zip%2Fhyphae-take2_jp2%2Fhyphae-take2_0011.jp2",
+   "width": 3301,
+   "height": 2550
+  },
+  {
+   "n": 13,
+   "label": "12",
+   "image": "https://iiif.archive.org/image/iiif/3/hyphae-zine%2Fhyphae-take2_jp2.zip%2Fhyphae-take2_jp2%2Fhyphae-take2_0012.jp2",
+   "width": 3301,
+   "height": 2550
+  },
+  {
+   "n": 14,
+   "label": "13",
+   "image": "https://iiif.archive.org/image/iiif/3/hyphae-zine%2Fhyphae-take2_jp2.zip%2Fhyphae-take2_jp2%2Fhyphae-take2_0013.jp2",
+   "width": 3301,
+   "height": 2550
+  },
+  {
+   "n": 15,
+   "label": "14",
+   "image": "https://iiif.archive.org/image/iiif/3/hyphae-zine%2Fhyphae-take2_jp2.zip%2Fhyphae-take2_jp2%2Fhyphae-take2_0014.jp2",
+   "width": 3301,
+   "height": 2550
+  },
+  {
+   "n": 16,
+   "label": "15",
+   "image": "https://iiif.archive.org/image/iiif/3/hyphae-zine%2Fhyphae-take2_jp2.zip%2Fhyphae-take2_jp2%2Fhyphae-take2_0015.jp2",
+   "width": 3301,
+   "height": 2550
+  },
+  {
+   "n": 17,
+   "label": "16",
+   "image": "https://iiif.archive.org/image/iiif/3/hyphae-zine%2Fhyphae-take2_jp2.zip%2Fhyphae-take2_jp2%2Fhyphae-take2_0016.jp2",
+   "width": 3301,
+   "height": 2550
+  },
+  {
+   "n": 18,
+   "label": "17",
+   "image": "https://iiif.archive.org/image/iiif/3/hyphae-zine%2Fhyphae-take2_jp2.zip%2Fhyphae-take2_jp2%2Fhyphae-take2_0017.jp2",
+   "width": 3301,
+   "height": 2550
+  },
+  {
+   "n": 19,
+   "label": "18",
+   "image": "https://iiif.archive.org/image/iiif/3/hyphae-zine%2Fhyphae-take2_jp2.zip%2Fhyphae-take2_jp2%2Fhyphae-take2_0018.jp2",
+   "width": 3301,
+   "height": 2550
+  },
+  {
+   "n": 20,
+   "label": "19",
+   "image": "https://iiif.archive.org/image/iiif/3/hyphae-zine%2Fhyphae-take2_jp2.zip%2Fhyphae-take2_jp2%2Fhyphae-take2_0019.jp2",
+   "width": 3301,
+   "height": 2550
+  },
+  {
+   "n": 21,
+   "label": "20",
+   "image": "https://iiif.archive.org/image/iiif/3/hyphae-zine%2Fhyphae-take2_jp2.zip%2Fhyphae-take2_jp2%2Fhyphae-take2_0020.jp2",
+   "width": 3301,
+   "height": 2550
+  },
+  {
+   "n": 22,
+   "label": "21",
+   "image": "https://iiif.archive.org/image/iiif/3/hyphae-zine%2Fhyphae-take2_jp2.zip%2Fhyphae-take2_jp2%2Fhyphae-take2_0021.jp2",
+   "width": 3301,
+   "height": 2550
+  },
+  {
+   "n": 23,
+   "label": "22",
+   "image": "https://iiif.archive.org/image/iiif/3/hyphae-zine%2Fhyphae-take2_jp2.zip%2Fhyphae-take2_jp2%2Fhyphae-take2_0022.jp2",
+   "width": 3301,
+   "height": 2550
+  },
+  {
+   "n": 24,
+   "label": "23",
+   "image": "https://iiif.archive.org/image/iiif/3/hyphae-zine%2Fhyphae-take2_jp2.zip%2Fhyphae-take2_jp2%2Fhyphae-take2_0023.jp2",
+   "width": 3301,
+   "height": 2550
+  },
+  {
+   "n": 25,
+   "label": "24",
+   "image": "https://iiif.archive.org/image/iiif/3/hyphae-zine%2Fhyphae-take2_jp2.zip%2Fhyphae-take2_jp2%2Fhyphae-take2_0024.jp2",
+   "width": 3301,
+   "height": 2550
+  },
+  {
+   "n": 26,
+   "label": "25",
+   "image": "https://iiif.archive.org/image/iiif/3/hyphae-zine%2Fhyphae-take2_jp2.zip%2Fhyphae-take2_jp2%2Fhyphae-take2_0025.jp2",
+   "width": 3301,
+   "height": 2550
+  },
+  {
+   "n": 27,
+   "label": "26",
+   "image": "https://iiif.archive.org/image/iiif/3/hyphae-zine%2Fhyphae-take2_jp2.zip%2Fhyphae-take2_jp2%2Fhyphae-take2_0026.jp2",
+   "width": 3301,
+   "height": 2550
+  },
+  {
+   "n": 28,
+   "label": "27",
+   "image": "https://iiif.archive.org/image/iiif/3/hyphae-zine%2Fhyphae-take2_jp2.zip%2Fhyphae-take2_jp2%2Fhyphae-take2_0027.jp2",
+   "width": 3301,
+   "height": 2550
+  },
+  {
+   "n": 29,
+   "label": "28",
+   "image": "https://iiif.archive.org/image/iiif/3/hyphae-zine%2Fhyphae-take2_jp2.zip%2Fhyphae-take2_jp2%2Fhyphae-take2_0028.jp2",
+   "width": 3301,
+   "height": 2550
+  },
+  {
+   "n": 30,
+   "label": "29",
+   "image": "https://iiif.archive.org/image/iiif/3/hyphae-zine%2Fhyphae-take2_jp2.zip%2Fhyphae-take2_jp2%2Fhyphae-take2_0029.jp2",
+   "width": 3301,
+   "height": 2550
+  },
+  {
+   "n": 31,
+   "label": "30",
+   "image": "https://iiif.archive.org/image/iiif/3/hyphae-zine%2Fhyphae-take2_jp2.zip%2Fhyphae-take2_jp2%2Fhyphae-take2_0030.jp2",
+   "width": 3301,
+   "height": 2550
+  },
+  {
+   "n": 32,
+   "label": "31",
+   "image": "https://iiif.archive.org/image/iiif/3/hyphae-zine%2Fhyphae-take2_jp2.zip%2Fhyphae-take2_jp2%2Fhyphae-take2_0031.jp2",
+   "width": 3301,
+   "height": 2550
+  },
+  {
+   "n": 33,
+   "label": "32",
+   "image": "https://iiif.archive.org/image/iiif/3/hyphae-zine%2Fhyphae-take2_jp2.zip%2Fhyphae-take2_jp2%2Fhyphae-take2_0032.jp2",
+   "width": 3301,
+   "height": 2550
+  },
+  {
+   "n": 34,
+   "label": "33",
+   "image": "https://iiif.archive.org/image/iiif/3/hyphae-zine%2Fhyphae-take2_jp2.zip%2Fhyphae-take2_jp2%2Fhyphae-take2_0033.jp2",
+   "width": 3301,
+   "height": 2550
+  },
+  {
+   "n": 35,
+   "label": "34",
+   "image": "https://iiif.archive.org/image/iiif/3/hyphae-zine%2Fhyphae-take2_jp2.zip%2Fhyphae-take2_jp2%2Fhyphae-take2_0034.jp2",
+   "width": 3301,
+   "height": 2550
+  },
+  {
+   "n": 36,
+   "label": "35",
+   "image": "https://iiif.archive.org/image/iiif/3/hyphae-zine%2Fhyphae-take2_jp2.zip%2Fhyphae-take2_jp2%2Fhyphae-take2_0035.jp2",
+   "width": 3301,
+   "height": 2550
+  }
+ ],
+ "batches": {
+  "0": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is explicitly described as a zine created for DWeb Camp by an individual author."
+   },
+   "topics": [
+    "Food & Culture",
+    "Personal & Diary"
+   ],
+   "vibes": [
+    "earnest",
+    "hopeful",
+    "nostalgic"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "San Francisco",
+    "country": "",
+    "year": "2019",
+    "evidence": [
+     "page 2: 'San Francisco'",
+     "page 2: 'July 2019'"
+    ]
+   },
+   "facts": [
+    "Liz Henry made the zine for DWeb Camp (page 1, 2).",
+    "The zine was created in San Francisco in July 2019 (page 2)."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": true,
+    "notes": "Page 4 contains the funeral notice and address of a deceased person (Jesus Garcia), and page 5 lists names of surviving family members."
+   },
+   "texts": {
+    "1": "Hyphae\nSome threads\nof information related to\nThe Mushroom Farm\nA zine for DWeb Camp\n[drawing of a mushroom with labels: Cap, Gills, Spores, Stalk (stipe), Hyphae, Underground hyphae]",
+    "2": "When we scan and digitize printed media we have the possibility\nto host, preserve, and make it available in particular ways\nto particular people. None of us can predict what will happen to that\ninformation - where will it go? How will it persist, spread, or be lost? There\nis nothing permanent about the internet. Bringing digital information back\nto a printed medium, even on a personal, small, free scale such as for this\nzine, means it will go different places in the ecosystems of our information\nlandscape. Zines might end up in a cafe, in a library, in someone's bathroom,\npassed around the weekend of DWeb Camp and then flown halfway around\nthe world in a suitcase. And some of them will get thrown into the trash.\n\nPrint zines are like spores that someday may develop new roots\nand new fruiting bodies, like mushrooms. In thinking about the\ndistributed web, or webs, I like the idea of strengthening peer to peer\nconnections that are hard for well established organizations, like states\nor corporations or digital magazines (ie ad networks) or publishing\nconglomerates, to control. I'd rather see a billion small networks than one,\nor a few, overarching, strongly controlled platforms. Or, to put it differently,\nwe might do well to have both - Sidewalks are great, but we need more\ncracks in the sidewalk for good weeds to flourish and for rain to get into the\nwater table. In short I like anarchy.\n\nCurrently there is a strong narrative of the need for control, for taming,\nfor filtering, and rules and that means centralizing a lot of things that\nmay already be a little too controlled and centralized. The distributed web\nis a possible counternarrative. But, don't forget that Digital Stuff is not and\nshould not be disconnected from physical artifacts - like books.\n- Liz Henry\n\nLiz Henry\nSan Francisco\nJuly 2019",
+    "3": "Afterword - on Hyphae\nThese threads of information are paths which can be followed further.\nInformation gets lost over time, so that connections and relationships\nare hard to see. Stories disappear. History gets rewritten. The roots or\nhyphae persist & permeate our world. The ways in which we retell stories\n& histories might come from underground roots. Personal recountings,\ngovernment documents, union newsletters from 40 years ago, digitized in a\nburst of starry-eyed archiving by librarians. The remnants overlooked will\nbe the roots of our new stories.\nOne way to reconnect is to look up the histories and stories of the place\nwhere you live. Ask people about their experiences and write it down.\nPublish or broadcast it back out into the world. Congratulations - you are\nnow a participant in a grand network, a huge time-traveling conversation,\nwith people you'll never meet, with ghosts, with robots and aliens in our\nfuture worlds!\nIn putting together these snippets of information, I'm taking other\npeople's writing and reframing it, hopefully in a respectful way that\ncredits people for their work, even if it is not completely respecting\ncopyright and the rules of publishing and printing words in various media.\nI could put a list of links to all these information sources, and\nperhaps that would be more \"normal\" and more legal (or not...) but that's\nvery different from handing you this object you can hold in your hand. I\nhope you have enjoyed my editorial choices and are thinking about cool\nstuff!\n\nThe land is everywhere or the land is nowhere.\n- Tommy Orange\n\nTraces of the storyteller cling to the story like the\nhandprints of a potter cling to the clay vessel.\n- Walter Benjamin",
+    "4": "Introduction\nA place exists in our imaginations alongside all its histories\nthat have gone before and all its future possibilities. We can\nextend our awareness of the land and our relationship to it, like\nsending out roots and leaves which will gather nutrients and\nsunlight and eventually become part of the soil again.\nWhen I go to a place I like to read about it. Study the maps,\nlook up histories, people, plants, wildlife, geology. It isn't\nso much about knowing as it is about noticing. We move\naround and inhabit places which are one important level of\nbeing, experiential, like a song or a dance. The other levels of\nimaginary knowing may not be necessary, or may not always be\ndirectly expressed, but are an enhancement to our reality and\nour relationship with the world.\nHere are some of the fruits of my digging around in books &\ninternet, to share with the camp.\nPrimed with extra little windows or hooks of information, we\ncan see other dimensions of our experience. We might think,\nOh, here's that plant I read about, or, This cliff face is made of\nan ancient sand dune, as we walk past. This awareness adds\nmeaning to what we do and decide, and how we live.\nThe lives of others who have inhabited this space also surround\nus. If we look, we can see them. We will be alive for so brief of\na time, but from here, we can see the future world too. We can\ntry to hold all the past and future in our minds, so that we are\nswimming in time.\n- Liz Henry\n\nwalk to the post office or town. He will be greatly missed by all.\nA vigil and recital of the holy Rosary will be held at Benito &\nAzzaro Pacific Gardens Chapel, 1050 Cayuga St, Santa Cruz,\nCA on Friday July 5, at 6:00 pm. A Mass of Christian burial\nwill be celebrated at Holy Cross Catholic Church, 126 High\nSt, Santa Cruz, CA on Saturday July 6, beginning at 11:30am.\nA private interment will take place at Holy Cross Catholic\nCemetery in Santa Cruz. To express your condolences or share\na remembrance with the Garcia family please visit www.\npacificgardenschapel.com\n\nRhizomes\nIn botany and dendrology, a rhizome from Ancient Greek: rhizōma \"mass of\nroots\", is a modified subterranean plant stem that sends out roots and shoots\nfrom its nodes. Rhizomes are also called creeping rootstalks or just rootstalks.\nRhizomes develop from axillary buds and grow horizontally. The rhizome also\nretains the ability to allow new shoots to grow upwards.\nA rhizome is the main stem of the plant. A stolon is similar to a rhizome, but a\nstolon sprouts from an existing stem, has long internodes, and generates new\nshoots at the end, such as in the strawberry plant. In general, rhizomes have\nshort internodes, send out roots from the bottom of the nodes, and generate new\nupward-growing shoots from the top of the nodes.\nIf a rhizome is separated each piece may be able to give rise to a new plant. The\nplant uses the rhizome to store starches, proteins, and other nutrients. These\nnutrients become useful for the plant when new shoots must be formed or when\nthe plant dies back for the winter.\nFrom: https://en.wikipedia.org/wiki/Rhizome",
+    "5": "In Memory of Jesus Garcia\nSept. 6, 1922 - June 30, 2019Resident of PescaderoJesus\nRodriguez Garcia (the oldest man in Pescadero) passed away\nat his home with his loving wife, Carmen Garcia, of 73 years\nby his side on June 30th. He was 96 years young (97 in August).\nJesus was born in Mexticacan, Jalisco, Mexico. He and his wife\nmoved to Brownsville, Texas in 1950 to have a better life. He\nwent on to have 14 children (one died at the age of 2). Jesus\nworked as a janitor at the High School in Brownsville until\nthey moved to California In 1965. He worked at Campbell Soup\nMushroom Farm from 1965 until he retired in 1987. He then\nstarted working to stay active doing landscape work for various\nfamilies in the town of Pescadero.\nGarcia was a proud and hardworking man who dedicated his\nlife to his family. He is survived by his 13 children, Jesus &\nGail (Sarabia), Ruben & Arcelia (Sarabia), Rodolfo & Laurie\n(Nobriga), Socorro Brown (Larry, deceased), Raquel & Ron,\nJavier & Janine (Alves), Juanita & Earl Gurtler, Raul & Karen\n(Schriber), Irene Salas & Robin Grube, Carmen Garcia &\nChris Ow, Martin, Richard & Estela (Sanchez), Alisia & Paul\nBergholm, 29 grandkids, 38 great-grand kids and one great-\ngreat granddaughter. His favorite hobby was spending time in\nhis beautifully manicured garden and enjoying the fruits of his\nlabor. He was a well-known fixture in Pescadero and was always\nreceiving waves and hellos from local residents when he would\n\nCampbell's Soup Mushroom Farm History\nThe plant produced 50,000 pounds of mushrooms per day and\nshipped them to Los Angeles, San Francisco and Sacramento\nfor distribution throughout the state and country. They also\nshipped directly to Hawaii. The rest went to Campbell's soup\nand ended up in cans on your shelf. Money's top clients are\nSafeway, Albertson's and Vons.The 650-acre mushroom farm\nwas started in 1957 by Campbell's Soup, mainly to supply\ntheir Sacramento soup plant with mushrooms. They picked\nthe oceanside location because cooling is an important part of\ngrowing mushrooms. They saved thousands of dollars each year\ndue to the cool temperatures provided by the ocean breezes.\nThe plant operated nearly the same way it operated back in\nthe fifties. It used mostly recycled materials that would have\notherwise ended up in landfill.\nFrom Coastviews Magazine\n[drawing of a Campbell's style soup can labeled SOUP]",
+    "6": "Gazos Creek\nGazos was likely derived\nfrom the Spanish word garzas,\nmeaning “herons”.\nFrom 1500 California Place Names:\nTheir Origin and Meaning,\nWilliam Bright, 1998.\nBiking on Gazos Creek Road\nGazos Creek Rd is a beautiful quiet single lane road that travels\nunderneath a canopy of trees along Gazos Creek with minimal to no\ntraffic to the south tip of Butano State Park.\nFrom https://ridechronicles.com/tag/gazos-creek-rd/\nGazos Creek Beach\nFrom the parking lot, a short walking trail takes you to where\nGazos Creek flows into the Pacific Ocean. This moderately sized\nbeach is part of Ano Nuevo State Park and is managed by California\nDepartment of Fish and Wildlife. The south side of this beach is\nbordered by the creek, where you will find a natural estuary and\nvarious waterfowl and seabirds. To the north, mud cliffs face the\nbeach until it terminates into the ocean. Following this cliff face, you\ncan see Pigeon Point Lighthouse and Hostel in the distance. There are\nsome beautiful flowers on this beach, which adds to the ambiance of\nthe park. Depending on the time of year, this area along the Pacific\nOcean is a great spot to watch the sun set over the ocean. Migrating\ngray whales and elephant seals are common as well, so don't forget to\nbring your binoculars.- John Cody\nFrom https://www.outdoorproject.com/united-states/california/gazos-creek\n\nMutsun history - From http://amahmutsun.org/history - continued\nattempted to get the BIA to file charges against Irene Zwierlein but they\ntook no action. To find out more on the fraudulent documents go to Forgery\nClaim Blurs Tribe's Fate, Tribal Papers Forged, and Congressman Michael M.\nHonda's letter demanding action.Today the Amah Mutsun Tribe is an active\ncommunity of nearly 600 members, each of whom can trace their individual\ndescent directly to a Mission San Juan Bautista Indian and/or a Mission\nSanta Cruz Indian. Some within the Tribe can tie their descendency to other\nMissions as well. In addition to the annual gatherings discussed above, the\nTribe also holds regular membership meetings of the Tribal Council. The\nCouncil is responsible for governing the day-to-day operations of the Tribe.\nThe Tribal Council works closely with its elders, and within the traditional\nTribal structure, to resolve member concerns and carry on the business\nof the Tribe. The Amah Mutsun have developed special relationships with\nPinnacles National Monument, U.S. Bureau of Land Management, California\nDepartment of Parks and Recreation, U.C. Santa Cruz, U.C. Berkeley, U.C.\nDavis and many county and city entities. Finally, have developed\nrelationships with conservation and land trust organization to help protect\nour traditional tribal territory and Tribal interests. For these are very\ngrateful.\nFrom http://amahmutsun.org/history"
+   }
+  },
+  "1": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "This is an independent zine created by Liz Henry for DWeb Camp."
+   },
+   "topics": [
+    "Politics & DIY",
+    "Food & Culture"
+   ],
+   "vibes": [
+    "earnest",
+    "nostalgic",
+    "cozy"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "2019",
+    "evidence": [
+     "metadata: year '2019'"
+    ]
+   },
+   "facts": [
+    "The publication was made for DWeb Camp in 2019 by Liz Henry.",
+    "A.L. Kroeber is noted on page 8 as Ursula K. Le Guin's dad."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "7": "was tape recorded. Rather than provide answers to Council Members\nquestions she resign as Chairwoman. Council recommended that she submit\nher resignation in writing which she did prior to leaving the meeting.\nImmediately after resigning she regretted her decision and submitted over\nthe course of the next few months four fraudulent documents to the Bureau\nof Indian Affairs (BIA). These documents claimed she was still Chairwoman\nof the Amah Mutsun and stated that some members of the Tribe formed a\nsplinter group.Upon her resignation Vice-Chair Charles Higuera assumed\nthe Chairperson position per our Tribal Constitution. Upon learning of the\nfraudulent documents Tribal Council attempted to obtain copies of the\ndocuments and to bring this information to the BIA. In July 2003, Valentin\nLopez was elected Chairman and continued the effort to obtained and\npresent these documents to the BIA. When they were presented to the\nBIA they took no action. The Tribe attempted to get others governmental\nentities to take action and they did not. The Tribe then arranged to have\nthe documents examined by a forensic document examiner who certified\nthat the documents were indeed fraudulent. Once again we attempted to\nget a governmental entity to take action and were unsuccessful. Following\nthis we decided to go to the press and the Gilroy Dispatch published an\narticle on the findings and soon Former Congressman Richard Pombo\nordered the Department of Interior, Office of Inspector General to conduct\nan investigation into the fraudulent documents. The findings of this federal\ninvestigation concluded that Ms. Zwierlein had submitted four fraudulent\ndocuments in an effort to give the appearance that she was still the\nlegitimate Chairwoman of the Amah Mutsun Tribal Band. Next we Amah\n\nRamaytush Ohlone\nThe Ramaytush (pronounced rah-my-toosh) are the only original\npeople of the San Francisco Peninsula. In the baptismal records of\nMission Dolores, Aramay referred specifically to the area containing\nthe villages of Timigtac and Pruristac. The term Ramaytush became\na linguistic designation for a dialect of the Costanoan language that\nwas spoken by the original peoples of the San Francisco Peninsula.\nMost descendants of the indigenous groups of the San Francisco Bay\nArea, however, refer to themshelves as Ohlone while a few others use\nCostanoan.\nThe title Ramaytush Ohlone recognizes the Ramaytush as a part of a\nlarger group of the Ohlone/Costanoan peoples who lived in the area\nof the San Francisco Bay south to Monterey. Prior to the arrival of\nthe Spanish in 1769, the Ramaytush Ohlone numbered approximately\n1400 persons and lived in eleven tribelets.\nLiving descendants of the Ramaytush Ohlone originate from the\nAramai tribe and the village of Timigtac, located along Calera Creek\nin the city of Pacifica, San Mateo County. The primary family of the\nvillage at Timigtac was headed by Utchus (Ygnacio) and his wife\nMuchiate (Geronima). Their lineage was carried forward through\ntheir great-granddaughter, Leandra Ventura Ramos, whose children\naccount for four branches of the family that produced living\ndescendants.\nFrom http://www.ramaytush.com",
+    "8": "COYOTE AND HIS WIFE\nRUMSIEN COSTANOAN\nMakewiks is an animal that lives in the ocean and sometimes comes\nto the surface.\nCoyote went to the ocean with his wife. He told her not to be afraid.\nHe told her about the sea lion, about the mussels, about the crabs, and\nthe octopus. He told her that all these were relatives; so when she saw\nthem she was not afraid. But he did not tell her about the makewiks.\nThen when this rose before it frightened her so that she fell dead.\nThen when this rose before it frightened her so that she fell dead.\nCoyote took her on his back, carried her off, built a fire, and laid\nher by the side of it. He began to sing and dance and jump. Soon she\nbegan to come to life. He jumped three times and brought her to life.\nFrom INDIAN MYTHS OF SOUTH CENTRAL CALIFORNIA by A.L. Kroeber. 1907.\nhttp://www.sacred-texts.com/nam/ca/scc/scc06.htm\nLiz's note: Did you know?! A.L. Kroeber is Ursula K. Le Guin's dad.\n[drawing of a coyote]\ndrawing by rachelingua\n\nAmah Mutsun history - From http://amahmutsun.org/history - continued\nGeorge Schrepfer's daughter, Barbara, signed a notarized affidavit, where\nshe tells of her recollections during this period and identifies many of\nthe Mutsuns who worked on this ranch. The 1930s brought regular Tribal\ngatherings at marriages, funerals and baptisms, as it was required that all\nmembers assemble for the funeral of another. Many of these events were\nused to conduct informal Tribal business and exchange family and other\nTribal information. The Tribe also remained in contact to communicate\nemployment opportunities and inquire about one another's health.\nThe 1940's saw young Amah Mutsun's leave for war, and those who\nremained worked to assist the war effort in our factories. In 1947, the\nTribe participated in federal litigation to recover compensation from the\ngovernment for promises it had made during the 1850 negotiations.During\nthe 1950s and 1960s, gatherings of the Amah Mutsun Tribe were held as part\nof the San Juan Bautista Powwow, an annual three-day celebration at which\nmembers would participate in activities to celebrate their Amah Mutsun\nheritage.In 1991 the Amah Mutsun Tribe formed a government and passed\na constitution. Irene Zwierlein was recognized as Chairwoman at this time.\nIn 1992 the Amah Mutsun submitted documents requesting to have their\nfederal recognition restored. The Amah Mutsun Tribal Band is currently\nlisted as number two on the “Ready for Active Consideration” which means\nthe review of our petition should begin sometime within the next few years.\nOn March 18, 2000, a meeting was called to inquire about Chairwoman\nZwierlein's activities and leadership regarding the Tribe. This meeting",
+    "9": "between San Francisco and San Luis Obispo. A review of the 18 boxes of\narchival records of L.A. Dorrington, held at the U.S. National Archives and\nRecords Administration in San Bruno, California, clearly verifies this point.\nDorrington did not provide land to any of the tribes along the central coast\nand as a result there are no Indian reservations or rancherias within this 230\nmile central coast area.\nThe Modern Era\nSince Ascencion's death in 1930, the Tribe has become stronger, and a series\nof leaders have ushered in a new era of Tribal growth. Ascencion's daughter,\nMaria Dionicia, followed later by Mutsun members Josefa Buelna, Tony\nCorona, Joseph Mondragon, Charlie Higuera and Valentin Lopez, have taken\non Ascencion's role as spiritual and figurative heads of the Tribe.Starting in\nthe latter part of the 1920's and continuing up to the mid 1960's many Tribal\nmembers worked on the ranches in and around the Hollister and Gilroy. In\nparticular the George Schrepfer ranch located at the south end of Gilroy on\nthe Monterey Highway, played an important role for many Mutsun lineages.\nRanch owner, George Schrepfer, had a deep empathy and concern for the\nindigenous Indians of San Juan Bautista. As a result he employed many of\nthe Mutsun members during various times of the year, particularly during\nthe harvest time. They picked grapes, walnuts, tomatoes and prunes. During\ndifficult periods of the year when members did not have money for rent they\ncould always go to George Schrepfer's ranch and put up a tent until better\ntimes arrived. It was not unusual to see up to a dozen tents there at one time.\nWe have documented 11 Mutsun family groups who lived and worked on the\nSchrepfer Ranch from the late 1920's to the mid 1960's.\n\nPOISON OAK\nPoison Oak grows in different forms, depending upon the location and\nenvironment. In open areas under full sunlight, it forms a dense, leafy\nshrub usually 1 to 6 feet high.\nIn shaded areas, such as in coastal redwoods and oak woodlands, it\ngrows as individual or groups of stalks, or as a climbing vine,\nsupporting itself on other vegetation or upright objects using its\naerial roots. [You can] see poison oak shrubs in exposed areas along\nthe coast, and poison oak stalks and vines in the dense forests in the\ncoastal hills.\nThis means that you not only need to avoid plants growing on the\nground, but also vines that may be hanging down from the trees\nabove! The appearance of poison oak also changes depending upon the\nseason. In the spring, tiny crimson or rust-colored leaves emerge and\nquickly turn a vibrant green. Also in the spring poison oak produces\nsmall, white-green flowers at the point where leaves attach to the\nstem.\nIn the summer, poison oak\nleaves are a vibrant green and\nmay be dull or glossy. Whitish-\ngreen, round fruit form in late\nsummer.\nIn the fall, the leaves turn attractive shades of\norange and red, and later turn brown and fall to\nthe ground.\nFrom: http://www.trailstompers.com/trail-runners-guide-to-\npoison-oak.html\n[drawing of poison oak leaves]\n\nNote! if you think you may have gotten poison oak,\nstop by the medical area (behind the kitchen!)",
+    "10": "The San Gregorio Fault\nThe San Gregorio Fault is an active, 209 km (130 mi) long fault\nlocated off the coast of Northern California.\nThe southern end of the fault is in southern Monterey Bay, and the\nnorthern end is about 20 km northwest of San Francisco, near Bolinas\nBay, where the San Gregorio intersects the San Andreas Fault.\nMost of the San Gregorio fault trace is located offshore beneath\nthe waters of Monterey Bay, Half Moon Bay, and the Pacific Ocean,\nthough it cuts across land near Point Año Nuevo and Pillar Point.\nThe San Gregorio Fault is part of a system of coastal faults which\nrun roughly parallel to the San Andreas.[1] The movement of the San\nGregorio is right-lateral strike-slip, and the slip rate is estimated to\nbe 4 to 10 mm/year (0.2 to 0.4 inch/year). The most recent major\nearthquake along the fault occurred some time between 1270-1775\nAD, with an estimated magnitude of 7 to 7.25.\nFrom https://en.wikipedia.org/wiki/San_Gregorio_Fault\n[map showing San Gregorio and San Andreas Faults]\n\nMutsun history - From http://amahmutsun.org/history - continued\nDorrington report as a final document is incredulous. This report had a life\nor death impact for many California tribes. For the most part Dorrington\nprovided a one to two sentence report on each Tribe. For the Amah Mutsun,\nwho were identified in the dorrington report as the San Juan Bautista Band,\nDorrington's wrote: “In San Benito County, we find the San Juan Bautista\nBand, which reside in the vicinity of the Mission San Juan Bautista, which\nis located near the town of Hollister. These Indians have been well cared\nfor by Catholic priests and no land is required.”Based on Dorrington's\n“final report,” which contained no evidence, supporting documentation or\nconfirmation of any type for his fraudulent statements, the Amah Mutsun\nTribal Band's federal recognition status was illegally terminatedThe\nAmah Mutsun were never notified by Dorrington that he was tasked with\ndetermining the land needs of California Tribes. Also, the Indian Field\nServices provided our Tribe that we were being dropped\nfrom federal recognition and no due process was followed. By law only an\nAct of Congress can terminate a federally recognized tribe. The Indian Field\nServices made the determination that there was no need to purchase land\nfor the Amah Mutsun Tribe with no site visit or review, no documentation\nor evidence to support their decision was provided and no internal report or\nfield study was developed. This egregious act has had a devastating impact\non approximately seven generations of our Tribal members. Our language,\nsongs, religion, oral histories, traditional beliefs, dances, medicines, foods,\netc., were all negatively impacted by this fraudulent government report.\nFinally, there is no record of Dorrington ever visiting the territories",
+    "11": "served as Superintendent in the newly created Sacramento office of the\nIndian Agency. As Superintendent, Dorrington was instructed to determine\nthe land needs for California Tribes under his jurisdiction. On June 23, 1927\nDorrington submitted his final report which listed approximately 230 tribes;\nthese tribes represented over 11,500 Indians. (See Dorrington Report.)Each\nof these tribes met the federal definition of a tribe as they were originally a\nbody of people bound together by blood ties who were socially, politically,\nand religiously organized, who lived together in a defined territory and\nwho spoke a common language or dialect. Finally, the federal government\nmaintained the responsibility for a trust relationship for all these Tribes.\nThis meant the United States acknowledged it had a responsibility to protect\nthe sovereignty of each tribal government, to manage the prosperity and\nresources of Indian tribes and to protect their religion and culture.Of the 230\nTribe's listed approximately 45 Tribes, about 3,000 Indians, were provided\nland. The tribes for which land was purchased are now federally recognized\nTribes and have a special, legal relationship to the U.S. Government. These\ntribes are also recognized as having tribal sovereignty which provides for\ndirect government-to-government relationships with the U.S. government\nand that no decisions by the federal government can be made about tribal\nland or tribal members without their consent. With few exceptions, the 8,500\nIndians who did not receive land and their descendents remain landless\nthrough today. As a result of the Dorrington report the federal government\nillegally dropped its trust responsibility and federal recognition status of\nthe approximate 185 tribes; including the federal recognition of the Amah\nMutsun.The fact that the Indian Service agency even accepted the Amah\n\nThe Purisima Formation and Related Rocks\nBy Charles L. Powell, II\nThe Purisima Formation is represented in coastal central california by\nconglomerate, sandstone, shale, diatomite, and minor ash beds in Marin, San\nMateo, Santa Clara, and Santa Cruz Counties . These rocks range in age from\nlate Miocene to late Pliocene, and mostly were deposited in inner sublittoral\nwater depths (low water to 50 m),although at one locality bathyal water\ndepths (> 100 m) are indicated. Where fossils are present, they indicate a\nnormal marine environment, in water possibly slightly cooler than exists\nat the same latitude today. An exception to this is in the Chittenden Pass/\nSargent oilfield area and to a lesser extent at Scotts Valley, where warm-\nwater mollusks from theCentral Valley Pliocene seaway are evident.\nThese warmer-water mollusks are missing in the open-coast outcrops that\ncomprise the Purisima Formation to the north.Since it first described\nthe Purisima Formation has been considered to range from Miocene to\nPliocene in age. It is still considered to range from Miocene to Pliocene and\nrecent biostratigraphic and absolute dating techniques have corroborated\nand refined this age assignment.\nFrom: https://pubs.usgs.gov/of/1998/of-594/of-594_2a.pdf\n\nGeologic Time\nThe Miocene is the first geological epoch of the Neogene Period and\nextends from about 23.03 to 5.333 million years ago.\nThe Pliocene epoch is the epoch in the geologic timescale that\nextends from 5.333 million to 2.58 million years BP. It is the second\nand youngest epoch of the Neogene Period in the Cenozoic Era.\n[chart showing Cenozoic Era geologic time scale]",
+    "12": "Cinderblocks\nConcrete blocks are made from cast concrete (e.g. Portland cement and\naggregate, usually sand and fine gravel, for high-density blocks). Lower\ndensity blocks may use industrial wastes, such as fly ash or bottom ash, as an\naggregate. Recycled materials, such as post-consumer glass, slag cement, or\nrecycled aggregate, are often used in the composition of the blocks.\nConcrete block, when built with integral steel reinforcing or in tandem with\nconcrete columns and tie beams and reinforced with rebar, is a very common\nbuilding material for the load-bearing walls of buildings, in what is termed\nconcrete block structure (CBS) construction. American suburban houses\ntypically employ a concrete foundation and slab with a concrete block wall\non the perimeter.\nOther common uses for concrete block wall is interior fire-rated partition\nwalls, and exterior backup wall for attachment of building envelope systems\nand facades.\nFly ash is a coal product composed\nof (fine burned driven out boilers with the\nAsh that bottom of the boiler's combustion chamber (commonly called a bottom ash) is\ncalled bottom ash. In modern coal-fired power plants, fly ash is generally\ncaptured by electrostatic precipitators or other particle filtration equipment\nbefore the flue gases reach the chimneys. Together with bottom ash removed\nfrom the bottom of the boiler, it is known as coal ash.\n[diagram of a cinder block with labels]\nFrom https://en.wikipedia.org/wiki/Concrete_masonry_unit\nNote from Liz: Included so we remember the things we build are not\nseparate from the earth. Obviously, they're made of Stuff but the process of\nwhere the Stuff comes from can be quite opaque.\n\nhistory - From http://amahmutsun.org/history - continued\nMissions transcribing notes from Spanish to English. He also requested other\ninformation ranging from plants and their medicinal uses to recipes. Mr.\nHarrington's daughter donated letters written by Martha, her mother and\nother family members to the Santa Barbara Mission.By 1928, many Tribal\nmembers were not afraid to cooperate with federal authorities and were\nincluded in the 1928 Indian Enrollment Process. On their enrollment forms,\nmembers were accurately identified as “Mission Indian, San Juan Bautista”\nfor the first time. At least 65 members of the Amah Mutsun were enrolled,\nincluding the ancestors of several prominent Mutsun families of today.\nBy this time, the Amah Mutsun had resurfaced as a cohesive Tribal unit,\nallowing itself to be publicly visible to whites and Hispanics after so many\nyears of suppression and compulsory sequestration.Ascencion had succeeded\nin reinvigorating Amah Mutsun identity and raising non-Indian awareness\nof the Tribe. According to one historian, her reburial was “one of the largest\nin funerals in the history of the County” that paid “honor not to one person\nonly, but to the entire Tribe.” In 1995, Ascencion Solorsano was elected into\nthe Gilroy, California Hall of Fame. In 2003, the first middle school built in 30\nyears in Gilroy was named Ascencion Solorsano Middle School. This state of\nthe art school is a part of the Gilroy Unified School District.\n\nThe Dorrington Report\nInfo in 1915 Lafeyette A. Dorrington was assigned as a special agent with the\nIndian Services in California. Indian Services was later named the Bureau of\nIndian Affairs under the U.S. Department of the Interior. In 1923 Dorrington"
+   }
+  },
+  "2": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "This is a self-published zine about the history and context of the mushroom farm."
+   },
+   "topics": [
+    "Politics & DIY",
+    "Food & Culture"
+   ],
+   "vibes": [
+    "earnest",
+    "nostalgic",
+    "gritty"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "2019",
+    "evidence": [
+     "metadata: \"year\": \"2019\""
+    ]
+   },
+   "facts": [
+    "A zine created for DWeb Camp in 2019 by Liz Henry (from metadata)."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "13": "The Era of Ascencion\nThrough the 1900 Census and a separate census authorized by Congress\nin 1906 that targeted non-reservation California Indians, the federal\ngovernment took a renewed and somewhat more positive interest in Indians.\nThe Tribe’s re-emergence during this period can be heavily attributed to\nAscencion Solorsano de Cervantes, around whose home much Tribal activity\nwas centered. Ascencion’s house became a place where members came on\na daily basis to enlist Ascencion’s support and to share news with other\nmembers. Ascencion became a repository for Tribal history, learning stories\nfrom others and passing on traditions and Tribal lore to the next generation.\nShe took on the responsibility for finding employment, food and medicine\nfor members of the Tribe who needed her help. Her leadership in the first\nthree decades of the 20th century was critical to the future of the Tribe,\nand coincided with this time when the Tribe’s members were finally able to\npractice their culture publicly. Alfred Kroeber extended the first and second\nvolumes of Father Felipe de la Cuesta’s work on the Mutsun language, and\nTribal customs, in the early 1920’s. Subsequently, John Peabody Harrington\ncontinued his research by conducting follow-up interviews with Ascencion\nSolorsano and the San Juan community throughout the 1930’s. Mr.\nHarrington’s body of work provides one of the best linguistic and culturally\nrich set of records, covering a specific Tribe and their language. Mr. J.P.\nHarrington and the Smithsonian Institute employed Ascencion Solorsano’s\ngranddaughter, Martha Herrera. They met when Mr. Harrington went to\nNew Monterey to interview Ascencion before her death. Martha was hired\nas his secretary and traveled with him to various California Amah Mutsun\n\nCampbell Soup Unit Signs Contract\nAfter Short-Lived Boycott\nUFW President’s Newsletter, Nov 27, 1978\nFarm workers at the Pacific Mushroom Farm, a subsidiary of Campbell\nSoup Company, ended a ten week strike at the Pescadero, California\ncompany with the signing of a two year contract on November 6.\nAgreement on the contract averted a planned nationwide boycott of\nCampbell Soup products after contract talks had deadlocked. Farm\nworker support committees across the U.S. and Canada had prepared\nto initiate the boycott when news came from the company that it\nhad agreed to farm worker contract demands and wished to resume\nnegotiations. AFL-CIO President George Meany had also telephoned\nthe chairman of Campbell’s board of directors to inform him that\nthe UFW had asked for AFL-CIO sanction of the planned nationwide\nboycott drive.\nThe boycott action came eight weeks after the Pacific Mushroom\nworkers walked out on strike due to the company’s failure to bargain\nin good faith. The agreement calls for minimum wages of $3.85 per\nhour for the first six months, $4.00 per hour beginning May, 1979,\nand $4.15 starting in November of next year. It also provides for nine\npaid holidays per year, including Washington’s Birthday, Good Friday,\nMemorial Day, July 4, September 16 (Mexican Independence Day),\nThanksgiving, Christmas, and New Year’s Day.\nPacific Mushroom workers will qualify for vacation pay after one\nyear’s continuous service to the company. Vacation benefits range\nfrom one week off with 2% of yearly wages after one year’s service\nto four weeks off at 8% of annual pay for 20 years’ service. The\ncontract also provides for medical and pension benefits, Citizenship\nParticipation Day Fund and Martin Luther King Jr. Farm Worker Fund.\nThe UFW won an election at the company in August, 1977. We were\ncertified as bargaining agents later that year and negotiations\nbegan in January, 1978. All 210 Pacific Mushroom workers walked",
+    "14": "out on strike on August 26, after eight months of nearly fruitless\nbargaining. The Agricultural Labor Relations Board filed a complaint\nagainst Pacific Mushroom and Campbell Soup last summer for bad\nfaith bargaining. Bargaining began in earnest in late September and\nOctober and agreement was reached last month. The contract\nwas ratified by a vote of 189 to 1. Our congratulations go to all the\nworkers at Pacific Mushroom who stayed strong throughout the\nstrike. Special credit for the contract should go to the members of\nthe Negotiating Committee, Brothers Salvador Amezquita, president;\nMiguel A.G. Montesinos, secretary; Ramiro Guerrero, Jose A. Alvarez,\nEduardo Perez, and Pablo Camacho, committee members. The regular\nUFW negotiator was Sister Marion Steeg.\nFrom: https://libraries.ucsd.edu/farmworkermovement/ufwarchives/\nufwtexas/03_UFW/Vol%201%20No%2020%2055.pdf\n\nRural Migration News, April 2001\nMushrooms. Money’s Mushrooms in Pescadero in San Mateo County\nfiled for bankruptcy in November 2000. The UFW staved off the\nplanned closing of the 54-year facility (operated most of those years by\nCampbells) by offering to reduce wages to keep the facility open.\nFrom: https://migration.ucdavis.edu/rmn/more.php?id=502_0_3_0\n[drawing of a bowl of soup and mushrooms]",
+    "15": "by the Anglo settlers. Because the treaties were never signed all California\nIndians not living on reservations, such as the Mutsun, became landless\nIndians. The California solution to the Indian problem was that the Governor\nof California, Peter H. Burnett, signed an Executive Order to Exterminate all\nIndians (see Early California Laws and Policies Related to California Indians,\nKimberly Johnson-Dodds, California State Library, California Research\nBureau): That a war of extermination will continue to be waged between the\nraces, until the Indian race becomes extinct, must be expected. While we\ncannot anticipate this result but with painful regret, the inevitable destiny of\nthe race is beyond the power or wisdom of man to avert. Governor Peter H.\nBurnett, January 7, 1851\nAs a result of this Executive Order, the state of California paid $.25–$5.00\nbounty for every killed Indian and funded military expeditions for the\npurpose of exterminating Indians. During this campaign the State paid\nover $1,200,000.00. A report by the California State Library shows that over\n$259,000 were spent on efforts in Monterey County and Mariposa County.\nCounty lines were drawn differently during this time, but Monterey County\nincorporated the traditional tribal territory of the Amah Mutsun. These\ncampaigns continued until 1859.\nDuring the last half of the 19th century, state hostility toward Indians\ncontinued, manifesting itself in numerous legal restrictions that deprived\nIndians of civil rights, voting rights and basic judicial protections (see Early\nCalifornia Laws). Their subsistence was again threatened by the government,\nwhich considered ejecting all Indians from the state. Obviously, this\nenvironment was not conducive to Indian proclamations of sovereignty,\n\nAmah Mutsun history — From http://amahmutsun.org/history - continued\ndemands for ancestral lands, or declarations or Tribal identity. This\npervasive, statewide persecution sent an unambiguous message to the Amah\nMutsun: hide or be eradicated/exterminated.\nAn act for the relief of the Mission\nIndians in the State of California: 1891\nIn 1891 the President of the United States signed an act for the relief of the\nMission Indians in the State of California. (Robin, link to Mission Indian Act\nof 1891. word document ) This Act provided that “a just and satisfactory\nsettlement of the Mission Indians residing in the State of California upon\nreservations which shall be secured to them as hereafter provided.” and ”\nThat it shall be the duty of said commissioners to select a reservation for\neach band or village of the Mission Indians residing within said State, which\nreservation shall include, as far as practicable the lands and villages which\nhave been in the actual occupation and possession of said Indians, and\nwhich shall be sufficient in extent to meet their just requirements, which\nselection shall be valid when approved by the President and Secretary of the\nInterior.”It appears as if though the Act for the Relief of the Mission Indians\nof the State of California was relegated to those mission tribes of southern\nCalifornia who obtained land and have reservations. It also appears that\nthe State of California opposed other Mission Tribes obtaining lands or a\nreservation. The Amah Mutsun believe that this Act gives Federal Recognition\nStatus to the Amah Mutsun Tribe and that our Tribe was illegally denied a\nreservation in both San Juan Bautista and Santa Cruz.",
+    "16": "Pescadero mushroom farm is\nclosing after end of the year\nBy MATT KAPKONOV 24, 2004\nMoney’s Pacific Mushroom Farm, which employs 200 in one of the few\nunionized labor forces on the coast, plans to close its Pescadero facility by\nJan. 10.\nKeith Potter, CEO of the Canadian mushroom conglomerate, said the\nPescadero farm hasn’t produced a profit in the four years Money’s has\nowned it. The company owns plants in Michigan and Indiana that will also\nclose soon, he said. “People have worked hard to make these farms go and\nit’s just disappointing that we had to close them,” Potter said in a telephone\ninterview. “We just ran out of cash.”\nThe mushroom farm dates back to 1957 when the Campbell Soup Company\nopened the farm to supply mushrooms for its soups. “It’s been pretty awful.\nWe’ve had three owners at least since Campbell’s,” said Wendy Taylor, a\npastor who works with Latino farm laborers on the South Coast through her\norganization, Puente de la Costa Sur. “I’m fearful about it,” she said. “That’s\nthe biggest company we have out there.”\nJack Olsen, executive administrator of the San Mateo County Farm Bureau in\nHalf Moon Bay, said he’s concerned about the farm’s closure, too, but hopeful\nthat the facility can resume operations under different ownership. “It is\none of the only (United Farm Workers) contracts in the area,” Olsen said. “I\nwouldn’t say it’s one of the highest paid.” It’s a union facility, but they don’t\nprovide housing,” he said, adding that there are “superior” farming jobs on\nthe coast because of the worker housing that other farm owners provide.\nMuch of the labor force are natives of Mexico living in Santa Cruz County,\nOlsen said. “The majority of the people working at that facility don’t live in\nSan Mateo County,” he said. Taylor said her concern falls primarily on the\nworkers’ livelihood and the closure’s impact on the community. “It is not\nthe season to go find another job. It always happens at Christmas,” she said.\n“What a heartbreak - can’t go home, can’t afford to go back to Mexico.”\nPotter said the company has been pursuing potential buyers for the farm\nsince May, but nothing has come to fruition yet. Money’s, which reported\nsales of more than $210 million in 2000, is also in the beginning stages of",
+    "17": "being sold, Potter said. “We don’t see that there is a good possibility that\nanybody is going to operate the farm, so we have to close it,” Potter said.\n“It’s not a good economic sign,” Taylor said. “You keep praying this kind of\nthing doesn’t happen, but it keeps coming.”\nThe farm’s last shipment will go out at the end of the year.\nFrom https://www.hmbreview.com/news/pescadero-mushroom-farm-is-closing-\nafter-end-of-the-year/article_79410eba-006c-5c11-9716-a126c372fcd5.html\n\n[decorative divider]\nIn the Gardens of Popeloutchom\n[decorative divider]\nMargo Angel Man\nTHEIR garden of this world was called Popeloutchom. It was a\nplace of beauty and constant delight where work was unnecessary,\nthe air clean, the water clear, and the earth naturally fruitful. The\npeople of Popeloutchom were gentle, as the breezes that caressed them\neach evening. They believed their garden to be the most beautiful\nplace in the world. And because of this they had no desire to travel\nfar to look upon lesser lands created by the gods for lesser men.\nIn the English translation from their own language—a language\nlong since lost—they called themselves “The Westerners” because\nthey were the westernmost group of several distantly-related Indian\ntribes. But over the years they had lost contact with their eastern\ncousins who had, like snow before the summer sun, gradually melted\naway. But the gods had seen fit to preserve and sustain the Westerners\nin their lovely gardens of Popeloutchom.\nThe Westerners were an ingenuous people who knew neither treach-\nery nor deceit. They welcomed strangers who stumbled upon their\nvillages. The strangers were treated as honored guests who might\nconvey the legends and the wisdom of distant places.\nAnd so the Westerners welcomed the first white men who “dis-\ncovered” their gardens. But unlike the earlier sojourners in this land,\nthe white visitors had come to stay. They brought swords and guns\nand Bibles and plows and horses and built dwellings and missions.\nThey also brought their deadly irresistible trinity—cholera, small pox\nand measles. The Westerners died in bunches. Those who lived were\ntaught the virtues of work and contrition. They were even given a\nnew name by the white men. They were now called the San Juans.\nThe Westerners paid a high price for their hospitality. Everything—\n\nAmah Mutsun history — From http://amahmutsun.org/history - continued\nwould kill them all. It wasn’t long before the rush for gold forcibly displaced\nthe Tribe’s member’s from their new homes. They were rounded up like\ncattle and forced to work, and their children were kidnapped and enslaved.\nMany were simply killed. The Anglos had no respect for the culture and\ntraditional ways of the aboriginal people, nor for their rights to occupancy of\nthe land. Anglos, furthermore, were afraid of the California Indians from the\noutset. Due to the Anglos’ experiences with the Plains Indians, the California\nIndians were treated with brutality. In early 1850’s, both the Federal and the\nState governments concluded there was an “Indian problem.” To deal with\nthis “problem” both governments developed their own solution. The federal\ngovernment became alarmed by reports of violence against the aboriginal\npopulations, and in 1852 it established special military reservations to\nremove some of the Indians from the general population. At these military\ncompounds, the federal government conducted treaty negotiations with\nlocal Indians. Some of the San Juan Indians participated in the negotiations\nserving as interpreters between the Americans and Tribal Chiefs and were\nsignatories to the treaties signed near Pleasanton. Immediately after the\ntreaties were completed, a powerful California business and political lobby\nquashed all hopes of getting the treaties ratified in the Senate (see 1851-52;\nCalifornia’s response to Federal Treaties Negotiated with the Indians, page\n23) The U.S. Senate placed the treaties in confidential files and ordered\nthat they be sealed for 50 years. In 1905 the Senate voted to remove the\ninjunction of secrecy but the proposed reservation land was now spoken for",
+    "18": "the Amah Mutsun settled for a time in the town of San Juan Bautista. It is\nmuch more complicated than this as the Indians had already begun working\non the Rancheros. During the Mexican period Indians were forced to work\nunder a peonage-system. They worked in slave or near slave-like conditions\nperforming work such as shearing sheep, herding cattle, cutting lumber,\nharvesting crops, pounding grain into flour, building houses, tanning hides,\ncleaning houses, serving meals, and making tile and adobe bricks. During\nthe Mexican period shipping traffic increased. Ships from the eastern coast\ncould bring manufactured goods such as fish hooks, cotton cloth, blankets,\nshoes, exotic spices, etc. to the California Coast. These items were traded\nfor the skins of wolverines, fisher martens, mink, beaver otters and whale\noil. The trapping/hunting of these species greatly reduced the populations\nof these animals. During this period of time Native plants such as oak trees,\nwere logged for fuel, carts and other purposes. Native plants were eaten\nby cattle and sheep before they could seed and the population of these\nplants were drastically reduced. Throughout the Mexican period measles,\npneumonia, diptheria, and venereal and other diseases spread throughout\nthe Native population. During the Mexican period it is estimated that the\npopulation of California Indians was reduced by 100,000; their population\nwent from 200,000 to 100,000 in this short period of time.\nThe Arrival of the Americans: 1848\nIn 1848, the Amah Mutsun were disturbed again when Anglo settlers came to\nthe region. A story within the Amah Mutsun Tribe is that when the Indians\nheard that the Americans were coming to California they gathered together\nin the corner of a room and cried because they were certain the Americans\n\nCalifornia Bountiful\nSaving San Mateo\nMay/June 2006\nNot long ago, the mushroom farm in Pescadero served as little\nmore than a paycheck for a brother, a sister and two of their\nco-workers. Today, it’s a partnership. The four pooled their\nresources last fall after the business failed under its previous\nowners. “When the farm closed, 220 people were put out of\nwork, so we were concerned for the community,” said partner\nLinda Tichenor. “We thought we’d give it a shot. Right now we\nare up to 90 employees and we hope to grow even more. We\nlove it here.” - By Christine Souza\nFrom http://californiabountiful.com/features/article.aspx?id=251\n[photograph of Raul Guzman, Linda Tichenor, Teresa Godoy and Luis Godoy]\nRaul Guzman, Linda Tichenor, Teresa Godoy and Luis Godoy\nOwners, Pacific Coast Mushroom Co."
+   }
+  },
+  "3": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "This is a self-published zine about local history, agriculture, and land use."
+   },
+   "topics": [
+    "Food & Culture",
+    "Politics & DIY"
+   ],
+   "vibes": [
+    "earnest",
+    "nostalgic"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "2019",
+    "evidence": [
+     "metadata: 'year': '2019'"
+    ]
+   },
+   "facts": [
+    "A zine created for DWeb Camp in 2019 by Liz Henry.",
+    "Discusses the history and land stewardship of the Amah Mutsun Tribe.",
+    "Covers the history and reopening of Pacific Coast Mushrooms (formerly Money's Mushrooms) in Pescadero, California."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "19": "called \"neophytes,\" attempted to flee the harsh conditions and slavery of the\nMission. As a result, Spanish military expeditions were routinely dispatched\nto look for runaways and bring them back to the Mission.Some of the Amah\ntook up weapons against the Spanish. First were the Ausaima; in 1802 after\na series of battles the Ausaima were defeated. Some records indicate that\nthey may have moved to the central valley near the Merced River. The\nOrestac also battled the Spanish, but with little success. Arrows, stones and\ntomahawks are of little consequence when facing guns, swords and mounted\ncavalrymen fitted with lances. Under these oppressive conditions, the Amah\nwere forced to conduct their tribal activities and speak their language in\nsecret. This practice became a part of the discrimination and persecution of\nthe Amah Mutsun. At the same time, while life at the Mission was repressive,\nthe plight they experienced broke down any barriers that may have existed\nbetween the inhabitants of the different Amah Mutsun villages. This\nfacilitated the public re-emergence of the Tribe in the 20th century.Although\nthe stated goal of the Missions was to return land to the Indians, no land was\never provided. During the Mission period over 19,421 Indians died at Mission\nSan Juan Bautista and approximately 150,000 Indians died in California.\nAccording to anthropologist estimates the California Indian population was\nreduced from 350,000 to 200,000 during this time.\nMission Records\nThe San Juan Bautista Mission priests were excellent record-keepers,\nand they maintained meticulous documentation of many Amah Mutsun\nactivities. In 1841, Father Felipe de la Cuesta, a priest of Mission San Juan\nBautista, published the Mutsun language in Europe, which was followed by a\nFormer workers stem loss,\nreopen mushroom farm\nBy Julia M. Scott | Bay Area News Group\nJune 5, 2006 PESCADERO -\nLike their father before them, Teresa and Luis Godoy always counted\non their careers at a South Coast mushroom farm to support their\nfamilies. What they didn't count on was owning it some day. Faced\nwith the prospect of losing their jobs - along with 230 of their co-\nworkers - when the farm owner, Money's Mushrooms, filed for\nbankruptcy protection in 2000, the Godoys met with a group of\nemployees to strategize how to salvage the company.\nTen months after the farm was sold to a Hong Kong-based investment\ncompany, six former Money's Mushrooms workers mortgaged their\nhomes and took out a six-year lease on the property from the new\nowners.\n\"We wanted to fight for this farm. Our lives were growing\nmushrooms. We knew that they could be profitable, or at least make\njobs for people,\" said Teresa Godoy, now head grower at the newly\nrenamed Pacific Coast Mushrooms.\nSince the farm reopened in October, it has rehired 120 workers and\nreplanted three of the mushroom-growing warehouses on the 700-\nacre site. The company recently broke even and expects to make an\n$8 million to $10 million profit in the coming fiscal year, according to\nco-owner and marketing director Linda Tichenor. \"We were working\nsix days, 65 hours a week until recently,\" Tichenor said.\nThe workers grow, pick and ship about 140,000 pounds of fresh\nportobello and agaricus (white cap) mushrooms to markets and stores\nthroughout California. Without the money to invest in modernizing\nthe farm, Pacific Coast's mushroom crops are grown exactly the\nsame way they were 30 years ago, when the property was owned by\nCampbell's Soup Co.",
+    "20": "On a hill overlooking the ocean, two giant boilers pump 140-degree\nheat into a sealed warehouse stacked with wooden beds of compost.\nThe steam pasteurizes the compost, which is mainly composed of\nhorse and chicken manure, and transforms the ammonia into protein.\nA machine plants the fertile soil with grains of rye that contain\ninvisible mushroom spores.\nA cocktail of peat moss, spent lime and other vitamins are then added\nto the mix, which is covered with plastic sheeting for 12 days while\nthe mushrooms spawn. They can be harvested within 18 days.\nPicking mushrooms is intensely focused work. In the half-light of a\nshuttered, 1,700-square-foot warehouse, workers hoist themselves up\non a towering series of wooden beds, holding dank, earthy boxes piled\nhigh with perfect white mushrooms.\nPacific Coast's supervisors and employees are overwhelmingly\nHispanic. They live in close communities along the coast from Half\nMoon Bay to Santa Cruz, and all are invested in the farm's success.\nHand-lettered placards, exclaiming \"Si, Se Puede!\" (Yes, We Can) line\nthe warehouse doors.\nWorkers also have made some sacrifices to turn a profit this year.\nEveryone had to take a pay cut, and the company has not yet been\nable to provide health insurance. Godoy is optimistic that that\ncan change next year, but the issue has pushed the managers into\na dispute with the United Farm Workers of America. Claiming it\nhas the right to represent Pacific Coast workers, even though the\nunion contract expired last year, the UFW successfully persuaded\nlocal supermarket chain Mollie Stone's to boycott Pacific Coast\nmushrooms. The union also filed a complaint with the state Labor\nRelations Board.\n\"The new employers are the successors of Money's Mushrooms. We\nasked them to recognize (that), and they basically refused,\" said Efren\nBarajas, a UFW vice president. Godoy said the UFW's boycott outraged\nworkers at her farm.\nIn April, 77 employees signed a petition declaring \"No a la union.\"\nIf people don't want it, how can we force people to have a union?\"\nAmah Mutsun history - From http://amahmutsun.org/history - continued\nTools were made of bone, wood, rocks and minerals. Baskets were used in\nthe collection, preparation, and storage of food.\nMissions Santa Cruz: 1791–1834 and San\nJuan Bautista: 1797–1834\nThe Spanish started their colonization of Central California in 1770 founding\nMission San Carlos Borromeo del Rio Marmelo (Carmel) by Fr. Junipero\nSerra, second of the 21 missions. The Mission system was conceived such\nthat no mission would be more than a day's ride from another. Mission Santa\nCruz was founded in 1797. Construction of Mission San Juan Bautista began\nin 1797. The Mission was located in this part of the valley in order to be near\nindigenous Indian villages, which became the source of labor and converts\nfor the Mission priests.The Amah Mutsun people were aware of the actions\nof the Spanish, many village and religious sites were abandoned and spies\nwere sent to the Missions at Monterey and Santa Cruz. They witnessed the\ndestruction of the sacred tree near Monterey and the subjugation of the\nRumsen (Carmel), Awaswas (Santa Cruz), and neighboring villages. When\nthe Spanish came to Tratrah they conducted a campaign to subjugate the\nAmah Mutsun. First they invaded the religious shrines of the Amah replacing\nthem with Christian icons. When this was not totally successful the Spanish\nsoldiers forcibly removed the Indians from their villages and brought them\nto the Mission compound, separating children from parents. The Amah\nwere considered Mission property upon baptism, and were not permitted\nto return to their Tribal Lands.Many of the Christianized Indians, who were",
+    "21": "the Mutsun were that Chiefs were responsible for feeding visitors; providing\nfor the impoverished; directing ceremonial activities, and directing hunting,\nfishing, gathering and warfare expeditions. Warfare was not uncommon for\nthe Mutsun. Infringement of territorial rights was the most frequent cause\nof war. Because the territory of the Mutsun was so valuable in terms of food\nsupply, many other tribes coveted it. The Mutsu insured a sustained yield\nof plant and animal foods by careful management of the lands. Controlled\nburning of extensive areas of land was carried out each fall to promote\nthe growth of seed bearing annuals. The Mutsun diet consisted of acorns,\nhazelnuts, blackberries, elderberries, strawberries, gooseberries, madrone\nberries, wild grapes, wild onions, cattail roots chuchupate (herb), wild\ncarrots, deer, elk, antelope, bear, rabbit, raccoon, squirrel, rat, mouse, sea\nlion, whale, duck, geese and a variety of birds. Also eaten were salmon,\nsteelhead, sardine, shark, swordfish, trout, lampreys, mussels, abalone,\noctopus, grasshoppers, caterpillars and most varieties of reptiles. The\nMutsun never ate eagles, owls, raven, buzzards, frogs or toads.Family\ndwellings were domed structure thatched with tule, grass, ferns, etc. A small\nsweathouse was constructed by digging a pit in the bank of a stream and\nbuilding the remainder of the structure against the bank. Dance enclosures\nwere constructed in the middle of the village and were circular or oval in\nshape and consisted of a woven fence of brush or laurel branches about four\nand one-half feet high. There was a single doorway and a small opening\nopposite it. Tule boats (balsas) were used by the Mutsun for transportation,\nfishing and hunting. Bow and arrows, spears, nets and basket traps were\nused for hunting and fishing. Fish poisoning and fishhooks were also used.\nGodoy asked.\nThe farm still faces many obstacles in its path to self-sufficiency,\nbut Godoy said its workers were standing behind it. \"Many people\nthought we couldn't do it - especially (as) women and Hispanics,\" she\nsaid, referring to herself and Tichenor. \"We are proud that we helped\npeople that others didn't help.\"\n\"From https://coastsider.com/site/news/former_employees_bring_moneys_\nmushroom_farm_back_from_the_dead\nRural Migration News\nJuly 2006, Volume 12, Number 3\nPacific Coast Mushrooms is the current name of a 700-acre mushroom\ngrowing facility in Pescadero, about an hour south of San Francisco\non Highway 1. Campbell's Soup owned the facility in the 1970s, which\nhad a contract with the UFW.\nCampbell's sold the farm, the renamed Money Mushrooms filed for\nbankruptcy in 2000, and the UFW-Money contract expired in 2005.\nThe UFW says that Pacific Coast is a successor to Money and must\nnegotiate. Pacific refused, and in 2006 the UFW persuaded several\nstores to refuse to buy Pacific mushrooms.\nPacific, operated by a third of its former employees, says the UFW\nboycott could send it into bankruptcy, eliminating all jobs.\nMushrooms are grown in sealed houses that have wooden beds\nstacked three to five high. Compost, a mixture of horse and chicken\nmanure, is sterilized to turn ammonia into protein, and grains of rye\nthat contain invisible mushroom spores are planted. Spawning takes\nabout 12 days, and mushrooms can begin to be harvested 18 days\nlater.\nFrom https://migration.ucdavis.edu/rmn/more.php?id=1128",
+    "22": "Bay Meadow closure will thwart\nmushroom farmers\nMay. 13, 2007 12:00 a.m.\nThe probable closure of Bay Meadows Race Course this fall could\nnot only end a storied era in horse racing, but also stunt the growth\nof mushrooms, one of the county's largest agricultural crops, local\nfarmers said.\nIt is not well-known outside the mushroom industry that growers\ndepend on a steady supply of hay from horse stalls at racetracks such\nas Bay Meadows for compost. Mushroom farmers load it up by the\ntrailer full, taking hay, droppings and whatever else is in the horse\nstalls, said Bernie Thurman, vice president and general manager of\nBay Meadows.\nFarmers gather approximately 3,200 to 3,700 cubic yards of hay a\nweek at Bay Meadows when the ponies are running, Thurman said.\nHay from horse stalls is preferred for its lower nitrogen content,\nsaid Linda Tichenor, a partner and sales manager for the county's\nlargest grower Pacific Coast Mushrooms in Pescadero. Taking hay\nfrom racetrack stalls not only saves mushroom growers money - 50\npercent or more compared to buying baled hay - but it adds to the\nnutrients of the compost, Tichenor said. A grower such as Tichenor\ncan have two or three football-field-size plots dedicated to producing\ncompost.\n\"Compost is a huge issue for mushrooms,\" said Tichenor, who called\nit \"step one\" in the growing process. Believed to be the plant of\nimmortality by ancient Egyptians, the small, white-capped fungi now\nrank among the top three revenue-producing crops in San Mateo\nCounty, bringing in more than $17 million in sales in 2004, Farm\nBureau Executive Administer Jack Olsen said.\nFollowing a drop off in mushroom production in 2005 - when the\ncounty's major grower underwent an ownership shake-up and\nessentially shut down for several months - mushroom sales have\nAmah Mutsun history - From http://amahmutsun.org/history - continued\nPre-Contact / Pre-Mission\nThe Amah Mutsun Tribe had an extensive history of communal activity,\nshared cultural understanding and collective rituals and beliefs. The\nAmah Mutsun occupied the San Juan Valley for thousands of years before\nthe Spanish arrived in the late 1700's.The Amah Mutsun community was\noriginally made up of approximately 20 to 30 contiguous villages stretched\nacross the Pajaro River Basin and surrounding region. Members of these\ndifferent villages were united by shared cultural practices and tribal\ntraditions. Their mutual religious practices, method of fishing and hunting,\nceremonial dress, craftsmanship, and shelter set them apart from other\ntribes of California.Most significantly, Amah villages were distinct from\ntribes outside their valley because of their unique language; no other Indian\ntribe spoke Mutsun. While the Costanoan/Ohlone language family was\nmade up of eight separate languages, including Mutsun, each language was\n\"as different from one another as Spanish is from French\" in the Romance\nlanguage group. Prior to the arrival of the Spanish, the Mutsun language\nhad been spoken in the San Juan Valley for thousands of years, indeed it\nwas one of the first American Indian languages extensively studied in North\nAmerica.The Amah Mutsun Tribe had been drawn to the triangle of land\nformed by the Monterey Bay and the Pajaro and San Benito rivers due to\nthe abundance of water and fish. The Tribe was geographically isolated\nfrom its neighbors due to the physiography of the San Juan Valley (Tratrah).\nHowever, these abundant lands later attracted other settlers who would\ndrastically change the lives of the Amah Mutsun.Some Tribal ways of life for",
+    "23": "Amah Mutsun history\nFrom http://amahmutsun.org/history\nIntroduction\nThe Amah Mutsun Tribal Band currently has an enrolled membership of\nnearly 600 BIA documented Indians. These are the Previously Recognized\nTribal group listed by the Indian Service Bureau (now known as the Bureau\nof Indian Affairs) as the \"San Juan Band.\" All lineages comprising the \"Amah\nMutsun Tribal Band\" are the direct descendents of the aboriginal Tribal\ngroups whose villages and territories fell under the sphere of influence of\nMissions San Juan Bautista (Mutsun) and Santa Cruz (Awaswas) during the\nlate 18th, 19th and early 20th centuries. As a result of the Congressional\nAppropriation Acts of 1906 and 1908 our Tribe came under the legal\njurisdiction of the Indian Service Bureau (BIA), and the Reno and Sacramento\nIndian Agencies until 1927.\nOur Tribe was never terminated by any Act or intent of the Congress,\nhowever, we remained a landless Tribe since our Federally Acknowledged\nstatus began in 1906. As a result of the Congressional California Indian\nJurisdictional Act of 1928, both living members and direct ancestors enrolled\nwith the BIA between 1930 and 1932. Our members also enrolled between\n1948 to 1955 and during the third enrollment period between 1968 to 1970.\nOur Tribe is currently listed with the Department of Interior, Bureau of\nIndian Affairs as Petitioner #120 as we are seeking status clarification to have\nour Recognized status restored by the Secretary of the Interior.\nagain returned, exceeding $8 million in 2006, Tichenor said.\nWhile the Bay Meadows closure isn't expected to directly affect\nPacific Coast or other smaller growers in San Mateo County, locals\nhave been following the news of the racetrack's closure closely due to\nconcerns about possible higher prices, Tichenor said. As the current\nrecipient of Bay Meadows' hay, the nation's largest mushroom\ngrower, Monterey Mushrooms, in Watsonville, could soon be on the\nhunt for other resources, which would create a local shortage of hay\nand drive up demand, Tichenor said.\n\"If we don't have enough hay we could have to scale down our\nsales,\" Tichenor said. Olsen, on the other hand, is optimistic. \"We\n\"We have several things that are in the works right now that may\nprovide [mushroom growers] with more growing material than they\nknow what to do with,\" said Olsen, who declined to elaborate until\nagreements have been finalized.\nIf those options fail, mushroom growers could look to Golden Gate\nFields in Berkeley and the Alameda County Fairgrounds in Pleasanton\nfor straw, Olsen said.\nFrom https://www.sfexaminer.com/news/by-meadow-closure-will-thwart-mushroom-farmers/\n[drawing of two people on horseback]",
+    "24": "Campbell's, Mushrooms, and Cannabis\nby Michelle, Jan 2018\nThe Coastal Butterfly was treated to a Tour of the Mushroom Farm by local\nreal estate broker, Bill Cook. 10 years ago he was hired to sell the Mushroom\nFarm. A year later, he persuaded the owners not to sell, but to keep the\nproperty. They hired him as the Land Manager. 10 years later Bill is restoring\nthe land with natural grasses, teaming with the Amah Mutsun Indians (one\nof the 8 groups of Ohlone) who neighbor his land, courting commercial\ncannabis growers and any other ag-related business that might be interested\nin leasing space in the mushroom buildings....\nThe Mushroom Farm consists of 2-miles of beachfront. You can see Ano\nNuevo. There are three coastal terraces that take you higher and higher into\nthe hills. On a map, the property looks like a \"horn of plenty\".\n[From] the first terrace we are above Gazos Creek, with Coastanoa on the\nproperty's south border. The bushy plants in the foreground are a St. John's\nWort variety from the Canary Islands. It is an invasive, non-native that takes\nground away from the natural grasses. Bill is battling this plant, in order to\nbring the natural coastal grasses back. The grasses have deep and complex\nroots that keep soil in place, reducing erosion.\nThe battlegrounds below. The Wort and Pampas grass. Wort seeds drop\ndown to the ground below the plant. The pampas blows millions of seeds\ninto the wind. It is possible that this Wort may be useable as a tincture to\ntreat depression. Bill is exploring that too. Maybe this invasive plant can\nbe harvested for value and to help people.The Wort encroaches on the\nperimeter. It's all an experiment to see what works.\nBill has learned that is you don't plant the grasses right after the wort\neradication, the pampas moves in and then you have a greater mess. Bill gets\nthis done with a few tools, like a tractor, but ultimately it's volunteers.\nA lot of work went into this natural grass field. County's largest\nin the distance, are non-natives, as well. Pampas experiment yonder. Nature\nis a tough task-master. Bill is a passionate student with decades of land use\nexperience and knowledge. He likes to learn.\nAt each stop Bill would get us out of the Ranger and tell us a story. You can\nsee how high up we are. Eventually, Bill hopes to have the trail marked so\nThe Amah Mutsun Land Trust\nThe Amah Mutsun Land Trust (AMLT), an initiative of the Amah Mutsun\nTribal Band, is the vehicle by which the Amah Mutsun access, protect,\nand steward lands that are integral to our identity and culture. The\nAMLT returns our tribe to our ancestral lands and restores our role as\nenvironmental stewards. Due to our difficult history and generations of\nphysical, mental, and political abuses, our land stewardship practices were\ndisrupted, and much of our culture was lost. AMLT serves not only in the re-\nlearning of our history and restoration of indigenous management practices,\nit also serves as a vehicle for healing. By restoring our traditional ecological\nknowledge and revitalizing our relationship to Mother Earth, we also restore\nbalance and harmony to the lands of our ancestors.\nOur Mutsun Identity\nThe people of the Amah Mutsun Tribal Band, collectively referred\nto by many as \"Ohlone\", are the indigenous peoples of the\nterritories ranging from Año Nuevo to the greater Monterey Bay\narea. Historically comprised of more than 20 politically distinct\npeoples, the modern tribe represents the surviving descendant\nfamilies of the indigenous people who survived the Santa Cruz and\nSan Juan Bautista missions. Working the known terms as\nPopeloutchom for millennia, it is the goal of AMLT to restore the\nMutsu people and their knowledge to better conserve and protect\nthese lands.\nFrom https://www.amahmutsunlandtrust.org/\n[map of the Amah Mutsun tribal territory]"
+   }
+  }
+ },
+ "synthesis": null,
+ "translations": {},
+ "requests_used": 8,
+ "updated_at": "2026-12-14T04:48:48+00:00",
+ "errors": {
+  "read:4": [
+   "2026-12-14T04:48:48+00:00 ValueError: Gemini blocked the reply (block_reason=None, finish_reason=RECITATION)"
+  ]
+ }
+}
