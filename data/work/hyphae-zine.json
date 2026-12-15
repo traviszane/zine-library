@@ -750,8 +750,8 @@
    "texts": {}
   }
  },
- "requests_used": 31,
- "updated_at": "2026-12-15T11:02:26+00:00",
+ "requests_used": 35,
+ "updated_at": "2026-12-15T15:54:15+00:00",
  "errors": {
   "read:4": [
    "2026-12-14T04:48:48+00:00 ValueError: Gemini blocked the reply (block_reason=None, finish_reason=RECITATION)",
@@ -760,7 +760,8 @@
  },
  "transient_errors": [
   "2026-12-14T09:46:40+00:00 read:4: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
-  "2026-12-15T11:02:26+00:00 translate:de: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+  "2026-12-15T11:02:26+00:00 translate:de: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+  "2026-12-15T15:54:15+00:00 translate:de: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
  ],
  "flags": [
   "content: personal info - Page 4 contains the funeral notice and address of a deceased person (Jesus Garcia), and page 5 lists names of surviving family members."

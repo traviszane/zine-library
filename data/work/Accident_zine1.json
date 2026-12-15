@@ -508,8 +508,8 @@
    "texts": {}
   }
  },
- "requests_used": 19,
- "updated_at": "2026-12-15T10:53:30+00:00",
+ "requests_used": 23,
+ "updated_at": "2026-12-15T15:52:12+00:00",
  "errors": {
   "read:1": [
    "2026-12-14T05:00:14+00:00 ValueError: Gemini blocked the reply (block_reason=None, finish_reason=RECITATION)",
@@ -518,7 +518,8 @@
  },
  "transient_errors": [
   "2026-12-14T09:44:50+00:00 read:2: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
-  "2026-12-15T10:53:30+00:00 translate:en: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+  "2026-12-15T10:53:30+00:00 translate:en: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+  "2026-12-15T15:52:12+00:00 translate:en: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
  ],
  "flags": [
   "content: hateful - Page 6 contains an antisemitic slur ('vicious Jew doctor') quoted from a Francis E. Dec text.",
