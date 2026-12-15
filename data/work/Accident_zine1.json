@@ -1,6 +1,6 @@
 {
  "id": "Accident_zine1",
- "status": "reading",
+ "status": "translating",
  "started_at": "2026-12-14T04:59:14+00:00",
  "entry": {
   "id": "Accident_zine1",
@@ -317,12 +317,199 @@
     "personal_info": false,
     "notes": ""
    }
+  },
+  "2": {
+   "language": "fi",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "This is an independent music fanzine featuring underground reviews written in Finnish."
+   },
+   "topics": [
+    "Music & Punk"
+   ],
+   "vibes": [
+    "gritty",
+    "funny",
+    "chaotic"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "2005",
+    "evidence": [
+     "metadata: 'year': '2005'"
+    ]
+   },
+   "facts": [
+    "Pages 13 to 18 contain various music and record reviews written by authors referred to as AK and JK.",
+    "The publication is Make It Look Like an Accident issue #1."
+   ],
+   "content": {
+    "explicit": true,
+    "hateful": false,
+    "personal_info": false,
+    "notes": "Page 17 and 18 contain crude and sexually explicit language typical of punk zines."
+   },
+   "texts": {
+    "13": "[photo of a man's face at the top right]\nItse musiikki on aika tavallista 80-luvun rock-iskelmää. Perus-Fredericker-tyylisen rokin sekaan on lykätty vähän puhaltimia ja sen sellaisia, mitkä lisäävät viehätystä. Vihellyspätkät vaikuttavat vastaavasti tasan päinvastoin.\n\nToka biisi, Tartu Levi!, on kai kasari- ZZ Top/Steppenweld –bluesrokkia sieltä tylsemmästä päästä. A-puoli jatkaa muutenkin turhan aikuisrocklinjalla kantribluesin ja balladisutun voimin. Mielenkiinto häviää kyllä nopeasti Viron lähimenneisyyden tutkimiseen musiikin muodossa. Paitsi, että JMKE, ÖÄK ja Velikije Luki on hyviä, vaikka maa repeis.\n\nB-puoltakin riivaa sama huuliharppukostajarekkamiesrock, joka ei tunnu etenevän mihinkään. Lauluakaan näissä biiseissä jostain syystä ole vaikka se oli ekan biisin ainoa valopilkku keskinkertaisuuden suossa. Ärsyttävää perheautomainosmusiikkia koko pirun levy.\nLoppua kohden tapahtuu vähän heräämistä tosin, kun Amurada lyö pöytään vireän Kuuba-(pullataikina)jazzin, mutta sitten ajaudutaan taas TM-testivoittajahelkuttiin. 45-testi vikalla biisillä herättää laahaavasta tuhnurokista vikkelää Benny Hill Show –takaa-ajomusiikkia, johon on sekoitettu kreikkalaisia ja, tietenkin, venäläisiä kansansävelmiä. 77 pistettä.\n\nAshton & Van Kolck : Together LP\n\nNo huh huh. Tämän levyn konseptina on yhdistää laulu vanhoihin klassisen musiikin teoksiin. Ja tämähän toimii (vähän aikaa). Heti eka ralli, Let's Drink, on silkkaa Monty Pythonia. Valitettavasti tunnelma latistuu aika tehokkaasti melkein jokaisen biisin ollessa mähmäballadi ja taustojen ollessa autenttisia synasuttuja.\nMiehen (ei tietoa, kumpi on kumpi) lauluääni on kunnon mylvimistä vähän juuri Pythonien ja 80-luvun lopun Cultin tyyliin. Duon naisosapuoli laulaa lähinnä taustoja, joten selkeää mielikuvaa hänen äänestään ei saa. Ehkä vähän\nBoy Georgen tyyli. Ekasta biisistä 82 pistettä, muista 78 pistettä.\n\nRobin Beck LP\n\nJoo, tässä levyllä soittaa kitaraa tän niminen äijä kuin Guy Mann Dude, joka on niinku maailman parhaita taitelijanimiä mitä voi olla, ellei se oo sen oma nimi. Tää on ilmeisesti niinku tällaisia ensimmäisiä kaupallista crustia olevia levyjä. Tolla Robinilla on tota krustia tossa äänessä, mutta sitten kansissa nahkatakki päällä, muttei ainoatakaan pulttia tai niittiä.\nTai multaa. Plus sitten toi Kokiksen mainosbiisi levyn lopussa. Myöskin Steve Lukather soittaa kitaraa tällä levyllä ja hän on siis tuttu Toto-yhtyeestä, joka on meidän kaikkien suuri suosikki.\nTältä levyltä löytyy sellainen biisi kuin If You Were A Woman And I Were A Man, mutta tämä rokkarirouva kannnessa muistuttaa ehkä enemmän tätä Werewolf/Wolfman-osastoa omuisine karvapäineen. Kyllä tästä tätä crustia löytyy vielä sen verran, että tässä on näitä poliittisia juttuja mukana, koska levyllä on EVR:ää tukeva kappale Kittens In A Box. Eikun ei, mitä helvettiä? Kittens In A Box laulaa taustaja, eli se on kai sitten EVR:n tukiryhmä, jonka yksi jäsen on tosiaan itse Desmond Child.\n\n\"Additional gang vocals: Guy Mann Dude, Richard T. Bear & PAUL STANLEY.\" Tämä herättää epäilyksiä, että Paul Stanley on vanhan maailman parhaita taiteilijanimiä mitä voi olla, eli se oo sen oma nimi. Tää on ilmeisesti niinku tällaisia ensimmäisiä kaupallista crustia olevia levyjä. Tolla Robinilla on tota krustia tossa äänessä, mutta sitten kansissa nahkatakki päällä, muttei ainoatakaan pulttia tai niittiä. Tai multaa. Plus sitten toi Kokiksen mainosbiisi levyn lopussa. Myöskin Steve Lukather soittaa kitaraa tällä levyllä ja hän on siis tuttu Toto-yhtyeestä, joka on meidän kaikkien suuri suosikki.\nTältä levyltä löytyy sellainen biisi kuin If You Were A Woman And I Were A Man, mutta tämä rokkarirouva kannnessa muistuttaa ehkä enemmän tätä Werewolf/Wolfman-osastoa omuisine karvapäineen. Kyllä tästä tätä crustia löytyy vielä sen verran, että tässä on näitä poliittisia juttuja mukana, koska levyllä on EVR:ää tukeva kappale Kittens In A Box. Eikun ei, mitä helvettiä? Kittens In A Box laulaa taustaja, eli se on kai sitten EVR:n tukiryhmä, jonka yksi jäsen on tosiaan itse Desmond Child.\n\n\"Additional gang vocals: Guy Mann Dude, Richard T. Bear & PAUL STANLEY.\" Tämä herättää epäilyksiä, että Paul Stanley on vanhan\n13",
+    "14": "[photo of a man's face at the top left]\nRadio Nova.\n\nTämä musiikki on sellaista, jota kuuluu linja-autossa, kun istuu ruuhkavuorossa, ulkona sataa, vieressä tai muuten välittömässä läheisyydessä istuu ihminen, joka haisee joko viinalle, ulosteelle, tupakalle tai kaikille näistä (useimmiten kaikille). Tää musiikki tuntuu siltä, kuin joku kaivaisi lusikalla harmaata massaa pääkopasta.\n\nJK: Millaisia nostalgisia elämyksiä tämä vuoden 1988 Coca-Colan mainostunnari herättää sinussa, AK?\n\nAK: Mä taisin olla silloin ala-asteella ja mä olin hurjan ihastunut yhteen tyttöön, joka oli meidän koulussa ja tota sitten tää biisi soi ja eipä siinä sitten muuta.\nPisteinä tälle pitäisi varmaan antaa niitä pultteja, kun takki löytyy jo. Darth Vaderin suojeluksessa.\n\nDonald Bergagård : Vi Ska Fara Bortom Månen LP\n\nTää on tällaista 80-luvun puolivälin Ruotsi-mankelointia tyyliin Mob47/Protes Bengt, julkaisijana ECR eli Extreme Crust Records. Kansi on tollainen kuvakollaasi, missä joku pumakauri on Kuussa. Ekassa biisissä lauletaan “gorefest”, aika morbidia tavarassa. Tokassa biisissä tuli “satans”. Kätkettyjä viestejä, jukulaut! Tokassa biisissä myös vanhaa ruotsi-hc-perinnettä kunnioittava spoken word -väliosa.\nAlkaa tuntua, että kantrikin on ns. paholaisen musiikkia, kun ei nämä hihhulit osaa tehdä sitäkään. Tai ehkä amfetamiinipäissään ne voisi onnistuakkin, kun tässä on 45 rpm:llä paljon kompempi meno. (AK)\n\nEka biisi on cover Monty Pythonin Sit On My Face -biisistä. 45:llä kaikkiin biiseihin tulee jo-\ntain vedenalaista vibratoa.\n\nVoi helvetin paskahousu saatanan kyrpänaama palliposki perkele, 3. biisi on osin ruotsinkielinen cover Hank Williamsin I Saw The Lighthista! Saa kyllä tosissaan yrittää, että yhtään eleettömämmin voisi “tulkita”.\n[album cover image: VI SKA FARA BORTOM MÅNEN, Lågpris]\n[album cover image: DONALD BERGAGÅRD]\n\nB-puolen eka biisi on aika hyvää Amebix/Venom-mäiskettä. No gods no masters! Vika biisi on ruotsinkielinen versio When The Saints Come Marching In -ikivihreästä, joka jatkuu maailmanloppuun asti. Koskaan ennen ei haluu palvoa pukinpäätä ole ollut näin murskaava. (JK)\n\nThe Best of Italo Disco vol. 12 2LP\n\nOon aika katkera. Tässä vol. 12:ssa on saakelin tylsät harmaat kannet ja kun kannet avaa, on sisällä kuvat kaikista muista sarjan levyistä, joiden kannet ovat tämän kanssa identtisiä keskenään, paitsi ykkösosa, jonka kannessa on lasereita ja vaikka mitä hienoa. Miksei tässä ole?!\n\nOnneksi musiikki on aitoa kasari-italoalkuine herkkuineen. Voi kun pääsisi rantalentistä pelaamaan. Ihmeellistä sinällään, levy on\n14",
+    "15": "ring ring ring ring kellot kilkkaa jumalanylkkaa\n\nvalmistettu, ei Italiassa, vaan Saksassa. No, onhan kyseisillä valtioilla aiemminkin ollut yhteisiä suuria suunnitelmia maailmanvalloituksen suhteen.\n\nLevy on 80-luvun taikasoundien ilotulitusta. Ainoatakaan orgaanista soundia (laulua lukuun ottamatta) ei löydy, puhumattakaan tyylitajusta. Myöskin kaikki mahdolliset napulat kaikista käytetyistä syntikoista on kokeiltu. “Hitto nää soundit kuulostaa hyvältä, laitetaan tälle levylle ne KAIKKI!” Ircnettiä enemmän käyttäneet, kuvitelkaa kokemuksenne italoirkkaajista audiomuotoon, niin tiedätte mistä on kyse. Annan tälle vuosiluvun mukaan 88 pistettä. (AK)\n\nTän ekan biisin mä oon kuulu miljoona kertaa ennenkin, vaikken oo kuullu tätä koskaan ennen. Ja pelkään pahaa, että tällä kokoelmalla sama biisi tulee vielä 15 kertaa er nimillä. Dr Vector tulee yllätys yllätys mieleen jokaisesta rallista. Jos vertailisi näiden kokoelmien biisilistoja, huomaisi varmaan, että yksikään näistä artisteista ei ole ikinä levyttänyt yhtään muuta biisiä ja jokaisella kokoelmalla on uudet artistit. (JK)\n\nBogart Co. LP\n\nSoundit silkkaa Dr Victoria. Levy taisi olla aikanaan kallein Suomessa tehty levy ja näihin taikasoundeihin ja Veijo Mäen hiuslakkaan on rahaa kyllä uponnutkin. Onneksi levy sitten myikin ihan perkeleesti (vaan ei myy enää, ainakaan kirpputorihavaintojen perusteella – toim. huom.), ettei levyn julkaisseet Matti ja Teppo -menneet konkurssiin. C'mon Babe on ihana urheiluruututunnari-henkinen mättö.\nBiisistä oli videokin, joka oli jonkin hittimittarin ykkösenä silloin joskus, kun sitä juonsi Timo Teija Anneli Mikkonen. Ressu Redford takoi rintaansa siinä loppupuolen 'orchestral' hit –kohutusosassa.\n[photo of a music group at the top right]\n\nSee the Light on tällainen unite & fight –juttu. Riistäjille polttopulloa perseeseen. “Forget their commands, resist and stand tall”, collegepökät ja pikkutakki päälle ja barrikaadeille! Paras levy, mitä on ikinä tehty. 82 pistettä. (AK)\n\nJostain valkoisesta puhutaan ja ähistään. Hitto tätä pornogridia tehdään muutenkin tarpeeksi. Tokan biisin komppi muistuttaa kännykän häinäriä. Aikaansa edellä, kun tuohon aikaan ei tainnut olla vielä niitä Motorolan salkkupuhelimiakaan? Kolmosbiisi muistuttaa sen pari vuotta sitten telkkarista tulleen jalkapallopiirretyn tunnaria. Rip-off vai tribuutti? Tytövieraan ääni pistää lantioon liikettä. Pelkkä pulttitakki siitä, ettei tällä levyllä ole Rushin kitaristia mukana. (JK)\n\nCaptain & Tennille : Come In From The Rain LP\n\nInhaa balladivetkulia ja orkesterinostatuksia.\n15",
+    "16": "[photo of a man's face at the top left]\nTässä iso läjä sontaa ja karsea pehmobaladiväännös Stevie Wonderin Happier Than The Morning Sunista. Kansi on hienompi kuin tämä levy ansaitsisikaan. 78 pistettä.\n\nCarola : På egna pen LP\n\nTässä on vähän rahastuksen makua: kannessa lukee isolla “Till alla mina vänner I Finland en extra låt och poster”, mutta missä se juliste on, häh? Carolan ääni on parasta pikkuoravaosastaa, minkä takia luulin hetken, että tämä pyörii väärällä nopeudella. Aika karseata kasaria tääkin.\n\nViehättävän yksityiskohtana Carolan suussa näkyy takahampaissa kiinni olevat hammasraudat. 79 pistettä niistä.\n\nCBS-klassikot megamix / Kirka - Hengaillaan & Riki Sorsa - Reggae OK 7”\n\nA-puolen megamix koostuu 9 biisistä, joita ei kestä kuunnella yksinäänkään. B-puolella Riki ja Kiki. Helvetin hyvin tehty megamix onkin, yksi säekistö ja biisi loppuu kuin seinään seuraavan yöradion täyteisiin hypätessä peliin. Remixin syntipukki on J. Drome, joka on kai joku Hausmylly. AK:n telkkari meni rikki B-puolen takia.\n\nClassic Rock - The Second Movement LP\n\nLontoon sinfoniaorkesteri esittää vanhoja rock-hittejä liioitellun huonoina orkesteriversioina. Ainoa tekosyyn tämän levyn olemassaololle on se, että levy on sinisellä läpinäkyvällä vinyylillä. Sitä en kyllä tajua, miksi kukaan haluaisi omistaa tämän. Ekassa rallissa Pete Townshend käy laulamassa Pinball Wizardin ja heittämässä kaivoon loputkin syyt kunnioittaa itseään muusikkona.\n\nSinfoniaorkesteri Mielikuvituksettomat esittää\nhuonot versiot Hey Joesta, Space Odditysta ja parista muusta klassikkorokista. Nykyään tässä sarjassa tulisi varmaan ulos pari Nirvana-coveria ja kaikki Toton biisit. 76 pistettä, kun ootte niin tylsiä. Inhottaa tämmönen saatanan taustamusiikki, jossa ei ole pisaraakaan kunnianhimoa.\n\nRichard Clayderman : Memories LP\n\nVoi helvetin Richard Clayderman. Hirveitä takkatulimusaversioita hirveistä musikaalibiiseistä. Onneksi Rich Dick ei laula vaan soittaa pelkästään pianoa villapaita harteillaan ja hymy huulillaan. Takakannessa lukee takuulla Memoriesin tilalla Nemesis.\n\nThe Coconuts : Don't Take My Coconuts LP\n\nNo huh huh! Tää on Kid Creolen taustabändin oma levy ilman Kersaa (melkein – ekassa rallissa on KC laulussa). Tässä levyssä on aika karmiva karkkivärimaailma ja musiikki on aika karmivaa easy listening –reggaefunkia 80-luvun taikasoundeista. Se tietysti sopii kuvaan, kun lentoemäntätrion levy on nauhoitettu vuonna '83. Että kiitti vaan EMI tästäkin.\n\nSuuressa osassa biiseistä joku Ronnie Rogers soittaa ”futurizer”-instrumenttia, joka on kyllä nimensä veroinen hirviö. Soundit ovat juuri niin kauheat kuin tuolta tyylitajun vuosikymmeneltä voi odottaakin. Tämä ei tosin ole yhtä huono kuin suurin osa näistä arviolevyistä, mutta ei niiden huomioon ottaen ole mikään kultamitalisaavutus.\n\nA-puoli menee aika hyvin toisesta korvasta sisään ja toisesta ulos, mitä nyt biisien väliin tungetut ”live-yleisön” mölyt kohoavat ärsytyskynnyksen yli. Indiscreet-biisin laulusta tulee melkein Siouxsie Sioux mieleen, mutta biisimateriaali on aivan uskomatonta kuraa\n16",
+    "17": "Banshee-jumalattaren vastaavaan verrattuna.\n\nB-puolella sama paska jatkuu. Ekana on aivan hirveä versio Kriminaltangosta, joka vedetään tönkkösaksalla alle riman. Yhtä viehättävää kuin oksennus. 45:llä syntyy aika hurjia heliumnatsimielikuvia ja kipeyspisteet nousevat. Välissä on Bond-leffoista tuttuja kohtalokkaita torvijuttuja, joista ei tule yhtään lisäpistettä.\n\nB-posken toka ralli menee keskinkertaisesta pikkuoravasutusta 45:llä, muttei valitettavasti sisällä mitään mullistavaa. Tämä voisi tosin löytyä joltain John Watersin leffasound soundtrackilta, sen verran out there ollaan soundien puolesta.\n\n\"If I only had a brain\" on aika epäpsykedeleenin versio Ihmemaa Oz –leffan ('38) Linnunpätin nimikkobiisistä, mikä on aika pettymys ottaen huomioon leffan (ja etenkin sen epävirallisen Pink Floyd -version) psykekertoimen. Futurizerin taikasoundeja kyllä riittää. Liian nopealla tulee päänsärky, kun kaikki kuulostaa niiltä saatanan pikkuoravilta. Vika biisi on yhtä huono kuin aikaisemmat. 78 pistettä.\n\nFrank Comedes und Sein Ensemble – Im Zauber der Panflöte LP\n\nHerkästi alkaa. Takakannessa on omistuskirjoitus ”Antille 10.6.82 Seija” ja vielä 2 sydäntä nuolen lävistämänä on viereen piirretty. Kyllä tämän tähdissa on Antti ja Seija viettäneet kesän 1982 kauneimmat hetket. Eka biisi on Kill Bill 1:stäkin tuttu Lonely Shepherd, eli Einsamer Hirte. Välillä pistetään loppua kohden kiihtyväksi humpaksi sekä polkaksi, en siveänä poakana viitsi kertoa mitä Antti ja Seija on siinä vaiheessa jo hommailleet. A-puoli kuunneltiin melkein kokonaan 45 rpm:llä. B-puolta ei lainkaan. Frankille pulttitakki ja coveroipa seuraavalla levyllä Kiima-yhtyeen\n[album cover image: FRANK COMEDES - Im Zauber der Panflöte, Einsamer Hirte, Amazing Grace, Escalade, Zorba's Tanz, Dance de Pan u.a.]\n\nKeesipäinen Nussija.\n\nDance Dance '88 2LP\n\nJoo-o, tää on tätä peruskuraa. Pari camp-hittiä (Sabrinan Boys ja Brigitte Nielsen – päätyi 80-luvulla Sylvester Stallone vaimoksi sille lähettämiensä nakukuvien ansiosta ja Rocky IV:n johonkin sivurooliin – Everyby Tells A Story) on huonon maun juhlaa ilman mitään mieleenpainuvaa. Oikeastaan tuo Brigitten biisikään ei ole mistään kotoisin. Tokasta levystä voi vielä mainita kuriositeettina, että Mel & Kimin ”FLM”-ralin säveltäjäkolmikon Stock, Aitken & Waterman –nimistä oman nimensä keksinyt Stock, Hausen & Walkman tekee hyvää musaa. 77 pistettä.\n\nEijariitta – Ranskalaiset korot / Kesä saapuu kaupunkiin 7”\n\nTämä on, uskokaa tai älkää, Eija Kantolan eka sinkku. Tausta basso, piano, puhaltimet, sormen napsutukset ja rummut ovat feikkejä, mutta valitettavasti aivoja repivä laulu (vrt. Tom Jonesin musiikki elokuvassa ”Mars hyökkää!”) on aitoa. Hirveän lauluääni sitten ammuvainaan. Kannessa n. 16-vuotias Eija-\n17",
+    "18": "[photo of a man's face at the top left]\nriitta muistuttaa kaikkia Täältä tullaan elämä -leffan henkilöitä yhtä aikaa. Ei enää ikinä.\n\nHyi helvetti, mitkä soundit B-puolen hutissa on. Olisivat nyt edes käyttäneet nämä värikanteen menneet rahat vaikka parempaan synaan.\nSilkkaa seiskaseiskaa. Juuri tämän musiikin takia baareissa ei kannata käydä - Alepub Pikajunan päiväkaraoken suosituin ralli on tässä.\n\nPepe Enroth : Kuumaa suudelmaas 7”\n\nPepe ”Hullu koira” Enroth (ei sukua Adolf ”Hullu koira” Ernrothille) tarjoaa aika tylsää Matti ja Teppo –corea. Muistuttaa vähän sen 90-luvulla tulleen Zorro-sarjan tunnaria ihan hiton pakoilla soundeilla. Kannessa Pepe tihkuu sex appealia valkoinen villapaita päällään ja tietävä hymy kasvoillaan. Vesikauhurokotus.\n\nFlamingo Kvintetten : 7 LP\n\nKannen perusteella tässä on viisi kertaa Ruotsin Kari Tapio, tai vielä pampaa, kokonainen bändi pelkkiä Hectoreita. Niin, että en sitten tiiä, mitä tämä kertoo levystä, mutta tulee kuunnellessa mieleen Barry McGuiren Eve Of Destruction, vaikkei musiikki ole sinne päinkään. Des-des-des-destroy, endless blockades to the pussyfooters! Tässä on välillä jotain ihme rautalankakitaraa, josta tulee mieleen\n[photo of a music group at the bottom left]\nPulp Fiction 70-luvun Skånessa. John Travolta ammutaan seulaksi jossain kauniin ruotsalaisen retkeilyalueen ulkouudissa ja seinällä näkyy ruotsalaisen tyttökalenterin sivu edellisvuoden helmikuulta.\n\nFlamingo Rock pistää kyllä niin jalan vipattamaan, ettei tosikaan. Sama melodia löytyy ainakin yhdestä Chumbawamban biisistä, jossa lauletaan Happy Mealeista, mutta en sitten tiedä, mikä tämä on alunperin. Melko lähellä Wipeoutia. Nyt tulee kyllä mieleen kunnolla se Pink Flamingosin kohtaus, jossa on laulava persereikä. Tässähän näitä on viisi laulavaa persereikää sinivalkoisissa puvuissa. Tämä biisi tulee kuulemma AK:n leffaan siihen kohtaukseen, jos maalataan talon seiniä ripulilla.\n\nLevypussissa on kuvia näiden edellisistä levyistä, jotka ovat kaikki nimetty pelkillä numeroilla 1-7 ja vitosen kannessa nämä tyypit ovat pinkin värisissä asuissa, eli selkeästi Pink Flamingos on näille miehille tuttu. Saatanan pervot. Tämäkään levy ei lopu ikinä. Saakeli, tämän Wipeoutin osasti soittaa kitaralla jo joskus 14-vuotiaana ja näkään saakelin nelikymppiset äijät ovat pitäneet sitä hirveän hyvänä ideana, että soitetaan tämä biisi meidän levylle meidän omalla nimellä. Nyt tämä biisi alkaa jo neljännen kerran uudestaan ja taas tulee tämä sama saakelin hauska Are You Ready? -huuto. Jee! Onkohan tässä lukkoraita?\nUuh, pelastava feidaus tuli lopulta. Ilmeisesti miksausvaiheessa miksaaja on älynnyt lopettaa tämän biisin tähän, vaikka nauhoitusvaiheessa nämä tyypit ovat varmaan soittaneet tätä samaa renkutusta vientä tuntia ja niillä on ollut tosi kivaa vielä silloinkin.\n\nJa sitten päästäänkin Pepe Willbergin asuntoon kutemaan. Vastamielinen ajatus, akne-Pepe äheltää ja tämä ralli soi taustalla. Silleen eroottisen sensuellia paneskelua ja hässimistä ja Pepe. Tämä on sellaista musiikkia, joka saa\n18"
+   }
+  },
+  "3": {
+   "language": "fi",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is an independently produced music review zine with DIY layout and writing style."
+   },
+   "topics": [
+    "Music & Punk"
+   ],
+   "vibes": [
+    "gritty",
+    "funny",
+    "angry",
+    "weird"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "2005",
+    "evidence": [
+     "metadata: year 2005"
+    ]
+   },
+   "facts": [
+    "The publication features music reviews of various LP and 7 inch records (page 19)."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "19": "ihmisen jäytämään raajojaan irti, vaikka olisiakaan jumissa missään karhunraudoissa.\n\nViidennessä biisissä alkaa olemaan meille niin ominaista slaavilaista kaihoa, mutta tämä on tällainen ruotsalainen halpatuontiversio aiheesta. “On keskan kukat kuihtunee-ee-ee-ee-ee-eet / et vittuuks sille enää tee-ee-ee-eet?” Se, mikä tämän erottaa siitä todellisesta slaavilaiskaihosta on tämä sisäpussin kuva, jossa kaikki viisi äijää ovat hymy perseessä, kun taas meillä... meillä ei hymyillä, perkele. Halla vei viljan, saatana. Hautas löysin ja kukkaset nauraneet ei.\n\nB-puolen eka biisi soisimia, jos tässä olisi M.A. Numminen laulamassa, mutta nykyisellään ei kyllä mitenkään. Sisäkanteen on kirjoitettu muuten kauniilla käsialalla \"Hyvää joulua Maijalle, toivoo Tuomo\" ja ihan saatanan hyvä joulu on varmaan ollutkin. Minä veikkaan, että Maijan ja Tuomon yhteinen auvo on loppunut siihen jouluun. Että jos tää lehti ei koskaan ilmesty, niin tiedätte, keitä syyttää. Bonusta Flamingo Rockista ja prätkärotsit joka jannulle (isoin veikko on selvä Joey Ramone).\n\nGreenway : Serious Business LP\n\nTää on tää Napalm Deathin Barney Greenswayn soolo. Vissiin aika rahalla tuotettu, kun julkaisijana on Atlantic, se Warnerin omistama pulju. \"Multinational corporations\" jne. Kansikuvasta päätteen jätkä juo jotain Coca-Colaakin nykyään. Grind-komppia ei levyllä kuulla, mut avausrallissa Rushin kitaristi vetää aika tiukat vinkuvonkusoolot.\n\nToka biisi Right Track ois aika kovaa soundtrackia, jos ajais rekkaa jossain Arizonan aivikon halki, varsinkin 45 rpm:lä oli jo tosi kova meno. Eka biisi ois sopinut paremmin Miami Vicen öiseen kaupunkitakaa-ajoon ja diileripomojen ammuskeluun. Kolmosbiisissä\n\nSonny Crockett on päässyt jo sänkyhommiin, pilvenpiirtäjän kattohuoneistossa vaan verhot lepattaa. Lopusta materiaalista kaikki olennenainen on sanottu jo noiden kolmen ekan biisin kohdalla. LOVING ROCK'N'ROLL IS A SERIOUS BUSINESS!\n\nToi äijä sanoi Let It Go -biisissä \"masturbate\". Tästä hyvästä vois antaa täydet 82 pistettä. Nuori, tutustu itsesaastutuksen iloiseen maailmaan! Jo tänään! 79 pistettä & pulttirotsi (plus-saa runkkaamisesta). (AK)\n\nTakakannen perusteella ei Barneylle enää riitä pössyttely, vaan jotain kolmikirjaimista lyhennettä on nautittu. Manowariakin on tainnut kuunnella, vaikka nahkalahkeita ei onneksi näy. Hyvä biisi on jo sitä musiikkia, jota kuunnellaan, kun ajetaan asuntoautolla kohti aavikkoa ja leikitään rekkakuskia. Neljäs biisi on jotain hiton kukkorokkia, proto-Skid Rowta. Serious bisnes, rokrok. A-puolen vika biisi on aika hyvää tenavatähteä 45:llä, toivottavasti Seppo Hovi on aikanaan päässyt Greenwayn pukukoppiin.\n\nLaToyan... eikun Janetin haamu on välillä kiljumassa jokaisen \"rokki\"-biisin jälkeen tulevan balladin kertosäkeessä. Tosin rokkirykäisytynket ovat aika balladeja. Levyn keskiön pyöriminen on mielenkiintoisempaa ja taiteellisesti kunnianhimoisempaa kuin yksikään tämän levyn biiseistä. Radio Nova lienee kiinnostunut.\n\nViimeisenä biisinä kuulemme Elämää juoksuhauodoissa -kappaleen väärinpäin. (JK)\n\nHappy Organ : Greatest Polkas And Waltzes LP\n\nTää “Onnellinen elin” (vitun huono bändin nimi!) on vissiin joku jenkkien Klamydia. Alle 3 minuutin biisejä kännäämisestä (Beer Barrel",
+    "20": "[photo of a man's face]\n\nPolka) ja panemisesta jne. Yksi kristillinen streittaricorebiisikin on mahtunut mukaan (In Heaven There Is No Beer). Russ Meyer -soundtracklevy. Rikki ammuttu posetiivi ja rampa apina. (AK)\n\n[album cover: HAPPY ORGAN FAVORITE POLKAS & WALTZES]\n\nIn heaven there is beer barrel polka. Tässä on kanssa jotain jenksi-sxe-vaikutteita (In Heaven There Is No Beer) ja muuten ollaan jossain mykkäelokuvasoundtrack-fiiliksissä, huh huh. Aika esipsykedeliaa Russ Meyerin hoviarkistosta, musiakkia tisseihin tukehtumista varten. Tällaisen musiikin taka se yksi Vaaleanpunainen pantteri on pirun kova, kääpiö-hitmanit (se on salamurhaaja porilaisille) juoksee jaloisasa ja kalja virtaa syliin. 45:llä tästä tulee aika kipeää sisilialaista karnevaalimusaa. Tänne Super Mario joutuu, kun se tippuu kakkostasolla kuiluun.\n\nA-puolen tokavika biisi on silkkaa El Topoa – gramofoni soi ja ratsastetaan kaktuspellolla. Tästä tulee vähän surulliseksi, pieni posetiiviapinakinkin itkee. Al Bundy suosittelee. 79 pistettä henkisestä kärsimyksestä. (JK)\n\nHector : Lasi / Huomonta tyyny 7”\n\nTää on tätä perusyyhypunkkia, Joel Hallikai-\n\nnen vm. '77 ja sellasta. B-puolella on jotain emo-itkemistä sataan kertaan kuullulla diskompilla. Muuten ihan hyvä, mutta mä en tykkää näistä yhden miehen bändeistä. 77 pistettä.\n\nHits Album 2LP\n\nYäk. Vuoden 1987 hittiparaati, jossa ei ole yhtään hyvää biisiä. Ekan levyn ekan puolen eka biisi, Black Sab... eikun Bee Geesın You Win Again, kuulostaa vähän Pet Shop Boysilta, kun pinnistää kunnolla. Juuri sitä sielutonta suttua, mitä näiltä pojilta saattoi odottaakin. Seuraava biisi on tuttu jokaisen radiokanavan täytemusavalikoimasta – Jack Le Freakin Chic. Vastenmielistä paskaa. Loppuosa A-puolesta on samaa kAKKAtraktoria lukuun ottamatta Abigail Meadin Full Metal Jacket (I Wanna Be Your Drill Instructor) –biisiä, joka perustuu FMJ-leffan sadistikersantin juoksu-lauluhuutoihin ja sotilaiden vastauksiin. Aika hämmentävä pakkaus. Luulen, että biiseissä olevia pätkiä ei ole otettu leffasta, vaan ne on äänitetty varten vasten. Eh.\n\nB-puolen aloittaa LL Cool J, joka tarjoaa suurin piirtein yhtä rankkaa settiä kuin Jordy.\nSeuraavan rallin meille tarjoaa joku nevöhööö,\nDan Hill, ja mm. kaikki Ally McBealin ällöballadit meille tuottanut Vonda Shepard. Sama paskalautaslinja jatkuu Princen (nykyään muuten jehovantodistaja) U Got The Lookiin asti, jossa lautasellinen paskaa tarjoillaan kivennäisveden kanssa.\n\nTokan levyn ekalla puolella ei ole mitään mainittavan erikoista, ellei oteta huomioon AK:n idolia, teinitähti Debbie Gibsonia, joka on nykyään kai joku huono näyttelijä. Kun käännetään vielä kerran poskea, sitä vasten lyödään heti alkuun myöhempien aikojen Fleetwood Mac. Niiden huonoimman biisin jälkeen tulee pari ihan siedettävää biisiä (Chris Isaakin Heart Full Of Soul ja Nitsin In The\n20",
+    "21": "Dutch Mountains) ja kolme aivan kauheaa kuravelliä (A-Han Bond-tunnari, Europen Cherokee ja Mick Jaggerin Let's Work). Jotenkin siis Europen, että Nitsin biisistä tulee mieleen Led Zeppelinin paras biisi, Immigration Song, joskin nämä kasaripylkyt yllä lähellekään. 78 pistettä.\n\nJorma Hynninen & Tauno Äikäs : Hengellisiä lauluja LP\n\nJoo-o. Kannessa on hieno piirros kirkosta. Musa on yhtä helvetin ankeeta kuin se oli aikanaan koulussa, kun piti käydä kirkossa. Joku vanha äijä soittaa urkuja ja joku äijä laulaa virsiä. 45:llä Jorma Hynnisen lauluun tulee samaa vibraattoa kuin Closeaulla on ainakin josain Vaaleanpunainen Pantteri iskee jälleen –leffan kohtauksessa. Nopeammissa biiseissä kuulostaa aika pöljältä. B-puolen eka ralli alkaa aika hyvällä kauhuleffaurulla, mutta sitten joku äijä alkaa taas laulamaan ja Hammer-kauhu muuttuu kakkosen jumalanpalvelukseksi. Tää on aika ankeeta. Gallona 99:iä ja tulitikut.\n\nJatta : Kauneimmat Ruusut / Kolme Kurkea 7”\n\nB-puoli kertoo kai Karate-Kidin kurkipotkusta. Huh huh, mitä humppaa. Lähteekö mummu tanssiin? “Sain sulta taudin”, eikun jotain sinne päin. Näitä biisejä ei edes Radio Iskelmä huoli.\nB-puolen perussuomalainen mollikaihojuntalipoo itkee enemmän kuin 16 emo-bändiä. On tää elämä kyllä kärsimystä, linnutkin meidät jättää. Ylösalaisin vielä lentävät, saatanat, ettei tarttis tätä kurjuutta katsella. 77 pistettä ja pitkä miinus.\n\nJohnny & Jaakko Salon orkesteri : Yksi punaruusu / Ei syytä huoリーン 7”\n\nVittu mua vituttaa nää levyt, joista ei tiedä,\n\n[photo of a man's face]\n\nkumpi puoli on A-puoli. Eiks tää \"sota tulee ja pommit putoo\"-aihe käsitelty tarpeeks hyvin silloin 80-luvun alussa? Tässä kai haettu jotain sisällissotafiiliksiä, punaiset vastaan valkoiset ja silleen. Tai sit tää punaruusujuttu on jotain demareiden dissaamista. Mustat liput liehuu ja eduskunta palaa ja kuolee?\n\nB-puolella onkin sitten jotain posicore-menoa. Tässä on haettu tällaista Green Day -popjuttua, aurinko paistaa ja kukat kukkii ja juostaan pellolla ja juodaan Coca-Colaaj, vittu. Ei sovi oikein yhteen A-puolen poliittisuuden kanssa. Eka demo oli parempi. 79 pistettä.\n\nRoni Kamras : Jälkeen valomerkin / Muistan Ryyppösen 7”\n\nLimaista poskivalssia, voisin tuntea tuon äijän parransängen naamaani vasten ja haistan keksioluen hengityksestään. “Känni, krapula ja ratti / yhdistelmä, jota käyttää tosi patti”, sxe-turveiskelmää. Uusi ihana yhdistelmä, windmillit tanssilavoille. B-puoli rokkaa kuin Eppu Normaali -versiointi Alepubin päiväkodissa. Valistuskampanjalevyt kannattaa tehdä just niin, että kuunnellessa vituttaa jo ekan minuutin aikana. Pullo Gambinaa ja Datsunin avaimet. (AK)\n\nTää ei kyl oo verrattuna Dischargeni keikkaan Lepakossa '82. (JK)\n\nChristo Kidikov LP\n\nJotain Unborn SF -tyylistä isänmaapaatosta, tyyliin Reflections On The Native Land. B-puolen avaava Sandokan funkkaa pikkuhärskisti, siveysmiliisi vilkuilee epäilevästi. Miksei Frederik ole tehnyt tästä coveria? Seuraavassa biisissä lantionkeinunta vain jatkuu. (AK)\n\nHyvä epävire Bulgarian lähettiläällä. Etiketti\n21",
+    "22": "[photo of a man's face]\n\non tyylikäs esiperestroika-versio kuuluisasta Vertigon spiraalista ja värityskin on kuin bolshevikin veri Ääni Venäjän sylissä – mustaa ja punaista. Kolmosbiisi on cover \"Red\" Stewartin I'm Sailingista. Räkä irtoaa kurkusta, kun näitää Nicke Knatterton -analogipörinöitä kuuntelee. Kannen potretin värisävyt polttavat reikää aikaan ja avaruuteen sekä ultrarealistinen stereosoundi tuo tökkivän soititon suoraan viereiseen huoneeseen. Juuri tätä musiikkia naapurisi kuuntelee lujalla, kun yrität nukkua. Ei aavistakaan, mitä kansiin merkitty Balkanton tarkoittaa, mutta logo on hieno. 45-testi muuttaa musan yllättäen mariachimenoksi. Pornofunk-biisistä 82/82, muista 78/82. Ei pulttitakkia tällä kertaa, tälle tyypille sopii paremmin Kollaa Kestää -samettitakki. (JK)\n\nTom Kimmel : 5 to 1 LP\n\nTom Gimmel edustaa puhtaimimmillaan yöradion kasaripotpurin Bruce Springsteen -rokkia ilman hitutakaan Pomon karismasta. Tuottajan, Bill Szymczykin, nimi tuo mieleen sen yhden Teräsmies-sarjisten pahiksen, MXZPLKTin tjsp. Muita tuttuja nimiä krediiteissä ei olekaan. Tämä on kyllä niin hirveää pömpöösiä, ettei tälle voi antaa pisteitä ollenkaan.\n\nKing : Bitter Sweet LP\n\nLisää kasaria, tällä kertaa tässä on kai jotain hittejäkin, joista en ole koskaan kuullutkaan. Tämä on vähän kumma proggis, kun bändissä on 5 tyyppiä, mutta kannessa vain neljä. Se viides eroaa näistä hiton takatukkapojista aika reilusti, rumpali on näet tuollainen piikitukkainen punkkari maihareilla, pillifarkuilla ja vaaleanpunaisella tukalla. Kannessa Wattieta ei näy missään ja sisäpussissakin siitä on vain yksi tulitikun kokoinen selvä kuva ja yksi iso kuva, joka on niin tumma, ettei siitä saa mitään tolkkua. Hyvä pojat, yhteishenki ja sillee.\n\narmahda meitä, vitun äpära\n\nKaikki rallit on laulaja/keulahahmo Paul Kingin käsialaa (nykyisin tuttu mm. TV-Shopin 80s-kokoelmamainoksen juontajana). Tää on taas tätä pirun mitäänsalamatonta takatukkapoppia. Kaikki on kuultu ennenkin. Rumpalille terässärjet kenkiin ja muille pojille kivekset pölkylle.\n\nJacob Magnusson : Jack Magnet LP\n\nHmmjoo. 80-luvun alun islantilaista rokkia.\nTää vois olla hyviäkin, onhan Islannista tullut Múm, Sigur Rós, Gus Gus, HÖH, Maus, Bellatrix ja sit se joku black metal -bändi. Kansi on ihan hirvee, mut mukana tulee ihan kiva liite – joku sanomalehtisysteemi niinku DK:n Bedside For Democracyssa.\n\nHarmi vaan, että kaikki odotukset hajoavat, kun levyn pistää soimaan. Tää on ihan hiton tylsää kasaria Phil Collinsin tyyliin. Ainoo hyvä juttu on B-puolen vikan biisin nimi, Rednick Riviera. A-puolella on muuten vänkä piiloralli ”vikan” biisin jälkeisen lukkoraidan ja etiketin välissä. 77 pistettä, kun petit mun odotukset, kusipää.\n\nMarianne – Sydän tietää sen / Pääskynen 7”\n\nSopivan ennalta-arvattava sointukulku heti ekassa biisissä. Tosiasiain äärellä. Kill Kill.\nToi kitarajuttu tulee taustalla toistettuna jollain kasaripaskaskantikan panhailusoundilla. Selvästi tuotettu. Varmaan jos tätä kuuntelisi useammin, löytäisi aina jotain uutta. Vaan kun ei kuunnella. B-puolella on hyvä remix, kun joku nöyhtä jättää levyn jumiin. 45:llä tämä kuulostaa naiselta, mutta 33:lla täysin Jari Sillanpäältä tai keneltä tahansa muulta iskelmäkuninkaalta. Onkohan tää julkaistu myös jonkun Jormareijon nimellä? Aika pirun kova sukupuolenvaihdos lennossa. Marianne (45 rpm) saa raadilta 77 pistettä ja Arimanne (33 rpm) 80 pistettä.\n22",
+    "23": "[photo of a man's face]\n\nMia Martini LP\n\nTaattua kasikakkosta Italiasta. Suttuiskelmää ja tunnelmointia. Vielä ekan biisin aikana ei onneksi ole kasarisyntikkaa. Onkohan tämä joku soundtrack 80-luvun alun italialaiseen toimintaelokuvaan? Il Crocketto ja Tubbsolini ampuvat mafian juoksupoikia Milanossa. Hyvää funkkitaraa seassa.\n\nTokaan biisiin tai tokasta biisistä on pöllitty Queenin I Want To Break Freen intro ja Dingo on pöllynyt virvelisoundin. Mialla on vähän samanlainen kähinä kuin Riki Sorsalla. 45:llä päästään melkein Amelita Baltarin ja Astor Piazzollan ahdistuneisiin tangotunnelmiin, muttei kuitenkaan.\n\nVoi paska! Nyt löytyy Cherin voittaja, hirvein vocoder-soundi ikinä löytyy 3. raidalla. Eat your heart out, Fu-Tourist. Tämän levyn biisit eroavat oikeastaan ed. mainitusta Astor Piazzollan tuotannosta lähinnä siten, että A) nämä eivät ole hyviä biisejä, B) nämä eivät ole Piazzollan biisejä (ja siten hyviä) ja näissä ei ole tunnetta mukana. A-puolen toiseksi viimeinen biisi on taas Rikiä ja jousisovituksia, hurraa.\nTältä tuntuu, kun painetaan kuumalla silitysraudalla naamaan. A-posken vika ralli, Guariro’, Guariro’ esittelee Nina Hagenin tapaista melkorappia paitsi tämä on ihan hirveää. Viisi vuotta pois julkaisuudesta, eli 77 pistettä.\n\nMatt Munro : More Heartbreakers 18 LP\n\nKuten levyn nimestä voi päätellä, tämä on sitä halpasarjatuotanto- Frank Sinatra -imitaatiota. Tämä levy ei lopu ikinä. Beatlesin Long and Winding Roadista on tehty tylsä aikuisvaippaversio. Old Blue Eyes vetää turpaan.\n\nOrup LP\n\nTämä kuulostaa heti alussa Curen Lovecat-\n\nsilta tai Why Can't I Be Youlta, voi olla siis hirveän huono levy. Joo, tämä ei oo huono, tää on aivan hirveä. Tämä on juuri sitä musiikkia, jota kuunnellaan yläasteen seitsemännen luokan ruotsin tunnilla, kun opettaja haluaa tutustuttaa oppilaat länsinaapurimme kauniiseen musiikkikulttuuriin. Tulee elävästi mieleen se päivä, kun Nya Vinder -kirjan opetuskasetilta kuunneltiin Het Potatis -yhtyeen Sommaren Er Här -kappale. Nyt alkoi itkettämään.\n\nTää jätkä näyttää vähän natsilta. Pitää muistaa, että Natsi-Saksa valloitti aikanaan Ruotsin. Eikun siis Tanskan. Äh, sama asia. Orupin kakkosralli on tästä huolimatta aika menevää pornofunkkia. Aiheeseen Ruotsi ja natsit palatakseni vielä haluaisin kertoa Ace Of Base -yhtyeen herra Ulfista, joka aikanaan soitti jossain skinipukkibändissä ja jonka levy julkaistiin myöhemmin uudestaan nimellä “Uffe was a nazi”. Niin ja olihan Ace Of Basella tosiaan sitä patrioottineininkinä, vai miltä biisi “Happy Nation” teistä kuulostaa?\n\n45:llä levyltä paljastuu Jackson 5:n aikainen Michael Jackson (ennen muuntumistaan ooperan kummitukseksi) tai vastaavasti vuosimallin 1986 Janet Jackson. Tän on vissiin jotain ruotsalaista hässimismusiikkia eli ratrastetaan makuuhuoneessa Elovena-peruukki päässä ja heilutellaan kahta pientä Ruotsin lippua käsissä liikkeiden tahtiin. Myös tisseillä voi läpsiä naamaa, jos pitää Russ Meyerin elokuvista. Yh, musiikkia Ruotsin Radio Novalle tai Ylen X3M-kanavan myöhäisiltaan. Biisit on kyllä vähän ylipitkiä radiosoittoon, kun mikään radio nyt ala mitään saatanan 4 minuutin proge-suttua tunkemaan arvokkaan mainostilan väliin.\n\nTää on ihan saakelin tylsä tää levy, mä voisin melkein maksaa, ettei tarttis kuunnella tätä loppuun asti. Sattuu. Tän levyn sisältö on jotenkin kytköksissä niihin yläasteen ruotsin tunteihin,\n23",
+    "24": "[photo of a man's face]\n\nkoska nyt mä alan muistaa mitä tuskaa se oli. Tosi hauskaa ja iloista ja pirteätä ja voi kun meillä on kivaa täällä ruotsin tunnilla. Ahistaa. Onko kaikki ruotsalaiset sellaisia saakelin iloisia ja ylipirteitä? Ahistaa! Niin, ruotsalainen black metallihan on myös tunnetusti sellaista iloisella ja kesäisellä kompilla etenevää. Ja nyt kun päästiin tähän black metal -aiheeseen, ehkä yläasteella pitäisi ruotsin sijaan opettaa norjaa. 77 pistettä, korvausvaatimus kivusta ja särystä sekä turpaan.\n\nOwen Paul : As It Is LP\n\nMmh, 80-luvun pullamössötakatukkarokkia yllättävimmillään. Levyn avausraitta, Pleased To Meet Yout, kestää 26 vuotta ja on todennäköisesti vielä siitä paremmista päästä. Muista Uuni Paalin originaaleista ei ole noinkaan paljoa sanottavaa, kaikissa on se sama Radio Suomi -soundi ja piisit kertovat ei yhtään mistään. Mistään. Just Another Dayn krediiteissä kiitellään kovasti Roger Whittakeria, joka ei varmaan itsekään tiedä, mitä tällä levyllä teki.\n\nCovereina Uuni vetää vanhan kasarihitin My Favourite Waste Of Time, joka kuulostaa ihan hirveältä, ja Utopian One Worldin, joka kuulostaa ihan hirveältä. Pikanttina yksityiskohtana joku on piirtänyt sisäpussin valokuvaan Owenille leukaan katsomissuunnasta riippuen joko Dead Kennedysin tai Kuolleiden Kukkien logon lyijykynällä. 77 pistettä ja kaikki Roger Whittakerin levyt.\n\nTauski Peltonen : Lauluni sinulle / Etkö sitä nää 7”\n\nTää on tämmönen vähemmän raflaava versio Tapani Kansasta. Pari ylinopeussakkoa, niin avot! 33:lla kuulostaa vähän happotrippailevalle Loiselle. B-puoli on geneettisesti luotu hirviö Pave Maijasesta ja Neumannista. Vissiinkin joku miespuolinen vastine Anna Hanskille.\n\nsiis. Ei pisteitä, mutta pieraistaan noin suurin piirtein Tauskin suuntaan.\n\nLena Philipsson LP\n\nKannessa komeat kasarireleet, mm. kaikissa oksennuksen väreissä komeileva koruviritelmä ja muuta upeaa. Ai joo, ja lähemmäs CD-levyn kokoinen korvarengas. Levy alkaa hirvittävällä klassisvirityksellä pelkästään syntikalla soitettuna. Sitten alkaa kamalat Raptori-taustat johon Lena-neiti laulaa päälle \"sielukkaasti\". Tulkinta on öljynmustaa kuin Johnny Winter. Biisipu lopu ikinä. Lena örisee ja ähisee ja vinkuu kuin Mikki Hiiri, mutta sielua ei löyry. Myöskin slovarikimitystä löytyy ja yhtä ohutta naukumista sekin on, tosin joku Ruotsin Michael Bolton tulee mukaan Only You -rallissa. Stevie Wonder -kopio, joka ei ole sokea vaan kuuro. Paska. En anna pisteitä.\n\nPurple Flash : We Can Make It / Do You Like Me 7”\n\nKannessa on tämmöinen Italian versio Bowien Starmanista, aika vastenmielinen. Diskokilikli + kasarisoul + komea aksentti. 33:lla kuin Isaac Hayes suu täynnä ruokaa (yksi lisäpiste). B-puoli kuulostaa 8-bittisen Nintendon Turtles 3:lta. Italian Stallion ja “sarvekkaat pimut”. Pisteet: Kakkosralli saa 84 pistettä.\n\nLussu Redford : Taars aurinko nousee 7”\n\nTää on aika kauhea teknojynkytysremix-7” Ressun hitistä. Remix on kyllä laadukkaampi kuin yleensä, eli tää on kai ihan varten vasten tehty eikä mistään kasettikopiosta edellisenä yönä väännetty. Levy jää jumiin A-puolella ja siitä tulee aika hyvää Aphex Twiniä (no ei oikeasti). B-puolella on sama suttu poskivalsisina. 78 pistettä A-puolen lopun aikavääristyvästä.\n24"
+   }
+  },
+  "4": {
+   "language": "fi",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is an independent DIY music review zine with homemade collage layouts and contact distros."
+   },
+   "topics": [
+    "Music & Punk",
+    "Art & Comics"
+   ],
+   "vibes": [
+    "gritty",
+    "funny",
+    "chaotic"
+   ],
+   "origin": {
+    "publisher": "Shitsuck Tapes",
+    "collective": "",
+    "city": "Tampere",
+    "country": "",
+    "year": "2005",
+    "evidence": [
+     "page 28: 'Tätä lättyä kauppaa myös SHITSUCK TAPES'",
+     "page 28: 'AKI KUOSMANEN VILPPULANPOLKU 14 A 5 33720 TAMPERE'",
+     "metadata: year 2005"
+    ]
+   },
+   "facts": [
+    "Page 28 lists Shitsuck Tapes distributing various tapes like Zombie Tape II and Kauniit Poliisit.",
+    "Page 28 gives an address for Aki Kuosmanen in Tampere."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": true,
+    "notes": "Page 28 includes a personal mailing address and name for ordering tapes."
+   },
+   "texts": {
+    "25": "[photo of a man's face in the top right corner]\n\nSimo & Spede : Rotestilaulu / Pronomini-rock 7\"\n\nEipä klassikko! 82 pistettä.\n\nRiki Sorsa : Roomanpunaista LP\n\nNo joo, tää on sitä itteään. Ei oo ees yhtään regeibiisiä. Yksi bonuspiste irtoaa heti Mä ulvon kuuta -biisin riimistä \"Linnurata täysikuun valossa / kuin kevytmaitoa\". Muutenkin tässä on näitä päteviä sanoituksia, kuten \"Mystiikkaa / nainen vilkuttaa\" nimikkokorallissa. 78 pistettä.\n\nTime Bandits : Can't Wait For Another World LP\n\nTakakannen kuvien perusteella olisi voinut odottaa jotain kasari-Scorpionsia, siinä määrin kuvissa näkyy huonosti istuvia nahkatakkeja, nahkakäsineitä, hapsutakkeja ja takatukkavirityksiä. Valitettavasti tämä ei ole lähelläkään Skorppaireiden huippuhetkiä, jotka nekään eivät ole oikein mainitsemisen arvoisia. Tältä levyltä löytyy vain sitä ihanaa 80-luvun tukkarokin ja pehmosoulin ristisiitosta, jossa tuodaan esille vain genren huonot puolet. Hirveää ällövetkulia, jolla ei ole edes huumoriarvoa. 45:llä lauluun tulee joku pikkuorvakuorosta, mutta musiikki on edelleen yhtä kamalaa. 77 pistettä.\n\nTrio Rio LP\n\nUuh, hirveimmät suttusoundit koskaan. Kaikki soittimet kuulostavat 5 pennin midiroskalta ja laulu on ponnettominta ikinä. Kyllä nää saksalaiset osaa.\n\nAnne Veski & \"Nemo\" LP\n\nAnne Veski (tirsk tirsk) taitaa olla joku Viron Anna Hanski tai vastaava. Levy on tul-lut pihalle vuonna 1988 ja synaraidat on nauhoitettu vuonna 1975 soundeista päätellen. Tää kuulostaa joltain Neuvosto-Viron näkemykseltä 80-luvun Stallone-/Travolta-leffojen sountrackeista, aivan hirveää urkurokkia. 45:llä taustat loikkivat jo Dirty Dancingin tahtiin, mutta tuhnuvuosikymmen leimaa tässä on silti. Toka ralli tulee aika hyvänä tankerona, kun laulukieli vaihtuu eestistä englanniksi. Sanoitukset ovat perusradiohuttua, joissa lauletaan tunteellisesti ei mistään ja tausta ovat juuri sitä karmivaa taikasoundia, mistä AK tohisee italodiscolevyjään kuunnellessa. Loppuosa levystä on eka biisi uudestaan seitsemän kertaa karmeimmilla automainoskitaroilla ikinä. 77 pistettä.\n\nWaterloo & Robinson - Songs LP\n\nKaksi germaanihipppiä, joista toisella epägermaaniset Pedro-viikset ja toisella Ridge-leuka sekä hevosen purukalusto. Saksan Simon & Garfunkel. Saksalaisuuden huomaa sävelleryksen tönkköydestä. Marssirytmi on näemvä verissä jopa hipeillä.\n\nMonte Carlon on kuin folk-versio Dschingis Khanin Moskausta. Eroaa normaalista saksalaisesta marssihumpasta siten, että toteutus on löysä pop-hippi vatkuli. Rock-A-Mountainin jodlaus kuulostaa pikkuorvavaefektiltä, vaikka levy pyörii 33,3 rpm:llä.\n\nLevyn ainoa saksankielinen esitys Superstar on biisi, jonka kuulet, kun jonakin aamuna heräät pahaa aavistamatta jostain karmeasta käänteisulottuvuudesta kalsarit täynnä vihreitä kaksipäisiä ja punasilmäisiä toukkia. Marilyn-biisin aloittaa ihana Kari Tapo -slide-kitara. (AK)\n\n[page number] 25",
+    "26": "[photo of a man's face in the top left corner]\n\nnatsisympatioita taitaa olla, kun uhotaan Monte Carlon tuhoa. Alternative Action ja Rock-O-Rama lienevät kiinnostuneita. Hiton tylsä länsi-saksalainen pastissi Simon & Garfunkelin koko tuotannosta. Tylsän Donovan-coverin (Donovan on hyvä) jälkeen tulee ankea saksalainen protoprogetangotulkinta jostain paskasta biisistä. Laulajan ääni tuo mieleen parikin Army Of Loversin biisiä (nekin ovat hyviä). Tämä ei parane yhtään 45:llä. Näis biisit on kaikki jotain studion lattialta löytyneitä Beatlesin levyjen jenkkiversioiden Ö-puolen täytekappaleita, jotka nekin tosin ovat parempia. Jodlausbiisi on kauhea yhdistelmä Oktoberfestin jälkeistä krapulaa ja Jerry Lee Lewistä.\n\nB-puon eka biisi (vuoden '76 Eurovision laulukilpailujen menestyjä) kuulostaa Fool's Gardenin Lemon Treen äpäräiseltä. Helvetin kankeaa rallattelupoppia ajoittaisella humppakompilla. Seuraava biisi onkin sitä itteään, teunoballadi saksaksi, joka ei lopu koskaan. Marilyn-niminen rallia ei aivan yllä Juice Leskisen samannimisen kappaleen tasolle, Glenn Danzigin vastaavasta puhumattakaan. Pisteet: purkillinen viiksivahaa ja Jukka Virtanen vois narista näille \"mukavaa\". (JK)\n\nWe Are The World 7\"\n\nTää biisi kuulostaa Buckaroo Banzai -leffan tunnarilta. B-puoli on silkkaa futua = ihan helvetin hirveä synainstrumentaali. A-puolen sanoitukset ovat ehtaa Rytmihäiriötä (Ihmisiä kuolee, ihmisiä kuolee). 33:lla joku laulajista kuulostaa melkein Isaac Hayesilta, josta ei tosin tule yhtään lisäpistettä. Eääääööödriääähnnnnn!\n\nDanny Wilde : Any Man's Hunger LP\n\nSisäpussissa on hieno thrashmetal-henkinen valokuvakollasi, kun kenelläkään näy Suicidal Tendencies -lippistä päässä. Muutenkin näk tyypit näyttää aika epäheviltä, lukuun ottamatta itse sooloartistia, jolla on yhdessä kuvassa päällä jonkun kuminaamaripään kuvalla varustettu t-paita. Gruntin varhaista fanikuntaa?\n\nMusa onkin sitten epäilyttävän perus-Bon Jovia, jonka pystyi arvaamaan bändin jäsenten mullettimalleistakin. 45:llä päästään vähän vikkelämpään Kim Wilde -tyyliseen hikipantarockiin. Lienevätkö muuten sukua? Ainakaan levyn valokuviin ei Kimiä ole eksynyt, vaikka yksi turbokihara-femulletblondi löytyykin. Helvetin tylsää kasarirockia, en jaksa kuunnella edes A-puota loppuun. 77 pistettä.\n\nJohn Williams : Manuel Ponce LP\n\nJohn Williams (ei se leffasäveltäjä varmaankaan) soittaa akustisella kitaralla jotain 40-luvulla kuolleen meksikolaisen säveltäjän biisejä ja onnistuu kuulostamaan hiuskarvan verran mielenkiintoisemmalta kuin lukuisat flamencokitaralevyt. Kannessa on joku kaljuuntuva hippi, joka istuu kukkakuvioisen kauluspaidan päälle vedetty t-paita päällään ja näyttää siltä, että naamaan olisi lyöty lapiolla. Örgh. 78 pistettä.\n\nYaïr - Aout / Aout (instrumental) 7\"\n\nReggae ok, eikun äh. Tän levyn on julkaissut Smegma Records ja kannessa lukee Barclay-röökimerkin nimi. Amazon palaa ja kuolelee. Tää on joku ranskalaisen pehmoporn tunnari, lima valuu kaiuttimista ja toinen arvostelija tekee tussunnuolemiseleitä. Hieno 15 sekunnin feidaus lopussa, vissiin studio-aika on loppunut kesken. B-puolen instru ei ole limainen, mikä on vähän sääli. Osa musasta kuulostaa melodicalta soitetulta ja osa hissipanokohtaukselta Henry Saaren ihan mistä tahansa leffasta. Elämä on panoa, Jaska Jokunen. 18 sentin kurkku lahkeeseen.\n\n[page number] 26",
+    "27": "[collage of various face cutouts and a drawing of a man smoking a pipe in the top right corner]\nLUKIJANURKKA\n[collage background with newspaper clippings and text overlay \"Pääsiäismuna, Wolkoff.\"]\n[large central collage portrait of a face with text overlay \"Haisee korvasieneltä\"]\n[upside-down text at the bottom: \"Monilla nuorilla synkkä tulevaisuus.\"]\n\nPAHAN KOSKETUS\nLISÄÄ SEKSUAALISTA HALUKKUUTTA\n\n[page number] 27",
+    "28": "[drawing of a man smoking a pipe in the top right corner]\n\nTätä lättyä kauppaa myös SHITSUCK TAPES, joka myös nauhoja myy.\n\n[ad: SHITSUCK TAPES and stuff, with image of cassette tape and hand holding a pen]\n\npostikulut:\n1-3 nauhaa 0,80 €\n4-6 nauhaa 1,60 €\n7 tai enemmän? älä viiti vittuilla\n\nkäteinen osoitteeseen:\nAKI KUOSMANEN\nVILPPULANPOLKU 14 A 5\n33720 TAMPERE\ndistrossa lisää vänkää\nhttp://shitsuck.cjb.net/\nemail: shitsuck@galaway.com\n\n[ad: SHIT-12 - 1,5 € ZOMBIE TAPE II hard-/crust-/grindcore-kokoelma]\n[ad: SHIT-13 - 1,2 € JP JAKONEN: Gone For Some Time mies + kitara]\n[ad: SHIT-14 - 2 € KAUNIIT POLIISIT: Vahingonlaukaus knüppelcore, kasetilla bonuksena live]\n[ad: SHIT-15 - 0,7 € THE FLYING FISHROOSTER EXPERIMENT instrumentaalia savosurffia]\n[ad: SHIT-16 - 1,2 € KIMEERA avaruushypnorock]\n[ad: SHIT-17 - 1,2 € MANSIC: Everyday Is A Tragedy irkkuhenkistä punkrockia Ruotsista]"
+   }
   }
  },
- "synthesis": null,
- "translations": {},
- "requests_used": 8,
- "updated_at": "2026-12-14T09:44:50+00:00",
+ "synthesis": {
+  "is_zine": {
+   "verdict": "zine",
+   "reason": "This is an independently produced music and punk fanzine featuring DIY layouts, reviews, and band interviews."
+  },
+  "topics": [
+   "Music & Punk"
+  ],
+  "vibes": [
+   "gritty",
+   "angry",
+   "chaotic"
+  ],
+  "origin": {
+   "publisher": "Shitsuck Tapes",
+   "collective": "",
+   "city": "Tampere",
+   "country": "",
+   "year": "2005"
+  },
+  "original_language": "fi",
+  "description_en": "A Finnish punk and music fanzine featuring underground record reviews and band interviews.",
+  "about_en": "Make It Look Like an Accident #1 is a self-published Finnish punk fanzine edited by AK and JK. Published in early 2005, the first printing of about 90 copies featured unique recycled cardboard covers and included interviews with bands like Eddie Edwards and Kierrätys.",
+  "description_original": "Suomenkielinen punk- ja musiikkifanzine, joka sisältää maanalaisia levyarvioita ja bändihaastatteluja.",
+  "about_original": "Make It Look Like an Accident #1 on AK:n ja JK:n toimittama suomalainen omakustannepunkzine. Vuoden 2005 kevättalvella ilmestyneen ensimmäisen painoksen noin 90 kappaleessa oli uniikit kierrätyspahvikannet, ja lehti sisältää muun muassa Eddie Edwardsin ja Kierrätyksen haastatteluja.",
+  "ungrounded_dropped": []
+ },
+ "translations": {
+  "en": {
+   "texts": {}
+  },
+  "es": {
+   "texts": {}
+  },
+  "pt": {
+   "texts": {}
+  },
+  "fr": {
+   "texts": {}
+  },
+  "de": {
+   "texts": {}
+  },
+  "it": {
+   "texts": {}
+  },
+  "ja": {
+   "texts": {}
+  },
+  "zh": {
+   "texts": {}
+  },
+  "ko": {
+   "texts": {}
+  },
+  "ar": {
+   "texts": {}
+  }
+ },
+ "requests_used": 19,
+ "updated_at": "2026-12-15T10:53:30+00:00",
  "errors": {
   "read:1": [
    "2026-12-14T05:00:14+00:00 ValueError: Gemini blocked the reply (block_reason=None, finish_reason=RECITATION)",
@@ -330,6 +517,61 @@
   ]
  },
  "transient_errors": [
-  "2026-12-14T09:44:50+00:00 read:2: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
- ]
+  "2026-12-14T09:44:50+00:00 read:2: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+  "2026-12-15T10:53:30+00:00 translate:en: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+ ],
+ "flags": [
+  "content: hateful - Page 6 contains an antisemitic slur ('vicious Jew doctor') quoted from a Francis E. Dec text.",
+  "content: explicit - Page 17 and 18 contain crude and sexually explicit language typical of punk zines.",
+  "content: personal info - Page 28 includes a personal mailing address and name for ordering tapes."
+ ],
+ "screen": {
+  "hate": {
+   "found": false,
+   "reason": ""
+  },
+  "right_wing": {
+   "found": false,
+   "reason": ""
+  }
+ },
+ "notes": {
+  "es": {
+   "description": "Un fanzine finlandés de punk y música que incluye reseñas de discos underground y entrevistas a bandas.",
+   "about": "Make It Look Like an Accident #1 es un fanzine punk finlandés de autoedición editado por AK y JK. Publicado a principios de 2005, la primera tirada de unos 90 ejemplares presentaba cubiertas de cartón reciclado únicas e incluía entrevistas con bandas como Eddie Edwards y Kierrätys."
+  },
+  "pt": {
+   "description": "Um fanzine finlandês de punk e música com críticas de discos underground e entrevistas a bandas.",
+   "about": "Make It Look Like an Accident #1 é um fanzine punk finlandês autoeditado por AK e JK. Publicado no início de 2005, a primeira tiragem de cerca de 90 cópias apresentava capas de papelão reciclado exclusivas e incluía entrevistas com bandas como Eddie Edwards e Kierrätys."
+  },
+  "fr": {
+   "description": "Un fanzine punk et musical finlandais comprenant des chroniques de disques underground et des interviews de groupes.",
+   "about": "Make It Look Like an Accident #1 est un fanzine punk finlandais auto-édité par AK et JK. Publié au début de 2005, le premier tirage d'environ 90 exemplaires présentait des couvertures en carton recyclé uniques et comprenait des interviews de groupes comme Eddie Edwards et Kierrätys."
+  },
+  "de": {
+   "description": "Ein finnisches Punk- und Musik-Fanzine mit Underground-Plattenkritiken und Bandinterviews.",
+   "about": "Make It Look Like an Accident #1 ist ein selbstverlegtes finnisches Punk-Fanzine, herausgegeben von AK und JK. Die erste Auflage von etwa 90 Exemplaren erschien Anfang 2005 mit einzigartigen Covern aus recycelter Pappe und enthielt Interviews mit Bands wie Eddie Edwards und Kierrätys."
+  },
+  "it": {
+   "description": "Una fanzine finlandese di punk e musica con recensioni di dischi underground e interviste alle band.",
+   "about": "Make It Look Like an Accident #1 è una fanzine punk finlandese autoprodotta curata da AK e JK. Pubblicata all'inizio del 2005, la prima tiratura di circa 90 copie presentava copertine uniche in cartone riciclato e includeva interviste a band come Eddie Edwards e Kierrätys."
+  },
+  "ja": {
+   "description": "アンダーグラウンドのレコードレビューやバンドのインタビューを特集した、フィンランドのパンクおよび音楽ファンジン。",
+   "about": "Make It Look Like an Accident #1は、AKとJKによって編集された自費出版のフィンランドのパンクファンジンです。2005年初期に出版された約90部の初回印刷分は、リサイクル段ボールを使用したユニークな表紙が特徴で、エディ・エドワーズやキエルヤティスのようなバンドのインタビューが掲載されていました。"
+  },
+  "zh": {
+   "description": "一本芬兰朋克与音乐zine，收录了地下唱片评论和乐队采访。",
+   "about": "Make It Look Like an Accident #1 是一本由 AK 和 JK 编辑的自出版芬兰朋克zine。该书于 2005 年初出版，首印约 90 册，采用独特的回收纸板封面，并包含对 Eddie Edwards 和 Kierrätys 等乐队的采访。"
+  },
+  "ko": {
+   "description": "언더그라운드 음반 리뷰와 밴드 인터뷰를 다룬 핀란드의 펑크 및 음악 팬진.",
+   "about": "Make It Look Like an Accident #1은 AK와 JK가 편집한 자비 출판 핀란드 펑크 팬진입니다. 2005년 초에 발행된 약 90부의 초판은 독특한 재활용 골판지 표지가 특징이며 Eddie Edwards 및 Kierrätys 같은 밴드들의 인터뷰가 포함되어 있었습니다."
+  },
+  "ar": {
+   "description": "مجرلة موسيقية وبنك فنلندية تضم مراجعات لألبومات تحت الأرض ومقابلات مع فرق موسيقية.",
+   "about": "Make It Look Like an Accident #1 هي مجلة بانك فنلندية منشورة ذاتياً قام بتحريرها AK و JK. نُشرت في أوائل عام 2005، وتميزت الطباعة الأولى التي بلغت حوالي 90 نسخة بأغلفة فريدة من الورق المقوى المعاد تدويره وتضمنت مقابلات مع فرق مثل Eddie Edwards و Kierrätys."
+  }
+ },
+ "languages_per_request": 1
 }
