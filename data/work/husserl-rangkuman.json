@@ -1,0 +1,315 @@
+{
+ "id": "husserl-rangkuman",
+ "status": "translating",
+ "started_at": "2026-12-16T07:26:49+00:00",
+ "entry": {
+  "id": "husserl-rangkuman",
+  "title": "Edmund Husserl: Sebuah Rangkuman",
+  "maker": "Noval Auliya Fikri",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "id",
+  "language_raw": "ind",
+  "year": "2026",
+  "date_raw": "2026-02-06T00:00:00Z",
+  "license": {
+   "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "code": "pd",
+   "name": "Public Domain Mark",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/husserl-rangkuman",
+  "manifest_url": "https://iiif.archive.org/iiif/3/husserl-rangkuman/manifest.json",
+  "page_count": 8,
+  "subjects": [
+   "Filsafat",
+   "Zine",
+   "Edmund Husserl"
+  ],
+  "collections": [
+   "zines_inbox",
+   "zines"
+  ],
+  "description_raw": "Sebuah zine yang dirangkai dari rangkuman video youtube  (35) Fenomenologi: Cara Baru Menyapa Realitas Bersama Husserl - YouTube  oleh Prof. Bambang Sugiharto.",
+  "flags": [],
+  "collected_at": "2026-12-02T17:16:43+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/husserl-rangkuman%2FPDF_jp2.zip%2FPDF_jp2%2FPDF_0000.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/husserl-rangkuman%2FPDF_jp2.zip%2FPDF_jp2%2FPDF_0001.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/husserl-rangkuman%2FPDF_jp2.zip%2FPDF_jp2%2FPDF_0002.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/husserl-rangkuman%2FPDF_jp2.zip%2FPDF_jp2%2FPDF_0003.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/husserl-rangkuman%2FPDF_jp2.zip%2FPDF_jp2%2FPDF_0004.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/husserl-rangkuman%2FPDF_jp2.zip%2FPDF_jp2%2FPDF_0005.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/husserl-rangkuman%2FPDF_jp2.zip%2FPDF_jp2%2FPDF_0006.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/husserl-rangkuman%2FPDF_jp2.zip%2FPDF_jp2%2FPDF_0007.jp2",
+   "width": 1749,
+   "height": 2481
+  }
+ ],
+ "batches": {
+  "0": {
+   "language": "id",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is an independently produced educational booklet formatted as a zine about philosophy."
+   },
+   "topics": [],
+   "vibes": [
+    "earnest",
+    "nostalgic"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "ngulang kelas",
+    "city": "",
+    "country": "",
+    "year": "2026",
+    "evidence": [
+     "page 1: 'ngulang kelas'",
+     "metadata: 2026"
+    ]
+   },
+   "facts": [
+    "Page 1 states the summary is based on Pustaka Matahari by Bambang Ignatius Sugiharto.",
+    "Page 1 states it was compiled, edited, and laid out by Noval Auliya Fikri.",
+    "Page 1 features the collective logo 'ngulang kelas'."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "1": "[ngulang kelas logo with an eye icon]\nRangkuman Pustaka Matahari - Bambang Ignatius Sugiharto\nEDMUND HUSSERL\nPerangkum: Noval Auliya Fikri | Editor & Layout: Noval Auliya Fikri",
+    "2": "[Gray box with title] Sekilas Latar Belakang\n\n• Husserl berasal dari Cheko, 1859. Ia meninggal dunia di Freiburg, Jerman pada tahun 1938.\n\n• Ia tidak langsung memelajari filsafat, tetapi berangkat dari studi seperti: astrofisika, fisika dan juga matematika.\n\n• Berbagai karya pentingnnya: Logical Investigation (Penelitian logis), Ideen zu einer reinen Phänomenologie und phänomenologischen Philosophie (Ide-Ide untuk Fenomenologi Murni dan Filsafat Fenomenologis), serta Cartesianische Meditationen / Cartesian Meditations.\n\n[Photograph of Edmund Husserl wearing glasses and a beard]\n\n2",
+    "3": "[Gray box with title] Inti Pikiran\n\n• Ia menginginkan untuk filsafat menjadi suatu ilmu yang rigorus, ketat. Inilah ambisi dari seluruh pemikiran Husserl. Strengewissenschaft!\n\n• Ketat di sini berarti mengandung kepastian atau apodiktis dalam istilah Husserl. Apodiktis sama dengan tidak bisa diragukan lagi, suatu pengetahuan yang benar-benar absolut dalam artian tidak berubah. Ambisi ini sejalan dengan ambisi Cartesian, clara ex-distinta (jelas dan terbedakan), sebagai suatu dasar mutlak bagi bangunan ilmu pengetahuan.\n\n• Untuk mencapai pengetahuan yang apodiktis tersebut kita harus kembali pada the things itself atau dalam bahasa Husserl berarti Zurück zu den Sachen selbst! (kembali kepada hal-hal itu sendiri). \"Maunya gitu!\" Kata Bambang.\n\n• Apa yang ditemukan Husserl menemukan banyak kontradiksi, begitu ungkap Prof. Bambang.\n\n• Objek-objek harus menampakkan diri sendiri pada kita. Realitas mesti berbicara langsung pada kita. Phenomenon (menampakkan diri) atau disebut fenomena di kemudian hari.\n\n• Jadi, seorang fenomenolog ingin menangkap sesuatu yang menampakkan diri-nya di hadapan kita. Secara rinci, tugas seorang fenomenolog adalah membuat deskripsi fenomenologis. Jangan buru-buru menganalisis, catat saja.\n\n• Dari deskripsi itu, mau dilihat suatu hakikat (wesen) dari gejala yang menampak secara intuitif. Proses ini disebut sebagai wesenschau.\n\n[Photograph of Bambang Sugiharto with glasses, resting his chin on his hand]\n\n3",
+    "4": "[Gray box with title] Proses Wesenschau (Melihat Hakikat Sesuatu secara Intuitif)\n\n• Diperlukan variasi eidetis, penglihatan dari berbagai sisi. Segala situasi yang berkaitan dengan thing-in-itslef. Lihat berbagai kondisi atau sisi yang terkait pada objek. Sebanyak-banyaknya. Dari pengamatan ini, kita temukan suatu unsur-unsur yang tetap dalam segala kondisi. Itulah wesen atau esensi itu sendiri.\n\n• Dibutuhkan juga reduksi atau biasa disebut sebagai epoche. Proses ini adalah suatu usaha untuk menyingkitkan segala hal yang mengganggu wesen atau esensi. Tangguhkan berbagai asumsi terkait benda dalam dirinya. Ketika melihat gelas, tangguhkan dulu asumsi oh ini untuk minum, pabriknya di mana, ini buat siapa, dan lain sebagainya. Segala hal yang disingkirkan tersebut dalam bahasa Husserl disebut sebagai natural attitude atau sikap natural.\n\n[Photograph of a person looking closely through a microscope]\n\n4",
+    "5": "[Gray box with title] Ada Tiga Bentuk Reduksi Atau Epoche\n\n[Black box with white letter I] • Reduksi Fenomenologis: sisihkan segala pendapat yang mengganggu tampilnya objek itu. Itu bisa jadi pandangan adat, science, agama, pandangan pribadi, pendapat umum dan semua-muanya pandangan yang mengganggu.\n\n[Black box with white letter II] • Reduksi Eidetis: singkirkan hal-hal yang bukan inti dari objek tersebut. Apapun yang tidak terkait dengan inti ke-gelas-an, singkirkan atau sisihkan dulu!\n\n[Black box with white letter III] • Reduksi Transendental: sisihkan segala hal yang lain supaya kita nemu kesadaran murni. Dengan begitu juga didapatkan kemurnian-objek. Ruwet poliiii!\n\nBayangkan mengelupas bawang, singkirkan lapisan per-lapisannya, terus apa sisanya? Bagi Husserl yang tersisa hanyalah kesadaran, tetapi kesadaran selalu bersifat intensionalitas atau mengarah pada sesuatu. Kesadaran itu selalu tentang sesuatu. Sadar soal A, soal B, soal C. Dari sinilah ditemukan kesadaran tentang sesuatu (intensionalitas) yang berimplikasi pada dunia luar itu korelat kesadaran, pun kesadaran itu korelat dengan dunia luar.\n\n[Photograph of two people looking at medical scans/X-rays]\n\n5",
+    "6": "[Gray box with title] Ego Transendental / Fenomenologi Transendental\n\n• Dari proses tersebut, didapatlah bahwa dasar pengetahuan itu adalah ego-transendental atau kesadaran murni.\n\n• Transendental di sini bukan dalam nuansa teologis yang ilahiah, tetapi di sini diartikan sebagai syarat pengetahuan sesuai dengan aras pemikiran Kantian. Inilah Fenomenologi Transendental.\n\n[Gray box with title] Kesadaran adalah Sumber Kenyataan\n\n• Kesadaran adalah asal dari kenyataan secara epistemologis. Kesadaran adalah keterarahan, intensionalitas atau keterarahan kita pada dunia luar. Dengan demikian, karena gerak kesadaran selalu tertuju atau terarah pada sesuatu maka kesadaran mengkonstitusi kenyataan.\n\n• Objek-objek realitas itu tidak ditemukan oleh kesadaran tetapi dibentuk dan dikonstitusikan oleh kesadaran itu sendiri. Kesadaran di sini memainkan peranan sentral dalam menciptakan kenyataan yang terpahami manusia.\n\n[Gray box with title] Dua Bagian Kesadaran\n\n1. Noesis: Aktivitas kesadaran (berpikir, mengingat, mengimajinasi, merasakan, menginterpretasi).\n2. Noema: Objek yang disadari\n\n• Konsekuensi lanjutannya adalah: kalau kesadaran itu selalu terkait pada dunia di luarnya maka kesadaran ternyata selalu terkait pada dunia nyata. Tumpukkan pengalaman yang selalu ada sebelum kita berpikir. Itulah lebenswelt (dunia-yang-dihayati).\n\n• Lebenswelt adalah dunia pra-reflektif.\n\n• Sejarah juga menentukan makna the real things, inilah yang disebut sebagai konstitusi genetis dalam pengertian Husserl. Makna tidak hanya dibentuk oleh kesadaran murni, tetapi juga melalui sejarah.\n\n[Photograph of a person wearing a protective mask looking down]\n\n6"
+   }
+  },
+  "1": {
+   "language": "id",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is an independent self-published zine about philosophy."
+   },
+   "topics": [],
+   "vibes": [
+    "weird"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "ngulang kelas",
+    "city": "",
+    "country": "",
+    "year": "2026",
+    "evidence": [
+     "page 8: 'ngulang kelas'",
+     "metadata: 'year': '2026'"
+    ]
+   },
+   "facts": [
+    "page 8 features the text 'ngulang kelas'."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "7": "PUSING!\n\nPUSING!\n\nPUSING!\n\n7",
+    "8": "ngulang\nkelas\n[image of a person wearing a gas mask seated at a desk]"
+   }
+  }
+ },
+ "synthesis": {
+  "is_zine": {
+   "verdict": "zine",
+   "reason": "It is an independently produced educational booklet formatted as a zine about philosophy."
+  },
+  "topics": [
+   "Sci-Fi & Weird"
+  ],
+  "vibes": [
+   "earnest",
+   "nostalgic",
+   "weird"
+  ],
+  "origin": {
+   "publisher": "",
+   "collective": "ngulang kelas",
+   "city": "",
+   "country": "",
+   "year": "2026"
+  },
+  "original_language": "id",
+  "description_en": "An educational zine summarizing Edmund Husserl's phenomenology based on a lecture by Bambang Sugiharto.",
+  "about_en": "Compiled, edited, and laid out by Noval Auliya Fikri in 2026, this zine features the 'ngulang kelas' collective logo. It breaks down complex philosophical concepts from Edmund Husserl, drawing on a video summary of Bambang Sugiharto's work.",
+  "description_original": "Sebuah zine edukatif yang merangkum fenomenologi Edmund Husserl berdasarkan ceramah oleh Bambang Sugiharto.",
+  "about_original": "Disusun, disunting, dan ditata letak oleh Noval Auliya Fikri pada tahun 2026, zine ini memuat logo kolektif 'ngulang kelas'. Zine ini menguraikan konsep-konsep filosofis yang kompleks dari Edmund Husserl, yang bersumber dari rangkuman video karya Bambang Sugiharto.",
+  "ungrounded_dropped": []
+ },
+ "translations": {
+  "en": {
+   "texts": {
+    "1": "[repeating class logo with an eye icon]\nRangkuman Pustaka Matahari - Bambang Ignatius Sugiharto\nEDMUND HUSSERL\nSummarizer: Noval Auliya Fikri | Editor & Layout: Noval Auliya Fikri",
+    "2": "[Gray box with title] Background Brief\n\n• Husserl is from the Czech Republic, 1859. He passed away in Freiburg, Germany in 1938.\n\n• He did not study philosophy right away, but started from studies like: astrophysics, physics, and also mathematics.\n\n• His various important works: Logical Investigation, Ideen zu einer reinen Phänomenologie und phänomenologischen Philosophie (Ideas Pertaining to a Pure Phenomenology and to a Phenomenological Philosophy), and Cartesianische Meditationen / Cartesian Meditations.\n\n[Photograph of Edmund Husserl wearing glasses and a beard]\n\n2",
+    "3": "[Gray box with title] Core Thoughts\n\n• He wanted philosophy to become a rigorous science. This was the ambition of Husserl's entire thought. Strenge Wissenschaft!\n\n• Rigorous here means containing certainty or apodictic in Husserl's term. Apodictic is the same as unquestionable, knowledge that is truly absolute in the sense of being unchanging. This ambition is in line with the Cartesian ambition, clara et distincta (clear and distinct), as an absolute basis for the edifice of science.\n\n• To reach this apodictic knowledge we must return to the thing itself, or in Husserl's language, Zurück zu den Sachen selbst! (back to the things themselves!). \"That's what he wants!\" says Bambang.\n\n• What Husserl found turned up many contradictions, Prof. Bambang reveals.\n\n• Objects must manifest themselves to us. Reality must speak directly to us. Phenomenon (manifesting itself) or later called phenomenon.\n\n• So, a phenomenologist wants to catch something that is manifesting itself before us. In detail, the task of a phenomenologist is to make a phenomenological description. Don't rush to analyze, just note it down.\n\n• From that description, the essence (Wesen) of the appearing symptom is to be seen intuitively. This process is called wesenschau.\n\n[Photograph of Bambang Sugiharto with glasses, resting his chin on his hand]\n\n3",
+    "4": "[Gray box with title] The Wesenschau Process (Seeing the Essence of Something Intuitively)\n\n• Eidetic variation is required, seeing from various sides. All situations related to the thing-in-itself. Look at various conditions or sides related to the object. As many as possible. From this observation, we find elements that remain constant in all conditions. That is the wesen or essence itself.\n\n• Reduction or commonly called epoché is also needed. This process is an attempt to set aside everything that disturbs the wesen or essence. Suspend various assumptions related to the thing-in-itself. When seeing a glass, first suspend the assumption oh this is for drinking, where is the factory, who is this for, and so on. Everything set aside in Husserl's language is called the natural attitude.\n\n[Photograph of a person looking closely through a microscope]\n\n4",
+    "5": "[Gray box with title] There Are Three Forms of Reduction or Epoché\n\n[Black box with white letter I] • Phenomenological Reduction: set aside all opinions that disturb the appearance of the object. That could be the view of custom, science, religion, personal view, public opinion, and all views that interfere.\n\n[Black box with white letter II] • Eidetic Reduction: set aside things that are not the core of the object. Anything not related to the essence of glass-ness, set it aside or put it away first!\n\n[Black box with white letter III] • Transcendental Reduction: set aside everything else so we find pure consciousness. That way, the purity of the object is also obtained. Super fucking complicated!\n\nImagine peeling an onion, strip away the layers one by one, then what is left? For Husserl, what is left is only consciousness, but consciousness is always intentional or directed at something. Consciousness is always about something. Conscious about A, about B, about C. From here is found consciousness about something (intentionality) which implies that the outside world is the correlate of consciousness, and consciousness is a correlate with the outside world.\n\n[Photograph of two people looking at medical scans/X-rays]\n\n5",
+    "6": "[Gray box with title] Transcendental Ego / Transcendental Phenomenology\n\n• From this process, it is obtained that the basis of knowledge is the transcendental ego or pure consciousness.\n\n• Transcendental here is not in a divine theological nuance, but is meant here as the condition of knowledge according to the Kantian line of thought. This is Transcendental Phenomenology.\n\n[Gray box with title] Consciousness Is the Source of Reality\n\n• Consciousness is the origin of reality epistemologically. Consciousness is directedness, intentionality, or our directedness toward the outside world. Thus, because the movement of consciousness is always aimed or directed at something, consciousness constitutes reality.\n\n• Reality objects are not found by consciousness but formed and constituted by consciousness itself. Consciousness here plays a central role in creating the reality comprehensible to humans.\n\n[Gray box with title] Two Parts of Consciousness\n\n1. Noesis: The activity of consciousness (thinking, remembering, imagining, feeling, interpreting).\n2. Noema: The object being conscious of\n\n• The further consequence is: if consciousness is always related to the world outside it, then consciousness turns out to always be related to the real world. The pile of experiences that always exists before we think. That is the lebenswelt (the lived-world).\n\n• Lebenswelt is the pre-reflective world.\n\n• History also determines the meaning of the real things, this is what is called genetic constitution in Husserl's sense. Meaning is not only formed by pure consciousness, but also through history.\n\n[Photograph of a person wearing a protective mask looking down]\n\n6",
+    "7": "DIZZY!\n\nDIZZY!\n\nDIZZY!\n\n7",
+    "8": "repeating\nclass\n[image of a person wearing a gas mask seated at a desk]"
+   }
+  },
+  "es": {
+   "texts": {
+    "1": "[ngulang kelas logo with an eye icon]\nRangkuman Pustaka Matahari - Bambang Ignatius Sugiharto\nEDMUND HUSSERL\nResumidor: Noval Auliya Fikri | Editor y Maquetación: Noval Auliya Fikri",
+    "2": "[Gray box with title] Breve Antecedente\n\n• Husserl es originario de Chequia, 1859. Falleció en Friburgo, Alemania, en 1938.\n\n• No estudió filosofía de inmediato, sino que partió de estudios como: astrofísica, física y también matemáticas.\n\n• Sus diversas obras importantes: Investigaciones lógicas, Ideen zu einer reinen Phänomenologie und phänomenologischen Philosophie (Ideas relativas a una fenomenología pura y a una filosofía fenomenológica), así como Cartesianische Meditationen / Meditaciones cartesianas.\n\n[Photograph of Edmund Husserl wearing glasses and a beard]\n\n2",
+    "3": "[Gray box with title] Núcleo del Pensamiento\n\n• Quería que la filosofía se convirtiera en una ciencia rigurosa. Esta era la ambición de todo el pensamiento de Husserl. ¡Strenge Wissenschaft!\n\n• Rigurosa aquí significa que contiene certeza o apofanticidad en el término de Husserl. Apodíctico es lo mismo que indudable, un conocimiento verdaderamente absoluto en el sentido de ser inmutable. Esta ambición está en línea con la ambición cartesiana, clara et distincta (clara y distinta), como base absoluta para el edificio de la ciencia.\n\n• Para alcanzar ese conocimiento apodíctico debemos volver a la cosa misma o, en el idioma de Husserl, ¡Zurück zu den Sachen selbst! (¡volver a las cosas mismas!). \"¡Eso es lo que quiere!\", dice Bambang.\n\n• Lo que Husserl descubrió encuentra muchas contradicciones, revela el Prof. Bambang.\n\n• Los objetos deben manifestarse a sí mismos ante nosotros. La realidad debe hablarnos directamente. Fenómeno (manifestarse a sí mismo) o llamado fenómeno más tarde.\n\n• Por lo tanto, un fenomenólogo quiere captar algo que se manifiesta ante nosotros. En detalle, la tarea de un fenomenólogo es hacer una descripción fenomenológica. No te apresures a analizar, solo anótalo.\n\n• A partir de esa descripción, se quiere ver intuitivamente una esencia (wesen) del síntoma que se manifiesta. Este proceso se llama wesenschau.\n\n[Photograph of Bambang Sugiharto with glasses, resting his chin on his hand]\n\n3",
+    "4": "[Gray box with title] Proceso Wesenschau (Ver la Esencia de las Cosas Intuitivamente)\n\n• Se requiere variación eidética, la visión desde varios lados. Todas las situaciones relacionadas con la cosa en sí. Mira varias condiciones o lados relacionados con el objeto. Tantos como sea posible. A partir de esta observación, encontramos elementos que permanecen constantes en todas las condiciones. Ese es el wesen o la esencia misma.\n\n• También se necesita la reducción o comúnmente llamada epojé. Este proceso es un esfuerzo por apartar todo lo que interfiere con el wesen o la esencia. Suspende varias suposiciones relacionadas con la cosa en sí. Al ver un vaso, suspende primero la suposición de que esto es para beber, dónde está la fábrica, para quién es, y así sucesivamente. Todo lo que se aparta en el idioma de Husserl se llama actitud natural o natural attitude.\n\n[Photograph of a person looking closely through a microscope]\n\n4",
+    "5": "[Gray box with title] Hay Tres Formas de Reducción o Epojé\n\n[Black box with white letter I] • Reducción Fenomenológica: aparta todas las opiniones que interfieren con la aparición del objeto. Esas pueden ser visiones de costumbres, ciencia, religión, visión personal, opinión pública y todas las visiones que interfieren.\n\n[Black box with white letter II] • Reducción Eidética: ¡aparte las cosas que no son el núcleo del objeto! ¡Cualquier cosa que no esté relacionada con la esencia de la vaso-idad, apártala o déjala de lado primero!\n\n[Black box with white letter III] • Reducción Trascendental: aparta todo lo demás para que encontremos la conciencia pura. De esa manera también se obtiene la pureza del objeto. ¡Súper requete jodido!\n\nImagina pelar una cebolla, aparta las capas una por una, ¿entonces qué queda? Para Husserl, lo único que queda es la conciencia, pero la conciencia siempre tiene intencionalidad o apunta a algo. La conciencia siempre trata sobre algo. Consciente sobre A, sobre B, sobre C. A partir de aquí se encuentra la conciencia sobre algo (intencionalidad) que implica que el mundo exterior es el correlato de la conciencia, y la conciencia es un correlato con el mundo exterior.\n\n[Photograph of two people looking at medical scans/X-rays]\n\n5",
+    "6": "[Gray box with title] Ego Trascendental / Fenomenología Trascendental\n\n• A partir de ese proceso, se obtiene que la base del conocimiento es el ego trascendental o la conciencia pura.\n\n• Trascendental aquí no está en un matiz teológico divino, sino que aquí se interpreta como la condición del conocimiento según la línea de pensamiento kantiana. Esta es la Fenomenología Trascendental.\n\n[Gray box with title] La Conciencia Es la Fuente de la Realidad\n\n• La conciencia es el origen de la realidad epistemológicamente. La conciencia es la dirigibilidad, intencionalidad o nuestra dirigibilidad hacia el mundo exterior. Por lo tanto, dado que el movimiento de la conciencia siempre se dirige o apunta a algo, la conciencia constituye la realidad.\n\n• Los objetos de la realidad no son encontrados por la conciencia, sino formados y constituidos por la propia conciencia. La conciencia aquí juega un papel central en la creación de la realidad comprensible para los humanos.\n\n[Gray box with title] Dos Partes de la Conciencia\n\n1. Noesis: Actividad de la conciencia (pensar, recordar, imaginar, sentir, interpretar).\n2. Noema: El objeto del que se es consciente\n\n• La consecuencia posterior es: si la conciencia siempre está relacionada con el mundo fuera de ella, entonces la conciencia resulta estar siempre relacionada con el mundo real. La acumulación de experiencias que siempre existe antes de que pensemos. Ese es el lebenswelt (el mundo de la vida).\n\n• El lebenswelt es el mundo prerrerreflexivo.\n\n• La historia también determina el significado de las cosas reales, esto es lo que se llama constitución genética en el sentido de Husserl. El significado no solo está formado por la conciencia pura, sino también a través de la historia.\n\n[Photograph of a person wearing a protective mask looking down]\n\n6",
+    "7": "¡MAREO!\n\n¡MAREO!\n\n¡MAREO!\n\n7",
+    "8": "ngulang\nkelas\n[image of a person wearing a gas mask seated at a desk]"
+   }
+  },
+  "pt": {
+   "texts": {
+    "1": "[ngulang kelas logo with an eye icon]\nRangkuman Pustaka Matahari - Bambang Ignatius Sugiharto\nEDMUND HUSSERL\nResumidor: Noval Auliya Fikri | Editor e Diagramação: Noval Auliya Fikri",
+    "2": "[Gray box with title] Breve Histórico\n\n• Husserl é originário da Chéquia, 1859. Ele faleceu em Friburgo, na Alemanha, em 1938.\n\n• Ele não estudou filosofia de imediato, mas partiu de estudos como: astrofísica, física e também matemática.\n\n• Suas várias obras importantes: Investigações Lógicas, Ideen zu einer reinen Phänomenologie und phänomenologischen Philosophie (Ideias para uma Fenomenologia Pura e uma Filosofia Fenomenológica), bem como Cartesianische Meditationen / Meditações Cartesianas.\n\n[Photograph of Edmund Husserl wearing glasses and a beard]\n\n2",
+    "3": "[Gray box with title] Núcleo do Pensamento\n\n• Ele queria que a filosofia se tornasse uma ciência rigorosa. Esta era a ambição de todo o pensamento de Husserl. Strenge Wissenschaft!\n\n• Rigoroso aqui significa conter certeza ou apofanticidade no termo de Husserl. Apodíctico é o mesmo que inquestionável, um conhecimento verdadeiramente absoluto no sentido de ser imutável. Esta ambição está em linha com a ambição cartesiana, clara et distincta (clara e distinta), como uma base absoluta para o edifício da ciência.\n\n• Para alcançar esse conhecimento apodíctico, devemos voltar à coisa mesma ou, na linguagem de Husserl, Zurück zu den Sachen selbst! (voltar às coisas mesmas!). \"É o que ele quer!\", diz Bambang.\n\n• O que Husserl encontrou revela muitas contradições, aponta o Prof. Bambang.\n\n• Os objetos devem manifestar-se a si mesmos para nós. A realidade deve falar diretamente conosco. Fenômeno (manifestar-se) ou chamado fenômeno mais tarde.\n\n• Portanto, um fenomenólogo quer capturar algo que se manifesta diante de nós. Em detalhes, a tarefa de um fenomenólogo é fazer uma descrição fenomenológica. Não tenha pressa em analisar, apenas anote.\n\n• A partir dessa descrição, quer-se ver intuitivamente uma essência (wesen) do sintoma que se manifesta. Esse processo é chamado de wesenschau.\n\n[Photograph of Bambang Sugiharto with glasses, resting his chin on his hand]\n\n3",
+    "4": "[Gray box with title] Processo Wesenschau (Ver a Essência das Coisas Intuitivamente)\n\n• A variação eidética é necessária, a visão de vários lados. Todas as situações relacionadas com a coisa em si. Olhe para várias condições ou lados relacionados ao objeto. O máximo possível. A partir desta observação, encontramos elementos que permanecem constantes em todas as condições. Esse é o wesen ou a essência em si.\n\n• A redução, comumente chamada de epoké, também é necessária. Esse processo é um esforço para afastar tudo o que perturba o wesen ou a essência. Suspenda várias suposições relacionadas à coisa em si. Ao ver um copo, suspenda primeiro a suposição de que isto é para beber, onde fica a fábrica, para quem é, e assim por diante. Tudo o que é afastado na linguagem de Husserl é chamado de atitude natural ou natural attitude.\n\n[Photograph of a person looking closely through a microscope]\n\n4",
+    "5": "[Gray box with title] Há Três Formas de Redução ou Epoké\n\n[Black box with white letter I] • Redução Fenomenológica: afaste todas as opiniões que perturbam a aparição do objeto. Podem ser visões de costumes, ciência, religião, visão pessoal, opinião pública e todas as opiniões que interferem.\n\n[Black box with white letter II] • Redução Eidética: afaste as coisas que não são o núcleo do objeto! Qualquer coisa que não esteja relacionada com a essência de ser-copo, afaste ou ponha de lado primeiro!\n\n[Black box with white letter III] • Redução Transcendental: afaste todo o resto para encontrarmos a consciência pura. Desse modo, a pureza do objeto também é obtida. Complexo para caralho!\n\nImagine descascar uma cebola, afaste as camadas camada por camada, então o que sobra? Para Husserl, o que sobra é apenas a consciência, mas a consciência é sempre intencional ou direcionada a algo. A consciência é sempre sobre algo. Consciente sobre A, sobre B, sobre C. Daqui encontra-se a consciência sobre algo (intencionalidade) que implica que o mundo exterior é o correlato da consciência, e a consciência é um correlato com o mundo exterior.\n\n[Photograph of two people looking at medical scans/X-rays]\n\n5",
+    "6": "[Gray box with title] Ego Transcendental / Fenomenologia Transcendental\n\n• A partir desse processo, obtém-se que a base do conhecimento é o ego transcendental ou a consciência pura.\n\n• Transcendental aqui não está em um matiz teológico divino, mas é interpretado aqui como a condição do conhecimento de acordo com a linha de pensamento kantiana. Esta é a Fenomenologia Transcendental.\n\n[Gray box with title] A Consciência é a Fonte da Realidade\n\n• A consciência é a origem da realidade epistemologicamente. A consciência é a direcionalidade, intencionalidade ou nossa direcionalidade para o mundo exterior. Assim, como o movimento da consciência é sempre voltado ou direcionado para algo, a consciência constitui a realidade.\n\n• Os objetos da realidade não são encontrados pela consciência, mas formados e constituídos pela própria consciência. A consciência aqui desempenha um papel central na criação da realidade compreensível para os humanos.\n\n[Gray box with title] Duas Partes da Consciência\n\n1. Noesis: Atividade da consciência (pensar, lembrar, imaginar, sentir, interpretar).\n2. Noema: O objeto de que se tem consciência\n\n• A consequência posterior é: se a consciência está sempre relacionada com o mundo fora dela, então a consciência acaba estando sempre relacionada com o mundo real. O acúmulo de experiências que sempre existe antes de pensarmos. Esse é o lebenswelt (o mundo da vida).\n\n• O lebenswelt é o mundo pré-reflexivo.\n\n• A história também determina o significado das coisas reais, isso é o que se chama constituição genética no sentido de Husserl. O significado não é formado apenas pela consciência pura, mas também através da história.\n\n[Photograph of a person wearing a protective mask looking down]\n\n6",
+    "7": "TONTO!\n\nTONTO!\n\nTONTO!\n\n7",
+    "8": "ngulang\nkelas\n[image of a person wearing a gas mask seated at a desk]"
+   }
+  },
+  "fr": {
+   "texts": {}
+  },
+  "de": {
+   "texts": {}
+  },
+  "it": {
+   "texts": {}
+  },
+  "ja": {
+   "texts": {}
+  },
+  "zh": {
+   "texts": {}
+  },
+  "ko": {
+   "texts": {}
+  },
+  "ar": {
+   "texts": {}
+  }
+ },
+ "requests_used": 9,
+ "updated_at": "2026-12-16T07:28:32+00:00",
+ "flags": [],
+ "screen": {
+  "hate": {
+   "found": false,
+   "reason": ""
+  },
+  "right_wing": {
+   "found": false,
+   "reason": ""
+  }
+ },
+ "notes": {
+  "es": {
+   "description": "Un fanzine educativo que resume la fenomenología de Edmund Husserl basado en una conferencia de Bambang Sugiharto.",
+   "about": "Compilado, editado y maquetado por Noval Auliya Fikri en 2026, este fanzine incluye el logotipo del colectivo 'ngulang kelas'. Explica conceptos filosóficos complejos de Edmund Husserl, basándose en un resumen en video del trabajo de Bambang Sugiharto."
+  },
+  "pt": {
+   "description": "Uma zine educativa que resume a fenomenologia de Edmund Husserl com base numa palestra de Bambang Sugiharto.",
+   "about": "Compilada, editada e maquetizada por Noval Auliya Fikri em 2026, esta zine apresenta o logótipo do coletivo 'ngulang kelas'. Divide conceitos filosóficos complexos de Edmund Husserl, inspirando-se num resumo em vídeo do trabalho de Bambang Sugiharto."
+  },
+  "fr": {
+   "description": "Un fanzine éducatif résumant la phénoménologie d'Edmund Husserl d'après une conférence de Bambang Sugiharto.",
+   "about": "Compilé, édité et mis en page par Noval Auliya Fikri en 2026, ce fanzine arbore le logo du collectif 'ngulang kelas'. Il décortique des concepts philosophiques complexes d'Edmund Husserl en s'appuyant sur un résumé vidéo du travail de Bambang Sugiharto."
+  },
+  "de": {
+   "description": "Ein edukatives Zine, das Edmund Husserls Phänomenologie basierend auf einem Vortrag von Bambang Sugiharto zusammenfasst.",
+   "about": "Zusammengestellt, editiert und gestaltet von Noval Auliya Fikri im Jahr 2026, zeigt dieses Zine das Logo des Kollektivs 'ngulang kelas'. Es schlüsselt komplexe philosophische Konzepte von Edmund Husserl auf und stützt sich dabei auf eine Videozusammenfassung von Bambang Sugihartos Arbeit."
+  },
+  "it": {
+   "description": "Una fanzine educativa che riassume la fenomenologia di Edmund Husserl basata su una conferenza di Bambang Sugiharto.",
+   "about": "Compilata, curata e impaginata da Noval Auliya Fikri nel 2026, questa fanzine presenta il logo del collettivo 'ngulang kelas'. Scompone concetti filosofici complessi di Edmund Husserl, traendo spunto da un riassunto video del lavoro di Bambang Sugiharto."
+  },
+  "ja": {
+   "description": "バンバン・スギハルトの講演に基づき、エドムント・フッサールの現象学をまとめた教育的なジン。",
+   "about": "2026年にノヴァル・アウリヤ・フィクリによって編集、レイアウトされ、収集されたこのジンには、「ngulang kelas」コレクティブのロゴが掲載されています。バンバン・スギハルトの業績のビデオ要約を基に、エドムント・フッサールの複雑な哲学概念を分かりやすく解説しています。"
+  },
+  "zh": {
+   "description": "一本基于班邦·苏吉哈托的讲座、总结埃德蒙·胡塞尔现象学的教育性zine。",
+   "about": "由诺瓦尔·奥利亚·菲克里于2026年汇编、编辑和排版，这本zine印有“ngulang kelas”集体标志。它借鉴了班邦·苏吉哈托工作的视频摘要，剖析了埃德蒙·胡塞尔复杂的哲学概念。"
+  },
+  "ko": {
+   "description": "밤방 수기하르토의 강연을 바탕으로 에드문트 후설의 현상학을 요약한 교육용 진.",
+   "about": "2026년 노발 아울리야 피크리가 편집하고 레이아웃을 맡아 엮은 이 진에는 'ngulang kelas' 콜렉티브 로고가 실려 있습니다. 밤방 수기하르토의 작업에 대한 비디오 요약을 바탕으로 에드문트 후설의 복잡한 철학적 개념들을 쉽게 풀어냅니다."
+  },
+  "ar": {
+   "description": "zine تعليمي يلخص ظاهريات إدموند هوسرل بناءً على محاضرة لبامبانغ سوغيهارتو.",
+   "about": "تم جمع هذا الـ zine وتحريره وتخطيطه بواسطة نوفال أوليا فكري في عام 2026، ويحمل شعار تجمع 'ngulang kelas'. وهو يفكك المفاهيم الفلسفية المعقدة لإدموند هوسرل، مستنداً إلى ملخص فيديو لأعمال بامبانغ سوغيهارتو."
+  }
+ }
+}

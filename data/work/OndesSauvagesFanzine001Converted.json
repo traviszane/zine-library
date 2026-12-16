@@ -1,0 +1,229 @@
+{
+ "id": "OndesSauvagesFanzine001Converted",
+ "status": "reading",
+ "started_at": "2026-12-16T07:25:02+00:00",
+ "entry": {
+  "id": "OndesSauvagesFanzine001Converted",
+  "title": "Fanzine Ondes Sauvages Futurotopies Feministes",
+  "maker": "Aïlem, Crystal, Diane, Lacroute, Marie, Melusine, Prune, rAAdio cAArgo, Roberte la Verte, Spideralex, Stepanova, t0b0ggan, Vx",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "fr",
+  "language_raw": "fre",
+  "year": "2018",
+  "date_raw": "2018-11-16T00:00:00Z",
+  "license": {
+   "url": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "code": "by-nc-sa",
+   "name": "CC BY-NC-SA 4.0",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/OndesSauvagesFanzine001Converted",
+  "manifest_url": "https://iiif.archive.org/iiif/3/OndesSauvagesFanzine001Converted/manifest.json",
+  "page_count": 18,
+  "subjects": [
+   "futurotopies",
+   "feminisme",
+   "radio",
+   "utopies",
+   "technologies feministes"
+  ],
+  "collections": [
+   "zines_inbox",
+   "zines",
+   "fav-violette_reuiller"
+  ],
+  "description_raw": "Fanzine produit pendant ATELIER ONDES SAUVAGES, FUTUROTOPIES FÉMINISTES //  BANDITS-MAGES 12 – 16 NOVEMBRE 2018 BOURGES",
+  "flags": [],
+  "collected_at": "2026-12-03T21:35:31+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/OndesSauvagesFanzine001Converted%2FOndes%20Sauvages_Fanzine%20001-converted_jp2.zip%2FOndes%20Sauvages_Fanzine%20001-converted_jp2%2FOndes%20Sauvages_Fanzine%20001-converted_0000.jp2",
+   "width": 7017,
+   "height": 4959
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/OndesSauvagesFanzine001Converted%2FOndes%20Sauvages_Fanzine%20001-converted_jp2.zip%2FOndes%20Sauvages_Fanzine%20001-converted_jp2%2FOndes%20Sauvages_Fanzine%20001-converted_0001.jp2",
+   "width": 7017,
+   "height": 4959
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/OndesSauvagesFanzine001Converted%2FOndes%20Sauvages_Fanzine%20001-converted_jp2.zip%2FOndes%20Sauvages_Fanzine%20001-converted_jp2%2FOndes%20Sauvages_Fanzine%20001-converted_0002.jp2",
+   "width": 7017,
+   "height": 4959
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/OndesSauvagesFanzine001Converted%2FOndes%20Sauvages_Fanzine%20001-converted_jp2.zip%2FOndes%20Sauvages_Fanzine%20001-converted_jp2%2FOndes%20Sauvages_Fanzine%20001-converted_0003.jp2",
+   "width": 7017,
+   "height": 4959
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/OndesSauvagesFanzine001Converted%2FOndes%20Sauvages_Fanzine%20001-converted_jp2.zip%2FOndes%20Sauvages_Fanzine%20001-converted_jp2%2FOndes%20Sauvages_Fanzine%20001-converted_0004.jp2",
+   "width": 7017,
+   "height": 4959
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/OndesSauvagesFanzine001Converted%2FOndes%20Sauvages_Fanzine%20001-converted_jp2.zip%2FOndes%20Sauvages_Fanzine%20001-converted_jp2%2FOndes%20Sauvages_Fanzine%20001-converted_0005.jp2",
+   "width": 7017,
+   "height": 4959
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/OndesSauvagesFanzine001Converted%2FOndes%20Sauvages_Fanzine%20001-converted_jp2.zip%2FOndes%20Sauvages_Fanzine%20001-converted_jp2%2FOndes%20Sauvages_Fanzine%20001-converted_0006.jp2",
+   "width": 7017,
+   "height": 4959
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/OndesSauvagesFanzine001Converted%2FOndes%20Sauvages_Fanzine%20001-converted_jp2.zip%2FOndes%20Sauvages_Fanzine%20001-converted_jp2%2FOndes%20Sauvages_Fanzine%20001-converted_0007.jp2",
+   "width": 7017,
+   "height": 4959
+  },
+  {
+   "n": 9,
+   "label": "8",
+   "image": "https://iiif.archive.org/image/iiif/3/OndesSauvagesFanzine001Converted%2FOndes%20Sauvages_Fanzine%20001-converted_jp2.zip%2FOndes%20Sauvages_Fanzine%20001-converted_jp2%2FOndes%20Sauvages_Fanzine%20001-converted_0008.jp2",
+   "width": 7017,
+   "height": 4959
+  },
+  {
+   "n": 10,
+   "label": "9",
+   "image": "https://iiif.archive.org/image/iiif/3/OndesSauvagesFanzine001Converted%2FOndes%20Sauvages_Fanzine%20001-converted_jp2.zip%2FOndes%20Sauvages_Fanzine%20001-converted_jp2%2FOndes%20Sauvages_Fanzine%20001-converted_0009.jp2",
+   "width": 7017,
+   "height": 4959
+  },
+  {
+   "n": 11,
+   "label": "10",
+   "image": "https://iiif.archive.org/image/iiif/3/OndesSauvagesFanzine001Converted%2FOndes%20Sauvages_Fanzine%20001-converted_jp2.zip%2FOndes%20Sauvages_Fanzine%20001-converted_jp2%2FOndes%20Sauvages_Fanzine%20001-converted_0010.jp2",
+   "width": 7017,
+   "height": 4959
+  },
+  {
+   "n": 12,
+   "label": "11",
+   "image": "https://iiif.archive.org/image/iiif/3/OndesSauvagesFanzine001Converted%2FOndes%20Sauvages_Fanzine%20001-converted_jp2.zip%2FOndes%20Sauvages_Fanzine%20001-converted_jp2%2FOndes%20Sauvages_Fanzine%20001-converted_0011.jp2",
+   "width": 7017,
+   "height": 4959
+  },
+  {
+   "n": 13,
+   "label": "12",
+   "image": "https://iiif.archive.org/image/iiif/3/OndesSauvagesFanzine001Converted%2FOndes%20Sauvages_Fanzine%20001-converted_jp2.zip%2FOndes%20Sauvages_Fanzine%20001-converted_jp2%2FOndes%20Sauvages_Fanzine%20001-converted_0012.jp2",
+   "width": 7017,
+   "height": 4959
+  },
+  {
+   "n": 14,
+   "label": "13",
+   "image": "https://iiif.archive.org/image/iiif/3/OndesSauvagesFanzine001Converted%2FOndes%20Sauvages_Fanzine%20001-converted_jp2.zip%2FOndes%20Sauvages_Fanzine%20001-converted_jp2%2FOndes%20Sauvages_Fanzine%20001-converted_0013.jp2",
+   "width": 7017,
+   "height": 4959
+  },
+  {
+   "n": 15,
+   "label": "14",
+   "image": "https://iiif.archive.org/image/iiif/3/OndesSauvagesFanzine001Converted%2FOndes%20Sauvages_Fanzine%20001-converted_jp2.zip%2FOndes%20Sauvages_Fanzine%20001-converted_jp2%2FOndes%20Sauvages_Fanzine%20001-converted_0014.jp2",
+   "width": 7017,
+   "height": 4959
+  },
+  {
+   "n": 16,
+   "label": "15",
+   "image": "https://iiif.archive.org/image/iiif/3/OndesSauvagesFanzine001Converted%2FOndes%20Sauvages_Fanzine%20001-converted_jp2.zip%2FOndes%20Sauvages_Fanzine%20001-converted_jp2%2FOndes%20Sauvages_Fanzine%20001-converted_0015.jp2",
+   "width": 7017,
+   "height": 4959
+  },
+  {
+   "n": 17,
+   "label": "16",
+   "image": "https://iiif.archive.org/image/iiif/3/OndesSauvagesFanzine001Converted%2FOndes%20Sauvages_Fanzine%20001-converted_jp2.zip%2FOndes%20Sauvages_Fanzine%20001-converted_jp2%2FOndes%20Sauvages_Fanzine%20001-converted_0016.jp2",
+   "width": 7017,
+   "height": 4959
+  },
+  {
+   "n": 18,
+   "label": "17",
+   "image": "https://iiif.archive.org/image/iiif/3/OndesSauvagesFanzine001Converted%2FOndes%20Sauvages_Fanzine%20001-converted_jp2.zip%2FOndes%20Sauvages_Fanzine%20001-converted_jp2%2FOndes%20Sauvages_Fanzine%20001-converted_0017.jp2",
+   "width": 7017,
+   "height": 4959
+  }
+ ],
+ "batches": {
+  "0": {
+   "language": "fre",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "This is a collaboratively produced fanzine from a workshop exploring feminist speculative technologies."
+   },
+   "topics": [
+    "Queer & Feminist",
+    "Sci-Fi & Weird"
+   ],
+   "vibes": [
+    "weird",
+    "playful",
+    "dreamy"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "rAAdio cAArgo",
+    "city": "Bourges",
+    "country": "",
+    "year": "2018",
+    "evidence": [
+     "page 2: 'Fanzine réalisé dans le cadre d'un workshop organisé par rAAdio cAArgo et Spider Alex du 12 au 16 nov. à Bourges.'",
+     "metadata: 2018"
+    ]
+   },
+   "facts": [
+    "page 2: Fanzine produced during a workshop organized by rAAdio cAArgo and Spider Alex.",
+    "page 2: The workshop took place from November 12 to 16, 2018 in Bourges.",
+    "page 2: Based on an introduction by Sophie Toupin and Spideralex."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": "None"
+   },
+   "texts": {
+    "1": "[drawing of cells and microorganisms] [handwritten: Compositions narratives assemblées] [handwritten: Rêveries spéculatives de technologies féministes] [handwritten: Pad (Bloc-note commun en ligne)] [text on paper strip: Relation] [handwritten: Compositions narratives assemblées] [handwritten: Rêveries spéculatives de technologies féministes] [handwritten: Atelier d'écriture spéculative] [text on paper strip: Inter] [text on paper strip: connexions] [handwritten: Prospections sondes incarnées des narrations] [handwritten: Grand ensemble spéculatif] [handwritten: Prospections sondes incarnées des narrations] [handwritten: Grand ensemble spéculatif] [Creative Commons Attribution-NonCommercial-ShareAlike logo]",
+    "2": "[handwriting and collage] \n\nOndes Sauvages\nFuturotopies Féministes\n\nNous proposons une façon de faire spéculative. Politique. Anticapitaliste. Féministe.\n\n(Et les féminismes c'est quoi?? C'est les luttes pour avoir les mêmes droits et les mêmes opportunités, ici, maintenant, pour nous et pour toutes, femmes + LGTBQI+, là-bas et partout).\n\nFaire de la spéculation nous permet de mettre en avant des imaginaires féministes qui reconsidèrent et remodèlent et technologies constituées de processus, d'institutions, de savoirs, de corps et d'artefacts.\n\nRêver des spéculations technologiques aide à préfigurer les types de technologies, de technosciences et d'infrastructures féministes nécessaires pour (ré)imaginer et rechercher des transformations systémiques.\n\n[drawing of women looking at devices] \n\nL'infrastructure féministe, c'est ce qui se trouve sous la surface, en-dessous, au-dessus ou en dehors de ce que nous ressentons, voyons, sentons.... c'est ce qui soutient et amplifie les luttes féministes.\n\nLa spéculation rend visible les contributions, les pratiques de hacking et les infrastructures féministes qui ont trop souvent été en arrière-plan.\n\nFaire de la spéculation sert également à révéler les structures qui produisent des processus (néocoloniaux) tels\nque le vol et l'effacement des connaissances et des techniques scientifiques indigènes, et l'éclatement des luttes de libération. En mettant en lumière ces contradictions, l'action spéculative tente également de dé-privilégier et de dépolariser la science et la technologie.\n\nNous espérons que ce fanzine déclenchera le désir de rêver d'autres technologies, de se\nconnecter à la lune, de nager avec les médailles, de rencontrer des amies, d'écrire de la science-fiction et de rêver des imaginaires radicales, de tordre chaque technique, appareil et artefact autour de vous et de s'amuser.\n\nDé-privilégier l'assemblage des humains et de la technologie fait écho à l'acte de rendre visible et de valoriser d'autres types d'assemblage avec la terre, les animaux et les plantes.\n\nFaire de la spéculation permet la circulation des idées, des fabulations et des rêves. Par le biais de l'infrastructure, l'action spéculative tente de perturber ou de faire la lumière sur les contradictions et tensions de la science et de la technologie. Toujours ancrées dans des processus de violence en termes de travail, d'extraction de ressources, de genre et/ou de race.\n\nFaire de la spéculation est ainsi une mesure pour contrer l'ère de l'extractivisme extrême (terre, sol, nature, espèces, esprits, corps, données et rêves) dans laquelle nous vivons et qui met aussi en danger nos capacités de rêver et désirer ensemble d'autres mondes, présents, futurs, passée. Faire des spéculations est une question de guérison et d'affect.\n\nSource : Basé sur l'introduction \"Histoires féministes radicales et fiction spéculative : Créer de nouveaux mondes en imaginant de nouveau le piratage informatique\" de Sophie Toupin + Spideralex https://adanewmedia.org/2018/05/issuel3-toupin-spideralex/\n\nFanzine réalisé dans le cadre d'un workshop organisé par rAAdio cAArgo et Spider Alex du 12 au 16 nov. à Bourges.\nWWW.RAADIOCAARGO.COM",
+    "3": "[grid paper background with various colored sticky notes and handwritten text] \n\n[green note: ou... fléude] [purple note: couleur lune ovale] [yellow note: ...IC LA fix ...THE VOICE] [green note: USABILITÉ SE DÉCLENCHE AUTOMATIQUEMENT QD 2 personnes sont dans un raum d...] [pink note: BOISSON FRAÎCHE / Ma laxable à l'infini / Ça permet de s'envoler de n'importe quelle situation / Il suffit de tirer sur le bout pendant, en forme de tire-boue chon...] [purple note: function to deliver 'coded' nano...] [purple note: HEALTH 'nano' treatment...] [yellow note: Une dlaque noire et molle / SENSATION / CHALEUR, CONNEXION] [yellow note: En FREDONNANT] [orange note: Hormone tuning]",
+    "4": "[handwritten notes and drawings]\n\nMEMO-FLASH\nLook /apparence > Arc electrique\nFeel / matériaux > en bois de saule pleureur\nFonctions / A quoi ça sert > Active la memoire de façon spectaculaire\nUsabilité / Comment tu peux l'utiliser > En l'avalant\nProcessus :\n1. Trouver une fine brindille de saule pleureur et la tordre en forme d'arc (attention : l'arc doit être suffisament petit pour être ensuite avalé)\n2. Toujours dans du bois de saule pleureur, tailler une toute petite bille, puis la fixer au centre de l'arc à l'aide d'un fil. Faire bien attention à ce que la bille ne soit pas directement en contact avec l'arc.\n3. Frotter le tout longuement contre son pull jusqu'à ce que de tout petits arc électriques se forment. Cette étape peut durer plusieurs jours, c'est comme ça.\n4. Avaler le tout. La sensation de petits picotements sur la langue et dans l'oesophage qui accompagne l'ingestion est normale.\n\nORCHIDIA VULPOWA\nLook /apparence > Organique\nFeel / matériaux > Orchidée\nFonctions / A quoi ça sert > Désinstaller à l'intérieur de soi les applications patriarchales et capitalistes\nUsabilité / Comment tu peux l'utiliser > Par les larmes (en pleurant de joie ou de tristesse)\n\nUne variété rare, qui se transmet par sororité, et vous émancipe un peu plus à chaque fois que vous pleurez. Désinstallations possibles (liste non exhaustive) :\nulsion d'achat + syndrome de l'impostrice + competition + peur de prendre la parole +\netc\n\n[drawing of a four-leaf clover-like flower and a curved organic form]\n\nMEDUSA The 'healing jelly'\nMasse gélatineuse remplie d'eau de mer\n\nLook /apparence > Masse gélatineuse de la tailler d'une balle\nFeel / matériaux > A base d'eau de mer\nFonctions / A quoi ça sert > entrer en contact avec soi, ses organes pour les soigner, les potentialiser\nUsabilité / Comment tu peux l'utiliser > En la collant sur la peau\n\nMasse gélatineuse remplie d'eau de mer > au contact avec la peau, permet de soigner les organes, à proximité > à proximité de la peau permet de \"scanner\" le corps, sentir mieux et localiser la source de la douleur\nOn applique sur le corps pour soulager la douleur et soigner, chaud ou froid, selon l'usage\nAvantage: Se recharge en plongeant dans l'eau de mer\nDesavantage: Il faut habiter pres de la mer\n\n[drawings of a body with the jelly placed on skin] [handwritten labels: contact, à proximité, CHAUD ou FROID (selon l'usage)]",
+    "5": "[grid paper background and handwritten text]\n\nDiagnostic 'altered state spray'\n\nLook /apparence > Vaporeux\nFeel / materiaux > Cotonneux ou vaporeux\nFonctions / A quoi ca sert > Pouvoir changer d'etat: solide, liquide, gazeux\nUsabilite / Comment tu peux l'utiliser > Simple semiotics or symbols to explain\n\nIt is a technology for healing, it allows the human form to appear in any ine of its triple state liquid, solid or gaz\nIt is simple to use, you simply spray a specific sigil over the patient:\nA circle for the solid form (skeleton, connective tissue, ...)\nA wang line for the liquid form (blood, lymhatic, system degistive, renal)\nA point to reveal the gaseous system\n\nSpraying over the person or animal will reveal its specific form, one state only and coulour coded will reveal any illness or blocakge > red for healthy and blue for any problem\n\n[drawings of S, liquid, gazeux, solid]\n\n### la Chmhol\nLook /apparence > une étendue de liquide noir dans le désert après un bouleversement géologique.\nFeel / materiaux > c'est du pétrole qui s'est transformé en mare de chocolat chaud odoriférant.\nFonctions / A quoi ca sert > c'est un adjuvant pour réguler l'équilibre hormonal.\nUsabilite / Comment tu peux l'utiliser > une tasse par jour le matin à jeun, à condition de fredonner l'incantation adéquate avant de la boire : \"chmola-chomolo-molinocho\" paroles et mélodie à composer...\n\nPISSENUIE\nLook /apparence > Leger et bleu\nFeel / materiaux > Avec des poils\nFonctions / A quoi ca sert > Deranger les personnes qui nous derangent et refusent de l'entendre\nUsabilite / Comment tu peux l'utiliser > Urnier sur la plante pour fusionner la plante avec ADN\n\nProcessus :\n1. Quelqu'un qui te derange et se refuse de l'entendre\n2. Cueillir un pissenuie dans la foret des gros problemes\n3. Planter la plante dans un pot et ecrire sur le pot le nom de la personne qui nous fait chier\n4. Uriner sur la plante (possibilite de chanter en meme temps ou de crier)\n5. Attendre une nuit\n6. Le lendemain la plante\npissenuie sera partie avec ses petites pattes et avec ses petits poils tout collantes et elle se colle sur la personne qui te derange. Elle se colle, impossible a decoller, si legere qu'elle se fusionne a la peau de la personne et emet un tres tres forte odeur de pisse. Le pissenuie reste collee au corps de la personne jusqu'a que celle ci arrete resolument de deranger. Ensuite elle fane et se detache du corps.\n\n[drawing of a pissenlit/plant with roots]",
+    "6": "[grid paper background, drawings, and handwritten text]\n\nLA CARACOCO\nLook /apparence > Grosse boule poilue\nFeel / materiaux > Duveteuse et qui sens la coco\nFonctions / A quoi ca sert > insufler l'empathie dans l'esprit de quelqu'une\nUsabilite / Comment tu peux l'utiliser > En le caressant\n\n### Nool\nLook /apparence > micropuce avec des petites plantes\nFeel / materiaux > eau\nFonctions / A quoi ca sert > the best functionality must be sustainable and use easily sourced loval materials so need to develop different systems for integrating but compatible transmissions systems\nUsabilite / Comment tu peux l'utiliser > Goutte a mettre sur la langue\n\n[drawing of a face and a grid pattern]\n\n### Panhora\nLook /apparence > Couleur lune, ovale\nFeel / materiaux > Mou, fluide\nFonctions / A quoi ca sert > A apprendre\nUsabilite / Comment tu peux l'utiliser > Se declenche automatiquement quand deux personnes sont dans un rayon de 50 cems\n\n[drawings of an oval pod opening and cellular division]\n\nDes que phandora sent la presence d'une compere a moins de 50 cems elle cherche a entrer en contact avec celle-ci pour fusionner et se reconfigurer.\nSi phandora ne se regenere pas regulierement, cette operation s'appauvrit, diminue de composition\n\nLook /apparence > Invisible\nFeel / materiaux > Papier et agreable au toucher\nFonctions / A quoi ca sert > Communiquer avec les morts encore contactables\nUsabilite / Comment tu peux l'utiliser > Par voie orale"
+   }
+  }
+ },
+ "synthesis": null,
+ "translations": {},
+ "requests_used": 2,
+ "updated_at": "2026-12-16T07:26:49+00:00",
+ "errors": {
+  "read:1": [
+   "2026-12-16T07:26:49+00:00 ValueError: Gemini blocked the reply (block_reason=None, finish_reason=RECITATION)"
+  ]
+ }
+}
