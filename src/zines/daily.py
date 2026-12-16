@@ -187,7 +187,23 @@ class Job:
         self.work_path(w["id"]).write_text(json.dumps(w, indent=1, ensure_ascii=False) + "\n")
 
     def call(self, w: dict, step: str, prompt: str, inputs: dict, schema: str, images=None) -> dict | None:
-        """One AI step with error accounting. Returns None on a (non-cap) failure."""
+        """One AI step with error accounting. Returns None on a (non-cap) failure.
+
+        A blocked reply (e.g. a RECITATION block) is retried once right away, not on the next
+        nightly run: blocks are usually repeatable, and waiting a day per attempt let zines with a
+        few refused pages sit "in progress" for over a week (which trips the health check)."""
+        result = self._call_once(w, step, prompt, inputs, schema, images)
+        errs = w.get("errors", {}).get(step, [])
+        if result is None and w["status"] != "failed" and errs and "blocked the reply" in errs[-1]:
+            self.log(f"  {w['id']} {step}: blocked, retrying once now")
+            result = self._call_once(w, step, prompt, inputs, schema, images)
+            blocks = [e for e in w.get("errors", {}).get(step, []) if "blocked the reply" in e]
+            if result is None and len(blocks) >= 2 and not step.startswith("read:"):
+                w["status"] = "failed"  # refused twice: this step won't work (read steps skip pages instead)
+                self.save(w)
+        return result
+
+    def _call_once(self, w: dict, step: str, prompt: str, inputs: dict, schema: str, images=None) -> dict | None:
         before = self.budget.used
         try:
             result = ask(prompt, inputs, schema, images=images, budget=self.budget)
@@ -551,6 +567,16 @@ class Job:
         self.save(w)
 
 
+def _days_since(value: str) -> float:
+    try:
+        d = datetime.fromisoformat(value.replace("Z", "+00:00"))
+    except (AttributeError, ValueError):
+        return 0.0
+    if d.tzinfo is None:
+        d = d.replace(tzinfo=timezone.utc)
+    return (datetime.now(timezone.utc) - d).total_seconds() / 86400
+
+
 def run(today: date | None = None, ia: IAClient | None = None, config: Config | None = None, log=print) -> dict:
     config = config or load_config()
     today = today or datetime.now(timezone.utc).date()
@@ -566,12 +592,21 @@ def run(today: date | None = None, ia: IAClient | None = None, config: Config | 
     budget = Budget(int(b.get("daily_requests", 100)), ledger.used(day), float(b.get("min_interval", 0)))
     job = Job(config, budget, ia or IAClient.from_config(config), log)
     limit = int(job.d.get("max_zines_per_run", 4))
+    give_up = int(job.d.get("give_up_after_days", 5))
 
     in_progress = []
     if job.work_dir.is_dir():
         for p in sorted(job.work_dir.glob("*.json")):
             w = json.loads(p.read_text())
             if w["status"] in ("reading", "translating"):
+                if _days_since(w.get("started_at", "")) > give_up:
+                    # Self-healing: a zine Gemini keeps refusing or failing on is set aside, so the
+                    # queue keeps moving and the health check never has a stuck zine to report.
+                    w["status"] = "failed"
+                    w["gave_up"] = f"still in progress after {give_up} days"
+                    job.save(w)
+                    log(f"  {w['id']}: gave up after {give_up} days in progress")
+                    continue
                 in_progress.append(w)
     started = {p.stem for p in job.work_dir.glob("*.json")} if job.work_dir.is_dir() else set()
     fresh = [c for c in read_jsonl(config.path("candidates")) if c["id"] not in started]

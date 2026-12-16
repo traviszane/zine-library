@@ -193,6 +193,7 @@ class ScriptedGemini:
         self.page_text = page_text
         self.about = about
         self.fail_prompts = set(fail_prompts)
+        self.blocked_prompts: set[str] = set()  # these prompts always get a blocked reply
         self.untranslated_notes: set[str] = set()
         self.screen = {"hate": {"found": False, "reason": ""}, "right_wing": {"found": False, "reason": ""}}
         self.short_translations = 0
@@ -206,6 +207,8 @@ class ScriptedGemini:
         self.prompts.append(prompt)
         if prompt_name in self.fail_prompts:
             return "not json at all"
+        if prompt_name in self.blocked_prompts:
+            raise ValueError("Gemini blocked the reply (block_reason=BlockedReason.PROHIBITED_CONTENT, finish_reason=None)")
         if self.overloaded:
             from zines.providers import RateLimitError
             raise RateLimitError("503 UNAVAILABLE: high demand")

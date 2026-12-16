@@ -185,11 +185,21 @@ that box (IIIF answers HTTP 400 rather than upscale); on errors, `IAClient.image
 
 ## Failures and alerts
 
+**Scheduled jobs must not fail for the wrong reason** (a failed run emails the owner): bot data
+commits use `git commit --no-verify` with a `pull --rebase` push retry; the nightly `make test`
+only warns (code is tested on every push); tests never depend on today's date or the live
+`data/`/`library/` files; anything that can get stuck heals itself. Fail a run only for
+something the owner must fix.
+
 - **Gemini overloaded** (503/429 after retries): not counted against the zine; the run stops after
   two of these and keeps the allowance for the next run.
 - **Gemini refuses to transcribe a batch** ("blocked the reply", e.g. RECITATION or
   PROHIBITED_CONTENT) twice: those pages are kept with no text (scan only) and the zine continues.
-  If more than half the batches are blocked, the zine fails.
+  If more than half the batches are blocked, the zine fails. A blocked reply is retried once
+  in the same run, so a refused batch or step is settled the same night, not over several days.
+- **Stuck zines** heal themselves: one still in progress after `[daily] give_up_after_days` (5)
+  is marked failed (`"gave_up"` in its work file) and the queue moves on, before the health
+  check's 7-day limit could fire.
 - **Other errors** (invalid JSON, untranslated notes, partial pages with nothing usable) count
   toward `max_step_failures` per step; image downloads toward `max_fetch_failures`.
 - **`zines health`** runs at the end of every daily job (`[health]` in config.toml). It fails the run

@@ -375,8 +375,7 @@ def test_gemini_overload_does_not_fail_zines_and_ends_the_run(project, gemini, m
 def test_pages_gemini_will_not_transcribe_are_skipped_not_fatal(project, gemini):
     gemini.blocked_pages = {7}  # second batch of 18 pages (7-12)
     ia = setup_zines(project, candidate("z1", pages=18))
-    run(ia, date(2026, 12, 1))
-    run(ia, date(2026, 12, 2))
+    run(ia, date(2026, 12, 1))   # refused twice in the same run: skipped at once, no day-long wait
     z = record(project, "z1")
     assert z["text"]["es"][6] == "" and z["text"]["es"][0].startswith("p1:") and z["text"]["es"][12].startswith("p13:")
     assert z["review"]["approved"] is True
@@ -385,6 +384,32 @@ def test_pages_gemini_will_not_transcribe_are_skipped_not_fatal(project, gemini)
 def test_zine_mostly_blocked_fails(project, gemini):
     gemini.blocked_pages = {1, 7}  # 2 of 3 batches
     ia = setup_zines(project, candidate("z1", pages=18))
-    for day in (1, 2, 3):
-        run(ia, date(2026, 12, day))
+    run(ia, date(2026, 12, 1))   # settled in one run
     assert json.loads((project / "data/work/z1.json").read_text())["status"] == "failed"
+
+
+def test_step_refused_twice_fails_in_one_run(project, gemini):
+    """A step Gemini refuses (e.g. PROHIBITED_CONTENT) is retried once at once, then the zine
+    fails the same night instead of sitting "in progress" for days."""
+    gemini.blocked_prompts = {"screen"}
+    ia = setup_zines(project, candidate("z1", pages=6))
+    run(ia, date(2026, 12, 1))
+    w = json.loads((project / "data/work/z1.json").read_text())
+    assert w["status"] == "failed" and len(w["errors"]["screen"]) == 2
+
+
+def test_zine_stuck_for_days_is_set_aside(project, gemini):
+    """Self-healing: instead of the health check failing the run, a zine still in progress after
+    `give_up_after_days` is marked failed and the queue moves on."""
+    from datetime import datetime, timedelta, timezone
+    gemini.blocked_pages = {1}
+    ia = setup_zines(project, candidate("z1", pages=6))
+    run(ia, date(2026, 12, 1))
+    path = project / "data/work/z1.json"
+    w = json.loads(path.read_text())
+    w["status"] = "reading"
+    w["started_at"] = (datetime.now(timezone.utc) - timedelta(days=9)).isoformat(timespec="seconds")
+    path.write_text(json.dumps(w))
+    run(ia, date(2026, 12, 2))
+    w = json.loads(path.read_text())
+    assert w["status"] == "failed" and "gave_up" in w
