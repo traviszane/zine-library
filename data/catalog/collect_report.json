@@ -275,10 +275,7 @@
     "IIIF page image did not load": 5,
     "excluded collection": 2
   },
-  "this_run": {
-    "accepted": 3,
-    "rejected: page count 1 outside 4-80": 3
-  },
-  "ia_requests_this_run": 34,
-  "generated_at": "2026-12-16T21:43:30+00:00"
+  "this_run": {},
+  "ia_requests_this_run": 25,
+  "generated_at": "2026-12-17T01:55:42+00:00"
 }

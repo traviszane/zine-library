@@ -1,0 +1,478 @@
+{
+ "id": "0018-civil-3-1992",
+ "status": "reading",
+ "started_at": "2026-12-17T02:55:49+00:00",
+ "entry": {
+  "id": "0018-civil-3-1992",
+  "title": "Civil 3",
+  "maker": "",
+  "publisher": "",
+  "city": "",
+  "country": "Argentina",
+  "coverage_raw": "Argentina",
+  "original_language": "es",
+  "language_raw": "spa",
+  "year": "1992",
+  "date_raw": "1992-01-01T00:00:00Z",
+  "license": {
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "code": "cc0",
+   "name": "CC0 1.0 (public domain dedication)",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/0018-civil-3-1992",
+  "manifest_url": "https://iiif.archive.org/iiif/3/0018-civil-3-1992/manifest.json",
+  "page_count": 54,
+  "subjects": [
+   "zines",
+   "fanzine",
+   "counterculture",
+   "anarchism",
+   "music"
+  ],
+  "collections": [
+   "zines_inbox",
+   "zines"
+  ],
+  "description_raw": "Fanzine hecho en Argentina",
+  "flags": [],
+  "collected_at": "2026-11-29T06:23:16+00:00",
+  "digitized_by": "HD LAB - CONICET"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/0018-civil-3-1992%2F0018-civil-3-1992_jp2.zip%2F0018-civil-3-1992_jp2%2F0018-civil-3-1992_0000.jp2",
+   "width": 2029,
+   "height": 3141
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/0018-civil-3-1992%2F0018-civil-3-1992_jp2.zip%2F0018-civil-3-1992_jp2%2F0018-civil-3-1992_0001.jp2",
+   "width": 2070,
+   "height": 3158
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/0018-civil-3-1992%2F0018-civil-3-1992_jp2.zip%2F0018-civil-3-1992_jp2%2F0018-civil-3-1992_0002.jp2",
+   "width": 506,
+   "height": 786
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/0018-civil-3-1992%2F0018-civil-3-1992_jp2.zip%2F0018-civil-3-1992_jp2%2F0018-civil-3-1992_0003.jp2",
+   "width": 508,
+   "height": 783
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/0018-civil-3-1992%2F0018-civil-3-1992_jp2.zip%2F0018-civil-3-1992_jp2%2F0018-civil-3-1992_0004.jp2",
+   "width": 2034,
+   "height": 3120
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/0018-civil-3-1992%2F0018-civil-3-1992_jp2.zip%2F0018-civil-3-1992_jp2%2F0018-civil-3-1992_0005.jp2",
+   "width": 2036,
+   "height": 3127
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/0018-civil-3-1992%2F0018-civil-3-1992_jp2.zip%2F0018-civil-3-1992_jp2%2F0018-civil-3-1992_0006.jp2",
+   "width": 2035,
+   "height": 3141
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/0018-civil-3-1992%2F0018-civil-3-1992_jp2.zip%2F0018-civil-3-1992_jp2%2F0018-civil-3-1992_0007.jp2",
+   "width": 2045,
+   "height": 3137
+  },
+  {
+   "n": 9,
+   "label": "8",
+   "image": "https://iiif.archive.org/image/iiif/3/0018-civil-3-1992%2F0018-civil-3-1992_jp2.zip%2F0018-civil-3-1992_jp2%2F0018-civil-3-1992_0008.jp2",
+   "width": 2028,
+   "height": 3137
+  },
+  {
+   "n": 10,
+   "label": "9",
+   "image": "https://iiif.archive.org/image/iiif/3/0018-civil-3-1992%2F0018-civil-3-1992_jp2.zip%2F0018-civil-3-1992_jp2%2F0018-civil-3-1992_0009.jp2",
+   "width": 2035,
+   "height": 3130
+  },
+  {
+   "n": 11,
+   "label": "10",
+   "image": "https://iiif.archive.org/image/iiif/3/0018-civil-3-1992%2F0018-civil-3-1992_jp2.zip%2F0018-civil-3-1992_jp2%2F0018-civil-3-1992_0010.jp2",
+   "width": 2040,
+   "height": 3144
+  },
+  {
+   "n": 12,
+   "label": "11",
+   "image": "https://iiif.archive.org/image/iiif/3/0018-civil-3-1992%2F0018-civil-3-1992_jp2.zip%2F0018-civil-3-1992_jp2%2F0018-civil-3-1992_0011.jp2",
+   "width": 2024,
+   "height": 3115
+  },
+  {
+   "n": 13,
+   "label": "12",
+   "image": "https://iiif.archive.org/image/iiif/3/0018-civil-3-1992%2F0018-civil-3-1992_jp2.zip%2F0018-civil-3-1992_jp2%2F0018-civil-3-1992_0012.jp2",
+   "width": 2045,
+   "height": 3140
+  },
+  {
+   "n": 14,
+   "label": "13",
+   "image": "https://iiif.archive.org/image/iiif/3/0018-civil-3-1992%2F0018-civil-3-1992_jp2.zip%2F0018-civil-3-1992_jp2%2F0018-civil-3-1992_0013.jp2",
+   "width": 2023,
+   "height": 3123
+  },
+  {
+   "n": 15,
+   "label": "14",
+   "image": "https://iiif.archive.org/image/iiif/3/0018-civil-3-1992%2F0018-civil-3-1992_jp2.zip%2F0018-civil-3-1992_jp2%2F0018-civil-3-1992_0014.jp2",
+   "width": 2023,
+   "height": 2640
+  },
+  {
+   "n": 16,
+   "label": "15",
+   "image": "https://iiif.archive.org/image/iiif/3/0018-civil-3-1992%2F0018-civil-3-1992_jp2.zip%2F0018-civil-3-1992_jp2%2F0018-civil-3-1992_0015.jp2",
+   "width": 2050,
+   "height": 2642
+  },
+  {
+   "n": 17,
+   "label": "16",
+   "image": "https://iiif.archive.org/image/iiif/3/0018-civil-3-1992%2F0018-civil-3-1992_jp2.zip%2F0018-civil-3-1992_jp2%2F0018-civil-3-1992_0016.jp2",
+   "width": 2030,
+   "height": 3120
+  },
+  {
+   "n": 18,
+   "label": "17",
+   "image": "https://iiif.archive.org/image/iiif/3/0018-civil-3-1992%2F0018-civil-3-1992_jp2.zip%2F0018-civil-3-1992_jp2%2F0018-civil-3-1992_0017.jp2",
+   "width": 2019,
+   "height": 3112
+  },
+  {
+   "n": 19,
+   "label": "18",
+   "image": "https://iiif.archive.org/image/iiif/3/0018-civil-3-1992%2F0018-civil-3-1992_jp2.zip%2F0018-civil-3-1992_jp2%2F0018-civil-3-1992_0018.jp2",
+   "width": 2019,
+   "height": 3120
+  },
+  {
+   "n": 20,
+   "label": "19",
+   "image": "https://iiif.archive.org/image/iiif/3/0018-civil-3-1992%2F0018-civil-3-1992_jp2.zip%2F0018-civil-3-1992_jp2%2F0018-civil-3-1992_0019.jp2",
+   "width": 507,
+   "height": 781
+  },
+  {
+   "n": 21,
+   "label": "20",
+   "image": "https://iiif.archive.org/image/iiif/3/0018-civil-3-1992%2F0018-civil-3-1992_jp2.zip%2F0018-civil-3-1992_jp2%2F0018-civil-3-1992_0020.jp2",
+   "width": 2045,
+   "height": 3144
+  },
+  {
+   "n": 22,
+   "label": "21",
+   "image": "https://iiif.archive.org/image/iiif/3/0018-civil-3-1992%2F0018-civil-3-1992_jp2.zip%2F0018-civil-3-1992_jp2%2F0018-civil-3-1992_0021.jp2",
+   "width": 2015,
+   "height": 3128
+  },
+  {
+   "n": 23,
+   "label": "22",
+   "image": "https://iiif.archive.org/image/iiif/3/0018-civil-3-1992%2F0018-civil-3-1992_jp2.zip%2F0018-civil-3-1992_jp2%2F0018-civil-3-1992_0022.jp2",
+   "width": 508,
+   "height": 786
+  },
+  {
+   "n": 24,
+   "label": "23",
+   "image": "https://iiif.archive.org/image/iiif/3/0018-civil-3-1992%2F0018-civil-3-1992_jp2.zip%2F0018-civil-3-1992_jp2%2F0018-civil-3-1992_0023.jp2",
+   "width": 2056,
+   "height": 3149
+  },
+  {
+   "n": 25,
+   "label": "24",
+   "image": "https://iiif.archive.org/image/iiif/3/0018-civil-3-1992%2F0018-civil-3-1992_jp2.zip%2F0018-civil-3-1992_jp2%2F0018-civil-3-1992_0024.jp2",
+   "width": 2040,
+   "height": 3141
+  },
+  {
+   "n": 26,
+   "label": "25",
+   "image": "https://iiif.archive.org/image/iiif/3/0018-civil-3-1992%2F0018-civil-3-1992_jp2.zip%2F0018-civil-3-1992_jp2%2F0018-civil-3-1992_0025.jp2",
+   "width": 1776,
+   "height": 2761
+  },
+  {
+   "n": 27,
+   "label": "26",
+   "image": "https://iiif.archive.org/image/iiif/3/0018-civil-3-1992%2F0018-civil-3-1992_jp2.zip%2F0018-civil-3-1992_jp2%2F0018-civil-3-1992_0026.jp2",
+   "width": 2009,
+   "height": 1677
+  },
+  {
+   "n": 28,
+   "label": "27",
+   "image": "https://iiif.archive.org/image/iiif/3/0018-civil-3-1992%2F0018-civil-3-1992_jp2.zip%2F0018-civil-3-1992_jp2%2F0018-civil-3-1992_0027.jp2",
+   "width": 1366,
+   "height": 1767
+  },
+  {
+   "n": 29,
+   "label": "28",
+   "image": "https://iiif.archive.org/image/iiif/3/0018-civil-3-1992%2F0018-civil-3-1992_jp2.zip%2F0018-civil-3-1992_jp2%2F0018-civil-3-1992_0028.jp2",
+   "width": 2035,
+   "height": 3141
+  },
+  {
+   "n": 30,
+   "label": "29",
+   "image": "https://iiif.archive.org/image/iiif/3/0018-civil-3-1992%2F0018-civil-3-1992_jp2.zip%2F0018-civil-3-1992_jp2%2F0018-civil-3-1992_0029.jp2",
+   "width": 2165,
+   "height": 3215
+  },
+  {
+   "n": 31,
+   "label": "30",
+   "image": "https://iiif.archive.org/image/iiif/3/0018-civil-3-1992%2F0018-civil-3-1992_jp2.zip%2F0018-civil-3-1992_jp2%2F0018-civil-3-1992_0030.jp2",
+   "width": 515,
+   "height": 790
+  },
+  {
+   "n": 32,
+   "label": "31",
+   "image": "https://iiif.archive.org/image/iiif/3/0018-civil-3-1992%2F0018-civil-3-1992_jp2.zip%2F0018-civil-3-1992_jp2%2F0018-civil-3-1992_0031.jp2",
+   "width": 1790,
+   "height": 2765
+  },
+  {
+   "n": 33,
+   "label": "32",
+   "image": "https://iiif.archive.org/image/iiif/3/0018-civil-3-1992%2F0018-civil-3-1992_jp2.zip%2F0018-civil-3-1992_jp2%2F0018-civil-3-1992_0032.jp2",
+   "width": 1809,
+   "height": 2785
+  },
+  {
+   "n": 34,
+   "label": "33",
+   "image": "https://iiif.archive.org/image/iiif/3/0018-civil-3-1992%2F0018-civil-3-1992_jp2.zip%2F0018-civil-3-1992_jp2%2F0018-civil-3-1992_0033.jp2",
+   "width": 1789,
+   "height": 2763
+  },
+  {
+   "n": 35,
+   "label": "34",
+   "image": "https://iiif.archive.org/image/iiif/3/0018-civil-3-1992%2F0018-civil-3-1992_jp2.zip%2F0018-civil-3-1992_jp2%2F0018-civil-3-1992_0034.jp2",
+   "width": 1782,
+   "height": 2771
+  },
+  {
+   "n": 36,
+   "label": "35",
+   "image": "https://iiif.archive.org/image/iiif/3/0018-civil-3-1992%2F0018-civil-3-1992_jp2.zip%2F0018-civil-3-1992_jp2%2F0018-civil-3-1992_0035.jp2",
+   "width": 1774,
+   "height": 2755
+  },
+  {
+   "n": 37,
+   "label": "36",
+   "image": "https://iiif.archive.org/image/iiif/3/0018-civil-3-1992%2F0018-civil-3-1992_jp2.zip%2F0018-civil-3-1992_jp2%2F0018-civil-3-1992_0036.jp2",
+   "width": 1786,
+   "height": 2774
+  },
+  {
+   "n": 38,
+   "label": "37",
+   "image": "https://iiif.archive.org/image/iiif/3/0018-civil-3-1992%2F0018-civil-3-1992_jp2.zip%2F0018-civil-3-1992_jp2%2F0018-civil-3-1992_0037.jp2",
+   "width": 1774,
+   "height": 2756
+  },
+  {
+   "n": 39,
+   "label": "38",
+   "image": "https://iiif.archive.org/image/iiif/3/0018-civil-3-1992%2F0018-civil-3-1992_jp2.zip%2F0018-civil-3-1992_jp2%2F0018-civil-3-1992_0038.jp2",
+   "width": 2027,
+   "height": 3145
+  },
+  {
+   "n": 40,
+   "label": "39",
+   "image": "https://iiif.archive.org/image/iiif/3/0018-civil-3-1992%2F0018-civil-3-1992_jp2.zip%2F0018-civil-3-1992_jp2%2F0018-civil-3-1992_0039.jp2",
+   "width": 2014,
+   "height": 3116
+  },
+  {
+   "n": 41,
+   "label": "40",
+   "image": "https://iiif.archive.org/image/iiif/3/0018-civil-3-1992%2F0018-civil-3-1992_jp2.zip%2F0018-civil-3-1992_jp2%2F0018-civil-3-1992_0040.jp2",
+   "width": 2040,
+   "height": 3147
+  },
+  {
+   "n": 42,
+   "label": "41",
+   "image": "https://iiif.archive.org/image/iiif/3/0018-civil-3-1992%2F0018-civil-3-1992_jp2.zip%2F0018-civil-3-1992_jp2%2F0018-civil-3-1992_0041.jp2",
+   "width": 3145,
+   "height": 2049
+  },
+  {
+   "n": 43,
+   "label": "42",
+   "image": "https://iiif.archive.org/image/iiif/3/0018-civil-3-1992%2F0018-civil-3-1992_jp2.zip%2F0018-civil-3-1992_jp2%2F0018-civil-3-1992_0042.jp2",
+   "width": 2033,
+   "height": 3142
+  },
+  {
+   "n": 44,
+   "label": "43",
+   "image": "https://iiif.archive.org/image/iiif/3/0018-civil-3-1992%2F0018-civil-3-1992_jp2.zip%2F0018-civil-3-1992_jp2%2F0018-civil-3-1992_0043.jp2",
+   "width": 2013,
+   "height": 3121
+  },
+  {
+   "n": 45,
+   "label": "44",
+   "image": "https://iiif.archive.org/image/iiif/3/0018-civil-3-1992%2F0018-civil-3-1992_jp2.zip%2F0018-civil-3-1992_jp2%2F0018-civil-3-1992_0044.jp2",
+   "width": 2052,
+   "height": 3134
+  },
+  {
+   "n": 46,
+   "label": "45",
+   "image": "https://iiif.archive.org/image/iiif/3/0018-civil-3-1992%2F0018-civil-3-1992_jp2.zip%2F0018-civil-3-1992_jp2%2F0018-civil-3-1992_0045.jp2",
+   "width": 2056,
+   "height": 3134
+  },
+  {
+   "n": 47,
+   "label": "46",
+   "image": "https://iiif.archive.org/image/iiif/3/0018-civil-3-1992%2F0018-civil-3-1992_jp2.zip%2F0018-civil-3-1992_jp2%2F0018-civil-3-1992_0046.jp2",
+   "width": 2043,
+   "height": 3122
+  },
+  {
+   "n": 48,
+   "label": "47",
+   "image": "https://iiif.archive.org/image/iiif/3/0018-civil-3-1992%2F0018-civil-3-1992_jp2.zip%2F0018-civil-3-1992_jp2%2F0018-civil-3-1992_0047.jp2",
+   "width": 3149,
+   "height": 2083
+  },
+  {
+   "n": 49,
+   "label": "48",
+   "image": "https://iiif.archive.org/image/iiif/3/0018-civil-3-1992%2F0018-civil-3-1992_jp2.zip%2F0018-civil-3-1992_jp2%2F0018-civil-3-1992_0048.jp2",
+   "width": 2063,
+   "height": 3155
+  },
+  {
+   "n": 50,
+   "label": "49",
+   "image": "https://iiif.archive.org/image/iiif/3/0018-civil-3-1992%2F0018-civil-3-1992_jp2.zip%2F0018-civil-3-1992_jp2%2F0018-civil-3-1992_0049.jp2",
+   "width": 2036,
+   "height": 3136
+  },
+  {
+   "n": 51,
+   "label": "50",
+   "image": "https://iiif.archive.org/image/iiif/3/0018-civil-3-1992%2F0018-civil-3-1992_jp2.zip%2F0018-civil-3-1992_jp2%2F0018-civil-3-1992_0050.jp2",
+   "width": 2047,
+   "height": 3138
+  },
+  {
+   "n": 52,
+   "label": "51",
+   "image": "https://iiif.archive.org/image/iiif/3/0018-civil-3-1992%2F0018-civil-3-1992_jp2.zip%2F0018-civil-3-1992_jp2%2F0018-civil-3-1992_0051.jp2",
+   "width": 497,
+   "height": 771
+  },
+  {
+   "n": 53,
+   "label": "52",
+   "image": "https://iiif.archive.org/image/iiif/3/0018-civil-3-1992%2F0018-civil-3-1992_jp2.zip%2F0018-civil-3-1992_jp2%2F0018-civil-3-1992_0052.jp2",
+   "width": 2005,
+   "height": 3114
+  },
+  {
+   "n": 54,
+   "label": "53",
+   "image": "https://iiif.archive.org/image/iiif/3/0018-civil-3-1992%2F0018-civil-3-1992_jp2.zip%2F0018-civil-3-1992_jp2%2F0018-civil-3-1992_0053.jp2",
+   "width": 2011,
+   "height": 3116
+  }
+ ],
+ "batches": {
+  "0": {
+   "language": "es",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is a DIY music fanzine focusing on the hardcore scene."
+   },
+   "topics": [
+    "Music & Punk",
+    "Skate & Sport"
+   ],
+   "vibes": [
+    "gritty",
+    "urgent",
+    "defiant"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "BUENOS AIRES",
+    "country": "ARGENTINA",
+    "year": "1992",
+    "evidence": [
+     "page 2: 'CIVIL #3 - SEP. 92 - ARGENTINA- C. C. Nº 925 (1000) CORREO CENTRAL - BUENOS AIRES - ARGENTINA'"
+    ]
+   },
+   "facts": [
+    "page 2: Civil issue number 3 was published in September 1992.",
+    "page 2: The publication is based in Buenos Aires, Argentina, at Correo Central C.C. Nº 925.",
+    "page 5: Minoria Activa is a hardcore band from Buenos Aires featuring members Gori, Yago, Juango, Guillermo, and Moncho.",
+    "page 1: The issue number is #3 and focuses on Buenos Aires Hardcore."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "1": "[Title: CIVIL]\nFANZINE #3\nBUENOS AIRES HARDCORE\n[Photo of hardcore gig and crowd]\nNO DEMUESTRA INTERES - 13 AL DIABLO\nMINORIA ACTIVA - INTENSE MOSH-\nSHELTER - 411 - WIDE AWAKE - CARRY\nNATION - TURNING POINT - MIGHTY\nMIGHTY BOSSTONES - YOUTH DEFENSE\nLEAGUE - HARDLINE - HENRY ROLLINS\nBUGLAMP - S.H.A.R.P. - THAT'S IT!\nITALIA HARDCORE",
+    "2": "[Collage of fanzine reviews, ads, flyers, and announcements]\nCIVIL #3 - SEP. 92 - ARGENTINA-\nC. C. Nº 925 (1000) CORREO CENTRAL-\nBUENOS AIRES - ARGENTINA -\nFOTO TAPA: NO DEMUESTRA INTERES (ZONA CYBORG)\nAGRADECIMIENTOS: JACK FLASH- ONE LOVE-\nROCIO - INDIAN TATTOO - MÄTRAKRA - THOR REC.-\nREI RECORDS - MINORIA ACTIVA - NO DEMUESTRA\nINTERES - 13 AL DIABLO - JAVIER BIANCO - PINKHAUS-\nPINHEAD ZINE- VENGANZA - B. O. D. -\nCOLABORACION: LEITO (NO D. I.) - REI REC.- DEPLA (TAY\nJORDI (STREET ROCK & ROLL Q! ZINE - SPAIN) JOHAN (SKOINK\nBELGICA) F.B.I. (SKA ZINE - SPAIN)\nALLX ONE Y CIVIL: SE PUEDEN CONSEGUIR\nEN LOS LOCALES QUE AQUI PUBLICAN.\n(CIVIL #1 PRACTICAMENTE AGOTADA !!!)\nNUMEROS ATRASADOS / BACK ISSUES",
+    "3": "### CHORUS OF DISAPPROVAL \"THE CHORUS\"\n(NEMESIS). Muscle-CORE golpeando de lleno con\nriffs pesados y plenos de rabia, un pedazo de N.Y.C.\ntransplantado en CALIFORNIA.\n### THE BRUISERS \"AMERICAN NIGHT / BROWN\nPAPER BAG\" EP. Solido, melodioso, buena produccion\nof estos BOOT 'S BOYS ROCK. Reformaron su\nformacion con una bateria y dos guitarras llenas de\npoder Ol!\n### BLOODLINE \"THE WAITING GAME \" EP. Solido\nHARDCORE en la linea de CRO - MAGS. AGNOST\nFRONT. poseen arreglos a lo\nPOWERHOUSE... elementos rapidos y rasgidos MID\n- TEMPO... \"DEFY\" es el tema de batalla.\n### FURY \"RESURRECTION\" EP. FURY son los\nSWIZ con SHAWN en bajo y CHRIS THOMPSON\n(IGNICION) en vocal. Estos son temas grabados en el\n'89. HEAVY - DC. CORE fuerte y triturante, una\nexpresion furiosa envuelto en un poderoso y original\nfashion.\n### ONWARD \"S/T\" (CRUCIAL RESPONSE). Estos\nsaludables noruegos golpean un duro y rápido\nsonido straight edge hardcore. ¿Podrá ser esto un\nrefrescante cambio de paso?... para comprobarlo, su\ncontemporaneidad los llevan a un scratching en un\ntema.\n### ZERO TOLERANCE \"FUEL THE FIRE\" (tape).\nEste quinteto de Buffalo N.Y. no arrastra una clara\nferocidad... son un solido balance del New York City\nhardcore con elementos metallic acoplado con vigor\ny dureza.\n### SICK OF IT ALL Sacaron un video de 100 mi-\nnutos with shots de imágenes tomadas en varios\ntours a lo largo de USA. No son ni shows ni temas en\nvivo, son ellos mismos haciendo bromas para la\ncámara... o sea haciéndose los payasitos.\n### EYE FOR AN EYE \"OMEGA DROME\" EP. Una\nbuena portada te prepara para lo que vas a encon-\ntrar dentro, buenas letras y el vocal es el fuerte del\nEP. Algunos temas son: \"SING OF THE PRIDE\" -\n\"ALL STARS\" - \"OMEGA DROME\". Muy buen mate-\nrial para aquellos que están dentro del joven y\nprogresivo hardcore.\n### MURPHY'S LAW Curiosamente los M. L.\nestuvieron tocando para y en un ámbito totalmente\ndiferente de lo habitual... el LIMELIGHT, un tipico\nlugar donde te vas a encontrar con esos clásicos y\nexóticos rubios alavandinados de largas cabelleras\nmezcla provocativa de metal y sexo. Para redondear-\nla durante el show unas celdas suspendidas del\ntecho con mujeres bailarinas medias desnudas\ndanzaban al mejor estilo night club; fuera de esto los\nM. L. hicieron un muy buen show, esto es solo un\ndato curioso.\n### LIFETIME / MOUTHPIECE Dos bandas de NEW\nAGE RECORDS, Big Bear City, CA. Ambas bandas\nllegan, para algunos, a extremos exageradamente S.\nE. Hardcore veloz como un rayo. MOUTHPIECE con\ndos guitarras a tope... LIFETIME, algunos\ngraciosamente les pronostican estar tomando JACK\n### JUDGE \"NO APOLOGIES - THE CHUNKGING\nSESSIONS\". Es la sesión original del LP. la mayoria\nfueron subsecuencia de ",
+    "4": "### SHEER TERROR \"UGLY & PROUD\". Es el\nworking class albúm de los SHEER TERROR, P.\nBearer esta vez con nueva compañia ataca con riffs\na lo SABBATH, FROST... los temas suenan enojantes.\nEste LP incluye el EP limitado \"I SPOILER\" y otros\nclásicos. SHEER TERROR hace una acertada lla-\nmada de antención al emborracharse porque sí... Algo\nposi-CORE para los lideres de la negatividad.\n\"LIVE CBGB BOOTLEG\" EP...SHEER TERROR sacó\nun pirata de exelente calidad, con buenos diálogos\nentre temas, hacen un extraño cover de los CURE\n\"BOYS DON'T CRY\", el tema \"JUST CAN'T HATE\nENOUGH\" sonando a lo DISCHARGE en los buenos\ntiempos, y por último el tema \"THE SPOILER\" que te\npone en la cima.\n### BURN (EP). Aquel que conoce ABSOLUTION\ndebe escuchar esta banda, hacen un hardcore pero\na lo METAL-CORE. Como muchos ahora, son HEAVY-\nMELODICOS con ROCKINGS RIFFS... musicalmente\noriginales. May (ex-SICK OF IT ALL) refuerza la\nbanda.\n### INFEST (7\") Con músicas y letras muy intere-\nsantes arrancan sonando un hardcore totalmente\nfurioso para MOSH!!!\n### GORILLA BISCUITS Inactivos por un largo\ntiempo, volvieron a tocar con los SUPERTOUCH es\nun show de bienvenida a la acción.\n### VOICEBOX Fue un proyecto en el cual se vieron\nenvueltos Dan O'Mahony (ex-N.F.A.A., hoy 411)\nSterling Wilson (ex-N.F.A.A.) Steve Larson (INSTED)\nand Chuck Treece (ex-MAC RAD, UNDERDOG). Edi-\ntaron un mini LP llamado \"SILENCE LIES\".\n### RAGUNATH Es un nuevo priyecto de Ray Cappo\n(ex-YOUTH OF TODAY, hoy SHELTER)... y EQUAL\nVISION es su propio sello donde hoy graba lo suyo.\n### 108 Vic, vocalista de los INSIDE OUT, continua\nsu proyecto echo fanzine llamado ENQUIRER (pu-\nblicó ya el #6 y su apoyo a la conciencia HARE\nKRISHNA es total)... pero 108 es hoy otra banda\nnueva que Vic formó, todavia no hicieron nada de\nrelevancia.\n### FUGAZI Dos nuevas pirateadas para los FUGA\nhan salido con un sonido terriblemente horrible en\nvivo, \"LIVE AT THE 9:30 CLUB\" y \"NOIZE BLEED\"\n### HALF OFF Un tal F. HAMMER puso a la venta\nvenida\nun EP llamado SIX PACK de estos SO. CAL. HC... más\nvale tarde que nunca. 3 temas originales y 2 covers\nuno de WIRE \"12 X U\" y otro de BLACK FLAG \"SIX\nPACK\". Esta producción resulta ser un beneficio\npara la prevención del suicida. Este EP en su\ninterior contiene un fanzine (Nº 10 - IT'S\nALIVE)... solamente se realizaron 200 copias.\n### METALFEST VI El 15/7/92 a las 9:30 AM se\nllevó a cabo en Milwaukee, USA, este increíble\nfestival donde tocaron más de 40 bandas, entre ellas\nMENTORS - AGNOSTIC FRONT - DECIDE -\nMURPHY'S LAW - OLD SKULL - KING DIAMOND Y\notras bandas como BLITZ y 5CAT OPERA debu-\ntando. Este festival se edito en video y se grabará un\nLP en vivo para RESTLESS.",
+    "5": "MINORIA ACTIVA\n[Photo of Minoria Activa band members]\nDesde Abril '92 hasta hoy, pasado la mitad del\nmismo año, es un lapso claramente corto y\nobviamente que los chicos de M. A. piensen que\ntodavía tienen que superar muchas cosas.\nParte de la banda, GORI (guitarra), YAGO\n(bajo) y JUANGO (bateria) vienen de antiguas\nenfermas bandas como 'LOS ENFERMOS' y 'LOS\nJIBAROS' a diferencia de esas bandas, M. A.\ntiene esa convicción y esperanza sobre la vida\nen general, cosa que antes no les interesaba\n(eso dijeron al menos) y la idea era solo de salir\npara hacer un show insulso y con posturas\npoco reales y creíbles... o sea lo opuesto de\nhoy, donde te vas a encontrar con sangre\njoven con ganas de diversión y\nconcepción dejando bien marcadas cada\ncada una de las pisadas que dan... MINORIA ACTIVA\nuna razón más que el Bs. As. Hardcore tome\nuna dirección correcta.\nDespués de una cierta prueba de vocalistas,\nfueron finalmente Guillermo y Moncho los que\nocuparon la parte frontal de la banda, en este\ncaso YAGO cayó con la idea de dos vocales,\nesto daría mayor presencia...\nMONCHO: '...estábamos en San Bernardo con\nJUANGO, su novia y Lucki (D. A. J.) y se hablaba\nde separarse de JIBAROS para formar algo\nnuevo en medio de la conversación me metí\ny les pregunté si podía cantar... me probaron y\nacá estoy'.\nLos chicos de MINORIA ACTIVA comenzaron en\nesto de la misma manera que hubiera empe-\nzado yo, vos y hasta cualquier integrante de\nlas bandas más conocidas, un poco de SK8\npor un lado, algo de PUNK ROCK y OI!\nMUSIC... un clásico e infaltable amigo que viaja,\nalgún tape de SICK OF IT ALL o WARZONE que\nva de mano en mano y cuando menos te lo\nimaginas estas dentro y no querés salir.. a todo\nesto no se le puede negar un marcado toque\nde THRASH que en MINORIA ACTIVA resalta con\nJUANGO.\nAsí como hoy una gran parte prefiere un ritmo\nde HC lento, los MINORIA ACTIVA intentan in-\ncorporar lo viejo, toques de lo nuevo y cas-\ntigos de RAP duro o una suerte de diálogo\nveloz y poderoso intercambiado por ambos\nvocalistas... para que la gente no se quede\ncon la idea de que el HC es solo una postura\nde puño levantado. ellas ponen mucha di-\nversión para aflojar gestos duros mediante\nsonidos surfers, skaters y rappers, suben a tocar\npara divertir y divertirse.",
+    "6": "MINORIA ACTIVA\nYAGO: Principalmente creo que hay que\nnuclearse, es una buena época para centrarse,\nsiempre están tocando entre las mismas ban-\ndas porque no nos conocemos entre\ntodos... sabemos de bandas de Lomas, Wilde,\nDelta del Paraná, la idea es nuclearse y así\njuntar más público, hay muchos chicos col-\ngados. Por otra parte hay muchos que se\ncreen que porque son mucho más grandes\ntienen derecho de piso, nunca voy a cortar a\nalguien menor que yo, apesar de eso hay muy\nbuena onda en los recitales y todos llevan algo\nof público realmente chico.\nGUILLERMO: 'Creo que hay que abrir la mente\na nivel público, por ejemplo el otro día conocí\nunos chicos de 13/14 años de Devoto con look\nskinhead y que la repelaban y me decían que\nno hiban a los recitales por temor que los skin\nviejos los bardearan... eso lo veo mal'.\nQuerer hacer cosas para renovar la imagen o\naplicar algo siempre va a dar un toque\ndiferente... en vivo se puede ver todo eso, las\nMINORIA ACTIVA se organizan sobre el esce-\nnario y tratan de dar un buen show, todo eso\napoyado por filmaciones que YAGO realiza y\npor otro lado los arreglos que JUANGO dá a los\ntemas y GORI a la música.\n### ¿Qué bandas creen que hicieron algo por\nla escena de aqui?\nJUANGO: 'Para mi TODOS TUS MUERTOS,\nmirá... al negro Fidel no lo quiere nadie, pero él\nsiguió y ahora ya sacaron otro LP. se la viene\nbancando solito'.\nGUILLERMO: 'DOBLE FUERZA, CERO DE PULSO,\nDIVISION AUTISTA que cantaba allá por el '87 el\ntema Straight Edge...'\nYAGO: 'Por más que no concuerde con la\nforma de pensar, los CADAVERES DE NIÑOS\norganizaron y pelearon por algo desde hace\nmucho, a pesar de eso fueron agredidos por\nmuchos.\nApesar de estas viejas bandas, los MINORIA A.\nquisieron recalcar que para ellos lo que hoy se\nconoce como Bs. As. HC es solo una postura\ncon bandas como [censored text] (No Me Importa\nNada), B.O.D. (Buscando Otra Diversión), Al-\nternativa Positiva... CATALINA SUR fué el nucleo.\nGUILL: 'El echo de haberse iniciado todo en\nCATALINA SUR fué casualidad... creo que\ntambién en otros lugares de Bs. As. estaba\npasando lo mismo...'\nYAGO: 'Queremos hacer cosas seguras y\nconcretas... posiblemente viaje a ESPAÑA y\ntrate de difundir a MINORIA lo más posible...'\nBANDA: 'Vamos a hacer cosas con bandas\nnuevas como BUENAS INTENCIONES, MASACRE\nEN EL AUTOCINE. FIRMES & ALERTAS y otras\nbandas más...'"
+   }
+  }
+ },
+ "synthesis": null,
+ "translations": {},
+ "requests_used": 6,
+ "updated_at": "2026-12-17T02:58:43+00:00",
+ "transient_errors": [
+  "2026-12-17T02:58:43+00:00 read:1: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+ ]
+}
