@@ -1,0 +1,357 @@
+{
+ "id": "portraits-of-decaying-horses-vol-1",
+ "status": "translating",
+ "started_at": "2026-12-18T18:09:21+00:00",
+ "entry": {
+  "id": "portraits-of-decaying-horses-vol-1",
+  "title": "Portraits Of Decaying Horses - Volume 1",
+  "maker": "LENZ-77",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "",
+  "language_raw": "",
+  "year": "2025",
+  "date_raw": "2025-01-01T00:00:00Z",
+  "license": {
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "code": "by-nc",
+   "name": "CC BY-NC 4.0",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/portraits-of-decaying-horses-vol-1",
+  "manifest_url": "https://iiif.archive.org/iiif/3/portraits-of-decaying-horses-vol-1/manifest.json",
+  "page_count": 18,
+  "subjects": [
+   "zine",
+   "art",
+   "illustration",
+   "art book"
+  ],
+  "collections": [
+   "zines_inbox",
+   "zines",
+   "fav-cybers_ge",
+   "fav-kurokuma",
+   "fav-literalspaz",
+   "fav-binar476",
+   "fav-timerooms",
+   "fav-ioreykes",
+   "fav-vooberry"
+  ],
+  "description_raw": "A small zine of illustrations and sketches surrounding Portrait Of A Decaying Horse . Read it here:  https://archive.org/details/portrait-of-a-decaying-horse ",
+  "flags": [],
+  "collected_at": "2026-12-04T10:57:02+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/portraits-of-decaying-horses-vol-1%2Fvol%201_jp2.zip%2Fvol%201_jp2%2Fvol%201_0000.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/portraits-of-decaying-horses-vol-1%2Fvol%201_jp2.zip%2Fvol%201_jp2%2Fvol%201_0001.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/portraits-of-decaying-horses-vol-1%2Fvol%201_jp2.zip%2Fvol%201_jp2%2Fvol%201_0002.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/portraits-of-decaying-horses-vol-1%2Fvol%201_jp2.zip%2Fvol%201_jp2%2Fvol%201_0003.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/portraits-of-decaying-horses-vol-1%2Fvol%201_jp2.zip%2Fvol%201_jp2%2Fvol%201_0004.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/portraits-of-decaying-horses-vol-1%2Fvol%201_jp2.zip%2Fvol%201_jp2%2Fvol%201_0005.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/portraits-of-decaying-horses-vol-1%2Fvol%201_jp2.zip%2Fvol%201_jp2%2Fvol%201_0006.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/portraits-of-decaying-horses-vol-1%2Fvol%201_jp2.zip%2Fvol%201_jp2%2Fvol%201_0007.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 9,
+   "label": "8",
+   "image": "https://iiif.archive.org/image/iiif/3/portraits-of-decaying-horses-vol-1%2Fvol%201_jp2.zip%2Fvol%201_jp2%2Fvol%201_0008.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 10,
+   "label": "9",
+   "image": "https://iiif.archive.org/image/iiif/3/portraits-of-decaying-horses-vol-1%2Fvol%201_jp2.zip%2Fvol%201_jp2%2Fvol%201_0009.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 11,
+   "label": "10",
+   "image": "https://iiif.archive.org/image/iiif/3/portraits-of-decaying-horses-vol-1%2Fvol%201_jp2.zip%2Fvol%201_jp2%2Fvol%201_0010.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 12,
+   "label": "11",
+   "image": "https://iiif.archive.org/image/iiif/3/portraits-of-decaying-horses-vol-1%2Fvol%201_jp2.zip%2Fvol%201_jp2%2Fvol%201_0011.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 13,
+   "label": "12",
+   "image": "https://iiif.archive.org/image/iiif/3/portraits-of-decaying-horses-vol-1%2Fvol%201_jp2.zip%2Fvol%201_jp2%2Fvol%201_0012.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 14,
+   "label": "13",
+   "image": "https://iiif.archive.org/image/iiif/3/portraits-of-decaying-horses-vol-1%2Fvol%201_jp2.zip%2Fvol%201_jp2%2Fvol%201_0013.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 15,
+   "label": "14",
+   "image": "https://iiif.archive.org/image/iiif/3/portraits-of-decaying-horses-vol-1%2Fvol%201_jp2.zip%2Fvol%201_jp2%2Fvol%201_0014.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 16,
+   "label": "15",
+   "image": "https://iiif.archive.org/image/iiif/3/portraits-of-decaying-horses-vol-1%2Fvol%201_jp2.zip%2Fvol%201_jp2%2Fvol%201_0015.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 17,
+   "label": "16",
+   "image": "https://iiif.archive.org/image/iiif/3/portraits-of-decaying-horses-vol-1%2Fvol%201_jp2.zip%2Fvol%201_jp2%2Fvol%201_0016.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 18,
+   "label": "17",
+   "image": "https://iiif.archive.org/image/iiif/3/portraits-of-decaying-horses-vol-1%2Fvol%201_jp2.zip%2Fvol%201_jp2%2Fvol%201_0017.jp2",
+   "width": 1651,
+   "height": 2550
+  }
+ ],
+ "batches": {
+  "0": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "The publication explicitly calls itself a zine and features independent artwork and sketches."
+   },
+   "topics": [
+    "Art & Comics",
+    "Personal & Diary"
+   ],
+   "vibes": [
+    "gritty",
+    "melancholy",
+    "weird"
+   ],
+   "origin": {
+    "publisher": "LENZ-77",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "2025",
+    "evidence": [
+     "metadata: 'maker': 'LENZ-77'",
+     "metadata: 'year': '2025'"
+    ]
+   },
+   "facts": [
+    "page 2 states the zine is a collection of illustrations and sketches surrounding the project Portrait Of A Decaying Horse",
+    "page 2 mentions the first installment of the project is titled Portrait Of A Decaying Horse and is a short story",
+    "page 6 features an anatomical illustration of Cassius Hong, the Decaying Horse"
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "1": "[drawing of a person gripping their head with decaying arms]PORTRAITS OF DECAYING HORSES VOLUME I",
+    "2": "This zine is a collection of illustrations and sketches surrounding my project Portrait Of A Decaying Horse. The first installment of the project, also titled \"Portrait Of A Decaying Horse\" and in zine format, is a short story. You can read it by visiting my website (check the back cover), or look out for a physical copy. Thanks for looking!",
+    "3": "[drawing of a person in a vest within a framed rectangle]",
+    "4": "[drawing of a decaying horse's head and neck]",
+    "5": "[drawing of a person's upper body and legs showing decay on skin]",
+    "6": "[handwritten] ANATOMY OF CASSIUS HONG, THE DECAYING HORSE [handwritten diagram labels: EVELYN, TESTOSTERONE, TRAGEDY, DESIRE, FRAILTY, LONGING, HEADACHE, ACCIDENTS, DELUSION, FETISH, LONELINESS, CIGARETTES, MASTURBATION, STEEL, PITY, DECAY, ESTROGEN, MOTHER, SHAME, BLINDNESS, INFECTION]"
+   }
+  },
+  "1": {
+   "language": "",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "The item is self-described as an art zine and illustration book."
+   },
+   "topics": [
+    "Art & Comics"
+   ],
+   "vibes": [
+    "gritty",
+    "spooky",
+    "weird"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "LENZ-77",
+    "city": "",
+    "country": "",
+    "year": "2025",
+    "evidence": [
+     "metadata: 'maker: LENZ-77'",
+     "metadata: 'year: 2025'"
+    ]
+   },
+   "facts": [
+    "The maker is LENZ-77 (metadata)"
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "7": "[sketches of character headshots showing progressive decomposition and a full figure lying down with a bleeding head]",
+    "8": "[illustration of a decayed character standing behind another character with organic webbed background]",
+    "9": "[full color illustration of a character in a high-visibility vest next to hanging meat and organic structures]",
+    "10": "[full color illustration of an ornate empty picture frame against organic webbed textures and hanging meat]",
+    "11": "[line art sketch of a character in a vest looking through a picture frame]",
+    "12": "[line art sketch of an interior scene with organic fleshy shapes and crates]"
+   }
+  },
+  "2": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is a self-published art and illustration book created by LENZ-77."
+   },
+   "topics": [
+    "Art & Comics"
+   ],
+   "vibes": [
+    "melancholy",
+    "gritty"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "2025",
+    "evidence": [
+     "page 18: 'LENZ-77 / Lennox Z. 2025'"
+    ]
+   },
+   "facts": [
+    "page 18: Created by LENZ-77 / Lennox Z. in 2025.",
+    "page 18: Contact website is lenz-77.carrd.co.",
+    "page 17: Includes sections titled Document I: Portrait of a Decaying Horse, Document II: Fantasies of Accidents, Suicide, and Other Tragedies, Document III, and Document IV."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "13": "[drawing of a person's torso with scissors held up to the neck and hands holding a utility knife] I'LL CLOSE MY EYES AND THIS WILL ALL DISAPPEAR.",
+    "14": "[drawing of a person's face with stitched wounds]",
+    "15": "[drawing of a person's face with stitched wounds and a wide-open mouth showing teeth]",
+    "16": "[drawing of a fork and a utility knife]",
+    "17": "DOCUMENT I: PORTRAIT OF A DECAYING HORSE DOCUMENT II: FANTASIES OF ACCIDENTS, SUICIDE, AND OTHER TRAGEDIES DOCUMENT III DOCUMENT IV",
+    "18": "[drawing of a person in a hospital bed] LENZ-77 / Lennox Z. 2025 lenz-77.carrd.co"
+   }
+  }
+ },
+ "synthesis": {
+  "is_zine": {
+   "verdict": "zine",
+   "reason": "The publication explicitly calls itself a zine and features independent artwork and sketches."
+  },
+  "topics": [
+   "Art & Comics",
+   "Personal & Diary"
+  ],
+  "vibes": [
+   "gritty",
+   "melancholy",
+   "weird"
+  ],
+  "origin": {
+   "publisher": "LENZ-77",
+   "collective": "",
+   "city": "",
+   "country": "",
+   "year": "2025"
+  },
+  "original_language": "en",
+  "description_en": "A small zine of illustrations and sketches surrounding Portrait Of A Decaying Horse.",
+  "about_en": "This zine is a collection of illustrations and sketches created by LENZ-77 in 2025. It surrounds the project Portrait Of A Decaying Horse, featuring sections like Document I and Document II. It is part of an independent illustration and short story project.",
+  "description_original": "",
+  "about_original": "",
+  "ungrounded_dropped": []
+ },
+ "translations": {},
+ "requests_used": 13,
+ "updated_at": "2026-12-18T18:13:12+00:00",
+ "flags": [],
+ "screen": {
+  "hate": {
+   "found": false,
+   "reason": ""
+  },
+  "right_wing": {
+   "found": false,
+   "reason": ""
+  }
+ },
+ "notes": {},
+ "transient_errors": [
+  "2026-12-18T18:13:12+00:00 notes: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+ ]
+}

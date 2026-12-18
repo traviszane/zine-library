@@ -1,6 +1,6 @@
 {
  "id": "lainzinev1n3",
- "status": "translating",
+ "status": "failed",
  "started_at": "2026-12-13T05:39:38+00:00",
  "entry": {
   "id": "lainzinev1n3",
@@ -1239,7 +1239,7 @@
   }
  },
  "requests_used": 45,
- "updated_at": "2026-12-18T01:06:52+00:00",
+ "updated_at": "2026-12-18T18:07:55+00:00",
  "errors": {
   "read:0": [
    "2026-12-13T05:41:06+00:00 ValueError: Gemini blocked the reply (block_reason=None, finish_reason=RECITATION)",
@@ -1311,5 +1311,6 @@
    "about": "هذا هو العدد الثالث من مجلة Lainzine، وهي مطبوعة مجتمعية مستقلة أنشأها مستخدمو لوحة صور Lainchan ونُشرت في مايو 2016. تجمع المجلة قصص السايبربانك، ودروس فن الجليتش، والأدلة سرية التي تستكشف التكنولوجيا، وعلم التشفير، وثقافة الشبكة. وهي تجسد الجماليات الرقمية الفريدة والإنتاج الإبداعي لمجتمعها عبر الإنترنت."
   }
  },
- "languages_per_request": 1
+ "languages_per_request": 1,
+ "gave_up": "still in progress after 5 days"
 }
