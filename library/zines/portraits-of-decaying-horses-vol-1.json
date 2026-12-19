@@ -1,0 +1,427 @@
+{
+ "id": "portraits-of-decaying-horses-vol-1",
+ "title": "Portraits Of Decaying Horses - Volume 1",
+ "maker": "LENZ-77",
+ "publisher": "LENZ-77",
+ "collective": "",
+ "digitized_by": "",
+ "city": "",
+ "country": "",
+ "year": "2025",
+ "original_language": "en",
+ "languages": [
+  "ar",
+  "de",
+  "en",
+  "es",
+  "fr",
+  "it",
+  "ja",
+  "ko",
+  "pt",
+  "zh"
+ ],
+ "topics": [
+  "Art & Comics",
+  "Personal & Diary"
+ ],
+ "vibes": [
+  "gritty",
+  "melancholy",
+  "weird"
+ ],
+ "description": {
+  "en": "A small zine of illustrations and sketches surrounding Portrait Of A Decaying Horse.",
+  "es": "Un pequeño fanzine de ilustraciones y bocetos sobre Portrait Of A Decaying Horse.",
+  "pt": "Um pequeno zine de ilustrações e esboços em torno de Portrait Of A Decaying Horse.",
+  "fr": "Un petit fanzine d'illustrations et de croquis autour de Portrait Of A Decaying Horse.",
+  "de": "Ein kleines Zine mit Illustrationen und Skizzen rund um Portrait Of A Decaying Horse.",
+  "it": "Una piccola fanzine di illustrazioni e schizzi intorno a Portrait Of A Decaying Horse.",
+  "ja": "Portrait Of A Decaying Horseにまつわるイラストとスケッチの小さなzine。",
+  "zh": "一本关于 Portrait Of A Decaying Horse 的插图和素描小志。",
+  "ko": "Portrait Of A Decaying Horse를 둘러싼 일러스트와 스케치로 이루어진 작은 진.",
+  "ar": "كتيب صغير من الرسوم التوضيحية والاسكتشات حول Portrait Of A Decaying Horse."
+ },
+ "about": {
+  "en": "This zine is a collection of illustrations and sketches created by LENZ-77 in 2025. It surrounds the project Portrait Of A Decaying Horse, featuring sections like Document I and Document II. It is part of an independent illustration and short story project.",
+  "es": "Este fanzine es una colección de ilustraciones y bocetos creados por LENZ-77 en 2025. Gira en torno al proyecto Portrait Of A Decaying Horse, e incluye secciones como Document I y Document II. Forma parte de un proyecto independiente de ilustración y relatos cortos.",
+  "pt": "Este zine é uma coleção de ilustrações e esboços criados por LENZ-77 em 2025. Ele gira em torno do projeto Portrait Of A Decaying Horse, apresentando seções como Document I e Document II. Faz parte de um projeto independente de ilustração e contos.",
+  "fr": "Ce fanzine est une collection d'illustrations et de croquis créés par LENZ-77 en 2025. Il tourne autour du projet Portrait Of A Decaying Horse, avec des sections comme Document I et Document II. Il fait partie d'un projet indépendant d'illustration et de nouvelles.",
+  "de": "Dieses Zine ist eine Sammlung von Illustrationen und Skizzen, die 2025 von LENZ-77 erstellt wurden. Es dreht sich um das Projekt Portrait Of A Decaying Horse und enthält Abschnitte wie Document I und Document II. Es ist Teil eines unabhängigen Illustrations- und Kurzgeschichtenprojekt.",
+  "it": "Questa fanzine è una raccolta di illustrazioni e schizzi creati da LENZ-77 nel 2025. Riguarda il progetto Portrait Of A Decaying Horse, con sezioni come Document I e Document II. Fa parte di un progetto indipendente di illustrazioni e racconti.",
+  "ja": "このzineは、2025年にLENZ-77によって制作されたイラストとスケッチのコレクションです。「Document I」や「Document II」といったセクションを含む、Portrait Of A Decaying Horseプロジェクトの周辺を描いています。独立したイラストと短編小説のプロジェクトの一部です。",
+  "zh": "这本小志是由 LENZ-77 于 2025 年创作的插图和素描合集。它围绕 Portrait Of A Decaying Horse 项目展开，包含 Document I 和 Document II 等部分。它是独立插图和短篇小说项目的一部分。",
+  "ko": "이 진은 2025년에 LENZ-77이 만든 일러스트와 스케치 모음입니다. Portrait Of A Decaying Horse 프로젝트를 중심으로 하며 Document I, Document II 같은 섹션이 들어 있습니다. 독립적인 일러스트 및 단편 소설 프로젝트의 일부입니다.",
+  "ar": "هذا الكتيب هو مجموعة من الرسوم التوضيحية والاسكتشات التي أنشأتها LENZ-77 في عام 2025. يدور حول مشروع Portrait Of A Decaying Horse، ويتضمن أقساماً مثل Document I و Document II. إنه جزء من مشروع مستقل للرسوم التوضيحية والقصص القصيرة."
+ },
+ "license": {
+  "code": "by-nc",
+  "name": "CC BY-NC 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "share_alike": false
+ },
+ "source_url": "https://archive.org/details/portraits-of-decaying-horses-vol-1",
+ "manifest_url": "https://iiif.archive.org/iiif/3/portraits-of-decaying-horses-vol-1/manifest.json",
+ "page_count": 18,
+ "subjects": [
+  "zine",
+  "art",
+  "illustration",
+  "art book"
+ ],
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/portraits-of-decaying-horses-vol-1%2Fvol%201_jp2.zip%2Fvol%201_jp2%2Fvol%201_0000.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/portraits-of-decaying-horses-vol-1%2Fvol%201_jp2.zip%2Fvol%201_jp2%2Fvol%201_0001.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/portraits-of-decaying-horses-vol-1%2Fvol%201_jp2.zip%2Fvol%201_jp2%2Fvol%201_0002.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/portraits-of-decaying-horses-vol-1%2Fvol%201_jp2.zip%2Fvol%201_jp2%2Fvol%201_0003.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/portraits-of-decaying-horses-vol-1%2Fvol%201_jp2.zip%2Fvol%201_jp2%2Fvol%201_0004.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/portraits-of-decaying-horses-vol-1%2Fvol%201_jp2.zip%2Fvol%201_jp2%2Fvol%201_0005.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/portraits-of-decaying-horses-vol-1%2Fvol%201_jp2.zip%2Fvol%201_jp2%2Fvol%201_0006.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/portraits-of-decaying-horses-vol-1%2Fvol%201_jp2.zip%2Fvol%201_jp2%2Fvol%201_0007.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 9,
+   "label": "8",
+   "image": "https://iiif.archive.org/image/iiif/3/portraits-of-decaying-horses-vol-1%2Fvol%201_jp2.zip%2Fvol%201_jp2%2Fvol%201_0008.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 10,
+   "label": "9",
+   "image": "https://iiif.archive.org/image/iiif/3/portraits-of-decaying-horses-vol-1%2Fvol%201_jp2.zip%2Fvol%201_jp2%2Fvol%201_0009.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 11,
+   "label": "10",
+   "image": "https://iiif.archive.org/image/iiif/3/portraits-of-decaying-horses-vol-1%2Fvol%201_jp2.zip%2Fvol%201_jp2%2Fvol%201_0010.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 12,
+   "label": "11",
+   "image": "https://iiif.archive.org/image/iiif/3/portraits-of-decaying-horses-vol-1%2Fvol%201_jp2.zip%2Fvol%201_jp2%2Fvol%201_0011.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 13,
+   "label": "12",
+   "image": "https://iiif.archive.org/image/iiif/3/portraits-of-decaying-horses-vol-1%2Fvol%201_jp2.zip%2Fvol%201_jp2%2Fvol%201_0012.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 14,
+   "label": "13",
+   "image": "https://iiif.archive.org/image/iiif/3/portraits-of-decaying-horses-vol-1%2Fvol%201_jp2.zip%2Fvol%201_jp2%2Fvol%201_0013.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 15,
+   "label": "14",
+   "image": "https://iiif.archive.org/image/iiif/3/portraits-of-decaying-horses-vol-1%2Fvol%201_jp2.zip%2Fvol%201_jp2%2Fvol%201_0014.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 16,
+   "label": "15",
+   "image": "https://iiif.archive.org/image/iiif/3/portraits-of-decaying-horses-vol-1%2Fvol%201_jp2.zip%2Fvol%201_jp2%2Fvol%201_0015.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 17,
+   "label": "16",
+   "image": "https://iiif.archive.org/image/iiif/3/portraits-of-decaying-horses-vol-1%2Fvol%201_jp2.zip%2Fvol%201_jp2%2Fvol%201_0016.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 18,
+   "label": "17",
+   "image": "https://iiif.archive.org/image/iiif/3/portraits-of-decaying-horses-vol-1%2Fvol%201_jp2.zip%2Fvol%201_jp2%2Fvol%201_0017.jp2",
+   "width": 1651,
+   "height": 2550
+  }
+ ],
+ "text": {
+  "en": [
+   "[drawing of a person gripping their head with decaying arms]PORTRAITS OF DECAYING HORSES VOLUME I",
+   "This zine is a collection of illustrations and sketches surrounding my project Portrait Of A Decaying Horse. The first installment of the project, also titled \"Portrait Of A Decaying Horse\" and in zine format, is a short story. You can read it by visiting my website (check the back cover), or look out for a physical copy. Thanks for looking!",
+   "[drawing of a person in a vest within a framed rectangle]",
+   "[drawing of a decaying horse's head and neck]",
+   "[drawing of a person's upper body and legs showing decay on skin]",
+   "[handwritten] ANATOMY OF CASSIUS HONG, THE DECAYING HORSE [handwritten diagram labels: EVELYN, TESTOSTERONE, TRAGEDY, DESIRE, FRAILTY, LONGING, HEADACHE, ACCIDENTS, DELUSION, FETISH, LONELINESS, CIGARETTES, MASTURBATION, STEEL, PITY, DECAY, ESTROGEN, MOTHER, SHAME, BLINDNESS, INFECTION]",
+   "[sketches of character headshots showing progressive decomposition and a full figure lying down with a bleeding head]",
+   "[illustration of a decayed character standing behind another character with organic webbed background]",
+   "[full color illustration of a character in a high-visibility vest next to hanging meat and organic structures]",
+   "[full color illustration of an ornate empty picture frame against organic webbed textures and hanging meat]",
+   "[line art sketch of a character in a vest looking through a picture frame]",
+   "[line art sketch of an interior scene with organic fleshy shapes and crates]",
+   "[drawing of a person's torso with scissors held up to the neck and hands holding a utility knife] I'LL CLOSE MY EYES AND THIS WILL ALL DISAPPEAR.",
+   "[drawing of a person's face with stitched wounds]",
+   "[drawing of a person's face with stitched wounds and a wide-open mouth showing teeth]",
+   "[drawing of a fork and a utility knife]",
+   "DOCUMENT I: PORTRAIT OF A DECAYING HORSE DOCUMENT II: FANTASIES OF ACCIDENTS, SUICIDE, AND OTHER TRAGEDIES DOCUMENT III DOCUMENT IV",
+   "[drawing of a person in a hospital bed] LENZ-77 / Lennox Z. 2025 lenz-77.carrd.co"
+  ],
+  "es": [
+   "[dibujo de una persona agarrándose la cabeza con brazos en descomposición]RETRATOS DE CABALLOS EN DESCOMPOSICIÓN VOLUMEN I",
+   "Este fanzine es una colección de ilustraciones y bocetos en torno a mi proyecto Portrait Of A Decaying Horse. La primera entrega del proyecto, también titulada \"Portrait Of A Decaying Horse\" y en formato fanzine, es un cuento corto. Puedes leerlo visitando mi sitio web (mira la contraportada), o buscar una copia física. ¡Gracias por mirar!",
+   "[dibujo de una persona con chaleco dentro de un rectángulo enmarcado]",
+   "[dibujo de la cabeza y el cuello de un caballo en descomposición]",
+   "[dibujo del torso y las piernas de una persona que muestran descomposición en la piel]",
+   "[escrito a mano] ANATOMÍA DE CASSIUS HONG, EL CABALLO EN DESCOMPOSICIÓN [etiquetas del diagrama escritas a mano: EVELYN, TESTOSTERONA, TRAGEDIA, DESEO, FRAGILIDAD, AÑORANZA, DOLOR DE CABEZA, ACCIDENTES, DELIRIO, FETICHE, SOLEDAD, CIGARRILLOS, MASTURBACIÓN, ACERO, PESAR, DESCOMPOSICIÓN, ESTRÓGENO, MADRE, VERGÜENZA, CEGUERA, INFECCIÓN]",
+   "[bocetos de rostros de personajes que muestran descomposición progresiva y una figura completa acostada con la cabeza sangrando]",
+   "[ilustración de un personaje descompuesto de pie detrás de otro personaje con fondo orgánico de telaraña]",
+   "[ilustración a todo color de un personaje con chaleco de alta visibilidad junto a carne colgante y estructuras orgánicas]",
+   "[ilustración a todo color de un marco de cuadro vacío y ornamentado contra texturas orgánicas de telaraña y carne colgante]",
+   "[boceto de línea de un personaje con chaleco mirando a través de un marco de cuadro]",
+   "[boceto de línea de una escena interior con formas orgánicas carnosas y cajas]",
+   "[dibujo del torso de una persona con tijeras levantadas hacia el cuello y manos sosteniendo un cúter] CERRARÉ LOS OJOS Y TODO ESTO DESAPARECERÁ.",
+   "[dibujo de la cara de una persona con heridas cosidas]",
+   "[dibujo de la cara de una persona con heridas cosidas y la boca muy abierta mostrando los dientes]",
+   "[dibujo de un tenedor y un cúter]",
+   "DOCUMENTO I: RETRATO DE UN CABALLO EN DESCOMPOSICIÓN DOCUMENTO II: FANTASÍAS DE ACCIDENTES, SUICIDIO Y OTRAS TRAGEDIAS DOCUMENTO III DOCUMENTO IV",
+   "[dibujo de una persona en una cama de hospital] LENZ-77 / Lennox Z. 2025 lenz-77.carrd.co"
+  ],
+  "pt": [
+   "[desenho de uma pessoa agarrando a própria cabeça com braços em decomposição]RETRATOS DE CAVALOS EM DECOMPOSIÇÃO VOLUME I",
+   "Este zine é uma coleção de ilustrações e esboços em torno do meu projeto Portrait Of A Decaying Horse. A primeira parte do projeto, também intitulada \"Portrait Of A Decaying Horse\" e em formato zine, é um conto. Você pode lê-lo visitando meu site (confira a contracapa), ou procurar por uma cópia física. Obrigado por olhar!",
+   "[desenho de uma pessoa usando colete dentro de um retângulo emoldurado]",
+   "[desenho da cabeça e pescoço de um cavalo em decomposição]",
+   "[desenho do tronco e pernas de uma pessoa mostrando decomposição na pele]",
+   "[escrito à mão] ANATOMIA DE CASSIUS HONG, O CAVALO EM DECOMPOSIÇÃO [etiquetas do diagrama escritas à mão: EVELYN, TESTOSTERONA, TRAGÉDIA, DESEJO, FRAGILIDADE, SAUDADE, DOR DE CABEÇA, ACIDENTES, DELÍRIO, FETICHE, SOLIDÃO, CIGARROS, MASTURBAÇÃO, AÇO, PENA, DECOMPOSIÇÃO, ESTRÓGENO, MÃE, VERGONHA, CEGUEIRA, INFECÇÃO]",
+   "[esboços de rostos de personagens mostrando decomposição progressiva e uma figura de corpo inteiro deitada com a cabeça sangrando]",
+   "[ilustração de um personagem decomposto em pé atrás de outro personagem com fundo orgânico de teia]",
+   "[ilustração colorida de um personagem com colete de alta visibilidade ao lado de carne pendurada e estruturas orgânicas]",
+   "[ilustração colorida de uma moldura de quadro vazia e ornamentada contra texturas orgânicas de teia e carne pendurada]",
+   "[esboço de linha de um personagem de colete olhando através de uma moldura de quadro]",
+   "[esboço de linha de uma cena de interior com formas orgânicas carnudas e caixas]",
+   "[desenho do torso de uma pessoa com tesouras erguidas contra o pescoço e mãos segurando um estilete] VOU FECHAR OS OLHOS E TUDO ISSO VAI DESAPARECER.",
+   "[desenho do rosto de uma pessoa com ferimentos costurados]",
+   "[desenho do rosto de uma pessoa com ferimentos costurados e boca bem aberta mostrando os dentes]",
+   "[desenho de um garfo e um estilete]",
+   "DOCUMENTO I: RETRATO DE UM CAVALO EM DECOMPOSIÇÃO DOCUMENTO II: FANTASIAS DE ACIDENTES, SUICÍDIO E OUTRAS TRAGÉDIAS DOCUMENTO III DOCUMENTO IV",
+   "[desenho de uma pessoa em uma cama de hospital] LENZ-77 / Lennox Z. 2025 lenz-77.carrd.co"
+  ],
+  "fr": [
+   "[dessin d'une personne se tenant la tête avec des bras en décomposition]PORTRAITS OF DECAYING HORSES VOLUME I",
+   "Ce fanzine est une collection d'illustrations et de croquis autour de mon projet Portrait Of A Decaying Horse. Le premier volet du projet, également intitulé \"Portrait Of A Decaying Horse\" et au format fanzine, est une nouvelle. Vous pouvez la lire en visitant mon site web (regardez la quatrième de couverture), ou chercher une version physique. Merci d'avoir regardé !",
+   "[dessin d'une personne en gilet dans un rectangle encadré]",
+   "[dessin de la tête et du cou d'un cheval en décomposition]",
+   "[dessin du haut du corps et des jambes d'une personne montrant une décomposition de la peau]",
+   "[manuscrit] ANATOMIE DE CASSIUS HONG, LE CHEVAL EN DÉCOMPOSITION [étiquettes de diagramme manuscrites : EVELYN, TESTOSTÉRONE, TRAGÉDIE, DÉSIR, FRAGILITÉ, ENVIE, MAL DE TÊTE, ACCIDENTS, DÉLIRE, FÉTICHE, SOLITUDE, CIGARETTES, MASTURBATION, ACIER, PITIÉ, DÉCOMPOSITION, ŒSTROGÈNE, MÈRE, HONTE, CÉCITÉ, INFECTION]",
+   "[croquis de visages de personnages montrant une décomposition progressive et un personnage en entier allongé avec la tête en sang]",
+   "[illustration d'un personnage décomposé debout derrière un autre personnage avec un fond de toile organique]",
+   "[illustration en couleur d'un personnage en gilet haute visibilité à côté de viande suspendue et de structures organiques]",
+   "[illustration en couleur d'un cadre photo vide et orné sur fond de textures organiques en toile et de viande suspendue]",
+   "[croquis au trait d'un personnage en gilet regardant à travers un cadre photo]",
+   "[croquis au trait d'une scène intérieure avec des formes charnues organiques et des caisses]",
+   "[dessin du torse d'une personne avec des ciseaux tenus contre le cou et des mains tenant un cutter] JE VAIS FERMER LES YEUX ET TOUT CELA VA DISPARAÎTRE.",
+   "[dessin du visage d'une personne avec des blessures cousues]",
+   "[dessin du visage d'une personne avec des blessures cousues et la bouche grand ouverte montrant les dents]",
+   "[dessin d'une fourchette et d'un cutter]",
+   "DOCUMENT I : PORTRAIT D'UN CHEVAL EN DÉCOMPOSITION DOCUMENT II : FANTAISIES D'ACCIDENTS, DE SUICIDE ET D'AUTRES TRAGÉDIES DOCUMENT III DOCUMENT IV",
+   "[dessin d'une personne dans un lit d'hôpital] LENZ-77 / Lennox Z. 2025 lenz-77.carrd.co"
+  ],
+  "de": [
+   "[Zeichnung einer Person, die sich mit verwesenden Armen an den Kopf fasst] PORTRAITS OF DECAYING HORSES VOLUME I",
+   "Dieses Zine ist eine Sammlung von Illustrationen und Skizzen rund um mein Projekt Portrait Of A Decaying Horse. Der erste Teil des Projekts, ebenfalls betitelt als „Portrait Of A Decaying Horse“ und im Zine-Format, ist eine Kurzgeschichte. Du kannst sie lesen, indem du meine Website besuchst (sieh auf der Rückseite nach), oder halt Ausschau nach einem physischen Exemplar. Danke fürs Reinschauen!",
+   "[Zeichnung einer Person in einer Weste innerhalb eines gerahmten Rechtecks]",
+   "[Zeichnung des Kopfes und Halses eines verwesenden Pferdes]",
+   "[Zeichnung des Oberkörpers und der Beine einer Person, die Verwesung auf der Haut zeigen]",
+   "[handschriftlich] ANATOMIE VON CASSIUS HONG, DEM VERWESENDEN PFERD [handschriftliche Diagrammbeschriftungen: EVELYN, TESTOSTERON, TRAGÖDIE, SEHNSUCHT, GEBRECHLICHKEIT, VERLANGEN, KOPFSCHMERZ, UNFÄLLE, WAHN, FETISCH, EINSAMKEIT, ZIGARETTEN, MASTURBATION, STAHL, MITLEID, VERWESUNG, ESTROGEN, MUTTER, SCHAM, BLINDHEIT, INFEKTION]",
+   "[Skizzen von Charakter-Kopfporträts, die fortschreitende Zersetzung zeigen, sowie eine liegende Ganzkörperfigur mit blutendem Kopf]",
+   "[Illustration eines verwesten Charakters, der hinter einem anderen Charakter steht, vor einem organischen, netzartigen Hintergrund]",
+   "[Vollfarbige Illustration eines Charakters in einer Warnweste neben hängendem Fleisch und organischen Strukturen]",
+   "[Vollfarbige Illustration eines verschnörkelten, leeren Bildererrahmens vor organischen, netzartigen Texturen und hängendem Fleisch]",
+   "[Strichzeichnung eines Charakters in einer Weste, der durch einen Bilderrahmen blickt]",
+   "[Strichzeichnung einer Innenszene mit organischen, fleischigen Formen und Kisten]",
+   "[Zeichnung des Oberkörpers einer Person, der eine Schere an den Hals gehalten wird, und Händen, die ein Teppichmesser halten] ICH WERDE MEINE AUGEN SCHLIESSEN UND DAS WIRD ALLES VERSCHWINDEN.",
+   "[Zeichnung des Gesichts einer Person mit vernähten Wunden]",
+   "[Zeichnung des Gesichts einer Person mit vernähten Wunden und weit geöffnetem Mund, der Zähne zeigt]",
+   "[Zeichnung einer Gabel und eines Teppichmessers]",
+   "DOKUMENT I: PORTRAIT OF A DECAYING HORSE DOKUMENT II: FANTASIEN ÜBER UNFÄLLE, SELBSTMORD UND ANDERE TRAGÖDIEN DOKUMENT III DOKUMENT IV",
+   "[Zeichnung einer Person in einem Krankenhausbett] LENZ-77 / Lennox Z. 2025 lenz-77.carrd.co"
+  ],
+  "it": [
+   "[disegno di una persona che si afferra la testa con braccia in decomposizione] PORTRAITS OF DECAYING HORSES VOLUME I",
+   "Questa zine è una raccolta di illustrazioni e schizzi legati al mio progetto Portrait Of A Decaying Horse. La prima parte del progetto, intitolata anch'essa \"Portrait Of A Decaying Horse\" e in formato zine, è un racconto breve. Puoi leggerlo visitando il mio sito web (controlla la retrocopertina), o tenere d'occhio una copia fisica. Grazie per aver dato un'occhiata!",
+   "[disegno di una persona in gilet dentro un rettangolo incorniciato]",
+   "[disegno della testa e del collo di un cavallo in decomposizione]",
+   "[disegno del busto e delle gambe di una persona che mostrano decomposizione sulla pelle]",
+   "[manoscritto] ANATOMIA DI CASSIUS HONG, IL CAVALLO IN DECOMPOSIZIONE [etichette manoscritte del diagramma: EVELYN, TESTOSTERONE, TRAGEDIA, DESIDERIO, FRAGILITÀ, BRAMA, MAL DI TESTA, INCIDENTI, DELIRIO, FETISH, SOLITUDINE, SIGARETTE, MASTURBAZIONE, ACCIAIO, PETTA, DECOMPOSIZIONE, ESTROGENO, MADRE, VERGOGNA, CECITÀ, INFEZIONE]",
+   "[schizzi di ritratti di personaggi che mostrano una decomposizione progressiva e una figura intera distesa con la testa sanguinante]",
+   "[illustrazione di un personaggio decomposto in piedi dietro un altro personaggio con sfondo organico e ragnateloso]",
+   "[illustrazione a colori di un personaggio in gilet ad alta visibilità accanto a carne appesa e strutture organiche]",
+   "[illustrazione a colori di una cornice vuota e ornata contro trame organiche e ragnatelose e carne appesa]",
+   "[schizzo al tratto di un personaggio in gilet che guarda attraverso una cornice]",
+   "[schizzo al tratto di una scena d'interni con forme carnose organiche e casse]",
+   "[disegno del busto di una persona con delle forbici puntate al collo e mani che tengono un taglierino] CHIUDERÒ GLI OCCHI E TUTTO QUESTO SPROVVEDERÀ.",
+   "[disegno del volto di una persona con ferite cucite]",
+   "[disegno del volto di una persona con ferite cucite e una bocca spalancata che mostra i denti]",
+   "[disegno di una forchetta e di un taglierino]",
+   "DOCUMENTO I: PORTRAIT OF A DECAYING HORSE DOCUMENTO II: FANTASIE DI INCIDENTI, SUICIDIO E ALTRE TRAGEDIE DOCUMENTO III DOCUMENTO IV",
+   "[disegno di una persona in un letto d'ospedale] LENZ-77 / Lennox Z. 2025 lenz-77.carrd.co"
+  ],
+  "ja": [
+   "[腐敗した腕で自分の頭を掴んでいる人物の絵] PORTRAITS OF DECAYING HORSES VOLUME I",
+   "このジンは、僕のプロジェクト「Portrait Of A Decaying Horse」にまつわるイラストやスケッチを集めたものです。プロジェクトの第1弾であり、同じく「Portrait Of A Decaying Horse」というタイトルのジン形式の短編小説です。僕のウェブサイト（裏表紙をチェックしてね）にアクセスして読むか、フィジカル版を探してみてね。見てくれてありがとう！",
+   "[枠線で囲まれた長方形の中にベストを着た人物がいる絵]",
+   "[腐敗した馬の頭と首の絵]",
+   "[肌が腐敗している人物の上半身と脚の絵]",
+   "[手書き] 腐敗した馬、キャシャス・ホングの解剖図 [手書きの図解ラベル：エヴリン、テストステロン、悲劇、欲望、もろさ、切望、頭痛、事故、妄想、フェティッシュ、孤独、タバコ、自慰、鋼鉄、憐れみ、腐敗、エストロゲン、母親、恥、盲目、感染]",
+   "[進行する腐敗を描いたキャラクターの顔のスケッチと、頭部から血を流して横たわる全身像]",
+   "[有機的なクモの巣状の背景を背にして、別のキャラクターの背後に立つ腐敗したキャラクターのイラスト]",
+   "[吊るされた肉や有機的な構造物の隣で、高視認性ベストを着たキャラクターのフルカラーイラスト]",
+   "[有機的なクモの巣状のテクスチャと吊るされた肉を背景にした、装飾的な空の額縁のフルカラーイラスト]",
+   "[額縁を覗き込むベストを着たキャラクターの線画スケッチ]",
+   "[有機的で生々しい形状と木箱がある室内シーンの線画スケッチ]",
+   "[首にハサミを突きつけ、ユーティリティナイフを持つ手を描いた人物の胴体の絵] 目を閉じれば、こんなもの全部消えてなくなるさ。",
+   "[縫合された傷のある人物の顔の絵]",
+   "[縫合された傷があり、歯を見せて大きく開いた口をした人物の顔の絵]",
+   "[フォークとユーティリティナイフの絵]",
+   "DOCUMENT I: PORTRAIT OF A DECAYING HORSE DOCUMENT II: FANTASIES OF ACCIDENTS, SUICIDE, AND OTHER TRAGEDIES DOCUMENT III DOCUMENT IV",
+   "[病院のベッドにいる人物の絵] LENZ-77 / Lennox Z. 2025 lenz-77.carrd.co"
+  ],
+  "zh": [
+   "[drawing of a person gripping their head with decaying arms]PORTRAITS OF DECAYING HORSES VOLUME I",
+   "This zine is a collection of illustrations and sketches surrounding my project Portrait Of A Decaying Horse. The first installment of the project, also titled \"Portrait Of A Decaying Horse\" and in zine format, is a short story. You can read it by visiting my website (check the back cover), or look out for a physical copy. Thanks for looking!",
+   "[drawing of a person in a vest within a framed rectangle]",
+   "[drawing of a decaying horse's head and neck]",
+   "[drawing of a person's upper body and legs showing decay on skin]",
+   "[handwritten] ANATOMY OF CASSIUS HONG, THE DECAYING HORSE [handwritten diagram labels: EVELYN, TESTOSTERONE, TRAGEDY, DESIRE, FRAILTY, LONGING, HEADACHE, ACCIDENTS, DELUSION, FETISH, LONELINESS, CIGARETTES, MASTURBATION, STEEL, PITY, DECAY, ESTROGEN, MOTHER, SHAME, BLINDNESS, INFECTION]",
+   "[sketches of character headshots showing progressive decomposition and a full figure lying down with a bleeding head]",
+   "[illustration of a decayed character standing behind another character with organic webbed background]",
+   "[full color illustration of a character in a high-visibility vest next to hanging meat and organic structures]",
+   "[full color illustration of an ornate empty picture frame against organic webbed textures and hanging meat]",
+   "[line art sketch of a character in a vest looking through a picture frame]",
+   "[line art sketch of an interior scene with organic fleshy shapes and crates]",
+   "[drawing of a person's torso with scissors held up to the neck and hands holding a utility knife] I'LL CLOSE MY EYES AND THIS WILL ALL DISAPPEAR.",
+   "[drawing of a person's face with stitched wounds]",
+   "[drawing of a person's face with stitched wounds and a wide-open mouth showing teeth]",
+   "[drawing of a fork and a utility knife]",
+   "DOCUMENT I: PORTRAIT OF A DECAYING HORSE DOCUMENT II: FANTASIES OF ACCIDENTS, SUICIDE, AND OTHER TRAGEDIES DOCUMENT III DOCUMENT IV",
+   "[drawing of a person in a hospital bed] LENZ-77 / Lennox Z. 2025 lenz-77.carrd.co"
+  ],
+  "ko": [
+   "[drawing of a person gripping their head with decaying arms]PORTRAITS OF DECAYING HORSES VOLUME I",
+   "This zine is a collection of illustrations and sketches surrounding my project Portrait Of A Decaying Horse. The first installment of the project, also titled \"Portrait Of A Decaying Horse\" and in zine format, is a short story. You can read it by visiting my website (check the back cover), or look out for a physical copy. Thanks for looking!",
+   "[drawing of a person in a vest within a framed rectangle]",
+   "[drawing of a decaying horse's head and neck]",
+   "[drawing of a person's upper body and legs showing decay on skin]",
+   "[handwritten] ANATOMY OF CASSIUS HONG, THE DECAYING HORSE [handwritten diagram labels: EVELYN, TESTOSTERONE, TRAGEDY, DESIRE, FRAILTY, LONGING, HEADACHE, ACCIDENTS, DELUSION, FETISH, LONELINESS, CIGARETTES, MASTURBATION, STEEL, PITY, DECAY, ESTROGEN, MOTHER, SHAME, BLINDNESS, INFECTION]",
+   "[sketches of character headshots showing progressive decomposition and a full figure lying down with a bleeding head]",
+   "[illustration of a decayed character standing behind another character with organic webbed background]",
+   "[full color illustration of a character in a high-visibility vest next to hanging meat and organic structures]",
+   "[full color illustration of an ornate empty picture frame against organic webbed textures and hanging meat]",
+   "[line art sketch of a character in a vest looking through a picture frame]",
+   "[line art sketch of an interior scene with organic fleshy shapes and crates]",
+   "[drawing of a person's torso with scissors held up to the neck and hands holding a utility knife] I'LL CLOSE MY EYES AND THIS WILL ALL DISAPPEAR.",
+   "[drawing of a person's face with stitched wounds]",
+   "[drawing of a person's face with stitched wounds and a wide-open mouth showing teeth]",
+   "[drawing of a fork and a utility knife]",
+   "DOCUMENT I: PORTRAIT OF A DECAYING HORSE DOCUMENT II: FANTASIES OF ACCIDENTS, SUICIDE, AND OTHER TRAGEDIES DOCUMENT III DOCUMENT IV",
+   "[drawing of a person in a hospital bed] LENZ-77 / Lennox Z. 2025 lenz-77.carrd.co"
+  ],
+  "ar": [
+   "[drawing of a person gripping their head with decaying arms]PORTRAITS OF DECAYING HORSES VOLUME I",
+   "This zine is a collection of illustrations and sketches surrounding my project Portrait Of A Decaying Horse. The first installment of the project, also titled \"Portrait Of A Decaying Horse\" and in zine format, is a short story. You can read it by visiting my website (check the back cover), or look out for a physical copy. Thanks for looking!",
+   "[drawing of a person in a vest within a framed rectangle]",
+   "[drawing of a decaying horse's head and neck]",
+   "[drawing of a person's upper body and legs showing decay on skin]",
+   "[handwritten] ANATOMY OF CASSIUS HONG, THE DECAYING HORSE [handwritten diagram labels: EVELYN, TESTOSTERONE, TRAGEDY, DESIRE, FRAILTY, LONGING, HEADACHE, ACCIDENTS, DELUSION, FETISH, LONELINESS, CIGARETTES, MASTURBATION, STEEL, PITY, DECAY, ESTROGEN, MOTHER, SHAME, BLINDNESS, INFECTION]",
+   "[sketches of character headshots showing progressive decomposition and a full figure lying down with a bleeding head]",
+   "[illustration of a decayed character standing behind another character with organic webbed background]",
+   "[full color illustration of a character in a high-visibility vest next to hanging meat and organic structures]",
+   "[full color illustration of an ornate empty picture frame against organic webbed textures and hanging meat]",
+   "[line art sketch of a character in a vest looking through a picture frame]",
+   "[line art sketch of an interior scene with organic fleshy shapes and crates]",
+   "[drawing of a person's torso with scissors held up to the neck and hands holding a utility knife] I'LL CLOSE MY EYES AND THIS WILL ALL DISAPPEAR.",
+   "[drawing of a person's face with stitched wounds]",
+   "[drawing of a person's face with stitched wounds and a wide-open mouth showing teeth]",
+   "[drawing of a fork and a utility knife]",
+   "DOCUMENT I: PORTRAIT OF A DECAYING HORSE DOCUMENT II: FANTASIES OF ACCIDENTS, SUICIDE, AND OTHER TRAGEDIES DOCUMENT III DOCUMENT IV",
+   "[drawing of a person in a hospital bed] LENZ-77 / Lennox Z. 2025 lenz-77.carrd.co"
+  ]
+ },
+ "flags": [],
+ "review": {
+  "approved": true,
+  "notes": ""
+ },
+ "processing": {
+  "model": "gemini-3.5-flash-lite",
+  "requests_used": 18,
+  "processed_at": "2026-12-19T00:57:31+00:00",
+  "zine_check": {
+   "verdict": "zine",
+   "reason": "The publication explicitly calls itself a zine and features independent artwork and sketches."
+  },
+  "ungrounded_dropped": [],
+  "screen": {
+   "hate": {
+    "found": false,
+    "reason": ""
+   },
+   "right_wing": {
+    "found": false,
+    "reason": ""
+   }
+  }
+ }
+}

@@ -1,0 +1,328 @@
+{
+ "id": "revista1",
+ "status": "reading",
+ "started_at": "2026-12-19T02:05:52+00:00",
+ "entry": {
+  "id": "revista1",
+  "title": "El lado Rebelde de la RED Número 1",
+  "maker": "Colectivo Impulsa",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "es",
+  "language_raw": "spa",
+  "year": "2017",
+  "date_raw": "2017-01-01T00:00:00Z",
+  "license": {
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "code": "by-nc",
+   "name": "CC BY-NC 4.0",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/revista1",
+  "manifest_url": "https://iiif.archive.org/iiif/3/revista1/manifest.json",
+  "page_count": 21,
+  "subjects": [
+   "el lado rebelde de la red",
+   "revista acrata",
+   "colectivo impulsa"
+  ],
+  "collections": [
+   "zines_inbox",
+   "zines"
+  ],
+  "description_raw": "primer número de la revista ácrata digital el lado rebelde de la red, lo que anteriormente fue el fanzine a las cosas por su nombre; retomado por el colectivo libertario internacionalista impuls@, por lo que en esta nueva etapa se cambio el nombre",
+  "flags": [],
+  "collected_at": "2026-12-04T21:34:16+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/revista1%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_jp2.zip%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_jp2%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_0000.jp2",
+   "width": 6601,
+   "height": 5100
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/revista1%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_jp2.zip%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_jp2%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_0001.jp2",
+   "width": 6601,
+   "height": 5100
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/revista1%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_jp2.zip%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_jp2%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_0002.jp2",
+   "width": 6601,
+   "height": 5100
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/revista1%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_jp2.zip%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_jp2%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_0003.jp2",
+   "width": 6601,
+   "height": 5100
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/revista1%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_jp2.zip%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_jp2%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_0004.jp2",
+   "width": 6601,
+   "height": 5100
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/revista1%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_jp2.zip%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_jp2%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_0005.jp2",
+   "width": 6601,
+   "height": 5100
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/revista1%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_jp2.zip%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_jp2%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_0006.jp2",
+   "width": 6601,
+   "height": 5100
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/revista1%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_jp2.zip%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_jp2%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_0007.jp2",
+   "width": 6601,
+   "height": 5100
+  },
+  {
+   "n": 9,
+   "label": "8",
+   "image": "https://iiif.archive.org/image/iiif/3/revista1%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_jp2.zip%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_jp2%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_0008.jp2",
+   "width": 6601,
+   "height": 5100
+  },
+  {
+   "n": 10,
+   "label": "9",
+   "image": "https://iiif.archive.org/image/iiif/3/revista1%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_jp2.zip%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_jp2%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_0009.jp2",
+   "width": 6601,
+   "height": 5100
+  },
+  {
+   "n": 11,
+   "label": "10",
+   "image": "https://iiif.archive.org/image/iiif/3/revista1%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_jp2.zip%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_jp2%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_0010.jp2",
+   "width": 6601,
+   "height": 5100
+  },
+  {
+   "n": 12,
+   "label": "11",
+   "image": "https://iiif.archive.org/image/iiif/3/revista1%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_jp2.zip%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_jp2%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_0011.jp2",
+   "width": 6601,
+   "height": 5100
+  },
+  {
+   "n": 13,
+   "label": "12",
+   "image": "https://iiif.archive.org/image/iiif/3/revista1%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_jp2.zip%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_jp2%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_0012.jp2",
+   "width": 6601,
+   "height": 5100
+  },
+  {
+   "n": 14,
+   "label": "13",
+   "image": "https://iiif.archive.org/image/iiif/3/revista1%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_jp2.zip%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_jp2%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_0013.jp2",
+   "width": 6601,
+   "height": 5100
+  },
+  {
+   "n": 15,
+   "label": "14",
+   "image": "https://iiif.archive.org/image/iiif/3/revista1%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_jp2.zip%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_jp2%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_0014.jp2",
+   "width": 6601,
+   "height": 5100
+  },
+  {
+   "n": 16,
+   "label": "15",
+   "image": "https://iiif.archive.org/image/iiif/3/revista1%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_jp2.zip%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_jp2%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_0015.jp2",
+   "width": 6601,
+   "height": 5100
+  },
+  {
+   "n": 17,
+   "label": "16",
+   "image": "https://iiif.archive.org/image/iiif/3/revista1%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_jp2.zip%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_jp2%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_0016.jp2",
+   "width": 6601,
+   "height": 5100
+  },
+  {
+   "n": 18,
+   "label": "17",
+   "image": "https://iiif.archive.org/image/iiif/3/revista1%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_jp2.zip%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_jp2%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_0017.jp2",
+   "width": 6601,
+   "height": 5100
+  },
+  {
+   "n": 19,
+   "label": "18",
+   "image": "https://iiif.archive.org/image/iiif/3/revista1%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_jp2.zip%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_jp2%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_0018.jp2",
+   "width": 6601,
+   "height": 5100
+  },
+  {
+   "n": 20,
+   "label": "19",
+   "image": "https://iiif.archive.org/image/iiif/3/revista1%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_jp2.zip%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_jp2%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_0019.jp2",
+   "width": 6601,
+   "height": 5100
+  },
+  {
+   "n": 21,
+   "label": "20",
+   "image": "https://iiif.archive.org/image/iiif/3/revista1%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_jp2.zip%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_jp2%2Fa%20las%20cosas%20por%20su%20nombre%20numero%201_0020.jp2",
+   "width": 6601,
+   "height": 5100
+  }
+ ],
+ "batches": {
+  "0": {
+   "language": "es",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is a self-published digital anarchist zine/revista ácrata."
+   },
+   "topics": [
+    "Politics & DIY"
+   ],
+   "vibes": [
+    "urgent",
+    "defiant",
+    "gritty"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "Colectivo Impulsa",
+    "city": "",
+    "country": "",
+    "year": "2017",
+    "evidence": [
+     "metadata: maker: Colectivo Impulsa",
+     "metadata: year: 2017"
+    ]
+   },
+   "facts": [
+    "The publication is the first number of El lado Rebelde de la RED (page 1, 2)."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "1": "[front cover]",
+    "2": "[back cover]",
+    "3": "[page 3]",
+    "4": "[page 4]",
+    "5": "[page 5]",
+    "6": "[page 6]"
+   }
+  },
+  "1": {
+   "language": "es",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is an independently published political zine discussing anarchist and anti-capitalist themes."
+   },
+   "topics": [
+    "Politics & DIY"
+   ],
+   "vibes": [
+    "urgent",
+    "angry",
+    "defiant"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "Colectivo Impulsa",
+    "city": "",
+    "country": "",
+    "year": "2017",
+    "evidence": [
+     "metadata: \"maker\": \"Colectivo Impulsa\"",
+     "metadata: \"year\": \"2017\""
+    ]
+   },
+   "facts": [
+    "The publication is the first issue of the digital anarchist review 'El lado Rebelde de la red', formerly known as the fanzine 'A las cosas por su nombre' (metadata, page 7-12)."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": "none"
+   },
+   "texts": {
+    "7": "11\nRECURSOS DE OTROS PUERLOS. POR CADA FAMILIA SIN FUTURO. EN CADA CIERRE\nARBITRARIO DE INDUSTRIA. EN LOS CAMPESINOS QUE NO TIENEN TRABAJO Y NO PUEDEN\nACCEDER A LA TIERRA PORQUE ES “PROPIEDAD” DE OTROS. EN LA EXPLOTACIÓN DEL\nHOMBRE POR EL HOMBRE. EN TANTAS Y TANTA BARRARIE COMO VEMOS EN ESTA\nCIVILIZACIÓN DE HOMICIDAS.\n[drawing of a figure shouting next to dollar signs and graphs with text $$$$$$$$] IMPOSIBLE EXPONER TANTAS\nALTERNATIVAS SERIAS, HUMANAS Y\nVIABLES AL MARGEN DEL SISTEMA\nACTUAL. SÍ ES POSIBLE OTRO MUNDO,\nOTRA SOCIEDAD Y OTRO MODELO\nECONÓMICO DONDE CAREMOS TODOS\nCON SUFICIENCIA Y SIN DISCRIMINACIONES\nDE NINGÚN TIPO. NO ES CIERTO QUE\nTENGAMOS QUE VIVIR ASÍ. O QUE LA\nDEMOCRACIA CAPITALISTA SEA EL\nSISTEMA MÁS ADECUADO. COMO NO LO SON LAS DICTADURAS DE NINGÚN SIGNO.\nSIEMPRE LOS HOMBRES DE PENSAMIENTO LIBRE AVANZADO, NOS RECUERDAN DE QUÉ\nGRANDES LOGROS PUEDE DOTARSE NUESTRA CIVILIZACIÓN. PARA USO DE TODOS LOS\nHUMANOS. ¿QUÉ SERJAMOS HOY SI TAMBIÉN SE HURIESEN DEDICADO A LA CODICIA Y LA\nBARRARIE? EL MUNDO SEGUIRÍA SIENDO UNA SILENCIOSA CAVERNA...\nNO SON NECESARIOS LOS POLÍTICOS NI ESTA PARFERNALIA DE PERSONAJES QUE “SE\nPREOCUPAN” DE NOSOTROS COMO SI\nFUÉSEMOS NIÑOS O ESTÚPIDOS. LA\nEMANCIPACIÓN SOCIAL ES SACUDIRNOS DE\nESTA TUTELA INTERESADA Y ASFIXIANTE.\nPUEDEN FUNCIONAR LOS SERVICIOS PÚBLICOS\nSIN POLÍTICOS DE CARRERA. Y LAS\nINDUSTRIAS SOSTENIBLES SIN CAPITALISTAS\nQUE SE LLEVEN TODO EL BENEFICIOS. Y\nDOTARNOS DE FORMAS DE CONVIVENCIA\nSOLIDARIAS QUE SÍ “REPRESENTEN” A LOS SECTORES PRODUCTIVOS Y TRABAJADORES. Y\nORGANIZARNOS SOCIALMENTE DESDE LOS CENTROS DE TRABAJO, Y LOS BARRIOS O LAS\nCIUDADES. EN COMUNIDADES HUMANAS LIBRES Y AUTÓNOMAS.\n[collage: image of a protest sign reading System Error Capitalism crashed! Install new System?]\nLAS LACRAS SOCIALES, EN CUALQUIERA DE SUS MANIFESTACIONES, ESTÁN CONDUCIDAS\nPOR UN MODELO DE PENSAMIENTO ABERRANTE, QUE SE NUTRE TAMBIÉN DEL TEJIDO\nSOCIAL. SUS EJECUTORES REPRESENTAN ESA TENDENCIA “MINORITARIA” QUE SE AFERRA\nA NO DESAPARECER. AÚN QUIEREN MÁS PROVECHO DE LOS RECURSOS DE OTROS\nHOMBRES. AÚN NO LES RASTA LA EXPLOTACIÓN Y EL ESPOLIO DE ESTE PATRIMONIO\nCOMÚN QUE ES LA TIERRA.",
+    "8": "12\nHAY QUE DICIRLO MUY ALTO. NO SON\nIMSCINDIRLES. NADIE EN LA PERIFERIA DEL PODER QUE\nSE BENEFICIE Y SE NUTRA O SE VALGA DE ÉSTE PARA\nPROPIO BENEFICIO. SÓLO ES NECESARIO EL TRABAJO Y\nLO TRABAJADORES. ES LA TIERRA QUIEN NOS\nALIMENTA. NO ES LA BOLSA, NI NINGÚN PARTIDO O\nINSTITUCIÓN. ELLOS NOS NECESITAN PORQUE VIVEN DE\nVIVIMOS DE NUESTRO TRABAJO. Y QUEREMOS QUE EL\nPRODUCTO DE NUESTRO ESFUERZO SEA PARA NOSOTROS.\nY LOS SECTORES SOCIALES MÁS DESPROTEGIDOS. RASTA AL EXPOLIO Y EL ROBO\nINSTITUCIONALIZADO. TODO CUANTO POSEE LA BANCA, LAS GRANDES EMPRESAS Y\nRICACHONES ES EL SALDO DE SUS CRÍMENES A LOS ESTRATOS SOCIALES EXPLOTADOS Y\nDESPROTEGIDOS, Y TODO CUANTO POSEE EL ESTADO LO HA RORADO AL PUERLO.\nHE AQUÍ LA GRAN ORRA DE LA CIVILIZACIÓN DEL CAPITALISMO. LA DECLARACIÓN\nUNIVERSAL DE LOS DERECHOS HUMANOS SON UNA PANTALLA PARA CURRIR LAS\nVERGUENZAS DE QUIENES DETENTAN EL PODER EN EL MUNDO. Y CUALQUIER\nCONTESTACIÓN ES REPRIMIDA POR EL PODEROSO EJERCITO DEL CAPITALISMO, LA\nOTAN. QUE CONTRIRUYE A LA USURA DEL\nCAPITALISMO MUNDIAL QUE IMPONE UN CONTINUO\nCHANTAJE A LOS PAÍSES Y DEGRADA LA DIGNIDAD\nHUMANA.\n[collage: image of a character dressed as NATO kicking someone bound]\nES MENTIRA. ESTE SISTEMA CARECE DE VALORES Y\nDE HUMANIDAD. SÓLO NOS TAPAN LA ROCA Y PONEN\nPARCHES NO SOLUCIONES DURADERAS. Y YA HAN\nTOCADO TECHO. SÓLO HA DURADO 200 AÑOS.\nCIVILIZACIONES “SALVAJES Y ATRASADAS” HAN\nDEJADO SU HUELLA DURANTE MILES. ¿QUE LEGADO\nCULTURAL, SOCIAL O HUMANO VAN A DEJAR PARA LA\nHISTORIA?\n[collage: image of a hand holding a placard reading FOLLOW CANCELLED DREAMS]\nJOSÉ CABALLERO IGLESIAS",
+    "9": "13\n¿PORQUE SE DEBE ELIMINAR EL MONETARISMO?\nOMAR ALBARRÁN\nEL DINERO, LEJOS DE SER UNA SOLUCIÓN, ES UN BARRERA ARTIFICIAL CREADA POR LA\nÉLITE PARA ORSTRUIR EL ACCESO A LOS RECURSOS Y EXTORSIONAR AL RESTO DE LA\nPOBLACIÓN PARA QUE SE ESCLAVICEN (TRABAJEN) PARA ELLOS, CON LA AMENAZA DE\nQUE SINO ACEPTAN ESCLAVIZARSE, NO PODRÁN\nORTENER DINERO PARA ACCEDER A LOS RECURSOS\nBÁSICOS NECESARIOS PARA SU SUPERVIVENCIA. LEJOS\nDE SER UNA HERRAMIENTA CONSTRUCTIVA, ES UN\nORSTÁCULO PARA LA EVOLUCIÓN DE LA CIVILIZACIÓN.\nEL MONETARISMO, PARA SER MAS PRECISO, HA SIDO\nUNA HERRAMIENTA INEFICAZ, PARA LOGRAR DISTRIRUIR\nLOS RECURSOS EQUITATIVAMENTE, MUY POR EL CONTRARIO NO HA PERMITIDO TAL\nCOSA. ES MUY LLAMATIVO COMO MUCHAS DE LAS SOLUCIONES A LOS PROBLEMAS SE VEN\nTRUNCADAS POR FALTA DE PRESUPUESTO MONETARIO.\nLO QUE ES UN HECHO ES QUE EL DINERO NACIÓ DE UN FRAUDE Y ES EL SELLO PARA\nLEGITIMARLO. YA QUE EL DINERO SOLAMENTE TIENE VALOR DEBIDO A LA FE CIEGA EN EL\nMISMO, NO ORSTANTE, NO REPRESENTA NI UNA UTILIDAD PARA SATISFACER LAS\nNECESIDADES, NI TAMPOCO REFLEJA UNA EXISTENCIA MATERIAL, TAMRIÉN LLAMADO\nRECURSO UTILITARIO, SINO UN VALOR IMAGINARIO. ES DECIR, EL DINERO NO SIRVE PARA\nREPRESENTAR LO QUE VERDADERAMENTE NECESITAMOS PARA SOLUCIONAR LOS\nPROBLEMAS, ES EL FRAUDE LEGITIMADO, QUE LEGITIMA A SU VEZ, LA FALSA TEORÍA\nMONETARISTA Y SUS DERIVADOS COMO EL CAPITALISMO.\n[collage: illustration of a hand reaching out from behind a dollar sign symbol]",
+    "10": "14\nSI TODO EL DINERO DEL MUNDO FUERA DESTRUIDO, SIEMPRE QUE TENGAMOS SUFICIENTE\nTIERRA CULTIVARLE, LAS FÁBRICAS, LOS RECURSOS NECESARIOS Y EL PERSONAL TÉCNICO\n(POR ESO ES IMPORTANTE TENER UN MODELO\nSUSTENTABLE), PODRÍAMOS CONSTRUIR\nCUALQUIER COSA E INCLUSO PRODUCIR EN\nABUNDANCIA. DURANTE LA Depresión, HARÍA\nASPIRADORAS EN LOS ESCAPARATES Y\nAUTOMÓVILES EN LOS CONCESIONARIOS. LA\nTIERRA AÚN ERA EL MISMO LUGAR.\nSIMPLEMENTE NO HARÍA DINERO EN LAS\nBILLETERAS DE LA GENTE Y MUY POCO PODER\nADQUISITIVO. AL COMIENZO DE LA SEGUNDA GUERRA MUNDIAL, LOS ESTADOS UNIDOS\nTENÍAN CERCA DE 600 AVIONES DE COMBATE DE PRIMERA CLASE. RÁPIDAMENTE\nSUPERAMOS ESTA ESCASEZ CONSTRUYENDO MÁS DE 90.000 AVIONES POR AÑO. LA\nPREGUNTA EN EL INICIO DE LA SEGUNDA GUERRA MUNDIAL ERA: ¿TENEMOS FONDOS\nSUFICIENTES PARA PRODUCIR LOS PERTRECHOS\nNECESARIOS PARA LA GUERRA? LA RESPUESTA ERA\n“NO”, NO TENÍAMOS DINERO NI ORO SUFICIENTES,\nPERO SÍ TENÍAMOS RECURSOS MÁS QUE\nSUFICIENTES. FUERON LOS RECURSOS DISPONIRLES Y\nEL PERSONAL TÉCNICO LOS QUE PERMITIERON A\nESTADOS UNIDOS LA PRODUCCIÓN Y LA EFICIENCIA\nREQUERIDAS PARA GANAR LA GUERRA.\nLAMENTABLEMENTE PARA MAL, NO PARA PRODUCIR UN RIEN. EL DINERO HA SIDO\nEMPLEADO DE MANERA DEFICIENTE, NO PARA CREAR ABUNDANCIA DE RECURSOS PARA\nLOGRAR EL BIENESTAR DE LAS PERSONAS, SINO PARA DESTRUIRLO JUNTO CON EL MEDIO\nAMBIENTE.",
+    "11": "15\nDARÉ OTRO EJEMPLO PARE ENTENDER COMO EL MONETARISMO, LEJOS DE SER UN\nBENEFICIO, ES UN MAL ENDÉMICO. LA MAYORÍA DE LA PLANIFICACIÓN DE LAS CIUDADES\nFUERON REALIZADAS AL REDEDOR DE LA\nDISPONIBILIDAD DEL DINERO Y EL\nMERCANTILISMO. LA FALTA DE\nPLANIFICACIÓN SE DERIÓ A LOS\nSIGUIENTES FACTORES, LAS CIUDADES\nNO TUVIERON ACCESO A LOS RECURSOS\n[collage: image of military tanks with corporate logos like IBM, Marlboro, AT&T, Coca-Cola]\nPARA LA PLANIFICACIÓN DE LAS MISMAS, PORQUE LOS RECURSOS SON RESTRINGIDO POR\nEL VALOR Y LA DISPONIBILIDAD DE LA MONEDA. EL DINERO RESTRINGIÓ EL ACCESO A LOS\nRECURSOS, POR LO TANTO NO HUBO UN EJERCICIO LIBRE PARA LA PLANIFICACIÓN. NO\nFUE UNA FALTA DE RECURSOS, FUE LA FALTA DE DINERO PARA COMPRAR LA MAQUINARIA\nY LOS MATERIALES, CUANDO DE HECHO, NO SE NECESITA INTERMEDIARIO ALGUNO PARA\nACCEDER A ELLOS, NO SE NECESITA EL MERCANTILISMO, NI TAMPOCO EL MONETARISMO,\nSOLAMENTE SE NECESITAN LOS RECURSOS. ENTONCES LAS CIUDADES FUERON\nCONSTRUIDAS EN RASE DEL DINERO DISPONIRLE Y SIN HARERSE REALIZADO UN ANÁLISIS\nCIENTÍFICO DE COMO DEBERÍAN SER CONSTRUIDAS SEGÚN EL ENTORNO EN EL QUE SE\nENCONTRARAN. CON EL CRECER DE LAS CIUDADES Y CON LOS AÑOS, SOLAMENTE SE\nDEDICARON A REALIZAR PARCHES EN LAS CIUDADES, PERO ESTOS PARCHES TAMBIÉN\nFUERON PLANIFICADOS SEGÚN EL DINERO DISPONIRLE, LA MANIPULACIÓN DEL DINERO HIZO\nQUE LA VALORACIÓN DE LOS RECURSOS FUERAN MUY ALTOS, EN MUCHOS CASOS\nINACCESIBLES, POR LO TANTO LAS SOLUCIONES RUDIMENTARIAS Y POCO EFECTIVAS.\n[collage: black and white illustration of hands and crying faces]",
+    "12": "16\nESTE ES UNOS DE LOS PROBLEMAS DEL SISTEMA ACTUAL Y QUE RESUELVE TIPOS DE\nPROYECTOS Y SISTEMAS ECONÓMICOS COMO LOS PROPUESTOS POR PROYECTO I-WORLD.\nPRIMERO PORQUE LOS RECURSOS SON DECLARADOS PATRIMONIO DE TODO LA HUMANIDAD,\nSEGUNDO PORQUE EL MONETARISMO, MERCANTILISMO Y CAPITALISMO SON ELIMINADOS,\nNO SON FACTORES DE RESTRICCIÓN AL ACCESO DE LOS RECURSOS PARA LA JUSTA\nPLANIFICACIÓN DE LAS CIUDADES. LO QUE MAS HAY QUE RESALTAR, ES QUE LA\nECONOMÍA RASADA EN RECURSOS TIENE COMO PUNTO LOGRAR LA SUSTENTARILIDAD, ES\nDECIR, AMIGARLE CON EL MEDIO AMRIENTE, REDUCCIÓN DE LA RASURA, ETC.\nLA RIQUEZA DE UNA NACIÓN SE ENCUENTRA EN SUS RECURSOS NATURALES Y EN SU\nGENTE, QUIENES TRABAJAN EN POS DE UN ESTILO DE VIDA MÁS HUMANO A TRAVÉS DE\nLA ELIMINACIÓN DE LA ESCASEZ. TODOS\nLOS SISTEMAS SOCIALES,\nINDEPENDIENTEMENTE DE SU FILOSOFÍA\nPOLÍTICA, CREENCIAS RELIGIOSAS O\nVALORES SOCIALES, EN ÚLTIMO TÉRMINO\nDEPENDEN DE LOS RECURSOS NATURALES –ES\nDECIR, AIRE Y AGUA LIMPIOS Y ÁREAS DE\nTIERRA CULTIVARLE– Y EL EQUIPAMIENTO INDUSTRIAL Y EL PERSONAL TÉCNICO PARA\nLOGRAR UN ALTO NIVEL DE VIDA. EL SISTEMA MONETARIO FUE DISEÑADO HACE CIENTOS\nDE AÑOS, CUANDO NO EXISTÍAN VEHÍCULOS PARA TRANSPORTAR GRAN CANTIDAD DE\nRECURSOS Y EN UN AMRIENTE DE ESCASEZ DEL MISMO. AÚN UTILIZAMOS EL MISMO\nSISTEMA ANTIGUADO, QUE ES, EL RESPONSABLE DE LA MAYORÍA DE LOS PROBLEMAS\nACTUALES, POR EJEMPLO LA CORRUPCIÓN, LOS FRAUDES BANCARIOS, LA INFLACIÓN, ETC.\nNO ME CARE DUDA QUE INCLUSO LA PERSONA MÁS RICA DE HOY SE ENCONTRARÍA\nMUCHO MEJOR EN LA COMUNIDAD QUE PROPONE EL PROYECTO I-WORLD."
+   }
+  },
+  "2": {
+   "language": "es",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is an issue of an independent radical political zine/revue."
+   },
+   "topics": [
+    "Politics & DIY",
+    "Art & Comics"
+   ],
+   "vibes": [
+    "urgent",
+    "defiant",
+    "earnest"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "Colectivo Impulsa",
+    "city": "",
+    "country": "",
+    "year": "2017",
+    "evidence": [
+     "metadata: 'maker': 'Colectivo Impulsa'",
+     "metadata: 'year': '2017'"
+    ]
+   },
+   "facts": [
+    "Page 25 mentions the MoMA in New York taking a public stance against President Trump's executive order on immigration.",
+    "Page 25 mentions a presidential executive order issued on January 27, 2017.",
+    "Page 28 features a quote and artwork credited to the Guerrilla Girls."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "13": "intereses editoriales; los clubes, discotecas,\nplayas y demás centros recreativos no solo\nserían gratis y de libre acceso, sino\ngestionados por la misma comunidad según\nsus intereses.\n\nEn fin, la descripción de esta la sociedad\norganizada según el principio federativo es\nlarga y no me propongo exponerla en un\nartículo tan breve.\n\nPero, ¿será solo una utopía? ¿Es tan siquiera posible? Bueno, actualmente se está\nimplementando algo muy parecido en Rojava, Kurdistán, bajo el nombre de\nConfederalismo Democrático. Esta forma de organización fue ideada por el líder turco\nAbdullah Öcalan, quien se basó en los\nconceptos de Ecología Social y\nMunicipalismo Libertario creados por\nMurray Bookchin. No exagero si afirmo que\nRojava es, gracias a la Confederación\nDemocrática de Kurdistán (KCK), el\nterritorio más democrático del planeta; por\nno decir el único. A pesar de los ataques\nextranjeros, los rebeldes de Kurdistán\nresisten con éxito gracias a sus milicias\nvoluntarias y democráticas. Si los kurdos\npueden, ¿por qué no los demás pueblos del\nmundo?\n\nNadie ha dicho que sea fácil ni que se pueda\nlograr en poco tiempo. Ninguna revolución se\nhace de la noche a la mañana. Lo más\nimportante es que cada día más personas\nconozcan que la alternativa anarquista es\nposible. ¿Cómo hacerlo? Difundiendo las ideas anarquistas a todo el que quiera",
+    "14": "conocerlas. Eso sí, sin imposiciones pues, si lo hiciéramos, ¿en qué nos\ndiferenciaríamos de las sucias élites que nos gobiernan? No tendremos la misma\ncapacidad que los medios masivos de comunicación, pero tenemos boca y, lo más\nimportante, un ideal sincero.\n\nPara terminar quiero decirte que, aunque el anarquismo no es la solución a todos los\nproblemas ni la receta para una sociedad ideal, sí ofrece una alternativa a las\ninjusticias y desigualdades del mundo actual. Una\nalternativa que hará del futuro un lugar mucho\nmejor para nuestros descendientes. Por otra parte, el\nanarquismo no es solo deseable: es necesario y, sin\ndudas, posible.\nPor eso soy anarquista. ¿Y tú?",
+    "15": "EL MUSEO DE ARTE MODERNO DE NUEVA YORK\n\nEL MUSEO DE ARTE MODERNO (MoMA) EN NUEVA YORK HA TOMADO POSICIÓN PÚBLICA\nCONTRA LA ORDEN EJECUTIVA DEL PRESIDENTE TRUMP SOBRE SU POLÍTICA DE\nINMIGRACIÓN, SIN DECLARACIONES NI\nCOMUNICADOS, SIN \"RUIDO\" Y -SOBRE\nTODO- SIN LOS TWEET QUE TANTO LE\nGUSTAN A DON DONALD. NO HAY\nMODO MÁS ELEGANTE Y CULTURAL: EL\nJUEVES POR LA NOCHE COMISARIOS DEL\nMUSEO HAN REINSTALADO PARTE DE\n\nLARRY FINK, BLACKROCK CEO &\n\nMoMA trustee and CEO of Blackrock at a Feb. 3, 2017\nmeeting, advising Trump on deregulating the financial\nindustry after his company soared to $55.1 trillion past\nthe 2008 crash:\nMoMA, DUMP WHITE NATIONALISM\n\nMoMA,\nDUMP TRUMP!\n\nDO NOT\nNORMALIZE\nFASCISM OCCUPY MUSEUM\n\nLAS GALERÍAS DE LA COLECCIÓN\nPERMANENTE DEL QUINTO PISO DEL\nMoMA OFRECIENDO DESDE AYER OBRAS\nDE ARTISTAS MUSULMANES. UNA\nDECISIÓN PARA LA HISTORIA.\n\nPINTURAS DE PICASSO, MATISSE Y\nPICARIA HAN SIDO REEMPLAZADAS POR OBRAS DE LA ARQUITECTA IRAQUÍ ZAHA HADID, EL\nPINTOR SUDANÉS IBRAHIM EL-SALAHI Y VARIOS ARTISTAS DE ORIGEN IRANÍ, ENTRE ELLOS\nTALA MADANI, PARVIZ TANAVOLI Y MARCOS GRIGORIAN. EL MUSEO TAMBIÉN HA\nINSTALADO UNA ESCULTURA DEL ARTISTA IRANÍ SIAH ARMAJANI EN SU PATIO DEL\nVESTÍBULO PRINCIPAL. LAS OBRAS, ADEMÁS, SE ACOMPAÑAN DE UNA ETIQUETA EN LA\nPARED QUE DESDE AYER REZA ASÍ: \"ESTE\nTRABAJO ESTÁ REALIZADO POR UN ARTISTA\nDE UNA NACIÓN CUYOS CIUDADANOS SE LES\nNIEGA LA ENTRADA A LOS ESTADOS UNIDOS,\nDE ACUERDO CON UNA ORDEN EJECUTIVA\nPRESIDENCIAL EMITIDA EL 27 DE ENERO DE\n2017. ESTA ES UNA DE LAS OBRAS DE ARTE\nDE LA COLECCIÓN DEL MUSEO INSTALADAS EN\nLAS GALERÍAS DEL QUINTO PISO PARA\nAFIRMAR LOS IDEALES DE BIENVENIDA Y\nLIBERTAD TAN VITALES PARA ESTE MUSEO\nCOMO PARA LOS ESTADOS UNIDOS\".\n\nQUE ESTO LO HAGA EL MOMA,\nSINCERAMENTE, HA DEJADO SIN PALABRAS A\nMEDIO MUNDO. POR VALENTÍA, POR\nINMEDIATEZ EN LA RESPUESTA A LA POLÍTICA, Y POR EL HECHO MISMO\nDE QUE DOTA A LA CULTURA DEL ARMA MÁS PODEROSA CONTRA LA\nINTRANSIGENCIA, LA INTOLERANCIA Y EL RACISMO CON EL QUE APESTA\nTRUMP Y SUS SECUACES. EN QUINCE DÍAS, (TIRITI) TRUMP HA\nCONSEGUIDO LO QUE POCAS FIGURAS EN LA HISTORIA: QUE (CASI) TODOS\nLE DETESTEN, Y NO HA HECHO MÁS QUE EMPEZAR SU MANDATO.",
+    "16": "RESISTANCE\nAGAINST FASCISM\nIS THE BEST ART\n\nUN GRUPO DE COMISARIOS\nDE ARTE -ANN TEMKIN,\nJODI HAUPTMAN Y\nCHRISTOPHE CHERIX-\nPLANEARON LA IDEA DE\nLA NUEVA INSTALACIÓN\nEN EL MUSEO DURANTE EL\nPASADO FIN DE SEMANA,\nCUANDO MÁS DE CIEN\nPERSONAS FUERON\nDETENIDAS EN\nAEROPUERTOS\nNORTEAMERICANOS",
+    "17": "CIENTOS DE MILES SE REUNIERON PARA PROTESTAR POR LA PROHIBICIÓN DE ENTRADA EN\nSUELO USA DE DETERMINADAS\nNACIONALIDADES. AÑADIR LOS NUEVOS\nARTISTAS CITADOS TIENE COMO\nOBJETIVO ILUSTRAR LA HISTORIA DE LA\nINFLUENCIA TRANSCULTURAL EN EL\nARTE MODERNO Y CONTEMPORÁNEO Y\n\"LAS GALERÍAS DEL QUINTO PISO SON\nDONDE ESTÁN ALGUNAS DE NUESTRAS\nOBRAS MÁS QUERIDAS\", HA DECLARADO\nHAUPTMAN A NEW YORK TIMES.\n\"PENSAMOS QUE SERÍA ESPECIALMENTE\nIMPORTANTE LLAMAR LA ATENCIÓN\nSOBRE ESAS CONEXIONES.\"\n\nSE HA INSTALADO UNA OBRA EN PAPEL\nDEL ARTISTA IRANÍ CHARLES HOSSEIN\nZENDEROUDI, POR EJEMPLO, EN UNA\nGALERÍA DE OBRAS DE HENRI MATISSE.\nAMBOS ARTISTAS SE INSPIRARON EN LA\nCALIGRAFÍA Y LA ARQUITECTURA\nISLÁMICA. \"MATISSE ESTABA TAN\nINTERESADO EN EL ARTE DEL ISLAM,\nVIENDO QUE EL TRABAJO COMO JOVEN\nARTISTA ERA COMPLETAMENTE\nTRANSFORMADOR PARA ÉL\", DICE\nHAUPTMAN. MIENTRAS TANTO, \"LA\nMEZQUITA\" (1964) DE EL SALAHI -UNA\nDE LAS FIGURAS MÁS IMPORTANTES DEL\nMODERNISMO AFRICANO- SE HA COLGADO\nJUNTO A OBRAS DE PICASSO Y BRAQUE,\nQUE MIRARON AL ARTE AFRICANO COMO\nPIONERO DEL CUBISMO A PRINCIPIOS DEL\nSIGLO XX. Estas OBRAS SE ENTIENDEN\nCOMO UN \"GESTO DE INCLUSIÓN\", Y DICE\nHAUPTMAN: \"CUANDO SE PROHÍBE EL\nVIAJE Y LA COMUNICACIÓN, ¿QUÉ SE\nPIERDE?. ESA ES UNA DE LAS COSAS\nCONMOVEDORAS DE VER EL TRABAJO EN",
+    "18": "LAS GALERÍAS. SI NO\nHUBIERA OPORTUNIDAD\nDE VIAJAR O LA\nCOMUNICACIÓN ENTRE\nCULTURA Y RAZAS, NO\nTENDRÍAMOS ESTAS\nCOSAS.\"\nLos comisarios\nPLANEAN INTEGRAR MÁS\nOBRAS DE ARTISTAS DE\nLOS PAÍSES AFECTADOS EN LAS PRÓXIMAS DOS SEMANAS, CUANDO\nVARIAS GALERÍAS DEL QUINTO PISO SEAN DE NUEVO ABIERTAS DESPUÉS\nDE LA REMODELACIÓN. ENTRE LAS OBRAS BAJO CONSIDERACIÓN HAY\nFOTOGRAFÍAS DE LA ARTISTA ALEMANA NACIDA EN IRÁN SHIRANA\nSHAHBAZI Y OBRAS EN PAPEL DEL ARTISTA IRANÍ FARAMARZ PILARAM.\nOLGA CÁDIZ\n\nDON'T LET MoMA reduce art to the small number of artists who have\nwon a popularity contest among big-time dealers, curators and collectors.\nIf museums don't show art as DIVERSE as the cultures they claim to\nrepresent, TELL THEM they're not showing the history of art, they are\njust preserving the history of Wealth & Power\nGuerrilla Girls"
+   }
+  }
+ },
+ "synthesis": null,
+ "translations": {},
+ "requests_used": 3,
+ "updated_at": "2026-12-19T02:06:36+00:00"
+}
