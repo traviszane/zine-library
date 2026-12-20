@@ -1,0 +1,765 @@
+{
+ "id": "amdam2016",
+ "status": "translating",
+ "started_at": "2026-12-20T00:26:08+00:00",
+ "entry": {
+  "id": "amdam2016",
+  "title": "Urban_Art_Now__Amsterdam_2016",
+  "maker": "ka-matrix.hr",
+  "publisher": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "",
+  "language_raw": "scr",
+  "year": "2016",
+  "date_raw": "2016-11-15T00:00:00Z",
+  "license": {
+   "url": "http://creativecommons.org/licenses/by-nc/3.0/",
+   "code": "by-nc",
+   "name": "CC BY-NC 3.0",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/amdam2016",
+  "manifest_url": "https://iiif.archive.org/iiif/3/amdam2016/manifest.json",
+  "page_count": 32,
+  "subjects": [
+   "amsterdam",
+   "utrecht",
+   "ka-matrix",
+   "treehouse",
+   "ndsm",
+   "djoxfutura",
+   "w139",
+   "ot301",
+   "pionier",
+   "critical mass"
+  ],
+  "collections": [
+   "zines_inbox",
+   "zines",
+   "fav-artursz",
+   "fav-isa528"
+  ],
+  "description_raw": "Izdavač: KA-MATRIX – Udruga za društveni razvoj Jurja Haulika 22 | 47 000 Karlovac Urednica: Manuela Kasunić Tekst i fotografije: Denis Mikšić Hvala na pomoći: Djordje Simic (Nauseahtake, Djoxfutura); Alex Fischer (OT301, Arti et Amicitiae), Marc Koolen (Treehouse, NDSM), Nadia Benchangra (W139), Hananja Venema (Utrecht), Luc Lauwers (Critical Mass) Oblikovanje i priprema za tisak: Studio Ratković Tisak: Tiskara & Copy centar Žalac Ova publikacija je tiskana uz financijsku podršku Zaklade “Kultura nova”. Mišljenja izražena u ovoj publikaciji odražavaju isključivo mišljenja autora i ne izražavaju nužno stajalište Zaklade “Kultura nova”. ------------ Brochure / fanzine about study visit to Amsterdam's art spaces and meetings with Dutch artists. Big thanks to: Djordje Simic / Djoxfutura, Alex Fischer (OT301, Arti et Amicitae), Marc Koolen (Treehouse / NDSM),  Nadia Benchangra (W139), Vladimir Hristov (NDSM), Bert Jacobs. Tabe Hemmes, Marcel van den Berg (Als het zwart is heb je nog 5 minuten), Hananja Venema, Luc Lauwers support / donation: Kultura Nova Foundation",
+  "flags": [],
+  "collected_at": "2026-11-29T07:04:19+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/amdam2016%2Famdam2016_brochure_jp2.zip%2Famdam2016_brochure_jp2%2Famdam2016_brochure_0000.jp2",
+   "width": 3733,
+   "height": 4985
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/amdam2016%2Famdam2016_brochure_jp2.zip%2Famdam2016_brochure_jp2%2Famdam2016_brochure_0001.jp2",
+   "width": 3733,
+   "height": 4985
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/amdam2016%2Famdam2016_brochure_jp2.zip%2Famdam2016_brochure_jp2%2Famdam2016_brochure_0002.jp2",
+   "width": 3733,
+   "height": 4985
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/amdam2016%2Famdam2016_brochure_jp2.zip%2Famdam2016_brochure_jp2%2Famdam2016_brochure_0003.jp2",
+   "width": 3733,
+   "height": 4985
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/amdam2016%2Famdam2016_brochure_jp2.zip%2Famdam2016_brochure_jp2%2Famdam2016_brochure_0004.jp2",
+   "width": 3733,
+   "height": 4985
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/amdam2016%2Famdam2016_brochure_jp2.zip%2Famdam2016_brochure_jp2%2Famdam2016_brochure_0005.jp2",
+   "width": 3733,
+   "height": 4985
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/amdam2016%2Famdam2016_brochure_jp2.zip%2Famdam2016_brochure_jp2%2Famdam2016_brochure_0006.jp2",
+   "width": 3733,
+   "height": 4985
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/amdam2016%2Famdam2016_brochure_jp2.zip%2Famdam2016_brochure_jp2%2Famdam2016_brochure_0007.jp2",
+   "width": 3733,
+   "height": 4985
+  },
+  {
+   "n": 9,
+   "label": "8",
+   "image": "https://iiif.archive.org/image/iiif/3/amdam2016%2Famdam2016_brochure_jp2.zip%2Famdam2016_brochure_jp2%2Famdam2016_brochure_0008.jp2",
+   "width": 3733,
+   "height": 4985
+  },
+  {
+   "n": 10,
+   "label": "9",
+   "image": "https://iiif.archive.org/image/iiif/3/amdam2016%2Famdam2016_brochure_jp2.zip%2Famdam2016_brochure_jp2%2Famdam2016_brochure_0009.jp2",
+   "width": 3733,
+   "height": 4985
+  },
+  {
+   "n": 11,
+   "label": "10",
+   "image": "https://iiif.archive.org/image/iiif/3/amdam2016%2Famdam2016_brochure_jp2.zip%2Famdam2016_brochure_jp2%2Famdam2016_brochure_0010.jp2",
+   "width": 3733,
+   "height": 4985
+  },
+  {
+   "n": 12,
+   "label": "11",
+   "image": "https://iiif.archive.org/image/iiif/3/amdam2016%2Famdam2016_brochure_jp2.zip%2Famdam2016_brochure_jp2%2Famdam2016_brochure_0011.jp2",
+   "width": 3733,
+   "height": 4985
+  },
+  {
+   "n": 13,
+   "label": "12",
+   "image": "https://iiif.archive.org/image/iiif/3/amdam2016%2Famdam2016_brochure_jp2.zip%2Famdam2016_brochure_jp2%2Famdam2016_brochure_0012.jp2",
+   "width": 3733,
+   "height": 4985
+  },
+  {
+   "n": 14,
+   "label": "13",
+   "image": "https://iiif.archive.org/image/iiif/3/amdam2016%2Famdam2016_brochure_jp2.zip%2Famdam2016_brochure_jp2%2Famdam2016_brochure_0013.jp2",
+   "width": 3733,
+   "height": 4985
+  },
+  {
+   "n": 15,
+   "label": "14",
+   "image": "https://iiif.archive.org/image/iiif/3/amdam2016%2Famdam2016_brochure_jp2.zip%2Famdam2016_brochure_jp2%2Famdam2016_brochure_0014.jp2",
+   "width": 3733,
+   "height": 4985
+  },
+  {
+   "n": 16,
+   "label": "15",
+   "image": "https://iiif.archive.org/image/iiif/3/amdam2016%2Famdam2016_brochure_jp2.zip%2Famdam2016_brochure_jp2%2Famdam2016_brochure_0015.jp2",
+   "width": 3733,
+   "height": 4985
+  },
+  {
+   "n": 17,
+   "label": "16",
+   "image": "https://iiif.archive.org/image/iiif/3/amdam2016%2Famdam2016_brochure_jp2.zip%2Famdam2016_brochure_jp2%2Famdam2016_brochure_0016.jp2",
+   "width": 3733,
+   "height": 4985
+  },
+  {
+   "n": 18,
+   "label": "17",
+   "image": "https://iiif.archive.org/image/iiif/3/amdam2016%2Famdam2016_brochure_jp2.zip%2Famdam2016_brochure_jp2%2Famdam2016_brochure_0017.jp2",
+   "width": 3733,
+   "height": 4985
+  },
+  {
+   "n": 19,
+   "label": "18",
+   "image": "https://iiif.archive.org/image/iiif/3/amdam2016%2Famdam2016_brochure_jp2.zip%2Famdam2016_brochure_jp2%2Famdam2016_brochure_0018.jp2",
+   "width": 3733,
+   "height": 4985
+  },
+  {
+   "n": 20,
+   "label": "19",
+   "image": "https://iiif.archive.org/image/iiif/3/amdam2016%2Famdam2016_brochure_jp2.zip%2Famdam2016_brochure_jp2%2Famdam2016_brochure_0019.jp2",
+   "width": 3733,
+   "height": 4985
+  },
+  {
+   "n": 21,
+   "label": "20",
+   "image": "https://iiif.archive.org/image/iiif/3/amdam2016%2Famdam2016_brochure_jp2.zip%2Famdam2016_brochure_jp2%2Famdam2016_brochure_0020.jp2",
+   "width": 3733,
+   "height": 4985
+  },
+  {
+   "n": 22,
+   "label": "21",
+   "image": "https://iiif.archive.org/image/iiif/3/amdam2016%2Famdam2016_brochure_jp2.zip%2Famdam2016_brochure_jp2%2Famdam2016_brochure_0021.jp2",
+   "width": 3733,
+   "height": 4985
+  },
+  {
+   "n": 23,
+   "label": "22",
+   "image": "https://iiif.archive.org/image/iiif/3/amdam2016%2Famdam2016_brochure_jp2.zip%2Famdam2016_brochure_jp2%2Famdam2016_brochure_0022.jp2",
+   "width": 3733,
+   "height": 4985
+  },
+  {
+   "n": 24,
+   "label": "23",
+   "image": "https://iiif.archive.org/image/iiif/3/amdam2016%2Famdam2016_brochure_jp2.zip%2Famdam2016_brochure_jp2%2Famdam2016_brochure_0023.jp2",
+   "width": 3733,
+   "height": 4985
+  },
+  {
+   "n": 25,
+   "label": "24",
+   "image": "https://iiif.archive.org/image/iiif/3/amdam2016%2Famdam2016_brochure_jp2.zip%2Famdam2016_brochure_jp2%2Famdam2016_brochure_0024.jp2",
+   "width": 3733,
+   "height": 4985
+  },
+  {
+   "n": 26,
+   "label": "25",
+   "image": "https://iiif.archive.org/image/iiif/3/amdam2016%2Famdam2016_brochure_jp2.zip%2Famdam2016_brochure_jp2%2Famdam2016_brochure_0025.jp2",
+   "width": 3733,
+   "height": 4985
+  },
+  {
+   "n": 27,
+   "label": "26",
+   "image": "https://iiif.archive.org/image/iiif/3/amdam2016%2Famdam2016_brochure_jp2.zip%2Famdam2016_brochure_jp2%2Famdam2016_brochure_0026.jp2",
+   "width": 3733,
+   "height": 4985
+  },
+  {
+   "n": 28,
+   "label": "27",
+   "image": "https://iiif.archive.org/image/iiif/3/amdam2016%2Famdam2016_brochure_jp2.zip%2Famdam2016_brochure_jp2%2Famdam2016_brochure_0027.jp2",
+   "width": 3733,
+   "height": 4985
+  },
+  {
+   "n": 29,
+   "label": "28",
+   "image": "https://iiif.archive.org/image/iiif/3/amdam2016%2Famdam2016_brochure_jp2.zip%2Famdam2016_brochure_jp2%2Famdam2016_brochure_0028.jp2",
+   "width": 3733,
+   "height": 4985
+  },
+  {
+   "n": 30,
+   "label": "29",
+   "image": "https://iiif.archive.org/image/iiif/3/amdam2016%2Famdam2016_brochure_jp2.zip%2Famdam2016_brochure_jp2%2Famdam2016_brochure_0029.jp2",
+   "width": 3733,
+   "height": 4985
+  },
+  {
+   "n": 31,
+   "label": "30",
+   "image": "https://iiif.archive.org/image/iiif/3/amdam2016%2Famdam2016_brochure_jp2.zip%2Famdam2016_brochure_jp2%2Famdam2016_brochure_0030.jp2",
+   "width": 3733,
+   "height": 4985
+  },
+  {
+   "n": 32,
+   "label": "31",
+   "image": "https://iiif.archive.org/image/iiif/3/amdam2016%2Famdam2016_brochure_jp2.zip%2Famdam2016_brochure_jp2%2Famdam2016_brochure_0031.jp2",
+   "width": 3733,
+   "height": 4985
+  }
+ ],
+ "batches": {
+  "0": {
+   "language": "hr",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "This is a small-press publication documenting a study visit and art tour."
+   },
+   "topics": [
+    "Art & Comics",
+    "Food & Culture"
+   ],
+   "vibes": [
+    "earnest",
+    "gritty"
+   ],
+   "origin": {
+    "publisher": "KA-MATRIX",
+    "collective": "",
+    "city": "Karlovac",
+    "country": "",
+    "year": "2016",
+    "evidence": [
+     "metadata: publisher 'KA-MATRIX'",
+     "metadata: year '2016'",
+     "metadata: city 'Karlovac'"
+    ]
+   },
+   "facts": [
+    "KA-MATRIX organized a study visit to Amsterdam and Utrecht in mid-October 2016 (page 2).",
+    "The trip included 5 days, 2200 km, 2 cities, 5 spaces, 3 exhibitions, and 7 artists (page 3).",
+    "W139 is located at Warmoesstraat 139, 1012 JB Amsterdam, Netherlands (page 4)."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "1": "URBAN ART NOW\nAmsterdam, October 2016.",
+    "2": "KA-MATRIX je uz potporu zaklade Kultura Nova organizirao sredinom listopada 2016. godine studijsko putovanje u Amsterdam i Utrecht kako bi se ostvarili novi kontakti s više nizozemskih umjetnika, voditelja nezavisnih umjetničkih prostora i producenata u kulturi te zajednički planiralo buduće suradnje i kulturne razmjene s domaćim organizacijama.\nUz sastanke s organizatorima aktivnosti, voditeljima centara u Amsterdamu (W139, OT301, NDSM, Arti et Amicitiae) i Utrechtu (De Pionier - Critical Mass), te s multimedijskim umjetnicima odlazak je bio još jedna prilika za upoznavanje s načinom rada, financiranja, upravljanja i programiranja aktivnosti i prostora, kao i estetskim, tehničkim i društveno angažiranim pristupom radu.\nAmsterdam je jedan od najznačajnijih svjetskih kulturnih centara. To potvrđuje i činjenica da desetak posto od gotovo devetsto tisuća stanovnika radi u kulturi, od javnih ustanova, gradskih ureda i komercijalnih kulturnih pogona do autonomnih kulturnih centara. Stoga nije teško zamisliti da se svakodnevno događa više različitih kulturnih sadržaja, bez obzira o kojem se vidu kulturne produkcije, žanra ili estetike radi. Već površno pretraživanje mnogobrojnih web-portala otvara puno mogućnosti za promišljanje, no želja za pronalaskom centara čiji se rad (da o financijama ne govorimo), može na neki način usporediti i \"preslikati\" na Hrvatsku, donekle otežava potragu.\nNa sreću, Amsterdam daje toliko mogućnosti da se, bez obzira na dugo naslijeđe nezavisne kulturne scene i visok profesionalizam nezavisnih pogona, mogu pronaći prostori i umjetnici čije se djelovanje uvjetno može zamisliti i u domaćem kontekstu.",
+    "3": "TRIP SUMMARY:\n2 zrakoplova\n2 trajekta\n3 vlaka\n<prostori>\nW139\nNDSM\nCritical Mass / De Pionier\nArti et Amicitiae\nOT301\n5 dana\n2200 km\n<umjetnici>\nAlex Fischer\nMarc Koolen\nDjordje Simic / Djoxfutura\nNadia Benchangra\nVladimir Hristov\nBert Jacobs\nTabe Hemmes\nMarcel van den Berg\n2 grada\n3 izložbe\n<kalendar>\n12.10. W139 - Als het zwart is heb je nog 5 minuta\n12.10. Djoxfutura a.k.a. Djordje Simic\n13.10. NDSM - Marc Koolen\n13.10. Vladimir Hristov\n14.10. Critical Mass (Utrecht)\n15.10. W139 - Nadia Benchangra\n15.10. OT301 - Alex Fischer\n15.10. Arti et Amicitiae - Boogie Woogie Rhythm Section\n5 prostora\n7 umjetnika",
+    "4": "W139\nWarmoesstraat 139\n1012 JB Amsterdam\nNetherlands\nN 52° 22' 25.31\"\nE 4° 53' 45.61\"\nMJESTO ZA SUVREMENU UMJETNOST",
+    "5": "[Photograph of the entrance of W139 with street art and posters]",
+    "6": "Obilazak nezavisnih kulturnih centara Amsterdama dobro je početi u prostoru W139, osobito ako se u Amsterdam dođe vlakom. Prostor je udaljen 10-ak minuta hoda od Centraal Station i nalazi se u jednoj od turistički najprometnijih ulica, Warmoesstraat, nedaleko svjetski poznatog trga Dam. Početkom listopada 2016. godine tu je otvorena izložba / instalacija deset lokalnih umjetnika pod nazivom Als het zwart is heb je nog 5 minuta.\nNa ulazu goste dočekuje Tabe Hemmes, jedan od umjetnika iz grupe koja je tijekom desetak dana postavljala izložbu unutar galerijskoga prostora. Osim dežurstva na ulazu Tebe na licu mjesta crta male radove kojima prekriva cijelo predvorje.\nU centralnom dijelu postavljena je instalacija - kuhinja od recikliranih materijala, drveta, starog kuhinjskog pribora i posuđa koje su članovi kolektiva prikupili iz raznih izvora, od buvljaka do donacija prijatelja. Na završnoj zabavi koja će ujedno biti i zatvaranje izložbe dijelovi instalacije bit će razdijeljeni posjetiteljima. Zanimljivost instalacije je da se cijela \"kuhinja\" koristi: član umjetničke grupe Marcel van den Berg priprema wok za svoju ekipu i gladne posjetitelje. Treći član dežurnog tima, Bert Jacobs, tijekom dana je uglavnom zadužen za nabavu sastojaka za večeru u okviru izložbe te davanje informacija posjetiteljima. Dio izložaka čini i jedna velika instalacija rasklopljena uoči otvaranja na male dijelove, koji se nalaze u omotnicama, i koje posjetitelji mogu odnijeti."
+   }
+  },
+  "1": {
+   "language": "hr",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "This is a small-press publication/brochure documenting a study visit to independent art spaces."
+   },
+   "topics": [
+    "Art & Comics",
+    "Politics & DIY"
+   ],
+   "vibes": [
+    "gritty",
+    "defiant",
+    "earnest"
+   ],
+   "origin": {
+    "publisher": "KA-MATRIX",
+    "collective": "KA-MATRIX – Udruga za društveni razvoj",
+    "city": "Karlovac",
+    "country": "",
+    "year": "2016",
+    "evidence": [
+     "metadata: publisher 'KA-MATRIX', city 'Karlovac', year '2016'",
+     "metadata description: 'Izdavač: KA-MATRIX – Udruga za društveni razvoj Jurja Haulika 22 | 47 000 Karlovac'"
+    ]
+   },
+   "facts": [
+    "W139 was started in 1979 by artists in Amsterdam who were dissatisfied with the commercial art scene (page 9).",
+    "W139 is located on Warmoesstraat in Amsterdam (page 10).",
+    "NDSM is located at Tt. Neveritaweg 61, 1033 WB Amsterdam, Netherlands (page 12)."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "7": "[photo collage of art installations and gallery spaces]",
+    "8": "[photo collage of art installations and gallery spaces]",
+    "9": "W139 usmjeren je isključivo na nezavisnu scenu, konceptualne instalacije i izložbe nekomercijalnih autora, i kao takav opstaje dugi niz godina u samom centru Amsterdama, nedaleko glavnog kolodvora i trga Dam, nezaobilazne točke svih turističkih tura.\n\nProstor će najbolje predstaviti Nadia Benchangra, voditeljica galerije i umjetničkog centra: - W139 pokrenut je još 1979. godine od strane umjetnika nezadovoljnih stanjem u Amsterdamu gdje su u muzejima i galerijama mogli izlagati samo komercijalni umjetnici odnosno poznate “zvijezde” kulturne scene. Grupa umjetnika skvotirala je prostor starog kazališta i tu krenula raditi vlastite izložbe, postavljati instalacije dok se vikendima organiziralo pank koncerte. Mladi umjetnici napravili su prostor u kojem se umjetnici mogu neometano baviti istraživanjem i stvaranjem svojih radova. Nakon godina rada kao skvot tijekom 1990.-tih voditelji W139 otkupljuju zgradu po povoljnim uvjetima od gradskih vlasti.\n\nDanas samostalni umjetnici i kolektivi ovdje imaju mjesto u kojem izrađuju i predstavljaju vlastite koncepte neometani od prostornih i tehničkih ograničenja koja imaju konvencionalni galerijski prostori.\nIako se koncept nije promijenio, i sami voditelji napominju rast prostora iz anti-establishment art skvota u visokoprofesionalnu izvaninstitucionalnu platformu za suvremenu umjetnost. Program današnjeg W139 obuhvaća rad nizozemskih i međunarodnih",
+    "10": "umjetnika koji ovdje razvijaju novu, site-specific, umjetnost. Unatoč svim tehničkim uvjetima prostor nije izgubio onaj šarm i slobodu s kraja 1970.-ih.\nUlica u kojoj se nalazi, Warmoesstraat, jedna je od najposjećenijih od strane turista jer upravo tu počinje zona “crvenih svjetiljki” i “coffee shopova” pa lokalne vlasti s odobrenjem gledaju na “alternativnu” umjetničku ponudu koja, barem na ovoj adresi, skreće turiste s “uobičajene rute” centrom Amsterdama, a uz to daje priliku mladim umjetnicima za osmišljavanje vlastitih koncepata. W139 u potpunosti doprinosi slici grada kao jednog od najvažnijih svjetskih umjetničkih središta.\nOsim spomenutoga, postoji još nekoliko drugih prostora koji pripremaju izložbe i instalacije. Jedno od najpoznatijih je kompleks nekadašnjeg brodogradilišta NDSM, OT301, klubovi Radion, OCCII, Plantage...\n[photos of a bar interior and menu signs with prices]",
+    "11": "[photo collage of art installations and gallery spaces, including a photo of two men]",
+    "12": "NDSM\nTt. Neveritaweg 61\n1033 WB Amsterdam\nNetherlands\n\nN 52° 23' 55.98\"\nE 4° 53' 32.18\"\n\nNOVI KULTURNI\nCENTAR AMSTERDAMA"
+   }
+  },
+  "2": {
+   "texts": {
+    "13": "",
+    "14": "",
+    "15": "",
+    "16": "",
+    "17": "",
+    "18": ""
+   },
+   "skipped": "2026-12-20T00:31:14+00:00 ValueError: Gemini blocked the reply (block_reason=None, finish_reason=RECITATION)",
+   "language": "",
+   "is_zine": {
+    "verdict": "unsure",
+    "reason": "pages not transcribed"
+   },
+   "topics": [],
+   "vibes": [],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "",
+    "evidence": []
+   },
+   "facts": [],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   }
+  },
+  "3": {
+   "language": "hr",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "This is an independent fanzine documenting a study visit to Amsterdam art spaces."
+   },
+   "topics": [
+    "Art & Comics",
+    "Music & Punk"
+   ],
+   "vibes": [
+    "earnest",
+    "playful"
+   ],
+   "origin": {
+    "publisher": "KA-MATRIX",
+    "collective": "",
+    "city": "Karlovac",
+    "country": "",
+    "year": "2016",
+    "evidence": [
+     "metadata: publisher 'ka-matrix.hr', year '2016'",
+     "description_raw: 'Izdavač: KA-MATRIX – Udruga za društveni razvoj Jurja Haulika 22 | 47 000 Karlovac'"
+    ]
+   },
+   "facts": [
+    "Page 19: Djordje Simic from Amsterdam helps local bands with concert booking and tours, and performs in Nauseahtake.",
+    "Page 19: Djordje Simic creates art under the pseudonym Djoxfutura.",
+    "Page 20: Alex Fischer is featured alongside OT301 located at Overtoom 301, Amsterdam.",
+    "Page 21: OT301 is a socio-cultural center that started as a squat and is now owned by 24 residents paying a bank loan.",
+    "Page 22: Arti et Amicitiae is an independent gallery founded in the 19th century located at Rokin 112, Amsterdam.",
+    "Page 24: Arti et Amicitiae was founded in 1836 and features natural light through a milk-glass ceiling."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "19": "[photo of Djordje Simic]\nJoš jedan umjetnik kojeg valja predstaviti je Djordje Simic iz Amsterdama. Djordja vjerojatno najbolje poznaju članovi mnogih domaćih bendova s obzirom da često pomaže glazbenim sastavima s ovih prostora oko bookiranja koncerata i organiziranja dijela europskih turneja u Nizozemskoj. U Hrvatskoj je protekle godine nastupio sa svojim bendom Nauseahtake u kojem je zadužen za programiranje, elektroniku i sampleove i vizualizacije.\n\nUz glazbu bavi se i drugim oblicima umjetnosti od čega se izdvaja likovni rad koji stvara pod pseudonimom Djoxfutura (facebook.com/djoxfutura ). U radu kombinira različite stilove, tehnike i medije, a većinu njegovih djela čine nadrealni likovi iz izmijenjenih stanja svijesti.\nOsim platna, kao medij za rad koristi reciklirane materijale, a svoje uratke otiskuje na matrice kao autorske radove ili za promociju svog i drugih nizozemskih sastava.\n[two surreal drawings by Djoxfutura]",
+    "20": "ALEX FISCHER\nFEAT. OT301\n\nOvertoom 301\n1054 HW Amsterdam\nNetherlands\n\nN 52° 21' 36.33\"\nE 4° 51' 56.44\"\n\nMOTORNA PILA,\nDLIJETO I RAKETE\n[photo of a large carved wooden rocket]\n[photo of a person working on the ground]\n[photo of a tree trunk with a soccer ball embedded]",
+    "21": "Uz W139 tu je još jedna lokacija, društveno-kulturni centar OT301 koji se nalazi južno, nedaleko Leidsepleina, u ulici Overtoom, na adresi 301.\n\nPovijest OT-a je slična kao i W139, zgrada je prvotno skvotirana da bi kasnije bila otkupljena po povoljnim uvjetima. Danas stanari, njih 24, otplaćuju kredit banci.\n\nSuvremeni umjetnik i aktivist Alex Fischer bavi se između ostalog obradom drveta - obišao je gotovo cijeli svijet gdje je svojom motornom pilom i dlijetom izrađivao nesvakidašnje, ponekad zabavne ali i kritičke skulpture. Od zapaženijih radova su \"afrička raketa\" koju je radio u Keniji za Nacionalni muzej Nairobi i VLS-1, drvena raketa izrađena u Sao Paulu. Posljednji \"raketni\" projekt izrađen je kao reakcija na rušenje nizozemskog aviona iznad Ukrajine 2014. godine.\n\nUz rad u drvetu, Alex već gotovo dvadeset godina izrađuje i izlaže svoje grafitne kopije metalnih šahtova širom svijeta. Upravo su šahtovi bili i povod sastanka s ovim jedinstvenim multitasking umjetnikom.\nZapažen je Alexov koncept postavljen prije nekoliko godina u W139 gdje je zidove prekrio izložbom preslika šahtova koje je prikupio na svojim putovanjima.",
+    "22": "ARTI ET\nAMICITIAE\n\nRokin 112\n1012 LB Amsterdam\nNetherlands\n\nN 52° 22' 8.01\"\nE 4° 53' 30.16\"\n\nNEZAVISNA GALERIJA\nUTEMELJENA U XIX. STOLJEĆU",
+    "23": "[photo of geometric wall paintings in a corner]",
+    "24": "Arti et Amicitiae je sljedeća zanimljiva nezavisna galerija koju smo posjetili. Osnovana je još 1836. godine i nalazi se na adresi Rokin 112.\nIzvana nalikuje na neku klasičnu galeriju, muzej, glazbenu školu ili knjižnicu, a takav dojam utvrđuje i stubište kojim se posjetitelj uspinje prema izložbenom prostoru. Zanimljivost ove zgrade je činjenica da je Arti jedina galerija u Amsterdamu s prirodnim svjetlom - strop je u cijelosti izrađen od mliječnog stakla što daje veličanstveni ugođaj.\nU Artiću je upravo bila otvorena izložba umjetničkog kolektiva Rhythm Section s kojim Alex ponekad surađuje. Većina radova velikog formata direktno je iscrtana ili izrađena na zidovima, manji formati su postavljeni nasuprot, dok je u manjoj, zatamnjenoj prostoriji postavljena video instalacija.\n[photo of gallery interior with artworks]\n[photo of gallery exterior with people outside]\n[photo of framed works on white wall]"
+   }
+  },
+  "4": {
+   "language": "hr",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is an independent brochure/fanzine about a study visit to Amsterdam art spaces."
+   },
+   "topics": [
+    "Art & Comics",
+    "Politics & DIY"
+   ],
+   "vibes": [
+    "earnest",
+    "nostalgic"
+   ],
+   "origin": {
+    "publisher": "KA-MATRIX",
+    "collective": "KA-MATRIX – Udruga za društveni razvoj",
+    "city": "Karlovac",
+    "country": "",
+    "year": "2016",
+    "evidence": [
+     "metadata: publisher 'ka-matrix.hr'",
+     "metadata: year '2016'",
+     "metadata: description_raw 'Izdavač: KA-MATRIX – Udruga za društveni razvoj Jurja Haulika 22 | 47 000 Karlovac'"
+    ]
+   },
+   "facts": [
+    "De Pionier is a former technical school converted into a creative-social-cultural hub in Utrecht (page 26).",
+    "De Pionier is located at Grebbeberglaan 15, 3527 VX Utrecht, Netherlands (page 26).",
+    "Critical Mass is an organization based in De Pionier focusing on the prevention of violent behavior, intolerance, and bullying (page 28).",
+    "Luc Lauwers is one of the leaders of Critical Mass (page 30)."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "25": "[photo collage showing various art installations and gallery interiors]",
+    "26": "DE PIONIER\n/ CRITICAL\nMASS\nGrebbeberglaan 15\n3527 VX Utrecht\nNetherlands\nN 52° 4' 45.37\"\nE 5° 5' 53.68\"\nTEHNIČKA ŠKOLA PREUREĐENA U\nKATIVNO-DRUŠTVENO-KURNI HUB",
+    "27": "[photo of the building exterior with DE PIONIER signage]",
+    "28": "Osim Amsterdama, i drugi gradovi u Nizozemskoj imaju izuzetno razvijenu društveno-kulturnu scenu, odlično opremljenu infrastrukturu i brojne organizacije. Jedan od zanimljivijih gradova je Utrecht, koji se nalazi na pola sata vožnje vlakom od Amsterdama. Ovaj studentski grad često nazivaju \"Amsterdam bez turista\" što govori da na ulicama nema one gužve, a u centru se uglavnom čuje nizozemski jezik.\nDe Pionier je zgrada nekadašnje tehničke škole preuređena u kreativno-društveno - kulturni hub u kojem su smještene brojne organizacije i start-up-ovi iz Utrechta, od malih arhitektonskih ureda, nezavisnih video produkcija, te organizacija koje rade s djecom i mladima, imigrantima i slično.\nJedna od organizacija koje svoje mjesto imaju u De Pionieru je Critical Mass. Aktivnosti su im usmjerene na prevenciju nasilnog ponašanja, netrpeljivosti, bullyinga. Kako bi lakše došli",
+    "29": "[photo collage of interior workspaces and meetings]",
+    "30": "do svojih korisnika i potanuli ih na sudjelovanje koriste nove tehnologije i suvremene umjetničke prakse. Većina akcija zasniva se na kombinaciji recikliranja brodskih kontejnera (!!!) i drugih industrijskih materijala s informatičkom interaktivnom opremom i društveno angažiranim radom. Najveći projekt koji rade u suradnji s osnovnim školama, VRIEND&VIJAND, sastoji se od mobilnih brodskih kontejnera koji su preuređeni u pet odvojenih soba u kojima se sudionici / gledatelji suočavaju s traumama vršnjačkog nasilja i neprihvaćanja različitosti, ponašanja s kojim se često suočavaju \"oni drugačiji\".\nDrugi multimedijalni projekt, ONDER SPANNING, bavi se nasljeđem Drugog svjetskog rata, te razlozima i društvenom klimom uoči njegovog početka. ---> http://www.criticalmass.nl/portfolio-item/onder-spanning/\nTreći projekt, Kind onder Vuur, mobilna je instalacija u obliku crvenog križa također namijenjena osnovnoškolcima ... ---> http://www.criticalmass.nl/portfolio-item/kind-onder-vuur/\nJedan od voditelja organizacije je Luc Lauwers koji je do sad je sudjelovao u rezidencijalnim programima u Sarajevu i Novom Sadu.\nNakon kratkog i sadržajnog obilaska"
+   }
+  },
+  "5": {
+   "language": "hr",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is a small-press publication with a low print run covering independent culture and art spaces."
+   },
+   "topics": [
+    "Art & Comics",
+    "Politics & DIY"
+   ],
+   "vibes": [
+    "earnest",
+    "hopeful"
+   ],
+   "origin": {
+    "publisher": "KA-MATRIX – Udruga za društveni razvoj",
+    "collective": "KA-MATRIX",
+    "city": "Karlovac",
+    "country": "Croatia",
+    "year": "",
+    "evidence": [
+     "page 32: 'Izdavač: KA-MATRIX – Udruga za društveni razvoj Jurja Haulika 22 | 47 000 Karlovac'"
+    ]
+   },
+   "facts": [
+    "Page 32: The publisher is KA-MATRIX – Udruga za društveni razvoj based at Jurja Haulika 22, 47 000 Karlovac.",
+    "Page 32: The editor is Manuela Kasunić.",
+    "Page 32: Texts and photographs are by Denis Mikšić.",
+    "Page 32: The print run (naklada) is 100 copies.",
+    "Page 32: It was printed with the financial support of Zaklada “Kultura nova”."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "31": "[Photos showing buildings, ACU, and an anti-fascist sticker: GEEN MENS IS ILLEGAAL! ANTIFASCISTISCHE ACTIE]\nviše nizozemskih lokacija i upoznavanja s akterima tamošnje scene otvara se čitav niz novih kontakata i prilika za kulturnu razmjenu.\nUnatoč velikoj živosti, brojnim lokacijama i vrhunskim uvjetima za rad umjetnici i aktivisti i dalje su pristupačni i zainteresirani za različite oblike kulturne razmjene na međunarodnoj razini, počevši od manjih gostovanja i organiziranja izložbi do rezidencijalne razmjene i rada na većim zajedničkim projektima. Takav odnos i interes za korištenje različitosti, kao i otvorenost za nove ideje i tehnologije, očito su jedan od razloga uspjeha nizozemske kulturne scene.\nZaključujem da nije čudo da brojne organizacije širom svijeta rado sklapaju partnerstva s tamošnjom scenom koja doslovce živi od različitosti",
+    "32": "Izdavač:\nKA-MATRIX – Udruga za društveni razvoj\nJurja Haulika 22 | 47 000 Karlovac\n\nUrednica:\nManuela Kasunić\n\nTekst i fotografije:\nDenis Mikšić\n\nHvala na pomoći:\nDjordje Simic (Nauseahtake, Djoxfutura); Alex Fischer (OT301, Arti et Amicitiae), Marc Koolen (Treehouse, NDSM), Nadia Benchangra (W139), Hananja Venema (Utrecht), Luc Lauwers (Critical Mass)\n\nOblikovanje i priprema za tisak:\nStudio Ratković\n\nTisak:\nTiskara & Copy centar Žalac\n\nNaklada:\n100 primjeraka\n\n[Logo: Zaklada Kultura Nova]\n[Logo: ka-matrix.]\n\nOva publikacija je tiskana uz financijsku podršku Zaklade “Kultura nova”. Mišljenja izražena u ovoj publikaciji odražavaju isključivo mišljenja autora i ne izražavaju nužno stajalište Zaklade “Kultura nova”."
+   }
+  }
+ },
+ "synthesis": {
+  "is_zine": {
+   "verdict": "zine",
+   "reason": "This is a small-press publication documenting a study visit to independent art spaces in Amsterdam and Utrecht."
+  },
+  "topics": [
+   "Art & Comics",
+   "Politics & DIY"
+  ],
+  "vibes": [
+   "earnest",
+   "gritty"
+  ],
+  "origin": {
+   "publisher": "KA-MATRIX – Udruga za društveni razvoj",
+   "collective": "KA-MATRIX",
+   "city": "Karlovac",
+   "country": "",
+   "year": "2016"
+  },
+  "original_language": "hr",
+  "description_en": "A brochure and fanzine documenting a study visit to independent art spaces and artist meetings in Amsterdam and Utrecht.",
+  "about_en": "Published in Karlovac in 2016 by KA-MATRIX with a print run of 100 copies, this zine documents a study visit to independent art centers in Amsterdam and Utrecht. Written and photographed by Denis Mikšić and edited by Manuela Kasunić, it explores DIY art spaces like W139 and OT301. It captures the creative and community-driven spirit of Dutch independent cultural scenes.",
+  "description_original": "Brošura i fanzin koji dokumentiraju studijski posjet nezavisnim umjetničkim prostorima i susretima s umjetnicima u Amsterdamu i Utrechtu.",
+  "about_original": "Objavljen u Karlovcu 2016. godine u nakladi od 100 primjeraka od strane udruge KA-MATRIX, ovaj fanzin dokumentira studijski posjet nezavisnim umjetničkim centrima u Amsterdamu i Utrechtu. Tekstove i fotografije pripremio je Denis Mikšić, a urednica je Manuela Kasunić. Publikacija istražuje DIY umjetničke prostore poput W139 i OT301 te prikazuje duh i način rada nizozemske nezavisne kulturne scene.",
+  "ungrounded_dropped": [
+   "country='Croatia'"
+  ]
+ },
+ "translations": {
+  "en": {
+   "texts": {
+    "1": "URBAN ART NOW\nAmsterdam, October 2016.",
+    "2": "In mid-October 2016, with the support of the Kultura Nova Foundation, KA-MATRIX organized a study trip to Amsterdam and Utrecht to establish new contacts with several Dutch artists, managers of independent art spaces, and cultural producers, as well as to jointly plan future collaborations and cultural exchanges with domestic organizations.\nAside from meetings with activity organizers, center managers in Amsterdam (W139, OT301, NDSM, Arti et Amicitiae) and Utrecht (De Pionier - Critical Mass), and multimedia artists, the trip was yet another opportunity to get acquainted with the methods of work, financing, management, and programming of activities and spaces, as well as the aesthetic, technical, and socially engaged approach to work.\nAmsterdam is one of the world's most significant cultural centers. This is confirmed by the fact that around ten percent of nearly nine hundred thousand inhabitants work in culture, ranging from public institutions, city offices, and commercial cultural operations to autonomous cultural centers. Therefore, it is not hard to imagine that multiple diverse cultural events happen daily, regardless of the form of cultural production, genre, or aesthetics. Even a superficial search of numerous web portals opens up plenty of possibilities for reflection, but the desire to find centers whose work (not to mention finances) can somehow be compared and \"mirrored\" in Croatia makes the search somewhat difficult.\nFortunately, Amsterdam offers so many possibilities that, despite the long legacy of the independent cultural scene and the high professionalism of independent operations, spaces and artists can be found whose activities can conditionally be imagined in a domestic context.",
+    "3": "TRIP SUMMARY:\n2 planes\n2 ferries\n3 trains\n<spaces>\nW139\nNDSM\nCritical Mass / De Pionier\nArti et Amicitiae\nOT301\n5 days\n2200 km\n<artists>\nAlex Fischer\nMarc Koolen\nDjordje Simic / Djoxfutura\nNadia Benchangra\nVladimir Hristov\nBert Jacobs\nTabe Hemmes\nMarcel van den Berg\n2 cities\n3 exhibitions\n<calendar>\n12.10. W139 - Als het zwart is heb je nog 5 minuta\n12.10. Djoxfutura a.k.a. Djordje Simic\n13.10. NDSM - Marc Koolen\n13.10. Vladimir Hristov\n14.10. Critical Mass (Utrecht)\n15.10. W139 - Nadia Benchangra\n15.10. OT301 - Alex Fischer\n15.10. Arti et Amicitiae - Boogie Woogie Rhythm Section\n5 spaces\n7 artists",
+    "4": "W139\nWarmoesstraat 139\n1012 JB Amsterdam\nNetherlands\nN 52° 22' 25.31\"\nE 4° 53' 45.61\"\nPLACE FOR CONTEMPORARY ART",
+    "5": "[Photograph of the entrance of W139 with street art and posters]",
+    "6": "A tour of Amsterdam's independent cultural centers is good to start at W139, especially if one arrives in Amsterdam by train. The space is located about a 10-minute walk from Centraal Station and is situated in one of the most tourist-heavy streets, Warmoesstraat, not far from the world-famous Dam Square. In early October 2016, an exhibition / installation by ten local artists titled Als het zwart is heb je nog 5 minuta opened here.\nAt the entrance, guests are greeted by Tabe Hemmes, one of the artists from the group that spent about ten days setting up the exhibition inside the gallery space. Besides tending the entrance, Tabe draws small works on the spot, covering the entire lobby.\nIn the central part, an installation has been set up – a kitchen made of recycled materials, wood, old kitchen utensils, and dishware that the collective members gathered from various sources, from flea markets to donations from friends. At the closing party, which will also mark the end of the exhibition, parts of the installation will be distributed to visitors. An interesting feature of the installation is that the entire \"kitchen\" is used: a member of the art group, Marcel van den Berg, prepares a wok for his crew and hungry visitors. The third member of the on-duty team, Bert Jacobs, is mostly in charge of procuring ingredients for the dinner as part of the exhibition and giving information to visitors during the day. Part of the exhibits also consists of a large installation dismantled into small parts right before the opening, placed in envelopes that visitors can take away.",
+    "7": "[photo collage of art installations and gallery spaces]",
+    "8": "[photo collage of art installations and gallery spaces]",
+    "9": "W139 is focused exclusively on the independent scene, conceptual installations, and exhibitions by non-commercial authors, and as such it has survived for many years right in the center of Amsterdam, not far from the main station and Dam Square, an unmissable spot on all tourist tours.\nThe space is best introduced by Nadia Benchangra, the manager of the gallery and art center: - W139 was launched back in 1979 by artists dissatisfied with the situation in Amsterdam, where only commercial artists or well-known \"stars\" of the cultural scene could exhibit in museums and galleries. A group of artists squatted the space of an old theater and started doing their own exhibitions there, setting up installations while organizing punk concerts on the weekends. Young artists created a space where artists could engage in research and creation of their works without interference. After years of operating as a squat, during the 1990s the managers of W139 bought the building under favorable terms from the city authorities.\n\nToday, independent artists and collectives have a place here where they make and present their own concepts, unhindered by the spatial and technical limitations that conventional gallery spaces have.\nAlthough the concept hasn't changed, the managers themselves note the growth of the space from an anti-establishment art squat into a highly professional out-of-institution platform for contemporary art. Today's W139 program encompasses the work of Dutch and international",
+    "10": "artists who develop new, site-specific art here. Despite all technical conditions, the space has not lost that charm and freedom from the late 1970s.\nThe street where it is located, Warmoesstraat, is one of the most visited by tourists because this is precisely where the \"red light district\" and \"coffee shops\" zone begins, so local authorities look favorably on the \"alternative\" art offering which, at least at this address, diverts tourists from the \"usual route\" through the center of Amsterdam, while also giving young artists the opportunity to design their own concepts. W139 fully contributes to the image of the city as one of the world's most important art centers.\nAside from the aforementioned, there are several other spaces preparing exhibitions and installations. One of the most famous is the former shipyard complex NDSM, OT301, the clubs Radion, OCCII, Plantage...\n[photos of a bar interior and menu signs with prices]",
+    "11": "[photo collage of art installations and gallery spaces, including a photo of two men]",
+    "12": "NDSM\nTt. Neveritaweg 61\n1033 WB Amsterdam\nNetherlands\n\nN 52° 23' 55.98\"\nE 4° 53' 32.18\"\n\nNEW CULTURAL\nCENTER OF AMSTERDAM",
+    "19": "[photo of Djordje Simic]\nAnother artist who deserves to be introduced is Djordje Simic from Amsterdam. Djordje is probably best known to members of many domestic bands given that he often helps musical acts from these regions with booking concerts and organizing parts of European tours in the Netherlands. Last year in Croatia, he performed with his band Nauseahtake, in which he is in charge of programming, electronics, samples, and visualizations.\n\nBesides music, he also engages in other art forms, notably his visual work created under the pseudonym Djoxfutura (facebook.com/djoxfutura ). In his work, he combines different styles, techniques, and media, and most of his pieces consist of surreal characters from altered states of consciousness.\nBesides canvas, he uses recycled materials as a working medium, and he prints his creations on matrices as authorial works or for the promotion of his own and other Dutch bands.\n[two surreal drawings by Djoxfutura]",
+    "20": "ALEX FISCHER\nFEAT. OT301\n\nOvertoom 301\n1054 HW Amsterdam\nNetherlands\n\nN 52° 21' 36.33\"\nE 4° 51' 56.44\"\n\nCHAINSAW,\nCHISEL AND ROCKETS\n[photo of a large carved wooden rocket]\n[photo of a person working on the ground]\n[photo of a tree trunk with a soccer ball embedded]",
+    "21": "Alongside W139, there is another location, the social-cultural center OT301, located further south, not far from Leidseplein, on Overtoom street at address 301.\n\nThe history of OT is similar to W139; the building was originally squatted before being bought out under favorable terms. Today, the tenants, 24 of them, are paying off a bank loan.\n\nContemporary artist and activist Alex Fischer deals with woodwork, among other things – he has traveled almost the entire world making unusual, sometimes entertaining, but also critical sculptures with his chainsaw and chisel. Among his more notable works are the \"African rocket\" he made in Kenya for the Nairobi National Museum and VLS-1, a wooden rocket made in Sao Paulo. His latest \"rocket\" project was made as a reaction to the downing of the Dutch plane over Ukraine in 2014.\n\nAlongside his woodwork, Alex has been making and exhibiting his graphite copies of metal manhole covers worldwide for almost twenty years. It was precisely the manhole covers that were the reason for meeting this unique multitasking artist.\nAlex's concept set up a few years ago at W139, where he covered the walls with an exhibition of manhole cover rubbings collected during his travels, has been well noted.",
+    "22": "ARTI ET\nAMICITIAE\n\nRokin 112\n1012 LB Amsterdam\nNetherlands\n\nN 52° 22' 8.01\"\nE 4° 53' 30.16\"\n\nINDEPENDENT GALLERY\nFOUNDED IN THE 19TH CENTURY",
+    "23": "[photo of geometric wall paintings in a corner]",
+    "24": "Arti et Amicitiae is the next interesting independent gallery we visited. It was founded back in 1836 and is located at Rokin 112.\nFrom the outside, it resembles a classic gallery, museum, music school, or library, and this impression is reinforced by the staircase as the visitor ascends toward the exhibition space. An interesting feature of this building is the fact that Arti is the only gallery in Amsterdam with natural light – the ceiling is made entirely of milk glass, creating a magnificent atmosphere.\nIn Artić, an exhibition of the art collective Rhythm Section, with whom Alex occasionally collaborates, had just opened. Most of the large-format works were directly drawn or made on the walls, smaller formats were placed opposite, while a video installation was set up in a smaller, darkened room.\n[photo of gallery interior with artworks]\n[photo of gallery exterior with people outside]\n[photo of framed works on white wall]",
+    "25": "[photo collage showing various art installations and gallery interiors]",
+    "26": "DE PIONIER\n/ CRITICAL\nMASS\nGrebbeberglaan 15\n3527 VX Utrecht\nNetherlands\nN 52° 4' 45.37\"\nE 5° 5' 53.68\"\nTECHNICAL SCHOOL CONVERTED INTO A\nCREATIVE-SOCIAL-CULTURAL HUB",
+    "27": "[photo of the building exterior with DE PIONIER signage]",
+    "28": "Besides Amsterdam, other cities in the Netherlands also have an exceptionally developed socio-cultural scene, excellently equipped infrastructure, and numerous organizations. One of the more interesting cities is Utrecht, located half an hour's train ride from Amsterdam. This student city is often called \"Amsterdam without tourists,\" which means there is no such crowd on the streets, and mostly Dutch is heard in the center.\nDe Pionier is a former technical school building converted into a creative-social-cultural hub housing numerous organizations and start-ups from Utrecht, ranging from small architectural offices, independent video productions, to organizations working with children and youth, immigrants, and the like.\nOne of the organizations based in De Pionier is Critical Mass. Their activities are focused on the prevention of violent behavior, intolerance, and bullying. To reach their users more easily and encourage them",
+    "29": "[photo collage of interior workspaces and meetings]",
+    "30": "to participate, they use new technologies and contemporary art practices. Most of their actions are based on a combination of recycling shipping containers (!!!) and other industrial materials with computer interactive equipment and socially engaged work. The largest project they do in cooperation with elementary schools, VRIEND&VIJAND, consists of mobile shipping containers converted into five separate rooms where participants / viewers face the traumas of peer violence and the non-acceptance of differences, behaviors frequently faced by \"the different ones\".\nAnother multimedia project, ONDER SPANNING, deals with the legacy of World War II and the reasons and social climate prior to its start. ---> http://www.criticalmass.nl/portfolio-item/onder-spanning/\nA third project, Kind onder Vuur, is a mobile installation in the shape of a red cross also intended for elementary school students ... ---> http://www.criticalmass.nl/portfolio-item/kind-onder-vuur/\nOne of the organization's managers is Luc Lauwers, who has so far participated in residency programs in Sarajevo and Novi Sad.\nAfter a short and substantive tour",
+    "31": "[Photos showing buildings, ACU, and an anti-fascist sticker: GEEN MENS IS ILLEGAAL! ANTIFASCISTISCHE ACTIE]\nof multiple Dutch locations and meeting the actors of the local scene, a whole series of new contacts and opportunities for cultural exchange opens up.\nDespite the great vibrancy, numerous locations, and top-notch working conditions, artists and activists remain approachable and interested in various forms of cultural exchange at an international level, starting from smaller guest appearances and organizing exhibitions to residency exchanges and working on larger joint projects. Such an attitude and interest in utilizing diversity, as well as openness to new ideas and technologies, are obviously one of the reasons for the success of the Dutch cultural scene.\nI conclude that it is no wonder numerous organizations worldwide gladly partner with the local scene, which literally lives off diversity",
+    "32": "Publisher:\nKA-MATRIX – Association for Social Development\nJurja Haulika 22 | 47 000 Karlovac\n\nEditor:\nManuela Kasunić\n\nText and photographs:\nDenis Mikšić\n\nThanks for help:\nDjordje Simic (Nauseahtake, Djoxfutura); Alex Fischer (OT301, Arti et Amicitiae), Marc Koolen (Treehouse, NDSM), Nadia Benchangra (W139), Hananja Venema (Utrecht), Luc Lauwers (Critical Mass)\n\nDesign and prepress:\nStudio Ratković\n\nPrinting:\nPrinting office & Copy center Žalac\n\nCirculation:\n100 copies\n\n[Logo: Kultura Nova Foundation]\n[Logo: ka-matrix.]\n\nThis publication was printed with the financial support of the “Kultura nova” Foundation. Opinions expressed in this publication solely reflect the opinions of the author and do not necessarily express the standpoint of the “Kultura nova” Foundation."
+   }
+  },
+  "es": {
+   "texts": {
+    "1": "URBAN ART NOW\nÁmsterdam, octubre de 2016.",
+    "2": "A mediados de octubre de 2016, con el apoyo de la fundación Kultura Nova, KA-MATRIX organizó un viaje de estudio a Ámsterdam y Utrecht con el fin de establecer nuevos contactos con varios artistas neerlandeses, gestores de espacios artísticos independientes y productores culturales, así como planificar conjuntamente futuras colaboraciones e intercambios culturales con organizaciones locales.\nAparte de las reuniones con los organizadores de actividades, los gestores de centros en Ámsterdam (W139, OT301, NDSM, Arti et Amicitiae) y Utrecht (De Pionier - Critical Mass), y artistas multimedia, el viaje fue otra oportunidad más para familiarizarse con los métodos de trabajo, financiación, gestión y programación de actividades y espacios, así como con el enfoque estético, técnico y socialmente comprometido del trabajo.\nÁmsterdam es uno de los centros culturales más importantes del mundo. Esto lo confirma el hecho de que alrededor del diez por ciento de los casi novecientos mil habitantes trabajan en la cultura, desde instituciones públicas, oficinas municipales y plantas culturales comerciales hasta centros culturales autónomos. Por lo tanto, no es difícil imaginar que cada día suceden múltiples contenidos culturales diferentes, sin importar de qué tipo de producción cultural, género o estética se trate. Incluso una búsqueda superficial en los numerosos portales web abre muchas posibilidades de reflexión, pero el deseo de encontrar centros cuyo trabajo (por no hablar de las finanzas) pueda de algún modo compararse y \"replicarse\" en Croacia dificulta un poco la búsqueda.\nAfortunadamente, Ámsterdam ofrece tantas posibilidades que, a pesar de la larga herencia de la escena cultural independiente y el alto profesionalismo de las plantas independientes, se pueden encontrar espacios y artistas cuya actividad puede imaginarse condicionalmente en un contexto local.",
+    "3": "RESUMEN DEL VIAJE:\n2 aviones\n2 ferris\n3 trenes\n<espacios>\nW139\nNDSM\nCritical Mass / De Pionier\nArti et Amicitiae\nOT301\n5 días\n2200 km\n<artistas>\nAlex Fischer\nMarc Koolen\nDjordje Simic / Djoxfutura\nNadia Benchangra\nVladimir Hristov\nBert Jacobs\nTabe Hemmes\nMarcel van den Berg\n2 ciudades\n3 exposiciones\n<calendario>\n12.10. W139 - Als het zwart is heb je nog 5 minuta\n12.10. Djoxfutura a.k.a. Djordje Simic\n13.10. NDSM - Marc Koolen\n13.10. Vladimir Hristov\n14.10. Critical Mass (Utrecht)\n15.10. W139 - Nadia Benchangra\n15.10. OT301 - Alex Fischer\n15.10. Arti et Amicitiae - Boogie Woogie Rhythm Section\n5 espacios\n7 artistas",
+    "4": "W139\nWarmoesstraat 139\n1012 JB Ámsterdam\nPaíses Bajos\nN 52° 22' 25.31\"\nE 4° 53' 45.61\"\nLUGAR PARA EL ARTE CONTEMPORÁNEO",
+    "5": "[Fotografía de la entrada de W139 con arte urbano y carteles]",
+    "6": "Un recorrido por los centros culturales independientes de Ámsterdam es bueno comenzarlo en el espacio W139, especialmente si se llega a Ámsterdam en tren. El espacio está a unos 10 minutos a pie de la Estación Central y se encuentra en una de las calles más transitadas por turistas, Warmoesstraat, no lejos de la mundialmente famosa plaza Dam. A principios de octubre de 2016 se inauguró allí una exposición/instalación de diez artistas locales titulada Als het zwart is heb je nog 5 minuta.\nA la entrada, los invitados son recibidos por Tabe Hemmes, uno de los artistas del grupo que pasó unos diez días montando la exposición dentro del espacio de la galería. Aparte de hacer guardia en la entrada, Tabe dibuja pequeñas obras en el acto con las que cubre todo el vestíbulo.\nEn la parte central se ha montado una instalación: una cocina hecha de materiales reciclados, madera, utensilios de cocina viejos y vajilla que los miembros del colectivo reunieron de diversas fuentes, desde mercadillos hasta donaciones de amigos. En la fiesta de clausura, que también será el cierre de la exposición, partes de la instalación se distribuirán entre los visitantes. Una curiosidad de la instalación es que toda la \"cocina\" se utiliza: un miembro del grupo artístico, Marcel van den Berg, prepara un wok para su equipo y los visitantes hambrientos. El tercer miembro del equipo de guardia, Bert Jacobs, se encarga principalmente durante el día de la compra de ingredientes para la cena dentro del marco de la exposición y de dar información a los visitantes. Parte de las exposiciones también consiste en una gran instalación desmontada antes de la inauguración en pequeñas piezas, que se encuentran en sobres y que los visitantes pueden llevarse.",
+    "7": "[collage de fotos de instalaciones artísticas y espacios de galerías]",
+    "8": "[collage de fotos de instalaciones artísticas y espacios de galerías]",
+    "9": "W139 está enfocado exclusivamente en la escena independiente, las instalaciones conceptuales y las exposiciones de autores no comerciales, y como tal sobrevive desde hace muchos años en pleno centro de Ámsterdam, no lejos de la estación principal y la plaza Dam, un punto ineludible de todos los recorridos turísticos.\n\nEl espacio será presentado de la mejor manera por Nadia Benchangra, gestora de la galería y del centro artístico: - W139 fue puesto en marcha allá por 1979 por artistas descontentos con la situación en Ámsterdam, donde en los museos y galerías solo podían exponer los artistas comerciales, es decir, las \"estrellas\" conocidas de la escena cultural. Un grupo de artistas okupo el espacio de un teatro viejo y comenzó a hacer allí sus propias exposiciones, montar instalaciones mientras los fines de semana se organizaban conciertos de punk. Los jóvenes artistas crearon un espacio donde los artistas pueden dedicarse a investigar y crear sus obras sin interrupciones. Tras años de funcionar como okupa, durante los años 90 los gestores de W139 compran el edificio en condiciones favorables a las autoridades de la ciudad.\n\nHoy en día, los artistas independientes y colectivos tienen aquí un lugar donde elaboran y presentan sus propios conceptos sin las limitaciones espaciales y técnicas que tienen los espacios de galerías convencionales.\nAunque el concepto no ha cambiado, los propios gestores señalan el crecimiento del espacio desde una okupa de arte anti-establishment hasta una plataforma extrainstitucional de alta profesionalidad para el arte contemporáneo. El programa del W139 actual abarca el trabajo de artistas neerlandeses e internacionales",
+    "10": "que desarrollan aquí un arte nuevo, específico del lugar. A pesar de todas las condiciones técnicas, el espacio no ha perdido ese encanto y libertad de finales de los años 70.\nLa calle en la que se encuentra, Warmoesstraat, es una de las más visitadas por los turistas porque justo ahí comienza la zona del \"barrio rojo\" y de los \"coffee shops\", por lo que las autoridades locales ven con agrado la oferta artística \"alternativa\" que, al menos en esta dirección, desvía a los turistas de la \"ruta habitual\" por el centro de Ámsterdam, y además da la oportunidad a los jóvenes artistas de idear sus propios conceptos. W139 contribuye plenamente a la imagen de la ciudad como uno de los centros artísticos más importantes del mundo.\nAparte de lo mencionado, hay otros cuantos espacios que preparan exposiciones e instalaciones. Uno de los más conocidos es el complejo del antiguo astillero NDSM, OT301, los clubes Radion, OCCII, Plantage...\n[fotos del interior de un bar y carteles de menú con precios]",
+    "11": "[collage de fotos de instalaciones artísticas y espacios de galerías, incluida una foto de dos hombres]",
+    "12": "NDSM\nTt. Neveritaweg 61\n1033 WB Ámsterdam\nPaíses Bajos\n\nN 52° 23' 55.98\"\nE 4° 53' 32.18\"\n\nNUEVO CENTRO CULTURAL\nDE ÁMSTERDAM",
+    "19": "[foto de Djordje Simic]\nOtro artista que vale la pena presentar es Djordje Simic de Ámsterdam. Djordje es probablemente muy conocido por los miembros de muchas bandas locales, dado que a menudo ayuda a grupos musicales de estas regiones a reservar conciertos y organizar parte de las giras europeas en los Países Bajos. El año pasado en Croacia actuó con su banda Nauseahtake, en la que se encarga de la programación, la electrónica, los samples y las visualizaciones.\n\nAdemás de la música, también se dedica a otras formas de arte, entre las que destaca su trabajo plástico que crea bajo el seudónimo de Djoxfutura (facebook.com/djoxfutura ). En su obra combina diferentes estilos, técnicas y medios, y la mayoría de sus obras están compuestas por personajes surrealistas procedentes de estados alterados de conciencia.\nAdemás del lienzo, utiliza materiales reciclados como medio de trabajo, e imprime sus creaciones en matrices como obras de autor o para la promoción de su propia banda y de otros grupos neerlandeses.\n[dos dibujos surrealistas de Djoxfutura]",
+    "20": "ALEX FISCHER\nFEAT. OT301\n\nOvertoom 301\n1054 HW Ámsterdam\nPaíses Bajos\n\nN 52° 21' 36.33\"\nE 4° 51' 56.44\"\n\nMOTOSIERRA,\nCINCEL Y COHETES\n[foto de un gran cohete de madera tallada]\n[foto de una persona trabajando en el suelo]\n[foto de un tronco de árbol con un balón de fútbol incrustado]",
+    "21": "Además del W139, hay otra ubicación, el centro socio-cultural OT301, situado más al sur, no lejos de Leidseplein, en la calle Overtoom, en el número 301.\n\nLa historia de OT es similar a la del W139; el edificio fue okupado originalmente para ser comprado más tarde en condiciones favorables. Hoy en día, los inquilinos, 24 de ellos, pagan el préstamo al banco.\n\nEl artista contemporáneo y activista Alex Fischer se dedica, entre otras cosas, al trabajo en madera: ha recorrido casi todo el mundo haciendo esculturas inusuales, a veces divertidas pero también críticas, con su motosierra y su cincel. Entre sus obras más destacadas se encuentran el \"cohete africano\" que hizo en Kenia para el Museo Nacional de Nairobi y el VLS-1, un cohete de madera hecho en São Paulo. Su último proyecto de \"cohetes\" se hizo como reacción al derribo del avión neerlandés sobre Ucrania en 2014.\n\nAdemás de trabajar la madera, Alex lleva casi veinte años fabricando y exponiendo sus copias en grafito de tapas de alcantarilla de metal en todo el mundo. Precisamente las tapas de alcantarilla fueron el motivo de la reunión con este artista multitarea único.\nEs muy recordado el concepto de Alex presentado hace unos años en W139, donde cubrió las paredes con una exposición de calcos de tapas de alcantarilla que había recogido en sus viajes.",
+    "22": "ARTI ET\nAMICITIAE\n\nRokin 112\n1012 LB Ámsterdam\nPaíses Bajos\n\nN 52° 22' 8.01\"\nE 4° 53' 30.16\"\n\nGALERÍA INDEPENDIENTE\nFUNDADA EN EL SIGLO XIX",
+    "23": "[foto de pinturas murales geométricas en una esquina]",
+    "24": "Arti et Amicitiae es la siguiente galería independiente interesante que visitamos. Fue fundada allá por 1836 y se encuentra en Rokin 112.\nPor fuera se parece a una galería clásica, museo, escuela de música o biblioteca, y tal impresión se ve reforzada por la escalera por la que el visitante asciende hacia el espacio expositivo. La curiosidad de este edificio es el hecho de que Arti es la única galería en Ámsterdam con luz natural: el techo está hecho íntegramente de vidrio opalino, lo que brinda una atmósfera magnífica.\nEn Artić se acababa de inaugurar la exposición del colectivo artístico Rhythm Section, con el que Alex colabora a veces. La mayoría de las obras de gran formato están dibujadas o realizadas directamente en las paredes, los formatos más pequeños se colocaron enfrente, mientras que en una sala más pequeña y oscura se instaló una instalación de vídeo.\n[foto del interior de la galería con obras de arte]\n[foto del exterior de la galería con gente fuera]\n[foto de obras enmarcadas en una pared blanca]",
+    "25": "[collage de fotos que muestra varias instalaciones artísticas e interiores de galerías]",
+    "26": "DE PIONIER\n/ CRITICAL\nMASS\nGrebbeberglaan 15\n3527 VX Utrecht\nPaíses Bajos\nN 52° 4' 45.37\"\nE 5° 5' 53.68\"\nESCUELA TÉCNICA CONVERTIDA EN UN\nHUB CREATIVO-SOCIAL-CULTURAL",
+    "27": "[foto del exterior del edificio con el cartel de DE PIONIER]",
+    "28": "Además de Ámsterdam, otras ciudades de los Países Bajos también tienen una escena sociocultural sumamente desarrollada, una infraestructura excelentemente equipada y numerosas organizaciones. Una de las ciudades más interesantes es Utrecht, situada a media hora en tren desde Ámsterdam. Esta ciudad universitaria suele ser llamada \"Ámsterdam sin turistas\", lo que indica que no hay tanta aglomeración en las calles, y en el centro se escucha principalmente el idioma neerlandés.\nDe Pionier es el edificio de una antigua escuela técnica convertido en un hub creativo-social-cultural que alberga numerosas organizaciones y start-ups de Utrecht, desde pequeñas oficinas de arquitectura, producciones de vídeo independientes, hasta organizaciones que trabajan con niños y jóvenes, inmigrantes y similares.\nUna de las organizaciones que tienen su lugar en De Pionier es Critical Mass. Sus actividades están orientadas a la prevención de conductas violentas, intolerancia y acoso escolar (bullying). Para llegar más fácilmente a sus usuarios y fomentar su participación,",
+    "29": "[collage de fotos de espacios de trabajo interiores y reuniones]",
+    "30": "utilizan nuevas tecnologías y prácticas artísticas contemporáneas. La mayoría de las acciones se basan en una combinación de reciclaje de contenedores marítimos (!!!) y otros materiales industriales con equipos informáticos interactivos y trabajo socialmente comprometido. El proyecto más grande que realizan en cooperación con escuelas primarias, VRIEND&VIJAND, consiste en contenedores marítimos móviles que han sido reacondicionados en cinco habitaciones separadas donde los participantes/espectadores se enfrentan a los traumas de la violencia entre pares y la no aceptación de las diferencias, comportamientos a los que a menudo se enfrentan \"los diferentes\".\nOtro proyecto multimedia, ONDER SPANNING, trata sobre el legado de la Segunda Guerra Mundial y las razones y el clima social antes de su inicio. ---> http://www.criticalmass.nl/portfolio-item/onder-spanning/\nEl tercer proyecto, Kind onder Vuur, es una instalación móvil en forma de cruz roja destinada también a estudiantes de primaria... ---> http://www.criticalmass.nl/portfolio-item/kind-onder-vuur/\nUno de los gestores de la organización es Luc Lauwers, quien hasta ahora ha participado en programas de residencia en Sarajevo y Novi Sad.\nTras un breve y sustantivo recorrido",
+    "31": "[Fotos que muestran edificios, ACU y una pegatina antifascista: GEEN MENS IS ILLEGAAL! ANTIFASCISTISCHE ACTIE]\npor múltiples ubicaciones neerlandesas y la familiarización con los actores de la escena local, se abre toda una serie de nuevos contactos y oportunidades para el intercambio cultural.\nA pesar de la gran vitalidad, las numerosas ubicaciones y las excelentes condiciones de trabajo, los artistas y activistas siguen siendo accesibles e interesados en diversas formas de intercambio cultural a escala internacional, desde pequeñas visitas y organización de exposiciones hasta el intercambio en residencias y el trabajo en proyectos conjuntos más grandes. Tal actitud e interés en utilizar la diversidad, así como la apertura a nuevas ideas y tecnologías, son evidentemente una de las razones del éxito de la escena cultural neerlandesa.\nConcluyo que no es de extrañar que numerosas organizaciones de todo el mundo se asocien con mucho gusto con la escena local, que vive literalmente de la diversidad",
+    "32": "Editor:\nKA-MATRIX – Asociación para el Desarrollo Social\nJurja Haulika 22 | 47 000 Karlovac\n\nDirectora:\nManuela Kasunić\n\nTexto y fotografías:\nDenis Mikšić\n\nAgradecimientos por la ayuda:\nDjordje Simic (Nauseahtake, Djoxfutura); Alex Fischer (OT301, Arti et Amicitiae), Marc Koolen (Treehouse, NDSM), Nadia Benchangra (W139), Hananja Venema (Utrecht), Luc Lauwers (Critical Mass)\n\nDiseño y preparación para impresión:\nStudio Ratković\n\nImpresión:\nTiskara & Copy centar Žalac\n\nTirada:\n100 ejemplares\n\n[Logotipo: Fundación Kultura Nova]\n[Logotipo: ka-matrix.]\n\nEsta publicación ha sido impresa con el apoyo financiero de la Fundación “Kultura nova”. Las opiniones expresadas en esta publicación reflejan exclusivamente las opiniones del autor y no expresan necesariamente el punto de vista de la Fundación “Kultura nova”."
+   }
+  },
+  "pt": {
+   "texts": {
+    "1": "URBAN ART NOW\nAmesterdão, outubro de 2016.",
+    "2": "Em meados de outubro de 2016, com o apoio da fundação Kultura Nova, a KA-MATRIX organizou uma viagem de estudo a Amesterdão e Utrecht com o objetivo de estabelecer novos contactos com vários artistas neerlandeses, diretores de espaços artísticos independentes e produtores culturais, bem como planear conjuntamente futuras colaborações e intercâmbios culturais com organizações locais.\nAlém de reuniões com os organizadores de atividades, diretores de centros em Amesterdão (W139, OT301, NDSM, Arti et Amicitiae) e Utrecht (De Pionier - Critical Mass), e artistas multimédia, a viagem foi mais uma oportunidade para conhecer os métodos de trabalho, financiamento, gestão e programação de atividades e espaços, bem como a abordagem estética, técnica e socialmente empenhada ao trabalho.\nAmesterdão é um dos centros culturais mais importantes do mundo. Tal é confirmado pelo facto de cerca de dez por cento dos quase novecentos mil habitantes trabalharem na cultura, desde instituições públicas, serviços municipais e empresas culturais comerciais até centros culturais autónomos. Por conseguinte, não é difícil imaginar que aconteçam diariamente vários conteúdos culturais diferentes, independentemente do tipo de produção cultural, género ou estética em causa. Mesmo uma pesquisa superficial em vários portais web abre muitas possibilidades de reflexão, mas o desejo de encontrar centros cujo trabalho (para não falar das finanças) possa de certa forma ser comparado e \"replicado\" na Croácia dificulta um pouco a busca.\nFelizmente, Amesterdão oferece tantas possibilidades que, independentemente do longo legado da cena cultural independente e do elevado profissionalismo das estruturas independentes, é possível encontrar espaços e artistas cuja atividade pode condicionalmente ser imaginada num contexto local.",
+    "3": "RESUMO DA VIAGEM:\n2 aviões\n2 ferries\n3 comboios\n<espaços>\nW139\nNDSM\nCritical Mass / De Pionier\nArti et Amicitiae\nOT301\n5 dias\n2200 km\n<artistas>\nAlex Fischer\nMarc Koolen\nDjordje Simic / Djoxfutura\nNadia Benchangra\nVladimir Hristov\nBert Jacobs\nTabe Hemmes\nMarcel van den Berg\n2 cidades\n3 exposições\n<calendário>\n12.10. W139 - Als het zwart is heb je nog 5 minuta\n12.10. Djoxfutura a.k.a. Djordje Simic\n13.10. NDSM - Marc Koolen\n13.10. Vladimir Hristov\n14.10. Critical Mass (Utrecht)\n15.10. W139 - Nadia Benchangra\n15.10. OT301 - Alex Fischer\n15.10. Arti et Amicitiae - Boogie Woogie Rhythm Section\n5 espaços\n7 artistas",
+    "4": "W139\nWarmoesstraat 139\n1012 JB Amesterdão\nPaíses Baixos\nN 52° 22' 25.31\"\nE 4° 53' 45.61\"\nESPAÇO PARA A ARTE CONTEMPORÂNEA",
+    "5": "[Fotografia da entrada do W139 com arte urbana e cartazes]",
+    "6": "Uma visita aos centros culturais independentes de Amesterdão é bom começar pelo espaço W139, especialmente se se chegar a Amesterdão de comboio. O espaço fica a cerca de 10 minutos a pé da Centraal Station e situa-se numa das ruas mais movimentadas por turistas, a Warmoesstraat, não muito longe da mundialmente famosa Praça Dam. No início de outubro de 2016, foi inaugurada aqui uma exposição / instalação de dez artistas locais intitulada Als het zwart is heb je nog 5 minuta.\nÀ entrada, os convidados são recebidos por Tabe Hemmes, um dos artistas do grupo que passou cerca de dez dias a montar a exposição dentro do espaço da galeria. Além de estar de serviço à entrada, Tabe desenha pequenas obras no local com as quais cobre todo o átrio.\nNa parte central foi montada uma instalação - uma cozinha feita de materiais reciclados, madeira, utensílios de cozinha antigos e loiça que os membros do coletivo recolheram de várias fontes, desde feiras da ladra a doações de amigos. Na festa de encerramento, que será também o fim da exposição, partes da instalação serão distribuídas pelos visitantes. Uma curiosidade da instalação é que toda a \"cozinha\" é utilizada: um membro do grupo artístico, Marcel van den Berg, prepara um wok para a sua equipa e visitantes famintos. O terceiro membro da equipa de serviço, Bert Jacobs, encarrega-se principalmente durante o dia da compra de ingredientes para o jantar no âmbito da exposição e de dar informações aos visitantes. Parte das peças expostas consiste também numa grande instalação desmontada antes da inauguração em pequenas partes, que se encontram em envelopes e que os visitantes podem levar.",
+    "7": "[colagem de fotos de instalações artísticas e espaços de galerias]",
+    "8": "[colagem de fotos de instalações artísticas e espaços de galerias]",
+    "9": "O W139 foca-se exclusivamente na cena independente, instalações conceptuais e exposições de autores não comerciais, e como tal sobrevive há longos anos bem no centro de Amesterdão, não muito longe da estação principal e da Praça Dam, um ponto obrigatório de todos os roteiros turísticos.\n\nO espaço será melhor apresentado por Nadia Benchangra, diretora da galeria e do centro artístico: - O W139 foi lançado ainda em 1979 por artistas insatisfeitos com a situação em Amesterdão, onde nos museus e galerias apenas podiam expor artistas comerciais, ou seja, as \"estrelas\" conhecidas da cena cultural. Um grupo de artistas ocupou o espaço de um teatro antigo e começou a fazer aí as suas próprias exposições, a montar instalações enquanto nos fins de semana se organizavam concertos de punk. Os jovens artistas criaram um espaço onde os artistas se podem dedicar a investigar e criar os seus trabalhos sem interferências. Após anos a funcionar como ocupação, durante a década de 1990 os diretores do W139 compraram o edifício em condições favoráveis à autarquia.\n\nHoje, os artistas independentes e coletivos têm aqui um lugar onde produzem e apresentam os seus próprios conceitos, sem as limitações espaciais e técnicas que os espaços de galerias convencionais têm.\nEmbora o conceito não tenha mudado, os próprios diretores apontam o crescimento do espaço de uma ocupação artística anti-establishment para uma plataforma extra-institucional altamente profissional para a arte contemporânea. O programa do atual W139 abrange o trabalho de artistas neerlandeses e internacionais",
+    "10": "que desenvolvem aqui arte nova, específica do local. Apesar de todas as condições técnicas, o espaço não perdeu aquele encanto e liberdade do final dos anos 1970.\nA rua onde se situa, a Warmoesstraat, é uma das mais visitadas por turistas porque é precisamente ali que começa a zona do \"bairro vermelho\" e dos \"coffee shops\", pelo que as autoridades locais olham com agrado para a oferta artística \"alternativa\" que, pelo menos neste endereço, desvia os turistas da \"rota habitual\" pelo centro de Amesterdão, dando além disso a oportunidade aos jovens artistas de conceberem os seus próprios conceitos. O W139 contribui plenamente para a imagem da cidade como um dos centros artísticos mais importantes do mundo.\nAlém do mencionado, existem vários outros espaços que preparam exposições e instalações. Um dos mais conhecidos é o complexo do antigo estaleiro NDSM, o OT301, os clubes Radion, OCCII, Plantage...\n[fotos do interior de um bar e de tabuletas de menu com preços]",
+    "11": "[colagem de fotos de instalações artísticas e espaços de galerias, incluindo uma foto de dois homens]",
+    "12": "NDSM\nTt. Neveritaweg 61\n1033 WB Amesterdão\nPaíses Baixos\n\nN 52° 23' 55.98\"\nE 4° 53' 32.18\"\n\nNOVO CENTRO CULTURAL\nDE AMESTERDÃO",
+    "19": "[foto de Djordje Simic]\nOutro artista que vale a pena apresentar é Djordje Simic, de Amesterdão. Djordje é provavelmente mais conhecido pelos membros de muitas bandas locais, dado que frequentemente ajuda grupos musicais destas regiões a agendar concertos e a organizar parte das digressões europeias nos Países Baixos. No ano passado, atuou na Croácia com a sua banda Nauseahtake, na qual é responsável pela programação, eletrónica, samples e visualizações.\n\nAlém da música, dedica-se a outras formas de arte, destacando-se o seu trabalho plástico criado sob o pseudónimo Djoxfutura (facebook.com/djoxfutura ). No seu trabalho, combina diferentes estilos, técnicas e meios, sendo que a maioria das suas obras é constituída por personagens surrealistas provenientes de estados alterados de consciência.\nAlém da tela, utiliza materiais reciclados como meio de trabalho e imprime as suas criações em matrizes como obras de autor ou para a promoção da sua própria banda e de outros grupos neerlandeses.\n[dois desenhos surrealistas de Djoxfutura]",
+    "20": "ALEX FISCHER\nFEAT. OT301\n\nOvertoom 301\n1054 HW Amesterdão\nPaíses Baixos\n\nN 52° 21' 36.33\"\nE 4° 51' 56.44\"\n\nMOTosserra,\nCINZEL E FOGUETES\n[foto de um grande foguete de madeira entalhada]\n[foto de uma pessoa a trabalhar no chão]\n[foto de um tronco de árvore com uma bola de futebol incrustada]",
+    "21": "A seguir ao W139, há outra localização, o centro sociocultural OT301, situado mais a sul, não muito longe do Leidseplein, na rua Overtoom, no número 301.\n\nA história do OT é semelhante à do W139: o edifício foi inicialmente ocupado para mais tarde ser adquirido em condições favoráveis. Hoje, os inquilinos, 24 no total, pagam o empréstimo ao banco.\n\nO artista contemporâneo e ativista Alex Fischer dedica-se, entre outras coisas, à talha de madeira – percorreu quase todo o mundo fazendo esculturas invulgares, por vezes divertidas mas também críticas, com a sua motosserra e cinzel. Entre os seus trabalhos mais notados estão o \"foguete africano\" que fez no Quénia para o Museu Nacional de Nairóbi e o VLS-1, um foguete de madeira feito em São Paulo. O mais recente projeto de \"foguetes\" foi feito como reação à queda do avião neerlandês sobre a Ucrânia em 2014.\n\nAlém do trabalho em madeira, Alex fabrica e expõe há quase vinte anos as suas cópias em grafite de tampas de saneamento metálicas por todo o mundo. Foram precisamente as tampas de saneamento que motivaram o encontro com este artista polivalente único.\nÉ lembrado o conceito de Alex apresentado há alguns anos no W139, onde cobriu as paredes com uma exposição de decalques de tampas de saneamento recolhidas nas suas viagens.",
+    "22": "ARTI ET\nAMICITIAE\n\nRokin 112\n1012 LB Amesterdão\nPaíses Baixos\nN 52° 22' 8.01\"\nE 4° 53' 30.16\"\n\nGALERIA INDEPENDENTE\nFUNDADA NO SÉCULO XIX",
+    "23": "[foto de pinturas murais geométricas num canto]",
+    "24": "O Arti et Amicitiae é a próxima galeria independente interessante que visitámos. Foi fundado em 1836 e situa-se na Rokin 112.\nPor fora, parece uma galeria clássica, museu, escola de música ou biblioteca, e essa impressão é reforçada pela escadaria pela qual o visitante sobe em direção ao espaço expositivo. A curiosidade deste edifício é o facto de o Arti ser a única galeria em Amesterdão com luz natural – o teto é inteiramente feito de vidro opalino, o que proporciona um ambiente magnífico.\nNo Artić tinha acabado de ser inaugurada a exposição do coletivo artístico Rhythm Section, com o qual o Alex colabora por vezes. A maioria das obras de grande formato foi diretamente desenhada ou feita nas paredes, os formatos mais pequenos foram colocados em frente, enquanto numa sala mais pequena e escura foi montada uma instalação de vídeo.\n[foto do interior da galeria com obras de arte]\n[foto do exterior da galeria com pessoas fora]\n[foto de obras em moldura numa parede branca]",
+    "25": "[colagem de fotos mostrando várias instalações artísticas e interiores de galerias]",
+    "26": "DE PIONIER\n/ CRITICAL\nMASS\nGrebbeberglaan 15\n3527 VX Utrecht\nPaíses Baixos\nN 52° 4' 45.37\"\nE 5° 5' 53.68\"\nESCOLA TÉCNICA CONVERTIDA NUM\nHUB CRIATIVO-SOCIAL-CULTURAL",
+    "27": "[foto do exterior do edifício com a sinalética DE PIONIER]",
+    "28": "Além de Amesterdão, outras cidades nos Países Baixos têm também uma cena sociocultural extremamente desenvolvida, uma infraestrutura excelentemente equipada e inúmeras organizações. Uma das cidades mais interessantes é Utrecht, situada a meia hora de comboio de Amesterdão. Esta cidade estudantil é frequentemente chamada de \"Amesterdão sem turistas\", o que indica que não há a confusão habitual nas ruas e que no centro se ouve principalmente a língua neerlandesa.\nO De Pionier é o edifício de uma antiga escola técnica convertido num hub criativo-social-cultural que acolhe inúmeras organizações e start-ups de Utrecht, desde pequenos gabinetes de arquitetura e produtoras de vídeo independentes até organizações que trabalham com crianças e jovens, imigrantes e afins.\nUma das organizações sediadas no De Pionier é a Critical Mass. As suas atividades centram-se na prevenção de comportamentos violentos, intolerância e bullying. Para chegar mais facilmente aos seus utilizadores e incentivá-los",
+    "29": "[colagem de fotos de espaços de trabalho interiores e reuniões]",
+    "30": "a participar, utilizam novas tecnologias e práticas artísticas contemporâneas. A maioria das ações baseia-se numa combinação de reciclagem de contentores marítimos (!!!) e outros materiais industriais com equipamento informático interativo e trabalho socialmente empenhado. O maior projeto que realizam em cooperação com escolas primárias, o VRIEND&VIJAND, consiste em contentores marítimos móveis que foram transformados em cinco salas separadas onde os participantes/espetadores se confrontam com os traumas da violência entre pares e da não aceitação das diferenças, comportamentos com os quais \"os diferentes\" se deparam frequentemente.\nOutro projeto multimédia, o ONDER SPANNING, lida com o legado da Segunda Guerra Mundial e com as razões e o clima social antes do seu início. ---> http://www.criticalmass.nl/portfolio-item/onder-spanning/\nO terceiro projeto, Kind onder Vuur, é uma instalação móvel em forma de cruz vermelha também destinada a alunos do ensino básico... ---> http://www.criticalmass.nl/portfolio-item/kind-onder-vuur/\nUm dos diretores da organização é Luc Lauwers, que até agora participou em programas de residência em Sarajevo e Novi Sad.\nApós uma visita breve e substancial",
+    "31": "[Fotos que mostram edifícios, o ACU e um autocolante antifascista: GEEN MENS IS ILLEGAAL! ANTIFASCISTISCHE ACTIE]\na vários locais neerlandeses e do contacto com os intervenientes da cena local, abre-se toda uma série de novos contactos e oportunidades para o intercâmbio cultural.\nApesar da grande vivacidade, dos inúmeros locais e das condições de trabalho de excelência, os artistas e ativistas continuam acessíveis e interessados em várias formas de intercâmbio cultural a nível internacional, desde pequenas participações e organização de exposições até intercâmbios de residência e trabalho em projetos conjuntos maiores. Tal atitude e interesse em aproveitar a diversidade, bem como a abertura a novas ideias e tecnologias, são evidentemente uma das razões do sucesso da cena cultural neerlandesa.\nConcluo que não é de estranhar que inúmeras organizações em todo o mundo estabeleçam com todo o gosto parcerias com a cena local, que vive literalmente da diversidade",
+    "32": "Editor:\nKA-MATRIX – Associação para o Desenvolvimento Social\nJurja Haulika 22 | 47 000 Karlovac\n\nDiretora:\nManuela Kasunić\n\nTexto e fotografias:\nDenis Mikšić\n\nAgradecimentos pela ajuda:\nDjordje Simic (Nauseahtake, Djoxfutura); Alex Fischer (OT301, Arti et Amicitiae), Marc Koolen (Treehouse, NDSM), Nadia Benchangra (W139), Hananja Venema (Utrecht), Luc Lauwers (Critical Mass)\n\nDesign e preparação para impressão:\nStudio Ratković\n\nImpressão:\nTiskara & Copy centar Žalac\n\nTiragem:\n100 exemplares\n\n[Logótipo: Fundação Kultura Nova]\n[Logótipo: ka-matrix.]\n\nEsta publicação foi impressa com o apoio financeiro da Fundação “Kultura nova”. As opiniões expressas nesta publicação refletem exclusivamente as opiniões do autor e não expressam necessariamente o ponto de vista da Fundação “Kultura nova”."
+   }
+  },
+  "fr": {
+   "texts": {
+    "1": "URBAN ART NOW\nAmsterdam, octobre 2016.",
+    "2": "KA-MATRIX, avec le soutien de la fondation Kultura Nova, a organisé à la mi-octobre 2016 un voyage d'étude à Amsterdam et Utrecht afin de nouer de nouveaux contacts avec plusieurs artistes néerlandais, des responsables d'espaces artistiques indépendants et des producteurs culturels, et de planifier conjointement de futures collaborations et échanges culturels avec des organisations locales.\nOutre des réunions avec les organisateurs d'activités, les responsables de centres à Amsterdam (W139, OT301, NDSM, Arti et Amicitiae) et Utrecht (De Pionier - Critical Mass), ainsi qu'avec des artistes multimédias, ce déplacement a été une nouvelle occasion de se familiariser avec les méthodes de travail, de financement, de gestion et de programmation des activités et des espaces, ainsi qu'avec l'approche esthétique, technique et engagée du travail.\nAmsterdam est l'un des centres culturels les plus importants au monde. C'est ce que confirme le fait qu'environ dix pour cent des près de neuf cent mille habitants travaillent dans la culture, qu'il s'agisse d'institutions publiques, de bureaux municipaux et d'entreprises culturelles commerciales ou de centres culturels autonomes. Il n'est donc pas difficile d'imaginer qu'une multitude de contenus culturels différents voient le jour chaque jour, quel que soit le type de production culturelle, de genre ou d'esthétique. Même une recherche superficielle sur de nombreux portails web ouvre de nombreuses perspectives de réflexion, mais le désir de trouver des centres dont le travail (sans parler des finances) peut en quelque sorte être comparé et \"transposé\" à la Croatie rend la recherche quelque peu difficile.\nHeureusement, Amsterdam offre tellement de possibilités que, malgré la longue tradition de la scène culturelle indépendante et le haut niveau de professionnalisme des structures indépendantes, il est possible de trouver des espaces et des artistes dont l'activité peut, sous condition, être imaginée dans le contexte national.",
+    "3": "TRIP SUMMARY:\n2 avions\n2 ferries\n3 trains\n<espaces>\nW139\nNDSM\nCritical Mass / De Pionier\nArti et Amicitiae\nOT301\n5 jours\n2200 km\n<artistes>\nAlex Fischer\nMarc Koolen\nDjordje Simic / Djoxfutura\nNadia Benchangra\nVladimir Hristov\nBert Jacobs\nTabe Hemmes\nMarcel van den Berg\n2 villes\n3 expositions\n<calendrier>\n12.10. W139 - Als het zwart is heb je nog 5 minuta\n12.10. Djoxfutura a.k.a. Djordje Simic\n13.10. NDSM - Marc Koolen\n13.10. Vladimir Hristov\n14.10. Critical Mass (Utrecht)\n15.10. W139 - Nadia Benchangra\n15.10. OT301 - Alex Fischer\n15.10. Arti et Amicitiae - Boogie Woogie Rhythm Section\n5 espaces\n7 artistes",
+    "4": "W139\nWarmoesstraat 139\n1012 JB Amsterdam\nNetherlands\nN 52° 22' 25.31\"\nE 4° 53' 45.61\"\nLIEU D'ART CONTEMPORAIN",
+    "5": "[Photograph of the entrance of W139 with street art and posters]",
+    "6": "Il est bon de commencer la visite des centres culturels indépendants d'Amsterdam par le W139, surtout si l'on arrive à Amsterdam en train. L'espace se trouve à une dizaine de minutes à pied de la Centraal Station, dans l'une des rues les plus animées par le tourisme, la Warmoesstraat, non loin de la place Dam, mondialement connue. Début octobre 2016, y a été inaugurée une exposition / installation de dix artistes locaux intitulée Als het zwart is heb je nog 5 minuta.\nÀ l'entrée, les invités sont accueillis par Tabe Hemmes, l'un des artistes du groupe qui a passé une dizaine de jours à installer l'exposition à l'intérieur de la galerie. Outre sa permanence à l'entrée, Tabe dessine sur place de petites œuvres qui recouvrent tout le hall d'entrée.\nDans la partie centrale est installée une œuvre : une cuisine fabriquée à partir de matériaux recyclés, de bois, d'anciens ustensiles de cuisine et de vaisselle que les membres du collectif ont rassemblés de diverses sources, des marchés aux puces aux dons d'amis. Lors de la fête de clôture, qui marquera également la fin de l'exposition, des parties de l'installation seront distribuées aux visiteurs. La particularité de cette installation est que toute la \"cuisine\" est utilisée : un membre du collectif artistique, Marcel van den Berg, prépare un wok pour son équipe et les visiteurs affamés. Le troisième membre de l'équipe de garde, Bert Jacobs, s'occupe principalement pendant la journée de l'approvisionnement en ingrédients pour le dîner dans le cadre de l'exposition et de donner des informations aux visiteurs. Une partie des pièces exposées consiste en une grande installation démontée juste avant l'ouverture en petits morceaux placés dans des enveloppes que les visiteurs peuvent emporter.",
+    "7": "[photo collage of art installations and gallery spaces]",
+    "8": "[photo collage of art installations and gallery spaces]",
+    "9": "Le W139 est exclusivement tourné vers la scène indépendante, les installations conceptuelles et les expositions d'auteurs non commerciaux, et c'est ainsi qu'il survit depuis de nombreuses années en plein centre d'Amsterdam, non loin de la gare centrale et de la place Dam, point de passage incontournable de tous les circuits touristiques.\n\nLe lieu sera au mieux présenté par Nadia Benchangra, responsable de la galerie et du centre d'art : - Le W139 a été lancé dès 1979 par des artistes mécontents de la situation à Amsterdam, où seuls les artistes commerciaux, c'est-à-dire les \"stars\" connues de la scène culturelle, pouvaient exposer dans les musées et les galeries. Un groupe d'artistes a squaté les locaux d'un ancien théâtre et a commencé à y organiser ses propres expositions, à y installer des œuvres tandis que des concerts punk étaient organisés le week-end. Les jeunes artistes ont créé un espace où les artistes peuvent se consacrer sans entrave à la recherche et à la création de leurs œuvres. Après des années de fonctionnement comme squat, dans les années 1990, les responsables du W139 ont racheté le bâtiment à des conditions avantageuses auprès des autorités municipales.\n\nAujourd'hui, les artistes indépendants et les collectifs y disposent d'un endroit pour fabriquer et présenter leurs propres concepts, libérés des contraintes spatiales et techniques inhérentes aux espaces de galerie conventionnels.\nBien que le concept n'ait pas changé, les responsables eux-mêmes notent la transformation du lieu, passé d'un squat d'art anti-establishment à une plateforme extra-institutionnelle hautement professionnelle pour l'art contemporain. Le programme du W139 d'aujourd'hui englobe le travail d'artistes néerlandais et internationaux",
+    "10": "qui développent ici un art nouveau, in situ (site-specific). Malgré toutes les conditions techniques, l'espace n'a rien perdu de ce charme et de cette liberté de la fin des années 1970.\nLa rue où il se trouve, la Warmoesstraat, est l'une des plus fréquentées par les touristes car c'est précisément là que commence la zone des \"vitrines rouges\" et des \"coffee shops\". Les autorités locales voient donc d'un bon œil l'offre artistique \"alternative\" qui, du moins à cette adresse, détourne les touristes du \"parcours habituel\" dans le centre d'Amsterdam, tout en donnant aux jeunes artistes l'occasion de concevoir leurs propres projets. Le W139 contribue pleinement à l'image de la ville comme l'un des plus grands centres artistiques du monde.\nOutre ce qui précède, il existe plusieurs autres espaces qui préparent des expositions et des installations. L'un des plus célèbres est l'ancien complexe du chantier naval NDSM, l'OT301, les clubs Radion, OCCII, Plantage...\n[photos of a bar interior and menu signs with prices]",
+    "11": "[photo collage of art installations and gallery spaces, including a photo of two men]",
+    "12": "NDSM\nTt. Neveritaweg 61\n1033 WB Amsterdam\nNetherlands\n\nN 52° 23' 55.98\"\nE 4° 53' 32.18\"\n\nNOUVEAU CENTRE\nCULTUREL D'AMSTERDAM",
+    "19": "[photo of Djordje Simic]\nUn autre artiste qu'il convient de présenter est Djordje Simic, originaire d'Amsterdam. Djordje est probablement mieux connu des membres de nombreux groupes locaux, car il aide souvent les formations musicales de ces régions à booker des concerts et à organiser une partie de leurs tournées européennes aux Pays-Bas. En Croatie, il s'est produit l'année dernière avec son groupe Nauseahtake, dans lequel il s'occupe de la programmation, de l'électronique, des samples et des visuels.\n\nOutre la musique, il s'adonne à d'autres formes d'art, dont se détache son travail plastique qu'il crée sous le pseudonyme de Djoxfutura (facebook.com/djoxfutura ). Dans son travail, il combine différents styles, techniques et médias, et la plupart de ses œuvres sont composées de figures surréalistes issues d'états de conscience altérés.\nEn plus de la toile, il utilise des matériaux recyclés comme support de travail, et imprime ses créations sur des matrices en tant qu'œuvres d'auteur ou pour promouvoir son propre groupe ainsi que d'autres formations néerlandaises.\n[two surreal drawings by Djoxfutura]",
+    "20": "ALEX FISCHER\nFEAT. OT301\n\nOvertoom 301\n1054 HW Amsterdam\nNetherlands\n\nN 52° 21' 36.33\"\nE 4° 51' 56.44\"\n\nTRONÇONNEUSE,\nCISEAU ET FUSÉES\n[photo of a large carved wooden rocket]\n[photo of a person working on the ground]\n[photo of a tree trunk with a soccer ball embedded]",
+    "21": "Outre le W139, il y a un autre lieu, le centre socioculturel OT301, situé plus au sud, non loin de Leidseplein, sur l'Overtoom au numéro 301.\n\nL'histoire de l'OT est similaire à celle du W139 : le bâtiment a d'abord été squaté avant d'être racheté à des conditions avantageuses. Aujourd'hui, les occupants, au nombre de 24, remboursent le prêt à la banque.\n\nL'artiste contemporain et activiste Alex Fischer s'adonne entre autres au travail du bois. Il a parcouru presque le monde entier, sculptant à la tronçonneuse et au ciseau des sculptures insolites, parfois amusantes mais aussi critiques. Parmi ses œuvres les plus remarquables figurent la \"fusée africaine\", réalisée au Kenya pour le Musée national de Nairobi, et le VLS-1, une fusée en bois fabriquée à São Paulo. Son dernier projet de \"fusée\" a été conçu en réaction à la destruction de l'avion néerlandais au-dessus de l'Ukraine en 2014.\n\nEn plus du travail du bois, Alex fabrique et expose depuis près de vingt ans des empreintes graphiques de plaques d'égout en métal à travers le monde. Ce sont précisément ces plaques d'égout qui ont motivé la rencontre avec cet artiste multitâche unique.\nOn se souvient du concept remarquable d'Alex présenté il y a quelques années au W139, où il avait recouvert les murs d'une exposition de reproductions de plaques d'égout collectées lors de ses voyages.",
+    "22": "ARTI ET\nAMICITIAE\n\nRokin 112\n1012 LB Amsterdam\nNetherlands\n\nN 52° 22' 8.01\"\nE 4° 53' 30.16\"\n\nGALERIE INDÉPENDANTE\nFONDÉE AU XIXE SIÈCLE",
+    "23": "[photo of geometric wall paintings in a corner]",
+    "24": "Arti et Amicitiae est une autre galerie indépendante intéressante que nous avons visitée. Fondée en 1836, elle est située au 112 Rokin.\nDe l'extérieur, elle ressemble à une galerie classique, un musée, une école de musique ou une bibliothèque, et cette impression est confirmée par l'escalier que le visiteur emprunte pour monter à l'espace d'exposition. La particularité de ce bâtiment réside dans le fait qu'Arti est la seule galerie d'Amsterdam dotée de lumière naturelle : le plafond est entièrement en verre dépoli, ce qui crée une atmosphère grandiose.\nÀ l'Artić venait de s'ouvrir l'exposition du collectif artistique Rhythm Section, avec lequel Alex collabore parfois. La plupart des œuvres de grand format sont dessinées ou réalisées directement sur les murs, les formats plus petits sont accrochés en face, tandis que dans une plus petite pièce sombre est installée une vidéo-installation.\n[photo of gallery interior with artworks]\n[photo of gallery exterior with people outside]\n[photo of framed works on white wall]",
+    "25": "[photo collage showing various art installations and gallery interiors]",
+    "26": "DE PIONIER\n/ CRITICAL\nMASS\nGrebbeberglaan 15\n3527 VX Utrecht\nNetherlands\nN 52° 4' 45.37\"\nE 5° 5' 53.68\"\nÉCOLE TECHNIQUE TRANSFORMÉE EN\nCARREFOUR CRÉATIF, SOCIAL ET CULTUREL",
+    "27": "[photo of the building exterior with DE PIONIER signage]",
+    "28": "Outre Amsterdam, d'autres villes des Pays-Bas possèdent une scène socioculturelle extrêmement développée, une infrastructure parfaitement équipée et de nombreuses organisations. L'une des villes les plus intéressantes est Utrecht, située à une demi-heure de train d'Amsterdam. Cette ville étudiante est souvent qualifiée d'"
+   }
+  },
+  "de": {
+   "texts": {}
+  },
+  "it": {
+   "texts": {}
+  },
+  "ja": {
+   "texts": {}
+  },
+  "zh": {
+   "texts": {}
+  },
+  "ko": {
+   "texts": {}
+  },
+  "ar": {
+   "texts": {}
+  }
+ },
+ "requests_used": 14,
+ "updated_at": "2026-12-20T00:32:54+00:00",
+ "errors": {
+  "read:2": [
+   "2026-12-20T00:29:40+00:00 ValueError: Gemini blocked the reply (block_reason=None, finish_reason=RECITATION)",
+   "2026-12-20T00:31:14+00:00 ValueError: Gemini blocked the reply (block_reason=None, finish_reason=RECITATION)"
+  ],
+  "translate:fr": [
+   "2026-12-20T00:32:54+00:00 no usable pages for ['fr', 'de', 'it']"
+  ]
+ },
+ "flags": [],
+ "screen": {
+  "hate": {
+   "found": false,
+   "reason": ""
+  },
+  "right_wing": {
+   "found": false,
+   "reason": ""
+  }
+ },
+ "notes": {
+  "es": {
+   "description": "Un folleto y fanzine que documenta un viaje de estudio a espacios de arte independiente y encuentros con artistas en Ámsterdam y Utrecht.",
+   "about": "Publicado en Karlovac en 2016 por KA-MATRIX con una tirada de 100 ejemplares, este fanzine documenta un viaje de estudio a centros de arte independiente en Ámsterdam y Utrecht. Escrito y fotografiado por Denis Mikšić y editado por Manuela Kasunić, explora espacios de arte DIY como W139 y OT301. Captura el espíritu creativo y comunitario de las escenas culturales independientes holandesas."
+  },
+  "pt": {
+   "description": "Uma brochura e fanzine que documenta uma visita de estudo a espaços de arte independente e encontros de artistas em Amesterdão e Utrecht.",
+   "about": "Publicado em Karlovac em 2016 pela KA-MATRIX com uma tiragem de 100 cópias, este fanzine documenta uma visita de estudo a centros de arte independente em Amesterdão e Utrecht. Escrito e fotografado por Denis Mikšić e editado por Manuela Kasunić, explora espaços de arte DIY como W139 e OT301. Captura o espírito criativo e comunitário das cenas culturais independentes holandesas."
+  },
+  "fr": {
+   "description": "Une brochure et un fanzine documentant un voyage d'étude dans des espaces d'art indépendant et des rencontres d'artistes à Amsterdam et Utrecht.",
+   "about": "Publié à Karlovac en 2016 par KA-MATRIX avec un tirage de 100 exemplaires, ce fanzine documente un voyage d'étude dans des centres d'art indépendant à Amsterdam et Utrecht. Écrit et photographié par Denis Mikšić et édité par Manuela Kasunić, il explore des espaces d'art DIY comme W139 et OT301. Il capture l'esprit créatif et communautaire des scènes culturelles indépendantes néerlandaises."
+  },
+  "de": {
+   "description": "Eine Broschüre und ein Fanzine, die eine Studienreise zu unabhängigen Kunsträumen und Künstlertreffs in Amsterdam und Utrecht dokumentieren.",
+   "about": "Veröffentlicht 2016 in Karlovac von KA-MATRIX in einer Auflage von 100 Exemplaren, dokumentiert dieses Fanzine eine Studienreise zu unabhängigen Kunstzentren in Amsterdam und Utrecht. Geschrieben und fotografiert von Denis Mikšić und herausgegeben von Manuela Kasunić, erkundet es DIY-Kunsträume wie W139 und OT301. Es fängt den kreativen und gemeinschaftsorientierten Geist der niederländischen unabhängigen Kulturszene ein."
+  },
+  "it": {
+   "description": "Una brochure e una fanzine che documentano un viaggio di studio in spazi d'arte indipendente e incontri con artisti ad Amsterdam e Utrecht.",
+   "about": "Pubblicato a Karlovac nel 2016 da KA-MATRIX con una tiratura di 100 copie, questa fanzine documenta un viaggio di studio in centri d'arte indipendente ad Amsterdam e Utrecht. Scritto e fotografato da Denis Mikšić e curato da Manuela Kasunić, esplora spazi d'arte DIY come W139 e OT301. Cattura lo spirito creativo e comunitario delle scene culturali indipendenti olandesi."
+  },
+  "ja": {
+   "description": "アムステルダムとユトレヒトのインディペンデントなアートスペースやアーティストのミーティングへのスタディビジットを記録したパンフレットとファンジン。",
+   "about": "2016年にカルロヴァツでKA-MATRIXより100部限定で発行されたこのファンジンは、アムステルダムとユトレヒトのインディペンデントなアートセンターへのスタディビジットを記録しています。デニス・ミクシッチ（Denis Mikšić）が執筆と撮影を手がけ、マヌエラ・カ苏ニッチ（Manuela Kasunić）が編集し、W139やOT301のようなDIYアートスペースを探求しています。オランダのインディペンデントな文化シーンの創造的でコミュニティ主導の精神をとらえています。"
+  },
+  "zh": {
+   "description": "一本记录阿姆斯特丹和乌得勒支独立艺术空间与艺术家会面考察之旅的小册子和同人杂志。",
+   "about": "该同人杂志于2016年由KA-MATRIX在卡尔洛瓦茨出版，印数100册，记录了对阿姆斯特丹和乌得勒支独立艺术中心的考察之旅。由德尼斯·米克希奇（Denis Mikšić）撰写并拍摄，马努埃拉·卡苏尼奇（Manuela Kasunić）编辑，探索了如W139和OT301等DIY艺术空间。它捕捉到了荷兰独立文化场景中富有创造力和社区驱动的精神。"
+  },
+  "ko": {
+   "description": "암스테르담과 위트레흐트의 독립 아트 스페이스 및 아티스트 모임에 대한 스터디 비지트를 기록한 브로슈어이자 팬진.",
+   "about": "2016년 카를로바츠에서 KA-MATRIX가 100부 한정으로 발행한 이 팬진은 암스테르담과 위트레흐트의 독립 아트 센터에 대한 스터디 비지트를 기록합니다. 데니스 믹시치(Denis Mikšić)가 글을 쓰고 사진을 찍었으며 마누엘라 카수니치(Manuela Kasunić)가 편집하여 W139 및 OT301과 같은 DIY 아트 스페이스를 탐구합니다. 네덜란드 독립 문화계의 창의적이고 커뮤니티 중심적인 정신을 담아내고 있습니다."
+  },
+  "ar": {
+   "description": "كتيب وفانزين يثقان زيارة دراسية إلى مساحات فنية مستقلة ولقاءات فنانين في أمستردام وأوترخت.",
+   "about": "نُشر في كارلوفاك في عام 2016 بواسطة KA-MATRIX بطبعة بلغت 100 نسخة، ويثق هذا الفانزين زيارة دراسية إلى مراكز فنية مستقلة في أمستردام وأوترخت. كتبه وصوره دينيس ميكشيتش وحررته مانويلا كاسونيتش، ويستكشف مساحات الفن المستقل مثل W139 و OT301. إنه يلتقط الروح الإبداعية والتي تقودها المجتمع للمشاهد الثقافية المستقلة الهولندية."
+  }
+ },
+ "languages_per_request": 1
+}

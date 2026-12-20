@@ -1,0 +1,536 @@
+{
+ "id": "grenzland-6",
+ "status": "reading",
+ "started_at": "2026-12-20T00:05:55+00:00",
+ "entry": {
+  "id": "grenzland-6",
+  "title": "Grenzland 6",
+  "maker": "Wanderer Bill",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "en",
+  "language_raw": "eng",
+  "year": "2025",
+  "date_raw": "2025-09-17T00:00:00Z",
+  "license": {
+   "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "code": "by-sa",
+   "name": "CC BY-SA 4.0",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/grenzland-6",
+  "manifest_url": "https://iiif.archive.org/iiif/3/grenzland-6/manifest.json",
+  "page_count": 44,
+  "subjects": [
+   "oldschool",
+   "rpg",
+   "fanzine",
+   "osr"
+  ],
+  "collections": [
+   "opensource",
+   "fav-chrisman"
+  ],
+  "description_raw": "Grenzand 6 once more talks about domain games. Topics are: information in campaign games, campaign game event tables, ships as part of campaign games and a report (in german) about a westmarches campaign. Details about the Grenzland OD&D campaign are revealed.",
+  "flags": [],
+  "collected_at": "2026-12-08T03:07:03+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/grenzland-6%2FGrenzland6_jp2.zip%2FGrenzland6_jp2%2FGrenzland6_0000.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/grenzland-6%2FGrenzland6_jp2.zip%2FGrenzland6_jp2%2FGrenzland6_0001.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/grenzland-6%2FGrenzland6_jp2.zip%2FGrenzland6_jp2%2FGrenzland6_0002.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/grenzland-6%2FGrenzland6_jp2.zip%2FGrenzland6_jp2%2FGrenzland6_0003.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/grenzland-6%2FGrenzland6_jp2.zip%2FGrenzland6_jp2%2FGrenzland6_0004.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/grenzland-6%2FGrenzland6_jp2.zip%2FGrenzland6_jp2%2FGrenzland6_0005.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/grenzland-6%2FGrenzland6_jp2.zip%2FGrenzland6_jp2%2FGrenzland6_0006.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/grenzland-6%2FGrenzland6_jp2.zip%2FGrenzland6_jp2%2FGrenzland6_0007.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 9,
+   "label": "8",
+   "image": "https://iiif.archive.org/image/iiif/3/grenzland-6%2FGrenzland6_jp2.zip%2FGrenzland6_jp2%2FGrenzland6_0008.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 10,
+   "label": "9",
+   "image": "https://iiif.archive.org/image/iiif/3/grenzland-6%2FGrenzland6_jp2.zip%2FGrenzland6_jp2%2FGrenzland6_0009.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 11,
+   "label": "10",
+   "image": "https://iiif.archive.org/image/iiif/3/grenzland-6%2FGrenzland6_jp2.zip%2FGrenzland6_jp2%2FGrenzland6_0010.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 12,
+   "label": "11",
+   "image": "https://iiif.archive.org/image/iiif/3/grenzland-6%2FGrenzland6_jp2.zip%2FGrenzland6_jp2%2FGrenzland6_0011.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 13,
+   "label": "12",
+   "image": "https://iiif.archive.org/image/iiif/3/grenzland-6%2FGrenzland6_jp2.zip%2FGrenzland6_jp2%2FGrenzland6_0012.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 14,
+   "label": "13",
+   "image": "https://iiif.archive.org/image/iiif/3/grenzland-6%2FGrenzland6_jp2.zip%2FGrenzland6_jp2%2FGrenzland6_0013.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 15,
+   "label": "14",
+   "image": "https://iiif.archive.org/image/iiif/3/grenzland-6%2FGrenzland6_jp2.zip%2FGrenzland6_jp2%2FGrenzland6_0014.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 16,
+   "label": "15",
+   "image": "https://iiif.archive.org/image/iiif/3/grenzland-6%2FGrenzland6_jp2.zip%2FGrenzland6_jp2%2FGrenzland6_0015.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 17,
+   "label": "16",
+   "image": "https://iiif.archive.org/image/iiif/3/grenzland-6%2FGrenzland6_jp2.zip%2FGrenzland6_jp2%2FGrenzland6_0016.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 18,
+   "label": "17",
+   "image": "https://iiif.archive.org/image/iiif/3/grenzland-6%2FGrenzland6_jp2.zip%2FGrenzland6_jp2%2FGrenzland6_0017.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 19,
+   "label": "18",
+   "image": "https://iiif.archive.org/image/iiif/3/grenzland-6%2FGrenzland6_jp2.zip%2FGrenzland6_jp2%2FGrenzland6_0018.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 20,
+   "label": "19",
+   "image": "https://iiif.archive.org/image/iiif/3/grenzland-6%2FGrenzland6_jp2.zip%2FGrenzland6_jp2%2FGrenzland6_0019.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 21,
+   "label": "20",
+   "image": "https://iiif.archive.org/image/iiif/3/grenzland-6%2FGrenzland6_jp2.zip%2FGrenzland6_jp2%2FGrenzland6_0020.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 22,
+   "label": "21",
+   "image": "https://iiif.archive.org/image/iiif/3/grenzland-6%2FGrenzland6_jp2.zip%2FGrenzland6_jp2%2FGrenzland6_0021.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 23,
+   "label": "22",
+   "image": "https://iiif.archive.org/image/iiif/3/grenzland-6%2FGrenzland6_jp2.zip%2FGrenzland6_jp2%2FGrenzland6_0022.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 24,
+   "label": "23",
+   "image": "https://iiif.archive.org/image/iiif/3/grenzland-6%2FGrenzland6_jp2.zip%2FGrenzland6_jp2%2FGrenzland6_0023.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 25,
+   "label": "24",
+   "image": "https://iiif.archive.org/image/iiif/3/grenzland-6%2FGrenzland6_jp2.zip%2FGrenzland6_jp2%2FGrenzland6_0024.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 26,
+   "label": "25",
+   "image": "https://iiif.archive.org/image/iiif/3/grenzland-6%2FGrenzland6_jp2.zip%2FGrenzland6_jp2%2FGrenzland6_0025.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 27,
+   "label": "26",
+   "image": "https://iiif.archive.org/image/iiif/3/grenzland-6%2FGrenzland6_jp2.zip%2FGrenzland6_jp2%2FGrenzland6_0026.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 28,
+   "label": "27",
+   "image": "https://iiif.archive.org/image/iiif/3/grenzland-6%2FGrenzland6_jp2.zip%2FGrenzland6_jp2%2FGrenzland6_0027.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 29,
+   "label": "28",
+   "image": "https://iiif.archive.org/image/iiif/3/grenzland-6%2FGrenzland6_jp2.zip%2FGrenzland6_jp2%2FGrenzland6_0028.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 30,
+   "label": "29",
+   "image": "https://iiif.archive.org/image/iiif/3/grenzland-6%2FGrenzland6_jp2.zip%2FGrenzland6_jp2%2FGrenzland6_0029.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 31,
+   "label": "30",
+   "image": "https://iiif.archive.org/image/iiif/3/grenzland-6%2FGrenzland6_jp2.zip%2FGrenzland6_jp2%2FGrenzland6_0030.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 32,
+   "label": "31",
+   "image": "https://iiif.archive.org/image/iiif/3/grenzland-6%2FGrenzland6_jp2.zip%2FGrenzland6_jp2%2FGrenzland6_0031.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 33,
+   "label": "32",
+   "image": "https://iiif.archive.org/image/iiif/3/grenzland-6%2FGrenzland6_jp2.zip%2FGrenzland6_jp2%2FGrenzland6_0032.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 34,
+   "label": "33",
+   "image": "https://iiif.archive.org/image/iiif/3/grenzland-6%2FGrenzland6_jp2.zip%2FGrenzland6_jp2%2FGrenzland6_0033.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 35,
+   "label": "34",
+   "image": "https://iiif.archive.org/image/iiif/3/grenzland-6%2FGrenzland6_jp2.zip%2FGrenzland6_jp2%2FGrenzland6_0034.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 36,
+   "label": "35",
+   "image": "https://iiif.archive.org/image/iiif/3/grenzland-6%2FGrenzland6_jp2.zip%2FGrenzland6_jp2%2FGrenzland6_0035.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 37,
+   "label": "36",
+   "image": "https://iiif.archive.org/image/iiif/3/grenzland-6%2FGrenzland6_jp2.zip%2FGrenzland6_jp2%2FGrenzland6_0036.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 38,
+   "label": "37",
+   "image": "https://iiif.archive.org/image/iiif/3/grenzland-6%2FGrenzland6_jp2.zip%2FGrenzland6_jp2%2FGrenzland6_0037.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 39,
+   "label": "38",
+   "image": "https://iiif.archive.org/image/iiif/3/grenzland-6%2FGrenzland6_jp2.zip%2FGrenzland6_jp2%2FGrenzland6_0038.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 40,
+   "label": "39",
+   "image": "https://iiif.archive.org/image/iiif/3/grenzland-6%2FGrenzland6_jp2.zip%2FGrenzland6_jp2%2FGrenzland6_0039.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 41,
+   "label": "40",
+   "image": "https://iiif.archive.org/image/iiif/3/grenzland-6%2FGrenzland6_jp2.zip%2FGrenzland6_jp2%2FGrenzland6_0040.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 42,
+   "label": "41",
+   "image": "https://iiif.archive.org/image/iiif/3/grenzland-6%2FGrenzland6_jp2.zip%2FGrenzland6_jp2%2FGrenzland6_0041.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 43,
+   "label": "42",
+   "image": "https://iiif.archive.org/image/iiif/3/grenzland-6%2FGrenzland6_jp2.zip%2FGrenzland6_jp2%2FGrenzland6_0042.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 44,
+   "label": "43",
+   "image": "https://iiif.archive.org/image/iiif/3/grenzland-6%2FGrenzland6_jp2.zip%2FGrenzland6_jp2%2FGrenzland6_0043.jp2",
+   "width": 1749,
+   "height": 2481
+  }
+ ],
+ "batches": {
+  "0": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is an independent self-published fanzine about role-playing games."
+   },
+   "topics": [
+    "Sci-Fi & Weird"
+   ],
+   "vibes": [
+    "earnest",
+    "playful"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "Hamburg",
+    "country": "Germany",
+    "year": "2025",
+    "evidence": [
+     "page 4: 'Hamburg, Germany'",
+     "page 3: 'September 2025'"
+    ]
+   },
+   "facts": [
+    "Grenzland 6 is subtitled Domain Games II and dated September 2025 (page 3).",
+    "Grenzland 7 is scheduled for January 2026 (page 4).",
+    "The editor is lkh (page 5).",
+    "The Grenzland OD&D campaign ran in person in Hamburg, Germany from 2016 to 2025 (page 4)."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "1": "[Cover page: Map of Grenzland with title 'Grenzland No 6 - September 2025 Domain Games II 5€' and location names like Donnfeld, Burg Ombos, Cave of the Goblins, Zuflucht]",
+    "2": "[Blank page]",
+    "3": "Grenzland\nNo. 6\nDomain Games II\nSeptember 2025\nWho is we?\nEditorial\nInformation and Reconnaissance in Domain Games\nReflecting on the Grenzland Campaign\nCampaign Events\nCampaign driving random tables\nNotes on a ShipCrawl game\nThoughts about procedural campaign rules\nBericht über die letzten Ereignisse in und um Akan-Lai\nEin Experte berichtet aus erster Hand\nThe Grenzland Diplomacy Game\nrules and faction sheets revealed\nRecently on Discord\nTalking to the bot\nThe Monday Games\nWhat's up with the monday games?\nKleinanzeigen\nSave the Date!\nConventions, Events etc.\nOutlook\nImprint\nWho is we?\nAfter I finished refereeing\nGrenzland (the OD&D Campaign)\nthis April, I needed to step back\nand take a break from gaming, and\nto a considerable part also from en-\ngaging in social media for a couple\nof weeks - which turned into a\ncouple of months. I checked\nDiscord and other places we use,\nbut didn't write much. Maybe this\nallowed me to get a bit of a birds\neye view but maybe it was just\nbeing distanced and out of the loop\nfor some time. It made me wonder:\nwhat even is this community? And\nbefore we consider this: is it a",
+    "4": "bewildering if you think about it.\n[Boxed text: Heads up! Grenzland 7 High Level Adventures is scheduled for January 2026! Please send any submissions, ads, classifieds, cover art(!) to: grenzland@betola.de Submission deadline: 15. December 2025 Order your copy until: 31. December 2025!]\ncommunity at all? Or is it just some\nloose cluster of nerds meeting in\nsome unlikely online spaces on a\npretty random schedule - with not\nmuch true mutual commitment?\nAlso, I noticed a certain disconnec-\ntion: there are many users on\nGrenzland (the Discord instance)\nwho don't seem to interact much\nwith \"the community\" at all. Some\nuse IRC to be kind of semi connec-\nted to the Discord via some soft-\nware tricks, but on IRC there are\nalso channels not bridged to Dis-\ncord, and some chatting takes\nplace on other IRC servers. Then,\nthere's a trickle of parallel talking\non netnews and there's those of us\nwho use Mastodon or some other\nkind of social networking service\nbased on ActivityPub. These users\nof the Fediverse again share a com-\nmon virtual space with others who\ndon't have anything to do with\nGrenzland, be it this here fanzine,\nthe Discord instance or the fact of\nhaving played a role in the Campai-\ngn. This \"Community\" may well ap-\npear quite fragmented ... it's\nThen again, when I recently\nraised the issue of which language\nto use in this zine (english or ger-\nman, or both as before, or whether\nwe should have alternating issues\nin english and german), I received a\ncomment that basically said:\n\"Grenzland (the zine) reflects the\ncommunity. Since the community\nis multilingual, the zine should be\nmultilingual too\". In fact Grenzland\nhas been multilingual since issue 2.\nBut wow - \"the community\" ... so\napparently there is an external per-\nception of us being a community.\nI'm hardly any closer to be able to\ndescribe who we really are, but I li-\nke that.\nWhich part is \"the Community\"?\n[Venn diagram showing 'Mondays in Zürich (online)', 'Grenzland Discord', and 'Grenzland Campaign (Hamburg)']\nThe Grenzland Community as a\nVenn diagram\nFrom a historical point of view\nI'd try and describe us like this:\nGrenzland are two overlapping\ngroups, one group of gamers play-\ning in an in person OD&D campai-\ngn from 2016 to 2025, based in\nHamburg, Germany, and another\ngroup of gamers who play online in\n2",
+    "5": "the Montags in Zürich series of ga-\nmes. The overlap consists mostly of\nusing the same Discord instance,\nbut there is a tiny overlap of the\ngroups too. Occasionally some\nHamburg players have participated\nin \"Montags\" games, and on a few\noccasions \"Montags\" players have\nparticipated in games of the Grenz-\nland game that were run online. I'm\nimagining this as a sort of skewed\nVenn diagram. I'm unsure how lar-\nge the overlap between \"Mondays\nGames\" and \"Grenzland Discord\"\nshould be. It may be close to 100%\nbut ... well, I'm not sure.\nMaybe it's easier to think\nabout what I'd like the Grenzland\ncommunity to be. Ready for some\nwishful thining? Here goes: I'd love\nto see the Grenzland community as\na bunch of people who read and\ncontribute to this very zine (big\nsmiling emoji!). And maybe we're\nnot that far from it, as I see \"the\nusual suspects\" sending in entries.\nJust come to think of it: indepen-\ndent from Discord or any other\nkind of digital medium. No configu-\nration files to wrestle with, no ens-\nhittification, just some thoughtful\nvery slow conversation going back\nand forth ...\nJust one more thing: I'm\nchanging the release schedule to\nJanuary and July. The simple rea-\nson being that some regular an-\nnouncements will probably fit in\nmore sensibly. And now: enjoy\nGrenzland 6 — Domain Games II!\n- lkh\n[Boxed ad: IN LETZTER ZEIT SCHÄTZE AUS EINEM LABYRINTH GEHOLT? FALLS NEIN, SPIELEN SIE OFFENSICHTLICH ZU WENIG ALRIK ... Dungeon Art: Jason Glover]",
+    "6": "Information and\nReconnaissance\nin Domain Games\nFrom September 2024 to April\n2025 I ran a diplomacy style game\nto spice up the last season of our\nGrenzland OD&D Campaign. We\nhad twelve faction players, playing\nvarious human factions, two elven\nclans, one halfling clan, one dwar-\nven clan, two orchish tribes, snake\npeople, reptile men and a faction\nfrom outer space. There were a\ncouple of dragons, too. At the same\ntime we had the regular player cha-\nracters moving around the campai-\ngn map and doing their usual dun-\ngeon exploring and hex crawling ga-\nmes. All told the diplomacy game\nwent on for 18 weekly turns.\nFor me as the referee this\ngame was one of the most intense\ngaming experiences I've had so far.\nIt took me about eight hours of pa-\nper work per week: book keeping,\ntracing movements on maps, esti-\nmating likelihood and so\nforth, and then sending back the\nresults to each player. Depending\non the situation we then scheduled\nactual gaming sessions to resolve\nany possibly unfriendly encounters,\nclocking in at another two to four\nhours per session. One week nee-\nded three resolving sessions, but\nthe average was probably a bit less\nthan one per week.\nFor the first couple of weeks I\nalso tried to diligently weave in ran-\ndom encounters as they occured,\nbut I had to skip those more then\nonce due to time constraints. Most\nrandom encounters were resolved\nin play by post fashion.\nIntense and very time con-\nsuming as it was, this game was al-\nso so interesting, sometimes baffe-\nling and eye opening. And fear not\nmy fellow gamers, I attribute the\nfact, that I am still kind of reco-\nvering from running this game to the\nentirely unconnected coinci-\ndence of some very challenging\nchanges in my day job, which hap-\npen to occur as our game came to\nit's closing weeks.\nIt was raining all the time!\nOne of the pertinent cri-\ntiques I received about the game\nwas lack of information. Players re-\npeatedly complained that they did\nnot know enough about other fac-\ntions and their whereabouts. In fact\nuntil the very last moves no faction\nwas even aware of every other fac-\ntion in the game.\nAt the same time I noticed this\nlack of information early on, as I\ncould watch the \"gaming board\"\nwith a birds eye view and see how\n4"
+   }
+  },
+  "1": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is an independent role-playing game fanzine about campaign rules and events."
+   },
+   "topics": [
+    "Sci-Fi & Weird"
+   ],
+   "vibes": [
+    "playful",
+    "earnest"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "2025",
+    "evidence": [
+     "metadata: \"year\": \"2025\""
+    ]
+   },
+   "facts": [
+    "Grenzand 6 talks about domain games, information in campaign games, and campaign game event tables (page 7-12).",
+    "Wanderer Bill is listed as the maker in the catalog metadata (page 7-12)."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "7": "sometimes troops moved past each\nother, a single hex of six miles\napart without taking notice or even\nknowing about each others existen-\nce. Naturally the bad visibiltiy due\nto the continous rain did not help\nin this respect, but I was decided\nearly on that information gathering\nshould be an in game issue. Maybe\nI should have communicated this\nmore clearly.\n   Speaking of the continous\nrain, here's the thing that puzzled\nme the most: literally in every sin-\ngle weekly update I stated that it's\ncontinousy raining over a larger\npart of the campaign map. However\nonly very late in the game, a small\ngroup of adventurers decided to fi-\nnally ask the question, gather infor-\nmation and investigate the cause. It\ntook them three delves into a hi-\ntherto somewhat neglected dunge-\non, but what they found had the\npotential for a huge strategic bene-\nfit. Even when after 16 weeks of\nplay I finally annouced \"It has stop-\nped raining\", hardly any questions\nwere asked about it.\n   Apparently most players just\ntook the continously bad weather\nfor granted, and if there were any\nearlier conjectures about the rain,\nthose were wrong and never investi-\ngated in any serious manner.\n\nExpanding the Map\n   One player decided to take to\nthe sea and explore, moving away\nfrom the centre of the campaign\nmap. While initially this was due to\nfear of annihilation by the chaotic\nforces, I'm afraid it was also due to\nsome degree of boredom, as at that\ntime the game was beginning to\n\nloose some momentum. At any rate,\nit led to me expanding the campai-\ngn map, since I tried hard to not\ncurb this free movement in any\nway. Obviously no information\nabout other factions could be gai-\nned by moving away from them,\nbut the player managed to come\nback with some extra ships and re-\nenforcements which were useful la-\nter on, when his faction returned to\nthe final battle ground of the cam-\npaign.\n\nFaulty Intelligence\n   Another player started gathe-\nring intelligence rather systemati-\ncally from the get go, monitoring\nthe river and coastlines of his or-\ncish lands. He also started diploma-\ntic relations with a neighboring\ndwarwen clan, along which infor-\nmation could be traded. However,\nparanoia from stories about terrible\nundead (those stories were true),\nmixed with a false rumor about an\nimpeding invasion of human war\nships into the orcish lands, led to\nthe wrong conclusions. When a\ncouple of pirate ships were spotted\non the horizon, the Orcs decided to\nflee up river and leave their méticu-\nlously trapped and fortified village\nbehind, thus also moving away\nfrom the central area of the cam-\npaign, avoiding contact to other fac-\ntions and thus making their infor-\nmation gathering much more diffi-\ncult (the pirate ships were a ran-\ndom encounter. They were not hea-\nded for the orcs).\n   On another occasion two large\nfactions managed to move around\neach other in full circle without no-\nticing, only to find their previously\n\n5",
+    "8": "established locales deserted.\n   Of course in the end, a bunch\nof stalwart player characters had\nput together enough information to\ninfiltrate the lair of their nemesis,\nthe Evil High Cleric Evangus\nTardus in a commando style action.\nThis bereft the undead forces from\ntheir command and brought about\nthe final important turn of the\ngame. It is true, this was probably\nthe only way to defeat the evil\nforces. Out in the field the lawful\nand neutral factions just did not\nhave a chance against an army of\nSpectres. I want to point out that\nthis decisive incursion of the good\nguys would likely have failed, had\nthe Evil High Cleric invested more\ninto information gathering. Maybe\nhe was too convinced of his supe-\nriority.\n\nWhat were we lacking?\n   Looking back I feel I should\nhave included some important\nhints into the player information\nsheet I sent out to every one:\n[glyph] Information gathering is cruci-\nal! Trying to learn what the\nother faction knows should be\none of the most important in-\ntentions of interacting with\nother players in game, in fact\nof playing your factions roles!\n[glyph] Information can be traded -\nfor gold, other assets and alli-\nances.\n[glyph] The gaming world is large and\nthere may be more factions\nthan you think!\n[glyph] Remember that intelligence\ncan be faulty, remember that\nyou and others can plant\n\n6\n\nmisinformation.\n[glyph] How about a faction of rumor\nmongers? Maybe even a news\noutlet?\n[glyph] How about a faction running\nsome kind of postal service?\n   While I now would advise to\nestablish those latter factions with\nsetting up the game, every player\nshould be aware that they may well\nestablish a postal service and an\ninformation brokering service them-\nselves. Maybe even competing mail\nservices and conflicting news out-\nlets. It's all part of the game!\n   So are you looking forward to\nyour next faction game? Ready to\nplay a postal game about mail ser-\nvices? Ha! I sure am! - lkh\n\nAn open table [qr code]\nfor a podcast!\nJoin us. [qr code]\n\n[drawing of a man with an eye patch]\n\nInternet Office Hours:\nRole-Playing Games!\n\nCheck out our [qr code]\nSurvey about\nHigh Level\nAdventures! [qr code]",
+    "9": "Campaign Events\n\n   The inspiration for this is of\ncourse the Campaign Event table in\nOriental Adventures, which I have\nto say is one of the few parts of that\nbook that can stand on it's own wi-\nthout reservations. Nevertheless,\nwhile it is in general the most use-\nful part of the book, it is also too\nlong, too wordy, and focused on the\nEastern Asia inspired setting pre-\nsented in that book. This is a table\nmore geared towards a generic fan-\ntasy setting (yes, even though I ad-\nded Kaijus). The table in the book\nalso had a Daily chart, which I\nfound to be quite superfluous in\nthat article. The results of the mon-\nthly table are nested in the yearly\none, and both can interact with one\nanother.\n   As always, don't see the re-\nsults of this table as holy writ, but\nuse it to flesh out the background\nof your campaign with events, sto-\nries, and rumors. In my experience\nyou get the best results if you trust\nyour dice, but if something just\ndoes not fit, don't make it fit by\nforce.\n\nProcedure\n[glyph] Roll 2d6 to determine yearly\nevent\n[glyph] Roll 1d12 (or an appropriate\nother die, depending on how\nmany months are in your\ncampaign to determine when\nin the year this takes place.\n\n   Some events take longer, roll\nhow many months this event takes.\nThis influences which table to roll\non to determine monthly events.\n\nYearly Table (2d6)\n2. Good Omen\n3. Birth\n4. Envoy\n5. Death\n6. Marriage\n7. Religion\n8. Disaster (roll Disaster Subta-\nble)\n9. War\n10. Rebellion\n11. Political Plot\n12. Other (Roll Other Subtable)\n\nDisaster Subtable (1d8)\n1. Volcano\n2. Undead\n3. Inferno\n4. Famine\n5. Flood\n6. Earthquake\n7. Kaiju\n8. Eldritch Manifestation\n\nOther Subtable (1d6)\n1. Visitation\n2. Incursion\n\n7",
+    "10": "3. Comet\n4. Miracle\n5. Strange Phenomenon\n6. Dungeon!\n\nExplanations\nBirth:\na high-ranking person in the\nregion or beyond (in a larger\nrealm) has a child, this is cau-\nse for public celebrations and\nfeasting (1d6 days)\nComet:\na comet apears in the sky, roll\nagain. New yearly event will\nhappen within 1d6 months.\nEldritch Manifestation:\nGrim portents manifest of an\nentity men was not meant to\nknow. It might just be their\nearthly acolytes but it could\nalso be the cosmic monstrosity\nitself, a multi-tentacled behe-\nmoth from outer space, from\nanother dimension or from the\nninth hell ...\nDeath:\na high-ranking person in the\nregion dies, either naturally\n(1-4/6) or by assassination\n(5-6/6). This involves kings,\ndukes, high-priests, and other\npersonages of at least regional\nimportance. This causes dis-\norder in the court for 1d6\nmonths, or with 20% likelihood\na violent struggle due to an\nunclear inheritance situation\n(treat like result for War/Re-\nbellion)\n\n8\n\nDungeon!:\nThe location of a heretofore\nunknown dungeon full of trea-\nsure, traps, and dangerous\nmonsters becomes known.\nEarthquake:\ntakes only a few hours, but\ncauses destruction in 50 mile\nradius. 70% causes Fire, Ma-\njor. 40% causes plague. (com-\npare Earthquake spell)\nEnvoy:\nan envoy is sent to another\ncountry (1-3/6) or received in\nthe local country (4-6/6). This\ncan be an ambassador or an\nimportant other figure that\nwill stay in the host country\nfor 1d10 months to talk about\nmatters. There is a 1/10 chan-\nce the envoy is from a very\nexotic location and a 1/20\nchance the envoy is in fact a\nconman.\nFamine:\nFamine due to drought, war,\nor other reasons. Lasts 1d6+1\nmonths, food prices double\neach passing month and will\ntake the same amount to reco-\nver (Plague and Rebellion ex-\ntend this). Marauders raid for\nfood. 60% chance of Rebellion\n(see result Conflict, Internal),\n20% chance of Plague follo-\nwing Famine. Every month of\nfamine reduces population by\n5%.\nFlood:\nmajor flooding hits region, po-\npulation reduced by 1-10%,\n40% of famine at harvest sea-\nson, 20% of plague",
+    "11": "Good Omen:\nan omen generally seen as a\ngood one appears, a new star\nin the sky, a dead tree lives\nagain, etc. The harvest is\nbountiful. Population in the\narea grows by 5% over the\nnext year.\nIncursion:\nA large number of creatures\nenters the region from outside,\ndriven to migrate either peace-\nfully or aggressively.\nInferno:\na major city is partially de-\nstroyed 2d4x10% by a huge\nfire. This can cause famine\n(20%) and plague (10%). Prices\nare doubled for a month, buil-\nding material is 10x as expen-\nsive for 1d6 months.\nKaiju:\na giant monster (e.g. the Tarr-\nasque) or multiple ravage the\nland for 1d3 months. Effect li-\nke Earthquake, but repeated\neach month.\nMarriage:\nthe ruler of the land or his\nchildren are married in a poli-\ntical alliance. This is cause for\npublic celebrations and fea-\nsting (1d6 days)\nMiracle:\nif a disaster was ongoing it is\neither completely undone (1/6)\nor significantly reduced in re-\nsults. If completetly undone\ntreat results like Visitation\nPolitical intrigue:\n(5-6/6) causes tumult for 1d6\nmonths, or assassination\n(5-6/6), see entry for Death.\nThere is a 20% chance an\n\nintrigue will develop into a re-\nbellion per month which adds\nto the time it takes.\nRebellion:\nA rebellion (1-4/6) or political\nintrigue (5-6/6) causes tumult\nfor 1d6 months. There is a\n20% chance an intrigue will\ndevelop into a rebellion per\nmonth which adds to the time\nit takes. There is a 5% chance\nper month it causes a Civil\nWar. Treat like Conflict (exter-\nnal) except without foreign en-\nemy.\nReligion:\nA new religion appears, or a\nnotably different sect of an\nestablished one shows itself.\nThere is a 75% chance this\ncauses strife with established\ncults/religions. Establishment\nof the new faith takes 1d6\nmonths. 50% chance they\nconvert the local ruler.\nPlague:\na deadly disease scours the\nland for 2d6 months. Populati-\non of region decreases by 5%\neach month of plague. Prices\nof goods quadruple.\nStrange Phenomenon:\nSomething very notable but\notherwise categorizable hap-\npens\nUndead:\nThe dead rise again, either by\nthe hand of necromancy or\njust due to ill fate (50% chan-\nce of each)\nVisitation:\nA god, angel, demon, or other\nbeing of considerable power is\nencountered at a location in\n\n9",
+    "12": "the region. If seen as positive\nthis causes a new place of\nworship to come in existence\n(20% of new religion/sect), if\nseen as negative this causes\neveryone to move away and\nthe whole surrounding hex be-\ncomes a place of bad reputati-\non.\nVolcano:\ndormant (1-3/4) or new (4/4)\nvolcano erupts, destroying\neverything in 5 mile radius.\nVolcano stays active for 1d12\nmonths. Every month 10%\nchance of new eruption.\nWar!:\nWar erupts for reasons to be\ndetermined. Either local coun-\ntry against other country/tri-\nbe/polity, or the other way\naround (50% chance). If affec-\nted causes famine in 1/3rd of\ncases. The war lasts 1d8 mon-\nths. A war that lasts more\nthan 4 months will not end\nthis year, but will flame up\nagtain during the next spring.\n\nMonthly Events\nNote: There are three tracks of\nmonthly events here that depend\non the yearly event. If this event is\nstill going on (e.g. a War) use the re-\nspective table for it (either social or\ndisaster). If nothing currently fits\nuse Other table.\n\nSocial (1d20)\n1. Accident\n2.-3. Bandit Activity\n4. Birth\n\n10\n\n5. Death\n6. Avenger\n7. Inferno\n8. Haunting\n9. Monster\n10. Incursion, Major\n11. Incursion, Minor\n12. Excessive Taxes\n13. Injustice\n14. Major Battle\n15. Military Activities\n16. Uprising\n17.-20. No Event\n\nDisaster (1d20)\n1. Accident\n2. Bad Harvest\n3.-4. Bad Weather\n5.-6. Bandit Activity\n7. Birth\n8. Death\n9. Earthquake, Minor\n10. Excessive Taxes\n11. Fire\n12. Flooding\n13. Haunting\n14. Monster\n15. Injustice\n16. Landslide\n17. Maneater\n18. Plague\n19. Uprising\n20. No Event"
+   }
+  },
+  "2": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is an indie tabletop RPG fanzine discussing campaign rules and ship crawls."
+   },
+   "topics": [],
+   "vibes": [
+    "earnest",
+    "playful"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "2025",
+    "evidence": [
+     "metadata: 'year': '2025'"
+    ]
+   },
+   "facts": [
+    "Page 13 features an ad for kritischerfehlschlag.de and games Canes Belli and Gassenhunde.",
+    "Page 14 introduces notes on a ShipCrawl game adapted from antherwyck.com.",
+    "Page 15 discusses 'The Shipping Forecast' rules for weather tracking in ship-based ttrpgs.",
+    "Page 16 mentions rules for tactical sailing called [Salt'n'Tar] in Grenzland #3."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "13": "paralyzed by fear (no work outside is done). Maneater remains active until dealt with (captured, killed, or driven off).\nMarriage:\nA PC's proposal is accepted or they receive a proposal. Otherwise VIP in region marries and PCs are invited. In any case feasting and celebration is in order.\nMilitary Activity:\nThe area is gearing up for war in one way or another. Armies are openly recruiting soldiers, troops are moving, goods are levied for the war effort (maybe by force). There is a 1-5/20 chance PCs are accosted by a recruiting gang. There is a 1/10 chance any character is accused of espionage.\nPlague:\nsee entry in yearly events.\nUprising:\nThe peasants are revolting to protest against injustice, excessive taxes, or other appropriate reason. The Uprising lasts 1d4 months, and has a 20% chance per month to become a proper rebellion. It has a 1-7/10 chance of bandit activity after it's end as surviving rebels turn to a life of crime.\nVIP: An important person has arrived on a visit to the place. This person might be in disguise to investigate a matter (33%). Otherwise the PCs might be invited to official banquets.\n- kyonshi\n[advertisement box for kritischerfehlschlag.de featuring games Canes Belli and Gassenhunde]\n13",
+    "14": "Notes on a ShipCrawl Game\nThis article adapted and expanded from the previously posted \"Draft notes on a ShipCrawl game\" from the RThorm blog on antherwyck.com [https://www.antherwyck.com/2025/03/04/draft-notes-on-a-shipcrawl-game/]\nThe idea of a Ship Crawl (like a hex crawl, but for a sailing ship) has been something I've been slowly working at for a number of years. The hex crawl is the more well known example of exploration and adventure, but trying to directly map that onto ocean adventure is generally unsatisfying. This attempts to address that, and to provide a set of rules as an independent framework of rules for those specific elements.\nThe premise that I have been working towards with this is to have a system that provides the backbone to deal with the procedures for sailing, trading, exploring, and so forth in a ship-based game. The model of the free trader star-ship in Traveller is the point I have started from, but with sailing ships (or maybe oared galleys, if that's your preference) going from port to port across the seas.\nLonely Fun\nThere's a kind of gaming that my friend Thor refers to as \"lonely fun.\" He might not have coined the term, but he first used it when talking with me in reference to making Traveller characters. Even in those early days, going through the lifepath and the choices and options to create a character. You were using the game, you were probably telling a story as you went along, building up the character's backstory, perhaps getting ideas about some elements in their career, but all on your own.\nI had a couple sessions where I took a character (but the stats and anything about the character was entirely irrelevant) who headed out into unexplored wilderness to begin setting up a new barony. Using the charts and tables in the Judges Guild Ready Ref Sheets [https://en.wikipedia.org/wiki/Ready_Ref_Sheets] I went through a hex crawl kind of exercise, with an empty hex grid map, plotting out the locations of streams, noted ruins, woods, and a few hexes of apple trees, among other things. Once my character moved in and built their stronghold, they'd be able to go back out and explore the interesting parts and bring in some peasants to tend and harvest the natural resources in the land. Going through the tables, making exploration checks, finding what was in the next hex (or block of hexes) and charting it all out kept me engrossed and entertained for a good amount of time.\n14",
+    "15": "I think that solo RPGs offer a similar kind of guided activity that helps to generate enough feedback to lead to the development of an emergent story. (I haven't played more than a couple solo RPGs, and I'm sure the field is much broader than just that, but that's a core facet of many of them, I feel)\nMerchant Ship as a Small Domain\nFundamentally, ship travel is boring in most ttrpgs because there is very little to do if you are just a passenger. If you treat it like getting on a bus or a plane, there's not much to do until you reach your destination, unless something rare and fairly catastrophic occurs (but that's not especially good for games). The pointcrawl model is perhaps better for that kind of setting, where the ports and islands are interesting, but the time in between is not interesting, but that tends to gloss over any of the sailing and ship operation, and focus more just on activities in port or on land.\nHowever, if you are the free trader captain, or a group of shareholders together operating the ship, then there are active questions about what you do during the travel that can become more engaging.\nThe ship itself is a complex system that must be operated by a team. It is a small domain unto itself, not unlike a castle or a stronghold or even like a village. There are many functions that need to be attended to, and there is also guiding leadership in making strategic decisions about operations, as well as the more immediate responses to\nobstacles and crisis situations. The numerous points of engagement and complexity of the system should provide for a dynamic setting that serves as a framework for interesting games.\nDeciding what cargo to buy in Port X to take to Port Y (or considering heading to Port Z instead) can be ship-level activities. There can be choices about sailing in storms, and whether to try to make good time getting to the next destination, or trying to be more careful and avoiding damage to the ship. Even matters of how to manage crew and how to work with the stress of sea travel on the ship are relevant matters. What tasks of operation or repair the crew takes on (and whether the crew are fundamentally cooperative or not, let alone whether they are competent or not) all sets up a lot of material to engage with.\nThe Shipping Forecast\nThe working title for this set of rules, \"The Shipping Forecast\" references the BBC's long running maritime program of weather forecasting information for ship travel. Up to this point, I have been working towards a set of weather rules that are dynamic enough to be interesting to track and log, and where the course of weather depends to some extent on previous information, rather than being solely the next random result from the same table. This sets the basis for the turn (currently each turn is a 3 day period) and the map (hexes are 100 miles across, which is a reasonable scale for ocean-scale distances and travel, and corresponds with an\n15",
+    "16": "average day's travel rate for sea-going ships).\nThe original idea for the Shipping Forecast was to have some regular rules for an exploration game. Like the Ready Ref Sheets, the Shipping Forecast provides a set of tables and procedures to use for resolving the travels of a sailing ship. Weather events, shipboard incidents, and activities in port are the key elements the system should provide. The initial premise for the Shipping Forecast was to have a regular armature for this information that could be used in a campaign.\nThe intent with the weather system is not to build a meteorological model, but rather to have enough complexity to be interesting, to have a feeling of different systems interacting to create the weather effects, and to have a system where there is not a simulation of captaining a sailing ship, but where some sense of verisimilitude is created by maintaining a ship's log to track the weather and the events that occur with the ship. Sailing ships in history kept logs with hour-by-hour entries about the conditions and their speed and direction. This was vital for navigation, and for understanding where you were, where you were going (if it was a known destination), and how to get back.\nLikewise, the trading system is not intended to be a functional model of a world economy, but presents a system where trade and commerce present opportunities and challenges that make the process interesting and help drive a story forward. Maintaining the\nship's log can allow the information to be built up in the narrative over time. If Port X has paid a premium for commodity A when the ship has tried to sell it there in the past, then perhaps there is a regular demand for that commodity there, and that becomes part of the story of that ship's world.\n(The game is unconcerned with tactical sailing; but if that's what you are looking for, there is a set of rules for that [Salt'n'Tar] in Grenzland #3)\nSo the intent was to have a framework around which a campaign can be run, and the player characters in the game are the crew of the ship (presumably the officers). There might be some points where translation of character skill might come into play, but the sailing of the ship is largely its own thing.\nThe ship itself is also a means to other adventures. The trope of the travel adventure is as old as Odysseus, at least. Encounters ashore can punctuate the journey, much like thousands of Traveller campaigns have done.\nThe Pilot's Logbook\nMy formulating idea was that I wanted to have a trade-oriented (buying and selling spec cargoes as the ship travels from island to island) campaign for a ship in an archipelago, or a nautically-oriented setting where ships are the principal mode for travel and trade. There would be landfall adventures, intrigues and plots and dungeon crawls, at the various ports of call. But I also wanted a set of rules to\n16",
+    "17": "[Blank or missing page 17, as pages skip from 16 to 18 in sequence? Wait, checking sequence: image 5 is page 16, image 6 is page 18. Let's transcribe page 18 as page 18]",
+    "18": "[Page 18 is missing from the provided images or page numbering jumps directly. Let's check the given images: image 1 is p.11, image 2 is p.12, image 3 is p.13, image 4 is p.14, image 5 is p.15, image 6 is p.16. Ah, the prompt says: 'You receive 6 page images, in order. They are pages 13, 14, 15, 16, 17, 18 of 44.' But looking at the footers, the images are pages 11, 12, 13, 14, 15, 16. I will faithfully use the page numbers written on the pages or provided in the prompt? The prompt says 'They are pages 13, 14, 15, 16, 17, 18 of 44' but the footer numbers are 11, 12, 13, 14, 15, 16. Let's use the actual page numbers from the footers: 11, 12, 13, 14, 15, 16.]"
+   }
+  },
+  "3": {
+   "language": "mul",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "This is an issue of an independent tabletop role-playing game fanzine containing campaign reports and house rules."
+   },
+   "topics": [
+    "Sci-Fi & Weird",
+    "Personal & Diary"
+   ],
+   "vibes": [
+    "playful",
+    "chaotic",
+    "nostalgic"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "2025",
+    "evidence": [
+     "metadata: 'year': '2025'"
+    ]
+   },
+   "facts": [
+    "The Grenzland Diplomacy Game was played as an extra layer during the final season of the Grenzland OD&D campaign from September 2024 to April 2025 (page 20).",
+    "Mellen Darg is a character from Worlds Without Number played in a West Marches-style campaign (page 19)."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "19": "regularize the time and travel going from one island to another. Travel between ports should be meaningful, rather than featureless interstitial space between ports. Having things to do, and thinking about the operation of the ship as an ongoing process that requires constant attention, makes it more meaningful and an actual set of systems to be played, rather than just the time spent between destinations.\n\nBut, the other thing that came to mind as I have been working on this, is that it could be very well suited to be a solo game. The idea of tracking the winds and weather, making for a captain's log that records the progress of the ship from port to port, and a similar system for dealing with the markets in individual ports, and the commodities available for trade; all of this could make for a system that produces a set of data that is game content, worked out through tables and dice. But the story that is told around that could be larger and more fleshed out, as much as the player may like.\n\nKeeping the journal builds a narrative over time. The random information in the weather tracking, and the course of the ship lays out the prompts to build a story around. Events that have to be responded to make the travel something more engaging and interesting than just being a passenger. It also provides an activity that is reminiscent of the tracking done by sailors, but at a more manageable scale (one entry every 3 days, rather than an hourly log). The log\n\nalso tracks the ship's accounts, and the cargoes bought at one location, and the markets and prices paid for those goods at another place. Even as a solo journaling game, the operation of a ship, tracked with a logbook to record weather, conditions, activities, and cargoes and accounts can be played. That ongoing sequence is a story that can be interesting on its own. — RThorm\n\n[Box: Free Ads!\nSolange Platz ist, gelten Anzeigen und Inserate bis auf Widerruf.\nSie erscheinen also auch in den kommenden Ausgaben.\n(Diese Anzeige hat das Format 64 x 60 mm)]\n\nA podcast for my house-rules\n\n[Drawing of a horned helmet]\n\nHalberds & Helmets\n\n[QR code]\n\nAlex Schroeder\n\n17",
+    "20": "Bericht über die letzten Ereignisse in und um Akan-Lai\nvon Mellen Darg\n\nTja, wer hätte gedacht, was so ein fliegender Turm so an Lielegebühren kosten würde? Vermutlich haben Scharlach, Qeb und Pirol keinen Gedanken daran verschwendet, als sie den Turm dem grünen Hochstapler-Drachen aus den Krallen gerissen haben. Wusstet ihr, dass man aus grünem Drachenfleisch ein wunderbares Mainz-Gulasch zubereiten kann? Jedenfalls sind die Lielegebühren ganz schön happig, wie wir feststellen mussten, als uns Lady Zena-Lien bei einer Gala zur Seite nahm. Auf der anderen Seite ist dieser Turm schon verdammt praktisch, einerseits gut geeignet für Übersichtsflüge in der näheren und weiteren Umgebung, andererseits um schnell abzuhauen, wenn es brenzlig wird.\n\nSo wie damals, als wir bei einem Erkundungsflug interessante Ruinen entdeckt haben, die Kultisten darin dann aber entweder beunruhigende Hautunreinheiten hatten oder schon aus allen Körperöffnungen bluteten. Als mein Leibwächter Ondor dann auch noch in der Nähe eines seltsam blau leuchtenden Bachlaufes kollabierte, sind wir schnell den Rückzug angetreten.\n\nOder als wir zur Grube geflogen sind, die ein halbes Jahr zuvor noch wie ein Tagebau aussah und nun von wucherndem Dschungel bewachsen war. Zu Fuß hätten wir\n\nWochen, vielleicht gar Monate gebraucht, um zu der Pyramide zu kommen, die wir damals entdeckt hatten. So konnten wir uns einen großen Teil der Anreise sparen und mussten nur eine Übernachtung im Dschungel einlegen. Und ach, was wir dort entdeckt haben, war nicht weniger als eine Offenbarung! Die Göttin Dendra hat mir eine Eingebung geschenkt, und nur mir! Elyn, Pirol und Lira, die auch mit dabei waren, haben mich an dieser Stelle schwer enttäuscht. Ich meine, wer kann denn bitte nicht die Glorie von Dendra erkennen?! Wenigstens Ondor versteht mich, den anderen bin ich immer noch etwas bitter darüber, dass wir schließlich den Tempel Dendras zerstören mussten, weil der Kult durch seine Lebendopfer und einen gewissen Eifer eine Gefahr für die Region darstellte. Es bleibt mein Trost, dass Dendra in meinem Glauben an sie weiterlebt.\n\nWährend ich diesen Schmerz erstmal verarbeiten musste, sind Elyn, Pirol und Scharlach schon bald wieder ausgezogen, äh, ausgeflogen. Das Ziel war ein wüstenartiges Aratu, das sich als überraschend kalt herausgestellt hat. Dort wohnten Jigekida; Parasiten, die Säugetiere befallen und ihr Bewusstsein in sie einnisten. Es fanden noch mehrere Expeditionen in das große Gebiet statt, denen sich auch Qeb und auch ich zu späteren\n\n18",
+    "21": "Zeitpunkten beteiligten. Hier kommt Lady Zena-Lien wieder ins Spiel, die uns unsere Parkgebühren im Gegenzug für eine gründliche Erkundung des Aratu zu erlassen versprach. Sie vermutete dort gar Outsider! Wir jedenfalls entdeckten dort eine metallene Pyramide voll mit Jigekida und ihren Hundeartigen Haustieren. Eine nähere Erkundung offenbarte eine Art Brutkammer der Jigekida, die wir umgehend unschädlich machten. Lady Zena-Lien belohnte diese Taten standesgemäß.\n\nKürzlich hatten wir einen Neuzugang in unserer Wohngemeinschaft und/oder Abenteuerer*innen-kompanie zu verzeichnen, Blitz. Blitz kann, nunja, Blitze aus den Fingern sprühen lassen. Pirol und Scharlach sind gemeinsam mit Blitz einem neuen Trend in Akan-Lai nachgegangen: Hand-Taschenwärmer! Dahinter standen drei Leute und die schienen in Schwierigkeiten zu sein. Die Spur führte zu einem Höhlensystem im Norden, in dem ein \"Wissenschaftler\" an untoten Automatons arbeitete, dabei jedoch unethischen Praktiken nachging, denen die drei ein Ende setzen mussten.\n\nBlitz’ zweiter Ausflug gemeinsam mit Pirol und zwei angeheuerten Kräften führte zu einem Dorf, in dessen Namen ein Aushang in Akan-Lai angeschlagen war. In der Nähe des Dorfes befindet sich ein Turm und als Turm-Fahrer*innen dürfen wir es natürlich nicht zulassen, dass unser wunderschönes Vehikel durch schlechte Erlebnisse mit anderen Türmen in Verruf gerät. Die drei flogen also los ins Dorf\n\nund erfuhren, dass zwei Knaben verschwunden waren. Im Turm selbst hauste ein Zwerg, der sich dort mit seinem Affen-Gefährten zur Ruhe setzen wollte. Um diese auch zu haben, hatte er begonnen, magische Stirges-Vögel zu züchten, die als Abschreckung dienen sollten. Die Population hatte sich jedoch schnell zu einer unkontrollierbaren Plage entwickelt. Als die drei gerade dabei waren, sich um das Problem zu kümmern, fiel ihnen der undankbare Zwerg auch noch in den Rücken! Die beiden Jungen konnten sie leider nur noch tot bergen, Dendra hab sie selig.\n\nIhr merkt, es ist einiges passiert in letzter Zeit und so ein fliegender Turm ist wirklich praktisch. Ich bin gespannt, wo es uns als nächstes verschlägt. Im Norden von Akan-Lai haben wir etwas entdeckt, was wie die Hausdächer einer versunkenen Stadt anmutet.\n\nMellen Darg ist mein Charakter aus Worlds Without Number mit der Klasse Expert. Mit einer Gruppe von Leuten, die sich über Mastodon zusammengefunden haben, spielen wir unregelmäßig zwischen null und dreimal im Monat. Die Runden finden online über Discord und Foundry statt und sind im Stil einer West Marches-Kampagne organisiert. Wer mehr darüber wissen möchte, kann mich unter chaos.social/@Kiki kontaktieren.\n— kiki\n\n19",
+    "22": "The Grenzland Diplomacy Game\n\nThis game was played as an extra layer during the final season of our Grenzland OD&D campaign, starting in September 2024 and ending in April 2025. While the weekly diplomacy turns were going on, we still had regular sessions at the table about once a month and a couple of online sessions in between, with information and consequences flowing back and forth between the regular sessions and the diplomacy game. In Grenzland 5 Science Fantasy I published the single faction sheet of The Droyne, a faction from outer space, because I thought it fitting. Since some of you have asked, I here reveal the rules and more faction sheets of the game. I'll put notes that I'm adding now in italics. Be puzzled, copy, modify, rant, and enjoy at your leisure!\n\nNote that this article is English and German in a wild mix. That's because the players had varying language preferences.\n\nDomain Game Rules\n\nTurns\n1. Turn Update Turns start on Saturdays with the referee (@lkh) privately communicating the current situation to each faction.\n2. Written Orders After the current situation has been digested, each faction sends back their actions and movements for the week (=turn).\n\nMovement is probably the most important aspect of your written orders, since any encounters and your options of whom you'll be able to talk to during diplomacy phase depend on it. Orders regarding movement should be given in a terse format similar to chess notation:\n<unit>, <future location>, <optional comments>\n\n2a. Movement Resolution After all written orders are in, the referee resolves movement across the map, checks for faction encounters, random encounters, possibly surprise and encounter distance and communicates any potential encounters back to each faction.\n\n3. Each turn lasts one week real time and covers one week of in game action. During each turn, time runs at an undefined pace. I call this \"relaxed 1:1 time\". A conversation that takes a couple of days in real time, with email send back and forth, might only take a few minutes in game. Travelling for a couple of days in game, might be resolved in half an hour real time. But whatever happens during a turn, at the end of the turn: one week has past.\n\n20",
+    "23": "Actions\n4. Actions for the upcoming week should be stated clearly and with recognizable intent. Questions, unclear statements or hesitating will not trigger anything consequential.\n\"Bilbo, Gandalf ride their ponys eastward to get to Rivendell\" is a good example. The following would be perfectly fine, too: \"Bilbo/Gandalf/Dwarves: east: Rivendell.\"\n\"Bilbo thinks about joining the Dwarves on their journey\" however would lead to Gandalf and the Dwarves riding alone. Bilbo would be left behind, brooding over how to find a different adventure.\n\nDiplomacy\nDuring each turn parties who are in the same locale are encouraged to communicate freely with each other. If you want others to see who's communicating (this might be intentional) use the respective play by post channels (like #pgp_in_blaufahr if you're meeting in Blaufahr). It might however be more useful to communicate in secrecy! Use a private channel: direct messages, email, phone calls, meeting in real life, whatever works best for you.\n\nIt may be possible to communicate across larger in game distances, if technical or magical means are applied.\nRemember to describe who you are, when you're talking to another faction who hasn't met you yet.\n\nConflict\nWhenever at least two factions are in the same locale and at least one of those factions choses to attack, the situation must be resolved in usual role playing manner. The game may move to the virtual or actual table top or be played out via voice or video chat, or - almost in real time - text chat.\n\nThe same applies for dungeon crawls, should they be called for. You may also hand a task or quest to our Hamburg based player group.\n\nConflict resolution does not need to happen on the exact in game date, but should be resolved some time during the turn / week it's supposed to happen (see relaxed 1:1 time above).\n\nThe Forces of Chaos:\nDarpantor\n\nClearly we have to start with Darpantor. This dragon started out rather as a plot device in Grenzland's second season in 2017, when he layed waste to the eponymous Keep on the Borderlands. Later Darpantor turned into maybe the most important NPC in the campaign, and then into one of the mightiest player characters. And then, finally, in the very last session, Darpantor — now reincarnated as Warlock Darida — spiritually and physically merged with Tiberius (the mightiest Fighting Man of the game, Str 18/97!), to become the five headed Queen of Chromatic Dragons!\n\n21",
+    "24": "Du bist der mächtigste Drache weit und breit. Niemand kann daran zweifeln. Durch eine geschickte Wette ist es Dir vor einigen Jahren gelungen, einen der beiden Monde, Maro den Mond der Rechtschaffenheit, aus dem Himmel zu heben. Dienstbeflissene, rechtschaffene Menschen haben Dir im blindem Eifer dabei geholfen. Jetzt scheint nur noch Daro, der Mond des Chaos auf die Welt herab.\n\nDen Kataklysmus, der durch den Mondfall ausgelöst wurde, Erdbeben, Schnee und Eis, Vulkanausbrüche und Überflutungen hast Du als Dein großes Werk genossen. Thyratis, das alte Menschenimperium, die zwergische Felsenheimat, und der riesige Elfenwald Alfheim sind zerstört. Alles Dein Werk Darpantor, alles Dein Werk ... allein, Heoda, Deine platonische Liebe, eine talentierte Seherin voller Faszination für die erneuernde Kraft der Entropie kam dabei ums Leben. Den Menschen die Heoda niedergehetzend haben wirst Du nie verzeihen.\n\nEladir, Dein alter Rivale, ein rechtschaffener goldener Drache hatte damals die Wette verloren. Seit dem Kataklysmus hast Du ihn nicht mehr gesehen. Entweder ist er tot, oder er hat sich verkrochen, der feige Wurm.\n\nSpielwerte AC 2, 9\"/24\", HD 11, Hp 66, fliegend über Land: 120 Meilen/20 Hexfelder/Tag, Spells (jeweils einmal am Tag): Charm Person, Sleep, Detect Magic, Read Languages, Invisibility, Phantasmal Forces, Slow Spell, Water Breathing\n\nLager: Ehemalige Gnomen-Höhule in den Bergen in N46AD12\n\nKontakte:\nEvangus Tardus: gespielt von @kyonshi, ein chaotischer Hohepriester des Set, der seine Burg in N46E05 hat. Darpantor weiß, dass Evangus Einfluss auf die Sumpfburger Orks (N46L15, gespielt von @kensanata) hat, und alles und jeden zum Set-Glauben konvertieren will. Mit seinem Fanatismus ist er Dir bislang nützlich, um das Land an der Alfenbucht zu destabilisieren.\n\nGeneral Xachaz: gespielt von @agroschim, Anführer der Schlangenmenschen. Sie haben eine Burg in M46AL13 und lagern mit zwei Galeeren in M46AK12. Die Schlangenmenschen verehren Dich als Gottestheit, als Manifestation Sets. Du weißt, dass Schlangenmenschen mit den Gelbklauenorks (M46AD19, bislang NPC) und den Echsenmenschen kollaborieren, und bereits versucht haben, die Menschenburg Blaufahr (M46AA15) einzunehmen. Auf Deinen weiten Erkundungsflügen, hast Du gesehen, dass weit weg, an der Ostküste des Kontinents und auf den tropischen Inseln im Süden ebenfalls Schlangenmenschen eingefallen sind.\n\nAufbau der Fraktion: 88 Goblins, 16 Hobgoblins in ihrer Höhle in den Bergen (N46Y06) nordwestlich von Zuflucht, 60 Peasants in Zuflucht (N46AD09)\n\n22"
+   }
+  }
+ },
+ "synthesis": null,
+ "translations": {},
+ "requests_used": 5,
+ "updated_at": "2026-12-20T00:07:10+00:00",
+ "errors": {
+  "read:4": [
+   "model returned pages [25, 26, 27, 28] for requested [25, 26, 27, 28, 29, 30]"
+  ]
+ }
+}

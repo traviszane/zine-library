@@ -363,14 +363,15 @@
  },
  "synthesis": null,
  "translations": {},
- "requests_used": 4,
- "updated_at": "2026-12-19T01:42:53+00:00",
+ "requests_used": 5,
+ "updated_at": "2026-12-20T00:05:55+00:00",
  "errors": {
   "read:0": [
    "2026-12-19T01:42:03+00:00 ValueError: Gemini blocked the reply (block_reason=None, finish_reason=RECITATION)",
    "2026-12-19T01:42:15+00:00 ValueError: Gemini blocked the reply (block_reason=None, finish_reason=RECITATION)"
   ],
   "read:2": [
+   "model returned pages [13, 14, 15, 16] for requested [13, 14, 15, 16, 17, 18]",
    "model returned pages [13, 14, 15, 16] for requested [13, 14, 15, 16, 17, 18]"
   ]
  }

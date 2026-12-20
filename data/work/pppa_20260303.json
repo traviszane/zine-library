@@ -1,0 +1,507 @@
+{
+ "id": "pppa_20260303",
+ "status": "reading",
+ "started_at": "2026-12-20T00:47:26+00:00",
+ "entry": {
+  "id": "pppa_20260303",
+  "title": "PPPA Zine",
+  "maker": "INDEX",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "en",
+  "language_raw": "eng",
+  "year": "2026",
+  "date_raw": "2026-02-01T00:00:00Z",
+  "license": {
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "code": "by",
+   "name": "CC BY 4.0",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/pppa_20260303",
+  "manifest_url": "https://iiif.archive.org/iiif/3/pppa_20260303/manifest.json",
+  "page_count": 52,
+  "subjects": [
+   "palestine",
+   "archive",
+   "posters",
+   "resistance"
+  ],
+  "collections": [
+   "zines_inbox",
+   "zines",
+   "fav-ike_mcdonald"
+  ],
+  "description_raw": "This zine gathers a small selection of posters from across the web, including the Pal- estine Poster Project Archive, a web-based archival and teaching resource that makes thousands of Palestine posters accessible for study and public use. The posters reproduced here are drawn primarily from the last century — a span in which resistance persists across generations, where struggle is voiced, organised, and remembered, and where earlier images continue to meet the present. These posters circulate as residues of an ongoing struggle: traces of intergenerational occupation and of the worlds made in resistance to it. The selection is limited by the constraints of physical format and production costs. The pharmakon of the archive persists here as well: it preserves and circulates even as it delimits — fixing some things in place while excluding others. Readers are encouraged to explore the full Palestine Poster Project Archive online: palestineposterproject.org From the river to the sea, Palestine will be free.",
+  "flags": [],
+  "collected_at": "2026-12-04T10:57:26+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/pppa_20260303%2Fpppa%20with%20blled_jp2.zip%2Fpppa%20with%20blled_jp2%2Fpppa%20with%20blled_0000.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/pppa_20260303%2Fpppa%20with%20blled_jp2.zip%2Fpppa%20with%20blled_jp2%2Fpppa%20with%20blled_0001.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/pppa_20260303%2Fpppa%20with%20blled_jp2.zip%2Fpppa%20with%20blled_jp2%2Fpppa%20with%20blled_0002.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/pppa_20260303%2Fpppa%20with%20blled_jp2.zip%2Fpppa%20with%20blled_jp2%2Fpppa%20with%20blled_0003.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/pppa_20260303%2Fpppa%20with%20blled_jp2.zip%2Fpppa%20with%20blled_jp2%2Fpppa%20with%20blled_0004.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/pppa_20260303%2Fpppa%20with%20blled_jp2.zip%2Fpppa%20with%20blled_jp2%2Fpppa%20with%20blled_0005.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/pppa_20260303%2Fpppa%20with%20blled_jp2.zip%2Fpppa%20with%20blled_jp2%2Fpppa%20with%20blled_0006.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/pppa_20260303%2Fpppa%20with%20blled_jp2.zip%2Fpppa%20with%20blled_jp2%2Fpppa%20with%20blled_0007.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 9,
+   "label": "8",
+   "image": "https://iiif.archive.org/image/iiif/3/pppa_20260303%2Fpppa%20with%20blled_jp2.zip%2Fpppa%20with%20blled_jp2%2Fpppa%20with%20blled_0008.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 10,
+   "label": "9",
+   "image": "https://iiif.archive.org/image/iiif/3/pppa_20260303%2Fpppa%20with%20blled_jp2.zip%2Fpppa%20with%20blled_jp2%2Fpppa%20with%20blled_0009.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 11,
+   "label": "10",
+   "image": "https://iiif.archive.org/image/iiif/3/pppa_20260303%2Fpppa%20with%20blled_jp2.zip%2Fpppa%20with%20blled_jp2%2Fpppa%20with%20blled_0010.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 12,
+   "label": "11",
+   "image": "https://iiif.archive.org/image/iiif/3/pppa_20260303%2Fpppa%20with%20blled_jp2.zip%2Fpppa%20with%20blled_jp2%2Fpppa%20with%20blled_0011.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 13,
+   "label": "12",
+   "image": "https://iiif.archive.org/image/iiif/3/pppa_20260303%2Fpppa%20with%20blled_jp2.zip%2Fpppa%20with%20blled_jp2%2Fpppa%20with%20blled_0012.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 14,
+   "label": "13",
+   "image": "https://iiif.archive.org/image/iiif/3/pppa_20260303%2Fpppa%20with%20blled_jp2.zip%2Fpppa%20with%20blled_jp2%2Fpppa%20with%20blled_0013.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 15,
+   "label": "14",
+   "image": "https://iiif.archive.org/image/iiif/3/pppa_20260303%2Fpppa%20with%20blled_jp2.zip%2Fpppa%20with%20blled_jp2%2Fpppa%20with%20blled_0014.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 16,
+   "label": "15",
+   "image": "https://iiif.archive.org/image/iiif/3/pppa_20260303%2Fpppa%20with%20blled_jp2.zip%2Fpppa%20with%20blled_jp2%2Fpppa%20with%20blled_0015.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 17,
+   "label": "16",
+   "image": "https://iiif.archive.org/image/iiif/3/pppa_20260303%2Fpppa%20with%20blled_jp2.zip%2Fpppa%20with%20blled_jp2%2Fpppa%20with%20blled_0016.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 18,
+   "label": "17",
+   "image": "https://iiif.archive.org/image/iiif/3/pppa_20260303%2Fpppa%20with%20blled_jp2.zip%2Fpppa%20with%20blled_jp2%2Fpppa%20with%20blled_0017.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 19,
+   "label": "18",
+   "image": "https://iiif.archive.org/image/iiif/3/pppa_20260303%2Fpppa%20with%20blled_jp2.zip%2Fpppa%20with%20blled_jp2%2Fpppa%20with%20blled_0018.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 20,
+   "label": "19",
+   "image": "https://iiif.archive.org/image/iiif/3/pppa_20260303%2Fpppa%20with%20blled_jp2.zip%2Fpppa%20with%20blled_jp2%2Fpppa%20with%20blled_0019.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 21,
+   "label": "20",
+   "image": "https://iiif.archive.org/image/iiif/3/pppa_20260303%2Fpppa%20with%20blled_jp2.zip%2Fpppa%20with%20blled_jp2%2Fpppa%20with%20blled_0020.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 22,
+   "label": "21",
+   "image": "https://iiif.archive.org/image/iiif/3/pppa_20260303%2Fpppa%20with%20blled_jp2.zip%2Fpppa%20with%20blled_jp2%2Fpppa%20with%20blled_0021.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 23,
+   "label": "22",
+   "image": "https://iiif.archive.org/image/iiif/3/pppa_20260303%2Fpppa%20with%20blled_jp2.zip%2Fpppa%20with%20blled_jp2%2Fpppa%20with%20blled_0022.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 24,
+   "label": "23",
+   "image": "https://iiif.archive.org/image/iiif/3/pppa_20260303%2Fpppa%20with%20blled_jp2.zip%2Fpppa%20with%20blled_jp2%2Fpppa%20with%20blled_0023.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 25,
+   "label": "24",
+   "image": "https://iiif.archive.org/image/iiif/3/pppa_20260303%2Fpppa%20with%20blled_jp2.zip%2Fpppa%20with%20blled_jp2%2Fpppa%20with%20blled_0024.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 26,
+   "label": "25",
+   "image": "https://iiif.archive.org/image/iiif/3/pppa_20260303%2Fpppa%20with%20blled_jp2.zip%2Fpppa%20with%20blled_jp2%2Fpppa%20with%20blled_0025.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 27,
+   "label": "26",
+   "image": "https://iiif.archive.org/image/iiif/3/pppa_20260303%2Fpppa%20with%20blled_jp2.zip%2Fpppa%20with%20blled_jp2%2Fpppa%20with%20blled_0026.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 28,
+   "label": "27",
+   "image": "https://iiif.archive.org/image/iiif/3/pppa_20260303%2Fpppa%20with%20blled_jp2.zip%2Fpppa%20with%20blled_jp2%2Fpppa%20with%20blled_0027.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 29,
+   "label": "28",
+   "image": "https://iiif.archive.org/image/iiif/3/pppa_20260303%2Fpppa%20with%20blled_jp2.zip%2Fpppa%20with%20blled_jp2%2Fpppa%20with%20blled_0028.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 30,
+   "label": "29",
+   "image": "https://iiif.archive.org/image/iiif/3/pppa_20260303%2Fpppa%20with%20blled_jp2.zip%2Fpppa%20with%20blled_jp2%2Fpppa%20with%20blled_0029.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 31,
+   "label": "30",
+   "image": "https://iiif.archive.org/image/iiif/3/pppa_20260303%2Fpppa%20with%20blled_jp2.zip%2Fpppa%20with%20blled_jp2%2Fpppa%20with%20blled_0030.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 32,
+   "label": "31",
+   "image": "https://iiif.archive.org/image/iiif/3/pppa_20260303%2Fpppa%20with%20blled_jp2.zip%2Fpppa%20with%20blled_jp2%2Fpppa%20with%20blled_0031.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 33,
+   "label": "32",
+   "image": "https://iiif.archive.org/image/iiif/3/pppa_20260303%2Fpppa%20with%20blled_jp2.zip%2Fpppa%20with%20blled_jp2%2Fpppa%20with%20blled_0032.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 34,
+   "label": "33",
+   "image": "https://iiif.archive.org/image/iiif/3/pppa_20260303%2Fpppa%20with%20blled_jp2.zip%2Fpppa%20with%20blled_jp2%2Fpppa%20with%20blled_0033.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 35,
+   "label": "34",
+   "image": "https://iiif.archive.org/image/iiif/3/pppa_20260303%2Fpppa%20with%20blled_jp2.zip%2Fpppa%20with%20blled_jp2%2Fpppa%20with%20blled_0034.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 36,
+   "label": "35",
+   "image": "https://iiif.archive.org/image/iiif/3/pppa_20260303%2Fpppa%20with%20blled_jp2.zip%2Fpppa%20with%20blled_jp2%2Fpppa%20with%20blled_0035.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 37,
+   "label": "36",
+   "image": "https://iiif.archive.org/image/iiif/3/pppa_20260303%2Fpppa%20with%20blled_jp2.zip%2Fpppa%20with%20blled_jp2%2Fpppa%20with%20blled_0036.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 38,
+   "label": "37",
+   "image": "https://iiif.archive.org/image/iiif/3/pppa_20260303%2Fpppa%20with%20blled_jp2.zip%2Fpppa%20with%20blled_jp2%2Fpppa%20with%20blled_0037.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 39,
+   "label": "38",
+   "image": "https://iiif.archive.org/image/iiif/3/pppa_20260303%2Fpppa%20with%20blled_jp2.zip%2Fpppa%20with%20blled_jp2%2Fpppa%20with%20blled_0038.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 40,
+   "label": "39",
+   "image": "https://iiif.archive.org/image/iiif/3/pppa_20260303%2Fpppa%20with%20blled_jp2.zip%2Fpppa%20with%20blled_jp2%2Fpppa%20with%20blled_0039.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 41,
+   "label": "40",
+   "image": "https://iiif.archive.org/image/iiif/3/pppa_20260303%2Fpppa%20with%20blled_jp2.zip%2Fpppa%20with%20blled_jp2%2Fpppa%20with%20blled_0040.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 42,
+   "label": "41",
+   "image": "https://iiif.archive.org/image/iiif/3/pppa_20260303%2Fpppa%20with%20blled_jp2.zip%2Fpppa%20with%20blled_jp2%2Fpppa%20with%20blled_0041.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 43,
+   "label": "42",
+   "image": "https://iiif.archive.org/image/iiif/3/pppa_20260303%2Fpppa%20with%20blled_jp2.zip%2Fpppa%20with%20blled_jp2%2Fpppa%20with%20blled_0042.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 44,
+   "label": "43",
+   "image": "https://iiif.archive.org/image/iiif/3/pppa_20260303%2Fpppa%20with%20blled_jp2.zip%2Fpppa%20with%20blled_jp2%2Fpppa%20with%20blled_0043.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 45,
+   "label": "44",
+   "image": "https://iiif.archive.org/image/iiif/3/pppa_20260303%2Fpppa%20with%20blled_jp2.zip%2Fpppa%20with%20blled_jp2%2Fpppa%20with%20blled_0044.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 46,
+   "label": "45",
+   "image": "https://iiif.archive.org/image/iiif/3/pppa_20260303%2Fpppa%20with%20blled_jp2.zip%2Fpppa%20with%20blled_jp2%2Fpppa%20with%20blled_0045.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 47,
+   "label": "46",
+   "image": "https://iiif.archive.org/image/iiif/3/pppa_20260303%2Fpppa%20with%20blled_jp2.zip%2Fpppa%20with%20blled_jp2%2Fpppa%20with%20blled_0046.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 48,
+   "label": "47",
+   "image": "https://iiif.archive.org/image/iiif/3/pppa_20260303%2Fpppa%20with%20blled_jp2.zip%2Fpppa%20with%20blled_jp2%2Fpppa%20with%20blled_0047.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 49,
+   "label": "48",
+   "image": "https://iiif.archive.org/image/iiif/3/pppa_20260303%2Fpppa%20with%20blled_jp2.zip%2Fpppa%20with%20blled_jp2%2Fpppa%20with%20blled_0048.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 50,
+   "label": "49",
+   "image": "https://iiif.archive.org/image/iiif/3/pppa_20260303%2Fpppa%20with%20blled_jp2.zip%2Fpppa%20with%20blled_jp2%2Fpppa%20with%20blled_0049.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 51,
+   "label": "50",
+   "image": "https://iiif.archive.org/image/iiif/3/pppa_20260303%2Fpppa%20with%20blled_jp2.zip%2Fpppa%20with%20blled_jp2%2Fpppa%20with%20blled_0050.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 52,
+   "label": "51",
+   "image": "https://iiif.archive.org/image/iiif/3/pppa_20260303%2Fpppa%20with%20blled_jp2.zip%2Fpppa%20with%20blled_jp2%2Fpppa%20with%20blled_0051.jp2",
+   "width": 1749,
+   "height": 2481
+  }
+ ],
+ "batches": {
+  "0": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "The publication explicitly identifies itself as a zine and gathers independent political poster art."
+   },
+   "topics": [
+    "Politics & DIY",
+    "Art & Comics"
+   ],
+   "vibes": [
+    "urgent",
+    "defiant",
+    "earnest"
+   ],
+   "origin": {
+    "publisher": "INDEX",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "2026",
+    "evidence": [
+     "metadata: maker: 'INDEX'",
+     "metadata: year: '2026'"
+    ]
+   },
+   "facts": [
+    "page 3: Produced on Wurundjeri Country of the Kulin Nation.",
+    "page 3: All revenue will support mutual aid.",
+    "page 5: Gathers a small selection of posters from across the web including the Palestine Poster Project Archive."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "1": "[Arabic text]: ملصقات في النضال\nقرن من الطباعة الفلسطينية\n\nSELECTED POSTERS FROM A CENTURY OF PALESTINIAN PRINT",
+    "2": "[Blank page]",
+    "3": "Produced on Wurundjeri Country of the Kulin Nation.\n\nAll revenue will support mutual aid.",
+    "4": "[Blank page]",
+    "5": "This zine gathers a small selection of posters from across the web, including the Palestine Poster Project Archive, a web-based archival and teaching resource that makes thousands of Palestine posters accessible for study and public use.\n\nThe posters reproduced here are drawn primarily from the last century — a span in which resistance persists across generations, where struggle is voiced, organised, and remembered, and where earlier images continue to meet the present. These posters circulate as residues of an ongoing struggle: traces of intergenerational occupation and of the worlds made in resistance to it.\n\nThe selection is limited by the constraints of physical format and production costs. The pharmakon of the archive persists here as well: it preserves and circulates even as it delimits — fixing some things in place while excluding others.\n\nReaders are encouraged to explore the full Palestine Poster Project Archive online:\npalestineposterproject.org\n\nFrom the river to the sea, Palestine will be free.",
+    "6": "[Blank page]"
+   }
+  },
+  "1": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "This is a curated collection of political resistance posters published as a zine."
+   },
+   "topics": [
+    "Politics & DIY"
+   ],
+   "vibes": [
+    "urgent",
+    "defiant"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "2026",
+    "evidence": [
+     "metadata: 'date_raw': '2026-02-01T00:00:00Z'"
+    ]
+   },
+   "facts": [
+    "page 7 features a poster titled Continuous Spring from 1985",
+    "page 8 features a poster by Nabil Anani titled The Union of Women's Action Committees from 1989",
+    "page 9 features a poster titled To Defend the Right of Return from 1990",
+    "page 10 features a poster by Ahmad Hegazi titled Palestinian Unity is the Way to Victory from circa 1985",
+    "page 11 features a poster titled Visit Palestine from 1936",
+    "page 12 features a poster titled Visit Palestine from 2009"
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "7": "[Arabic text reading 'الذكرى الـ١٧ لانطلاقتنا ربيع دائم للبندقية الثائرة']\n17th ANNIVERSARY OF OUR START... A CONTINUOUS SPRING FOR THE REVOLUTIONARY WEAPON\n[Illustration of a stylized dandelion with a Palestinian revolutionary emblem in the center]\n[Arabic text at the bottom]\nContinuous Spring\n1985",
+    "8": "[Arabic text reading 'اتحاد لجان العمل النسائي في المناطق المحتلة']\nThe Union of Women's Action Committees\nNabil Anani\n1989",
+    "9": "[Arabic text reading 'يوم الأرض' and '٣٠ آذار']\n[Illustration of a hand holding a Palestinian flag and a key]\n[Arabic text at the bottom]\nTo Defend the Right of Return\n1990",
+    "10": "[Arabic text reading 'وحدة شعبنا ضمانة انتصارنا']\nPalestinian Unity is the Way to Victory\nAhmad Hegazi\nCirca 1985",
+    "11": "[Illustration of the city of Jerusalem featuring the Dome of the Rock under a large tree]\nVISIT PALESTINE\n1936",
+    "12": "[Illustration of the city of Jerusalem behind a separation wall under a large tree]\nVISIT PALESTINE\n2009"
+   }
+  }
+ },
+ "synthesis": null,
+ "translations": {},
+ "requests_used": 2,
+ "updated_at": "2026-12-20T00:47:57+00:00"
+}
