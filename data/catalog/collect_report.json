@@ -275,9 +275,7 @@
     "IIIF page image did not load": 5,
     "excluded collection": 2
   },
-  "this_run": {
-    "rejected: NoDerivatives license": 1
-  },
+  "this_run": {},
   "ia_requests_this_run": 25,
-  "generated_at": "2026-12-20T17:45:33+00:00"
+  "generated_at": "2026-12-21T00:47:07+00:00"
 }

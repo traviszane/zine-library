@@ -1,0 +1,170 @@
+{
+ "id": "retales-masoneria-numero-004",
+ "status": "reading",
+ "started_at": "2026-12-21T01:42:18+00:00",
+ "entry": {
+  "id": "retales-masoneria-numero-004",
+  "title": "Retales Masoneria Numero 004",
+  "maker": "Grupo Piedra Angular",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "es",
+  "language_raw": "spa",
+  "year": "2011",
+  "date_raw": "2011-12-15T00:00:00Z",
+  "license": {
+   "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "code": "by-nc-sa",
+   "name": "CC BY-NC-SA 4.0",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/retales-masoneria-numero-004",
+  "manifest_url": "https://iiif.archive.org/iiif/3/retales-masoneria-numero-004/manifest.json",
+  "page_count": 12,
+  "subjects": [
+   "Masoneria"
+  ],
+  "collections": [
+   "zines_inbox",
+   "zines"
+  ],
+  "description_raw": "Revista digital gratuita de tematica masonica",
+  "flags": [],
+  "collected_at": "2026-12-04T11:12:41+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-004%2FRetales%20Masoneria%20Numero%20004_jp2.zip%2FRetales%20Masoneria%20Numero%20004_jp2%2FRetales%20Masoneria%20Numero%20004_0000.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-004%2FRetales%20Masoneria%20Numero%20004_jp2.zip%2FRetales%20Masoneria%20Numero%20004_jp2%2FRetales%20Masoneria%20Numero%20004_0001.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-004%2FRetales%20Masoneria%20Numero%20004_jp2.zip%2FRetales%20Masoneria%20Numero%20004_jp2%2FRetales%20Masoneria%20Numero%20004_0002.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-004%2FRetales%20Masoneria%20Numero%20004_jp2.zip%2FRetales%20Masoneria%20Numero%20004_jp2%2FRetales%20Masoneria%20Numero%20004_0003.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-004%2FRetales%20Masoneria%20Numero%20004_jp2.zip%2FRetales%20Masoneria%20Numero%20004_jp2%2FRetales%20Masoneria%20Numero%20004_0004.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-004%2FRetales%20Masoneria%20Numero%20004_jp2.zip%2FRetales%20Masoneria%20Numero%20004_jp2%2FRetales%20Masoneria%20Numero%20004_0005.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-004%2FRetales%20Masoneria%20Numero%20004_jp2.zip%2FRetales%20Masoneria%20Numero%20004_jp2%2FRetales%20Masoneria%20Numero%20004_0006.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-004%2FRetales%20Masoneria%20Numero%20004_jp2.zip%2FRetales%20Masoneria%20Numero%20004_jp2%2FRetales%20Masoneria%20Numero%20004_0007.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 9,
+   "label": "8",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-004%2FRetales%20Masoneria%20Numero%20004_jp2.zip%2FRetales%20Masoneria%20Numero%20004_jp2%2FRetales%20Masoneria%20Numero%20004_0008.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 10,
+   "label": "9",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-004%2FRetales%20Masoneria%20Numero%20004_jp2.zip%2FRetales%20Masoneria%20Numero%20004_jp2%2FRetales%20Masoneria%20Numero%20004_0009.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 11,
+   "label": "10",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-004%2FRetales%20Masoneria%20Numero%20004_jp2.zip%2FRetales%20Masoneria%20Numero%20004_jp2%2FRetales%20Masoneria%20Numero%20004_0010.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 12,
+   "label": "11",
+   "image": "https://iiif.archive.org/image/iiif/3/retales-masoneria-numero-004%2FRetales%20Masoneria%20Numero%20004_jp2.zip%2FRetales%20Masoneria%20Numero%20004_jp2%2FRetales%20Masoneria%20Numero%20004_0011.jp2",
+   "width": 2481,
+   "height": 3508
+  }
+ ],
+ "batches": {
+  "0": {
+   "texts": {
+    "1": "",
+    "2": "",
+    "3": "",
+    "4": "",
+    "5": "",
+    "6": ""
+   },
+   "skipped": "2026-12-21T01:42:50+00:00 ValueError: Gemini blocked the reply (block_reason=None, finish_reason=RECITATION)",
+   "language": "",
+   "is_zine": {
+    "verdict": "unsure",
+    "reason": "pages not transcribed"
+   },
+   "topics": [],
+   "vibes": [],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "",
+    "evidence": []
+   },
+   "facts": [],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   }
+  }
+ },
+ "synthesis": null,
+ "translations": {},
+ "requests_used": 2,
+ "updated_at": "2026-12-21T01:42:56+00:00",
+ "errors": {
+  "read:0": [
+   "2026-12-21T01:42:38+00:00 ValueError: Gemini blocked the reply (block_reason=None, finish_reason=RECITATION)",
+   "2026-12-21T01:42:50+00:00 ValueError: Gemini blocked the reply (block_reason=None, finish_reason=RECITATION)"
+  ]
+ }
+}
