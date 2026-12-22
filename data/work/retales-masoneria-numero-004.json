@@ -1,6 +1,6 @@
 {
  "id": "retales-masoneria-numero-004",
- "status": "reading",
+ "status": "failed",
  "started_at": "2026-12-21T01:42:18+00:00",
  "entry": {
   "id": "retales-masoneria-numero-004",
@@ -155,16 +155,53 @@
     "personal_info": false,
     "notes": ""
    }
+  },
+  "1": {
+   "texts": {
+    "7": "",
+    "8": "",
+    "9": "",
+    "10": "",
+    "11": "",
+    "12": ""
+   },
+   "skipped": "2026-12-22T02:54:34+00:00 ValueError: Gemini blocked the reply (block_reason=None, finish_reason=RECITATION)",
+   "language": "",
+   "is_zine": {
+    "verdict": "unsure",
+    "reason": "pages not transcribed"
+   },
+   "topics": [],
+   "vibes": [],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "",
+    "evidence": []
+   },
+   "facts": [],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   }
   }
  },
  "synthesis": null,
  "translations": {},
- "requests_used": 2,
- "updated_at": "2026-12-21T01:42:56+00:00",
+ "requests_used": 4,
+ "updated_at": "2026-12-22T02:54:34+00:00",
  "errors": {
   "read:0": [
    "2026-12-21T01:42:38+00:00 ValueError: Gemini blocked the reply (block_reason=None, finish_reason=RECITATION)",
    "2026-12-21T01:42:50+00:00 ValueError: Gemini blocked the reply (block_reason=None, finish_reason=RECITATION)"
+  ],
+  "read:1": [
+   "2026-12-22T02:53:57+00:00 ValueError: Gemini blocked the reply (block_reason=None, finish_reason=RECITATION)",
+   "2026-12-22T02:54:34+00:00 ValueError: Gemini blocked the reply (block_reason=None, finish_reason=RECITATION)"
   ]
  }
 }

@@ -1,0 +1,285 @@
+{
+ "id": "how-to-become-famous",
+ "status": "done",
+ "started_at": "2026-12-22T03:50:27+00:00",
+ "entry": {
+  "id": "how-to-become-famous",
+  "title": "How To Become Famous",
+  "maker": "Eddie the Okay",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "",
+  "language_raw": "english-handwritten",
+  "year": "2025",
+  "date_raw": "2025-03-02T00:00:00Z",
+  "license": {
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "code": "by-nc",
+   "name": "CC BY-NC 4.0",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/how-to-become-famous",
+  "manifest_url": "https://iiif.archive.org/iiif/3/how-to-become-famous/manifest.json",
+  "page_count": 5,
+  "subjects": [
+   "Zine",
+   "Lovely_Crafts"
+  ],
+  "collections": [
+   "zines_inbox",
+   "zines"
+  ],
+  "description_raw": "My 4th zine & one of my bests. This actually originated from a collab zine I was working on that got scrapped. Pirate it.",
+  "flags": [],
+  "collected_at": "2026-12-02T17:14:26+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/how-to-become-famous%2FHow%20to%20Become%20Famous_jp2.zip%2FHow%20to%20Become%20Famous_jp2%2FHow%20to%20Become%20Famous_0000.jp2",
+   "width": 1452,
+   "height": 2195
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/how-to-become-famous%2FHow%20to%20Become%20Famous_jp2.zip%2FHow%20to%20Become%20Famous_jp2%2FHow%20to%20Become%20Famous_0001.jp2",
+   "width": 1678,
+   "height": 1305
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/how-to-become-famous%2FHow%20to%20Become%20Famous_jp2.zip%2FHow%20to%20Become%20Famous_jp2%2FHow%20to%20Become%20Famous_0002.jp2",
+   "width": 1790,
+   "height": 1364
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/how-to-become-famous%2FHow%20to%20Become%20Famous_jp2.zip%2FHow%20to%20Become%20Famous_jp2%2FHow%20to%20Become%20Famous_0003.jp2",
+   "width": 1879,
+   "height": 1463
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/how-to-become-famous%2FHow%20to%20Become%20Famous_jp2.zip%2FHow%20to%20Become%20Famous_jp2%2FHow%20to%20Become%20Famous_0004.jp2",
+   "width": 1246,
+   "height": 1937
+  }
+ ],
+ "batches": {
+  "0": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is a hand-drawn, self-published mini comic with DIY aesthetics and publishing credits."
+   },
+   "topics": [
+    "Art & Comics",
+    "Personal & Diary"
+   ],
+   "vibes": [
+    "chaotic",
+    "melancholy",
+    "funny"
+   ],
+   "origin": {
+    "publisher": "Lovely Crafts",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "2025",
+    "evidence": [
+     "page 5: 'PUBLISHED BY LOVELY CRAFTS'",
+     "metadata: 'year': '2025'"
+    ]
+   },
+   "facts": [
+    "page 5: The zine was illustrated by Eddie the Okay.",
+    "page 5: The zine was published by Lovely Crafts."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "1": "[drawing of a character in a tank top and red shorts with red accents, raising arms] [red speech bubble at top] How To Become FAMOUS",
+    "2": "[red banner at top] Do you wish to be famous? Here's how: [drawing of character punching a red punching bag with another person watching] Step 1: Find your passion Step 2: Get yourself a mentor Step 3: Improve upon your craft [arrow pointing right]",
+    "3": "[red banner at top with smiley face] Step 4: Share it with the world Step 5: Meet other famous people [drawing of character in tuxedo and top hat interacting with others] [red banner at bottom with sad face] Step 6: Ruin your relations with your mentor Step 7: Hate your newfound success",
+    "4": "Step 8: Burn all remaining bridges Step 9: Hate what your life has become Step 10: Die at age 27 [drawing of character lying down with X eyes and red mark] CONGRATULATIONS, YOU'RE NOW FAMOUS! [smiley face with dollar sign] *hopefully.",
+    "5": "[handwritten] [upside-down text at top] (THANK YOU CHARLIE) PUBLISHED BY [red box] LOVELY CRAFTS [arrow] [@TheArtCraftShow in red vertical banner] WRITTEN BY [scribbled out text] THEN ILLUSTRATED BY EDDIE THE OKAY [drawing of a red face with spiral eyes and red star]"
+   }
+  }
+ },
+ "synthesis": {
+  "is_zine": {
+   "verdict": "zine",
+   "reason": "It is a hand-drawn, self-published mini comic with DIY aesthetics and publishing credits."
+  },
+  "topics": [
+   "Art & Comics",
+   "Personal & Diary"
+  ],
+  "vibes": [
+   "chaotic",
+   "melancholy",
+   "funny"
+  ],
+  "origin": {
+   "publisher": "Lovely Crafts",
+   "collective": "",
+   "city": "",
+   "country": "",
+   "year": "2025"
+  },
+  "original_language": "en",
+  "description_en": "A satirical, hand-drawn comic detailing the ten-step guide on how to become famous.",
+  "about_en": "Written and illustrated by Eddie the Okay, this fourth zine was published by Lovely Crafts in 2025. It originally stemmed from a scrapped collaboration project and humorously traces the dark path from finding your passion to achieving tragic fame. The author encourages readers to pirate it.",
+  "description_original": "",
+  "about_original": "",
+  "ungrounded_dropped": []
+ },
+ "translations": {
+  "es": {
+   "texts": {
+    "1": "[dibujo de un personaje en camiseta de tirantes y pantalones cortos rojos con detalles rojos, levantando los brazos] [bocadillo de diálogo rojo arriba] Cómo Llegar a Ser FAMOSO",
+    "2": "[pancarta roja arriba] ¿Deseas ser famoso? Aquí tienes cómo: [dibujo de un personaje golpeando un saco de boxeo rojo mientras otra persona mira] Paso 1: Encuentra tu pasión Paso 2: Consíguete un mentor Paso 3: Mejora tu oficio [flecha apuntando a la derecha]",
+    "3": "[pancarta roja arriba con cara feliz] Paso 4: Compártelo con el mundo Paso 5: Conoce a otra gente famosa [dibujo de un personaje en esmoquin y sombrero de copa interactuando con otros] [pancarta roja abajo con cara triste] Paso 6: Arruina tus relaciones con tu mentor Paso 7: Odia tu recién descubierto éxito",
+    "4": "Paso 8: Quema todos los puentes que te queden Paso 9: Odia en lo que se ha convertido tu vida Paso 10: Muere a los 27 años [dibujo de un personaje tumbado con ojos en X y marca roja] ¡FELICIDADES, AHORA ERES FAMOSO! [cara feliz con signo de dólar] *con suerte.",
+    "5": "[a mano] [texto al revés arriba] (GRACIAS CHARLIE) PUBLICADO POR [caja roja] LOVELY CRAFTS [flecha] [@TheArtCraftShow en pancarta vertical roja] ESCRITO POR [texto tachado] LUEGO ILUSTRADO POR EDDIE THE OKAY [dibujo de una cara roja con ojos en espiral y estrella roja]"
+   }
+  },
+  "pt": {
+   "texts": {
+    "1": "[desenho de um personagem de regata e shorts vermelhos com detalhes vermelhos, levantando os braços] [balão de fala vermelho no alto] Como Se Tornar FAMOSO",
+    "2": "[banner vermelho no alto] Você quer ser famoso? Eis como: [desenho de um personagem socando um saco de pancadas vermelho com outra pessoa assistindo] Passo 1: Encontre sua paixão Passo 2: Consiga um mentor Passo 3: Melhore sua arte [seta apontando para a direita]",
+    "3": "[banner vermelho no alto com carinha feliz] Passo 4: Compartilhe com o mundo Passo 5: Conheça outras pessoas famosas [desenho de um personagem de smoking e cartola interagindo com outros] [banner vermelho embaixo com carinha triste] Passo 6: Arruine suas relações com seu mentor Passo 7: Odeie seu recém-descoberto sucesso",
+    "4": "Passo 8: Queime todas as pontes restantes Passo 9: Odeie o que sua vida se tornou Passo 10: Morra aos 27 anos [dibujo de personagem deitado com olhos de X e marca vermelha] PARABÉNS, AGORA VOCÊ É FAMOSO! [carinha feliz com cifrão] *tomara.",
+    "5": "[à mão] [texto de cabeça para baixo no alto] (OBRIGADO CHARLIE) PUBLICADO POR [caixa vermelha] LOVELY CRAFTS [seta] [@TheArtCraftShow em banner vertical vermelho] ESCRITO POR [texto rabiscado] DEPOIS ILUSTRADO POR EDDIE THE OKAY [desenho de um rosto vermelho com olhos em espiral e estrela vermelha]"
+   }
+  },
+  "fr": {
+   "texts": {
+    "1": "[dessin d'un personnage en marcel et short rouge avec des accents rouges, levant les bras] [bulle de dialogue rouge en haut] Comment Devenir CÉLÈBRE",
+    "2": "[bannière rouge en haut] Voulez-vous être célèbre ? Voici comment : [dessin d'un personnage frappant un sac de frappe rouge avec une autre personne qui regarde] Étape 1 : Trouvez votre passion Étape 2 : Dénichez-vous un mentor Étape 3 : Perfectionnez votre art [flèche pointant vers la droite]",
+    "3": "[bannière rouge en haut avec un smiley] Étape 4 : Partagez-le avec le monde Étape 5 : Rencontrez d'autres gens célèbres [dessin d'un personnage en smoking et haut-de-forme interagissant avec d'autres] [bannière rouge en bas avec un visage triste] Étape 6 : Ruinez vos relations avec votre mentor Étape 7 : Détestez votre succès tout neuf",
+    "4": "Étape 8 : Brûlez tous les ponts restants Étape 9 : Détestez ce qu'est devenue votre vie Étape 10 : Mourez à 27 ans [dessin d'un personnage allongé avec des yeux en X et une marque rouge] FÉLICITATIONS, VOUS ÊTES MAINTENANT CÉLÈBRE ! [smiley avec un signe dollar] *espérons-le.",
+    "5": "[manuscrit] [texte à l'envers en haut] (MERCI CHARLIE) PUBLIÉ PAR [encadré rouge] LOVELY CRAFTS [flèche] [@TheArtCraftShow dans une bannière verticale rouge] ÉCRIT PAR [texte raturé] PUIS ILLUSTRÉ PAR EDDIE THE OKAY [dessin d'un visage rouge avec des yeux en spirale et une étoile rouge]"
+   }
+  },
+  "de": {
+   "texts": {
+    "1": "[Zeichnung einer Figur in einem Trägershirt und roten Shorts mit roten Akzenten, die die Arme hebt] [rote Sprechblase oben] Wie man BERÜHMT wird",
+    "2": "[rotes Banner oben] Möchtest du berühmt sein? So geht's: [Zeichnung einer Figur, die gegen einen roten Boxsack schlägt, während eine andere Person zusieht] Schritt 1: Finde deine Leidenschaft Schritt 2: Such dir einen Mentor Schritt 3: Verbesessere dein Handwerk [Pfeil nach rechts]",
+    "3": "[rotes Banner oben mit Smiley-Gesicht] Schritt 4: Teile es mit der Welt Schritt 5: Triff andere berühmte Leute [Zeichnung einer Figur im Smoking und Zylinder, die mit anderen interagiert] [rotes Banner unten mit traurigem Gesicht] Schritt 6: Vermassel es dir mit deinem Mentor Schritt 7: Hasse deinen neu gewonnenen Erfolg",
+    "4": "Schritt 8: Brich alle restlichen Brücken ab Schritt 9: Hasse, was aus deinem Leben geworden ist Schritt 10: Stirb mit 27 [Zeichnung einer Figur, die mit X-Augen und rotem Fleck daliegt] GLÜCKWUNSCH, DU BIST JETZT BERÜHMT! [Smiley mit Dollarzeichen] *hoffentlich.",
+    "5": "[handschriftlich] [auf dem Kopf stehender Text oben] (DANKE CHARLIE) VERÖFFENTLICHT VON [roter Kasten] LOVELY CRAFTS [Pfeil] [@TheArtCraftShow in rotem vertikalen Banner] GESCHRIEBEN VON [durchgestrichener Text] DANACH ILLUSTRIERT VON EDDIE THE OKAY [Zeichnung eines roten Gesichts mit Spiralaugen und rotem Stern]"
+   }
+  },
+  "it": {
+   "texts": {
+    "1": "[disegno di un personaggio in canotta e pantaloncini rossi con dettagli rossi, che alza le braccia] [fumetto rosso in alto] Come Diventare FAMOSO",
+    "2": "[banner rosso in alto] Vuoi essere famoso? Ecco come fare: [disegno di un personaggio che prende a pugni un sacco da boxe rosso mentre un'altra persona guarda] Passo 1: Trova la tua passione Passo 2: Procurati un mentore Passo 3: Migliora la tua arte [freccia che punta a destra]",
+    "3": "[banner rosso in alto con faccia sorridente] Passo 4: Condividilo con il mondo Passo 5: Incontra altre persone famose [disegno di un personaggio in smoking e cilindro che interagisce con altri] [banner rosso in basso con faccia triste] Passo 6: Distruggi i rapporti con il tuo mentore Passo 7: Odia il tuo nuovo successo",
+    "4": "Passo 8: Brucia tutti i ponti rimanenti Passo 9: Odia ciò che è diventata la tua vita Passo 10: Muori a 27 anni [disegno di un personaggio sdraiato con occhi a X e segno rosso] CONGRATULAZIONI, ORA SEI FAMOSO! [faccia sorridente con segno del dollaro] *speriamo.",
+    "5": "[scritto a mano] [testo capovolto in alto] (GRAZIE CHARLIE) PUBBLICATO DA [riquadro rosso] LOVELY CRAFTS [freccia] [@TheArtCraftShow in banner verticale rosso] SCRITTO DA [testo scarabocchiato] POI ILLUSTRATO DA EDDIE THE OKAY [disegno di una faccia rossa con occhi a spirale e stella rossa]"
+   }
+  },
+  "ja": {
+   "texts": {
+    "1": "[タンクトップと赤のアクセントが入った赤いショーツを着て、両手を上げるキャラクターの絵] [上部の赤い吹き出し] 有名になる方法",
+    "2": "[上部の赤いバナー] 有名になりたいかい？方法はこうだ： [別の人物が見守る中、キャラクターが赤いサンドバッグを殴っている絵] ステップ1：自分の情熱を見つけろ ステップ2：メンターを見つけろ ステップ3：自分の技術を磨け [右を指す矢印]",
+    "3": "[笑顔付きの上部の赤いバナー] ステップ4：それを世界と分かち合え ステップ5: 他の有名人に会え [タキシードとシルクハットを着て他の人と交流しているキャラクターの絵] [悲しい顔付きの下部の赤いバナー] ステップ6：メンターとの関係をぶち壊せ ステップ7：手に入れたばかりの成功を憎め",
+    "4": "ステップ8：残りのすべての橋を焼き払え ステップ9：自分の人生がどうなってしまったかを憎め ステップ10：27歳で死ね [目がXになり赤いマークがついた状態で横たわっているキャラクターの絵] おめでとう、君は今や有名人だ！ [ドル記号付きの笑顔] *だといいけどね。",
+    "5": "[手書き] [上部の上下逆さまのテキスト] (チャーリーありがとう) 発行：[赤い枠] ラブリー・クラフツ [矢印] [@TheArtCraftShow（縦長の赤いバナー内）] 執筆：[塗りつぶされたテキスト] その後イラスト：エディ・ザ・オケイ [目が渦巻きで赤い星がある赤い顔の絵]"
+   }
+  },
+  "zh": {
+   "texts": {
+    "1": "[穿背心和红短裤、带有红色点缀、举起双臂的角色素描] [顶部的红色对话框] 如何变得出名",
+    "2": "[顶部的红色横幅] 你想出名吗？方法如下：[角色正在击打一个红色沙袋、另一个人在旁观看的素描] 第一步：找到你的激情 第二步：给自己找个导师 第三步：精进你的手艺 [指向右侧的箭头]",
+    "3": "[带有笑脸的顶部红色横幅] 第四步：与世界分享它 第五步：结识其他名人 [穿燕尾服戴礼帽的角色与他人互动的素描] [带有哭脸的底部红色横幅] 第六步：搞砸你和导师的关系 第七步：痛恨你新获得的成功",
+    "4": "第八步：烧毁所有剩下的桥梁 第九步：痛恨你的人生变成这样 第十步：在27岁时死去 [躺着、眼睛呈X形并带有红色标记的角色的素描] 恭喜你，你现在出名了！ [带有美元符号的笑脸] *但愿如此。",
+    "5": "[手写] [顶部倒立的文字] （谢谢查理） 出版方 [红色方块] 可爱手艺 [箭头] [@TheArtCraftShow 位于红色垂直横幅中] 作者 [被涂黑的文字] 随后由 OKAY EDDIE 绘制插图 [带有螺旋眼睛和红星的红色脸庞素描]"
+   }
+  },
+  "ko": {
+   "texts": {
+    "1": "[민소매와 빨간 반바지를 입고 빨간색 포인트가 있는, 팔을 들어 올린 캐릭터 드로잉] [상단의 빨간 말풍선] 유명해지는 법",
+    "2": "[상단의 빨간 배너] 유명해지고 싶니? 방법은 이거야: [캐릭터가 빨간 샌드백을 치고 다른 사람이 지켜보는 드로잉] 1단계: 네가 열정을 가진 걸 찾아라 2단계: 멘토를 구해라 3단계: 실력을 갈고닦아라 [오른쪽을 가리키는 화살표]",
+    "3": "[스마일 얼굴이 있는 상단의 빨간 배너] 4단계: 세상과 공유해라 5단계: 다른 유명한 사람들을 만나라 [턱시도와 실크 hat을 쓰고 다른 이들과 어울리는 캐릭터 드로잉] [슬픈 얼굴이 있는 하단의 빨간 배너] 6단계: 멘토와의 관계를 엿 먹여라 7단계: 새로 얻은 성공을 혐오해라",
+    "4": "8단계: 남은 다리를 전부 불태워라 9단계: 네 인생이 이렇게 된 걸 혐오해라 10단계: 27살에 죽어라 [눈이 X표시가 되고 빨간 자국이 있는 채로 누워 있는 캐릭터 드로잉] 축하해, 넌 이제 유명하다고! [달러 기호가 있는 스마일 얼굴] *그랬으면 좋겠네.",
+    "5": "[손글씨] [상단의 거꾸로 된 텍스트] (찰리 고마워) 발행 [빨간색 박스] 러블리 크래프트 [화살표] [@TheArtCraftShow 빨간색 세로 배너 안] 지은이 [낙서로 지워진 텍스트] 그리고 오케이 에디가 그림 [나선형 눈과 빨간 별이 있는 빨간 얼굴 드로잉]"
+   }
+  },
+  "ar": {
+   "texts": {
+    "1": "[رسم لشخصية ترتدي قميصاً بلا أكمام وشورت أحمر مع تفاصيل حمراء، ترفع ذراعيها] [فقاعة كلام حمراء في الأعلى] كيف تصبح مشهوراً",
+    "2": "[لافتة حمراء في الأعلى] هل تتمنى أن تصبح مشهوراً؟ إليك الطريقة: [رسم لشخصية لكم كيس ملاكمة أحمر بينما يشاهدها شخص آخر] الخطوة 1: اعثر على شغفك الخطوة 2: احصل لنفسك على مرشد الخطوة 3: طور مهنتك [سهم يشير إلى اليمين]",
+    "3": "[لافتة حمراء في الأعلى تحمل وجهاً مبتسماً] الخطوة 4: شاركها مع العالم الخطوة 5: تقابل مع أشخاص مشهورين آخرين [رسم لشخصية ترتدي بدلة توكسيدو وقبعة عالية تتفاعل مع الآخرين] [لافتة حمراء في الأسفل تحمل وجهاً حزيناً] الخطوة 6: دمر علاقاتك مع مرشدك الخطوة 7: اكره نجاحك الجديد",
+    "4": "الخطوة 8: احرق كل الجسور المتبقية الخطوة 9: اكره ما آلت إليه حياتك الخطوة 10: مت في سن 27 [رسم لشخصية مستلقية بعينين على شكل حرف X وعلامة حمراء] مبروك، أنت مشهور الآن! [وجه مبتسم عليه علامة الدولار] *نأمل ذلك.",
+    "5": "[بخط اليد] [نص مقلوب في الأعلى] (شكراً تشارلي) نشر بواسطة [مربع أحمر] الحرف الجميلة [سهم] [@TheArtCraftShow في لافتة عمودية حمراء] كتب بواسطة [نص مشطوب] ثم رسومات إيدي ذا أوكي [رسم لوجه أحمر بعينين لولبيتين ونجمة حمراء]"
+   }
+  }
+ },
+ "requests_used": 9,
+ "updated_at": "2026-12-22T03:51:54+00:00",
+ "flags": [],
+ "screen": {
+  "hate": {
+   "found": false,
+   "reason": ""
+  },
+  "right_wing": {
+   "found": false,
+   "reason": ""
+  }
+ },
+ "notes": {
+  "es": {
+   "description": "Un comic satirico hecho a mano que detalla una guia de diez pasos sobre como volverse famoso.",
+   "about": "Escrito e ilustrado por Eddie the Okay, este cuarto fanzine fue publicado por Lovely Crafts en 2025. Nacio originalmente de un proyecto de colaboracion descartado y recorre con humor el oscuro camino desde encontrar tu pasion hasta alcanzar una fama tragica. El autor anima a los lectores a piratearlo."
+  },
+  "pt": {
+   "description": "Uma banda desenhada satirica e feita a mao que detalha um guia de dez passos sobre como se tornar famoso.",
+   "about": "Escrito e ilustrado por Eddie the Okay, este quarto zine foi publicado pela Lovely Crafts em 2025. Originou-se de um projeto de colaboracao descartado e rastreia com humor o caminho sombrio desde encontrar a tua paixao ate alcancar uma fama tragica. O autor incentiva os leitores a piratearem-no."
+  },
+  "fr": {
+   "description": "Une bande dessinee satirique dessinee a la main qui detaille un guide en dix etapes pour devenir celebre.",
+   "about": "Ecrit et illustre par Eddie the Okay, ce quatrieme fanzine a ete publie par Lovely Crafts en 2025. Il provient initialement d un projet de collaboration abandonne et retrace avec humour le chemin sombre menant de la decouverte de votre passion a une celebritie tragique. L auteur encourage les lecteurs a le pirater."
+  },
+  "de": {
+   "description": "Ein satirischer, handgezeichneter Comic, der eine Zehn-Schritte-Anleitung zum Beruhmtwerden zeigt.",
+   "about": "Geschrieben und illustriert von Eddie the Okay, wurde dieses vierte Zine 2025 von Lovely Crafts veroffentlicht. Es entstand ursprunglich aus einem verworfenen Kollaborationsprojekt und zeichnet auf humorvolle Weise den dunklen Weg von der Entdeckung der eigenen Leidenschaft bis zum tragischen Ruhm nach. Der Autor ermutigt die Leser, es zu piratisieren."
+  },
+  "it": {
+   "description": "Un fumetto satirico disegnato a mano che descrive una guida in dieci passi su come diventare famosi.",
+   "about": "Scritto e illustrato da Eddie the Okay, questo quarto zine e stato pubblicato da Lovely Crafts nel 2025. Nasce originariamente da un progetto di collaborazione scartato e ripercorre con umorismo la fosca via che va dalla scoperta della propria passione al raggiungimento di una tragica fama. L autore incoraggia i lettori a piratarlo."
+  },
+  "ja": {
+   "description": "有名になるための10のステップを詳しく描いた、手描きの風刺コミックです。",
+   "about": "エディ・ザ・オーケーが執筆・イラストを手がけたこの4冊目のジンは、2025年にラブリー・クラフツから出版されました。もともとはボツになったコラボ企画から生まれたもので、情熱を見つけてから悲劇的な名声を得るまでの暗い道をユーモラスに辿っています。作者は読者に海賊版を作るよう勧めています。"
+  },
+  "zh": {
+   "description": "一本讽刺性的手绘漫画，详细介绍了如何成名的十步指南。",
+   "about": "由埃迪·奥凯编绘，这本第四期zine于2025年由可爱手作出版。它最初源于一个被放弃的合作项目，以幽默的方式追溯了从发现自己的激情到获得悲剧名气的黑暗道路。作者鼓励读者去盗版它。"
+  },
+  "ko": {
+   "description": "유명해지는 법에 대한 10단계 가이드를 담은 풍자적인 수제 만화입니다.",
+   "about": "에디 더 오케이가 쓰고 그린 이 네 번째 진은 2025년 러블리 크래프트스에서 출판되었습니다. 원래는 폐기된 협업 프로젝트에서 비롯되었으며, 열정을 발견하는 것부터 비극적인 명성을 얻는 것까지의 어두운 길을 유머러스하게 추적합니다. 저자는 독자들에게 해적판을 만들라고 장려합니다."
+  },
+  "ar": {
+   "description": "قصة مصورة ساخرة مرسومة باليد تفصل دليلاً من عشر خطوات حول كيفية أن تصبح مشهوراً.",
+   "about": "كتبه ورسمه إدي زي أوكي، وتم نشر هذا العدد الرابع من المجلات المستقلة بواسطة لوفلي كرافتس في عام 2025. نشأ في الأصل من مشروع تعاون تم التخلي عنه، ويتتبع بفكاهة الطريق المظلم من اكتشاف شغفك إلى تحقيق شهرة مأساوية. يشجع المؤلف القراء على قرصنته."
+  }
+ }
+}
