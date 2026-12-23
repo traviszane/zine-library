@@ -1,0 +1,525 @@
+{
+ "id": "DerApfelUndDerStamm",
+ "status": "reading",
+ "started_at": "2026-12-23T03:00:21+00:00",
+ "entry": {
+  "id": "DerApfelUndDerStamm",
+  "title": "Der Apfel und der Stamm",
+  "maker": "Anarchistische Gruppe Dortmund",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "de",
+  "language_raw": "ger",
+  "year": "2026",
+  "date_raw": "2026-03-23T00:00:00Z",
+  "license": {
+   "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "code": "by-nc-sa",
+   "name": "CC BY-NC-SA 4.0",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/DerApfelUndDerStamm",
+  "manifest_url": "https://iiif.archive.org/iiif/3/DerApfelUndDerStamm/manifest.json",
+  "page_count": 35,
+  "subjects": [
+   "Gemeinschaft",
+   "Anarchismus",
+   "Kunst",
+   "Queer",
+   "Feminismus"
+  ],
+  "collections": [
+   "zines_inbox",
+   "zines"
+  ],
+  "description_raw": "Der Apfel fällt nicht weit vom Stamm? Als anarchistische Äpfel haben wir ja meist eine sehr schwierige und komplexe Beziehung zum Stamm. In diesem Zine – Der Apfel und der Stamm – haben wir künstlerisch-kreative Arbeiten gesammelt, die davon handeln, welche Krisen, Konﬂikte, Unterschiede, Utopien und praktische Tipps uns auf dem Weg zur Gemeinschaft begegnen können. Es ist eine Suche danach, die sich deren autoritären Formen bewusst wird, sie kritisiert und versucht andere Formen zu denken. In 2 Schreibwerkstätten und einem Open Call haben wir etliche Arbeiten – Kurzgeschichten, Sachtexte, Gedichte, Gemälde und Collagen – gesammelt und gelayoutet. Gedruckt wurden die Broschüren mit dem Riso-Verfahren in lila und gelb.",
+  "flags": [],
+  "collected_at": "2026-12-01T10:12:59+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/DerApfelUndDerStamm%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2.zip%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_0000.jp2",
+   "width": 1166,
+   "height": 2331
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/DerApfelUndDerStamm%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2.zip%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_0001.jp2",
+   "width": 1166,
+   "height": 2331
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/DerApfelUndDerStamm%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2.zip%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_0002.jp2",
+   "width": 1166,
+   "height": 2331
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/DerApfelUndDerStamm%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2.zip%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_0003.jp2",
+   "width": 1166,
+   "height": 2331
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/DerApfelUndDerStamm%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2.zip%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_0004.jp2",
+   "width": 1166,
+   "height": 2331
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/DerApfelUndDerStamm%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2.zip%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_0005.jp2",
+   "width": 1166,
+   "height": 2331
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/DerApfelUndDerStamm%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2.zip%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_0006.jp2",
+   "width": 1166,
+   "height": 2331
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/DerApfelUndDerStamm%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2.zip%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_0007.jp2",
+   "width": 1166,
+   "height": 2331
+  },
+  {
+   "n": 9,
+   "label": "8",
+   "image": "https://iiif.archive.org/image/iiif/3/DerApfelUndDerStamm%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2.zip%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_0008.jp2",
+   "width": 1166,
+   "height": 2331
+  },
+  {
+   "n": 10,
+   "label": "9",
+   "image": "https://iiif.archive.org/image/iiif/3/DerApfelUndDerStamm%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2.zip%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_0009.jp2",
+   "width": 1166,
+   "height": 2331
+  },
+  {
+   "n": 11,
+   "label": "10",
+   "image": "https://iiif.archive.org/image/iiif/3/DerApfelUndDerStamm%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2.zip%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_0010.jp2",
+   "width": 1166,
+   "height": 2331
+  },
+  {
+   "n": 12,
+   "label": "11",
+   "image": "https://iiif.archive.org/image/iiif/3/DerApfelUndDerStamm%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2.zip%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_0011.jp2",
+   "width": 1166,
+   "height": 2331
+  },
+  {
+   "n": 13,
+   "label": "12",
+   "image": "https://iiif.archive.org/image/iiif/3/DerApfelUndDerStamm%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2.zip%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_0012.jp2",
+   "width": 1166,
+   "height": 2331
+  },
+  {
+   "n": 14,
+   "label": "13",
+   "image": "https://iiif.archive.org/image/iiif/3/DerApfelUndDerStamm%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2.zip%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_0013.jp2",
+   "width": 1166,
+   "height": 2331
+  },
+  {
+   "n": 15,
+   "label": "14",
+   "image": "https://iiif.archive.org/image/iiif/3/DerApfelUndDerStamm%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2.zip%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_0014.jp2",
+   "width": 1166,
+   "height": 2331
+  },
+  {
+   "n": 16,
+   "label": "15",
+   "image": "https://iiif.archive.org/image/iiif/3/DerApfelUndDerStamm%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2.zip%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_0015.jp2",
+   "width": 1166,
+   "height": 2331
+  },
+  {
+   "n": 17,
+   "label": "16",
+   "image": "https://iiif.archive.org/image/iiif/3/DerApfelUndDerStamm%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2.zip%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_0016.jp2",
+   "width": 1166,
+   "height": 2331
+  },
+  {
+   "n": 18,
+   "label": "17",
+   "image": "https://iiif.archive.org/image/iiif/3/DerApfelUndDerStamm%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2.zip%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_0017.jp2",
+   "width": 1166,
+   "height": 2331
+  },
+  {
+   "n": 19,
+   "label": "18",
+   "image": "https://iiif.archive.org/image/iiif/3/DerApfelUndDerStamm%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2.zip%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_0018.jp2",
+   "width": 1166,
+   "height": 2331
+  },
+  {
+   "n": 20,
+   "label": "19",
+   "image": "https://iiif.archive.org/image/iiif/3/DerApfelUndDerStamm%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2.zip%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_0019.jp2",
+   "width": 1166,
+   "height": 2331
+  },
+  {
+   "n": 21,
+   "label": "20",
+   "image": "https://iiif.archive.org/image/iiif/3/DerApfelUndDerStamm%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2.zip%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_0020.jp2",
+   "width": 1166,
+   "height": 2331
+  },
+  {
+   "n": 22,
+   "label": "21",
+   "image": "https://iiif.archive.org/image/iiif/3/DerApfelUndDerStamm%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2.zip%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_0021.jp2",
+   "width": 1166,
+   "height": 2331
+  },
+  {
+   "n": 23,
+   "label": "22",
+   "image": "https://iiif.archive.org/image/iiif/3/DerApfelUndDerStamm%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2.zip%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_0022.jp2",
+   "width": 1166,
+   "height": 2331
+  },
+  {
+   "n": 24,
+   "label": "23",
+   "image": "https://iiif.archive.org/image/iiif/3/DerApfelUndDerStamm%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2.zip%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_0023.jp2",
+   "width": 1166,
+   "height": 2331
+  },
+  {
+   "n": 25,
+   "label": "24",
+   "image": "https://iiif.archive.org/image/iiif/3/DerApfelUndDerStamm%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2.zip%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_0024.jp2",
+   "width": 1166,
+   "height": 2331
+  },
+  {
+   "n": 26,
+   "label": "25",
+   "image": "https://iiif.archive.org/image/iiif/3/DerApfelUndDerStamm%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2.zip%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_0025.jp2",
+   "width": 1166,
+   "height": 2331
+  },
+  {
+   "n": 27,
+   "label": "26",
+   "image": "https://iiif.archive.org/image/iiif/3/DerApfelUndDerStamm%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2.zip%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_0026.jp2",
+   "width": 1166,
+   "height": 2331
+  },
+  {
+   "n": 28,
+   "label": "27",
+   "image": "https://iiif.archive.org/image/iiif/3/DerApfelUndDerStamm%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2.zip%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_0027.jp2",
+   "width": 1166,
+   "height": 2331
+  },
+  {
+   "n": 29,
+   "label": "28",
+   "image": "https://iiif.archive.org/image/iiif/3/DerApfelUndDerStamm%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2.zip%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_0028.jp2",
+   "width": 1166,
+   "height": 2331
+  },
+  {
+   "n": 30,
+   "label": "29",
+   "image": "https://iiif.archive.org/image/iiif/3/DerApfelUndDerStamm%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2.zip%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_0029.jp2",
+   "width": 1166,
+   "height": 2331
+  },
+  {
+   "n": 31,
+   "label": "30",
+   "image": "https://iiif.archive.org/image/iiif/3/DerApfelUndDerStamm%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2.zip%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_0030.jp2",
+   "width": 1166,
+   "height": 2331
+  },
+  {
+   "n": 32,
+   "label": "31",
+   "image": "https://iiif.archive.org/image/iiif/3/DerApfelUndDerStamm%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2.zip%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_0031.jp2",
+   "width": 1166,
+   "height": 2331
+  },
+  {
+   "n": 33,
+   "label": "32",
+   "image": "https://iiif.archive.org/image/iiif/3/DerApfelUndDerStamm%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2.zip%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_0032.jp2",
+   "width": 1166,
+   "height": 2331
+  },
+  {
+   "n": 34,
+   "label": "33",
+   "image": "https://iiif.archive.org/image/iiif/3/DerApfelUndDerStamm%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2.zip%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_0033.jp2",
+   "width": 1166,
+   "height": 2331
+  },
+  {
+   "n": 35,
+   "label": "34",
+   "image": "https://iiif.archive.org/image/iiif/3/DerApfelUndDerStamm%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2.zip%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_jp2%2FWeb_2026-03-13-Zine_Gemeinschaft_barrierearm_0034.jp2",
+   "width": 1166,
+   "height": 2331
+  }
+ ],
+ "batches": {
+  "0": {
+   "language": "de",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is a self-published booklet with essays, art, and creative writing created from workshops and an open call."
+   },
+   "topics": [
+    "Politics & DIY",
+    "Poetry & Lit"
+   ],
+   "vibes": [
+    "earnest",
+    "defiant",
+    "thoughtful"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "Anarchistische Gruppe Dortmund",
+    "city": "Dortmund",
+    "country": "",
+    "year": "2026",
+    "evidence": [
+     "metadata: \"maker\": \"Anarchistische Gruppe Dortmund\", \"year\": \"2026\"",
+     "page 4: 'zwei Schreibwerkstätten, die am 04.09. und 29.11.2025 im Black Pigeon in Dortmund stattgefunden haben'"
+    ]
+   },
+   "facts": [
+    "Page 4 states the zine is based on two writing workshops held on 04.09 and 29.11.2025 at Black Pigeon in Dortmund.",
+    "Page 4 states the zine was created from these workshops and an open call."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "1": "[drawing of a person holding an apple next to a tree]\nDer Apfel & der Stamm\nanarchistische Perspektiven auf Gemeinschaft",
+    "2": "[photo of people on a street and drawing of a dancer]\nInhalt\n5 Arbeitskreis Layout -> Editorial\n9 Ilan Shalif -> The best-kept secret about the revolution just revealed\n13 Praxis des 21. Jahrhunderts -> Nomen est omen\n15 Katja -> Fragmente von Gemeinschaft\n21 Rya -> Gemeinschaft\n23 A. -> Gemöks - einfach mal machen\n29 Projet Evasions -> Ein Liebesbrief\n33 L. -> Community Meme\n35 Hagen Geyer -> Homo Oeconomicus\n41 Rya -> Geisterstadt Dortmund\n43 Hagen Geyer -> Schutzbedürfnis\n45 Hagen Geyer -> Klage des Verzweifelten\n47 Luna -> Community, aber\n51 Hagen Geyer -> Weltflucht\n53 Rya -> Rückzug\n55 Hepa Feyerabend -> Noch vor dem Frühstück\n61 fuchsia -> Dreamers\n63 Anonym -> My house of freaks\n65 Jona Larkin White -> Die Buddenbrooks-Community verlassen\n3",
+    "3": "[drawing of a reclining person]\nEditorial\nGemeinschaften gibt es, seit es Menschen gibt. Auch heute sind sie Bezug für die Sehnsüchte Viler, egal, ob es um die Rückbesinnung auf eine angebliche perfekte Gemeinschaft in der Vergangenheit geht oder um das Experimentieren mit neuen Formen des Zusammenlebens.\nWährend wir uns der Gesellschaft nicht entziehen können, gilt das für Gemeinschaften nur bedingt. Einige werden uns unfreiwillig zugeteilt und verbleiben vielleicht für den Rest unseres Lebens in ihnen, ohne sie zu hinterfragen, wie die Familie oder der Arbeitsplatz. Doch gerade in Zwangsgemeinschaften kann auch unerwartete Solidarität entstehen.\nAndere hingegen suchen wir uns selbst: Interessengemeinschaften, um Hobbys nachzugehen oder unsere Lebensbedingungen zu verbessern, oder wir fühlen uns zu ihnen aufgrund unserer Eigenschaften hingezogen, wie Communitys migrantisierter oder queerer Menschen. Ob durch Zufall, materielle Interessen oder immaterielle Wünsche nach Austausch, immer\nwieder finden wir uns in den verschiedensten Gemeinschaften wieder.\nUnd wer wären wir auch ohne Gemeinschaft? Wie viel von uns entsteht durch Abgrenzung von anderen Menschen, wie viel auch durch Anpassung? Wann hemmen Gemeinschaften die freie Entfaltung, wann sind sie eine notwendige Voraussetzung dafür? Wie viel Verantwortung tragen wir für unsere Gemeinschaften und wie viel tragen sie für uns?\nVor allem seit der zunehmenden Digitalisierung werden immer wieder Verlust von Gemeinschaften und die zunehmende Isolierung kritisiert. Doch während viele Menschen die negativen Folgen nur auf die Technologie schieben, ohne deren Verflechtungen mit unserer Gesellschaft zu betrachten, machen andere viel positivere Erfahrungen im Internet. Wer seltene Interessen, Identitäten oder Probleme hat, kann so Gemeinschaften mit ähnlichen und doch ganz unterschiedlichen Menschen auf der ganzen Welt bilden.\nIn Vorbereitung dieser Veröffentlichung und bei einer Vordiskussion am 06.11.26 haben wir\n5",
+    "4": "melt, von denen wir einige vertiefen oder vielleicht sogar für uns beantwortet werden:\n• Wie funktionieren Lebensfreundschaften bzw. Lebensgemeinschaften?\n• Wie funktionieren Beziehungen und Gemeinschaft ohne Ausbeutung und Zwang?\n• Wo erlebt ihr Gemeinschaft im Alltag?\n• Was bedeuten Inklusion und Ausschluss in Gemeinschaft?\n• Wie kann ich Community finden und welchen Problemen begegne ich dabei?\n• Welche Bilder von Gemeinschaft gibt es in unserer Gesellschaft?\n• Welche Kompromisse braucht Gemeinschaft?\n• Warum brauchen wir (mehr) Gemeinschaft / Community?\n• Wie beeinflusst unsere persönliche Positionierung den Bezug zu Gemeinschaft(en)?\n• Wie kann eine anarchistische Kritik an Gemeinschaft oder Individualität aussehen?\n• Wie funktionieren Konflikte und Konfliktlösungen in Gemeinschaften?\n• Was sind Besonderheiten von digitalen und analogen Gemeinschaften?\n• Welche Gemeinschaften sind erwünschte, welche nicht? Warum?\nDieses Zine bildet verschiedene, anarchistische Sichtweisen auf Gemeinschaft ab, ob verzweifelnd oder hoffnungsvoll, ob in Gemälde, Foto, Sachtext, Kurzgeschichte oder Gedicht. Es ist aus zwei Schreibwerkstätten, die am 04.09. und 29.11.2025 im Black Pigeon in Dortmund stattgefunden haben, und einem Open Call entstanden. Wir bedanken uns bei allen Menschen, die mitdiskutiert und mitgeschrieben haben!\n[drawing of a rat head]\n7",
+    "5": "Ilan Shalif ->\nThe best-kept secret about the revolution just revealed\nCN -> bewaffneter Konflikt, Sprengung\nweb -> ilan.shalif.com\nRi got up a bit earlier than usual on the second day of the 5-day end-of-year festival. He had an important schedule because of his mandate as member of the district assembly of delegates. The first thing was a meeting of the educational committee. The meeting was hosted by a neighbouring community.\nDuring the morning, they edited the final draft of their yearly report to the assembly of delegates. Immediately after the midday meal they shared at the host community's dining room, they joined the other members of the district assembly for the accountability meeting. Though the draft reports of all the committees were already available on the communication system, there was a non-redundant discussion at the assembly as nearly all committees were proposing some points to deliberate and to put on the agendas of the district grassroots communities for decision.\nThe main point raised by the educational committee was to intensify the relations and visits of the older teens with the various city polytechnics so the passage to higher education would be smoother. The idea had been discussed the previous year by the city educational committee and a\nfew district educational committees had accepted the challenge to be the testing ground, if approved by their district and grassroots communities. The decision finally arrived at was that the new approach would be approved by the district grassroots communities, and a special programme would be developed for the two higher age-groups of the district's high school.\nWhen the district assembly finally ended, they had a surprise waiting for them: they were invited to the 80th birthday party of Gil, a veteran of the city spokespersons at the time of the uprising that eventually became the 2050 revolution. He was a member of one of the grassroots communities of the district and had even participated a few times as guest at the district committee. However, throughout the years he participated as a welcomed non-delegate at meetings of the city and district assemblies committees, though he refused to be formally delegated to any of them.\nIt was a mystery all those years why he refused to be delegated to the district or city or any higher-level assembly of delegates. Though he was not a delegate to\n9",
+    "6": "any inter-city assembly of delegates he was twice proposed as a special delegate to the world assembly of delegates, but even then he declined the offer.\nRumour was he might use this birthday party to reveal the reasons for his strange reluctance to be delegated. And indeed, when the party was drawing to an end Gil called for a moment of quiet, and started to speak:\n\"You all know that before the revolution I was a member of this country's specific anarchist federation for years. In the spokespersons' assembly of the mass uprising of 2049, I was often delegated by my district collective to the spokespersons' meetings of the coordination committees of various social struggle movements. The day when events in our city proved to be the turning point in the revolution has been written about in the history of the revolution. There was even a movie\nabout the critical hours preceding the explosion of the bridge that prevented the last efforts of the State forces who were trying to disperse the spokespersons and suppress the uprising. The movie, and all the other texts about these crucial moments, vividly describe the moment when I put forward a motion calling for a vote whether to continue the discussions and polemics or to block the State forces from entering the city. Some 'consensus people' objected to any vote as long as there was strong objection from the Leninist left and other reformists and the chairperson, who was also the head of his party's central committee, just refused to put the motion to order to the vote.\nAnd, of course, you all know that I and a few other comrades forced\nhim out of the chair. I replaced him and put the call for a motion to order to the vote. The overwhelming majority supported it and discussions at that point ended. Immediately afterwards the usual two speakers in support and two against made their cases briefly, followed by the vote on the decision to block the State forces from entering the city. There was overwhelming support for blowing up all the bridges leading to the city, and this was immediately implemented. It was the point when the 2049 uprising turned into the full-blown 2050 revolution...\nBut what you do not know, and what was never revealed, is that I did it on my own initiative - without any collective decision or deliberations... Because of this - and not as a form of self-punishment or guilt-cleansing, but as a precaution against any repetition of power-taking by me, on my own initiative - I refused, from that moment on, any\nmandate for any post involving decisions about other people - not even a specific mandate, if included the tiniest amount of power or authority.\"\nMaking his way home after the party, Ri could see how fast these sensational revelations were spreading over the information system - first the district one, then the city system, quickly reaching the news headlines of the world main language feeds.\nAs he entered their dwelling unit Ti, who was still up despite the late hour, excitedly shared the sensational news with him...\nfrom: Glimpses Into The Year 2100 (50 years after the revolution) - Daily life in the libertarian communist society\n11"
+   }
+  },
+  "1": {
+   "language": "de",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is a self-published, DIY-style zine collecting artistic and textual works about anarchist communities."
+   },
+   "topics": [
+    "Queer & Feminist",
+    "Politics & DIY"
+   ],
+   "vibes": [
+    "urgent",
+    "earnest",
+    "defiant"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "Anarchistische Gruppe Dortmund",
+    "city": "",
+    "country": "",
+    "year": "2026",
+    "evidence": [
+     "metadata: 'maker': 'Anarchistische Gruppe Dortmund'",
+     "metadata: 'year': '2026'"
+    ]
+   },
+   "facts": [
+    "The zine collects artistic and creative works dealing with crises, conflicts, differences, and utopias on the path to community (page metadata descriptions).",
+    "The publication was printed using the Riso process in purple and yellow (metadata description)."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "7": "[Drawing of a stylized head in yellow line art]\nPraxis des 21. Jahrhunderts ↓\nNomen est omen\nweb → Praxis21.tumblr.com\n13",
+    "8": "Katja ↓\nFragmente von Gemeinschaft\nCN → zwischenmenschliche Konflikte, Machtmissbrauch\nweb → www.transform-social.org\nPerspektive → weiße queere cis-weibliche Person in einem Berliner Hausprojekt.\n\nGemeinschaft ist, wenn du dich erinnerst, dass auf dem Klo kein Klopapier mehr ist und schnell hinrennst, um lachend der nächsten Person gerade noch rechtzeitig eine neue Rolle zu überreichen.\n\nWas sind die Motivationen, nach Gemeinschaft zu suchen?\nSich nicht wohlfühlen in der Gesellschaft, in der mensch ausgegrenzt wird. Die Isolation nicht mehr aushalten können. Nicht mit dem kapitalistischen Wettbewerb mithalten können oder wollen. Zur klimafreundlichen Langsamkeit beitragen wollen. Ressourcen teilen wollen, um den ökologischen Fußabdruck zu senken. Mit psychischen Leiden kämpfen. Sich weiterentwickeln wollen. Unterstützung brauchen. Zusammen spielen wollen.\n\nUnterschiedliche Biografien, unterschiedliche Utopien. Zusammen in einer Gemeinschaft? Erst mal passt es, erst mal steht die Gruppen-Euphorie und das gemeinsame Ziel im Mittelpunkt. Dann wird es schwieriger. Dann kommen die, die meinen, sie wüssten, wie „die richtige“, „die wahre“ Gemeinschaft funktioniert, die sich dominant in den Vordergrund stellen, Inputs für die anderen geben. Konfliktpotential, jedenfalls aus anarchistischer Perspektive.\n\nWas ist eigentlich Gemeinschaft? (Nein, das ist nicht die eine „richtige“ Deutung, lol.) Gemeinschaft zeichnet sich nicht nur durch einen sozialen Zusammenhalt aus, sondern auch durch gemeinsame Ressourcen. Das müssen nicht unbedingt materielle Güter wie Häuser im Fall von Hausprojekten sein. Es können auch die gemeinsamen Ziele und Werte, die gemeinsamen Erfahrungen, gemeinschaftliche Zeit oder ein gemeinsames Projekt sein. All dies sind Ressourcen, die geteilt, gepflegt, und bewahrt werden wollen. Bei anarchistischen Gemeinschaften ist dabei das besondere, dass nach Bedürfnissen und im Konsens über Verteilung, Pflege, und Weiterentwicklung von Ressourcen entschieden wird. Die Gemeinschaft entwickelnd sich mit dem dynamischen Ziel anarchistischer Gesellschaften.\n\nEine anarchistische Gemeinschaft ist eine präfigurative Struktur, die eine anarchistische Gesellschaft so gut wie „im falschen System“ möglich lebt, eine anarchistische Utopie konkret werden lässt. Eine gegenkulturelle Bewegung, die das System zum Kippen bringen will.\n15",
+    "9": "Gemeinschaft ist, wenn ich riesige Mengen Lasagne zubereite und sie am Ende ganz aufgegessen ist.\n\nIn einer anarchistischen Gemeinschaft ist der Fokus auf Bedürfnisse eine Befriedigung für die, deren Bedürfnisse im Kapitalismus wenig gehört werden. Das Äußern von Bedürfnissen wird zur Entdeckung des Selbst, zum Freiheitsschlag, zur gegenkulturellen Aktion.\n\nGleichzeitig besteht die Gefahr, dass der Fokus auf Bedürfnisse zu einem Kippen in eine ungünstige Richtung führt: Wünsche, die als Bedürfnisse vorgetragen werden, Bedürfnisse, die strategisch eingesetzt werden, Bedürfnisse, die nicht verstanden und nicht akzeptiert werden. Menschen, die möglichst emotional, dramatisch und eloquent mit viel Vehemenz und Dringlichkeit die eigenen Bedürfnisse vortragen, finden mehr Gehör. Weniger wortgewandte, schüchterne, weniger selbstbezogene Menschen, Menschen auf dem Spektrum, Menschen mit wenig Zeit für diese Diskussionen, fallen dabei schon mal hinten runter. Menschen mit Bedürfnissen, die im Weg stehen, werden durch wiederholtes Nachfragen, was denn hinter den Bedürfnissen stünde, mensch hätte es immer noch nicht verstanden, unter Druck gesetzt. Konflikte um knappe Ressourcen werden zu einem Wettbewerb um die stärkeren und wichtigen Bedürfnisse zur Waffe.\n\nWieso kommt es zu diesen Schlachten? Nein, es können nicht immer alle Bedürfnisse innerhalb einer Gemeinschaft erfüllt werden. Z.B. wenn es um knappe Ressourcen, wie beispielsweise Räume in einem Hausprojekt geht. Wie gehen wir damit um, dass es außerhalb der Gemeinschaft noch viel mehr un-\n\nerfüllte Bedürfnisse gibt? Stecken wir fest, in Mustern des unreflektierten Konsumierens, des Konkurrenzkampfes? Schlimm wird es in langfristigen Gemeinschaften, wenn vergangene Konflikte nicht geklärt sind, Menschen das Gefühl bekommen, dass ihre Bedürfnisse immer wieder hinten runterfallen und sich der Bedürfniswettbewerb hochschaukelt.\n\nDann geht Vertrauen verloren. Vertrauen darin, dass Bedürfnisse ehrlich kommuniziert werden, Vertrauen darin, dass es den Leuten nicht nur um sich selbst geht, dass getroffene Vereinbarungen eingehalten werden, Vertrauen in die Zukunft, in anarchistische Gemeinschaften.\n\n„Es passiert nur so viel, wie du selbst anstößt“, sagte mir eine Person bei meinem ersten Besuch in einem Hausprojekt. Stimmt das?\n\nIch wünsche mir, gerade für langfristige Gemeinschaften, dass wir einander vertrauen können. Ein safer Space und Sicherheit. Dazu gehört, das Muster des Abweisens von Verantwortung, das wir durch Sozialisation in autoritären Strukturen gelernt haben, abzulegen. Es geht nicht um Schuld, es geht um Verantwortung. Die Bedürfnisse aller zu respektieren, Vereinbarungen, die anderen wichtig waren, zu respektieren. Wenn andere nur mit Grummeln einer Vereinbarung zustimmen konnten, nach einer Weile mal nachzufragen, wie es ihnen damit geht. Einzugreifen, wenn andere einander angreifen. Passives Zuschauen ist die Normalisierung dieses Verhaltens und eine weitere Demütigung der angegriffenen Person, ein Verlust der Verhältnismäßigkeit, der Realität dessen, was angemessenes Verhalten bedeutet.\n17",
+    "10": "Verlust von Sicherheit und Gemeinschaft.\n\nEine anarchistische Gemeinschaft übt Kritikfähigkeit und Mut zur Konfliktbewältigung. Kannst du als Anarchist*in mit Kritik umgehen, auch wenn es um dein herrschaftsförmiges Verhalten geht? In langfristigen Gemeinschaften ist Weglaufen vor Konflikten schwierig. In Hausprojekten sind die Konflikte deine Nachbar*innen. Und wenn sie überhand nehmen, kommen Ignoranz, Zynismus, soziale Kälte.\n\nGemeinschaft ist, wenn in ländlichen Regionen, die ganze queere Bewegung zusammen zum CSD kommt, ohne sich zu zersplittern.\n\nWollen wir den Fokus mehr auf zur Verfügung stehende Ressourcen schieben? Durch welche Strukturen können wir Muster der Manipulation und Herrschaft frühzeitig erkennen, bevor\n\nsich beschissenes Verhalten normalisiert und Konflikte aufstauen? Welche Vereinbarungen treffen wir zur Bearbeitung von Konflikten unterschiedlicher Eskalationsstufen und halten wir uns auch an sie?\n\nSoziale Gefüge in Gemeinschaften, zwischenmenschliche Interaktionen und Bedürfnisse sind komplex. Vielleicht ist die Komplexität in der Gruppe zu hoch. Vielleicht passen die Vorstellungen von Gemeinschaft nicht zusammen. Trennung ist nur eine Option nach vielen anderen. Gerade, wenn es um begehrte Ressourcen wie günstigen Wohnraum geht, Trennung ist schwer. Leute bleiben, weil sie an der Ressource klammern, ohne noch wirklich Lust auf die Gemeinschaft zu haben, was wiederum den Frust derer stärkt, die die Gemeinschaftsstrukturen stärken wollen.\n\nTrennung ist nicht Versagen oder Scheitern, sondern die Präfiguration von vielfältigen Gemeinschaften, einer wichtigen anarchistischen Idee: Vielfältige Gemeinschaften formen sich um gemeinsame Interessen oder Bedürfnisse, Gemeinschaften entstehen und lösen sich auf, Gemeinschaften trennen sich und koexistieren. Können wir Strukturen schaffen, die Trennung erleichtern? Für Gemeinschaften, über die mensch Geschichten erzählen kann, die das Narrativ verändern, die anarchistische Gesellschaften vorstellbar machen.\n\nGemeinschaft ist, das was beim Lesen von „Stone Butch Blues“ trotz all der Wut über Gewalt Tränen der Rührung hervorruft.\n[Drawing of a yellow flag on a pole]\n19",
+    "11": "Rya ↓\nGemeinschaft\n[Flowchart diagram with boxes and arrows about community, including terms like 'Bedürfnisse benennen können', 'Grenzen benennen können', 'Kommunikationsfähigkeit', 'Gemeinschaft', 'Konflikte', 'Werte']\n21",
+    "12": "A. ↓\nGemÖks – einfach mal machen\nCN → finanzieller Mangel, Armut, Konflikte um Geld\n\nWir labern zu viel und machen zu wenig. Das trifft so generell schon mal auf eine Menge Dynamiken in der linken Szene zu, aber bei einem Thema fällt mir das immer besonders auf: Gemeinschaftsökonomien. Alle wollen, keins traut sich.\n\nGemeinschaftsökonomien, kurz GemÖks, sind Konzepte der gemeinschaftlichen Organisierung von Finanzen. Menschen die in einer Gemök leben haben in der Regel kein eigenes Geld,\n\nsondern das Geld was über die verschiedenen Mitglieder der Gemök reinkommt wird zusammengeschmissen und gehört allen. Wie genau so eine Gemök gestaltet ist, hängt maßgeblich von den Wünschen, Bedürfnissen und Ansprüchen der Mitglieder ab, keine Gemök ist genau wie die andere. Das Konzept hat viele Vorteile, es macht es z.B. deutlich leichter schlechte Zeiten zu überbrücken wenn das Amt mal wieder kürzt oder die Chefin eins in Kurzarbeit schickt. GemÖks sind wirksame Armutsprävention und verhindern finanzielle und auch anderweitige Vereinzelung.\n\nWas verständlicherweise dazu führt, dass viele Menschen, die von dem Konzept wissen, gerne in einer Gemök wären. Aber fast immer wenn ich mit Menschen über das Thema rede höre ich ähnliche Aussagen dazu: \"Meine\n\nWG will das schon lange machen, aber wir hängen da seit Monaten in einem Aushandlungsprozess\", \"Wir haben schon richtig Bock aber wollen das erst alles ganz genau absprechen, bevor wir das versuchen\".\n\nUnd ich halte das für einen Fehler.\n\nMeine Geschichte mit GemÖks ist so: zwei Freundis und ich waren in einer u.a. auch finanziellen Notsituation. Jeweils alleine klarzukommen, Essen, Miete usw. bezahlen zu können, war uns nicht möglich. Also haben wir einfach all unser Geld zusammengeschmissen und from scratch eine Gemök gestartet, die aktuell seit fast vier Jahren besteht. Natürlich war es nicht immer leicht. Während der Anfangsphase hatten wir immer wieder lange Plena, in denen wir reflektiert haben wie es uns gera-de mit der Gemök geht, in denen wir über unser Verhältnis zu Geld und die Gründe dafür, das ganze komplexe Thema \"Sozialkapital\" und unsere Zukunftsperspektiven in Bezug auf die Gemök geredet haben. Darüber, was wir brauchen um uns halb-\n23"
+   }
+  },
+  "2": {
+   "language": "de",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "The publication is a self-published, small-press anarchistic compilation with contributions from various collectives and authors."
+   },
+   "topics": [
+    "Queer & Feminist",
+    "Politics & DIY"
+   ],
+   "vibes": [
+    "earnest",
+    "defiant",
+    "urgent"
+   ],
+   "origin": {
+    "publisher": "Anarchistische Gruppe Dortmund",
+    "collective": "Anarchistische Gruppe Dortmund",
+    "city": "",
+    "country": "",
+    "year": "2026",
+    "evidence": [
+     "metadata: 'maker': 'Anarchistische Gruppe Dortmund'",
+     "metadata: 'year': '2026'"
+    ]
+   },
+   "facts": [
+    "Page 29 mentions the text was published by Projet-Evasions, a multilingual network of anarchist friendships.",
+    "Page 31 states a Zine-Format of the text can be ordered via donations at Projet-Evasions.org or evasions@riseup.net."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "13": "wegs sicher zu fühlen, inwieweit\nSicherheit eigentlich eine Illusion\nisst, in welchem Ausmaß unsere\ngemeinschaftliche Verantwortung\ntüreinander über das Finan-\nzielle hinausgeht. Es war ein\nlanger Prozess, in dem wir im-\nmer wieder Dinge ausprobiert\nhaben. In dem wir viel über uns\nselbst, unser Verhältnis zu Geld\nund zueinander gelernt haben,\nund darüber wie gut wir als Per-\nsonen eigentlich zusammenpas-\nsen. Immer wieder haben wir\nDinge an der Gemök geändert,\ntann nach einiger Zeit darüber\nreflektiert und sie entweder bei-\nbehalten, verworfen oder abge-\nändert. Wir sind immer wieder\nauf Herausforderungen gesto-\nßen, z.B. bei dem Thema was wir\nmachen wenn wir mal ne größe-\nre Geldsumme auf einmal brau-\nchen oder was wir für Präven-\ntionsmaßnahmen treffen für den\nFall dass wir mal im Streit aus-\neinandergehen sollten.\n\nEs war kein einfacher Prozess.\nKeine optimalen Grundvoraus-\nsetzungen. Allgemein sind Notsi-\ntuationen als Grundlage für\nreichende Entscheidungen\nnicht das Nonplusultra.\nAber mir fällt keine Situation\nein, in der wir - in dieser Perso-\nnenkonstellation - es hätten bes-\nser machen können. Definitiv\nnicht indem wir davor wochen-\nund monatelang die genaue Aus-\ngestaltung der Gemök ausge-\nhandelt hätten.\nDenn das Ding ist - es ist\nschwer, sich Dinge vorzustellen\nbevor mensch sie ausprobiert\nhat. Wie eigentlich mein persön-\nliches Verhältnis zu Geld ist,\nwusste ich vor der Gemök nicht\nund hatte auch keine Vorstellung\ndarüber. Auch nicht darüber, wie\nviele Rücklagen ich eigentlich\nbrauche um ein Gefühl der relati-\nven Sicherheit davon zu bekom-\nmen. Was das Verhältnis zur\n\n[vertical text: Praxis -> Gemök - einfach mal machen]\n\nHerkunftsfamilie für einen Ein-\nfluss auf finanzielle Sicherheits-\ngefühle hat. All die Dinge die wir\nin den vier Jahren ausprobierten\n- bevor wir es wirklich gemacht\nhatten hatten wir keine, höchs-\ntens eine vage Ahnung wie es\nuns damit gehen würde. Wie wir\nunsere Gemök gestalten wollen\nhaben wir herausgefunden in-\ndem wir einfach mal gemacht\nhaben.\nAlso: traut euch. Macht ein-\nfach mal. Wenn ihr als Gruppe\nBock darauf habt in einer\nGemök zu leben, dann startet ei-\nne und macht das Planen und\nAushandeln parallel dazu. Wenn\nihr monatelang labert, ohne\npraktisch was auszuprobieren,\nhabt ihr vielleicht am Ende ein\nperfektes Konzept das nach dem\nersten Monat Umsetzung in sich\nzusammenfällt.\nAuch wenn ihr denkt dass ihr\neuch gut genug kennt um alles\nvor der praktischen Umsetzung\nabsprechen zu können - ihr wer-\ndet vielleicht verwundert sein,\nwie anders Menschen sich dann\ndoch verhalten.\nAuch wenn ihr denkt, dass ihr\neigentlich ein pragmatisches Ver-\nhältnis zu Geld habt - ihr werdet\nvielleicht verwundert sein wie\neinotional aufgeladen das Thema\ndann in der Praxis plötzlich doch\nfür euch ist.\nWie auch bei anderen Schritten\nin eine kollektivere Lebensweise\n- von Zweck-WG zu Funktiona-\nlem Wohnen, von Monogamie zu\nNicht-Monogamie - sind die real\nauftretenden Probleme in der\npraktischen Umsetzung oft ganz\nandere als die die im Vorhinein\nlang und breit besprochen wur-\nden. Auch wenn es beängstigend\nklingt - es kann wirklich der bes-\nte Weg sein, ins kalte Wasser zu\nspringen und gemeinsam\nschwimmen zu lernen.\n\n25",
+    "14": "[Praxis des 21.Jahrhunderts ->]\nNomen est omen\n[web-> Praxis21.tumblr.com]\n\n[drawing of a face in orange and purple]\n\n27",
+    "15": "[Evasions ->]\nEin Liebesbrief\nCN -> Ausgrenzung, Queerfeindlichkeit, Sexualität\nweb -> projet-evasions.org\n\n„Ausgrenzung wird nicht\ndurch Inklusion behoben, son-\ndern durch den Angriff auf die\nKräfte, die ausgrenzen“\n\nHow to destroy the world -\nIgnorant Research Institute\n\nIn einer Welt, die dem Individu-\num zutiefst feindlich gesinnt ist,\nsind Beziehungen voll von sub-\nversiven, revolutionären und\nemanzipatorischen Möglichkei-\nten. Die Komplizenschaften, die\nwir knüpfen, geben uns die\nKraft, die wir brauchen, um zu\n(über-)leben, sie ermöglichen\nuns zu entfliehen, zu wachsen,\nuns weiterzuentwickeln und ver-\nwandeln unserem Alltag in ein\nendlosses Abenteuer. Lassen wir\nunsere Liebe wild werden, indem\nwir mit allen Normen, Etiketten,\nmoralischen Urteilen, unterdrü-\nckenden Mustern und Autori-\ntätspositionen brechen.\nHier ist ein Bericht, eine Inspi-\nration, eine Art zu lieben unter\nTausenden.\n• Meine Liebe ist queer. Queer in\nseiner ursprünglichen Form, als\nSchimpfwort für „nicht-straight“\nverwendet. Kein Label, keine\nIdentität, nur eine Verneinung.\nEs geht nicht darum, was du bist,\nsondern darum, was du nicht\nbist: monogam, hetero, cis...\n\n[vertical text: Evasions -> Ein Liebesbrief]\n\nnicht in den herrschenden Nor-\nmen, nicht in den richtigen\nSchubladen. Eine Negierung der\nherrschenden Normen, die den\nHorizont der Möglichkeiten weit\nöffnet.\n• Meine Liebe ist nihilistisch, sie\nkümmert sich nicht um Ge-\nschlechterunterschiede. Sie be-\nrührt das Individuum, nicht die\nGeschlechtsidentität.\n• Meine Liebe ist einzigartig und\nbei jedem Menschen den ich lie-\nbe, anders. Jeder Versuch, sie zu\nvergleichen, wäre absurd. Die\nLiebe, die ich mit jeder Person le-\nbe, ist spezifisch für unsere Ver-\nbindung aufgebaut, und genügt\nsich jedes mal für sich selbst.\n• Meine Liebe ist rebellisch, we-\nder monogam noch polyamorös.\nSie schert sich nicht um die ge-\nsellschaftlichen Kategorien, die\nunsere Beziehungen normieren\nwollen. Wenn ich liebe, versuche\nich, eine Verbindung herzustel-\nlen, nicht einen Status wie „Part-\nner*in, Freund*in, Ehepartner*in,\nLiebhaber*in usw.“.\n• Meine Liebe ist anarchistisch,\nsie emanzipiert sich von gesell-\nschaftlichen Hierarchien, die uns\nvorschreiben, wie romantische\nund sexuelle Beziehungen gen-\nüber jeder anderen Form von\nLiebe priorisiert werden sollten.\n• Meine Liebe verwechselt Sex\nnicht mit Intimität, sondern\nsieht Intimität in jedem Teilen\n29",
+    "16": "von Verletzlichkeit. In diesem\nSinne reserviere ich Intimität\nnicht ausschließlich für die Men-\nschen, mit denen ich Sex habe,\nund es kommt auch vor, dass ich\nSex ohne Intimität habe.\n• Meine Liebe ist frei, sie entwi-\nkelt sich mit gegenseitiger Zu-\nstimmung dort, wo es uns gefällt,\nganz gleich, was die verschiede-\nnen gesellschaftlichen oder mo-\nralischen Autoritäten darüber\ndenken.\n• Meine Liebe liebt es, wenn mir\nNein gesagt wird. Es gibt keinen\nschöneren Beweis dafür, dass ein\nMensch, den ich liebe, sich frei\nfühlt, als die Tatsache, dass er\n„Nein“ zu mir sagt. Ich will mich\ndarüber freuen, was dieses\n„Nein“ über die gelebte Bezie-\nhung aussagt: Die Freiheit wird\nin den Mittelpunkt gestellt.\n• Meine Liebe ist vielseitig. Sie\nist keine begrenzte Ressource,\ndie ich sparsam an eine ganz be-\nstimmte Person abgeben sollte.\nDiese Logik führt zu einer völlig\nunnötigen Konkurrenzdynamik.\n• Meine Liebe ist ein Angebot\nder Komplizenschaft, ein Ange-\nbot, sich gegenseitig zu unter-\nstützen und eine Dynamik des\nWohlwollens und der Empathie\nin einer feindlichen Welt zu ent-\nwickeln.\n• Meine Liebe versucht, aus allen\ngelernten Normen auszubre-\nchen: Romantische Liebe sei\nwertvoller als jede andere Form\nder Liebe und sei eine Form des\nsozialen Erfolgs / Romantische\nund sexuelle Liebe solle sich nur\nauf Menschen des entgegenge-\nsetzten Geschlechts richten (und\nes gäbe nur zwei Geschlechter) /\nRomantische Liebe solle man nur\neiner Person (der richtigen) ge-\nben, oder zumindest nur einer\nPerson zur gleichen Zeit / Sexua-\n\nlität sei der notwendige Kitt jeder\nLiebesbeziehung ... und so wei-\nter, die Liste ist lang.\n• Meine Liebe ist unperfekt, es\nkommt vor, dass ich ausrutsche,\nstolpere und falle. Aber jedes\nMal, wenn ich wieder aufstehe,\nerscheint mir mein Gleichge-\nwicht sicherer zu sein.\n• Es ist meine Liebe und ich liebe\nsie.\nDieser Text wurde vom Projet-\nEvasions publiziert, ein mehrspra-\nchiges Netzwerk anarchistischer\nFreundschaften. Ein Zine-Format\ndavon kann bei uns gegen Spende\nbestellt werden. Mehr von uns auf\nProjet-Evasions.org oder\nevasions@riseup.net\n\n[vertical text: Evasions -> Ein Liebesbrief]\n\n[drawing of a person sitting on a stool]\n31",
+    "17": "[L. ->]\nCommunityMeme\nCN -> romantische Zweierbeziehung, Eifersucht\n\n[comic illustration: a speaker asks ",
+    "18": "Hagen Geyer ->\nHomo Oeconomicus\nCN -> Einsamkeit\nweb -> natur-der-maschine.neocities.org\n\nSchnappschuss 1\nPflanzen über Pflanzen bevöl-\nkern den Dachgarten, aufgereiht\nauf und herunterhängend von\nhölzernen Gestellen. Bienen und\nSchmetterlinge wuseln und flat-\ntern zwischen den Stängel und\nhellgrünen, fleischigen Blättern\nhindurch. Die Sonne lacht über\nder Szenerie und ein Mann hält\ngrinsend sein Gesicht in die Ka-\nmera. Er zwinkert und seine lan-\ngen, glatten Haare fallen in sein\nbraungebranntes Gesicht.\n\nEndlich wieder Me-Time! Was\ngibt es Schöneres, als nach Fei-\nerabend mit einem Buch in der\nSonne zu liegen? Schreibt eure\nBuchtipps für die heißen Tage\nin die Kommentare!\n\n#sonnetanken  #feierabend\n#snapbook\n\n[vertical text: Hagen Geyer -> Homo Oeconomicus]\n\nSchnappschuss 2\nEine Frau zeigt das gleiche,\nfestgefrorene Lächeln. Ihre\ndurchtrainierte Gestalt ist in ein\nflottes Business-Kostüm gegos-\nsen. Die Finger sind so um den\nBecher in ihrer Hand geschlun-\ngen, dass das \"Quickfood\"-Logo\nperfekt sichtbar ist. In einer End-\nlosschleife gefangen, nimmt sie\nabwechselnd einen Schluck, der\nihr gut zu schmecken scheint,\nund winkt uns zu.\n\nHabt ihr auch nie Zeit, euer\nMittagessen vorzubereiten?\nZwischen Terminstress und\nCarearbeit fällt es besonders\nFrauen immer schwerer, mitzu-\nkommen. Aber Quickfood hat\ndas Problem erkannt und sich\nmit mir zusammengetan, um\neuch die Lösung zu präsentie-\nren: Die Minimeals - eine gan-\nze Tagesration an Vitaminen\nund Kalorien in nur einer Fla-\nsche! Damit ist der Zeitstress\ngegessen! Lasst euch nicht ab-\nhängen, Ladys, sondern erobert\nden Jobmarkt zurück!\n\n#quickfood #minimeal #femi-\nnism #carearbeit\n\nSchnappschuss 3\nVerwackelte Bilder, unsichere\nSchritte. Die Person hinter der\nKamera schleicht zur Tür. Ihr\nAtem geht heftig, abgehackt.\nHinter der Milchglasscheibe\n35"
+   }
+  },
+  "3": {
+   "language": "de",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is an independent zine featuring creative writing, poetry, and art."
+   },
+   "topics": [
+    "Poetry & Lit",
+    "Queer & Feminist"
+   ],
+   "vibes": [
+    "defiant",
+    "melancholy",
+    "earnest"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "Anarchistische Gruppe Dortmund",
+    "city": "",
+    "country": "",
+    "year": "2026",
+    "evidence": [
+     "metadata: 'maker: Anarchistische Gruppe Dortmund'",
+     "metadata: 'year: 2026'"
+    ]
+   },
+   "facts": [
+    "The maker is listed as Anarchistische Gruppe Dortmund on page metadata.",
+    "The publication year is 2026 according to the catalog metadata.",
+    "Hagen Geyer contributed the text 'Klage des Verzweifelten' and 'Schutzbedürfnis'."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": "none"
+   },
+   "texts": {
+    "19": "zeichnet sich eine Silhouette ab, düster, bedrohlich. Sie scheint die Hand zur Klinke ausstrecken zu wollen, zieht sie jedoch eilig zurück.\n\nIn letzter Zeit häufen sich die Realkontakte – was für eine gruselige Vorstellung! Auch vor meiner Tür war heute ein fremder Mensch. Zum Glück habe ich letztens erst den Notrufknopf geupdated, die Polizeidrohne war keine Minute später zu Stelle.\n\n#intruderalert #freundundhelfer #passtableuchauf\n\nSchnappschuss 4\nDer Screenshot einer Videokonferenz zwischen zwei Frauen. Das Hintergrundtheme ist in hellen Pastelltönen gehalten, Herzen schweben über den Bildschirm. Der \"Umarmen\"-Button wird gedrückt und die zwei Avatare in\n\nder Bildschirmmitte, die mit ihrem cartoonhaften Äußeren fast wie die Kinder der Frauen wirken, drücken einander übertrieben fest. Weitere Herzen steigen auf und die Gesichter verziehen sich verzückt.\n\nWer liebt noch das neue Theme von DateNow? Verabredungen waren noch nie so romantisch!\n\n#loveisintheair #datenow #notsponsored\n\nSchnappschuss 5\nEr zieht das Gesicht auf eine Art und Weise in die Länge, die Hilflosigkeit und Komik darstellen soll. Auf dem Bildschirm neben ihm scrollt ein ellenlanger Text durch, viel zu schnell, um einzelne Worte oder überhaupt nur Überschriften auszumachen.\n\nHabt ihr die neue Verordnung schon bestätigt? Ich quäle mich seit gestern durch, aber bei mir bleibt kaum was hängen. Meine liebste Abgeordnete hat aber dafür gestimmt, so schlimm kann es also nicht sein, was?\n\n(Und sind wir mal ehrlich: Ich will eh nicht in das Anspruchsgebiet des Nachbarkonzerns ziehen, nur falls ich mal eine neue Bestimmung nicht so gut finden sollte... Wobei es ganz nett ist, die Wahl zu haben.)\n\n#ganzdemokratisch #dasbestewaswirhaben #hartearbeit #choices\n\n[vertical spine text: Hagen Geyer -> Homo Oeconomicus]\n\nSchnappschuss 6\nDie leeren Pappkartons türmen sich auf. Nach und nach greift sich der Mensch einen vom Stapel und wirft ihn in die Müllpresse. Im Zeitraffer leert sich das Wohnzimmer, bis es wieder aussieht wie aus dem Katalog, grau und beige, Akzente nur in Form von Sofakissen und einer Vase auf dem Kamin.\n\nDas Aufräumen danach macht fast so viel Spaß wie das Bestellen selbst! Kaum zu glauben, dass so viele Pakete für einen simplen Wocheneinkauf braucht, oder? Früher wurden die angeblich von Menschen herumgefahren – denkt ihr, das stimmt?\n\n#shoppingday #gönnteuch\n\nSchnappschuss 7\nTheir großköpfiger Avatar tanzt auf der Bühne. Aus dem Publikum, bunt gemischt aus Avataren der gleichen Machart, fliegen Rosen in ihre Richtung, bis they eine davon mit den Zäh-",
+    "20": "nen fängt und zwinkert. They deutet eine Verbeugung an, ganz lässig mit ironischem Touch.\n\nDanke an alle, die gestern Abend bei meinem Liveevent dabei waren! Wir haben eine neue Rekordzahl geknackt, mehr als 56.000 Menschen aus der ganzen Welt haben zugeguckt. Schaltet nächste Woche zur gleichen Zeit ein, wenn ihr erfahren wollt, wie es mit meinem Ex weitergegangen ist. Ihr ahnt gar nicht, was da noch auf euch zukommt!\n\n#storytime #justchatting\n\nPraxis des 21.Jahrhunderts ->\nNomen est omen\nweb -> Praxis21.tumblr.com\n\n[collage artwork with yellow filter featuring an arm and hand pointing up, and a textured abstract illustration below]\n39",
+    "21": "Rya ->\nGeisterstadt Dortmund\nCN -> Drogenkonsum, Obdachlosigkeit, Klassismus, Polizeigewalt\n\nEr schlurfte langsam Richtung Hauptbahnhof. Immerhin wirkte die Droge langsam, wodurch sich eine wohlige Wärme einstellte, die unabhängig von anderen Menschen zumindest für den\n\nMoment Bestand hatte. Die Veränderung des Stadtbildes war nicht in einem Schlag vonstatten gegangen. Die ersten Jahre konnte man sich durchmogeln durch die stärker werdende Vertreibung.\n\nObdachlos zu sein vor den Augen der Konsumierenden, war zunächst noch geduldet. Betteln wurde aber auch da schon nicht gerne gesehen. Wer will schon sein Shopping-Erlebnis durch diese widerliche, stinkende Armut getrübt sehen. Spaß soll es machen. Menschen wie er hatten da keinen Platz. Mit dem raueren Ton in Presse und Politik kam auch die Gewalt. Nicht nur der Ordnungsbehörden. Auch der sonst so brave Bürger fühlte sich\n\n[vertical spine text: Rya -> Geisterstadt Dortmund]\n\nschnell bemüßigt, selbst Abhilfe zu schaffen. Mal einen treten, der da so rumhängt. Arbeiten sollen die.\n\nAber die Jahre zogen ins Land und die Maßnahmen zur Verdrängung wurden ausgebaut. Mehr flackerndes Licht im Dunklen. Mehr Beleidigungen, Zwangsgedld, Schlagstock.\n\nSeit dem letzten Jahr durften sich Menschen nur noch ausschließlich zum Konsum von Waren aus den Geschäften in der Stadt aufhalten. Die Überwachung mit Drohnen führte zu unmittelbarem Polizeieinsatz, wenn jemand es regelwidrig wagte, auf dem kalten Boden der Einkaufsstraße herumzulungern, der Armut zurücktrieb in die ungeheizten Container.\n\n41",
+    "22": "Hagen Geyer ->\nSchutzbedürfnis\nweb -> natur-der-maschine.neocities.org\n\n[collage illustration with yellow/orange filter, map background, a large white cutout hand wearing a wristwatch, and photos/illustrations of people]\n43",
+    "23": "Hagen Geyer ->\nKlage des Verzweifelten\nCN -> Reichtum\nweb -> natur-der-maschine.neocities.org\n\n[vertical spine text: Hagen Geyer -> Klage des Verzweifelten]\n\nSo höret heute meinen bangen Ruf:\nDie Menschen strecken ihre Finger gern!\nMeist bleibe ich dem Großteil ihrer fern,\nin dieser Blase, die ich selbst erschuf.\n\nDer Käfig fängt meine Gedanken ein.\nBefürchtungen sind alles, was mir bleibt,\nund während ihr all diesen Schund dort schreibt,\ndurchdringt doch keiner je den bloßen Schein.\n\nSie hassen und sie hetzen immerzu,\nund denken dann, wir hätten es zu gut,\nobwohl sie sich allein' als Opfer wähn'.\n\nNur mein Champagner bettet mich zur Ruh.\nDie Neidkultur entfacht zwar meine Wut,\ndoch Geldscheine, sie trocknen meine Trän'.\n\n45",
+    "24": "Luna ->\nCommunity, aber\nCN -> Ausschluss, Nazi-Onkel\n\n[vertical spine text: Luna -> Community, aber]\n\n[illustration of an orange-filtered hand pointing downward at the top right]\n\ncommunity\nsteht in den büchern die wir lesen\nist das worüber sie im podcast sagen\nes wäre die lösung für all unsere probleme\nbisher sitzen wir im plenum und schmieden pläne\naber keine konkreten\n\ncommunity - aber über geld sprechen wir nicht\ncommunity - aber Weihnachten verbringe ich mit meiner Familie\n(dem nazi onkel höre ich nicht zu\nich will die stimmung nicht vermiesen)\ncommunity\naber wenn ich Probleme habe, rufe ich meine eltern an\naber du kannst dein Getränk selber bezahlen\naber ich wohne mit meinem partner\naber gibst du mir bitte das spritgeld wenn ich dich mitnehme\nauf den kongress zum klassenkampf\naber ruf mich nicht an wenn du krank bist\nich habe telefonangst\nund eh keine zeit\naber wenn das Essen fertig ist, kannst du bitte gehen\ndu warst nicht eingeplant\n\n47"
+   }
+  },
+  "4": {
+   "language": "de",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is an independent literary and artistic zine featuring short stories, poetry, and artwork."
+   },
+   "topics": [
+    "Poetry & Lit",
+    "Queer & Feminist"
+   ],
+   "vibes": [
+    "earnest",
+    "melancholy",
+    "gritty"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "Anarchistische Gruppe Dortmund",
+    "city": "",
+    "country": "",
+    "year": "2026",
+    "evidence": [
+     "maker: Anarchistische Gruppe Dortmund",
+     "year: 2026"
+    ]
+   },
+   "facts": [
+    "The publication is titled 'Der Apfel und der Stamm' and created by Anarchistische Gruppe Dortmund (metadata).",
+    "Page 26 features a text titled 'Weltflucht' by Hagen Geyer with website natur-der-maschine.neocities.org.",
+    "Page 27 features a text titled 'Rückzug' by Rya.",
+    "Page 28 features a text titled 'Noch vor dem Frühstück' by Hepa Feyerabend.",
+    "Page 30 features a text titled 'Nomen est omen' under 'Praxis des 21. Jahrhunderts' with website Praxis21.tumblr.com."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "25": "[collage of a person watering a plant and various animals in a street]viele dieser aber habe ich gehört einige schon selber geäußert über viele habe ich mich empört doch oft gar nicht mehr hinterfragt die theorie ist noch lange keine praxis unsere ansprüche edel die umsetzung hapert ich bin selber teil von dem problem das können wir nur kollektiv angehen und eine community erschaffen 49",
+    "26": "Hagen Geyer ↓\nWeltflucht\nCN → Einsamkeit\nweb → natur-der-maschine.neocities.org\n\n[sidebar: Hagen Geyer → Weltflucht] Wochenende / Smartphone / Stromausfall\n\nEs hatte mein Wochenende der Flucht sein sollen, weg von allen Erwartungen und den Menschen, die ihnen nachhingen. So hatte es zumindest angefangen, als ich meinen Koffer in die Ecke und mich auf das viel zu harte Hotelbett geworfen hatte.\n\nZum ersten Mal in den letzten vier Monaten war ich eingeschlafen, ohne um jeden Millimeter kämpfen zu müssen, den ich in Träume abzurutschen hoffte. Jetzt öffnete ich meine verklebten Augen und tastete hilflos nach meinem Smartphone, das irgendwie in den Spalt zwischen Matratze und Bettgestell gerutscht war. Das Klicken blieb erfolglos, der Bildschirm dunkel. Ärgerlich versuchte ich es erneut, bis ich mich eines Besseren besann. Dort würden sowieso nur Nachrichten auf mich warten, die ich nicht beantworten wollte.\n\nStattdessen angelte ich nach dem Schalter der Nachttischlampe. Erst, als auch dieses Klicken ohne weitere Effekte verhallte, bemerkte ich die allumfassende Stille, die sich auf meine Ohren zu legen drohte und nur vom Rauschen meines Blutes vertrieben wurde.\n\nEin Stromausfall, ausgerechnet jetzt. Fluchend krabbelte ich aus dem Bett und stolperte auf dem Weg zum Fenster über meinen Koffer. Meine Hände verfingen sich in den Vorhängen, die sich wie Spinnweben um mich zu wickeln drohten, doch es gelang mir, sie auseinander, anstatt nur nach unten zu ziehen.\n\nZuerst dachte ich, dass noch eine Jalouise die Scheibe verdunkeln musste, doch ich konnte nichts ertasten, selbst als ich den Griff umfasste und das Fenster aufriss. Die kühle Nachtluft strich über meine Haut, meine suchenden Finger, und wehte einen Hauch von Abgasen in den kleinen Raum hinein.\n\n„Hallo?“, rief ich probehalber, doch mein Schrei verlor sich im samtschwarzen Himmel, der die Gestirne verschluckt hatte, wie ein Kissen die Diamanten, die es geziert hatten.\n\nIn blinder Panik kämpfte ich mich zurück durch das Zimmer, stieß gegen den Schrank und dann die Türklinke, ohne die Schmerzen überhaupt wahrzunehmen. Eine atemlose Sekunde lang glaubte ich, eingesperrt zu sein, dann taumelte ich in den leeren Flur hinaus, meine Schritte gedämpft durch den schweren Teppich.\n\nStille auch hier und ich begann zu begreifen, dass ich alleine war.\n\n51",
+    "27": "Rya ↓\nRückzug\nCN → Überforderung, Einsamkeit\n\n[sidebar: Rya → Rückzug]\n\nIch kann das gerade alles nicht.\n\nWenn ich mich mit politischem Zeug beschäftige, wäscht es mich fort. Überwältigt mich.\nDas alles Gleichzeitige.\nImmer alles zu viel. Zu viele Kämpfe. Während ich im Warmen, Trockenen sitze. Mit einem vollen Kühlschrank.\nParalysiert.\n\nManchmal von allem distanziert. Von Menschen. Von politischen Schlagzeilen. Von allen Gefühlen.\nMit einer Seele, die für den Moment tot spielt. Um nicht alles gleichzeitig zu fühlen.\nDie Angst.\nDie Einsamkeit.\nDie Verzweiflung.\nIch finde gerade keinen Mittelweg.\n\n53",
+    "28": "Hepa Feyerabend ↓\nNoch vor dem Frühstück\nCN → Emotionale Gewalt, Sexualität, Dating, tierische Produkte, Künstler*innenfeindlichkeit\n\nBasella betritt die Küche gerade, als die Sonne über den Häuserdächern sichtbar wird. Die ersten Strahlen berühren schon die Bank auf dem Balkon, der direkt an die Küche grenzt. Erstmal frühstücken. Die Sonne kündigt einen warmen Tag an. Mensch setzt sich noch im Schlafshirt zu Kat auf die Küchencouch und zieht die Beine an.\n\n„Naa?“ eröffnet Basella das Gespräch.\n„Na du?\"\n„War se gut, die Nacht?\"\n„Ja aber ich habe echt so komisch geträumt heute.\"\n„Ja, ich auch! Was hast du denn geträumt?\"\n„Wir waren zusammen an einem See und wollten baden, als wir die ersten Schritte rein gemacht hatten, wurde das Wasser zu Bratensoße, Klöße sind an die Oberfläche gestiegen und das Boot hat sich in einen Sauerbraten verwandelt.\"\n„Okee?“ lacht Basella auf\n„Vielleicht musste mal 'ne vegane Ausnahme machen.\"\n„Ja ich weiß auch nicht. Wie war denn deine Nacht?\"\n„Ganz oke, Sabine hat mir echt 'n ganzen Abend die Ohren voll geschnarcht, aber ich bin nur einmal davon aufgewacht. Geträumt habe ich echt soo schön heute. Wir waren...\"\n\nPlötzlich tritt Kim durch die Tür in die Küche.\n„Was schaut ihr so, wie zwei Eichhörnchen, wenn's blitzt?“ fragt Kim.\n„Brauchst du gerade was?\"\n„Nee ich geh mir nur eine rauchen.“ meint Kim und schiebt sich am Essenstisch vorbei auf den Balkon.\n\n„Also in meinem Traum war ich erst im Club, oben an'ner Möllerbrücke. Nichts großes, bisschen tanzen. Es war gut was los, viele cute Leute. Dann fragt mich so ein Typ nach einem Föhn, wir kommen ins Gespräch, und wollten gerade zusammen nach Hause gehen, als..\"\nKim öffnet die Balkontür.\n„Hey Basella, was machst du denn heute noch so?\"\n„Ich treff Lisa, zum Malen, wieso?\"\n„Es müsste halt echt dringend der Spinat geerntet werden, das weißt du doch?\"\n„Ja, heute passt es mir nich', oder echt schwer.\"\n„Was malt ihr denn?\"\n„Das ist noch bisschen unklar, ehrlich gesagt.\"\n„Und der Spinat soll mal wieder der vergammeln oder wie? Ich reiß mir doch nicht den Arsch auf im Garten, dass das ganze\n\n55",
+    "29": "Essen dann wieder zu Kompost wird. Als Gemeinschaft müssen wir da zusammenhalten und nicht immer nur hier Text schreiben, da Bild malen, davon werden wir nicht satt. Ihr scheiß Künstler*innen regt mich so auf! Ihr könnt nicht erwarten, dass wir euch die ganze Zeit durchfüttern.\"\n\nStampfend und mit brennender Zigarette geht Kim durch die Küche in den Flur und verschwindet im Haus.\n\n„Was war das denn, Basella?\"\n„Mensch hat ja recht. Wir müssen uns halt echt mehr um den Garten kümmern.\"\n„Nein Basella, das geht nicht. So nicht. I fand das dir und deiner Arbeit gegenüber echt unrecht. Und mensch kann ja unzufrieden sein und den Wunsch nach Veränderung haben, aber du bist nicht das Ablassventil für menschs Emotionen.\"\n\n„Ja ich denk', manchmal gehen da einfach die Gefühle mit mensch durch. Inhaltlich hat mensch ja recht.\"\n„Ja klar. Aber kuck mal, die Aggression schüchtert dich ein und bringt dich dann dazu, deine Verabredung abzusagen und dann doch für Kim zu arbeiten. Das ist ja nicht das erste Mal und das ist worauf es hinausläuft.\"\n„Kuck ma Kat, das ist doch tone policing. Mensch hat ja gute Gründe wütend zu sein.\"\n„Ich denke, dass Kim diese Aggression benutzt hat um die eigene Autorität zu stärken und Gehorsam durchzusetzen. Ich finde mensch hat die eigene Macht missbraucht. Eine Kritik an Verhalten als tone policing abzutun, macht nur Sinn, wenn es für Menschen benutzt wird, die aus einer marginalisierten Position sprechen. Das gibt es auch in unserer WG, aber Kim ist als\n\nlängste Person im Projekt auch in einer strukturellen Machtposition und wirklich nicht marginalisiert.\"\n„Ja ich seh' schon, was'se meinst. Manchmal fühlt sich das aber anders an.\"\n„Ich denke es wäre auch oke zu Lisa zu gehen und eine gute Zeit zu haben.\"\n„Ich weiß nicht, ich habe ein schlechtes Gewissen.\"\n„Und dann auch noch diese Künstler*innenfeindlichkeit. Sorry, aber wo sind wir denn hier? Bla bla – Kunst hat keinen wirklichen Wert. Ich krieg das Kotzen. Kim sollte ein schlechtes Gewissen haben, nicht du.\"\n„Ja meinst du?\"\n„Ja.\"\n„Hmmh.\"\nBasella nimmt sich einige Oliven vom Tisch und fängt an eine nach der anderen nachdenklich zu essen.\n\n„Kat was machst du denn heute noch?\"\n„Ich habe heute noch Fahrstunde. Ich mach ja endlich meinen LKW-Schein:\"\n„Ja stimmt. Wie is'n der Fahrlehrer so?\"\n„Ach was soll ich sagen. Er kann seine Finger bei sich lassen und labert nur wenig Scheiße. Mehr als ich erwarte ehrlich gesagt. Was war denn jetzt eigentlich noch in deinem Traum passiert?\"\n„Mich hat die Situation irgendwie schon mitgenommen gerade. Ich will echt nicht wieder von Kim so angesaugt werden. Das war echt kacke.\"\n„Ja kann verstehen.\"\n„Naja mein Traum war echt hot. Ist es oke für dich, über Sex zu reden?\"\n\n57",
+    "30": "Praxis des 21.Jahrhunderts ↓\nNomen est omen\nweb → Praxis21.tumblr.com\n\n[drawing of a figure]\n\n59"
+   }
+  }
+ },
+ "synthesis": null,
+ "translations": {},
+ "requests_used": 7,
+ "updated_at": "2026-12-23T03:06:08+00:00"
+}
