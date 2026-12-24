@@ -1,0 +1,705 @@
+{
+ "id": "flies-on-file-issue5",
+ "status": "done",
+ "started_at": "2026-12-24T02:22:57+00:00",
+ "entry": {
+  "id": "flies-on-file-issue5",
+  "title": "Flies On File Issue 5",
+  "maker": "James Fisher",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "en",
+  "language_raw": "eng",
+  "year": "2023",
+  "date_raw": "2023-01-01T00:00:00Z",
+  "license": {
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "code": "by",
+   "name": "CC BY 4.0",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/flies-on-file-issue5",
+  "manifest_url": "https://iiif.archive.org/iiif/3/flies-on-file-issue5/manifest.json",
+  "page_count": 23,
+  "subjects": [
+   "Zine",
+   "Leeds",
+   "United Kingdom"
+  ],
+  "collections": [
+   "zines_inbox",
+   "zines"
+  ],
+  "description_raw": "Flies on File zine. Issue 5, 2023. Contents include: -Denzil -Tizer Minnelli -Polyveldt -Cow on a Pylon (A tribute to Jimmy Cauty and the KLF) -Yes Fleas -Smalllist -Watch Out! Beads About -Three Fleas -This poster advertises a website which advertises this poster -Nice Amoeba, Amoeba Nice",
+  "flags": [],
+  "collected_at": "2026-12-02T11:57:00+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/flies-on-file-issue5%2FFlies%20on%20File%20-%20Issue%205_jp2.zip%2FFlies%20on%20File%20-%20Issue%205_jp2%2FFlies%20on%20File%20-%20Issue%205_0000.jp2",
+   "width": 1742,
+   "height": 2491
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/flies-on-file-issue5%2FFlies%20on%20File%20-%20Issue%205_jp2.zip%2FFlies%20on%20File%20-%20Issue%205_jp2%2FFlies%20on%20File%20-%20Issue%205_0001.jp2",
+   "width": 1742,
+   "height": 2491
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/flies-on-file-issue5%2FFlies%20on%20File%20-%20Issue%205_jp2.zip%2FFlies%20on%20File%20-%20Issue%205_jp2%2FFlies%20on%20File%20-%20Issue%205_0002.jp2",
+   "width": 1742,
+   "height": 2491
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/flies-on-file-issue5%2FFlies%20on%20File%20-%20Issue%205_jp2.zip%2FFlies%20on%20File%20-%20Issue%205_jp2%2FFlies%20on%20File%20-%20Issue%205_0003.jp2",
+   "width": 1742,
+   "height": 2491
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/flies-on-file-issue5%2FFlies%20on%20File%20-%20Issue%205_jp2.zip%2FFlies%20on%20File%20-%20Issue%205_jp2%2FFlies%20on%20File%20-%20Issue%205_0004.jp2",
+   "width": 1742,
+   "height": 2491
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/flies-on-file-issue5%2FFlies%20on%20File%20-%20Issue%205_jp2.zip%2FFlies%20on%20File%20-%20Issue%205_jp2%2FFlies%20on%20File%20-%20Issue%205_0005.jp2",
+   "width": 1742,
+   "height": 2491
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/flies-on-file-issue5%2FFlies%20on%20File%20-%20Issue%205_jp2.zip%2FFlies%20on%20File%20-%20Issue%205_jp2%2FFlies%20on%20File%20-%20Issue%205_0006.jp2",
+   "width": 1742,
+   "height": 2491
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/flies-on-file-issue5%2FFlies%20on%20File%20-%20Issue%205_jp2.zip%2FFlies%20on%20File%20-%20Issue%205_jp2%2FFlies%20on%20File%20-%20Issue%205_0007.jp2",
+   "width": 1741,
+   "height": 2492
+  },
+  {
+   "n": 9,
+   "label": "8",
+   "image": "https://iiif.archive.org/image/iiif/3/flies-on-file-issue5%2FFlies%20on%20File%20-%20Issue%205_jp2.zip%2FFlies%20on%20File%20-%20Issue%205_jp2%2FFlies%20on%20File%20-%20Issue%205_0008.jp2",
+   "width": 1742,
+   "height": 2491
+  },
+  {
+   "n": 10,
+   "label": "9",
+   "image": "https://iiif.archive.org/image/iiif/3/flies-on-file-issue5%2FFlies%20on%20File%20-%20Issue%205_jp2.zip%2FFlies%20on%20File%20-%20Issue%205_jp2%2FFlies%20on%20File%20-%20Issue%205_0009.jp2",
+   "width": 1742,
+   "height": 2491
+  },
+  {
+   "n": 11,
+   "label": "10",
+   "image": "https://iiif.archive.org/image/iiif/3/flies-on-file-issue5%2FFlies%20on%20File%20-%20Issue%205_jp2.zip%2FFlies%20on%20File%20-%20Issue%205_jp2%2FFlies%20on%20File%20-%20Issue%205_0010.jp2",
+   "width": 1741,
+   "height": 2491
+  },
+  {
+   "n": 12,
+   "label": "11",
+   "image": "https://iiif.archive.org/image/iiif/3/flies-on-file-issue5%2FFlies%20on%20File%20-%20Issue%205_jp2.zip%2FFlies%20on%20File%20-%20Issue%205_jp2%2FFlies%20on%20File%20-%20Issue%205_0011.jp2",
+   "width": 1741,
+   "height": 2492
+  },
+  {
+   "n": 13,
+   "label": "12",
+   "image": "https://iiif.archive.org/image/iiif/3/flies-on-file-issue5%2FFlies%20on%20File%20-%20Issue%205_jp2.zip%2FFlies%20on%20File%20-%20Issue%205_jp2%2FFlies%20on%20File%20-%20Issue%205_0012.jp2",
+   "width": 1742,
+   "height": 2491
+  },
+  {
+   "n": 14,
+   "label": "13",
+   "image": "https://iiif.archive.org/image/iiif/3/flies-on-file-issue5%2FFlies%20on%20File%20-%20Issue%205_jp2.zip%2FFlies%20on%20File%20-%20Issue%205_jp2%2FFlies%20on%20File%20-%20Issue%205_0013.jp2",
+   "width": 1742,
+   "height": 2491
+  },
+  {
+   "n": 15,
+   "label": "14",
+   "image": "https://iiif.archive.org/image/iiif/3/flies-on-file-issue5%2FFlies%20on%20File%20-%20Issue%205_jp2.zip%2FFlies%20on%20File%20-%20Issue%205_jp2%2FFlies%20on%20File%20-%20Issue%205_0014.jp2",
+   "width": 1742,
+   "height": 2491
+  },
+  {
+   "n": 16,
+   "label": "15",
+   "image": "https://iiif.archive.org/image/iiif/3/flies-on-file-issue5%2FFlies%20on%20File%20-%20Issue%205_jp2.zip%2FFlies%20on%20File%20-%20Issue%205_jp2%2FFlies%20on%20File%20-%20Issue%205_0015.jp2",
+   "width": 1742,
+   "height": 2491
+  },
+  {
+   "n": 17,
+   "label": "16",
+   "image": "https://iiif.archive.org/image/iiif/3/flies-on-file-issue5%2FFlies%20on%20File%20-%20Issue%205_jp2.zip%2FFlies%20on%20File%20-%20Issue%205_jp2%2FFlies%20on%20File%20-%20Issue%205_0016.jp2",
+   "width": 1742,
+   "height": 2491
+  },
+  {
+   "n": 18,
+   "label": "17",
+   "image": "https://iiif.archive.org/image/iiif/3/flies-on-file-issue5%2FFlies%20on%20File%20-%20Issue%205_jp2.zip%2FFlies%20on%20File%20-%20Issue%205_jp2%2FFlies%20on%20File%20-%20Issue%205_0017.jp2",
+   "width": 1742,
+   "height": 2491
+  },
+  {
+   "n": 19,
+   "label": "18",
+   "image": "https://iiif.archive.org/image/iiif/3/flies-on-file-issue5%2FFlies%20on%20File%20-%20Issue%205_jp2.zip%2FFlies%20on%20File%20-%20Issue%205_jp2%2FFlies%20on%20File%20-%20Issue%205_0018.jp2",
+   "width": 1742,
+   "height": 2491
+  },
+  {
+   "n": 20,
+   "label": "19",
+   "image": "https://iiif.archive.org/image/iiif/3/flies-on-file-issue5%2FFlies%20on%20File%20-%20Issue%205_jp2.zip%2FFlies%20on%20File%20-%20Issue%205_jp2%2FFlies%20on%20File%20-%20Issue%205_0019.jp2",
+   "width": 1742,
+   "height": 2491
+  },
+  {
+   "n": 21,
+   "label": "20",
+   "image": "https://iiif.archive.org/image/iiif/3/flies-on-file-issue5%2FFlies%20on%20File%20-%20Issue%205_jp2.zip%2FFlies%20on%20File%20-%20Issue%205_jp2%2FFlies%20on%20File%20-%20Issue%205_0020.jp2",
+   "width": 1742,
+   "height": 2491
+  },
+  {
+   "n": 22,
+   "label": "21",
+   "image": "https://iiif.archive.org/image/iiif/3/flies-on-file-issue5%2FFlies%20on%20File%20-%20Issue%205_jp2.zip%2FFlies%20on%20File%20-%20Issue%205_jp2%2FFlies%20on%20File%20-%20Issue%205_0021.jp2",
+   "width": 1742,
+   "height": 2491
+  },
+  {
+   "n": 23,
+   "label": "22",
+   "image": "https://iiif.archive.org/image/iiif/3/flies-on-file-issue5%2FFlies%20on%20File%20-%20Issue%205_jp2.zip%2FFlies%20on%20File%20-%20Issue%205_jp2%2FFlies%20on%20File%20-%20Issue%205_0022.jp2",
+   "width": 1742,
+   "height": 2491
+  }
+ ],
+ "batches": {
+  "0": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "This is an independently published issue-based zine."
+   },
+   "topics": [
+    "Art & Comics"
+   ],
+   "vibes": [
+    "weird",
+    "playful",
+    "funny"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "FoF",
+    "city": "Leeds",
+    "country": "United Kingdom",
+    "year": "2023",
+    "evidence": [
+     "page 2: '2023'",
+     "page 2: 'FoF'",
+     "metadata: 'Leeds'",
+     "metadata: 'United Kingdom'"
+    ]
+   },
+   "facts": [
+    "Page 2 states the year is 2023 and gives the URL tinyurl.com/fliesonfile.",
+    "Page 5 features a cautionary tale by Jimmy Cauty titled Cow on a pylon special."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "1": "FLIES\n[3 small drawings of flies]\nON FILE\n[drawing of a gorilla standing with arms raised]\nIssue 5",
+    "2": "[framed portrait of a bald person in a suit]\n2023\n©opy®ight™\nFoF\ntinyurl.com/fliesonfile",
+    "3": "[logo featuring the word Tizer inside a red and yellow shape above a photo of Liza Minnelli]",
+    "4": "POLYVELDT\n[silhouette of a large shoe containing a small person and objects]",
+    "5": "Cow on a pylon special\nA cautionary tale by Jimmy Cauty\n\nThat whole thing of us being conceptual artists got completely out of control. We just egged each other on to do more and more extreme things. Until we ended up with a lorry with the two dead cows in the back. This was the height of the BSE thing.\n\nMust have been about 4 o'clock in the morning. We'd been trying to hang them up on a pylon. They weighed a ton and we couldn't even get them out of the van. It was just ridiculous. We didn't even know why we wanted to hang these cows off the pylon. It was hideous, it was a horrible, smelly, infected mass.\n\nI said to Bill \"I don't want to do this anymore\".\n\nAnd he just said \"Well I don't want to do it anymore either\".\n\nWe just drove off in opposite directions. That was the end of it.\n\nThere was no more to be done.\n[small logo of a cow silhouette with flies and the letters co ap]",
+    "6": "co\nap\nCow on a pylon"
+   }
+  },
+  "1": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is an independent self-published zine containing alternative artwork and craft instructions."
+   },
+   "topics": [
+    "Art & Comics"
+   ],
+   "vibes": [
+    "weird",
+    "playful"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "Leeds",
+    "country": "United Kingdom",
+    "year": "2023",
+    "evidence": [
+     "metadata: 'Leeds'",
+     "metadata: 'United Kingdom'",
+     "metadata: '2023'"
+    ]
+   },
+   "facts": [
+    "page 12: Contains instructions and patterns for making a pork pie doll."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": "None"
+   },
+   "texts": {
+    "7": "[drawing of a cow on an electricity pylon, with the word COAP underneath]",
+    "8": "[drawing of a cow standing on the word COAP]",
+    "9": "[drawing of a cow with the word COAP printed on its side]",
+    "10": "YES\n[drawing of speech bubbles with the word YES and dot patterns]\nFLEAS",
+    "11": "RL\nRL\nRL\nRL",
+    "12": "INSTRUCTIONS FOR\nPORK PIE DOLL\n[photograph of a handmade doll resembling a pork pie with a face, arms, and legs]\nTo make a pork pie doll you will need the following items:\nScissors, needle, thread, 1 piece beige felt for body and hands\napprox. 12\" x 18\", 1 piece each dark brown, white and red felt\nfor boots and face, 1 piece cotton fabric approx. 9\" x 9\" for\narms and legs, cotton stuffing, pencil, brown lipstick.\nThe number of pieces to be cut out are marked on each bit of\npattern. You will need to re-draw the pattern marking the\ndiameter of the pie about 6 inches. All seams are quarter\ninch.\n1. Cut around paper pattern.\n2. Draw around patterns onto fabrics, indicating all notches and\nmarkings for arms and legs.\n3. Cut out fabric shapes.\n4. Sew for 1\" down each side of body, starting from top.\n5. With right sides together, stitch top circle to body matching\nnotches to side seams.\n6. Turn to right side. To produce 'crust', stitch top sides quarter\ninch (1 cm) right around top of pie.\n7. Stitch darts on each side of both arms.\n8. Fold material in half and stitch down length of each arm.\n9. Turn arms to right side, put hand in sleeve and stitch across\nwrist.\n10. Stitch tops of each shoe together and stitch toe to front of\nshoe.\n11. Right sides together, sew bottom of leg around curve of shoe.\nFold in half lengthways and stitch down leg and heel of shoe.\n12. Sew sole to shoe with wider end of sole towards front. Turn to\nright side.\n13. Stuff arms and legs softly so they are able to bend.\n14. Position stuffed arms to markings on body, with darts and\nseams nearest to body.\n15. Position stuffed legs to markings on base pieces. Stitch the\ntwo halves enclosing raw edges of legs.\n16. Finish stitching down each side of body.\n17. Stitch base to body leaving 2\" (5 cm) at back for turning.\n18. Turn body to right side and stuff until firm. Stitch opening in\nback of toy.\n19. Eyes and mouth are glued in position but should be sewn in\nplace if the toy is for young children.\n20. Sew a line of running stitches around nose. Put a little stuffing\nin centre and draw stitches together to form a ball which is\nthen stitched to face.\n21. To give 'crust' its colour, carefully blend a little brown lipstick\naround top of pie.\n[sewing pattern diagrams with labels like TOP, NOSE, SOLE, BASE, LEG, HAND, MOUTH, BODY, SHOE, EYE, ARM]"
+   }
+  },
+  "2": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "The metadata identifies this as an issue of a zine series created by James Fisher."
+   },
+   "topics": [
+    "Art & Comics"
+   ],
+   "vibes": [
+    "funny",
+    "weird",
+    "playful"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "Leeds",
+    "country": "United Kingdom",
+    "year": "2023",
+    "evidence": [
+     "metadata: Leeds",
+     "metadata: United Kingdom",
+     "metadata: 2023"
+    ]
+   },
+   "facts": [
+    "page 17: Section titled 'Do Id Yourself: No. 5'"
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "13": "[drawing of a wooden tree character with a red nose and large eyes]",
+    "14": "Smalllist\nThree items, two sentences, one image.\nTowers of\npower\n[drawing of a tower wrapped in a spiral]\nEiffel\nParisian landmark titan and tourist trap.\nExudes French chic even when rusty.\nBlackpool\nStout and imposing needle of the English\nwest coast. Looks down on Blackpool like\nmost other English people do.\nBridge\nSturdy icon of the Thames and irritant to\npassing tall boats. What every American\nthinks they've bought when scammed.",
+    "15": "[drawing of three figures holding rolls of carpet, labeled 'Gorgeous George', 'Georgie Gem', and 'ORGIE GEM']",
+    "16": "[drawing of a round egg-like character walking and speaking] I'LL BE\nTHE HIT OF\nTHE PARTY",
+    "17": "Do Id Yourself: No. 5\nWatch out! Beads about\nFeeling tense and irritable? Want to\nrelease some stress?\nPurchase some large wooden beads.\nTake a pocketful on your next\njourney into the wild.\n[photo of a wooden bead]\nCheck around for people, and when\nall is clear throw a bead as hard as\nyou can into the wilderness.\nRevel in the satisfaction.",
+    "18": "[photo of a woman in a blue sweater with text 'DIANA DORS']\n[speech bubble] Tell me another"
+   }
+  },
+  "3": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "The metadata indicates this is part of a self-published zine series titled Flies On File."
+   },
+   "topics": [
+    "Poetry & Lit",
+    "Art & Comics"
+   ],
+   "vibes": [
+    "funny",
+    "weird",
+    "playful"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "Leeds",
+    "country": "United Kingdom",
+    "year": "2023",
+    "evidence": [
+     "metadata: Leeds, United Kingdom",
+     "metadata: 2023"
+    ]
+   },
+   "facts": [
+    "page 21 mentions Smalllist containing three items, two sentences, and one image."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "19": "THREE FLEAS\n\nCan these three fleas use their expertise?\n\nCan these three fleas charge us fees?\n\nCan these three fleas make potpourris?\n\nCan these three fleas spot wannabes?\n\nHave these three fleas lost their keys?\n\nHave these three fleas flapped in the breeze?\n\nDo these three fleas like manatees?",
+    "20": "THIS POSTER\nADVERTISES\nA WEBSITE\n\ntinyurl.com/boardcast\n\nWHICH\nADVERTISES\nTHIS POSTER",
+    "21": "Smalllist\nThree items, two sentences, one image.\n[Drawing of three men]\n\nThe importance of being Ernest\n\nBorgnine\nPutty-faced stalwart of the silver screen. No wet bank holiday afternoon is complete without at least one TV appearance.\n\nHemingway\nStraightforward American writer in both writing style and lifestyle. One of the literary world's tough guys who was as comfortable wrestling in a bar as wrestling with his muse.\n\nShackleton\nHeat averse adventurer. These days would probably host a reality survival show called Endurance.",
+    "22": "Nice Amoeba\n[Drawing of an amoeba with blue eyes]\nAmoeba Nice",
+    "23": "This page is left\nunintentionally\nblank\n\nThis page is left\nunintentionally\nblank"
+   }
+  }
+ },
+ "synthesis": {
+  "is_zine": {
+   "verdict": "zine",
+   "reason": "This is an independently published issue-based zine."
+  },
+  "topics": [
+   "Art & Comics"
+  ],
+  "vibes": [
+   "weird",
+   "funny",
+   "playful"
+  ],
+  "origin": {
+   "publisher": "",
+   "collective": "FoF",
+   "city": "Leeds",
+   "country": "United Kingdom",
+   "year": "2023"
+  },
+  "original_language": "en",
+  "description_en": "Issue 5 of Flies On File features quirky artwork, writing, and a pork pie doll pattern.",
+  "about_en": "Flies On File Issue 5 was created by James Fisher under the collective FoF in Leeds, United Kingdom, in 2023. It features playful content such as a tribute to Jimmy Cauty and the KLF, instructions for making a pork pie doll, and small lists.",
+  "description_original": "",
+  "about_original": "",
+  "ungrounded_dropped": []
+ },
+ "translations": {
+  "es": {
+   "texts": {
+    "1": "MOSCAS\n[3 pequeños dibujos de moscas]\nEN ARCHIVO\n[dibujo de un gorila de pie con los brazos levantados]\nNúmero 5",
+    "2": "[retrato enmarcado de una persona calva con traje]\n2023\n©opy®ight™\nFoF\ntinyurl.com/fliesonfile",
+    "3": "[logotipo con la palabra Tizer dentro de una forma roja y amarilla sobre una foto de Liza Minnelli]",
+    "4": "POLYVELDT\n[silueta de un zapato grande que contiene una persona pequeña y objetos]",
+    "5": "Especial de vaca en torreta\nUn cuento con moraleja de Jimmy Cauty\n\nToda esa movida de que somos artistas conceptuales se nos fue de las manos totalmente. Nos encendíamos mutuamente para hacer cosas cada vez más extremas. Hasta que acabamos con una furgoneta con dos vacas muertas atrás. Esto era el pico de la movida de las vacas locas.\n\nDebían ser sobre las 4 de la mañana. Llevábamos intentando colgarlas de una torreta. Pesaban una tonelada y ni podíamos sacarlas de la furgo. Era simplemente ridículo. Ni sabíamos por qué queríamos colgar estas vacas de la torreta. Era espantoso, una masa horrible, maloliente e infecta.\n\nLe dije a Bill \"Ya no quiero hacer esto\".\n\nY él soltó \"Pues yo tampoco quiero hacerlo ya\".\n\nNos piramos en direcciones opuestas. Se acabó.\n\nNo había nada más que hacer.\n[pequeño logotipo de la silueta de una vaca con moscas y las letras co ap]",
+    "6": "co\nap\nVaca en torreta",
+    "7": "[dibujo de una vaca en una torreta eléctrica, con la palabra COAP debajo]",
+    "8": "[dibujo de una vaca de pie sobre la palabra COAP]",
+    "9": "[dibujo de una vaca con la palabra COAP impresa en el costado]",
+    "10": "SÍ\n[dibujo de bocadillos de diálogo con la palabra SÍ y patrones de puntos]\nPULGAS",
+    "11": "RL\nRL\nRL\nRL",
+    "12": "INSTRUCCIONES PARA\nMUÑECO DE EMPANADA DE CERDO\n[fotografía de un muñeco hecho a mano que se parece a una empanada de cerdo con cara, brazos y piernas]\nPara hacer un muñeco de empanada de cerdo necesitarás los siguientes elementos:\nTijeras, aguja, hilo, 1 trozo de fieltro beis para el cuerpo y las manos\naprox. 12\" x 18\", 1 trozo de cada uno de fieltro marrón oscuro, blanco y rojo\npara botas y cara, 1 trozo de tela de algodón aprox. 9\" x 9\" para\nbrazos y piernas, relleno de algodón, lápiz, pintalabios marrón.\nEl número de piezas a recortar está marcado en cada parte del\npatrón. Necesitarás redibujar el patrón marcando el\ndiámetro de la empanada a unas 6 pulgadas. Todas las costuras son de un cuarto\nde pulgada.\n1. Recorta alrededor del patrón de papel.\n2. Dibuja alrededor de los patrones en las telas, indicando todas las muescas y\nmarcas para brazos y piernas.\n3. Recorta las formas de tela.\n4. Cose 1\" hacia abajo por cada lado del cuerpo, empezando desde arriba.\n5. Con los derechos juntos, cose el círculo superior al cuerpo haciendo coincidir\nlas muescas con las costuras laterales.\n6. Dale la vuelta al derecho. Para producir la 'costura crujiente', cose los lados superiores a un cuarto\nde pulgada (1 cm) alrededor de toda la parte superior de la empanada.\n7. Cose las pinzas a cada lado de ambos brazos.\n8. Dobla el material por la mitad y cose a lo largo de cada brazo.\n9. Dale la vuelta a los brazos, pon la mano en la manga y cose a través\ndel puño.\n10. Cose las partes superiores de cada zapato juntas y cose la puntera al frente del\nzapato.\n11. Con los derechos juntos, cose la parte inferior de la pierna alrededor de la curva del zapato.\nDóblalo por la mitad a lo largo y cose por la pierna y el talón del zapato.\n12. Cose la suela al zapato con el extremo más ancho de la suela hacia el frente. Dale la vuelta.\n13. Rellena los brazos y las piernas suavemente para que puedan doblarse.\n14. Coloca los brazos rellenos en las marcas del cuerpo, con las pinzas y\nlas costuras más cercanas al cuerpo.\n15. Coloca las piernas rellenas en las marcas de las piezas de la base. Cose las\ndos mitades encerrando los bordes sin rematar de las piernas.\n16. Termina de coser hacia abajo por cada lado del cuerpo.\n17. Cose la base al cuerpo dejando 2\" (5 cm) atrás para darle la vuelta.\n18. Dale la vuelta al cuerpo y rellena hasta que quede firme. Cose la abertura de la\nespalda del juguete.\n19. Los ojos y la boca se pegan en su posición pero deben coserse en\nsu lugar si el juguete es para niños pequeños.\n20. Cose una línea de puntadas de bastilla alrededor de la nariz. Pon un poco de relleno\nin el centro y junta las puntadas para formar una bola que luego\nse cose a la cara.\n21. Para darle color a la 'costura', difumina con cuidado un poco de pintalabios marrón\nalrededor de la parte superior de la empanada.\n[diagramas de patrones de costura con etiquetas como TOP (SUPERIOR), NOSE (NARIZ), SOLE (SUELA), BASE (BASE), LEG (PIERNA), HAND (MANO), MOUTH (BOCA), BODY (CUERPO), SHOE (ZAPATO), EYE (OJO), ARM (BRAZO)]",
+    "13": "[dibujo de un personaje de árbol de madera con nariz roja y ojos grandes]",
+    "14": "Listita\nTres elementos, dos frases, una imagen.\nTorres de\npoder\n[dibujo de una torre envuelta en espiral]\nEiffel\nTitán de un hito parisino y trampa para turistas.\nExuda elegancia francesa incluso cuando está oxidada.\nBlackpool\nAguja robusta e imponente de la costa oeste\ninglesa. Mira a Blackpool por encima del hombro\ncomo hace la mayoría de los ingleses.\nPuente\nIcono robusto del Támesis e irritante para\nlos barcos altos que pasan. Lo que todo americano\ncree que ha comprado cuando le estafan.",
+    "15": "[dibujo de tres figuras sosteniendo rollos de alfombra, etiquetadas como 'Gorgeous George', 'Georgie Gem' y 'ORGIE GEM']",
+    "16": "[dibujo de un personaje redondo parecido a un huevo que camina y habla] SERÉ\nEL ÉXITO\nDE LA FIESTA",
+    "17": "Hazlo tú mismo: Núm. 5\n¡Cuidado! Cuentas sueltas\n¿Te sientes tenso e irritable? ¿Quieres\nliberar algo de estrés?\nCompra unas cuentas de madera grandes.\nLleva un bolsillo lleno en tu próxima\nexcursión a la naturaleza.\n[foto de una cuenta de madera]\nMira a tu alrededor por si hay gente, y cuando\ntodo esté despejado lanza una cuenta con tanta\nfuerza como puedas hacia la naturaleza.\nDeléitate con la satisfacción.",
+    "18": "[foto de una mujer con jersey azul con el texto 'DIANA DORS']\n[bocadillo de diálogo] Cuéntame otra",
+    "19": "TRES PULGAS\n\n¿Pueden estas tres pulgas usar su destreza?\n\n¿Pueden estas tres pulgas cobrarnos con dureza?\n\n¿Pueden estas tres pulgas hacer potpurrí con certeza?\n\n¿Pueden estas tres pulgas fichar con presteza?\n\n¿Habrán perdido las llaves con torpeza?\n\n¿Se habrán aleteado en la brisa con presteza?\n\n¿A estas tres pulgas les gustan los manatíes con franqueza?",
+    "20": "ESTE PÓSTER\nANUNCIA\nUN SITIO WEB\n\ntinyurl.com/boardcast\n\nQUE\nANUNCIA\nESTE PÓSTER",
+    "21": "Listita\nTres elementos, dos frases, una imagen.\n[Dibujo de tres hombres]\n\nLa importancia de llamarse Ernest\n\nBorgnine\nIncondicional de cara pastosa de la gran pantalla. Ninguna tarde aburrida de lunes festivo está completa sin al menos una aparición en televisión.\n\nHemingway\nEscritor estadounidense directo tanto en su estilo de escritura como en su estilo de vida. Uno de los tipos duros del mundo literario que se sentía tan cómodo peleándose en un bar como luchando con su musa.\n\nShackleton\nAventurero alérgico al calor. Hoy en día probablemente presentaría un programa de telerrealidad de supervivencia llamado Endurance.",
+    "22": "Ameba maja\n[Dibujo de una ameba con ojos azules]\nAmeba Maja",
+    "23": "Esta página se ha dejado\nintencionadamente\nen blanco\n\nEsta página se ha dejado\nintencionadamente\nen blanco"
+   }
+  },
+  "pt": {
+   "texts": {
+    "1": "MOSCAS\n[3 pequenos desenhos de moscas]\nEM ARQUIVO\n[desenho de um gorila em pé com os braços erguidos]\nEdição 5",
+    "2": "[retrato enquadrado de uma pessoa careca de terno]\n2023\n©opy®ight™\nFoF\ntinyurl.com/fliesonfile",
+    "3": "[logotipo apresentando a palavra Tizer dentro de uma forma vermelha e amarela acima de uma foto de Liza Minnelli]",
+    "4": "POLYVELDT\n[silhueta de um sapato grande contendo uma pessoa pequena e objetos]",
+    "5": "Especial de vaca no poste\nUma fábula moralista por Jimmy Cauty\n\nToda aquela pira de sermos artistas conceituais saiu totalmente do controle. A gente ficava instigando um ao outro a fazer coisas cada vez mais extremas. Até que acabamos com uma van com duas vacas mortas na traseira. Isso era o auge da pira do mal da vaca louca.\n\nDevia ser um pouco antes das 4 da manhã. A gente estava tentando pendurar elas num poste de alta tensão. Elas pesavam uma tonelada e a gente nem conseguia tirar elas da van. Era simplesmente ridículo. A gente nem sabia por que queria pendurar essas vacas no poste. Era medonho, era uma massa horrível, fedida e infeccionada.\n\nEu falei pro Bill \"Eu não quero mais fazer isso\".\n\nE ele só mandou \"Bom, eu também não quero mais fazer isso\".\n\nA gente só arrancou com a van em direções opostas. Foi o fim.\n\nNão tinha mais o que fazer.\n[pequeno logotipo de uma silhueta de vaca com moscas e as letras co ap]",
+    "6": "co\nap\nVaca no poste",
+    "7": "[desenho de uma vaca num poste de eletricidade, com a palavra COAP embaixo]",
+    "8": "[desenho de uma vaca em pé sobre a palavra COAP]",
+    "9": "[desenho de uma vaca com a palavra COAP impressa na lateral]",
+    "10": "SIM\n[desenho de balões de fala com a palavra SIM e padrões de pontos]\nPULGAS",
+    "11": "RL\nRL\nRL\nRL",
+    "12": "INSTRUÇÕES PARA\nBONECO DE EMPADA DE PORCO\n[fotografia de um boneco artesanal que se parece com uma empada de porco com rosto, braços e pernas]\nPara fazer um boneco de empada de porco você vai precisar dos seguintes itens:\nTesoura, agulha, linha, 1 pedaço de feltro bege para o corpo e as mãos\naprox. 12\" x 18\", 1 pedaço de cada de feltro marrom escuro, branco e vermelho\npara botas e rosto, 1 pedaço de tecido de algodão aprox. 9\" x 9\" para\nbraços e pernas, enchimento de algodão, lápis, batom marrom.\nO número de peças a serem recortadas está marcado em cada parte do\nmolde. Você vai precisar redesenhar o molde marcando o\ndiâmetro da empada em cerca de 6 polegadas. Todas as costuras são de um quarto\nde polegada.\n1. Recorte ao redor do molde de papel.\n2. Risque ao redor dos moldes nos tecidos, indicando todos os piques e\nmarcações para braços e pernas.\n3. Recorte as formas de tecido.\n4. Costure por 1\" para baixo em cada lado do corpo, começando do topo.\n5. Com os lados direitos juntos, coste o círculo superior ao corpo fazendo coincidir\nos piques com as costuras laterais.\n6. Vire para o lado direito. Para produzir a 'crosta', coste os lados superiores a um quarto\nde polegada (1 cm) ao redor de todo o topo da empada.\n7. Costure as pences em cada lado de ambos os braços.\n8. Dobre o material ao meio e costure ao longo do comprimento de cada braço.\n9. Vire os braços para o lado direito, coloque a mão na manga e costure atravessando\no pulso.\n10. Costure os topos de cada sapato juntos e costure a biqueira na frente do\nsapato.\n11. Lados direitos juntos, coste a parte de fundo da perna ao redor da curva do sapato.\nDobre ao meio no sentido do comprimento e costure ao longo da perna e do calcanhar do sapato.\n12. Costure a sola ao sapato com a extremidade mais larga da sola voltada para a frente. Vire para o lado direito.\n13. Encha os braços e as pernas suavemente para que fiquem capazes de dobrar.\n14. Posicione os braços cheios nas marcações do corpo, com as pences e\nas costuras mais próximas ao corpo.\n15. Posicione as pernas cheias nas marcações das peças da base. Costure as\nduas metades envolvendo as bordas vivas das pernas.\n16. Termine de costurar para baixo em cada lado do corpo.\n17. Costure a base ao corpo deixando 2\" (5 cm) atrás para desvirar.\n18. Vire o corpo para o lado direito e encha até ficar firme. Costure a abertura nas\ncostas do brinquedo.\n19. Os olhos e a boca são colados na posição, mas devem ser costurados no\nlugar se o brinquedo for para crianças pequenas.\n20. Costure uma linha de pontos alinhavados ao redor do nariz. Coloque um pouco de enchimento\nno centro e puxe os pontos juntos para formar uma bola que é\nentão costurada ao rosto.\n21. Para dar cor à 'crosta', esfume cuidadosamente um pouco de batom marrom\nao redor do topo da empada.\n[diagramas de moldes de costura com etiquetas como TOP (TOPO), NOSE (NARIZ), SOLE (SOLA), BASE (BASE), LEG (PERNA), HAND (MÃO), MOUTH (BOCA), BODY (CORPO), SHOE (SAPATO), EYE (OLHO), ARM (BRAÇO)]",
+    "13": "[desenho de um personagem de árvore de madeira com nariz vermelho e olhos grandes]",
+    "14": "Listinha\nTrês itens, duas frases, uma imagem.\nTorres de\npoder\n[desenho de uma torre enrolada em espiral]\nEiffel\nTitã de marco parisiense e armadilha para turistas.\nExala charme francês mesmo quando enferrujada.\nBlackpool\nAgulha robusta e imponente da costa oeste\ninglesa. Olha de cima para Blackpool como\na maioria dos outros ingleses faz.\nPonte\nÍcone robusto do Tâmisa e irritante para\nbarcos altos que passam. O que todo americano\nacha que comprou quando leva um golpe.",
+    "15": "[desenho de três figuras segurando rolos de carpete, rotuladas como 'Gorgeous George', 'Georgie Gem' e 'ORGIE GEM']",
+    "16": "[desenho de um personagem redondo parecido com um ovo andando e falando] EU VOU SER\nO HIT\nDA FESTA",
+    "17": "Faça você mesmo: N°. 5\nCuidado! Contas à solta\nSentindo-se tenso e irritado? Quer\nliberar um pouco de estresse?\nCompre algumas contas de madeira grandes.\nLeve um bolso cheio na sua próxima\njornada para a natureza.\n[foto de uma conta de madeira]\nOlhe ao redor para ver se há pessoas, e quando\ntudo estiver limpo jogue uma conta o mais forte\nque puder na natureza.\nDelicie-se com a satisfação.",
+    "18": "[foto de uma mulher de suéter azul com o texto 'DIANA DORS']\n[balão de fala] Me conta outra",
+    "19": "TRÊS PULGAS\n\nSerá que essas três pulgas sabem das coisas?\n\nSerá que essas três pulgas cobram gorjetas minguadas?\n\nSerá que essas três pulgas fazem pot-pourris às escuras?\n\nSerá que essas três pulgas acham fakes nas alturas?\n\nSerá que essas três pulgas perderam as churas?\n\nSerá que essas três pulgas bateram asas e furas?\n\nSerá que essas três pulgas curtem manatís nas andanças puras?",
+    "20": "ESTE PÔSTER\nANUNCIA\nUM SITE\n\ntinyurl.com/boardcast\n\nQUE\nANUNCIA\nESTE PÔSTER",
+    "21": "Listinha\nTrês itens, duas frases, uma imagem.\n[Desenho de três homens]\n\nA importância de ser Ernst\n\nBorgnine\nBaluarte de cara de massa da telona. Nenhuma tarde chata de feriado prolongado está completa sem pelo menos uma aparição na TV.\n\nHemingway\nEscritor americano direto tanto no estilo de escrita quanto no estilo de vida. Um dos durões do mundo literário que ficava tão à vontade lutando num bar quanto lutando com sua musa.\n\nShackleton\nAventureiro avesso ao calor. Hoje em dia provavelmente apresentaria um reality show de sobrevivência chamado Endurance.",
+    "22": "Ameba Legal\n[Desenho de uma ameba com olhos azuis]\nAmeba Legal",
+    "23": "Esta página foi deixada\nintencionalmente\nem branco\n\nEsta página foi deixada\nintencionalmente\nem branco"
+   }
+  },
+  "fr": {
+   "texts": {
+    "1": "MOUCHES\n[3 petits dessins de mouches]\nAU DOSSIER\n[dessin d'un gorille debout les bras levés]\nNuméro 5",
+    "2": "[portrait encadré d'une personne chauve en costume]\n2023\n©opy®ight™\nFoF\ntinyurl.com/fliesonfile",
+    "3": "[logo représentant le mot Tizer dans une forme rouge et jaune au-dessus d'une photo de Liza Minnelli]",
+    "4": "POLYVELDT\n[silhouette d'une grande chaussure contenant une petite personne et des objets]",
+    "5": "Spécial vaches sur pylône\nUn conte moral de Jimmy Cauty\n\nToute cette histoire de nous en tant qu'artistes conceptuels est complètement parti en couille. On se chauffait mutuellement à faire des trucs de plus en plus extrêmes. Jusqu'à ce qu'on se retrouve avec une camionnette avec deux vaches mortes à l'arrière. C'était le pic de l'affaire de la vache folle.\n\nÇa devait être vers 4 heures du matin. On essayait de les accrocher à un pylône. Elles pesaient une tonne et on arrivait même pas à les sortir du van. C'était juste ridicule. On savait même pas pourquoi on voulait pendre ces vaches au pylône. C'était hideux, c'était une masse horrible, puante et infectée.\n\nJ'ai dit à Bill \"Je veux plus faire ça\".\n\nEt il a juste dit \"Ben moi non plus je veux plus le faire\".\n\nOn est juste partis en bagnole dans des directions opposées. C'était fini.\n\nIl n'y avait plus rien à faire.\n[petit logo d'une silhouette de vache avec des mouches et les lettres co ap]",
+    "6": "co\nap\nVache sur un pylône",
+    "7": "[dessin d'une vache sur un pylône électrique, avec le mot COAP en dessous]",
+    "8": "[dessin d'une vache debout sur le mot COAP]",
+    "9": "[dessin d'une vache avec le mot COAP imprimé sur son flanc]",
+    "10": "OUI\n[dessin de bulles de dialogue avec le mot OUI et des motifs de points]\nPUCES",
+    "11": "RL\nRL\nRL\nRL",
+    "12": "INSTRUCTIONS POUR\nPUPPÉE TOURTE À LA VIANDE\n[photographie d'une poupée faite main ressemblant à une tourte à la viande avec un visage, des bras et des jambes]\nPour fabriquer une poupée tourte à la viande, vous aurez besoin des éléments suivants :\nCiseaux, aiguille, fil, 1 morceau de feutrine beige pour le corps et les mains\nenviron 12\" x 18\", 1 morceau de chaque en feutrine marron foncé, blanche et rouge\npour les bottes et le visage, 1 morceau de tissu en coton env. 9\" x 9\" pour\nles bras et les jambes, bourre en coton, crayon, rouge à lèvres marron.\nLe nombre de pièces à découper est indiqué sur chaque partie du\npatron. Vous devrez redessiner le patron en marquant le\ndiamètre de la tourte à environ 6 pouces. Toutes les coutures sont d'un quart\nde pouce.\n1. Découper autour du patron en papier.\n2. Dessiner autour des patrons sur les tissus, en indiquant tous les crans et\nrepères pour les bras et les jambes.\n3. Découper les formes en tissu.\n4. Coudre sur 1\" le long de chaque côté du corps, en partant du haut.\n5. Les endroits coïncidant, coudre le cercle supérieur au corps en faisant correspondre\nles crans aux coutures latérales.\n6. Retourner à l'endroit. Pour produire la 'croûte', coudre les côtés supérieurs à un quart\nde pouce (1 cm) tout autour du haut de la tourte.\n7. Coudre les pinces de chaque côté des deux bras.\n8. Plier le material en deux et coudre sur la longueur de chaque bras.\n9. Retourner les bras à l'endroit, mettre la main dans la manche et coudre à travers\nle poignet.\n10. Coudre le haut de chaque chaussure ensemble et coudre la pointe à l'avant de\nla chaussure.\n11. Endroits ensemble, coudre le bas de la jambe autour de la courbe de la chaussure.\nPlier en deux dans le sens de la longueur et coudre le long de la jambe et du talon de la chaussure.\n12. Coudre la semelle à la chaussure avec l'extrémité la plus large de la semelle vers l'avant. Retourner à l'endroit.\n13. Bourrer les bras et les jambes souplement pour qu'ils puissent se plier.\n14. Positionner les bras bourrés sur les repères du corps, avec les pinces et\nles coutures les plus près du corps.\n15. Positionner les jambes bourrées sur les repères des pièces de la base. Coudre les\ndeux moitiés en enfermant les bords bruts des jambes.\n16. Finir de coudre le long de chaque côté du corps.\n17. Coudre la base au corps en laissant 2\" (5 cm) à l'arrière pour retourner.\n18. Retourner le corps à l'endroit et bourrer jusqu'à ce qu'il soit ferme. Coudre l'ouverture à\nl'arrière du jouet.\n19. Les yeux et la bouche sont collés en place mais devraient être cousus\ns'il s'agit d'un jouet pour jeunes enfants.\n20. Coudre une ligne de points de bâtis autour du nez. Mettre un peu de bourre\nau centre et resserrer les points pour former une boule qui est\nensuite cousue sur le visage.\n21. Pour donner sa couleur à la 'croûte', estomper soigneusement un peu de rouge à lèvres marron\nautour du haut de la tourte.\n[diagrammes de patrons de couture avec des étiquettes telles que TOP (HAUT), NOSE (NEZ), SOLE (SEMELLE), BASE (BASE), LEG (JAMBE), HAND (MAIN), MOUTH (BOUCHE), BODY (CORPS), SHOE (CHAUSSURE), EYE (OEIL), ARM (BRAS)]",
+    "13": "[dessin d'un personnage d'arbre en bois avec un nez rouge et de grands yeux]",
+    "14": "Petite liste\nTrois éléments, deux phrases, une image.\nTours de\npouvoir\n[dessin d'une tour enveloppée en spirale]\nEiffel\nTitan de monument parisien et piège à touristes.\nExsude le chic français même rouillée.\nBlackpool\nAiguille robuste et imposante de la côte ouest\nanglaise. Regarde Blackpool de haut comme\nla plupart des autres Anglais le font.\nPont\nIcône robuste de la Tamise et source d'irritation pour\nles grands bateaux qui passent. Ce que tout Américain\ncroit avoir acheté quand il se fait arnaquer.",
+    "15": "[dessin de trois personnages tenant des rouleaux de moquette, étiquetés 'Gorgeous George', 'Georgie Gem' et 'ORGIE GEM']",
+    "16": "[dessin d'un personnage rond en forme d'œuf qui marche et parle] JE VAIS ÊTRE\nLA STAR\nDE LA SOIRÉE",
+    "17": "Fais-le toi-même : N° 5\nAttention ! Perles en goguette\nTu te sens tendu et irritable ? Envie\nd'évacuer un peu de stress ?\nAchète de grosses perles en bois.\nPrends-en une poche pleine lors de ta prochaine\nexcursion en pleine nature.\n[photo d'une perle en bois]\nVérifie s'il y a du monde, et quand\nla voie est libre, jette une perle aussi fort\nque tu peux dans la nature.\nSavoure cette satisfaction.",
+    "18": "[photo d'une femme en pull bleu avec le texte 'DIANA DORS']\n[bulle de dialogue] raconte-m'en une autre",
+    "19": "TROIS PUCES\n\nEst-ce que ces trois puces gèrent avec brio ?\n\nEst-ce que ces trois puces taxent des andouilles de sitôt ?\n\nEst-ce que ces trois puces font du pot-pourri de trop ?\n\nEst-ce que ces trois puces repèrent les faux écolos ?\n\nEst-ce que ces trois puces ont perdu leurs trousseaux ?\n\nEst-ce que ces trois puces ont frétillé sous l'cagnard chaud ?\n\nEst-ce que ces trois puces kiffent les lamantins en gros ?",
+    "20": "CETTE AFFICHE\nFAIT DE LA PUB\nPOUR UN SITE WEB\n\ntinyurl.com/boardcast\n\nQUI\nFAIT DE LA PUB\nPOUR CETTE AFFICHE",
+    "21": "Petite liste\nTrois éléments, deux phrases, une image.\n[Dessin de trois hommes]\n\nL'importance d'être Constant\n\nBorgnine\nValeur sûre au visage de bouillie du grand écran. Aucun après-midi de lundi férié maussade n'est complet sans au moins une apparition télé.\n\nHemingway\nÉcrivain américain direct tant dans son style d'écriture que dans son mode de vie. L'un des durs du monde littéraire aussi à l'aise pour se battre dans un bar que pour lutter avec sa muse.\n\nShackleton\nAventurier allergique à la chaleur. De nos jours, il présenterait probablement une émission de téléréalité de survie intitulée Endurance.",
+    "22": "Amibe sympa\n[Dessin d'une amibe aux yeux bleus]\nAmibe Sympa",
+    "23": "Cette page est laissée\nintentionnellement\nblanche\n\nCette page est laissée\nintentionnellement\nblanche"
+   }
+  },
+  "de": {
+   "texts": {
+    "1": "FLIEGEN\n[3 kleine Zeichnungen von Fliegen]\nAUF DER RÜCKSEITE\n[Zeichnung eines Gorillas der mit erhobenen Armen steht]\nNummer 5",
+    "2": "[gerahmtes Porträt einer kahlen Person im Anzug]\n2023\n©opy®ight™\nFoF\ntinyurl.com/fliesonfile",
+    "3": "[Logo mit dem Wort Tizer in einer rot-gelben Form über einem Foto von Liza Minnelli]",
+    "4": "POLYVELDT\n[Silhouette eines großen Schuhs der eine kleine Person und Gegenstände enthält]",
+    "5": "Kuh-auf-einem-Strommast-Spezial\nEine Warnung von Jimmy Cauty\n\nDie ganze Sache dass wir Konzeptkünstler sind lief völlig aus dem Ruder. Wir haben uns gegenseitig angestachelt immer krassere Dinger zu bringen. Bis wir am Ende mit einem Laster da standen mit zwei toten Kühen hinten drauf. Das war auf dem Höhepunkt des BSE-Wahns.\n\nMuss so gegen 4 Uhr morgens gewesen sein. Wir hatten versucht sie an einem Strommast aufzuhängen. Die wogen eine Tonne und wir haben sie nicht mal aus dem Transporter gekriegt. Das war einfach nur lächerlich. Wir wussten nicht mal warum wir diese Kühe an den Strommast hängen wollten. Es war abstoßend es war ein schrecklicher stinkender verseuchter Klumpen.\n\nIch meinte zu Bill \"Ich will das nicht mehr machen\".\n\nUnd er meinte nur \"Tja ich will es auch nicht mehr machen\".\n\nWir sind einfach in entgegengesetzte Richtungen weggefahren. Das war's dann.\n\nDa gab es nichts mehr zu tun.\n[kleines Logo einer Kuh-Silhouette mit Fliegen und den Buchstaben co ap]",
+    "6": "co\nap\nKuh auf einem Strommast",
+    "7": "[Zeichnung einer Kuh auf einem Strommast mit dem Wort COAP darunter]",
+    "8": "[Zeichnung einer Kuh die auf dem Wort COAP steht]",
+    "9": "[Zeichnung einer Kuh auf deren Seite das Wort COAP gedruckt ist]",
+    "10": "JA\n[Zeichnung von Sprechblasen mit dem Wort JA und Punktmustern]\nFLÖHE",
+    "11": "RL\nRL\nRL\nRL",
+    "12": "ANLEITUNG FÜR\nEINE FLEISCHPASTETEN-PUPPE\n[Foto einer handgemachten Puppe die aussieht wie eine Fleischpastete mit Gesicht Armen und Beinen]\nUm eine Fleischpastete-Puppe zu machen brauchst du folgende Sachen:\nSchere Nadel Faden 1 Stück beigen Filz für Körper und Hände\nca. 30 x 45 cm je 1 Stück dunkelbraunen weißen und roten Filz\nfür Stiefel und Gesicht 1 Stück Baumwollstoff ca. 23 x 23 cm für\nArme und Beine Füllwatte Bleistift braunen Lippenstift.\nDie Anzahl der zuzuschneidenden Teile ist auf jedem Schnittmusterteil\nvermerkt. Du musst das Schnittmuster neu zeichnen und den Durchmesser\nder Pastete auf etwa 15 Zentimeter festlegen. Alle Nahtzugaben betragen einen Zentimeter.\n1. Um das Papierschnittmuster herum schneiden.\n2. Schnittmuster auf die Stoffe übertragen und dabei alle Knipse und\nMarkierungen für Arme und Beine einzeichnen.\n3. Stoffteile ausschneiden.\n4. An jeder Seite des Körpers 2,5 cm von oben beginnend absteppen.\n5. Die oberen Kreise mit den rechten Seiten aufeinanderlegen und an den\nKörper nähen dabei die Knipse an den Seitennähten ausrichten.\n6. Auf die rechte Seite wenden. Für die 'Kruste' die oberen Ränder rundherum\nmit einem Abstand von 6 mm (1/4 Zoll) abnähen.\n7. Abnäher an jeder Seite beider Arme nähen.\n8. Material der Länge nach falten und die Länge jedes Arms abnähen.\n9. Arme auf die rechte Seite wenden Hand in den Ärmel stecken und quer\nüber das Handgelenk nähen.\n10. Die Oberseiten jedes Schuhs zusammennähen und die Fußspitze an die Vorderseite\ndes Schuhs nähen.\n11. Rechte Seiten aufeinanderlegen und das Beinende an die Rundung des Schuhs\nnähen. Der Länge nach falten und das Bein sowie die Schuhferse abnähen.\n12. Sohle an den Schuh nähen wobei das breitere Ende der Sohle nach vorne\nzeigt. Auf die rechte Seite wenden.\n13. Arme und Beine weich stopfen damit sie biegsam bleiben.\n14. Die gestopften Arme an den Markierungen am Körper positionieren wobei Abnäher\nund Nähte dem Körper am nächsten sind.\n15. Die gestopften Beine an den Markierungen an den Bodenteilen positionieren.\nDie beiden Hälften zusammennähen und dabei die rohen Kanten der Beine einschließen.\n16. Das Zusammennähen beider Körperseiten beenden.\n17. Den Boden an den Körper nähen und hinten 5 cm zum Wenden offen lassen.\n18. Den Körper auf die rechte Seite wenden und fest ausstopfen. Die Öffnung\nauf der Rückseite des Spielzeugs zunähen.\n19. Augen und Mund werden aufgeklebt sollten aber festgenäht werden falls das\nSpielzeug für kleine Kinder gedacht ist.\n20. Eine Reihe von Vorstichen um die Nase herum nähen. Etwas Füllung in die Mitte\ngeben und die Fäden zusammenziehen um einen Ball zu formen der dann an das\nGesicht genäht wird.\n21. Um der 'Kruste' ihre Farbe zu geben vorsichtig etwas braunen Lippenstift\num die Oberseite der Pastete verblenden.\n[Nähschnittmuster-Diagramme mit Beschriftungen wie OBEN, NASE, SOHLE, BODEN, BEIN, HAND, MUND, KÖRPER, SCHUH, AUGE, ARM]",
+    "13": "[Zeichnung einer hölzernen Baum-Figur mit roter Nase und großen Augen]",
+    "14": "Kleinliste\nDrei Gegenstände zwei Sätze ein Bild.\nTürme der\nMacht\n[Zeichnung eines Turms der in einer Spirale eingewickelt ist]\nEiffelturm\nPariser Wahrzeichen-Titan und Touristenfalle.\nStrahlt französischen Schick aus selbst wenn er rostet.\nBlackpool Tower\nKräftige und imposante Nadel der englischen\nWestküste. Blickt auf Blackpool herab wie\ndie meisten anderen Engländer auch.\nBrücke\nRobustes Symbol der Themse und Ärgernis\nfür vorbeifahrende Großschiffe. Was jeder\nAmerikaner zu kaufen glaubt wenn er abgezockt wurde.",
+    "15": "[Zeichnung von drei Figuren die Teppichrollen halten beschriftet mit 'Gorgeous George', 'Georgie Gem' und 'ORGIE GEM']",
+    "16": "[Zeichnung einer runden eikanten Figur die geht und spricht] ICH WERDE\nDER HIT DER\nPARTY SEIN",
+    "17": "Mach-es-dir-selbst: Nr. 5\nVorsicht! Perlen im Anmarsch\nFühlst du dich angespannt und gereizt?\nWillst du etwas Stress abbauen?\nKauf dir ein paar große Holzperlen.\nSteck dir eine Tasche voll auf deine nächste\nReise in die Wildnis.\n[Foto einer Holzperle]\nSieh dich nach Leuten um und wenn\nalles frei ist wirf eine Perle so fest\ndu kannst in die Wildnis.\nSchwelge in der Genugtuung.",
+    "18": "[Foto einer Frau in einem blauen Pullover mit dem Text 'DIANA DORS']\n[Sprechblase] Erzähl mir noch eine",
+    "19": "DREI FLÖHE\n\nKönnen diese drei Flöhe ihr Fachwissen nutzen?\n\nKönnen diese drei Flöhe uns Gebühren aufbrummen?\n\nKönnen diese drei Flöhe Potpourris verkuppeln?\n\nKönnen diese drei Flöhe Möchtegerns erpudeln?\n\nHaben diese drei Flöhe ihre Schlüssel verputzt?\n\nHaben diese drei Flöhe im Wind geschützt?\n\nMögen diese drei Flöhe Seekühe ganz utzt?",
+    "20": "DIESES PLAKAT\nMACHT WERBUNG\nFÜR EINE WEBSITE\n\ntinyurl.com/boardcast\n\nDIE WIEDERUM\nWERBUNG MACHT\nFÜR DIESES PLAKAT",
+    "21": "Kleinliste\nDrei Gegenstände zwei Sätze ein Bild.\n[Zeichnung von drei Männern]\n\nDie Wichtigkeit Ernst zu sein\n\nBorgnine\nTeiggesichtiger Haudegen der silbernen Leinwand. Kein verregneter Feiertagsnachmittag ist komplett ohne mindestens einen TV-Auftritt.\n\nHemingway\nGeradliniger amerikanischer Schriftsteller sowohl im Schreibstil als auch im Lebensstil. Einer der harten Kerle der literarischen Welt der sich im Ring einer Kneipe genauso wohlfühlte wie im Ring mit seiner Muse.\n\nShackleton\nHitzeaverser Abenteurer. Heutzutage würde er wahrscheinlich eine Reality-Survival-Show namens Endurance moderieren.",
+    "22": "Nette Amöbe\n[Zeichnung einer Amöbe mit blauen Augen]\nAmöbe Nett",
+    "23": "Diese Seite ist absichtlich\nfreigelassen worden\n\nDiese Seite ist absichtlich\nfreigelassen worden"
+   }
+  },
+  "it": {
+   "texts": {
+    "1": "FLIES\n[3 piccoli disegni di mosche]\nON FILE\n[disegno di un gorilla in piedi con le braccia alzate]\nNumero 5",
+    "2": "[ritratto in cornice di una persona calva in abito]\n2023\n©opy®ight™\nFoF\ntinyurl.com/fliesonfile",
+    "3": "[logo con la scritta Tizer dentro una forma rossa e gialla sopra una foto di Liza Minnelli]",
+    "4": "POLYVELDT\n[silhouette di una scarpa grande che contiene una piccola persona e oggetti]",
+    "5": "Speciale mucca su traliccio\nUna storia ammonitiva di Jimmy Cauty\n\nTutta quella storia di noi che eravamo artisti concettuali ci è sfuggita completamente di mano. Ci spronavamo a vicenda a fare cose sempre più estreme. Finché ci siamo ritrovati con un furgone con due mucche morte nel retro. Era il culmine della storia della BSE.\n\nSaranno state tipo le quattro del mattino. Avevamo cercato di appenderle a un traliccio. Pesavano una tonnellata e non siamo riusciti nemmeno a tirarle fuori dal furgone. Era semplicemente assurdo. Non sapevamo nemmeno perché volessimo appendere queste mucche al traliccio. Era orribile, era una massa orrenda, puzzolente e infetta.\n\nDissi a Bill \"Non voglio farlo più\".\n\nE lui rispose \"Beh, non voglio farlo più neanch'io\".\n\nCe ne siamo semplicemente andati in direzioni opposte. È finita così.\n\nNon c'era altro da fare.\n[piccolo logo della silhouette di una mucca con mosche e le lettere co ap]",
+    "6": "co\nap\nMucca su un traliccio",
+    "7": "[disegno di una mucca su un traliccio dell'alta tensione, con la scritta COAP sotto]",
+    "8": "[disegno di una mucca in piedi sulla scritta COAP]",
+    "9": "[disegno di una mucca con la scritta COAP stampata su un fianco]",
+    "10": "SÌ\n[disegno di nuvolette di fumetto con la parola SÌ e motivi a punti]\nPULCI",
+    "11": "RL\nRL\nRL\nRL",
+    "12": "ISTRUZIONI PER\nBAMBOLA PASTA DI CARNE\n[fotografia di una bambola fatta a mano che assomiglia a una torta di carne con faccia, braccia e gambe]\nPer fare una bambola di torta di carne ti serviranno i seguenti articoli:\nForbici, ago, filo, 1 pezzo di feltro beige per corpo e mani\ncirca 30 x 45 cm, 1 pezzo ciascuno di feltro marrone scuro, bianco e rosso\nper stivali e faccia, 1 pezzo di tessuto di cotone circa 23 x 23 cm per\nbraccia e gambe, imbottitura di cotone, matita, rossetto marrone.\nIl numero di pezzi da ritagliare è segnato su ogni parte del\ncartamodello. Dovrai ridisegnare il cartamodello segnando il\ndiametro della torta a circa 15 centimetri. Tutte le cuciture sono di sei millimetri.\n1. Tagliare intorno al cartamodello di carta.\n2. Ricalcare i modelli sui tessuti, indicando tutte le tacche e i\nsegni per braccia e gambe.\n3. Ritagliare le forme di stoffa.\n4. Cucire per 2,5 cm lungo ciascun lato del corpo, partendo dall'alto.\n5. Con i lati diritti rivolti verso l'interno, cucire il cerchio superiore al corpo facendo corrispondere le tacche alle cuciture laterali.\n6. Rivoltare sul diritto. Per creare la 'crosta', cucire i lati superiori a sei millimetri (1 cm) tutto intorno alla parte superiore della torta.\n7. Cucire le riprese su ciascun lato di entrambe le braccia.\n8. Piegare il materiale a metà e cucire lungo la lunghezza di ciascun braccio.\n9. Rivoltare le braccia sul diritto, infilare la mano nella manica e cucire trasversalmente al polso.\n10. Cucire insieme le parti superiori di ogni scarpa e cucire la punta alla parte anteriore della scarpa.\n11. Con i lati diritti insieme, cucire il fondo della gamba attorno alla curva della scarpa. Piegare a metà nel senso della lunghezza e cucire lungo la gamba e il tallone della scarpa.\n12. Cucire la suola alla scarpa con la parte più larga della suola verso la parte anteriore. Rivoltare sul diritto.\n13. Imbottire braccia e gambe morbidamente in modo che possano piegarsi.\n14. Posizionare le braccia imbottite sui segni del corpo, con le riprese e le cuciture più vicine al corpo.\n15. Posizionare le gambe imbottite sui segni dei pezzi della base. Cucire le due metà racchiudendo i margini grezzi delle gambe.\n16. Finire di cucire lungo ciascun lato del corpo.\n17. Cucire la base al corpo lasciando 5 cm sul retro per il risvolto.\n18. Rivoltare il corpo sul diritto e imbottire fino a quando è sodo. Cucire l'apertura sul retro del giocattolo.\n19. Occhi e bocca sono incollati ma dovrebbero essere cuciti in posizione se il giocattolo è per bambini piccoli.\n20. Cucire una linea di punti filza attorno al naso. Mettere un po' d'imbottitura al centro e tirare insieme i punti per formare una pallina che viene poi cucita sulla faccia.\n21. Per dare alla 'crosta' il suo colore, sfumare delicatamente un po' di rossetto marrone intorno alla parte superiore della torta.\n[diagrammi del cartamodello di cucito con etichette come TOP, NASO, SUOLA, BASE, GAMBA, MANO, BOCCA, CORPO, SCARPA, OCCHIO, BRACCIO]",
+    "13": "[disegno di un personaggio di albero di legno con un naso rosso e grandi occhi]",
+    "14": "Lista piccina\nTre oggetti, due frasi, un'immagine.\nTorri di\npotenza\n[disegno di una torre avvolta in una spirale]\nEiffel\nTitano dei monumenti parigini e trappola per turisti.\nEmana chic francese anche quando è arrugginita.\nBlackpool\nAgo robusto e imponente della costa occidentale\ninglese. Guarda Blackpool dall'alto in basso come\nfa la maggior parte degli altri inglesi.\nPonte\nSolido'icona del Tamigi e irritante per\ni battelli alti di passaggio. Quello che ogni americano\npensa di aver comprato quando viene truffato.",
+    "15": "[disegno di tre figure che reggono rotoli di moquette, etichettate 'Gorgeous George', 'Georgie Gem' e 'ORGIE GEM']",
+    "16": "[disegno di un personaggio rotondo simile a un uovo che cammina e parla] SARÒ\nL'ANIMA\nDELLA FESTA",
+    "17": "Fattelo da solo: N. 5\nAttenzione! Perle in agguato\nTi senti teso e irritabile?\nVuoi rilasciare un po' di stress?\nCompra delle grandi perle di legno.\nTienine una tasca piena nel tuo prossimo\nviaggio nella natura selvaggia.\n[foto di una perla di legno]\nGuardati intorno per vedere se c'è gente, e quando\nla costa è pulita lancia una perla più forte\nche puoi nella natura selvaggia.\nGodi della soddisfazione.",
+    "18": "[foto di una donna con un maglione blu con la scritta 'DIANA DORS']\n[fumetto] Raccontamene un'altra",
+    "19": "TRE PULCI\n\nPossono queste tre pulci usare le loro competenze?\n\nPossono queste tre pulci farci pagare le bollette?\n\nPossono queste tre pulci creare delle pot-pourri belle?\n\nPossono queste tre pulci smascherare le pecore belle?\n\nHanno queste tre pulci smarrito le loro chiavi snelle?\n\nHanno queste tre pulci sbattuto con le ali snelle?\n\nPiacciono a queste tre pulci le mucche marine gemelle?",
+    "20": "QUESTO MANIFESTO\nPUBBLICIZZA\nUN SITO WEB\n\ntinyurl.com/boardcast\n\nCHE\nPUBBLICIZZA\nQUESTO MANIFESTO",
+    "21": "Lista piccina\nTre oggetti, due frasi, un'immagine.\n[Disegno di tre uomini]\n\nL'importanza di chiamarsi Ernest\n\nBorgnine\nPilastro dalla faccia di mastice del grande schermo. Nessun pomeriggio festivo piovoso è completo senza almeno un'apparizione televisiva.\n\nHemingway\nScrittore americano diretto sia nello stile di scrittura che nello stile di vita. Uno dei duri del mondo letterario che era a suo agio a fare a botte in un bar tanto quanto a lottare con la sua musa.\n\nShackleton\nAvventuriero avverso al caldo. Al giorno d'oggi probabilmente condurrebbe un reality show sulla sopravvivenza chiamato Endurance.",
+    "22": "Ameba simpatica\n[Disegno di un'ameba con gli occhi azzurri]\nAmeba Simpatica",
+    "23": "Questa pagina è lasciata\nintenzionalmente\nbianca\n\nQuesta pagina è lasciata\nintenzionalmente\nbianca"
+   }
+  },
+  "ja": {
+   "texts": {
+    "1": "ハエ\n[ハエの小さな絵3つ]\nオン・ファイル\n[両手を上げた姿勢で立つゴリラの絵]\n号外 5",
+    "2": "[スーツを着たハゲた人物の額縁入りポートレート]\n2023\n©opy®ight™\nFoF\ntinyurl.com/fliesonfile",
+    "3": "[リザ・ミネリの写真の上にある、赤と黄色の図形の中にTizerという単語があるロゴ]",
+    "4": "ポリヴェルト\n[小さな人物と物が中に入っている大きな靴のシルエット]",
+    "5": "鉄塔の上の牛スペシャル\nジミー・コウティによる教訓話\n\n俺たちがコンセプチュアル・アーティストだなんて話は完全に手に負えなくなっちまった。もっと過激なこと、もっと過激なことをって互いに煽り合いやがってさ。最後には荷台に死んだ牛を2頭載せたトラックに行き着ちまったんだ。BSE騒動が最高潮の頃だったな。\n\nあれは朝の4時頃だったに違いねえ。鉄塔に奴らを吊り下げようとしてたんだ。牛は1トンもあって、バンから降ろすことですらできねえ有様だった。まったくばかばかしかったよ。なんであんな牛を鉄塔から吊るしたかったのかすら俺たちにもわからなかった。最悪だったぜ、臭くて腐りきった菌だらけの気味の悪い塊だった。\n\n俺はビルに言ったんだ、「もうこんなことやりたくねえ」って。\n\nそしたらあいつはこう言ったのさ、「ああ、俺ももうやりたくねえよ」って。\n\n俺たちはそのまま反対方向に車を走らせた。それでおしまいさ。\n\nこれ以上できることなんて何もなかった。\n[ハエとco apという文字が描かれた牛のシルエットの小さなロゴ]",
+    "6": "co\nap\n鉄塔の上の牛",
+    "7": "[送電用の鉄塔の上にいる牛の絵、下にCOAPという文字]",
+    "8": "[COAPという文字の上に立っている牛の絵]",
+    "9": "[横腹にCOAPという文字がプリントされている牛の絵]",
+    "10": "YES\n[YESという文字とドット模様の吹き出しの絵]\nノミ",
+    "11": "RL\nRL\nRL\nRL",
+    "12": "ポークパイ人形の\n作り方\n[顔、手、足のついたポークパイに似せた手作り人形の写真]\nポークパイ人形を作るには以下の材料が必要です：\nハサミ、針、糸、体と手用のベージュのフェルト1枚（約30cm x 46cm）、\nブーツと顔用のダークブラウン、白、赤のフェルト各1枚、\n腕と足用のコットン生地1枚（約23cm x 23cm）、\n綿の詰め物、鉛筆、茶色の口紅。\n切り抜くピースの数は各型紙に記載されています。\nパイの直径が約15cmになるように型紙を書き直す必要があります。\nすべての縫い代は6ミリ（4分の1インチ）です。\n1. 紙の型紙の周りを切り抜きます。\n2. 型紙を布に写し取り、腕と足のすべてのノッチと印を記します。\n3. 布の形を切り抜きます。\n4. 上部から始めて、体の両側を2.5cm縫います。\n5. 中表に合わせて、ノッチを脇の縫い目に合わせながらトップの円を身頃に縫い付けます。\n6. 表に返します。「クラスト（生地）」を作るため、パイの上面の周囲を6ミリ（1cm）ほど縫います。\n7. 両腕の両側のダーツを縫います。\n8. 素材を半分に折り、それぞれの腕の長さに沿って縫います。\n9. 腕を表面に返し、袖に手を入れて手首を横切るように縫います。\n10. 各靴の上部同士を縫い合わせ、つま先を靴の前面に縫い付けます。\n11. 中表にして、足の底を靴のカーブに沿って縫います。縦半分に折り、足と靴のかかとに沿って縫い下ろします。\n12. ソールの幅の広い方を前に向けて、ソールを靴に縫い付けます。表に返します。\n13. 腕と足が曲がるように柔らかく綿を詰めます。\n14. ダーツと縫い目が本体に一番近い状態で、綿を詰めた腕を身頃の印の位置に配置します。\n15. 綿を詰めた足をベースパーツの印の位置に配置します。足の切り口を挟み込むようにして2つの半分を縫い合わせます。\n16. 身頃の両側の縫製を最後まで仕上げます。\n17. 裏返すための5cm（2インチ）を後ろに残して、ベースを身頃に縫い付けます。\n18. 身頃を表面に返し、しっかりするまで綿を詰めます。おもちゃの背中の開口部を縫い合わせます。\n19. 目と口は接着剤で貼り付けますが、幼児のためのおもちゃの場合は縫い付けるべきです。\n20. 鼻の周りに並み縫いの線を縫います。中心に少し綿を入れ、ステッチを引き絞ってボール状にしてから顔に縫い付けます。\n21. 「クラスト」に色をつけるため、パイの上部の周りに茶色の口紅を少し丁寧にぼかします。\n[TOP（トップ）、NOSE（鼻）、SOLE（ソール）、BASE（ベース）、LEG（足）、HAND（手）、MOUTH（口）、BODY（体）、SHOE（靴）、EYE（目）、ARM（腕）などのラベルが付いた裁縫の型紙図]",
+    "13": "[赤い鼻と大きな目をした木製のツリーキャラクターの絵]",
+    "14": "スモールリスト\n3つのアイテム、2つの文、1つの画像。\n力の\n塔\n[螺旋に包まれた塔の絵]\nエッフェル塔\nパリのランドマークの巨人で観光客の罠。\n錆びていてもフレンチシックを醸し出す。\nブラックプール・タワー\nイギリス西海岸のどっしりとした堂々たる針。\n他の大半のイギリス人と同じようにブラックプールを見下ろしている。\n橋\nテムズ川の頑丈なアイコンであり、通り過ぎる大型船にとっての厄介者。\nアメリカ人が騙されて買ったと思い込んでいるものすべて。",
+    "15": "[「Gorgeous George」、「Georgie Gem」、「ORGIE GEM」とラベル付けされた、絨毯のロールを持っている3人の人物の絵]",
+    "16": "[歩きながら話す、卵のような丸いキャラクターの絵] パーティーの\n主役に\nなってやる",
+    "17": "自分でやろう：第5号\n気をつけろ！ビーズがうろついているぞ\n緊張してイライラしているか？\nストレスを発散したいか？\n大きな木製ビーズを買うんだ。\n次の荒野への旅にポケット一杯分持って行け。\n[木製ビーズの写真]\n周りに人がいないか確認し、安全だったら\nできるだけ思い切りビーズを荒野に投げ捨てるんだ。\nその達成感に浸れ。",
+    "18": "[青いセーターを着た「DIANA DORS」というテキストのある女性の写真]\n[吹き出し] もうひとつ話してよ",
+    "19": "3匹のノミ\n\nこの3匹のノミはその専門知識を使えるか？\n\nこの3匹のノミは私たちに料金を請求できるか？\n\nこの3匹のノミはポプリを作れるか？\n\nこの3匹のノミは気取り屋を見抜けるか？\n\nこの3匹のノミは鍵をなくしたか？\n\nこの3匹のノミは風の中で羽ばたいたか？\n\nこの3匹のノミはマナティーが好きか？",
+    "20": "このポスターは\nウェブサイトの\n宣伝をしています\n\ntinyurl.com/boardcast\n\nそのサイトは\nこのポスターの\n宣伝をしています",
+    "21": "スモールリスト\n3つのアイテム、2つの文、1つの画像。\n[3人の男性の絵]\n\n真面目が肝心\n\nボーグニン\n銀幕のパテ顔の強者。少なくとも1回テレビに登場しない雨の休日の午後なんてありえない。\n\nヘミングウェイ\n文体においてもライフスタイルにおいても率直なアメリカの作家。バーでの取っ組み合いも自分のミューズとの取っ組み合いも同じようにこなす文学界のタフガイの1人。\n\nシャクルトン\n暑さが苦手な冒険家。今ならきっとエンデュランスというタイトルのサバイバル・リアリティ番組の司会をやっているだろう。",
+    "22": "すてきなアメーバ\n[青い目をしたアメーバの絵]\nアメーバすてき",
+    "23": "このページは意図的に\n白紙のままに\nされています\n\nこのページは意図的に\n白紙のままに\nされています"
+   }
+  },
+  "zh": {
+   "texts": {
+    "1": "苍蝇\n[3只小苍蝇的画]\n在档案\n[一只双臂举起站立的大猩猩的画]\n第5期",
+    "2": "[西装革履的光头人士的带框肖像]\n2023\n©opy®ight™\nFoF\ntinyurl.com/fliesonfile",
+    "3": "[红黄相间图形内带有Tizer字样且上方有一张丽莎·明妮利照片的标志]",
+    "4": "多重维尔特\n[一只大鞋子的剪影，鞋内有一个人和一些物品]",
+    "5": "高塔上的奶牛特别篇\n吉姆·考蒂讲述的警世故事\n\n我们作为观念艺术家那一整套完全失控了。我们只是互相怂恿去做越来越极端的事情。直到我们最后弄来一辆卡车，后面载着两头死牛。这正是疯牛病风波顶峰的时候。\n\n当时大概是凌晨4点。我们一直想把它们挂在输电铁塔上。它们重得要命，我们甚至没法把它们从面包车里弄出来。这简直荒唐透顶。我们甚至不知道为什么要这几头牛挂在铁塔上。这太丑陋了，简直是个恶臭、受感染的恶心大团块。\n\n我对比尔说：“我不想再干了。”\n\n而他只是说：“嗯，我也不想再干了。”\n\n我们只是朝相反的方向开车走了。事情就这么结束了。\n\n没什么可做得了。\n[一个带有苍蝇和字母 co ap 的奶牛剪影小标志]",
+    "6": "co\nap\n高塔上的奶牛",
+    "7": "[电力铁塔上的一头奶牛的画，下方有 COAP 字样]",
+    "8": "[站在 COAP 字样上的一头奶牛的画]",
+    "9": "[侧面印有 COAP 字样的一头奶牛的画]",
+    "10": "是的\n[带有“YES”字样和圆点图案的对话框的画]\n跳蚤",
+    "11": "RL\nRL\nRL\nRL",
+    "12": "肉馅饼娃娃制作说明\n[一个手工玩偶的照片，长得像个带脸、手和脚的肉馅饼]\n要制作肉馅饼娃娃，你需要以下物品：\n剪刀、针、线、1块用于身体和手的大约 12\" x 18\" 的米色毛毡，深棕色、白色和红色毛毡各1块用于靴子和脸，1块大约 9\" x 9\" 的棉质布料用于手臂和腿，棉花填充物，铅笔，棕色口红。\n需要裁剪的块数标记在每个纸样片段上。你需要重新绘制纸样，将馅饼的直径标为大约6英寸。所有缝份均为四分之一英寸。\n1. 沿着纸样边缘剪下。\n2. 将纸样描画到布料上，标出所有的剪口以及手臂和腿的标记。\n3. 剪下布料形状。\n4. 从顶部开始，沿着身体两侧往下缝合 1\"。\n5. 正面相对，将顶部的圆片缝到身体上，使剪口与侧缝对齐。\n6. 翻到正面。为了做出“外皮”，在馅饼顶部周围四分之一英寸（1厘米）处缝线。\n7. 在每只手臂的两侧缝省。\n8. 将材料对折，沿着每只手臂的长度缝合。\n9. 将手臂翻到正面，把手放入袖子并横跨手腕缝合。\n10. 将每只鞋的顶部缝合在一起，并将鞋尖缝到鞋头正面。\n11. 正面相对，将腿的底部沿着鞋子的弧线缝合。纵向对折，沿着腿和鞋跟缝合。\n12. 将鞋底缝到鞋子上，鞋底较宽的一端朝前。翻到正面。\n13. 软软地填充手臂和腿，以便它们能够弯曲。\n14. 将填充好的手臂对准身体上的标记放置，省和缝份靠近身体。\n15. 将填充好的腿对准底座部件上的标记放置。缝合两个半片，将腿的毛边包在里面。\n16. 完成身体两侧的缝合。\n17. 将底座缝到身体上，背面留出 2\"（5厘米）用于翻面。\n18. 将身体翻到正面并填充直到结实。缝合玩具背面的开口。\n19. 眼睛和嘴巴是用胶水粘在相应位置的，但如果是给幼儿玩的玩具，应该将其缝合固定。\n20. 沿着鼻子缝一圈平针。在中心放一点填充物，把线抽紧形成一个球，然后将其缝到脸上。\n21. 为了给“外皮”上色，小心地在馅饼顶部周围晕染一点棕色口红。\n[带有诸如 TOP、NOSE、SOLE、BASE、LEG、HAND、MOUTH、BODY、SHOE、EYE、ARM 等标签的缝纫纸样图]",
+    "13": "[一个木制树木角色的画，带着红鼻子和大眼睛]",
+    "14": "小榜单\n三样物品，两句话，一个图像。\n权力\n之塔\n[一座缠绕着螺旋的塔的画]\n埃菲尔\n巴黎的地标巨人和游客陷阱。即使生锈也散发着法式时髦。\n布莱克浦\n英格兰西海岸粗壮威严的针。像大多数英国人一样看不起布莱克浦。\n桥梁\n泰晤士河坚固的标志，过往高大船只的眼中钉。每个美国人在被骗时以为自己买下的东西。",
+    "15": "[三个拿着地毯卷的人物画，分别标有“Gorgeous George”、“Georgie Gem”和“ORGIE GEM”]",
+    "16": "[一个圆圆的像鸡蛋一样的角色在行走和说话] 我将成为\n派对上\n最红的人",
+    "17": "自己动手：第5期\n当心！珠子出没\n感觉紧张和烦躁？想释放一些压力？\n购买一些大木珠。\n下次去野外探险时，口袋里揣上一把。\n[一块木珠的照片]\n环顾四周，当确认安全时，把一颗珠子尽可能用力地扔进荒野中。\n沉浸在满足感中。",
+    "18": "[穿着蓝色毛衣的女性照片，带有文字“DIANA DORS”]\n[对话框] 再给我讲一个",
+    "19": "三只跳蚤\n\n这三只跳蚤能发挥它们的专长吗？\n\n这三只跳蚤能向我们收费吗？\n\n这三只跳蚤能做香袋吗？\n\n这三只跳蚤能认出山寨货吗？\n\n这三只跳蚤把它们的钥匙弄丢了吗？\n\n这三只跳蚤在微风中拍打过翅膀吗？\n\n这三只跳蚤喜欢海牛吗？",
+    "20": "这张海报\n宣传的是\n一个网址\n\ntinyurl.com/boardcast\n\n该网址\n宣传的是\n这张海报",
+    "21": "小榜单\n三样物品，两句话，一个图像。\n[三名男子的画]\n\n刻薄的艺术\n\n博格宁\n银幕上长相平庸的中流砥柱。没有哪个潮湿的银行假日午休能少得了至少一次电视出镜。\n\n海明威\n文风和生活方式都直来直去的美国作家。文学界的硬汉之一，在酒吧摔跤和与自己的灵感搏斗时同样游刃有余。\n\n沙克尔顿\n畏热的冒险家。如今可能会主持一个名为《坚忍号》的真人秀生存节目。",
+    "22": "好阿米巴\n[长着蓝色眼睛的阿米巴原虫画]\n阿米巴好",
+    "23": "本页故意\n留白\n\n本页故意\n留白"
+   }
+  },
+  "ko": {
+   "texts": {
+    "1": "파리들\n[작은 파리 그림 3개]\n파일에\n[팔을 치켜들고 서 있는 고릴라 그림]\n5호",
+    "2": "[정장을 입은 대머리 인물의 액자에 담긴 초상화]\n2023\n©opy®ight™\nFoF\ntinyurl.com/fliesonfile",
+    "3": "[빨갛고 노란 도형 안에 Liza Minnelli의 사진 위에 Tizer라는 단어가 들어간 로고]",
+    "4": "폴리벨트\n[작은 사람과 물건들이 들어 있는 커다란 신발의 실루엣]",
+    "5": "파일런 위의 소 스페셜\n지미 카우티가 들려주는 경고의 이야기\n\n우리가 개념 미술가라는 그 모든 일은 완전히 통제를 벗어났다. 우리는 점점 더 극단적인 짓을 하도록 서로를 부추겼을 뿐이다. 트럭 뒤쪽에 죽은 소 두 마리를 싣게 될 때까지 말이다. 이건 광우병 사태가 한창일 때였다.\n\n새벽 4시쯤이었음에 틀림없다. 우리는 그것들을 송전탑에 매달려고 애쓰고 있었다. 그것들은 무게가 엄청나서 밴 밖으로 꺼낼 수도 없었다. 정말 터무니없었다. 우리는 왜 이 소들을 송전탑에 매달고 싶어 했는지조차 몰랐다. 끔찍했고, 흉측하고, 냄새나고 감염된 덩어리였다.\n\n나는 빌에게 말했다. \"나 이거 더 이상 안 할래.\"\n\n그러자 그가 말했다. \"음, 나도 더 이상 안 할래.\"\n\n우리는 그냥 반대 방향으로 차를 몰고 떠났다. 그것으로 끝이었다.\n\n더 이상 할 일은 없었다.\n[파리와 co ap 글자가 있는 소 실루엣의 작은 로고]",
+    "6": "co\nap\n파일런 위의 소",
+    "7": "[전력 송전탑 위에 있는 소의 그림, 아래에 COAP이라는 단어가 있음]",
+    "8": "[COAP이라는 단어 위에 서 있는 소의 그림]",
+    "9": "[옆면에 COAP이라는 단어가 인쇄된 소의 그림]",
+    "10": "예\n[YES라는 단어와 점 패턴이 있는 말풍선 그림]\n벼룩",
+    "11": "RL\nRL\nRL\nRL",
+    "12": "포크 파이 인형\n만드는 법\n[얼굴, 팔, 다리가 있는 포크 파이를 닮은 수제 인형 사진]\n포크 파이를 만드려면 다음 물품이 필요합니다:\n가위, 바늘, 실, 몸통과 손을 위한 베이지색 펠트 1장 (약 12\" x 18\"), 부츠와 얼굴을 위한 진한 갈색, 흰색, 빨간색 펠트 각 1장, 팔과 다리를 위한 면 직물 약 9\" x 9\" 1장, 솜 충전재, 연필, 갈색 립스틱.\n잘라내야 할 조각들의 수는 각 패턴 조각에 표시되어 있습니다. 파이의 지름이 약 6인치가 되도록 패턴을 다시 그려야 합니다. 모든 솔기는 4분의 1인치입니다.\n1. 종이 패턴을 따라 자릅니다.\n2. 팔과 다리에 대한 모든 노치와 표식을 나타내며 패브릭 위에 패턴을 따라 그립니다.\n3. 패브릭 모양을 오려냅니다.\n4. 상단에서 시작하여 몸통 양쪽을 따라 1\"씩 바느질합니다.\n5. 겉면이 마주보게 한 상태에서, 노치를 측면 솔기에 맞춰 상단 원을 몸통에 박음질합니다.\n6. 겉면이 보이도록 뒤집습니다. '크러스트'를 만들기 위해, 파이 상단 주위로 4분의 1인치(1cm)만큼 상단 측면을 박음질합니다.\n7. 양팔의 양쪽에 다트를 박음질합니다.\n8. 재료를 반으로 접고 각 팔의 길이를 따라 박음질합니다.\n9. 팔을 겉면이 보이도록 뒤집고, 손을 소매에 넣고 손목을 가로질러 박음질합니다.\n10. 각 신발의 상단을 함께 박음질하고 발가락을 신발 앞쪽에 박음질합니다.\n11. 겉면이 마주보게 한 상태에서, 신발의 곡선을 따라 다리 하단을 꿰매어 줍니다. 길이를 반으로 접고 다리와 신발 뒤꿈치를 따라 박음질합니다.\n12. 밑창의 넓은 쪽이 앞을 향하게 하여 밑창을 신발에 꿰매어 줍니다. 겉면이 보이도록 뒤집습니다.\n13. 팔과 다리가 구부러질 수 있도록 솜을 부드럽게 채워 넣습니다.\n14. 다트와 솔기가 몸통에 가장 가깝게 오도록 하여, 솜을 채운 팔을 몸통의 표식에 위치시킵니다.\n15. 솜을 채운 다리를 밑이스 조각의 표식에 위치시킵니다. 다리의 올이 풀린 가장자리를 감싸며 두 반쪽을 꿰매어 줍니다.\n16. 몸통 양쪽의 바느질을 마칩니다.\n17. 뒤집을 수 있도록 뒤쪽에 2\"(5cm)를 남겨두고 밑이스를 몸통에 꿰매어 줍니다.\n18. 몸통을 겉면이 보이도록 뒤집고 단단해질 때까지 솜을 채웁니다. 장난감 뒷면의 멍을 꿰매어 막습니다.\n19. 눈과 입은 제자리에 풀로 붙이지만, 장난감이 어린 아이들을 위한 것이라면 제자리에 바느질해 야 합니다.\n20. 코 주위에 홈질 한 줄을 꿰맵니다. 중앙에 솜을 약간 넣고 바늘땀을 모아 공 모양을 만든 다음 얼굴에 꿰매어 줍니다.\n21. '크러스트'에 색을 더하려면, 파이 상단 주위에 갈색 립스틱을 살짝 조심스럽게 펴 바릅니다.\n[TOP, NOSE, SOLE, BASE, LEG, HAND, MOUTH, BODY, SHOE, EYE, ARM 등의 라벨이 붙은 바느질 패턴 다이어그램]",
+    "13": "[빨간 코와 큰 눈을 가진 나무 나무 캐릭터 그림]",
+    "14": "작은 목록\n세 가지 아이템, 두 개의 문장, 하나의 이미지.\n권력의\n타워\n[나선형으로 감긴 타워의 그림]\n에펠\n파리의 랜드마크 타이탄이자 관광객 함정. 녹이 슬어도 프렌치 시크를 뿜어냄.\n블랙풀\n영국 서해岸의 묵직하고 당당한 바늘. 대부분의 다른 영g인들처럼 블랙풀을 내려다봄.\n다리\n템스강의 튼튼한 아이콘이자 지나가는 높은 배들의 골칫거리. 모든 미국인이 사기당했을 때 샀다고 생각하는 것.",
+    "15": "[카펫 롤을 들고 있는 세 명의 인물 그림, 'Gorgeous George', 'Georgie Gem', 'ORGIE GEM'이라고 라벨이 붙어 있음]",
+    "16": "[걷고 말하는 둥근 달걀 같은 캐릭터의 그림] 내가 파티의\n최고 인기\n스타가 될 거야",
+    "17": "직접 해보기: 제5호\n조심해! 구슬 조심\n긴장되고 짜증 나나요? 스트레스를 풀고 싶나요?\n큰 나무 구슬을 몇 개 구매하세요.\n야생으로 향하는 다음 여정에 주머니 가득 챙겨 가세요.\n[나무 구슬 사진]\n주위를 둘러보고, 안전하다면 황무지를 향해 가능한 한 힘껏 구슬을 던지세요.\n만족감을 만끽하세요.",
+    "18": "['DIANA DORS'라는 텍스트가 있는 파란색 스웨터를 입은 여성의 사진]\n[말풍선] 하나 더 말해줘",
+    "19": "세 마리의 벼룩\n\n이 세 마리의 벼룩은 전문 지식을 발휘할 수 있을까?\n\n이 세 마리의 벼룩은 우리에게 요금을 청구할 수 있을까?\n\n이 세 마리의 벼룩은 포푸리를 만들 수 있을까?\n\n이 세 마리의 벼룩은 짝퉁을 알아볼 수 있을까?\n\n이 세 마리의 벼룩은 열쇠를 잃어버렸을까?\n\n이 세 마리의 벼룩은 산들바람에 날갯짓을 했을까?\n\n이 세 마리의 벼룩은 매너티를 좋아할까?",
+    "20": "이 포스터는\n웹사이트를\n광고합니다\n\ntinyurl.com/boardcast\n\n그리고 그 웹사이트는\n이 포스터를\n광고합니다",
+    "21": "작은 목록\n세 가지 아이템, 두 개의 문장, 하나의 이미지.\n[세 남자의 그림]\n\n어니스트로 살아야 하는 이유\n\n보그나인\n은막의 퍼티 페이스 든든한 일꾼. 적어도 한 번의 TV 출연 없이는 어느 축축한 은행 휴일 오후도 완성되지 않는다.\n\n헤밍웨이\n문체와 라이프스타일 모두에서 직설적인 미국 작가. 바에서 레슬링을 하는 것만큼이나 자신의 뮤즈와 씨름하는 것도 편안해했던 문학계의 터프가이들 중 한 명.\n\n섀클턴\n더위를 싫어하는 모험가. 요즘이라면 '인듀어런스'라는 리얼리티 생존 쇼를 진행할 것이다.",
+    "22": "나이스 아메바\n[파란 눈을 가진 아메바 그림]\n아메바 나이스",
+    "23": "이 페이지는 고의로\n비워 둠\n\n이 페이지는 고의로\n비워 둠"
+   }
+  },
+  "ar": {
+   "texts": {
+    "1": "ذباب\n[3 رسومات صغيرة لذبابة]\nعلى الملف\n[رسم لغوريلا واقفة بذراعين مرفوعتين]\nالعدد 5",
+    "2": "[بورتريه مؤطر لشخص أصلع يرتدي بدلة]\n2023\n©opy®ight™\nFoF\ntinyurl.com/fliesonfile",
+    "3": "[شعار يضم كلمة Tizer داخل شكل أحمر وأصفر فوق صورة لليزا مينيللي]",
+    "4": "بولي فيلدت\n[صورة ظلية لحذاء كبير بداخله شخص صغير وأشياء]",
+    "5": "بقرة على برج كهرباء خاص\nقصة تحذيرية بقلم جيمي كوتي\n\nتلك القصة برمتها عن كوننا فنانين مفاهيميين خرجت عن السيطرة تماماً. لقد كنا نشجع بعضنا البعض فقط للقيام بأمور أكثر فأكثر تطرفاً. حتى انتهى بنا المطاف بشاحنة في مؤخرتها بقرتان ميتتان. كان هذا في ذروة أزمة جنون البقر.\n\nلا بد أن الوقت كان حوالي الساعة الرابعة فجراً. كنا نحاول تعليقهما على برج كهرباء. كان وزنهما طناً ولم نتمكن حتى من إخراجهما من الشاحنة. لقد كان أمراً سخيفاً للغاية. لم نكن نعرف حتى لماذا نريد تعليق هاتين البقرتين من برج الكهرباء. لقد كان الأمر بشعاً، وكانت كتلة رهيبة وذات رائحة كريهة ومصابة بالعدوى.\n\nقلت لبيل \"لا أريد أن أفعل هذا بعد الآن\".\n\nفقال لي ببساطة \"حسناً، أنا لا أريد أن أفعله بعد الآن أيضاً\".\n\nلقد انطلقنا بالسيارتين في اتجاهين متعاكسين. وكانت تلك هي النهاية.\n\nلم يبق شيء يُفعل.\n[شعار صغير لصورة ظلية لبقرة مع ذباب وحروف co ap]",
+    "6": "co\nap\nبقرة على برج كهرباء",
+    "7": "[رسم لبقرة على برج كهرباء، مع كلمة COAP تحتها]",
+    "8": "[رسم لبقرة تقف على كلمة COAP]",
+    "9": "[رسم لبقرة مطبوع على جانبها كلمة COAP]",
+    "10": "نعم\n[رسم لفقاعات كلام تحتوي على كلمة YES وأنماط من النقاط]\nبراغيث",
+    "11": "RL\nRL\nRL\nRL",
+    "12": "تعليمات صنع دمية فطيرة اللحم\n[صورة لدمية مصنوعة يدوياً تشبه فطيرة اللحم مع وجه وأذرع وأرجل]\nلتصنع دمية فطيرة لحم ستحتاج إلى العناصر التالية:\nمقص، إبرة، خيط، قطعة قماش لباد بيج للجسد واليدين مقاس تقريبي 12\" × 18\"، قطعة قماش لباد لكل من البني الغامق والأبيض والأحمر للبوط والوجه، قطعة قماش قطنية مقاس تقريبي 9\" × 9\" للأذرع والأرجل، حشو قطني، قلم رصاص، أحمر شفاه بني.\nعدد القطع المراد قصها محدد على كل جزء من الباترون. ستحتاج إلى إعادة رسم الباترون بحيث يكون قطر الفطيرة حوالي 6 بوصات. جميع الحواشي ربع بوصة.\n1. قُص حول الباترون الورقي.\n2. ارسم حول الباترونات على الأقمشة، مع تحديد جميع الشقوق والعلامات للأذرع والأرجل.\n3. قُص أشكال الأقمشة.\n4. خِط لمسافة 1\" أسفل كل جانب من الجسم، بدءاً من الأعلى.\n5. مع وضع الجانبين الصحيحين معاً، خِط الدائرة العلوية بالجسم مع مطابقة الشقوق مع الحواشي الجانبية.\n6. اقلب للجانب الصحيح. لإنتاج 'القشرة'، خِط الجانبين العلويين بربع بوصة (1 سم) حول قمة الفطيرة.\n7. خِط البنسات على كل جانب من كلا الذراعين.\n8. اطوِ القماش من المنتصف وخِط على طول كل ذراع.\n9. اقلب الأذرع للجانب الصحيح، ضع اليد في الكم وخِط عبر المعصم.\n10. خِط قمم كل حذاء معاً وخِط أصابع القدم بمقدمة الحذاء.\n11. مع وضع الجانبين الصحيحين معاً، خِط أسفل الساق حول منحنى الحذاء. اطوِ في المنتصف طوليًا وخِط أسفل الساق وكعب الحذاء.\n12. خِط النعل في الحذاء مع جعل الجانب الأعرض من النعل نحو الأمام. اقلب للجانب الصحيح.\n13. احشُ الأذرع والأرجل برفق حتى تتمكن من الانحناء.\n14. ضع الأذرع المحشوة على العلامات الموجودة على الجسم، مع جعل البنسات والحواشي أقرب ما يمكن إلى الجسم.\n15. ضع الأرجل المحشوة على العلامات الموجودة على قطع القاعدة. خِط النصفين مع إدخال الحواف الخام للأرجل.\n16. أنهِ خياطة كل جانب من الجسم للأسفل.\n17. خِط القاعدة في الجسم مع ترك 2\" (5 سم) في الخلف للقلب.\n18. اقلب الجسم للجانب الصحيح واحشُه حتى يصبح متماسكاً. خِط الفتحة في مؤخرة اللعبة.\n19. العيون والفم ملتصقان بالصمغ ولكن يجب خياطتهما في مكانهما إذا كانت اللعبة مخصصة للأطفال الصغار.\n20. خِط خطاً من الغرز السراجية حول الأنف. ضع القليل من الحشو في المنتصف واجمع الغرز معاً لتشكيل كرة يتم خياطتها بعد ذلك في الوجه.\n21. لإعطاء 'القشرة' لونها، ادمج برفق القليل من أحمر الشفاه البني حول قمة الفطيرة.\n[رسومات توضيحية لباترون الخياطة مع تسميات مثل TOP, NOSE, SOLE, BASE, LEG, HAND, MOUTH, BODY, SHOE, EYE, ARM]",
+    "13": "[رسم لشخصية شجرة خشبية أنفها أحمر وعيناها كبيرتان]",
+    "14": "قائمة صغيرة\nثلاثة عناصر، جملتان، صورة واحدة.\nأبراج\nالقوة\n[رسم لبرج ملتف في شكل حلزوني]\nإيفل\nعملاق معالم باريس السياحية ومصيدة السياح. ينضح بالأناقة الفرنسية حتى عندما يكون صدئياً.\nبلاكبول\nإبرة قوية ومفرضمة للساحل الغربي الإنجليزي. تنظر بدونية إلى بلاكبول تماماً كما يفعل معظم الإنجليز الآخرين.\nالجسر\nأيقونة نهر التيمز القوية ومصدر إزعاج للسفن العالية المارة. ما يظن كل أمريكي أنه اشتراه عندما تعرض للنصب.",
+    "15": "[رسم لثلاث شخصيات تحمل لفائف سجاد، تحمل تسميات 'Gorgeous George' و'Georgie Gem' و'ORGIE GEM']",
+    "16": "[رسم لشخصية دائرية تشبه البيضة تمشي وتتحدث] سأكون\nنجماً لامعاً\nفي الحفلة",
+    "17": "اصنعها بنفسك: رقم 5\nاحذر! خرز بالمنطقة\nتشعر بالتوتر والضيق؟ ترغب في التخلص من بعض الضغط؟\nاشتري بعض الخرز الخشبي الكبير.\nخذ معك جيباً مليئاً بالخرز في رحلتك القادمة إلى البراري.\n[صورة لخرزة خشبية]\nتفقد المحيط، وعنما يصبح الجو صافياً ارمِ خرزة بكل ما أوتيت من قوة في البرية.\nتمتع بشعور الرضا.",
+    "18": "[صورة امرأة تردي سترة زرقاء مع نص 'DIANA DORS']\n[فقاعة كلام] احكِ لي واحدة أخرى",
+    "19": "ثلاثة براغيث\n\nهل يستطيع هذه البراغيث الثلاثة استخدام خبرتهم؟\n\nهل يستطيع هذه البراغيث الثلاثة فرض رسوم علينا؟\n\nهل يستطيع هذه البراغيث الثلاثة صنع البخور المعطر؟\n\nهل يستطيع هذه البراغيث الثلاثة رصد المقلدين؟\n\nهل فقد هذه البراغيث الثلاثة مفاتيحهم؟\n\nهل رفرف هذه البراغيث الثلاثة في النسيم؟\n\nهل يحب هذه البراغيث الثلاثة خرفان البحر؟",
+    "20": "هذا الملصق\nيعلن عن\nموقع إلكتروني\n\ntinyurl.com/boardcast\n\nوهو موقع\nيعلن عن\nهذا الملصق",
+    "21": "قائمة صغيرة\nثلاثة عناصر، جملتان، صورة واحدة.\n[رسم لثلاثة رجال]\n\nأهمية أن تكون إرنست\n\nبورغنين\nدعامة الشاشة الفضية ذو الوجه الشبيه بالمعجون. لا توجد فترة ما بعد ظهر في عطلة رسمية ممطرة تكتمل بدون ظهور تلفزيوني واحد على الأقل.\n\nهمنغواي\nكاتب أمريكي مباشر في كل من أسلوب الكتابة ونمط الحياة. أحد رجال عالم الأدب الأقوياء الذي كان مرتاحاً تماماً للمصارعة في حانة بقدر ارتياحه للمصارعة مع إلهامه.\n\nشاكلتون\nمغامر يكره الحر. في أيامنا هذه ربما كان سيقدم برنامج تلفزيون واقعي للبقاء يحمل عنوان الصمود.",
+    "22": "أميبا لطيفة\n[رسم لأميبا بعيون زرقاء]\nأميبا لطيفة",
+    "23": "هذه الصفحة تركت\nفارغة\nعن قصد\n\nهذه الصفحة تركت\nفارغة\nعن قصد"
+   }
+  }
+ },
+ "requests_used": 12,
+ "updated_at": "2026-12-24T02:26:51+00:00",
+ "flags": [],
+ "screen": {
+  "hate": {
+   "found": false,
+   "reason": ""
+  },
+  "right_wing": {
+   "found": false,
+   "reason": ""
+  }
+ },
+ "notes": {
+  "es": {
+   "description": "El número 5 de Flies On File incluye ilustraciones originales, textos y un patrón para hacer un muñeco de pastel de cerdo.",
+   "about": "El número 5 de Flies On File fue creado por James Fisher bajo el colectivo FoF en Leeds, Reino Unido, en 2023. Incluye contenidos divertidos como un homenaje a Jimmy Cauty y los KLF, instrucciones para hacer un muñeco de pastel de cerdo y pequeñas listas."
+  },
+  "pt": {
+   "description": "A edição 5 de Flies On File traz ilustrações originais, textos e um molde para boneca de torta de porco.",
+   "about": "A edição 5 de Flies On File foi criada por James Fisher sob o coletivo FoF em Leeds, Reino Unido, em 2023. Ela traz conteúdos divertidos como um tributo a Jimmy Cauty e aos KLF, instruções para fazer uma boneca de torta de porco e pequenas listas."
+  },
+  "fr": {
+   "description": "Le numéro 5 de Flies On File propose des illustrations originales, des textes et un patron pour poupée en tourte au porc.",
+   "about": "Le numéro 5 de Flies On File a été créé par James Fisher au sein du collectif FoF à Leeds, au Royaume-Uni, en 2023. Il propose des contenus ludiques tels qu'un hommage à Jimmy Cauty et aux KLF, des instructions pour fabriquer une poupée en tourte au porc et de petites listes."
+  },
+  "de": {
+   "description": "Ausgabe 5 von Flies On File bietet originelle Illustrationen, Texte und eine Schnittmusteranleitung für eine Fleischpasteten-Puppe.",
+   "about": "Ausgabe 5 von Flies On File wurde 2023 von James Fisher unter dem Kollektiv FoF in Leeds, Großbritannien, erstellt. Sie enthält spielerische Inhalte wie eine Hommage an Jimmy Cauty und die KLF, Anleitungen zum Basteln einer Fleischpasteten-Puppe und kleine Listen."
+  },
+  "it": {
+   "description": "Il numero 5 di Flies On File presenta illustrazioni originali, testi e un cartamodello per una bambola a forma di tortino di maiale.",
+   "about": "Il numero 5 di Flies On File è stato creato da James Fisher nell'ambito del collettivo FoF a Leeds, nel Regno Unito, nel 2023. Presenta contenuti giocosi come un omaggio a Jimmy Cauty e ai KLF, istruzioni per realizzare una bambola a forma di tortino di maiale e brevi elenchi."
+  },
+  "ja": {
+   "description": "Flies On Fileの第5号には、個性的なアートワーク、文章、ポークパイの人形の型紙が掲載されています。",
+   "about": "Flies On File第5号は、2023年にイギリスのリーズで、ジェームズ・フィッシャーがFoFというコレクティブのもとで制作しました。ジミー・コウティとKLFへのトリビュート、ポークパイ人形の作り方の説明、小さなリストなどの遊び心ある内容が特徴です。"
+  },
+  "zh": {
+   "description": "Flies On File 第 5 期包含别具一格的插图、文章和一个猪肉馅饼玩偶纸样。",
+   "about": "Flies On File 第 5 期由詹姆斯·费舍尔于 2023 年在英国利兹的 FoF 团体下创作。它包含一些趣味内容，例如对吉米·考蒂和 KLF 的致敬、制作猪肉馅饼玩偶的说明以及小型清单。"
+  },
+  "ko": {
+   "description": "Flies On File 제5호에는 독특한 일러스트, 글, 그리고 포크 파이 인형 패턴이 담겨 있습니다.",
+   "about": "Flies On File 제5호는 2023년 영국 리즈에서 제임스 피셔가 FoF 콜렉티브 산하에서 제작했습니다. 지미 코티와 KLF에 대한 헌정, 포크 파이 인형 만드는 법, 소소한 목록 등 재미있는 내용이 실려 있습니다."
+  },
+  "ar": {
+   "description": "يتميز العدد 5 من Flies On File رسومات فريدة ونصوص ونمط دمية فطيرة لحم الخنزير.",
+   "about": "تم إنشاؤه العدد 5 من Flies On File بواسطة جيمس فيشر تحت جمعية FoF في ليدز، بالمملكة المتحدة، في عام 2023. وهو يتضمن محتوى مرحاً مثل تحية لـ جيمي كوتي و KLF، وتعليمات لصنع دمية فطيرة لحم الخنزير وقوائم صغيرة."
+  }
+ }
+}

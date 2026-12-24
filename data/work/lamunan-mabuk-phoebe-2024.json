@@ -1,0 +1,832 @@
+{
+ "id": "lamunan-mabuk-phoebe-2024",
+ "status": "translating",
+ "started_at": "2026-12-24T02:43:38+00:00",
+ "entry": {
+  "id": "lamunan-mabuk-phoebe-2024",
+  "title": "Lamunan Mabuk Phoebe",
+  "maker": "Phoebe, Nini",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "id",
+  "language_raw": "ind",
+  "year": "2024",
+  "date_raw": "2024-01-04T00:00:00Z",
+  "license": {
+   "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "code": "pd",
+   "name": "Public Domain Mark",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/lamunan-mabuk-phoebe-2024",
+  "manifest_url": "https://iiif.archive.org/iiif/3/lamunan-mabuk-phoebe-2024/manifest.json",
+  "page_count": 32,
+  "subjects": [
+   "zine",
+   "literature",
+   "illustration",
+   "art"
+  ],
+  "collections": [
+   "zines_inbox",
+   "zines"
+  ],
+  "description_raw": "Lamunan Mabuk Phoebe (2024) Lamunan Mabuk Phoebe adalah kumpulan kisah yang menceritakan tentang seorang perempuan bernama Phoebe yang menjadi salah satu kru dari kelompok perompak yang bertempat di Blok belakang. Phoebe mendapatkan wahyu dari lamunannya bahwa parasit tumbuh dalam tubuhnya yang mempersingkat waktu hidupnya. Lamunan Mabuk Phoebe akan diisi dengan cerita sehari-hari Phoebe memaknai sisa-sisa hidupnya sebagai perompak sebelum akhirnya ia meninggal dunia karena parasit yang ia yakini tumbuh dalam tubuhnya. __ Lamunan Mabuk Phoebe is a collection of stories about a woman named Phoebe, who becomes a member of a pirate crew based in the Back Block. Phoebe receives a revelation from her daydreams that a parasite is growing within her, shortening her lifespan. Lamunan Mabuk Phoebe will explore her daily experiences as she contemplates the remnants of her life as a pirate before ultimately succumbing to the parasite she believes is growing inside her.",
+  "flags": [],
+  "collected_at": "2026-12-03T15:57:20+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/lamunan-mabuk-phoebe-2024%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2.zip%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2%2FLamunan%20Mabuk%20Phoebe%20(2024)_0000.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/lamunan-mabuk-phoebe-2024%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2.zip%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2%2FLamunan%20Mabuk%20Phoebe%20(2024)_0001.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/lamunan-mabuk-phoebe-2024%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2.zip%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2%2FLamunan%20Mabuk%20Phoebe%20(2024)_0002.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/lamunan-mabuk-phoebe-2024%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2.zip%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2%2FLamunan%20Mabuk%20Phoebe%20(2024)_0003.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/lamunan-mabuk-phoebe-2024%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2.zip%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2%2FLamunan%20Mabuk%20Phoebe%20(2024)_0004.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/lamunan-mabuk-phoebe-2024%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2.zip%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2%2FLamunan%20Mabuk%20Phoebe%20(2024)_0005.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/lamunan-mabuk-phoebe-2024%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2.zip%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2%2FLamunan%20Mabuk%20Phoebe%20(2024)_0006.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/lamunan-mabuk-phoebe-2024%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2.zip%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2%2FLamunan%20Mabuk%20Phoebe%20(2024)_0007.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 9,
+   "label": "8",
+   "image": "https://iiif.archive.org/image/iiif/3/lamunan-mabuk-phoebe-2024%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2.zip%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2%2FLamunan%20Mabuk%20Phoebe%20(2024)_0008.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 10,
+   "label": "9",
+   "image": "https://iiif.archive.org/image/iiif/3/lamunan-mabuk-phoebe-2024%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2.zip%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2%2FLamunan%20Mabuk%20Phoebe%20(2024)_0009.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 11,
+   "label": "10",
+   "image": "https://iiif.archive.org/image/iiif/3/lamunan-mabuk-phoebe-2024%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2.zip%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2%2FLamunan%20Mabuk%20Phoebe%20(2024)_0010.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 12,
+   "label": "11",
+   "image": "https://iiif.archive.org/image/iiif/3/lamunan-mabuk-phoebe-2024%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2.zip%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2%2FLamunan%20Mabuk%20Phoebe%20(2024)_0011.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 13,
+   "label": "12",
+   "image": "https://iiif.archive.org/image/iiif/3/lamunan-mabuk-phoebe-2024%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2.zip%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2%2FLamunan%20Mabuk%20Phoebe%20(2024)_0012.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 14,
+   "label": "13",
+   "image": "https://iiif.archive.org/image/iiif/3/lamunan-mabuk-phoebe-2024%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2.zip%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2%2FLamunan%20Mabuk%20Phoebe%20(2024)_0013.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 15,
+   "label": "14",
+   "image": "https://iiif.archive.org/image/iiif/3/lamunan-mabuk-phoebe-2024%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2.zip%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2%2FLamunan%20Mabuk%20Phoebe%20(2024)_0014.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 16,
+   "label": "15",
+   "image": "https://iiif.archive.org/image/iiif/3/lamunan-mabuk-phoebe-2024%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2.zip%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2%2FLamunan%20Mabuk%20Phoebe%20(2024)_0015.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 17,
+   "label": "16",
+   "image": "https://iiif.archive.org/image/iiif/3/lamunan-mabuk-phoebe-2024%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2.zip%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2%2FLamunan%20Mabuk%20Phoebe%20(2024)_0016.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 18,
+   "label": "17",
+   "image": "https://iiif.archive.org/image/iiif/3/lamunan-mabuk-phoebe-2024%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2.zip%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2%2FLamunan%20Mabuk%20Phoebe%20(2024)_0017.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 19,
+   "label": "18",
+   "image": "https://iiif.archive.org/image/iiif/3/lamunan-mabuk-phoebe-2024%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2.zip%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2%2FLamunan%20Mabuk%20Phoebe%20(2024)_0018.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 20,
+   "label": "19",
+   "image": "https://iiif.archive.org/image/iiif/3/lamunan-mabuk-phoebe-2024%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2.zip%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2%2FLamunan%20Mabuk%20Phoebe%20(2024)_0019.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 21,
+   "label": "20",
+   "image": "https://iiif.archive.org/image/iiif/3/lamunan-mabuk-phoebe-2024%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2.zip%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2%2FLamunan%20Mabuk%20Phoebe%20(2024)_0020.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 22,
+   "label": "21",
+   "image": "https://iiif.archive.org/image/iiif/3/lamunan-mabuk-phoebe-2024%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2.zip%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2%2FLamunan%20Mabuk%20Phoebe%20(2024)_0021.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 23,
+   "label": "22",
+   "image": "https://iiif.archive.org/image/iiif/3/lamunan-mabuk-phoebe-2024%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2.zip%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2%2FLamunan%20Mabuk%20Phoebe%20(2024)_0022.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 24,
+   "label": "23",
+   "image": "https://iiif.archive.org/image/iiif/3/lamunan-mabuk-phoebe-2024%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2.zip%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2%2FLamunan%20Mabuk%20Phoebe%20(2024)_0023.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 25,
+   "label": "24",
+   "image": "https://iiif.archive.org/image/iiif/3/lamunan-mabuk-phoebe-2024%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2.zip%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2%2FLamunan%20Mabuk%20Phoebe%20(2024)_0024.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 26,
+   "label": "25",
+   "image": "https://iiif.archive.org/image/iiif/3/lamunan-mabuk-phoebe-2024%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2.zip%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2%2FLamunan%20Mabuk%20Phoebe%20(2024)_0025.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 27,
+   "label": "26",
+   "image": "https://iiif.archive.org/image/iiif/3/lamunan-mabuk-phoebe-2024%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2.zip%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2%2FLamunan%20Mabuk%20Phoebe%20(2024)_0026.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 28,
+   "label": "27",
+   "image": "https://iiif.archive.org/image/iiif/3/lamunan-mabuk-phoebe-2024%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2.zip%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2%2FLamunan%20Mabuk%20Phoebe%20(2024)_0027.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 29,
+   "label": "28",
+   "image": "https://iiif.archive.org/image/iiif/3/lamunan-mabuk-phoebe-2024%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2.zip%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2%2FLamunan%20Mabuk%20Phoebe%20(2024)_0028.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 30,
+   "label": "29",
+   "image": "https://iiif.archive.org/image/iiif/3/lamunan-mabuk-phoebe-2024%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2.zip%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2%2FLamunan%20Mabuk%20Phoebe%20(2024)_0029.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 31,
+   "label": "30",
+   "image": "https://iiif.archive.org/image/iiif/3/lamunan-mabuk-phoebe-2024%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2.zip%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2%2FLamunan%20Mabuk%20Phoebe%20(2024)_0030.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 32,
+   "label": "31",
+   "image": "https://iiif.archive.org/image/iiif/3/lamunan-mabuk-phoebe-2024%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2.zip%2FLamunan%20Mabuk%20Phoebe%20(2024)_jp2%2FLamunan%20Mabuk%20Phoebe%20(2024)_0031.jp2",
+   "width": 1749,
+   "height": 2481
+  }
+ ],
+ "batches": {
+  "0": {
+   "language": "id",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is an independently published small-press art and literature zine."
+   },
+   "topics": [
+    "Poetry & Lit",
+    "Art & Comics"
+   ],
+   "vibes": [
+    "dreamy",
+    "melancholy",
+    "gritty"
+   ],
+   "origin": {
+    "publisher": "Pirateans",
+    "collective": "",
+    "city": "Bandung",
+    "country": "Indonesia",
+    "year": "2024",
+    "evidence": [
+     "page 4: 'Diterbitkan di Bandung, Indonesia oleh Pirateans, 2024'"
+    ]
+   },
+   "facts": [
+    "Page 4 states the work was published in Bandung, Indonesia by Pirateans in 2024."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": "none"
+   },
+   "texts": {
+    "1": "[front cover, watercolor background]\nLAMUNAN\nMABUK\nPHOEBE\n\nPHOEBE • SAYHININI",
+    "2": "[inside cover, watercolor background with rotated text in top right]\nPirateans is a inter-disciplinary syndica\ndiscourses within an ecosystem partiall\nidentity of pirates becomes a primary pri\nrepresentation with the main idea of rad\n\nThe concept of 'piracy,' may aim t\nownership and distribution, poter\ndemocratization of information wit\nredefining traditional boundaries a\nenvironment for knowledge dissemina",
+    "3": "[top left, rotated text]\nte involved in archiving discourses, products, and\ny with the goal of knowledge reproduction. The\nnciple held by internal syndicates as an ideological\nical democracy (liberté, égalité, fraternité).\no disrupt conventional approaches to knowledge\nntially promoting open access, sharing, and\nnin an ecosystem. This approach might involve\nnd fostering a more collaborative and equitable\nation and reproduction.\n\nLamunan\n\n[pink cursive]\nMabuk\n\nPhoebe",
+    "4": "[top left] Diterbitkan di Bandung, Indonesia\noleh Pirateans, 2024\n[top center] pirate\nans.\n[top right] pirateans.archive@gmail.com\n@pirateans\n\nchapter I\nchapter II\nchapter III\nchapter IV\nchapter V\n\n[bottom lines for Writer, Illustrator, Editorial]",
+    "5": "Lamunan\n\n[pink cursive]\nMabuk\n\nPhoebe\n\nmeracau\nsaudagar mimpi\nkaliko\nwabah\nrekreasi\n\n[bottom lines for Phoebe, Sayhinini, MGKR]",
+    "6": "Chapter I\nMeracau\n\n[illustration of rain, fence, and abstract blue patterns]\n\nPercikan air hujan semakin deras terdengar dari luar ruangan merayuku untuk berenang pada khayalan tak berujung. Asap rokok yang mengisi ruang kecil ini membuat nafas terasa lebih segar. Ruangan yang bising oleh ejekan"
+   }
+  },
+  "1": {
+   "language": "id",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is an independent self-published illustrated story or perzine."
+   },
+   "topics": [
+    "Poetry & Lit",
+    "Art & Comics"
+   ],
+   "vibes": [
+    "dreamy",
+    "melancholy",
+    "gritty"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "2024",
+    "evidence": [
+     "metadata: 'year': '2024'"
+    ]
+   },
+   "facts": [
+    "The story features a character named Phoebe (page 12)."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "7": "antar kru seolah menjadi alunan irama yang harmonis. Ditambah dengan sajian alkohol fermentasi nira kelapa yang kita beli dari Blok depan, runutan orkestrasi semu yang mengisi dinginnya malam. Sambil menuang minuman, aku bertanya dalam khayalan;\n\nApakah para kru merasakan kesemuan yang sama?\n\n[drawing of four green bottles and two small glasses]",
+    "8": "Kesemuan ini berawal saat aku mendapatkan sebuah bisikan ilahiah bahwa ada sebuah parasit mematikan tumbuh dalam tubuhku yang mengikis umurku secara perlahan. Indraku seolah bertambah karena adanya turbulensi tersebut.\n\nAku menjadi mampu membongkar makna-makna yang berserakan di kawasanku yang kumuh ini. Derita berubah menjadi riang; penyiksaan berubah menjadi perhelatan; sebuah emansipasi cinta yang difatwakan oleh keniscayaan takdir!\n\nTumpukan botol dipelataran teras terlihat lebih indah. Tubuh-tubuh kru yang tergeletak tepar menandakan pencapaian moksa mereka. Sampah sisa kayu bakar menjadi kerak-kerak harapan yang menandakan adanya endapan kehidupan di tempat ini.\n\n[drawing of a green bottle lying down against a blue background]",
+    "9": "[drawing of green bottles and a blue background]\n\nPanorama kesemuan menjadi pemandangan sehari-hariku selama tiga tahun terakhir bertempat di kawasan kumuh ini. Kalau mereka merasakan apa yang kurasakan, bisikan seperti apa yang mereka dengar?",
+    "10": "[drawing of two hands holding green bottles against a yellow background]\n\nChapter II\nSaudagar Mimpi",
+    "11": "[drawing of two barrels on a wooden pallet against a blue background]\n\nAwak kapal disibukkan dengan kerja fisik yang menguras sisa-sisa tenaga hari ini. Drum-drum besar terguling di sisi dermaga hendak dikirim ke gudang Blok belakang sebagai penyimpanan bersama. Pengapnya malam seolah memaksa kami untuk bergerak walau bersantaipun kami tidak menikmatinya. Usapan keringat pada kening dilakukan secara serentak setelah melihat drum-drum telah tersusun rapih di dalam gudang yang dipenuhi oleh debu itu.\n\nTak lama digelarlah empat botol anggur impor yang kami beli dari kawasan luar. Dua sloki anggur kutenggak sebelumku bergegas ke pasar untuk membeli sebungkus rokok dan makan malam. Tenagaku sudah terkuras banyak jadi aku butuh karbohidrat sebagai fondasi untuk malam ini\n\nLetak pasar tak jauh dari kawasanku, cukup melewati dua Blok. Tetapi, aku harus melewati para saudagar yang sedang melakukan helat malamnya di sudut lorong. Empat orang bergerombol dengan kacamata hitamnya yang selalu terpakai sambil menyilang kaki di atas meja—gerombolan aneh.",
+    "12": "\"Hey, Phoebe! Kau mau kenapa?\" Sapa salah satu seorang saudagar dengan kaos rombeng warna-warni. \"Ke depan membeli rokok, ada apa?\" Jawabku sembari menoleh kepada mereka. \"Aku ingin soda, boleh titip?\" Sautnya kembali. \"Boleh, tetapi aku tidak ada uang untuk membayar soda yang kau ingin\" Gepalan koin langsung diberi olehnya.\n\n\"Apa yang sedang kalian lakukan?\" Tanyaku penasaran.\n\n\"Mengkonsumsi mimpi.\" Jawab pria mungil dengan senyum.\n\n\"Apa maksudnya?\"\n\n\"Kami ini saudagar mimpi, jikalau barang dagang kami tak habis, ya kami sendiri yang habiskan!\" Saut balik dari si baju rombeng warna-warni yang diakhiri oleh pecah tawa keempat saudagar.\n\n[drawing of a person smoking a cigarette]"
+   }
+  },
+  "2": {
+   "language": "id",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is an independent literary zine featuring illustrations and story chapters about a character named Phoebe."
+   },
+   "topics": [
+    "Poetry & Lit",
+    "Personal & Diary"
+   ],
+   "vibes": [
+    "gritty",
+    "melancholy",
+    "chaotic"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "2024",
+    "evidence": [
+     "metadata: '2024'"
+    ]
+   },
+   "facts": [
+    "page 18: Phoebe wakes up at ten in the morning in a room full of passed-out pirates."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": "None"
+   },
+   "texts": {
+    "13": "[Drawing of a woman in profile in the rain]\n\nLangsung bergegaslah aku ke pasar tanpa menghiraukan perkataan mereka. Mungkin aku belum cukup mabuk untuk mengerti perkataan mereka.",
+    "14": "Chapter III Kaliko\n\n[Drawing of a woman smoking a cigarette]\n\n\"Lihat lelaki itu!\" Seru salah satu rekanku sambil menunjukkan jari telunjuknya yang dibalut perban.\n\nTerlihat pemuda asing melewati lorong depan markas utama kami. Pemuda itu terlihat percaya diri dengan tampilan rambutnya yang nyentrik.\n\n\"Pasti dia merasa paling keren di lingkungannya\" Lanjut rekanku sambil menuai abu rokoknya ke sisi-sisi pelataran.\n\n\"Apa yang membuatmu yakin?\"\n\n\"Kontras warna yang ada di rambutnya cukup mencerminkan betapa congkaknyalah lelaki itu.\"",
+    "15": "\"Bagaimana kamu bisa menilai kepribadian orang hanya dari warna rambutnya?\" Tanyaku yang dipenuhi oleh ketidakpuasan.\n\n\"Tentu bisa. Mungkin terdengar tak masuk akal bagimu, Phoebe. Tetapi percayalah bahwa kita bisa membaca seseorang dari gaya berpakaiannya\" Jawabnya dengan tegas.\n\nAku menopang daguku. Aku tak terima dengan jawaban tersebut.\n\n\"Lantas, apa yang mencerminkan gadis yang ada di depan teras?\" Gadis berambut bondol berpakaian sedikit terbuka kutunjuk dengan senonoh. \"Sangat mudah. Ia anak orang kaya yang berasal dari luar kawasan ini. Ia pindah ke Blok belakang karena satu dan lain hal. Yang bisa dipastikan, ia selalu merasa kesepian dihari-harinya\" Sautnya sambil menuang bir ke gelas kami berdua.\n\nAku makin bingung. Gadis itu berada di dalam kerumunan perompak kelas teri yang selalu bikin ulah tiap harinya. Sangat tidak mungkin jika dia berkoalisi dengan kelompok perompak semacam itu, aku masih tidak paham dengan ungkapan rekanku barusan.\n\n\"Kau meracau, tuduhanmu sangat dangkal.\" Sautku sedikit sewot.\n\n\"Lihat sepatu yang gadis itu kenakan. Jika rekan-rekannya tau harga dari sepatu yang dia gunakan, mereka tidak akan menerima gadis itu dalam kelompoknya.\" Sautnya dengan sedikit bisik-bisik kepadaku.\n\n\"Memang berapa harganya?\"\n\n\"Hmm, untuk kelas perompak teri seperti mereka itu cukup untuk membeli anggur lokal kawasan depan selama empat bulan penuh\"\n\nBir yang ada di gelas langsung kutenggak habis.",
+    "16": "Chapter IV\n\nMalam yang berantakan.\n\nDeretan botol hijau tersusun rapi di tengah-tengah panggung ritual yang dikelilingi para perompak mabuk.\n\nMalam yang berisik.\n\nOrkestrasi musik digital terus diputar memaksa orang-orang tak berhenti berdansa sampai pada titik moksanya.\n\nMalam yang ramai.\n\nLingkaran terlalu banyak, miras tak habis-habis; percakapan tak terhilir dan kecewa menular menyusup ke dalam kepala orang-orang yang ada.\n\n[Drawing of a woman resting her chin on her hand]",
+    "17": "Wabah\n\nMalam yang sepi.\n\nBeberapa temanku sudah terkapar, beberapa yang lain masih tak terlihat, aku merasa kesepian.\n\nMalam yang seduktif.\n\nMata sayu menjadi perantara untuk menyampaikan pesan tersirat bagi orang-orang yang mendapat sinyal libido yang sama.\n\nMalam yang menyebalkan.\n\nGadis di seberang ingin sekali kucekik dengan kedua tanganku yang kecil ini. Ia mencari perhatian kepada semua orang dengan dansanya yang sangat klise.",
+    "18": "Malam yang emosional.\n\nTangis menjalar dibanyak titik menumpahkan banyak amarah yang telah membusuk membanjiri ruang senyap malam ini.\n\nMalam yang tak ingin kuingat.\n\nAku terkilir, tangisku mengalir deras tak tertahan. Aku bersandar dengan orang yang tak pernah kusuka; itu membuatku nyaman.\n\n****\n\n\"Bangun, Phoebe. Ini sudah jam sepuluh pagi\" Terdengar suara samar laki-laki yang tak asing bagiku.\n\nRuangan terasa pengap dipenuhi oleh perompak yang masih tewas karena wabah semalam. Aku merogoh kantung celanaku untuk mencari sisa rokok semalam—masih dengan jumlah yang sama untungnya. Awalnya aku pikir aku mencapai titik moksaku, sialnya aku masih ingat semua kejadian yang terjadi di malam hari."
+   }
+  },
+  "3": {
+   "language": "id",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is an independent zine containing a mix of illustrations and short story literature."
+   },
+   "topics": [
+    "Poetry & Lit",
+    "Art & Comics"
+   ],
+   "vibes": [
+    "dreamy",
+    "nostalgic",
+    "melancholy"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "2024",
+    "evidence": [
+     "metadata: '2024'"
+    ]
+   },
+   "facts": [
+    "The story features a chapter titled Chapter V Rekreasi on page 21.",
+    "The publication year is 2024 according to the metadata."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "19": "[drawing of a woman with bangs touching her lips against a blue background]",
+    "20": "[drawing of a woman wearing a hat against a red background]",
+    "21": "Chapter V Rekreasi\n\nAku hari ini berlayar ke kawasan bernama Sulung untuk menghadiri konferensi penyamun antar kawasan. Bertempat di Benua Selatan, Sulung diisi oleh perompak-perompak senior dari berbagai kawasan dari tiap benuanya. Hubungan kelompok kami cukup baik dengan para pedagang yang ada di Sulung. Banyaknya hiburan rakyat, kualitas senjata yang baik, dan makanan lezat membuat kami sering menjalin hubungan dengan kawasan ini.\n\nSulung menjadi tempat pelarianku dari Blok belakang yang kumuh. Tiap pijakan pada kawasan ini selalu memberi jejak yang tak bisa kulupakan. Aku dipercaya oleh kapten baru untuk menghadiri pertemuan yang diadakan. Aku juga mendengar kabar burung bahwa Anneli Marjatta menghadirkan konferensi yang sama; Kapten Anneli Marjatta, biang kerok dari kelompok perompak dari Benua Utara yang sedari dulu aku idolakan. Beliau salah satu perompak yang memiliki keharuman nama karena rekam jejaknya sebagai kapten perempuan yang cerdas. Untuk misi ini aku berkesempatan untuk melihatnya untuk pertama kali.",
+    "22": "[drawing of a seascape at sunset]",
+    "23": "Dua belas jam diperjalanan, sampailah aku di dermaga tujuan.\n\nBekal tiga botol arak hanya tersisa satu; perjalanan yang jauh membuatku kalap. Gerimis turun dari langit-langit membasahi tanah dermaga yang dipenuhi oleh tumpukan drum. Bau petrikor dari tanah memantik banyak ingatan yang berselipan di kepala. Ternyata tak banyak yang berubah selama setahun kebelakang, bercak-bercak ingatan masih bertebaran di tiap titik yang sama. Aku tak berharap ada kesan baru yang hadir pada kunjungan kali ini. Rasa yang timbul dari tempat ini sudah cukup meredakan perasaan muak yang ada di dalam diriku terhadap Blok belakang.\n\nAku langsung bergegas ke Amigos untuk beristirahat—bar sederhana yang sering aku tempati setahun silam saat aku menetap sementara di Sulung. Selain sajian vodkanya yang juara, Amigos menjadi tempat paling menenangkan di antara tempat-tempat lainnya. Aku selalu duduk di depan balkon",
+    "24": "lantai dua sambil melihat halaman bawah yang selalu diisi oleh pelukis-pelukis esoteris. Aku melihat sosok wanita dengan umur paruh baya menggunakan topi tricorne duduk sendiri di balkon lantai dua. Aku hanya berjarak tiga bangku darinya. Wajahnya yang kusam tak menutup pesonanya yang begitu cantik. Tatapan kosong sambil memutar-mutar gelas yang diisi oleh whiskey mengalihkan perhatianku dari pelukis-pelukis di halaman.\n\nAlih-alih meminjam korek untuk rokok yang hendak ia sulut, ia langsung duduk di sampingku—kami hanya berjarak satu kaki.\n\n\"Menurutmu, apa yang sedang mereka lukis?\" Tanyaku pada wanita asing itu.\n\n\"Mereka sedang melukiskan sensasi\" Jawabnya\n\n\"Jika kau bisa melukiskan sensasi, sensasi apa yang akan kau lukiskan?\"\n\n\"Nostalgia.\" Saut beliau dengan senyuman.\n\n[drawing of a woman drinking from a glass]"
+   }
+  },
+  "4": {
+   "language": "id",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "The metadata describes it as a zine and it matches the format of self-published illustrated literature."
+   },
+   "topics": [
+    "Poetry & Lit",
+    "Personal & Diary"
+   ],
+   "vibes": [
+    "melancholy",
+    "dreamy",
+    "nostalgic"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "2024",
+    "evidence": [
+     "metadata: 'year': '2024'"
+    ]
+   },
+   "facts": [
+    "The story mentions the narrator is in Sulung and heading back to Blok belakang on page 27."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "25": "[painting of a corner of a blue room with a dark floor and a black shape on the wall]\n\nTak ada siapapun\nAku coba menoleh ke setiap sisi ruang,\nTak ada Anneli Marjatta\nTak ada wanita asing yang ku temui di bar kemarin\nTak ada yang kukenal",
+    "26": "Waktuku tersita oleh konferensi yang membosankan. Tiap argumen yang ada dalam simposium harus tercatat dengan benar. Sirkulasi argumen berputar dari pihak ke lain pihak untuk memenangkan apa yang mereka inginkan. Aku tak pernah suka dengan forum penyamun seperti ini, hanya berisi bualan yang dibalut dengan retorika—tak ada poin. Aku tidak begitu paham dengan perbincangan yang ada, percakapan terlalu berputar-putar; bahkan aku tak mengerti hulu ke hilirnyā. Untungnya perekam suara yang ada di saku masih aktif sampai konferensi selesai.\n\nSuasana di Amigos kemarin masih dalam bayang-bayangku. Percakapan dengan wanita asing terasa lebih bermakna dibandingkan dengan mendengar gerombolan perompak teler berdebat. Aku berbincang cukup lama dengan wanita itu. Walaupun selisih umur kami sepertinya cukup jauh, tetapi ia tak menunjukkan kekolotan sedikitpun; aku merasa nyaman berbincang dengannya. Traktiran whiskey yang ia beri menambah keakraban di malam itu sampai kita tenggelam dalam percakapan.\n\n[drawing of a person sitting with arms crossed, in blue and black outlines]",
+    "27": "[watercolor painting of a building with wires and windows]\n\nAku sangat senang ketika ia menceritakan masa lalunya saat ia mencari harta karun perdananya sebagai kapten kapal. Antusiasmenya menular seolah aku berada di satu kapal yang sama dengannya. Banyak kisah-kisah menarik yang ia ceritakan di keseharian dan masa lalunya. Tepat jam sebelas malam, sampailah wanita ini pada titik moksanya dengan tiba-tiba. Bahkan cerita terakhir mengenai burung kakatuanya yang lepas belum sempat ia selesaikan. Terpaksa aku harus meninggalkan Amigos tanpa mengetahui namanya—pun burung kakatua itu akan kembali lagi atau tidak.\n\nIni hari terakhirku di Sulung. Aku harus berlayar kembali ke Blok belakang untuk mengakhiri misi. Aku tak bertemu dengan Anneli Marjatta. Motif pribadiku terpaksa gagal karena akupun tak tahu seperti apa wujud idolaku ini, aku hanya mendengar dari gossip kawasan saja. Semalam di Sulung memberi kesan baru padaku. Mungkin rekreasi ke kawasan ini tak seberkesan pertama kali kukesini. Kesan lama terbangun dalam bentuk sensasi-sensasi yang tak bisa kuungkapkan secara jelas. Yang jelas adalah kekecewaanku tak bisa bertemu dengan Anneli Marjatta. Tetapi hal itu ditukar dengan interaksiku dengan wanita asing kemarin.",
+    "28": "[painting of a palm tree against a blue sky with power lines]",
+    "29": "Dua belas jam diperjalanan, sampailah aku di dermaga tujuan\n\nSisa arak kemarin masih tersegel utuh. Aku sampai lupa bahwa aku memiliki serep miras diranselku.\n\nBersambung",
+    "30": "[painting of a person with short brown hair leaning on a table with a bottle in the background]\n\nLamunan Mabuk Phoebe"
+   }
+  },
+  "5": {
+   "language": "id",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is a self-published independent story booklet by Pirateans."
+   },
+   "topics": [
+    "Poetry & Lit"
+   ],
+   "vibes": [
+    "melancholy",
+    "dreamy"
+   ],
+   "origin": {
+    "publisher": "Pirateans",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "2024",
+    "evidence": [
+     "page 32: 'Pirateans, 2024'"
+    ]
+   },
+   "facts": [
+    "Page 32 states the work is titled 'Lamunan Mabuk Phoebe' and is published by Pirateans in 2024."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "31": "[abstract dark painted artwork with white texture and splatter]",
+    "32": "Lamunan Mabuk Phoebe adalah kumpulan kisah yang menceritakan tentang seorang perempuan bernama Phoebe yang menjadi salah satu kru dari kelompok perompak yang bertempat di Blok belakang. Phoebe mendapatkan wahyu dari lamunannya bahwa parasit tumbuh dalam tubuhnya yang mempersingkat waktu hidupnya. Phoebe memiliki adiksi berat terhadap alkohol seperti teman-teman kru lainnya layaknya perompak pada umumnya. Keyakinan Phoebe terhadap umurnya yang singkat dan adiksinya memunculkan gejala filosofis pada Phoebe yang berpengaruh pada kehidupan sehari-harinya.\n\nLamunan Mabuk Phoebe akan diisi dengan cerita sehari-hari Phoebe memaknai sisa-sisa hidupnya sebagai perompak sebelum akhirnya ia meninggal dunia karena parasit yang ia yakini tumbuh dalam tubuhnya.\n\nPirateans, 2024"
+   }
+  }
+ },
+ "synthesis": {
+  "is_zine": {
+   "verdict": "zine",
+   "reason": "It is an independently published small-press art and literature booklet containing illustrated story chapters."
+  },
+  "topics": [
+   "Poetry & Lit",
+   "Art & Comics"
+  ],
+  "vibes": [
+   "dreamy",
+   "melancholy",
+   "gritty"
+  ],
+  "origin": {
+   "publisher": "Pirateans",
+   "collective": "",
+   "city": "Bandung",
+   "country": "Indonesia",
+   "year": "2024"
+  },
+  "original_language": "id",
+  "description_en": "An illustrated literary zine following Phoebe, a pirate crew member who believes a parasite is shortening her life.",
+  "about_en": "Published in Bandung, Indonesia by Pirateans in 2024, this literary zine features illustrations and stories about a woman named Phoebe in the Back Block pirate crew. She contemplates her remaining days after believing a parasite is growing inside her.",
+  "description_original": "Sebuah zine sastra berilustrasi yang mengikuti kisah Phoebe, kru perompak yang percaya bahwa parasit mempersingkat hidupnya.",
+  "about_original": "Diterbitkan di Bandung, Indonesia oleh Pirateans pada tahun 2024, zine sastra ini berisi cerita dan ilustrasi tentang seorang perempuan bernama Phoebe dari kelompok perompak Blok belakang yang memaknai sisa hidupnya.",
+  "ungrounded_dropped": []
+ },
+ "translations": {
+  "en": {
+   "texts": {
+    "1": "[front cover, watercolor background]\nDRUNKEN\nDAYDREAMS\nOF PHOEBE\n\nPHOEBE • SAYHININI",
+    "2": "[inside cover, watercolor background with rotated text in top right]\nPirateans is a inter-disciplinary syndica\ndiscourses within an ecosystem partiall\nidentity of pirates becomes a primary pri\nrepresentation with the main idea of rad\n\nThe concept of 'piracy,' may aim t\nownership and distribution, poter\ndemocratization of information wit\nredefining traditional boundaries a\nenvironment for knowledge dissemina",
+    "3": "[top left, rotated text]\nte involved in archiving discourses, products, and\ny with the goal of knowledge reproduction. The\nnciple held by internal syndicates as an ideological\nical democracy (liberté, égalité, fraternité).\no disrupt conventional approaches to knowledge\nntially promoting open access, sharing, and\nnin an ecosystem. This approach might involve\nnd fostering a more collaborative and equitable\nation and reproduction.\n\nDaydreams\n\n[pink cursive]\nDrunken\n\nPhoebe",
+    "4": "[top left] Published in Bandung, Indonesia\nby Pirateans, 2024\n[top center] pirate\nans.\n[top right] pirateans.archive@gmail.com\n@pirateans\n\nchapter I\nchapter II\nchapter III\nchapter IV\nchapter V\n\n[bottom lines for Writer, Illustrator, Editorial]",
+    "5": "Daydreams\n\n[pink cursive]\nDrunken\n\nPhoebe\n\nraving\nmerchant of dreams\ncalico\nplague\nrecreation\n\n[bottom lines for Phoebe, Sayhinini, MGKR]",
+    "6": "Chapter I\nRaving\n\n[illustration of rain, fence, and abstract blue patterns]\n\nThe patter of raindrops grew louder from outside the room, seducing me to swim in endless delusions. The smoke of a cigarette filling this small space made my breath feel fresher. The room, noisy with the banter",
+    "7": "among the crew, felt like a harmonious rhythm. Added with the serving of coconut palm sap fermented alcohol that we bought from the Block in front, a sequence of pseudo-orchestration filling the chill of the night. While pouring a drink, I asked in a delusion;\n\nDo the crew feel the same fakeness?\n\n[drawing of four green bottles and two small glasses]",
+    "8": "This fakeness started when I got a divine whisper that a deadly parasite was growing inside my body, slowly eating away at my lifespan. My senses seemed to heighten because of that turbulence.\n\nI became able to dismantle the meanings scattered across this slum of mine. Suffering turned into joy; torture turned into a celebration; an emancipation of love decreed by the inevitability of fate!\n\nStacks of bottles on the front porch looked more beautiful. The bodies of the crew sprawled out dead drunk marked their achievement of moksa. The trash from leftover firewood became crusts of hope indicating the sediment of life in this place.\n\n[drawing of a green bottle lying down against a blue background]",
+    "9": "[drawing of green bottles and a blue background]\n\nA panorama of fakeness has been my daily view for the past three years stationed in this slum. If they feel what I feel, what kind of whispers do they hear?",
+    "10": "[drawing of two hands holding green bottles against a yellow background]\n\nChapter II\nMerchant of Dreams",
+    "11": "[drawing of two barrels on a wooden pallet against a blue background]\n\nThe crew were busy with physical labor draining the remnants of today's energy. Large drums were rolled to the side of the pier, about to be sent to the back Block warehouse for shared storage. The stuffiness of the night seemed to force us to move, even though we didn't enjoy resting either. Wiping sweat from our foreheads was done in unison after seeing the drums neatly arranged inside that dust-filled warehouse.\n\nNot long after, four bottles of imported wine that we bought from the outside area were brought out. I downed two shots of wine before rushing to the market to buy a pack of cigarettes and dinner. My energy was already drained a lot so I needed carbohydrates as a foundation for tonight\n\nThe location of the market wasn't far from my neighborhood, just passing two Blocks. However, I had to pass the merchants holding their nocturnal shindig at the corner of the alley. Four people gathered with their ever-worn sunglasses while crossing their legs over a table—a weird gang.",
+    "12": "\"Hey, Phoebe! What do you want?\" Greeted one of the merchants wearing a colorful ragged t-shirt. \"Heading out front to buy cigarettes, what's up?\" I answered while turning to look at them. \"I want some soda, can you pick some up for me?\" He chimed back. \"Sure, but I don't have money to pay for the soda you want.\" A fistful of coins was immediately handed over by him.\n\n\"What are you guys doing?\" I asked curiously.\n\n\"Consuming dreams.\" Replied the petite man with a smile.\n\n\"What does that mean?\"\n\n\"We are merchants of dreams, if our merchandise doesn't run out, well we finish it ourselves!\" Retorted the guy in the colorful ragged shirt, ended by the burst of laughter of the four merchants.\n\n[drawing of a person smoking a cigarette]",
+    "13": "[Drawing of a woman in profile in the rain]\n\nI immediately rushed to the market without paying attention to their words. Maybe I wasn't drunk enough to understand what they were saying.",
+    "14": "Chapter III Calico\n\n[Drawing of a woman smoking a cigarette]\n\n\"Look at that guy!\" Exclaimed one of my mates while pointing his index finger wrapped in a bandage.\n\nA strange youth was seen passing through the alley in front of our main base. The youth looked confident with his eccentric hairstyle.\n\n\"He must feel like he's the coolest in his hood\" Continued my mate while flicking his cigarette ash to the sides of the courtyard.\n\n\"What makes you sure?\"\n\n\"The color contrast in his hair pretty much reflects how arrogant that guy is.\"",
+    "15": "\"How can you judge someone's personality just from their hair color?\" I asked, filled with dissatisfaction.\n\n\"Of course you can. It might sound absurd to you, Phoebe. But believe that we can read someone from their clothing style\" He answered firmly.\n\nI propped up my chin. I couldn't accept that answer.\n\n\"Then, what reflects the girl in front of the porch?\" I pointed lewdly at the short-haired girl wearing slightly revealing clothes. \"Very easy. She's a rich kid from outside this area. She moved to the back Block for one reason or another. One thing for sure, she always feels lonely day in and day out\" He replied while pouring beer into both of our glasses.\n\nI got even more confused. That girl was right inside the mob of low-life pirates who always caused trouble every single day. It was very unlikely if she allied with a pirate group like that, I still didn't understand my mate's remark just now.\n\n\"You're raving, your accusation is very shallow.\" I retorted, a bit annoyed.\n\n\"Look at the shoes that girl is wearing. If her mates knew the price of the shoes she's wearing, they wouldn't accept that girl into their group.\" He replied in a bit of a whisper to me.\n\n\"How much do they cost anyway?\"\n\n\"Hmm, for a low-life pirate gang like them, that's enough to buy local front-area wine for four whole months\"\n\nThe beer in the glass I immediately downed to the last drop.",
+    "16": "Chapter IV\nA messy night.\n\nA row of green bottles neatly arranged in the middle of the ritual stage surrounded by drunken pirates.\n\nA noisy night.\n\nDigital music orchestration kept playing forcing people not to stop dancing until the point of their moksa.\n\nA crowded night.\n\nToo many circles, booze never ending; endless conversations and contagious disappointment sneaking into the heads of the people there.\n\n[Drawing of a woman resting her chin on her hand]",
+    "17": "Plague\n\nA lonely night.\n\nSome of my friends had already passed out, some others were still nowhere to be seen, I felt lonely.\n\nA seductive night.\n\nDrowsy eyes acting as a medium to convey an implicit message for people who caught the same libido signal.\n\nAn annoying night.\n\nI really wanted to choke the girl across from me with these two small hands of mine. She was seeking attention from everyone with her super clichéd dance.",
+    "18": "An emotional night.\n\nCrying spread across many spots spilling out lots of rotten anger flooding the silent space of this night.\n\nA night I don't want to remember.\n\nI sprained my ankle, my tears flowed heavily and uncontrollably. I leaned on someone I never liked; it made me feel comfortable.\n\n****\n\n\"Wake up, Phoebe. It's already ten in the morning\" I heard the faint voice of a man familiar to me.\n\nThe room felt stuffy filled with pirates still dead from last night's plague. I rummaged through my pants pocket to look for last night's leftover cigarettes—luckily still the same amount. At first I thought I reached my moksa point, damn it I still remembered all the events that happened at night.",
+    "19": "[drawing of a woman with bangs touching her lips against a blue background]",
+    "20": "[drawing of a woman wearing a hat against a red background]",
+    "21": "Chapter V Recreation\n\nToday I sailed to an area called Sulung to attend an inter-area outlaw conference. Headquartered in the Southern Continent, Sulung is filled with senior pirates from various regions from each of its continents. Our group's relationship is quite good with the merchants in Sulung. The abundance of folk entertainment, good weapon quality, and delicious food make us frequently establish ties with this area.\n\nSulung became my escape from the slum of the back Block. Every footprint in this area always leaves an unforgettable trace. I was trusted by the new captain to attend the meeting held. I also heard through the grapevine that Anneli Marjatta is presenting at the same conference; Captain Anneli Marjatta, the mastermind of the pirate group from the Northern Continent that I have idolized for a long time. She is one of the pirates whose name is fragrant due to her track record as a smart female captain. For this mission I have the opportunity to see her for the first time.",
+    "22": "[drawing of a seascape at sunset]",
+    "23": "Twelve hours on the road, I arrived at the destination pier.\n\nProvisions of three bottles of arrack only left one; the long journey made me ravenous. Drizzle fell from the skies wetting the pier ground filled with piles of drums. The scent of petrichor from the earth triggered many memories slipping through my head. Turns out not much has changed over the past year, patches of memories are still scattered in every same spot. I wasn't hoping for a new impression to appear on this visit. The feeling arising from this place was enough to soothe the feeling of disgust inside me toward the back Block.\n\nI immediately rushed to Amigos to rest—a simple bar I often occupied a year ago when I stayed temporarily in Sulung. Besides its champion vodka offerings, Amigos became the most calming place among all the others. I always sat in front of the balcony",
+    "24": "second floor while looking at the courtyard below which is always filled with esoteric painters. I saw a middle-aged woman wearing a tricorne hat sitting alone on the second-floor balcony. I was only three benches away from her. Her dull face didn't cover her extremely beautiful charm. A blank gaze while spinning a glass filled with whiskey diverted my attention from the painters in the courtyard.\n\nInstead of borrowing a lighter for the cigarette she was about to light, she sat right next to me—we were only a foot apart.\n\n\"What do you think they are painting?\" I asked the strange woman.\n\n\"They are painting sensations\" She answered\n\n\"If you could paint a sensation, what sensation would you paint?\"\n\n\"Nostalgia.\" She replied with a smile.\n\n[drawing of a woman drinking from a glass]",
+    "25": "[painting of a corner of a blue room with a dark floor and a black shape on the wall]\n\nThere is no one\nI try to turn to every side of the room,\nThere is no Anneli Marjatta\nThere is no strange woman I met at the bar yesterday\nNo one I know",
+    "26": "My time was taken up by a boring conference. Every argument in the symposium had to be recorded properly. The circulation of arguments spun from party to party to win what they wanted. I never liked outlaw forums like this, just filled with blabber wrapped in rhetoric—no point. I didn't really understand the discussions going on, the conversation was too roundabout; I didn't even understand head or tail of it. Luckily the voice recorder in my pocket was still active until the conference ended.\n\n昨天在Amigos的氛围仍然历历在目。与陌生女子的交谈比听一帮喝醉的海盗争论更有意义。我和那个女人聊了很久。尽管我们的年龄差距似乎很大，但她一点也没有表现出老顽固的样子；我和她聊天感觉很舒服。她请的威士忌增进了那天晚上的亲密感，直到我们沉浸在谈话中。\n\n[drawing of a person sitting with arms crossed, in blue and black outlines]",
+    "27": "[watercolor painting of a building with wires and windows]\n\nI was very happy when she told about her past when she hunted for her maiden treasure as a ship captain. Her enthusiasm was contagious as if I was on the same ship with her. Many interesting stories she told about her daily life and past. Exactly at eleven at night, this woman suddenly reached her moksa point. Even the last story about her escaped cockatoo she didn't get to finish. I was forced to leave Amigos without knowing her name—nor whether that cockatoo would return or not.\n\nThis is my last day in Sulung. I have to sail back to the back Block to end the mission. I didn't get to meet Anneli Marjatta. My personal motif was forced to fail because I didn't even know what my idol looked like, I only heard from regional gossip. Yesterday in Sulung left a new impression on me. Maybe recreation to this area isn't as memorable as the first time I came here. Old impressions built up in the form of sensations that I couldn't express clearly. What's clear is my disappointment of not being able to meet Anneli Marjatta. But it was traded with my interaction with the strange woman yesterday.",
+    "28": "[painting of a palm tree against a blue sky with power lines]",
+    "29": "Twelve hours on the road, I arrived at the destination pier\n\nThe leftover arrack from yesterday was still sealed intact. I almost forgot that I had a spare of booze in my backpack.\n\nTo be continued",
+    "30": "[painting of a person with short brown hair leaning on a table with a bottle in the background]\n\nDrunken Daydreams of Phoebe",
+    "31": "[abstract dark painted artwork with white texture and splatter]",
+    "32": "Drunken Daydreams of Phoebe is a collection of stories telling about a woman named Phoebe who becomes one of the crew of a pirate group based in the back Block. Phoebe gets a revelation from her daydreams that a parasite is growing inside her body that shortens her lifespan. Phoebe has a heavy addiction to alcohol like her other crewmates just like pirates in general. Phoebe's belief in her short lifespan and her addiction bring up philosophical symptoms in Phoebe that affect her daily life.\n\nDrunken Daydreams of Phoebe will be filled with Phoebe's daily stories of making meaning of the remnants of her life as a pirate before finally passing away because of the parasite she believes is growing inside her body.\n\nPirateans, 2024"
+   }
+  },
+  "es": {
+   "texts": {
+    "1": "[front cover, watercolor background]\nDEVANEOS\nBORRACHOS\nDE PHOEBE\n\nPHOEBE • SAYHININI",
+    "2": "[inside cover, watercolor background with rotated text in top right]\nPirateans is a inter-disciplinary syndica\ndiscourses within an ecosystem partiall\nidentity of pirates becomes a primary pri\nrepresentation with the main idea of rad\n\nThe concept of 'piracy,' may aim t\nownership and distribution, poter\ndemocratization of information wit\nredefining traditional boundaries a\nenvironment for knowledge dissemina",
+    "3": "[top left, rotated text]\nte involved in archiving discourses, products, and\ny with the goal of knowledge reproduction. The\nnciple held by internal syndicates as an ideological\nical democracy (liberté, égalité, fraternité).\no disrupt conventional approaches to knowledge\nntially promoting open access, sharing, and\nnin an ecosystem. This approach might involve\nnd fostering a more collaborative and equitable\nation and reproduction.\n\nDevaneos\n\n[pink cursive]\nBorrachos\n\nPhoebe",
+    "4": "[top left] Publicado en Bandung, Indonesia\npor Pirateans, 2024\n[top center] pirate\nans.\n[top right] pirateans.archive@gmail.com\n@pirateans\n\nchapter I\nchapter II\nchapter III\nchapter IV\nchapter V\n\n[bottom lines for Writer, Illustrator, Editorial]",
+    "5": "Devaneos\n\n[pink cursive]\nBorrachos\n\nPhoebe\n\ndelirando\nmercader de sueños\ncalicó\nplaga\nrecreación\n\n[bottom lines for Phoebe, Sayhinini, MGKR]",
+    "6": "Chapter I\nDelirando\n\n[illustration of rain, fence, and abstract blue patterns]\n\nEl repiqueteo de las gotas de lluvia se escuchaba cada vez más fuerte desde fuera de la habitación, seduciéndome a nadar en un delirio sin fin. El humo del cigarrillo que llenaba este pequeño espacio hacía que la respiración se sintiera más fresca. La habitación, ruidosa por las burlas",
+    "7": "entre la tripulación, parecía un ritmo armonioso. Sumado a la porción de alcohol fermentado de savia de palma de coco que compramos en el Bloque de en frente, una secuencia de pseudo-orquestación que llenaba el frío de la noche. Mientras servía un trago, pregunté en un delirio;\n\n¿La tripulación sentirá la misma falsedad?\n\n[drawing of four green bottles and two small glasses]",
+    "8": "Esta falsedad comenzó cuando recibí un susurro divino de que un parásito mortal crecía dentro de mi cuerpo, devorando lentamente mi tiempo de vida. Mis sentidos parecían agudizarse debido a esa turbulencia.\n\nMe volví capaz de desentrañar los significados esparcidos por este barrio pobre mío. El sufrimiento se convirtió en alegría; la tortura se convirtió en celebración; ¡una emancipación del amor decretada por la inevitabilidad del destino!\n\nLas pilas de botellas en el porche delantero se veían más hermosas. Los cuerpos de la tripulación tendidos y derrotados marcaban su logro del moksa. La basura de la leña sobrante se convirtió en costras de esperanza que indicaban el sedimento de vida en este lugar.\n\n[drawing of a green bottle lying down against a blue background]",
+    "9": "[drawing of green bottles and a blue background]\n\nUn panorama de falsedad ha sido mi vista diaria durante los últimos tres años apostada en este barrio pobre. Si ellos sienten lo que yo siento, ¿qué clase de susurros escuchan?",
+    "10": "[drawing of two hands holding green bottles against a yellow background]\n\nChapter II\nMercader de Sueños",
+    "11": "[drawing of two barrels on a wooden pallet against a blue background]\n\nLa tripulación estaba ocupada con el trabajo físico agotando los restos de energía de hoy. Unos tambores grandes rodaban hacia el lado del muelle para ser enviados al almacén del Bloque trasero como almacenamiento compartido. Lo sofocante de la noche parecía obligarnos a movernos aunque tampoco disfrutáramos descansar. Pasarse el sudor por la frente se hizo al unísono tras ver los tambores ordenados pulcramente dentro de ese almacén lleno de polvo.\n\nNo pasó mucho tiempo antes de que se desplegaran cuatro botellas de vino importado que compramos de la zona exterior. Me tomé dos caballitos de vino antes de apresurarme al mercado para comprar un paquete de cigarrillos y la cena. Mi energía ya estaba muy gastada así que necesitaba carbohidratos como base para esta noche\n\nLa ubicación del mercado no estaba lejos de mi barrio, solo cruzando dos Bloques. Sin embargo, tenía que pasar junto a los mercaderes que hacían su fiesta nocturna en la esquina del callejón. Cuatro tipos amontonados con sus gafas de sol siempre puestas mientras cruzaban las piernas sobre una mesa—una pandilla extraña.",
+    "12": "\"¡Ey, Phoebe! ¿Qué quieres?\" Saludó uno de los mercaderes con una camiseta rota y colorida. \"Al frente a comprar cigarros, ¿qué tal?\" Respondí mientras me giraba hacia ellos. \"Quiero un refresco, ¿me encargas uno?\" Contestó de vuelta. \"Sí, pero no tengo dinero para pagar el refresco que quieres.\" Un puñado de monedas me fue entregado directamente por él.\n\n\"¿Qué están haciendo?\" Pregunté curiosa.\n\n\"Consumiendo sueños.\" Respondió el hombre bajito con una sonrisa.\n\n\"¿Qué significa eso?\"\n\n\"¡Nosotros somos mercaderes de sueños, si nuestra mercancía no se acaba, pues nos la acabamos nosotros!\" Replicó el de la camisa rota y colorida, culminando con la risa estallada de los cuatro mercaderes.\n\n[drawing of a person smoking a cigarette]",
+    "13": "[Drawing of a woman in profile in the rain]\n\nMe apresuré directamente al mercado sin importarme sus palabras. Tal vez no estaba lo suficientemente borracha para entender lo que decían.",
+    "14": "Chapter III Calicó\n\n[Drawing of a woman smoking a cigarette]\n\n\"¡Mira a ese tipo!\" Exclamó uno de mis compañeros mientras señalaba con su dedo índice envuelto en una venda.\n\nSe veía a un joven desconocido pasar por el callejón frente a nuestra base principal. El joven se veía seguro de sí mismo con su aspecto capilar excéntrico.\n\n\"Seguro se cree el más guay de su vecindario\" Continuó mi compañero mientras sacudía la ceniza de su cigarro hacia los lados del patio.\n\n\"¿Qué te hace estar tan seguro?\"\n\n\"El contraste de colores en su cabello refleja bastante lo arrogante que es ese tipo.\"",
+    "15": "\"¿Cómo puedes juzgar la personalidad de alguien solo por el color de su cabello?\" Pregunté llena de insatisfacción.\n\n\"Claro que se puede. Puede sonar absurdo para ti, Phoebe. Pero créeme que podemos leer a alguien por su estilo de vestir\" Contestó con firmeza.\n\nApoyé la barbilla en mi mano. No aceptaba esa respuesta.\n\n\"Entonces, ¿qué refleja la chica que está frente al porche?\" Señalé de manera descarada a la chica de pelo corto con ropa un poco descubierta. \"Muy fácil. Es una niña de papá rica de fuera de esta zona. Se mudó al Bloque trasero por hache o por be. Lo que es seguro es que siempre se siente sola en su día a día\" Respondió mientras servía cerveza en nuestros dos vasos.\n\nMe puse más confundida. Esa chica estaba dentro de la multitud de piratas de poca monta que siempre armaban lío todos los días. Era muy improbable que se aliara con un grupo de piratas de ese tipo, todavía no entendía la ocurrencia de mi compañero de hace un rato.\n\n\"Estás delirando, tu acusación es muy superficial.\" Respondí un poco molesta.\n\n\"Mira los zapatos que lleva puestos esa chica. Si sus compañeros supieran el precio de los zapatos que usa, no la aceptarían en su grupo.\" Contestó susurrándome un poco.\n\n\"¿Pues cuánto cuestan?\"\n\n\"Hmm, para una banda de piratas de poca monta como ellos, eso alcanza para comprar vino local de la zona de enfrente durante cuatro meses enteros\"\n\nLa cerveza que estaba en el vaso me la tomé de un solo trago hasta el fondo.",
+    "16": "Chapter IV\nUna noche desastrosa.\n\nUna hilera de botellas verdes ordenadas pulcramente en medio del escenario ritual rodeado de piratas borrachos.\n\nUna noche ruidosa.\n\nLa orquestación de música digital seguía sonando obligando a la gente a no parar de bailar hasta el punto de su moksa.\n\nUna noche abarrotada.\n\nDemasiados círculos, el licor no se acababa; conversaciones sin fin y la decepción contagiosa colándose en las cabezas de la gente presente.\n\n[Drawing of a woman resting her chin on her hand]",
+    "17": "Plaga\n\nUna noche solitaria.\n\nAlgunos de mis amigos ya estaban tirados, otros todavía no se veían, me sentía sola.\n\nUna noche seductora.\n\nOjos cansados sirviendo de intermediarios para transmitir un mensaje implícito a las personas que captaban la misma señal de libido.\n\nUna noche fastidiosa.\n\nGanas enormes me daban de estrangular a la chica de enfrente con estas dos manitas mías. Buscaba llamar la atención de todos con su baile tan cliché.",
+    "18": "Una noche emocional.\n\nEl llanto se extendía por muchos puntos derramando un montón de ira podrida que inundaba el espacio silencioso de esta noche.\n\nUna noche que no quiero recordar.\n\nMe torcí el tobillo, mis lágrimas corrían copiosas e imparables. Me apoyé en alguien que nunca me ha gustado; eso me hizo sentir cómoda.\n\n****\n\n\"Despierta, Phoebe. Ya son las diez de la mañana\" Se escuchaba la voz vaga de un hombre que me era familiar.\n\nLa habitación se sentía sofocante llena de piratas que seguían muertos por la plaga de anoche. Busqué en el bolsillo de mi pantalón para encontrar los restos de cigarrillos de anoche—afortunadamente seguían con la misma cantidad. Al principio pensé que había alcanzado mi punto de moksa, maldita sea, todavía recordaba todos los eventos sucedidos por la noche.",
+    "19": "[drawing of a woman with bangs touching her lips against a blue background]",
+    "20": "[drawing of a woman wearing a hat against a red background]",
+    "21": "Chapter V Recreación\n\nHoy navegué hacia una zona llamada Sulung para asistir a una conferencia de bandidos inter-zonas. Con sede en el Continente Sur, Sulung está poblado por piratas sénior de diversas zonas de cada uno de sus continentes. La relación de nuestro grupo es bastante buena con los comerciantes de Sulung. La gran cantidad de entretenimiento popular, la buena calidad de las armas y la deliciosa comida hacen que frecuentemente establezcamos lazos con esta zona.\n\nSulung se convirtió en mi escape del suburbio del Bloque trasero. Cada pisada en esta zona siempre deja una huella que no puedo olvidar. Fui designada por el nuevo capitán para asistir a la reunión organizada. También escuché un rumor de que Anneli Marjatta presenta la misma conferencia; la Capitana Anneli Marjatta, la mente maestra del grupo de piratas del Continente Norte a quien he idolatrado desde hace mucho tiempo. Ella es una de las piratas cuyo nombre es célebre debido a su trayectoria como una capitana inteligente. Para esta misión tuve la oportunidad de verla por primera vez.",
+    "22": "[drawing of a seascape at sunset]",
+    "23": "Doce horas de viaje, llegué al muelle de destino.\n\nDe las provisiones de tres botellas de aguardiente solo quedaba una; el largo viaje hizo que perdiera la cabeza. La llovizna caía desde el cielo mojando la tierra del muelle llena de pilas de tambores. El olor a petricoro de la tierra evocaba muchos recuerdos entremezclados en la cabeza. Resulta que no mucho ha cambiado durante el último año, las manchas de recuerdos siguen esparcidas en cada punto idéntico. No esperaba que surgiera ninguna impresión nueva en esta visita. La sensación que brota de este lugar era suficiente para calmar el hastío que hay dentro de mí hacia el Bloque trasero.\n\nMe dirigí de inmediato a Amigos para descansar—un bar sencillo que solía frecuentar hace un año cuando me quedé temporalmente en Sulung. Además de su vodka de campeonato, Amigos se convirtió en el lugar más relajante entre todos los demás. Siempre me sentaba frente al balcón",
+    "24": "del segundo piso mientras miraba el patio de abajo que siempre está lleno de pintores esotéricos. Vi a una mujer de mediana edad con un sombrero bicornio sentada sola en el balcón del segundo piso. Estaba a solo tres bancas de distancia de ella. Su rostro marchito no ocultaba su encanto tan hermoso. Una mirada perdida mientras giraba un vaso lleno de whisky desvió mi atención de los pintores en el patio.\n\nEn lugar de pedir prestado un encendedor para el cigarrillo que estaba a punto de prender, se sentó justo a mi lado—estábamos a solo un pie de distancia.\n\n\"¿Qué crees que están pintando?\" Le pregunté a la mujer extraña.\n\n\"Están pintando sensaciones\" Respondió ella\n\n\"Si pudieras pintar una sensación, ¿qué sensación pintarías?\"\n\n\"Nostalgia.\" Respondió ella con una sonrisa.\n\n[drawing of a woman drinking from a glass]",
+    "25": "[painting of a corner of a blue room with a dark floor and a black shape on the wall]\n\nNo hay nadie\nIntento mirar hacia cada rincón de la habitación,\nNo hay ninguna Anneli Marjatta\nNo hay ninguna mujer extraña a la que conocí en el bar ayer\nNo hay nadie a quien conozca",
+    "26": "Mi tiempo fue consumido por una conferencia aburrida. Cada argumento en el simposio tenía que quedar registrado correctamente. La circulación de argumentos giraba de una parte a otra para ganar lo que querían. Nunca me han gustado los foros de bandidos como este, solo llenos de palabrería envuelta en retórica—sin ningún punto. No entendía muy bien las charlas que había, la conversación era demasiado rebuscada; ni siquiera entendía ni pies ni cabeza. Afortunadamente la grabadora de voz en mi bolsillo seguía activa hasta que terminó la conferencia.\n\nEl ambiente en Amigos ayer seguía rondando en mi cabeza. La conversación con la mujer extraña se sentía mucho más significativa que escuchar a la turba de piratas drogados discutiendo. Conversé bastante tiempo con esa mujer. Aunque nuestra diferencia de edad parecía ser bastante grande, ella no demostró la más mínima testarudez; me sentí cómoda conversando con ella. El trago de whisky que me invitó aumentó la complicidad de esa noche hasta que nos sumimos en la conversación.\n\n[drawing of a person sitting with arms crossed, in blue and black outlines]",
+    "27": "[watercolor painting of a building with wires and windows]\n\nMe alegró mucho cuando contó sobre su pasado cuando buscaba su primer tesoro como capitana de barco. Su entusiasmo era contagioso como si estuviera en el mismo barco que ella. Contó muchas historias interesantes sobre su vida diaria y su pasado. Exactamente a las once de la noche, esta mujer llegó a su punto de moksa de repente. Ni siquiera pudo terminar su última historia sobre su lora escapada. Me vi obligada a irme de Amigos sin saber su nombre—ni si esa lora volvería o no.\n\nEste es mi último día en Sulung. Tengo que navegar de regreso al Bloque trasero para terminar la misión. No me encontré con Anneli Marjatta. Mi propósito personal fracasó forzosamente porque ni siquiera sabía cómo era mi ídolo, solo lo había escuchado por los chismes de la zona. El día de ayer en Sulung me dejó una nueva impresión. Quizás la recreación en esta zona no sea tan memorable como la primera vez que vine. Las viejas impresiones se construyeron en forma de sensaciones que no puedo expresar con claridad. Lo evidente es mi decepción por no haberme podido encontrar con Anneli Marjatta. Pero eso se cambió por mi interacción con la mujer extraña de ayer.",
+    "28": "[painting of a palm tree against a blue sky with power lines]",
+    "29": "Doce horas de viaje, llegué al muelle de destino\n\nEl resto del aguardiente de ayer seguía sellado intacto. Casi olvidaba que tenía una reserva de alcohol en mi mochila.\n\nContinuará",
+    "30": "[painting of a person with short brown hair leaning on a table with a bottle in the background]\n\nDevaneos Borrachos de Phoebe",
+    "31": "[abstract dark painted artwork with white texture and splatter]",
+    "32": "Devaneos Borrachos de Phoebe es una colección de historias que relatan sobre una mujer llamada Phoebe que se convierte en tripulante de un grupo pirata ubicado en el Bloque trasero. Phoebe recibe la revelación a través de sus devaneos de que un parásito crece en su cuerpo acortando su tiempo de vida. Phoebe tiene una fuerte adicción al alcohol al igual que sus otros compañeros de tripulación como los piratas en general. La creencia de Phoebe en su corta vida y su adicción generan síntomas filosóficos en Phoebe que influyen en su vida diaria.\n\nDevaneos Borrachos de Phoebe estará lleno de las historias cotidianas de Phoebe dándole sentido a los restos de su vida como pirata antes de morir finalmente a causa del parásito que cree que crece en su cuerpo.\n\nPirateans, 2024"
+   }
+  },
+  "pt": {
+   "texts": {
+    "1": "[front cover, watercolor background]\nDEVANEIOS\nBÊBADOS\nDE PHOEBE\n\nPHOEBE • SAYHININI",
+    "2": "[inside cover, watercolor background with rotated text in top right]\nPirateans is a inter-disciplinary syndica\ndiscourses within an ecosystem partiall\nidentity of pirates becomes a primary pri\nrepresentation with the main idea of rad\n\nThe concept of 'piracy,' may aim t\nownership and distribution, poter\ndemocratization of information wit\nredefining traditional boundaries a\nenvironment for knowledge dissemina",
+    "3": "[top left, rotated text]\nte involved in archiving discourses, products, and\ny with the goal of knowledge reproduction. The\nnciple held by internal syndicates as an ideological\nical democracy (liberté, égalité, fraternité).\no disrupt conventional approaches to knowledge\nntially promoting open access, sharing, and\nnin an ecosystem. This approach might involve\nnd fostering a more collaborative and equitable\nation and reproduction.\n\nDevaneios\n\n[pink cursive]\nBêbados\n\nPhoebe",
+    "4": "[top left] Publicado em Bandung, Indonésia\npor Pirateans, 2024\n[top center] pirate\nans.\n[top right] pirateans.archive@gmail.com\n@pirateans\n\nchapter I\nchapter II\nchapter III\nchapter IV\nchapter V\n\n[bottom lines for Writer, Illustrator, Editorial]",
+    "5": "Devaneios\n\n[pink cursive]\nBêbados\n\nPhoebe\n\ndelirando\nmercador de sonhos\nchita\npraga\nrecreação\n\n[bottom lines for Phoebe, Sayhinini, MGKR]",
+    "6": "Chapter I\nDelirando\n\n[illustration of rain, fence, and abstract blue patterns]\n\nO som de pingos de chuva ficava cada vez mais forte do lado de fora da sala, me seduzindo a nadar em um devaneio sem fim. A fumaça de cigarro que enchia este pequeno espaço fazia a respiração parecer mais fresca. A sala, barulhenta com as provocações",
+    "7": "entre a tripulação, parecia um ritmo harmonioso. Adicionado ao lote de álcool fermentado de seiva de palmeira de coco que compramos no Bloco da frente, uma sequência de pseudo-orquestração que preenchia o frio da noite. Enquanto servia uma bebida, perguntei em um devaneio;\n\nSerá que a tripulação sente a mesma falsidade?\n\n[drawing of four green bottles and two small glasses]",
+    "8": "Essa falsidade começou quando recebi um sussurro divino de que um parasita mortal crescia dentro do meu corpo, desgastando lentamente meu tempo de vida. Meus sentidos pareciam se aguçar por causa dessa turbulência.\n\nTornei-me capaz de desvendar os significados espalhados por esta minha favela. O sofrimento virou alegria; a tortura virou celebração; uma emancipação do amor decretada pela inevitabilidade do destino!\n\nPulhas de garrafas no terraço da frente pareciam mais bonitas. Os corpos da tripulação estirados e desmaiados marcavam a conquista do moksa deles. O lixo de restos de lenha virou crostas de esperança que indicavam o sedimento de vida neste lugar.\n\n[drawing of a green bottle lying down against a blue background]",
+    "9": "[drawing of green bottles and a blue background]\n\nUm panorama de falsidade tem sido minha visão diária nos últimos três anos estacionada nesta favela. Se eles sentem o que eu sinto, que tipo de sussurros eles ouvem?",
+    "10": "[drawing of two hands holding green bottles against a yellow background]\n\nChapter II\nMercador de Sonhos",
+    "11": "[drawing of two barrels on a wooden pallet against a blue background]\n\nA tripulação estava ocupada com trabalho físico drenando os restos de energia de hoje. Tonéis grandes eram rolaram para a beira do cais para serem enviados ao armazém do Bloco de trás como armazenamento compartilhado. O abafamento da noite parecia nos forçar a nos mover, mesmo que curtir o descanso também não nos agradasse. Passar o suor na testa foi feito em uníssono depois de ver os tonéis arrumados direitinho dentro daquele armazém cheio de poeira.\n\nNão demorou muito para quatro garrafas de vinho importado que compramos da área externa serem abertas. Virei duas doses de vinho antes de correr para o mercado para comprar um maço de cigarros e o jantar. Minha energia já estava muito gasta, então eu precisava de carboidratos como base para esta noite\n\nA localização do mercado não era longe do meu bairro, bastava passar dois Blocos. Porém, eu tinha que passar pelos mercadores que faziam sua festa noturna na esquina do beco. Quatro pessoas amontoadas com seus óculos escuros sempre usados enquanto cruzavam as pernas em cima de uma mesa—uma gangue esquisita.",
+    "12": "\"Ei, Phoebe! O que você quer?\" Cumprimentou um dos mercadores com uma camisa rasgada colorida. \"Indo pra frente comprar cigarro, e aí?\" Respondi enquanto olhava para eles. \"Eu quero um refrigerante, pode trazer pra mim?\" Ele retrucou. \"Pode, mas eu não tenho dinheiro para pagar o refrigerante que você quer.\" Um punhado de moedas foi entregue diretamente por ele.\n\n\"O que vocês estão fazendo?\" Perguntei curiosa.\n\n\"Consumindo sonhos.\" Respondeu o homem franzino com um sorriso.\n\n\"O que isso quer dizer?\"\n\n\"Nós somos mercadores de sonhos, se a nossa mercadoria não acaba, bem, a gente acaba com ela!\" Retrucou o cara da camisa rasgada colorida, finalizado pela gargalhada dos quatro mercadores.\n\n[drawing of a person smoking a cigarette]",
+    "13": "[Drawing of a woman in profile in the rain]\n\nFui correndo direto para o mercado sem dar atenção à conversa deles. Talvez eu não estivesse bêbada o suficiente para entender o que eles diziam.",
+    "14": "Chapter III Chita\n\n[Drawing of a woman smoking a cigarette]\n\n\"Olha aquele cara!\" Exclamou um dos meus companheiros enquanto apontava seu dedo indicador enfaixado.\n\nUm jovem estranho foi visto passando pelo beco em frente à nossa base principal. O jovem parecia confiante com seu visual de cabelo excêntrico.\n\n\"Ele com certeza se acha o mais legal do bairro dele\" Continuou meu companheiro enquanto jogava cinza de cigarro para os lados do pátio.\n\n\"O que te faz ter certeza?\"\n\n\"O contraste de cores no cabelo dele reflete bem o quão arrogante esse cara é.\"",
+    "15": "\"Como você pode julgar a personalidade de alguém só pela cor do cabelo?\" Perguntei cheia de insatisfação.\n\n\"Claro que dá. Pode soar absurdo para você, Phoebe. Mas acredite que podemos ler alguém pelo estilo de se vestir\" Respondi ele firmemente.\n\nApoiei o queixo na mão. Não aceitei aquela resposta.\n\n\"Então, o que reflete a garota que está na frente do terraço?\" Apontei de forma obscena para a garota de cabelo curto com roupas um pouco à mostra. \"Muito fácil. Ela é filhinha de papai de fora desta área. Ela se mudou para o Bloco de trás por um motivo ou outro. O que é certo é que ela sempre se sente sozinha no dia a dia dela\" Respondeu ele enquanto despejava cerveja nos copos de nós dois.\n\nFiquei ainda mais confusa. Aquela garota estava no meio da multidão de piratas pés-de-chinelo que sempre arrumavam confusão todos os dias. Era muito improvável que ela se aliasse a um grupo pirata desse tipo, eu ainda não entendia o comentário do meu colega agora pouco.\n\n\"Você está delirando, sua acusação é muito rasa.\" Respondi um pouco irritada.\n\n\"Olha o sapato que aquela garota está usando. Se os colegas dela soubessem o preço do sapato que ela usa, eles não aceitariam essa garota no grupo deles.\" Respondeu ele falando baixinho para mim.\n\n\"Mas quanto custa?\"\n\n\"Hmm, para uma gangue de piratas pés-de-chinelo como eles, isso dá para comprar vinho local da área da frente por quatro meses inteiros\"\n\nA cerveja que estava no copo eu virei de uma vez até o fim.",
+    "16": "Chapter IV\nUma noite bagunçada.\n\nUma fileira de garrafas verdes organizadas bem no meio do palco ritual cercado por piratas bêbados.\n\nA noite barulhenta.\n\nA orquestração de música digital continuava tocando forçando as pessoas a não pararem de dançar até o ponto de seu moksa.\n\nA noite cheia.\n\nMuitos círculos, a bebida não acaba; conversas sem fim e a desilusão contagiosa esgueirando-se para a cabeça das pessoas presentes.\n\n[Drawing of a woman resting her chin on her hand]",
+    "17": "Praga\n\nA noite solitária.\n\nAlguns dos meus amigos já tinham desmaiado, outros ainda nem apareciam, eu me sentia sozinha.\n\nA noite sedutora.\n\nOlhos cansados servindo de intermediários para transmitir uma mensagem implícita para as pessoas que captavam o mesmo sinal de libido.\n\nA noite irritante.\n\nEu tinha uma vontade enorme de esganar a garota do outro lado com estas minhas mãozinhas. Ela chamava atenção de todo mundo com sua dança super clichê.",
+    "18": "Uma noite emocional.\n\nO choro se espalhava por vários pontos derramando muita raiva podre que inundava o espaço silencioso desta noite.\n\nUma noite que eu não quero lembrar.\n\nTorci o tornozelo, minhas lágrimas escorriam copiosas e incontroláveis. Eu me apoiei em alguém que eu nunca gostei; isso me fez sentir confortável.\n\n****\n\n\"Acorda, Phoebe. Já são dez da manhã\" Ouvi a voz fraca de um homem que me era familiar.\n\nO quarto parecia abafado, cheio de piratas ainda mortos por causa da praga de ontem à noite. Vasculhei o bolso da minha calça para procurar os restos de cigarrillos de ontem à noite—felizmente ainda na mesma quantidade. No começo achei que tinha atingido meu ponto de moksa, droga, eu ainda me lembrava de todos os eventos que aconteceram à noite.",
+    "19": "[drawing of a woman with bangs touching her lips against a blue background]",
+    "20": "[drawing of a woman wearing a hat against a red background]",
+    "21": "Chapter V Recreação\n\nHoje naveguei para uma área chamada Sulung para participar de uma conferência de foras-da-lei inter-áreas. Com sede no Continente Sul, Sulung é preenchido por piratas seniores de várias regiões de cada um de seus continentes. A relação do nosso grupo é muito boa com os comerciantes em Sulung. A abundância de entretenimento popular, a boa qualidade das armas e a comida deliciosa fazem com que frequentemente estabeleçamos laços com esta área.\n\nSulung se tornou minha fuga do Bloco de trás esfarrapado. Cada passo nesta área sempre deixa um rastro que não consigo esquecer. Fui encarregada pelo novo capitão de participar da reunião realizada. Também ouvi boatos de que Anneli Marjatta está apresentando a mesma conferência; Capitã Anneli Marjatta, a mente criativa do grupo de piratas do Continente Norte que eu idolatro há muito tempo. Ela é uma das piratas cujo nome é famoso devido ao seu histórico como uma capitã inteligente. Para esta missão tive a oportunidade de vê-la pela primeira vez.",
+    "22": "[drawing of a seascape at sunset]",
+    "23": "Doze horas de viagem, cheguei ao cais de destino.\n\nAs provisões de três garrafas de aguardente só tinham sobrado uma; a longa viagem me fez perder a cabeça. A garoa caía do céu molhando o chão do cais cheio de pilhas de tonéis. O cheiro de petricor da terra evocava muitas memórias perdidas na cabeça. Acontece que não muita coisa mudou no último ano, manchas de memórias ainda estão espalhadas em cada ponto igual. Eu não esperava que nenhuma nova impressão surgisse nesta visita. A sensação que brotava deste lugar já era suficiente para aliviar o sentimento de repulsa que havia dentro de mim em relação ao Bloco de trás.\n\nFui direto para o Amigos para descansar—um bar simples que eu costumava frequentar um ano atrás quando fiquei temporariamente em Sulung. Além de sua vodka campeã, o Amigos se tornou o lugar mais calmante entre todos os outros. Eu sempre sentava na frente da varanda",
+    "24": "do segundo andar enquanto olhava para o pátio de baixo que é sempre frequentado por pintores esotéricos. Vi uma figura de mulher de meia-idade usando um chapéu tricorne sentada sozinha na varanda do segundo andar. Eu estava a apenas três bancos de distância dela. Seu rosto sem brilho não escondia seu encanto lindíssimo. Um olhar vago enquanto girava um copo cheio de uísque desviou minha atenção dos pintores no pátio.\n\nEm vez de pedir um isqueiro emprestado para o cigarro que ela estava prestes a acender, ela sentou bem do meu lado—estávamos a apenas um pé de distância.\n\n\"O que você acha que eles estão pintando?\" Perguntei à mulher estranha.\n\n\"Eles estão pintando sensações\" Respondeu ela\n\n\"Se você pudesse pintar uma sensação, que sensação você pintaria?\"\n\n\"Nostalgia.\" Respondeu ela com um sorriso.\n\n[drawing of a woman drinking from a glass]",
+    "25": "[painting of a corner of a blue room with a dark floor and a black shape on the wall]\n\nNão há ninguém\nTento olhar para todos os lados da sala,\nNão há Anneli Marjatta\nNão há nenhuma mulher estranha que conheci no bar ontem\nNão há ninguém que eu conheça",
+    "26": "Meu tempo foi consumido por uma conferência chata. Cada argumento no simpósio tinha que ser registrado corretamente. A circulação de argumentos girava de uma parte para outra para ganhar o que queriam. Eu nunca gostei de fóruns de foras-da-lei como este, só cheios de falatório embrulhado em retórica—sem ponto nenhum. Eu não entendia muito bem as conversas que rolavam, a conversa era muito enrolada; eu nem entendia o começo nem o fim daquilo. Sorte que o gravador de voz no meu bolso ainda estava ligado até a conferência terminar.\n\nO clima no Amigos ontem ainda estava na minha mente. A conversa com a mulher estranha pareceu muito mais significativa do que ouvir a turba de piratas chapados discutindo. Conversei bastante com aquela mulher. Embora nossa diferença de idade parecesse ser bem grande, ela não demonstrou a menor prepotência; me senti confortável conversando com ela. O uísque que ela pagou aumentou a intimidade daquela noite até mergulharmos na conversa.\n\n[drawing of a person sitting with arms crossed, in blue and black outlines]",
+    "27": "[watercolor painting of a building with wires and windows]\n\nFiquei muito feliz quando ela contou sobre seu passado quando caçava seu tesouro de estreia como capitã de navio. O entusiasmo dela era contagiante como se eu estivesse no mesmo navio que ela. Muitas histórias interessantes ela contou sobre seu cotidiano e passado. Exatamente às onze da noite, essa mulher chegou ao seu ponto de moksa de repente. Nem mesmo a última história sobre sua cacatua que fugiu ela conseguiu terminar. Fui forçada a deixar o Amigos sem saber o nome dela—nem se aquela cacatua voltaria ou não.\n\nEste é meu último dia em Sulung. Tenho que velejar de volta para o Bloco de trás para encerrar a missão. Não encontrei Anneli Marjatta. Meu motivo pessoal foi forçado a falhar porque eu nem sabia como era meu ídolo, só ouvia falar pelos fofocos da região. Ontem em Sulung deixou uma nova impressão em mim. Talvez a recreação nesta área não seja tão marcante quanto a primeira vez que vim aqui. Antigas impressões se construíram na forma de sensações que não consigo expressar claramente. O que é claro é a minha decepção por não poder encontrar Anneli Marjatta. Mas isso foi trocado pela minha interação com a mulher estranha de ontem.",
+    "28": "[painting of a palm tree against a blue sky with power lines]",
+    "29": "Doce horas de viagem, cheguei ao cais de destino\n\nO resto da aguardente de ontem ainda estava lacrado inteiro. Quase esqueci que tinha uma reserva de bebida na minha mochila.\n\nContinua",
+    "30": "[painting of a person with short brown hair leaning on a table with a bottle in the background]\n\nDevaneios Bêbados de Phoebe",
+    "31": "[abstract dark painted artwork with white texture and splatter]",
+    "32": "Devaneios Bêbados de Phoebe é uma coleção de histórias que contam sobre uma mulher chamada Phoebe que se torna tripulante de um grupo pirata baseado no Bloco de trás. Phoebe recebe uma revelação de seus devaneios de que um parasita cresce em seu corpo encurtando seu tempo de vida. Phoebe tem um vício pesado em álcool como seus outros companheiros de tripulação, assim como os piratas em geral. A crença de Phoebe em sua vida curta e seu vício trazem sintomas filosóficos para Phoebe que afetam sua vida diária.\n\nDevaneios Bêbados de Phoebe será preenchido com as histórias diárias de Phoebe dando sentido aos restos de sua vida como pirata antes de finalmente falecer por causa do parasita que ela acredita crescer em seu corpo.\n\nPirateans, 2024"
+   }
+  },
+  "fr": {
+   "texts": {
+    "1": "[front cover, watercolor background]\nRÊVERIES\nÉBRIÉUSES\nDE PHOEBE\n\nPHOEBE • SAYHININI",
+    "2": "[inside cover, watercolor background with rotated text in top right]\nPirateans is a inter-disciplinary syndica\ndiscourses within an ecosystem partiall\nidentity of pirates becomes a primary pri\nrepresentation with the main idea of rad\n\nThe concept of 'piracy,' may aim t\nownership and distribution, poter\ndemocratization of information wit\nredefining traditional boundaries a\nenvironment for knowledge dissemina",
+    "3": "[top left, rotated text]\nte involved in archiving discourses, products, and\ny with the goal of knowledge reproduction. The\nnciple held by internal syndicates as an ideological\nical democracy (liberté, égalité, fraternité).\no disrupt conventional approaches to knowledge\nntially promoting open access, sharing, and\nnin an ecosystem. This approach might involve\nnd fostering a more collaborative and equitable\nation and reproduction.\n\nLamunan\n\n[pink cursive]\nMabuk\n\nPhoebe",
+    "4": "[top left] Publié à Bandung, en Indonésie\npar Pirateans, 2024\n[top center] pirate\nans.\n[top right] pirateans.archive@gmail.com\n@pirateans\n\nchapitre I\nchapitre II\nchapitre III\nchapitre IV\nchapitre V\n\n[bottom lines for Writer, Illustrator, Editorial]",
+    "5": "Rêveries\n\n[pink cursive]\nÉbriéeuses\n\nde Phoebe\n\ndélirer\nmarchand de rêves\ncalicot\npeste\nrécréation\n\n[bottom lines for Phoebe, Sayhinini, MGKR]",
+    "6": "Chapitre I\nDélirer\n\n[illustration of rain, fence, and abstract blue patterns]\n\nLe clapotis de la pluie se faisait de plus en plus fort en dehors de la pièce, me suppliant de nager dans un imaginaire sans fin. La fumée de cigarette qui emplissait cette petite pièce rendait l'air plus respirable. La pièce, rendue bruyante par les moqueries",
+    "7": "entre membres d'équipage, semblait former une mélodie harmonieuse. Accompagnée de cette liqueur fermentée de sève de coco qu'on a achetée au Bloc d'en face, une fausse orchestration enchaînée remplissait le froid de la nuit. Tout en versant à boire, je me demandais en pensée ;\n\nEst-ce que l'équipage ressent cette même fausseté ?\n\n[drawing of four green bottles and two small glasses]",
+    "8": "Cette fausseté a commencé quand j'ai reçu un chuchotement divin m'annonçant qu'un parasite mortel poussait en moi, rognant lentement mes jours. Mes sens semblaient s'être aiguisés à cause de cette turbulence.\n\nJe suis devenue capable de décoder les sens éparpillés dans ce quartier miteux. La souffrance s'est muée en liesse ; la torture en festival ; une émancipation amoureuse décrétée par l'inéluctabilité du destin !\n\nL'amoncellement de bouteilles sur le perron paraissait bien plus beau. Les corps des membres d'équipage étalés par terre témoignaient de leur atteinte de la moksa. Les restes de bois de chauffage formaient des croûtes d'espoir, témoignant du sédiment de vie en ces lieux.\n\n[drawing of a green bottle lying down against a blue background]",
+    "9": "[drawing of green bottles and a blue background]\n\nLe panorama de cette fausseté est mon décor quotidien depuis trois ans dans ce quartier crasseux. S'ils ressentaient ce que je ressens, quel genre de chuchotement entendent-ils ?",
+    "10": "[drawing of two hands holding green bottles against a yellow background]\n\nChapitre II\nLe marchand de rêves",
+    "11": "[drawing of two barrels on a wooden pallet against a blue background]\n\nL'équipage s'activait à des besognes éreintantes qui pompaient leurs dernières forces de la journée. De gros fûts roulaient sur les quais, prêts à être livrés à l'entrepôt du Bloc arrière pour stockage collectif. La lourdeur de la nuit semblait nous pousser à bouger, même si on ne prenait aucun plaisir à fainéanter. On essuya tous notre front d'un même geste en voyant les fûts bien alignés au fond de cet entrepôt plein de poussière.\n\nPeu après, on a sorti quatre bouteilles de vin importé achetées hors d'ici. J'ai calé deux shots de vin avant de détaler au marché pour choper un paquet de clopes et le dîner. J'avais cramé pas mal d'énergie, il me fallait des glucides comme base pour la nuit.\n\nLe marché n'était pas loin de chez moi, juste à traverser deux Blocs. Sauf qu'il fallait passer devant les marchands qui faisaient leur teuf au coin d'une ruelle. Une bande de quatre types avec leurs lunettes de soleil vissées sur le nez, assis les jambes croisées sur une table — de sacrés spécimens.",
+    "12": "\"Hé, Phoebe ! Tu cherches quoi ?\" lança l'un des marchands fringué avec un t-shirt miteux multicolore. \"Je vais au marché acheter des clopes, pourquoi ?\" j'ai répondu en me tournant vers eux. \"Je veux du soda, tu peux m'en prendre ?\" a-t-il répliqué. \"Ouais, mais j'ai pas un rond pour payer ton soda.\" Il m'a balancé une poignée de pièces direct.\n\n\"Qu'est-ce que vous foutez ?\" j'ai demandé, curieuse.\n\n\"On consomme du rêve,\" a répondu le petit bonhomme avec un sourire.\n\n\"C'est-à-dire ?\"\n\n\"On est des marchands de rêves, si notre marchandise ne se vend pas, bah on se la tape nous-mêmes !\" a balancé le type au t-shirt multicolore, suivi d'un éclat de rire général des quatre marchands.\n\n[drawing of a person smoking a cigarette]",
+    "13": "[Drawing of a woman in profile in the rain]\n\nJe me suis cavée direct au marché sans prêter attention à leurs boniments. J'étais peut-être pas assez bourrée pour percuter leur délire.",
+    "14": "Chapter III Kaliko\n\n[Drawing of a woman smoking a cigarette]\n\n\"Matez-moi ce gars !\" s'est écrié un de mes potes en pointant son index bardé de bandages.\n\nOn voyait un jeune inconnu traverser l'allée devant notre planque. Le mec avait l'air sûr de lui avec sa coupe de cheveux bien excentrique.\n\n\"Il doit se prendre pour le roi du monde dans son coin,\" a ajouté mon pote en secouant sa cendre sur le perron.\n\n\"Qu'est-ce qui te fait dire ça ?\"\n\n\"Le contraste de couleurs dans ses cheveux montre bien à quel point ce mec est arrogant.\"",
+    "15": "\"Comment tu peux juger la personnalité de quelqu'un rien qu'à sa tignasse ?\" j'ai demandé, saoulée.\n\n\"Fastoche. Ça a l'air con pour toi, Phoebe. Mais crois-moi, on peut lire quelqu'un à travers son style vestimentaire,\" a-t-il lâché d'un ton catégorique.\n\nJe me suis accoudée. Je gobais pas sa réponse.\n\n\"Du coup, ça reflète quoi la meuf sur le perron en face ?\" J'ai désigné d'un geste crade une fille aux cheveux courts sapée un peu trop légèrement. \"Trop simple. C'est une gamine de riche qui vient de l'extérieur. Elle a déménagé au Bloc arrière pour des raisons X ou Y. Ce qui est sûr, c'est qu'elle se fait chier grave tous les jours,\" a-t-il balancé en remplissant nos verres de bière.\n\nJ'étais encore plus perdue. Cette meuf traînait avec une clique de pirates minables qui foutaient la merde tous les jours. Impossible qu'elle s'acoquine avec des zozos pareils, je captais toujours pas la logique de mon pote.\n\n\"Tu délires grave, ton analyse est superficielle,\" j'ai rétorqué, agacée.\n\n\"Regarde ses pompes. Si les autres savaient le prix de ses chaussures, ils l'auraient jamais laissée traîner avec eux,\" a-t-il murmuré en se penchant vers moi.\n\n\"Elles coûtent combien ?\"\n\n\"Hmm, pour des pirates à la noix comme eux, de quoi se payer du pinard local du Bloc d'en face pendant quatre mois d'affilée.\"\n\nJ'ai calé d'un trait la bière qu'il me restait dans le verre.",
+    "16": "Chapitre IV\n\nUne nuit de bordel.\n\nDes rangées de bouteilles vertes alignées au milieu d'une scène de rituel cernée de pirates pétés.\n\nUne nuit de vacarme.\n\nUne musique électro en boucle qui force les gens à danser jusqu'à l'extase.\n\nUne nuit blindée.\n\nTrop de cercles, de la gnôle à gogo ; des discussions sans fin et un dégoût contagieux qui s'infiltre dans les têtes.\n\n[Drawing of a woman resting her chin on her hand]",
+    "17": "Peste\n\nUne nuit déserte.\n\nDes potes déjà out, d'autres introuvables, je me sens seule.\n\nUne nuit séduisante.\n\nDes regards vagues qui envoient des signaux aux assoiffés de cul.\n\nUne nuit reloue.\n\nCette meuf en face, j'aurais envie de l'étrangler avec mes petites mains. Elle essaie d'attirer l'œil avec sa danse ultra-clichée.",
+    "18": "Une nuit émotive.\n\nDes pleurs partout qui déversent une colère pourrie, inondant le silence de cette nuit.\n\nUne nuit à oublier.\n\nJe me suis foulé un truc, je chiale un max sans pouvoir m'arrêter. Je m'accoudoir sur quelqu'un que je ne peux pas piffer ; bizarrement, ça me réconforte.\n\n****\n\n\"Debout, Phoebe. Il est dix heures\" a fait une voix de mec que je connais bien.\n\nL'air était irrespirable, plein de pirates encore comateux suite à la cuite d'hier. J'ai fouillé mes poches pour choper un reste de clope d'hier — miracle, le compte y est. Je pensais avoir atteint la moksa, mais l'enfer, c'est que je me rappelle de tout ce qui s'est passé cette nuit-là.",
+    "19": "[drawing of a woman with bangs touching her lips against a blue background]",
+    "20": "[drawing of a woman wearing a hat against a red background]",
+    "21": "Chapitre V Récréation\n\nAujourd'hui, j'ai levé l'ancre vers un coin appelé Sulung pour mater un sommet de forbans interlope. Situé sur le Continent du Sud, Sulung regorge de vieux loups de mer de tous horizons. Notre bande est plutôt en bons termes avec les marchands de là-bas. Entre les fêtes foraines, le matos de guerre de compète et la bouffe de ouf, on trace souvent par là-bas.\n\nSulung, c'est mon échappatoire à ce Bloc arrière crasseux. Chaque pas dans ce bled me laisse une trace inoubliable. Le nouveau capitaine m'a mandatée pour aller à cette réunion. J'ai aussi ouï dire que la célèbre Anneli Marjatta y pointait son nez ; le Capitaine Anneli Marjatta, la terreur des pirates du Continent du Nord que j'idolâtre depuis gamine. C'est l'une des rares à avoir une réputation en or grâce à son brillant parcours de femme capitaine. Pour cette mission, j'allais enfin pouvoir la voir en vrai.",
+    "22": "[drawing of a seascape at sunset]",
+    "23": "Douze heures de traversée, et enfin arrivée au port.\n\nIl ne reste qu'une bouteille sur les trois de gnôle prévues ; la route m'a rendu dingo. Une petite bruine tombe du ciel et mouille les quais pleins de fûts empilés. L'odeur de petrichor réveille un tas de souvenirs qui trottent dans ma tête. En un an, rien n'a vraiment bougé, les souvenirs collent toujours aux mêmes endroits. Je n'attends pas de grands bouleversements pour ce pèlerinage. Ce que cet endroit dégage suffit à calmer la gerbe que me file le Bloc arrière.\n\nJe fonce direct au Amigos pour souffler — ce petit bar où je squattais il y a un an quand je résidais à Sulung. En plus d'avoir la meilleure vodka, l'Amigos est l'endroit le plus zen qui soit. Je m'installe toujours sur le balcon",
+    "24": "du deuxième pour mater la cour en bas squattée par des peintres perchés. Je repère une femme d'âge mûr avec un chapeau tricorne assise toute seule à une table du deuxième étage. Je suis à trois tables d'elle. Son visage fatigué n'enlève rien à sa beauté. Son regard dans le vide, tournoyant son verre de whisky, détourne mon attention des peintres en bas.\n\nPlutôt que de taxer un feu pour sa clope, elle vient s'asseoir direct à côté de moi — à peine un pied de distance.\n\n\"À ton avis, ils peignent quoi ?\" je demande à cette inconnue.\n\n\"Ils peignent des sensations,\" me répond-elle.\n\n\"Si tu devais peindre une sensation, tu peindrais quoi ?\"\n\n\"La nostalgie,\" lâche-t-elle avec un sourire.\n\n[drawing of a woman drinking from a glass]",
+    "25": "[painting of a corner of a blue room with a dark floor and a black shape on the wall]\n\nIl n'y a personne.\nJe regarde dans tous les coins,\nPas d'Anneli Marjatta.\nPas de femme inconnue vue au bar hier.\nPersonne que je connaisse.",
+    "26": "Mon temps a été bouffé par une conf de merde. Chaque argument du symposium doit être noté au cordeau. Ça brasse du vent d'un clan à l'autre pour imposer sa loi. J'ai jamais blairé ces assemblées de forbans, que du flan emballé dans de la rhétorique — zéro fond. Je pige que dalle aux discussions, ça tourne en rond, impossible de trouver la moindre logique. Heureusement que le dictaphone dans ma poche a tourné jusqu'à la fin.\n\nL'ambiance d'hier à l'Amigos me trotte encore dans la tête. Parler avec cette inconnue avait tellement plus de sens que d'écouter ces pirates défoncés s'embrouiller. On a taillé le bout de gras un bon moment. Malgré notre différence d'âge évidente, elle n'avait rien d'une vieille bique coincée ; c'était hyper agréable. La tournée de whisky qu'elle m'a offerte a scellé notre soirée jusqu'à ce qu'on se noie dans la tchatche.\n\n[drawing of a person sitting with arms crossed, in blue and black outlines]",
+    "27": "[watercolor painting of a building with wires and windows]\n\nJ'ai kiffé quand elle a raconté ses débuts à la recherche de son premier trésor en tant que capitaine. Son enthousiasme était communicatif, j'avais l'impression d'être sur le même navire. Elle a balancé plein d'anecdotes sur sa vie d'avant et d'aujourd'hui. Vers onze heures du soir, elle a décroché direct, plantée là en plein milieu de sa phrase. Elle n'a même pas fini son histoire sur son cacatois qui s'est barré. Obligée de quitter l'Amigos sans connaître son blase — ni savoir si ce p*tain de piaf est rentré.\n\nC'est mon dernier jour à Sulung. Fait le tour, faut que je retourne au Bloc arrière pour clore la mission. J'ai loupé Anneli Marjatta. Ma quête perso tombe à l'eau vu que je ne sais même pas à quoi ressemble mon idole, juste ouï-dire. Cette dernière soirée à Sulung m'a quand même marqué. Ce retour aux sources n'a pas eu la même saveur que la première fois. Ce vieux parfum est revenu sous forme d'impressions inénarrables. Le seul vrai seum, c'est d'avoir raté Anneli Marjatta. Mais bon, ça s'est compensé par ma rencontre avec cette nana hier.\n\n[painting of a palm tree against a blue sky with power lines]",
+    "28": "[painting of a palm tree against a blue sky with power lines]",
+    "29": "Douze heures de traversée, et enfin de retour au port.\n\nLa bouteille de gnôle d'hier est toujours fermée. J'avais totalement zappé qu'il m'en restait une planquée dans mon sac.\n\nÀ suivre",
+    "30": "[painting of a person with short brown hair leaning on a table with a bottle in the background]\n\nRêveries Ébriéeuses de Phoebe",
+    "31": "[abstract dark painted artwork with white texture and splatter]",
+    "32": "Rêveries Ébriéeuses de Phoebe est un recueil de récits contant la vie de Phoebe, membre d'équipage d'une bande de pirates basée dans le Bloc arrière. Phoebe a la révélation lors d'une divagation qu'un parasite pousse en elle et raccourcit ses jours. Comme la plupart des pirates, Phoebe est une grosse pochtronne accro à l'alcool. Sa certitude d'avoir un pied dans la tombe et son addiction la poussent dans des délires philosophiques qui impactent son quotidien.\n\nRêveries Ébriéeuses de Phoebe retrace son quotidien à savourer ses derniers instants de pirate avant de passer l'arme à gauche à cause de ce satané parasite.\n\nPirateans, 2024"
+   }
+  },
+  "de": {
+   "texts": {
+    "1": "[front cover, watercolor background]\nPHOEBES\nBTRUNKENE\nTAGTRÄUME\n\nPHOEBE • SAYHININI",
+    "2": "[inside cover, watercolor background with rotated text in top right]\nPirateans is a inter-disciplinary syndica\ndiscourses within an ecosystem partiall\nidentity of pirates becomes a primary pri\nrepresentation with the main idea of rad\n\nThe concept of 'piracy,' may aim t\nownership and distribution, poter\ndemocratization of information wit\nredefining traditional boundaries a\nenvironment for knowledge dissemina",
+    "3": "[top left, rotated text]\nte involved in archiving discourses, products, and\ny with the goal of knowledge reproduction. The\nnciple held by internal syndicates as an ideological\nical democracy (liberté, égalité, fraternité).\no disrupt conventional approaches to knowledge\nntially promoting open access, sharing, and\nnin an ecosystem. This approach might involve\nnd fostering a more collaborative and equitable\nation and reproduction.\n\nLamunan\n\n[pink cursive]\nMabuk\n\nPhoebe",
+    "4": "[top left] Veröffentlicht in Bandung, Indonesien\nvon Pirateans, 2024\n[top center] pirate\nans.\n[top right] pirateans.archive@gmail.com\n@pirateans\n\nkapitel I\nkapitel II\nkapitel III\nkapitel IV\nkapitel V\n\n[bottom lines for Writer, Illustrator, Editorial]",
+    "5": "Träumerei\n\n[pink cursive]\nBtrunken\n\nPhoebe\n\nfaseln\ntraumhändler\nkaliko\nseuche\nerholung\n\n[bottom lines for Phoebe, Sayhinini, MGKR]",
+    "6": "Kapitel I\nFaseln\n\n[illustration of rain, fence, and abstract blue patterns]\n\nDas Klatschen des Regens von draußen wurde immer lauter und verleitete mich dazu, in endlosen Fantasien zu schwimmen. Der Zigarettenrauch, der diesen kleinen Raum füllte, ließ das Atmen frischer wirken. Der Raum, der durch das Necken",
+    "7": "der Crewmitglieder untereinander so laut war, schien wie ein harmonischer Rhythmus zu klingen. Dazu der fermentierte Kokosnussschnaps, den wir vom Block drüben gekauft hatten – eine künstliche Orchestrierung gegen die Kälte der Nacht. Während ich einschenkte, fragte ich mich in Gedanken:\n\nFühlt der Rest der Crew dieselbe Künstlichkeit?\n\n[drawing of four green bottles and two small glasses]",
+    "8": "Diese Künstlichkeit fing an, als mir eine göttliche Eingebung flüsterte, dass ein tödlicher Parasit in meinem Körper wuchert und meine Lebenszeit langsam abträgt. Meine Sinne schienen durch diese Turbulenz geschärft.\n\nIch wurde fähig, die verstreuten Bedeutungen in dieser abgewohnten Gegend zu entschlüsseln. Das Leid verwandelte sich in Freude; die Quälerei in ein Fest; eine Liebesemipation, befohlen von der Unvermeidbarkeit des Schicksals!\n\nDie Flaschenstapel auf der Veranda sahen auf einmal viel schöner aus. Die da dahinvegetierenden Körper der Crew zeugten davon, dass sie die Moksha erreicht hatten. Der Müll aus verbranntem Holz wurde zu Hoffnungsresten, die von abgelagertem Leben an diesem Ort zeugten.\n\n[drawing of a green bottle lying down against a blue background]",
+    "9": "[drawing of green bottles and a blue background]\n\nDieses Panorama der Künstlichkeit ist seit drei Jahren mein täglicher Anblick in diesem Slum. Wenn sie fühlen, was ich fühle, was für ein Flüstern hören sie wohl?",
+    "10": "[drawing of two hands holding green bottles against a yellow background]\n\nKapitel II\nDer Traumhändler",
+    "11": "[drawing of two barrels on a wooden pallet against a blue background]\n\nDie Crew war mit körperlicher Arbeit beschäftigt, die ihre letzten Kräfte für heute aufbrauchte. Große Fässer wurden am Kai gerollt, um als Gemeinschaftslager ins Hinterblock-Lagerhaus geschickt zu werden. Die stickige Nacht schien uns anzutreiben, auch wenn wir am Faulenzen keinen Gefallen fanden. Wir wischten uns alle gleichzeitig den Schweiß von der Stirn, als die Fässer sauber im staubigen Lager aufgeschichtet waren.\n\nKurz darauf wurden vier Flaschen Importwein ausgepackt, die wir von außerhalb geholt hatten. Ich kippte zwei Kurze Wein runter, bevor ich zum Markt flitzte, um 'ne Schachtel Kippen und Abendessen zu holen. Meine Energie war im Eimer, ich brauchte Kohlenhydrate als Basis für die Nacht.\n\nDer Markt war nicht weit von meinem Viertel, nur zwei Blöcke weiter. Aber ich musste an den Händlern vorbei, die ihre nächtliche Sause an der Ecke machten. Eine Viererbande mit aufgesetzten Sonnenbrillen, die die Beine auf dem Tisch übereinandergeschlagen hatten – ein seltsamer Haufen.",
+    "12": "\"He, Phoebe! Was willst du?\" rief einer der Händler im bunten Fetzen-Shirt. \"Geh nach vorn Kippen holen, warum?\" antwortete ich und drehte mich um. \"Will 'ne Soda, kannst du was mitbringen?\" rief er zurück. \"Klar, aber ich hab kein Geld für deine Soda.\" Er warf mir sofort einen Haufen Münzen zu.\n\n\"Was treibt ihr da eigentlich?\" fragte ich neugierig.\n\n\"Wir konsumieren Träume,\" antwortete der kleine Kerl mit einem Lächeln.\n\n\"Wie meinst du das?\"\n\n\"Wir sind Traumhändler. Wenn unsere Ware nicht weggeht, verbrauchen wir sie eben selbst!\" schrie der Typ im bunten Fetzen-Shirt zurück, gefolgt vom schallenden Gelächter aller vier Händler.\n\n[drawing of a person smoking a cigarette]",
+    "13": "[Drawing of a woman in profile in the rain]\n\nIch bin direkt zum Markt gedüst, ohne auf ihr Gelaber zu achten. Vielleicht war ich noch nicht besoffen genug, um ihren Scheiß zu checken.",
+    "14": "Chapter III Kaliko\n\n[Drawing of a woman smoking a cigarette]\n\n\"Sieh dir den Typen an!\" rief einer meiner Kumpels und zeigte mit seinem bandagierten Zeigefinger.\n\nEin fremder Typ lief an unserem Hauptquartier vorbei. Er wirkte ziemlich von sich überzeugt mit seiner schrägen Frisur.\n\n\"Fühlt sich bestimmt wie der Coolste hier in der Gegend,\" fügte mein Kumpel hinzu und schnippelte seine Asche auf den Boden.\n\n\"Was macht dich so sicher?\"\n\n\"Die Kontrastfarben in seinen Haaren spiegeln genau wider, wie arrogant der Typ ist.\"",
+    "15": "\"Wie zur Hölle kannst du jemandes Charakter nur an seiner Haarfarbe ablesen?\" fragte ich unzufrieden.\n\n\"Klar geht das. Klingt für dich vielleicht absurd, Phoebe. Aber glaub mir, man kann jemanden an seinem Kleidungsstil ablesen,\" antwortete er bestimmt.\n\nIch stützte mein Kinn auf. Ich gab mich mit der Antwort nicht zufrieden.\n\n\"Was spiegelt dann das Mädchen da vorne auf der Veranda wider?\" Ich zeigte obszön auf ein Mädchen mit Kurzhaarschnitt und knappen Klamotten. \"Total easy. Ist 'n Rich-Kid von außerhalb. Aus dem und dem Grund in den hinteren Block gezogen. Eins ist sicher: Sie fühlt sich hier jeden Tag einsam,\" haute er raus und goss Bier in unsere Gläser.\n\nIch wurde noch verwirrter. Das Mädchen hing in einer Meute kleiner Piraten rum, die jeden Tag nur Scheiße bauten. Es ergab keinen Sinn, dass sie sich mit solchen Leuten verbündete, und ich verstand das Geschwätz meines Kumpels immer noch nicht.\n\n\"Du faselst, deine Anschuldigung ist total flach,\" meinte ich leicht genervt.\n\n\"Sieh dir ihre Schuhe an. Wenn ihre Kumpels wüssten, was die gekostet haben, würden sie sie nie in ihrer Crew aufnehmen,\" zischte er mir leise zu.\n\n\"Was kosten die denn?\"\n\n\"Hmm, für so ein paar Kleinkriminiöse wie die reicht das, um vier Monate lang den billigen Fusel von vorne zu saufen.\"\n\nIch kippte das Bier in meinem Glas in einem Zug runter.",
+    "16": "Kapitel IV\n\nEine Chaotische Nacht.\n\nReihen grüner Flaschen aufgereiht inmitten einer Ritualbühne, umgeben von besoffenen Piraten.\n\nEine laute Nacht.\n\nDigitale Mucke läuft in der Dauerschleife und zwingt die Leute zum Tanzen bis zur Ekstase.\n\nEine volle Nacht.\n\nZu viele Kreise, Schnaps ohne Ende; endlose Gespräche und enttäuschte Seuchen schleichen sich in die Köpfe der Anwesenden.\n\n[Drawing of a woman resting her chin on her hand]",
+    "17": "Seuche\n\nEine einsame Nacht.\n\nEin paar Kumpels liegen schon flach, andere sind nirgends zu sehen, ich fühle mich allein.\n\nEine verlockende Nacht.\n\nTrübe Augen als Vermittler für versteckte Botschaften an alle, die dieselben Libido-Signale empfangen.\n\nEine nervige Nacht.\n\nDas Mädchen von drüben würde ich am liebsten mit meinen kleinen Händen erwürgen. Sie sucht mit ihrem ultra-klischeehaften Tanz nur Aufmerksamkeit.",
+    "18": "Eine emotionale Nacht.\n\nTränen fließen überall und schwemmen die verfaulte Wut weg, die die Stille dieser Nacht überflutet.\n\nEine Nacht, die ich lieber vergessen würde.\n\nIch habe mich verknackst, heule unaufhaltsam. Ich lehne mich an jemanden an, den ich sonst nie leiden kann; das tut gut.\n\n****\n\n\"Aufstehen, Phoebe. Es ist schon zehn Uhr morgens,\" hörte ich eine vertraute Männerstimme aus dem Halbschlaf.\n\nDer Raum roch stickig nach Piraten, die von der Seuche gestern immer noch weggeblasen waren. Ich kramte in meiner Hosentasche nach der gestrigen Rest-Kippe – glücklicherweise noch dieselbe Menge. Dachte erst, ich hätte die Moksha erreicht, aber scheiße, ich kann mich noch an jede einzelne Scheiße von gestern Nacht erinnern.",
+    "19": "[drawing of a woman with bangs touching her lips against a blue background]",
+    "20": "[drawing of a woman wearing a hat against a red background]",
+    "21": "Kapitel V Erholung\n\nHeute bin ich zu einer Gegend namens Sulung gesegelt, um an einer interregionalen Halunkenkonferenz teilzunehmen. Im Südkontinent gelegen, treiben sich in Sulung Senioren-Piraten aus allen möglichen Ecken und Kontinenten rum. Die Verbindung unserer Crew zu den Händlern in Sulung ist ziemlich gut. Viele Volksbelustigungen, top Waffen und geiles Essen sorgen dafür, dass wir oft Geschäfte mit denen machen.\n\nSulung ist mein Fluchtort aus dem abgefuckten Hinterblock. Jeder Schritt hier hinterlässt Spuren, die ich nie vergesse. Der neue Kapitän hat mir vertraut, mich zu diesem Treffen zu schicken. Ich hab auch ein Vöglein brummen hören, dass Anneli Marjatta bei derselben Konferenz aufschlägt; Kapitän Anneli Marjatta, die Oberverbrecherin der Nordkontinent-Piraten, die ich schon ewig anhimmele. Sie ist eine Legende unter den Piratenkapitänen, berühmt für ihren brillanten Verstand als weiblicher Kapitän. Für diese Mission kriege ich endlich die Chance, sie live zu sehen.",
+    "22": "[drawing of a seascape at sunset]",
+    "23": "Zwölf Stunden Fahrt, und ich bin am Zielhafen angekommen.\n\nVon den drei Schnapsflaschen ist nur noch eine übrig; die Reise hat mich durchgedreht. Nieselregen fällt vom Himmel und tränkt den Kai, der voll mit gestapelten Fässern ist. Der Petrichor-Geruch der Erde weckt jede Menge Erinnerungen in meinem Kopf. Seit dem letzten Jahr hat sich nicht viel geändert, die Erinnerungsflecken hängen noch an denselben Orten. Ich erwarte keine neuen Vibes bei diesem Besuch. Das Gefühl hier reicht völlig aus, um meinen Ekel vor dem Hinterblock zu kühlen.\n\nIch rannte direkt ins Amigos, um zu chillen – die einfache Bar, in der ich vor einem Jahr oft war, als ich temporär in Sulung wohnte. Neben dem geilen Wodka ist das Amigos der entspannteste Ort überhaupt. Ich sitze immer vorn auf dem Balkon",
+    "24": "im zweiten Stock und glotze auf den Hof runter, wo immer esoterische Maler hocken. Ich sehe eine Frau mittleren Alters mit einem Dreispitz ganz allein im zweiten Stock sitzen. Ich bin nur drei Stühle von ihr entfernt. Ihr verbrauchtes Gesicht tut ihrer Schönheit keinen Abbruch. Ihr leerer Blick, während sie ihr Whiskyglas kreisen lässt, lenkt mich von den Malern im Hof ab.\n\nStatt nach Feuer für ihre Zigarette zu fragen, setzt sie sich direkt neben mich – nur einen Fuß Abstand.\n\n\"Was malen die da wohl gerade?\" frage ich die Fremde.\n\n\"Sie malen Empfindungen,\" antwortet sie.\n\n\"Wenn du Empfindungen malen könntest, welche wäre das?\"\n\n\"Nostalgie,\" erwidert sie mit einem Lächeln.\n\n[drawing of a woman drinking from a glass]",
+    "25": "[painting of a corner of a blue room with a dark floor and a black shape on the wall]\n\nNiemand da.\nIch gucke in jede Ecke,\nKeine Anneli Marjatta.\nKeine fremde Frau aus der Bar gestern.\nNiemand, den ich kenne.",
+    "26": "Meine Zeit wurde von einer langweiligen Konferenz gefressen. Jedes Argument im Symposium muss penibel mitgeschrieben werden. Das Gelaber dreht sich im Kreis, nur um zu gewinnen. Ich mochte diese Halunkentreffen noch nie, nur leeres Gerede in Rhetorik verpackt – null Punkt. Ich checke die Diskussionen nicht mal richtig, alles dreht sich im Kreis; ich blicke weder durch noch weiß ich, wo es herkommt. Zum Glück läuft der Rekorder in meiner Tasche bis zum bitteren Ende.\n\nDie Stimmung von gestern im Amigos hängt mir immer noch nach. Das Gespräch mit der Fremden fühlte sich tausendmal sinnvoller an als das Gejammer von vollen Piraten. Wir haben ziemlich lange gequatscht. Obwohl unser Altersunterschied wohl ziemlich krass ist, hat sie null arroganten Stock im Arsch; es war einfach angenehm. Die ausgegebene Whisky-Runde hat die Vertrautheit an dem Abend noch verstärkt, bis wir uns im Gespräch verloren haben.\n\n[drawing of a person sitting with arms crossed, in blue and black outlines]",
+    "27": "[watercolor painting of a building with wires and windows]\n\nIch fand es so geil, als sie aus ihrer Vergangenheit erzählte, als sie als Schiffskapitänin auf Schatzsuche ging. Ihre Begeisterung steckte mich an, als wäre ich auf demselben Kahn. Sie hat so viele geile Storys über ihr Leben erzählt. Pünktlich um elf Uhr abends schaltete die Frau plötzlich ab. Sogar ihre letzte Geschichte über ihren entflogenen Kakadu konnte sie nicht mehr beenden. Ich musste das Amigos wohl oder übel verlassen, ohne ihren Namen zu wissen – oder ob dieser blöde Vogel überhaupt zurückkehrt.\n\nDas ist mein letzter Tag in Sulung. Ich muss zurück in den Hinterblock, um die Mission zu beenden. Anneli Marjatta habe ich nicht getroffen. Meine private Mission ist ein Fail, weil ich mein Idol gar nicht erst zu Gesicht bekam, alles nur Gerüchte. Der Tag in Sulung hinterlässt neue Eindrücke. Vielleicht war diese Auszeit gar nicht so krass wie beim ersten Mal. Die alten Vibes kommen hoch in Form von Gefühlen, die ich nicht mal richtig greifen kann. Klar ist nur meine Enttäuschung, Anneli Marjatta verpasst zu haben. Aber das wurde durch die Interaktion mit der Fremden gestern wieder wettgemacht.\n\n[painting of a palm tree against a blue sky with power lines]",
+    "28": "[painting of a palm tree against a blue sky with power lines]",
+    "29": "Zwölf Stunden Fahrt, und ich bin am Zielhafen angekommen.\n\nDer Rest-Schnaps von gestern ist noch original versiegelt. Hätte fast vergessen, dass ich noch Ersatz-Alk im Rucksack habe.\n\nFortsetzung folgt",
+    "30": "[painting of a person with short brown hair leaning on a table with a bottle in the background]\n\nPhoebes Btrunkene Tagträume",
+    "31": "[abstract dark painted artwork with white texture and splatter]",
+    "32": "Phoebes Btrunkene Tagträume ist eine Sammlung von Geschichten über ein Mädchen namens Phoebe, die zur Crew einer Piratenbande im hinteren Block gehört. Phoebe erfährt durch eine Tagtraum-Erleuchtung, dass in ihr ein Parasit wuchert, der ihre Lebenszeit verkürzt. Wie die meisten Piraten hat Phoebe eine schwere Alkoholsucht, genau wie ihre Crew-Kollegen. Phoebes Glaube an ihre kurze Lebensspanne und ihre Sucht lösen philosophische Macken bei ihr aus, die ihren Alltag prägen.\n\nPhoebes Btrunkene Tagträume füllt sich mit den alltäglichen Geschichten, wie Phoebe den Rest ihres Lebens als Piratin genießt, bevor sie schließlich an dem Parasiten abkratzt, von dem sie glaubt, dass er in ihr wächst.\n\nPirateans, 2024"
+   }
+  },
+  "it": {
+   "texts": {
+    "1": "[front cover, watercolor background]\n I SOGNI\nUBRIACHI\nDI PHOEBE\n\nPHOEBE • SAYHININI",
+    "2": "[inside cover, watercolor background with rotated text in top right]\nPirateans is a inter-disciplinary syndica\ndiscourses within an ecosystem partiall\nidentity of pirates becomes a primary pri\nrepresentation with the main idea of rad\n\nThe concept of 'piracy,' may aim t\nownership and distribution, poter\ndemocratization of information wit\nredefining traditional boundaries a\nenvironment for knowledge dissemina",
+    "3": "[top left, rotated text]\nte involved in archiving discourses, products, and\ny with the goal of knowledge reproduction. The\nnciple held by internal syndicates as an ideological\nical democracy (liberté, égalité, fraternité).\no disrupt conventional approaches to knowledge\nntially promoting open access, sharing, and\nnin an ecosystem. This approach might involve\nnd fostering a more collaborative and equitable\nation and reproduction.\n\nLamunan\n\n[pink cursive]\nMabuk\n\nPhoebe",
+    "4": "[top left] Pubblicato a Bandung, Indonesia\nda Pirateans, 2024\n[top center] pirate\nans.\n[top right] pirateans.archive@gmail.com\n@pirateans\n\ncapitolo I\ncapitolo II\ncapitolo III\ncapitolo IV\ncapitolo V\n\n[bottom lines for Writer, Illustrator, Editorial]",
+    "5": "Sogni\n\n[pink cursive]\nUbriachi\n\ndi Phoebe\n\ndelirare\nmercante di sogni\ncalicò\npeste\nricreazione\n\n[bottom lines for Phoebe, Sayhinini, MGKR]",
+    "6": "Capitolo I\nDelirare\n\n[illustration of rain, fence, and abstract blue patterns]\n\nIl ticchettio della pioggia si faceva sempre più forte da fuori, quasi a invitarmi a nuotare in un'immaginazione senza fine. Il fumo di sigaretta che riempiva questa stanzetta rendeva l'aria più fresca. La stanza, resa rumorosa dalle prese per il culo",
+    "7": "tra i membri della ciurma, sembrava quasi formare una melodia armoniosa. In più, la bevanda fermentata a base di linfa di cocco che abbiamo comprato al Blocco davanti, una falsa orchestrazione che riempiva il freddo della notte. Mentre versavo da bere, mi sono chiesta tra me e me:\n\nAnche gli altri provano questa stessa finzione?\n\n[drawing of four green bottles and two small glasses]",
+    "8": "Questa finzione è iniziata quando ho ricevuto una sorta di rivelazione divina: un parassita mortale stava crescendo nel mio corpo, rosicchiando lentamente il mio tempo rimasto. I miei sensi sembravano essersi amplificati a causa di questa turbolenza.\n\nSono diventata capace di decifrare i significati sparsi in questo mio quartiere di merda. La sofferenza si è trasformata in gioia; la tortura in festa; una liberazione d'amore decretata dall'inevitabilità del destino!\n\nTorsoli di bottiglie sul terrazzo sembravano ancora più belli. I corpi della ciurma sdraiati a terra indicavano che avevano raggiunto il moksa. I resti di legno bruciato diventavano croste di speranza, segno che c'era ancora un po' di vita in questo posto.\n\n[drawing of a green bottle lying down against a blue background]",
+    "9": "[drawing of green bottles and a blue background]\n\nIl panorama di questa finzione è il mio spettacolo quotidiano da tre anni in questo postaccio. Se sentissero quello che sento io, che tipo di sussurri ascolterebbero?",
+    "10": "[drawing of two hands holding green bottles against a yellow background]\n\nCapitolo II\nIl Mercante di Sogni",
+    "11": "[drawing of two barrels on a wooden pallet against a blue background]\n\nL'equipaggio era impegnato in lavori di fatica che prosciugavano le ultime energie della giornata. Grossi barili rotolavano ai lati del molo, pronti per essere spediti al magazzino del Blocco posteriore come deposito comune. La calura della notte sembrava costringerci a muoverci, anche se non ce ne fregava un cazzo di oziare. Ci siamo asciugati tutti il sudore dalla fronte in contemporanea quando abbiamo visto i barili ben impilati nel magazzino pieno di polvere.\n\nPoco dopo, sono spuntate quattro bottiglie di vino importato che avevamo comprato fuori zona. Mi sono scolata due shottini di vino prima di correre al mercato a prendere un pacchetto di sigarette e la cena. Avevo bruciato un sacco di energie, quindi mi servivano carboidrati come base per la nottata.\n\nIl mercato non era lontano da casa mia, bastava attraversare due Blocchi. Però dovevo passare davanti ai mercanti che facevano festa all'angolo del vicolo. Quattro tipi radunati con gli occhiali da sole perennemente incollati in faccia, seduti con le gambe incrociate su un tavolo — una combriccola strana.",
+    "12": "\"Ehi, Phoebe! Che ti serve?\" ha salutato uno dei mercanti con una maglietta sbrindellata e colorata. \"Vado a prendere le sigarette, perché?\" ho risposto girandomi verso di loro. \"Voglio una soda, me la prendi?\" ha ribattuto. \"Ci sta, ma non ho soldi per pagare la tua soda.\" Mi ha tirato una manciata di monete al volo.\n\n\"Che cazzo state a fa'?\" ho chiesto curiosa.\n\n\"Consumiamo sogni.\" ha risposto il tipo basso con un sorriso.\n\n\"Che significa?\"\n\n\"Siamo mercanti di sogni, se la nostra merce non finisce, ce la finiamo noi!\" ha risposto quello con la maglia colorata, seguito dalle risate sguaiate di tutti e quattro.\n\n[drawing of a person smoking a cigarette]",
+    "13": "[Drawing of a woman in profile in the rain]\n\nMe la sono svignata subito al mercato senza calcolare i loro discorsi. Forse non ero ancora abbastanza ubriaca per capire le loro cazzate.",
+    "14": "Chapter III Kaliko\n\n[Drawing of a woman smoking a cigarette]\n\n\"Guarda quello!\" ha esclamato un mio socio indicando con il dito fasciato da una benda.\n\nSi vedeva un tizio sconosciuto che passava lungo il corridoio davanti al nostro covo. Il tizio sembrava parecchio pieno di sé con quel look di capelli stravagante.\n\n\"Sicuro si sente il più figo del quartiere,\" ha continuato il mio socio scrollando la cenere della sigaretta sul pavimento.\n\n\"Che te lo fa dire?\"\n\n\"Il contrasto di colori nei suoi capelli riflette perfettamente quanto sia presuntuoso quel tipo.\"",
+    "15": "\"E tu come cazzo fai a giudicare la personalità di uno solo dal colore dei capelli?\" ho chiesto io, scocciata.\n\n\"Certo che si può. Ti sembrerà una stronzata, Phoebe. Però credimi che si può leggere una persona dallo stile di vestiti che si mette,\" ha risposto con fermezza.\n\nMi sono appoggiata il mento sulla mano. Non accettavo quella risposta.\n\n\"E allora, cosa riflette la tipa lì davanti al terrazzo?\" Ho indicato in modo maleducato una ragazza con i capelli corti e vestita un po' scarna. \"Facilissimo. È una figlia di papà venuta da fuori. È venuta ad abitare nel Blocco posteriore per un motivo o per l'altro. Di sicuro, si sente sola tutti i giorni,\" ha risposto versando la birra nei nostri bicchieri.\n\nEro sempre più confusa. Quella ragazza stava in mezzo a una banda di pirati di quartiere che combinavano guai ogni giorno. Era impossibile che facesse combriccola con dei pirati del genere, continuavo a non capire il ragionamento del mio socio.\n\n\"Stai delirando, la tua accusa è superficiale,\" ho ribattuto un po' acida.\n\n\"Guarda le scarpe che si porta. Se i suoi soci sapessero quanto costano, non l'accetterebbero mai nel gruppo,\" mi ha sussurrato sottovoce.\n\n\"Ma quanto costano?\"\n\n\"Hmm, per dei pirati da quattro soldi come loro, basterebbero a comprare il vino locale del Blocco davanti per quattro mesi interi.\"\n\nMi sono scolata d'un fiato tutta la birra rimasta nel bicchiere.",
+    "16": "Capitolo IV\n\nUna notte di merda.\n\nFile di bottiglie verdi allineate in mezzo a un palco rituale circondato da pirati ubriachi.\n\nUna notte rumorosa.\n\nMusica elettronica a palla che costringe la gente a ballare fino allo sfinimento.\n\nUna notte affollata.\n\nTroppi gruppetti, alcol a non finire; discorsi infiniti e un disappunto contagioso che si insinua nella testa della gente.\n\n[Drawing of a woman resting her chin on her hand]",
+    "17": "Peste\n\nUna notte solitaria.\n\nAlcuni amici sono già stesi, altri non si vedono, mi sento sola.\n\nUna notte seducente.\n\nOcchi mezzi chiusi che fanno da tramite per mandare segnali a chi ha la stessa smania di sesso.\n\nUna notte del cazzo.\n\nQuella tipa là in fondo vorrei strozzarla con le mie manine. Cerca di attirare l'attenzione di tutti con quel suo balletto del cazzo.",
+    "18": "Una notte emotiva.\n\nIl pianto si propaga ovunque, vomitando una rabbia marcita che inonda il silenzio di questa notte.\n\nUna notte che vorrei dimenticare.\n\nMi sono storta una caviglia, piango a dirotto senza riuscire a fermarmi. Mi sono appoggiata a uno che non mi è mai piaciuto; eppure mi faceva sentire a mio agio.\n\n****\n\n\"Sveglia, Phoebe. Sono già le dieci\" ho sentito la voce familiare di un ragazzo.\n\nLa stanza odorava di chiuso, piena di pirati ancora stecchiti per la sbronza di ieri. Ho frugato nelle tasche dei pantaloni per cercare il mozzicone di ieri — fortunata, il numero era lo stesso. All'inizio pensavo di aver raggiunto il moksa, ma purtroppo mi ricordo ancora tutto quello che è successo la notte scorsa.",
+    "19": "[drawing of a woman with bangs touching her lips against a blue background]",
+    "20": "[drawing of a woman wearing a hat against a red background]",
+    "21": "Capitolo V Ricreazione\n\nOggi ho navigato verso una zona chiamata Sulung per partecipare a una conferenza tra fuorilegge di vari quartieri. Situata nel Continente del Sud, Sulung è popolata da pirati anziani provenienti da ogni dove. I rapporti tra la nostra ciurma e i mercanti di Sulung sono piuttosto buoni. Ci sono un sacco di attrazioni popolari, armi di ottima qualità e cibo delizioso, motivo per cui facciamo spesso affari con loro.\n\nSulung è diventata la mia via di fuga dal Blocco posteriore. Ogni passo in questa zona lascia un segno indelebile. Il nuovo capitano mi ha dato fiducia per partecipare all'incontro. Avevo anche sentito dire che Anneli Marjatta avrebbe partecipato alla stessa conferenza; il Capitano Anneli Marjatta, la mente della ciurma di pirati del Continente del Nord che ho sempre idolatrato. È una dei pirati più rispettati grazie al suo curriculum da donna capitano geniale. Per questa missione ho finalmente l'occasione di vederla per la prima volta.",
+    "22": "[drawing of a seascape at sunset]",
+    "23": "Dodici ore di viaggio e sono arrivata al porto di destinazione.\n\nDelle tre bottiglie di liquore me ne è rimasta solo una; il viaggio mi ha fatto impazzire. Una pioggerellina cade dal cielo bagnando la terra del molo piena di barili ammassati. L'odore di petricoro della terra risveglia un mucchio di ricordi nella mia testa. Alla fine non è cambiato molto nell'ultimo anno, i ricordi sono ancora sparsi negli stessi punti. Non mi aspettavo chissà quale novità per questa visita. Le sensazioni di questo posto bastano già a placare la nausea che provo per il Blocco posteriore.\n\nSono corsa dritta all'Amigos per riposarmi — un bar semplice dove bazzicavo l'anno scorso quando vivevo temporaneamente a Sulung. Oltre alla vodka che spacca, l'Amigos è il posto più rilassante in assoluto. Mi siedo sempre sul balcone",
+    "24": "al secondo piano guardando il cortile sotto, sempre pieno di pittori esoterici. Ho visto una donna di mezza età con un cappello bicorno seduta da sola al balcone del secondo piano. Eravamo distanti solo tre sedie. La sua faccia vissuta non toglieva nulla alla sua bellezza. Quello sguardo perso nel vuoto mentre rigirava un bicchiere di whisky ha distratto la mia attenzione dai pittori in cortile.\n\nInvece di chiedermi l'accendino per la sigaretta che stava per accendere, si è seduta dritta accanto a me — eravamo a un piede di distanza.\n\n\"Secondo te, cosa stanno dipingendo?\" ho chiesto alla donna sconosciuta.\n\n\"Stanno dipingendo sensazioni,\" ha risposto lei.\n\n\"Se tu potessi dipingere una sensazione, quale dipingeresti?\"\n\n\"Nostalgia,\" ha risposto lei con un sorriso.\n\n[drawing of a woman drinking from a glass]",
+    "25": "[painting of a corner of a blue room with a dark floor and a black shape on the wall]\n\nNon c'è nessuno.\nProvo a girarmi da ogni parte,\nNon c'è Anneli Marjatta.\nNon c'è la donna sconosciuta incontrata al bar ieri.\nNon conosco nessuno.",
+    "26": "Ho sprecato il mio tempo in una conferenza noiosa. Ogni argomento del simposium deve essere annotato per bene. La discussione gira in tondo per far vincere i propri interessi. Non mi sono mai piaciuti i forum di fuorilegge come questo, solo chiacchiere vuote travestite da retorica — zero contenuti. Non ci ho capito molto, i discorsi giravano troppo a vuoto; non capivo né l'inizio né la fine. Per fortuna il registratore tascabile era acceso fino alla fine della conferenza.\n\nL'atmosfera di ieri all'Amigos mi ronza ancora in testa. Chiacchierare con quella sconosciuta è stato molto più significativo che ascoltare quei pirati rincoglioniti a discutere. Abbiamo parlato un bel po'. Nonostante la nostra differenza d'età sembrasse notevole, non ha mostrato un minimo di presunzione; mi sono sentita a mio agio a parlare con lei. Il bicchiere di whisky che mi ha offerto ha reso l'atmosfera ancora più intima, finché ci siamo persi nelle chiacchiere.\n\n[drawing of a person sitting with arms crossed, in blue and black outlines]",
+    "27": "[watercolor painting of a building with wires and windows]\n\nMi è piaciuto un sacco quando mi ha raccontato del suo passato, di quando cercava il suo primo tesoro da capitano. Il suo entusiasmo era contagioso, come se fossi anch'io sulla sua stessa nave. Ha raccontato un sacco di storie interessanti sulla sua vita di tutti i giorni e sul passato. Proprio alle undici di sera, questa donna ha spento il cervello all'improvviso. Non è riuscita nemmeno a finire l'ultimo racconto sul suo pappagallo scappato. Ho dovuto lasciare l'Amigos senza sapere il suo nome — né se quel pappagallo sia mai tornato.\n\nQuesto è il mio ultimo giorno a Sulung. Devo tornare di corsa al Blocco posteriore per chiudere la missione. Non ho incontrato Anneli Marjatta. Il mio obiettivo personale è fallito perché non so neanche che faccia abbia la mia idola, l'ho sentito solo dire in giro. Questa sera a Sulung mi ha lasciato qualcosa di nuovo. Forse fare una gita qui non è figo come la prima volta. È riaffiorato il vecchio legame sotto forma di sensazioni inspiegabili. L'unica cosa certa è la delusione di non aver incontrato Anneli Marjatta. Ma la cosa è stata ampiamente ripagata dalla chiacchierata con la donna di ieri.\n\n[painting of a palm tree against a blue sky with power lines]",
+    "28": "[painting of a palm tree against a blue sky with power lines]",
+    "29": "Dodici ore di viaggio e sono arrivata al porto di destinazione.\n\nIl liquore avanzato ieri è ancora sigillato. Mi ero quasi scordata di avere la scorta nello zaino.\n\nContinua",
+    "30": "[painting of a person with short brown hair leaning on a table with a bottle in the background]\n\nI Sogni Ubriachi di Phoebe",
+    "31": "[abstract dark painted artwork with white texture and splatter]",
+    "32": "I Sogni Ubriachi di Phoebe è una raccolta di storie che raccontano di una ragazza di nome Phoebe, membro di una ciurma di pirati basata nel Blocco posteriore. Phoebe riceve una rivelazione durante i suoi pensieri: un parassita sta crescendo nel suo corpo accorciandole la vita. Come la maggior parte dei pirati, Phoebe ha una dipendenza pesantissima dall'alcol, proprio come i suoi compagni. La certezza di avere i giorni contati e la sua dipendenza creano in lei dei deliri filosofici che influenzano la sua vita di tutti i giorni.\n\nI Sogni Ubriachi di Phoebe raccoglie le vicende quotidiane di Phoebe mentre cerca di dare un senso al resto della sua vita da pirata, prima di crepare a causa di quel parassita che è convinta le sia cresciuto dentro.\n\nPirateans, 2024"
+   }
+  },
+  "ja": {
+   "texts": {}
+  },
+  "zh": {
+   "texts": {}
+  },
+  "ko": {
+   "texts": {}
+  },
+  "ar": {
+   "texts": {}
+  }
+ },
+ "requests_used": 12,
+ "updated_at": "2026-12-24T02:46:55+00:00",
+ "flags": [],
+ "screen": {
+  "hate": {
+   "found": false,
+   "reason": ""
+  },
+  "right_wing": {
+   "found": false,
+   "reason": ""
+  }
+ },
+ "notes": {
+  "es": {
+   "description": "Un fanzine literario ilustrado que sigue a Phoebe, miembro de una tripulación pirata que cree que un parásito está acortando su vida.",
+   "about": "Publicado en Bandung, Indonesia por Pirateans en 2024, este fanzine literario incluye ilustraciones e historias sobre una mujer llamada Phoebe en la tripulación pirata Back Block. Ella reflexiona sobre sus días restantes tras creer que un parásito crece dentro de ella."
+  },
+  "pt": {
+   "description": "Um fanzine literário ilustrado que acompanha Phoebe, membro de uma tripulação pirata que acredita que um parasita está encurtando sua vida.",
+   "about": "Publicado em Bandung, na Indonésia, pela Pirateans em 2024, este fanzine literário traz ilustrações e histórias sobre uma mulher chamada Phoebe na tripulação pirata Back Block. Ela contempla seus dias restantes após acreditar que um parasita está crescendo dentro dela."
+  },
+  "fr": {
+   "description": "Un fanzine littéraire illustré qui suit Phoebe, membre d'un équipage pirate qui pense qu'un parasite raccourcit sa vie.",
+   "about": "Publié à Bandung, en Indonésie, par Pirateans en 2024, ce fanzine littéraire propose des illustrations et des histoires sur une femme nommée Phoebe dans l'équipage pirate Back Block. Elle contemple ses derniers jours après avoir cru qu'un parasite grandissait en elle."
+  },
+  "de": {
+   "description": "Ein illustriertes literarisches Zine über Phoebe, ein Mitglied einer Piratencrew, die glaubt, dass ein Parasit ihr Leben verkürzt.",
+   "about": "Veröffentlicht 2024 in Bandung, Indonesien, von Pirateans, enthält dieses literarische Zine Illustrationen und Geschichten über eine Frau namens Phoebe in der Piratencrew Back Block. Sie sinniert über ihre verbleibenden Tage, da sie glaubt, ein Parasit wächst in ihr."
+  },
+  "it": {
+   "description": "Una fanzine letteraria illustrata che segue Phoebe, membro di un equipaggio pirata che crede che un parassita stia accorciando la sua vita.",
+   "about": "Pubblicata a Bandung, in Indonesia, da Pirateans nel 2024, questa fanzine letteraria presenta illustrazioni e storie su una donna di nome Phoebe nell'equipaggio pirata Back Block. Lei contempla i suoi giorni rimanenti dopo aver creduto che un parassita le stia crescerndo dentro."
+  },
+  "ja": {
+   "description": "寄生虫によって自分の命が縮まっていると信じる海賊団のクルー、フィービーを描いた、イラスト付きの文学ジン。",
+   "about": "2024年にインドネシアのバンドゥンでPirateansによって発行されたこの文学ジンには、バック・ブロック海賊団のフィービーという女性に関するイラストや物語が掲載されています。彼女は体内で寄生虫が育っていると信じ、残された日々について思いを巡らせます。"
+  },
+  "zh": {
+   "description": "一本图文并茂的文学小志，讲述了海盗船员菲比的故事，她认为体内有一个寄生虫正在缩短她的生命。",
+   "about": "这本文学小志于2024年由Pirateans Indonésie在印度尼西亚万隆出版，内含关于“后方街区”海盗船员菲比的插图和故事。她相信自己体内正在生长一个寄生虫，并因此思考着自己剩下的日子。"
+  },
+  "ko": {
+   "description": "기생충이 자신의 생명을 단축시키고 있다고 믿는 해적 선원 피비를 다룬 일러스트 문학 진.",
+   "about": "2024년 인도네시아 반둥에서 Pirateans가 발행한 이 문학 진은 백 블록 해적단의 피비라는 여성에 대한 일러스트와 이야기를 담고 있습니다. 그녀는 몸 안에서 기생충이 자라고 있다고 믿으며 남은 날들을 고찰합니다."
+  },
+  "ar": {
+   "description": "مجلة أدبية مصورة تتابع فيبي، عضوة طاقم قراصنة تعتقد أن طفيلياً يقصر حياتها.",
+   "about": "نشرت في باندونغ، إندونيسيا بواسطة Pirateans في عام 2024، وتتضمن هذه المجلة الأدبية رسومات توضيحية وقصصاً عن امرأة تدعى فيبي في طاقم قراصنة Back Block. إنها تأمل أيامها المتبقية بعد اعتقادها بأن طفيلياً ينمو بداخلها."
+  }
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "id": "Calzones",
+ "status": "reading",
+ "started_at": "2026-12-24T02:30:22+00:00",
+ "entry": {
+  "id": "Calzones",
+  "title": "Calzones",
+  "maker": "Platohedro",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "es",
+  "language_raw": "Spanish",
+  "year": "",
+  "date_raw": "",
+  "license": {
+   "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "code": "by-nc-sa",
+   "name": "CC BY-NC-SA 4.0",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/Calzones",
+  "manifest_url": "https://iiif.archive.org/iiif/3/Calzones/manifest.json",
+  "page_count": 20,
+  "subjects": [
+   "Calzones",
+   "Fanzine",
+   "Platoteca",
+   "Platohedro",
+   "Feminismo"
+  ],
+  "collections": [
+   "zines_inbox",
+   "zines",
+   "fav-elisasandoval",
+   "fav-greicy_ramirez",
+   "fav-lagrimma"
+  ],
+  "description_raw": "fanzine  calzones",
+  "flags": [],
+  "collected_at": "2026-11-30T16:39:45+00:00"
+ },
+ "pages": [],
+ "batches": {},
+ "synthesis": null,
+ "translations": {},
+ "requests_used": 0,
+ "updated_at": "2026-12-24T02:33:38+00:00",
+ "errors": {
+  "fetch": [
+   "2026-12-24T02:33:38+00:00 HTTPStatusError: HTTP 502 for https://iiif.archive.org/iiif/3/Calzones/manifest.json"
+  ]
+ }
+}

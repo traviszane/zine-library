@@ -1,0 +1,501 @@
+{
+ "id": "penumbral-fanzine-abril-2025-corregido",
+ "status": "translating",
+ "started_at": "2026-12-24T02:26:51+00:00",
+ "entry": {
+  "id": "penumbral-fanzine-abril-2025-corregido",
+  "title": "PENUMBRAL FANZINE ABRIL 2025 CORREGIDO",
+  "maker": "INFIKT BORGHI",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "es",
+  "language_raw": "spa",
+  "year": "2025",
+  "date_raw": "2025-04-13T00:00:00Z",
+  "license": {
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "code": "by",
+   "name": "CC BY 4.0",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/penumbral-fanzine-abril-2025-corregido",
+  "manifest_url": "https://iiif.archive.org/iiif/3/penumbral-fanzine-abril-2025-corregido/manifest.json",
+  "page_count": 22,
+  "subjects": [
+   "FANZINE",
+   "cómic",
+   "horror",
+   "macabre"
+  ],
+  "collections": [
+   "comics_inbox",
+   "comics",
+   "folkscanomy",
+   "fav-marccic",
+   "fav-pablo_federico_borghi"
+  ],
+  "description_raw": "FANZINE CÓMIK de Goya Corrientes Argentina  Rotulación corregida ",
+  "flags": [],
+  "collected_at": "2026-12-08T03:21:41+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/penumbral-fanzine-abril-2025-corregido%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_jp2.zip%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_jp2%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_0000.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/penumbral-fanzine-abril-2025-corregido%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_jp2.zip%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_jp2%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_0001.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/penumbral-fanzine-abril-2025-corregido%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_jp2.zip%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_jp2%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_0002.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/penumbral-fanzine-abril-2025-corregido%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_jp2.zip%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_jp2%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_0003.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/penumbral-fanzine-abril-2025-corregido%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_jp2.zip%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_jp2%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_0004.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/penumbral-fanzine-abril-2025-corregido%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_jp2.zip%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_jp2%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_0005.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/penumbral-fanzine-abril-2025-corregido%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_jp2.zip%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_jp2%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_0006.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/penumbral-fanzine-abril-2025-corregido%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_jp2.zip%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_jp2%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_0007.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 9,
+   "label": "8",
+   "image": "https://iiif.archive.org/image/iiif/3/penumbral-fanzine-abril-2025-corregido%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_jp2.zip%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_jp2%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_0008.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 10,
+   "label": "9",
+   "image": "https://iiif.archive.org/image/iiif/3/penumbral-fanzine-abril-2025-corregido%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_jp2.zip%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_jp2%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_0009.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 11,
+   "label": "10",
+   "image": "https://iiif.archive.org/image/iiif/3/penumbral-fanzine-abril-2025-corregido%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_jp2.zip%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_jp2%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_0010.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 12,
+   "label": "11",
+   "image": "https://iiif.archive.org/image/iiif/3/penumbral-fanzine-abril-2025-corregido%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_jp2.zip%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_jp2%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_0011.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 13,
+   "label": "12",
+   "image": "https://iiif.archive.org/image/iiif/3/penumbral-fanzine-abril-2025-corregido%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_jp2.zip%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_jp2%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_0012.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 14,
+   "label": "13",
+   "image": "https://iiif.archive.org/image/iiif/3/penumbral-fanzine-abril-2025-corregido%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_jp2.zip%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_jp2%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_0013.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 15,
+   "label": "14",
+   "image": "https://iiif.archive.org/image/iiif/3/penumbral-fanzine-abril-2025-corregido%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_jp2.zip%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_jp2%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_0014.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 16,
+   "label": "15",
+   "image": "https://iiif.archive.org/image/iiif/3/penumbral-fanzine-abril-2025-corregido%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_jp2.zip%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_jp2%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_0015.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 17,
+   "label": "16",
+   "image": "https://iiif.archive.org/image/iiif/3/penumbral-fanzine-abril-2025-corregido%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_jp2.zip%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_jp2%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_0016.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 18,
+   "label": "17",
+   "image": "https://iiif.archive.org/image/iiif/3/penumbral-fanzine-abril-2025-corregido%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_jp2.zip%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_jp2%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_0017.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 19,
+   "label": "18",
+   "image": "https://iiif.archive.org/image/iiif/3/penumbral-fanzine-abril-2025-corregido%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_jp2.zip%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_jp2%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_0018.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 20,
+   "label": "19",
+   "image": "https://iiif.archive.org/image/iiif/3/penumbral-fanzine-abril-2025-corregido%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_jp2.zip%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_jp2%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_0019.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 21,
+   "label": "20",
+   "image": "https://iiif.archive.org/image/iiif/3/penumbral-fanzine-abril-2025-corregido%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_jp2.zip%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_jp2%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_0020.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 22,
+   "label": "21",
+   "image": "https://iiif.archive.org/image/iiif/3/penumbral-fanzine-abril-2025-corregido%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_jp2.zip%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_jp2%2FPENUMBRAL%20FANZINE%20ABRIL%202025%20CORREGIDO_0021.jp2",
+   "width": 2550,
+   "height": 3301
+  }
+ ],
+ "batches": {
+  "0": {
+   "language": "es",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is an independently created fanzine/comic made by Pablo 'Infikt' Borghi."
+   },
+   "topics": [
+    "Art & Comics",
+    "Personal & Diary"
+   ],
+   "vibes": [
+    "gritty",
+    "spooky",
+    "weird"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "Goya - Ctes",
+    "country": "",
+    "year": "2025",
+    "evidence": [
+     "page 1: 'GOYA - CTES'",
+     "page 1: 'ABRIL 2025'"
+    ]
+   },
+   "facts": [
+    "Page 1 states the creation and art are by Pablo 'Infikt' Borghi.",
+    "Page 1 states the issue number is #1 and the date is Abril 2025.",
+    "Page 1 states it is from Goya - Ctes.",
+    "Page 2 states the author was born in Goya Ctes and was born with a mental deficiency."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "1": "[drawing of a surreal horror creature holding a skull-house] PENUMBRAL [drawing of a creature] REVISTA INCLASIFICABLE NO APTA PARA NADIE [speech bubble: ¡SOLO PARA AFICIONADOS Y NEÓFITOS PERTURBADOS!] [speech bubble: ¡ESTA MIERDA NO ES UN CÓMIC!] FANZINE COMIK GOYA - CTES [handwritten note: CREACIÓN & ARTE DE: PABLO 'INFIKT' BORGHI] NÚMERO #1 ABRIL 2025",
+    "2": "EDITORIAL [drawing of a grotesque creature's head] Penumbral significa transición y ambigüedad, una zona confusa dónde se contrasta la luz y la oscuridad. (Aunque la oscuridad es la que domina). Una inspiración pura salida de mi mente, plasmada en papeles hallados en la basura. Este proyecto y el material incluido en esta mini revista nunca serán para todo público. Nací en Goya Ctes. un lugar donde el arte tiene que tener ciertos parámetros, para que la gente lo aprecie. Mi estilo de ilustración refleja mi estado mental de constante perturbación, ya que nací con deficiencia mental. Soy un aficionado a los cómics, el cine de terror y el Heavy Metal. En las siguientes páginas descubrirán historias breves. Que giran en torno a sucesos que terminan dejando al protagonista al filo del abismo (no siempre). La Muerte y la oscuridad reinan supremas, se abren puertas a otras realidades. Este proyecto de una sola persona quizá no pase del número #1. Disfruten o salgan huyendo ante este aborto salido de lo más hondo de mi psique. 'INFIKT' BORGHI [drawing of an eye surrounded by plants] PD: ESTE FANZINE ES UN PROYECTO DE ARTE Y NO PRETENDE SER UNA HISTORIETA XQ LE FALTA MUCHO PARA SERLO.",
+    "3": "COMIKS En Este Número: ' LA CASA ' Un hombre, acepta por necesidad, el trabajo de cuidar una antigua casa. Dónde una maldición acecha a los incautos. ' SOUTHERN: EL UMBRAL DE LA MENTE ' Un hospital psiquiátrico dónde las alucinaciones no son lo que parecen. ' REMINISCENCIA VIVA ' Una narración macabra en prosa. Sobre los muertos y de hallar la forma de que ellos vuelvan. ' CROWLER ' El antihéroe de Dimensión XIII. Del 1 al 4 Argumento y dibujo. tintas, lápices de: Pablo 'INFIKT' Borghi [drawing of a screaming face]",
+    "4": "[drawing of a decrepit house] [onomatopoeia: CRI! CRI! CRI!] LA CASA (LA CASA) [text box: ESTA ES LA HISTORIA DE UN HOMBRE, QUE ACEPTO EL TRABAJO DE CUIDAR UNA ANTIGUA CASONA. DÓNDE NO SÓLO LA RUINA HA PROSPERADO. EL DÍA MENOS PENSADO, TE PODRÍA OCURRIR LO MISMO Y NO HABRÍA ESCAPATORIA.] [panel: spiders and cobwebs] HACE YA TRES MESES QUE ESTOY EN ESTA CASA... [panel: a woman's reflection in a cracked mirror] ANTIGUA Y DECADENTE EN ESPERA DE RESTAURACIÓN APOLILLADOS MUEBLES SE DESINTEGRAN EN LA PENUMBRA [panel: interior with candles] HUMEDAD E INSECTOS PROSPERAN ENTRE LAS GRIETAS SIN LUZ ELÉCTRICA, DEBO ENCENDER VELAS PARA NO ESTAR ENTRE TINIEBLAS. [panel: close-up of man holding a candle] PERO EN ESTA CASA NO SÓLO HAY OSCURIDAD Y SILENCIO. HAY ALGO QUE ME ESTA PERTURBANDO CADA MADRUGADA",
+    "5": "[panel: a clock showing 3:30] EXACTAMENTE A LAS 3:30 AM COMENZAN A OÍRSE GRITOS Y LAMENTOS, DESDE EL INTERIOR DE UNA HABITACIÓN CERRADA. UN FRÍO RECORRE MIS ESPALDAS Y REPRIMO UN GRITO. SIENTO MUCHO MIEDO [panel: screaming man with candles] [screaming text: AAAA HUHHH WAAYYYY AARAH AAAAYYAAH] [panel: skull in the brush] INTENTO OLVIDAR LO QUE ESTA PASANDO NO CREO EN LO 'SOBRENATURAL' PIENSO QUE ES ALGÚN ANIMAL ATRAPADO ENTRE LOS MATORRALES Y LOS ESCOMBROS QUE AGONIZA. [panel: a broken door] IGUALMENTE, NO TENGO EL VALOR PARA REVISAR QUÉ DIABLOS HAY EN ESA HABITACIÓN CERRADA. NO SÉ SI ES MIEDO O PRECAUCIÓN. [panel: monstrous floating entities] CUANDO AL FIN, LOS OMINOSOS SONIDOS CESAN. MI MENTE ES MI PEOR ENEMIGA, YA QUE VEO SERES FANTASMAGORICOS FLOTANDO ALREDEDOR MÍO, Y NO ESTOY FUMANDO DROGA.",
+    "6": "[panel: man smoking by a window] [panel: man sweating profusely] [panel: close-up of worried face] [text box: LAS HORAS PASAN MUY LENTAS. CÓMO SI FUERA UNA PROCESIÓN FÚNEBRE. ME PONGO PARANOICO CADA SOMBRA PARECE QUE VA A COMERME. NI EL CIGARRO ME LOGRA CALMAR. SI NO FUERA PORQUE ME PAGAN SALDRÍA HUYENDO DE ESTE LUGAR AHORA MISMO.] [panel: night landscape with house] CUANDO DESPUNTA EL ALBA, SOY LIBRE DE ESTA CASA INFERNAL QUE DESAFÍA MI RAZÓN CADA MADRUGADA. AMENAZANDO MI FRÁGIL CORDURA. CON SUS FENÓMENOS INEXPLICABLES [panel: man walking away on a path] [text box: SALGO AL AMPARO DEL SOL, Y ME ALEJO SIN MIRAR ATRÁS... PERO SÉ QUE SON POCAS HORAS DE ALIVIO, AL ANOCHECER DEBERÉ RETORNAR A ESTE SINIESTRO PÁRAMO...] [onomatopoeia: CRI CRI CRI CRI]"
+   }
+  },
+  "1": {
+   "language": "es",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is an independent horror comic fanzine."
+   },
+   "topics": [
+    "Art & Comics",
+    "Sci-Fi & Weird"
+   ],
+   "vibes": [
+    "spooky",
+    "gritty",
+    "weird"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "Goya Corrientes",
+    "country": "Argentina",
+    "year": "2025",
+    "evidence": [
+     "metadata: Goya Corrientes Argentina",
+     "metadata: 2025"
+    ]
+   },
+   "facts": [
+    "The publication is a fanzine comic originating from Goya Corrientes, Argentina (metadata)."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "7": "HA LLEGADO LA NOCHE Y OTRA VEZ ESTOY AQUÍ. EN ESTA RESIDENCIA ESPANTOSA, LOS CIELOS ESTÁN CENICIENTOS. CUBIERTOS DE UN MANTO DE GRUMOSA NUBES. HOY LA LUNA NO BRILLA. [drawing] DÓNDE EL SILENCIO Y LA MUERTE REINAN SUPREMOS. SS WHOOO SSSH [drawing] CRICRI CRICRI [drawing] EL CHIRRIDO DE LOS GRILLOS. SE MEZCLA CON EL SILBIDO DEL VIENTO. QUE SE CUELA ENTRE LOS ROTOS VENTANALES Y LAS GRIETAS. LAS RÁFAGAS CASI APAGAN MIS VELAS. DE IMPROVISO... MI PESADILLA VUELVE CON UNA NUEVA FORMA... UN LLANTO SEPULCRAL RESUENA EN TODA LA CASA. [drawing] (4) BUUUUA ARRAYS BUUUTUAAAAAAA [drawing] EL HORRIBLE LLANTO REVERBERA POR TODA LA ESTANCIA. COMO SI MIL BOCAS DE NIÑOS MUERTOS LLORARAN EN UN CORO INFERNAL. EL TERROR ME HIELA LA SANGRE, ME PARALIZA. PERO MIS OJOS SE NIEGAN A CERRARSE. VEO CÓMO LA PUERTA DE LA HABITACIÓN CERRADA SE ABRE CON VIOLENCIA, Y DE ELLA EMERGE UNA FIGURA SOMBRÍA IMADRE MÍAI MISERICORDIAI SE ESTÁ ACERCANDO HACIA MÍ...",
+    "8": "GRITÉ CON TODAS MIS FUERZAS [drawing] BUUAAAEE! AAAAAAAAH!! [drawing] UNA INDESCRIPTIBLE APARICIÓN DE ULTRATUMBA EXENDIÓ SUS ZARPAS SOBRE MÍ. Y MIS GRITOS SE AHOGARON ENTRE SUS MORTAJAS. SEEEER!! [drawing] AAAAH! KRACH BOOM! [drawing] SEGUÍ GRITANDO PERO NADIE ME OYÓ. ESA FUE MI ÚLTIMA NOCHE EN LA CASA. NO ESTOY NI VIVO NI MUERTO, SOY UN ESPECTRO MÁS. SUMERGIDO EN EL ABISMO DE LA CASA Y SU ETERNA MALDICIÓN. (5)",
+    "9": "EL SOUTHERN ES UN DEPÓSITO DE ALMAS Y MENTES, COLAPSADAS EN ALGÚN MOMENTO DE SUS VIDAS, EL DR R. LYNCH ESTÁ INTRIGADO POR UN PACIENTE EN PARTICULAR... ESTA 'ENTIDAD' ACTUALMENTE ¿SIGUE HABLANDO CONTIGO? NO VAYAS A MENTIRME LUCIOUS HOSPITAL PSIQUIATRICO SOUTHERN ÉL ES LUISIOUS B. PADECE ESQUIZOFRENIA... JI JI JI... SIEMMPRESS DOC CLARO QUE SISS EN TODO MOMENTO ESTÁ PRESSENTESS SUS VISIONES SON MUY REALISTAS UNA ENTIDAD QUE EL NOMBRÓ VRIIS LE TRANSMITE MENSAJES A TRAVÉS DE UN LENGUAJE SIMBÓLICO QUE SÓLO EL ENTIENDE. GRACIAS AL 'UMBRAL' [drawing] ESTE DIBUJO ES PARA UD DOC VEA LA CARASS DEL MENSAJERO EL MESSİASS VRIIS JE JE JE... AJÁ BASTANTE INTERESANTE ERES MUY CREATIVO [drawing] SOUTHERN EL UMBRAL DE LA MENTE [drawing] * ÉL VIENE PRONTOZI JI JI JI... ¡SOY EL ELEGIDOZZ PORTADOR DE SU PALABRAZZI! NO SÉ CÓMO SERÁ UN PSIQUIÁTRICO. NUNCA HE ESTADO EN UNO. (6)",
+    "10": "LUCIOUS ES TRATADO CON UN CÓCTEL DE MEDICACIÓN... ES TODO POR HOY HA LLEGADO LA HORA DE TOMAR TUS MEDICINAS. PARA QUE LAS VISIONES DESAPARZCAN... [drawing] MMMMM! GOLOSHINASS GOLOSHINASS SLURP... HMM ÑAM! SON LAS 11:30 DE LA MAÑANA LOS INTERNOS DEL SOUTHERN SALEN AL PATIO PARA QUE LES DÉ EL SOL... SON COMO FANTASMAS Y OTROS SON COMO NIÑOS TRISTES Y JUGUETONES SOLO LUCIOUS NO SE MEZCLA CON LA VARIOPINTA FAUNA DE FRESCOS NIÑOS... DESNUDOS QUE RÍEN Y CORREN JUGANDO CON GLOBOS MULTICOLORES... CATATÓNICOS QUE TIEMBLAN MIRANDO AL VACÍO Y LUCIOUS... ENSIMISMADO EN SU MUNDO 'FICTICIO'",
+    "11": "VIENDO AQUELLO QUE SOLAMENTE ÉL PODÍA VER... A TRAVÉS DEL UMBRAL DE SU MENTE. PRONTO... 00:45 HS EL PACIENTE CONTINÚA CON ALUCINACIONES... ¿SE DEBERÍA AUMENTAR LA DOSIS DIARIA DE RISPERDAL?... EL DR LYNCH SE ENCUENTRA EN SU DESPACHO CONCENTRADO EN SUS APUNTES EVALUANDO LA SITUACIÓN ACTUAL DE LA ENFERMEDAD DE SU PACIENTE QUÉ DIANTRES...? ENTONCES... TODO COMENZÓ A PONERSE RARO PARA LYNCH SE PODÍA PERCIBIR UN LEVE TEMBLOR EN EL ESCRITORIO Y LAS PAREDES, LAS LUCES PARPADEARON. EL DR TAMBIÉN SINTIÓ LA VIBRACIÓN EN SU CUERPO, LUEGO COMENZÓ A ESCUCHAR UNAS VOCES LEJANAS QUE SUSURRABAN UN INTRINCADO GALIMATÍAS. *GALIMATÍAS CALIFICACIÓN DE ALGO QUE NO SE PUEDE DESCIFRAR O ENTENDER, EXPRESIÓN ARCAICA USADA POR LOVECRAFT EN SUS CUENTOS (ESO CREO) (8)",
+    "12": "SALIENDO DE SU OFICINA... [drawing] B-17 SHH SHH SHH SHH RUMBO AL BLOQUE DE HABILITACIONES DE LOS INTERNOS... SE SORPRENDIÓ AL NOTAR QUE... LOS EXTRAÑOS MURMULLOS PROVENÍAN DE LA HABITACIÓN DE LUCIOUS SU PACIENTE 'INQUIETANTE'. CREYÓ QUE SE TRATABA DE UN INTRUSO SE DISPUSO A ABRIR LA CERRADURA... CRACK KRECK [drawing] SIN SABER LO QUE IBA A ENCONTRAR... AL OTRO LADO. ¡LUCIOUS! ¿CON QUIEN HABLAS? RESPÓNDEME..... VOY A ENTRAR AHORA MISMO BASTA DE MISTERIOS... VERÉ QUIÉN ESTÁ CONTIGO ¡¡EEEKKK!!! LYNCH GRITÓ A TODO PULMÓN... CUANDO VIO A LA MISMA FIGURA DEL DIBUJO, MIRÁNDOLO FIJAMENTE... CON OJOS NEGROS Y PROFUNDOS COMO EL ABISMO. UN ORBE DE LUZ PROYECTANDO SÍMBOLOS.... EN LAS PAREDES ACOLCHADAS. LA MENTE DEL DR NO PODÍA CREER LO QUE VEÍA... DULCES SUEÑOS DULCES DOC... JE JE JE LO IMPOSIBLE OCURRIÓ LA ALUCINACIÓN ERA UNA REALIDAD PALPABLE. EL COLAPSO ERA INEVITABLE..."
+   }
+  },
+  "2": {
+   "language": "es",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "This is a self-published horror and macabre comic/fanzine."
+   },
+   "topics": [
+    "Art & Comics",
+    "Poetry & Lit"
+   ],
+   "vibes": [
+    "gritty",
+    "spooky",
+    "melancholy"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "Goya Corrientes",
+    "country": "Argentina",
+    "year": "2025",
+    "evidence": [
+     "metadata: 'FANZINE CÓMIK de Goya Corrientes Argentina'",
+     "metadata: 'year': '2025'"
+    ]
+   },
+   "facts": [
+    "The publication is a fanzine from Goya Corrientes, Argentina (metadata).",
+    "The year of publication is 2025 (metadata)."
+   ],
+   "content": {
+    "explicit": true,
+    "hateful": false,
+    "personal_info": false,
+    "notes": "Pages 17 and 18 contain drawings depicting female nudity."
+   },
+   "texts": {
+    "13": "[drawing of a man looking terrified] AAH... OHH... [text box] PARA LYNCH LA VISIÓN SÓLO FUE EL INICIO... SE SINTIÓ DENTRO DE UNA ESPIRAL INFINITA, CUANDO UNA LUZ CEGADORA INUNDÓ DE REPENTE LA HABITACIÓN. TODO GIRABA Y SU FRÁGIL CEREBRO ESTALLABA EN SU CRÁNEO. CAYÓ PESADAMENTE AL PISO LUOUS Y LA ENTIDAD LO OBSERVARON CON ATENCIÓN. [drawing of a skull and a figure lying down] DUERRME DULCE DOC DEBO IRME YA NO HABRÁ MAS GOLOSHINASS PARA MI... JE JE JE [text box] LUCIOUS ESTABA LISTO PARA SU VIAJE... [text box] TOMADO DE LA ZARPA DEL SER [text box] LUEGO DE UN CHISPAZO DE ENERGÍA Y LUZ... [drawing of alien figures] [text box] UN PORTAL A UN MUNDO IGNOTO SE ABRE, UN PAISAJE ROCOSO Y ALIENÍGENA SE DEJA VER BREVEMENTE [text box] LUOUS Y EL SER LLAMADO 'VRIIS' DESAPARECEN EN EL PORTAL, DEJANDO TRAS DE SÍ MAS PREGUNTAS QUE RESPUESTAS.",
+    "14": "[drawing of abstract monstrous shapes] [text box] LYNCH QUEDÓ INCONSCIENTE... SU ESTADO ERA CERCANO AL COMA. EN ESTE ESTADO TUVO HORRIBLES VISIONES DE SU PACIENTE. CONVERTIDO EN UNA QUIMERA ESPELUZNANTE IMPOSIBLE DE DESCRIBIR. VRIIS PASÓ A TRAVÉS DEL UMBRAL Y SE VOLVIÓ PARTE DE LUCIOUS. CUANDO EL DR DESPERTÓ YA NO ERA ÉL MISMO [text box] LOS INTERNOS DEL SOUTHERN OBSERVARARON SU ROSTRO DEFORMADO. [drawings of distorted faces] SUS OJOS VIERON UNA REALIDAD DISTORSIONADA. [text box] COMENZÓ A REÍR, PERO SU RISA ERA UN ESPASMO DE SU MENTE LICUADA... JE JE JE !!! JA JA JA !!! JA JA JA ! KUKUKU HIJIJI [drawings of laughing figures] LYNCH ESTABA COMPLETAMENTE LOCO.",
+    "15": "* EL AUTOR DEBIÓ TRANSITAR UN DUELO MUY DOLOROSO POR LA PÉRDIDA DE UN FAMILIAR [title] Reminiscencia Viva [text box] ESTA NARRACIÓN EN 'PROSA' ES MACABRA POR SU FINAL. TRATA SOBRE LOS MUERTOS Y LAS CONSECUENCIAS DEL DOLOR Y LA PÉRDIDA, QUE AFECTAN LA MENTE Y EL ESPÍRITU... EL AMOR ES UN DULCE VENENO QUE PUEDE LLEVARNOS A COMETER ACTOS REPROBABLES COMO EN EL SIGUIENTE CASO. [drawing of a house and a bearded man] ES INFINITO EL TIEMPO QUE HA PASADO. DESDE ÉSE DÍA NEGRO EN EL QUE LAS HELADAS GARRAS DE LA MUERTE TE ARRANCARON DE MI LADO. EN ESTA NOCHE GRIS Y TORMENTOSA, EL VIENTO ENTRE LOS RETORCIDOS ÁRBOLES DESNUDOS SUSURRA UN NOMBRE... EVOCANDO UN RECUERDO, EL DE MI PERDIDA SOFÍA [drawing of a woman with stars] SWOOOSHH EL CIELO DE MI VIDA, ESTÁ CUBIERTO POR UN MANTO DE ETERNA NOCHE DÓNDE SOLO DOMINAN LAS TINIEBLAS. EN ELLAS VEO TU ROSTRO ENTRE OPACAS ESTRELLAS, PERO LA ANGELICAL VISIÓN SE DESINTEGRA ENTRE EL FIRMAMENTP PENUMBRAL, ENTRE TEMPESTADES QUE SOLO TRAEN REMINISENCIAS VIVAS QUE HIEREN PORQUE NO TIENEN CUERPO NI VOZ.",
+    "16": "ENCUENTRO TU MIRADA... EN ESE VIEJO RETRATO TUYO [drawings of a woman and a man with a candle] DELANTE DEL CUAL ENciendo UNA VELA CADA NOCHE... EN MEMORIA DE LA LUZ DE TU VIDA QUE YA NO ME ILUMINARA NUNCA MAS. ME QUEDO CONTEMPLÁNDOLO POR INFINITAS HORAS. [drawing of monstrous forms] AMOR MÍO, ESTABA TAN APEGADO A TI ERAS COMO EL SOL QUE ILUMINABA MI MUNDO, Y LA LUNA QUE BAÑABA DE PLATA MIS NOCHES. ERAS TODO PARA MÍ, HASTA EL AIRE QUE RESPIRABA TENÍA UNA PARTE DE SU ESENCIA Y DE TU ALMA. ESTA FRÍA MAÑANA DESPERTÓ [drawing of a screaming man] WHAA!!! GRITANDO Y LLORANDO, EL MIEDO ME HIZO LLAMAR A MI MADRE QUE CASUALMENTE, TENÍA TU MISMO NOMBRE, UNA PESADILLA PERTURBÓ MIS POCAS HORAS DE SUEÑO, COMO SI FUERA POCO EL INFIERNO QUE SIGNIFICA LA VIDA SIN TI MI AMOR.",
+    "17": "[text box] NOTÉ ALGO PESADO Y MIRE EN TORNO MÍO ME ENCONTRÉ CON UNA SORPRESA [drawings of a naked woman and a man] EL LUGAR VACÍO Y FRÍO QUE DEJASTE EN LA CAMA, SE HALLABA OCUPADO POR UN BLANCO Y ETÉREO CUERPO... [text box] HABÍA ALGO FAMILIAR EN ELLA... [drawing of an eye] [text box] CUANDO VOLTEÓ PARA MIRARME YO TAMBIÉN ME QUEDÉ VIÉNDOLA... [text box] ENTONCES... [drawings of a woman's face and figure] LA RECONOCÍ ERA ELLA, MI SOFÍA EL ÚNICO AMOR DE MI VIDA. SU ROSTRO DE ÁNGEL BRILLANDO OTRA VEZ PARA MÍ. [text box] TAL CUAL COMO YO LA RECORDABA... [drawing of eyes and lips] SUS OJOS PROFUNDOS Y BRILLANTES. SUS LABIOS SENSUALES Y ATERCIOPELADOS. EL CONJUNTO DE SU DIVINA FIGURA, ERA EL DE UNA NINFA GRIEGA CORRIENDO ENTRE UN OMINOSO ROSAL.",
+    "18": "[text box] POR UN INESPERADO PRODIGIO... [drawings of a man and a woman] ELLA VOLVIÓ DE LA MUERTE MI AMOR PERDIDO ESTABA ENTRE MIS BRAZOS OTRA VEZ... COMO SI NUNCA SE HUBIERA IDO DE MI LADO. ME SUMERGÍ EN EL MAR DE SU BELLEZA. LA LLENÉ DE BESOS Y CARICIAS. ME EMBRIAGUÉ EN EL VENENO DE SU AMOR. [text box] UNIDOS NUEVAMENTE [drawings of an intimate embrace] EN CARNE Y ESPÍRITU [text box] PERO MI FELICIDAD DURÓ POCO TIEMPO... [drawing of wide eyes] [text box] CUANDO EL EFECTO DEL ALUCINÓGENO SE FUE... [drawing of a rotting corpse covered in maggots and flies] ELLA SEGUÍA A MI LADO, PERO ERA UN CADÁVER. [text box] ASÍ CULMINA ESTA PROSA DE AMOR. EL DOLOR POR LA PÉRDIDA PUEDE ARRASTRARNOS A UN POZO SIN FONDO. Y A COMETER ACTOS INCONFESABLES DE LOCURA Y DESESPERACIÓN."
+   }
+  },
+  "3": {
+   "language": "es",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "The publication explicitly calls itself a fanzine and independent art magazine."
+   },
+   "topics": [
+    "Art & Comics",
+    "Sci-Fi & Weird"
+   ],
+   "vibes": [
+    "gritty",
+    "spooky",
+    "weird"
+   ],
+   "origin": {
+    "publisher": "PENUMBRAL FANZINE",
+    "collective": "",
+    "city": "Goya Corrientes",
+    "country": "Argentina",
+    "year": "2025",
+    "evidence": [
+     "metadata: 'Goya Corrientes Argentina'",
+     "page 22: 'PENUMBRAL FANZINE ES UNA REVISTA INDEPENDIENTE'",
+     "page 22: 'EXCRETADA EN MARZO Y ABRIL DEL 2025.'"
+    ]
+   },
+   "facts": [
+    "The zine contains 12 pages of horror and madness (page 22).",
+    "Original illustrations, layout, art, and design are by Pablo 'Infikt' Borghi (page 22).",
+    "Scanning and printing were done by Librería Máster located at Bme Mitre 1239 & Sucursal Barrio Virgen del Rosario (page 22).",
+    "The publication date is stated as March and April 2025 (page 22)."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "19": "[Cover page] PENUMBRAL FANZINE CÓMIK POSTAL / COLLAGE ILUSTRACIONES ORIGINALES DE PABLO \"INFIKT\" BORGHI",
+    "20": "[Drawing of a demonic creature and a castle] CROWLER DIMENSIÓN XIII ES UN LUGAR INFERNAL Y SIN ESPERANZA... SÓLO YO SOY LA SOMBRA QUE PROTEGE A LOS DÉBILES DARAK ES UNA FORTALEZA/PORTAL Y DEBO VIGILARLA.... PARA INTERCEPTAR LA MALDAD QUE TOMA MUCHAS FORMAS. ESTA NOCHE LA ATMÓSFERA ESTÁ PESADA, Y HASTA RESPIRAR ES DIFÍCIL UN HEDOR DE MUERTE HIERE MIS SENTIDOS EN LA BOSTEZANTE ENTRADA... HAY UNA SOMBRÍA FIGURA QUE PARECE ESTAR AGUARDÁNDOME... DE PRONTO... A TRAVÉS DE MIS ONDAS MENTALES PERCIBO UNA ENERGÍA OSCURA !PROVIENE DE LA FORTALEZA DE DARAK! BAJO DE LA COLINA Y CORRO HACIA ALLÍ",
+    "21": "¡ES D'AGOTH EL TRIFORME! UN PELIGROSO DEMONIO RESPONSABLE DE MUCHAS VIDAS APAGADAS LA BESTIA Y YO NOS MIRAMOS CON LAS MISMAS INTENCIONES ASESINAS UN ODIO CÓSMICO ARDE EN MI INTERIOR SU FEA CABEZA ES LO PRIMERO QUE TOCA EL SUELO... MI ANTICIPADO ATAQUE ES EFECTIVO LA CRIATURA ES DECAPITADA LUEGO SU CUERPO QUE SANGRA Y SE RETUERCE CON LOS ESPASMOS DE LA MUERTE. YO OBSERVO EL NEBULOSO FIRMAMENTO Y SUSPIRO, PORQUE HE GANADO LA BATALLA EL MAL HA SIDO INTERCEPTADO UNA VEZ MÁS. CONTINUARÁ...",
+    "22": "[Drawing of a gothic creature and a haunted house] Edición tamaño A4 12 PÁGINAS DE LOCURA Y HORROR [Drawing of an ant] MUCHAS GRACIAS POR HABER LLEGADO HASTA AQUÍ, ESTIMADO NEÓFITO O AFICIONADO. SI TIENES COMENTARIOS O SUGERENCIAS DE LO CONTRARIO QUIERES INSULTARNOS O COMPARTIR TU ARTE CON NOSOTROS. CONTÁCTANOS: penumbralfanzine@hotmail.com naasproject2099caosomega0013@gmail.com \"Desde el tiempo de mi niñez, no he sido como otros eran, no he visto como otros veían\" Fragmento de \"Solo\" (Alone) De Edgar Allan Poe [Drawing of a moth] ESCANEO DE ORIGINALES E IMPRESIÓN: LIBRERÍA MÁSTER BME MITRE 1239 & SUCURSAL BARRIO VIRGEN DEL ROSARIO. MAQUETADO, ARTE, DISEÑO Y ARGUMENTACIÓN: PABLO \"INFIKT\" BORGHI PENUMBRAL FANZINE ES UNA REVISTA INDEPENDIENTE, INDESCRIPTIBLE E INCLASIFICABLE ARTESANALMENTE CREADA. EXCRETADA EN MARZO Y ABRIL DEL 2025."
+   }
+  }
+ },
+ "synthesis": {
+  "is_zine": {
+   "verdict": "zine",
+   "reason": "It is an independently created horror comic fanzine by Pablo 'Infikt' Borghi."
+  },
+  "topics": [
+   "Art & Comics",
+   "Sci-Fi & Weird"
+  ],
+  "vibes": [
+   "gritty",
+   "spooky",
+   "weird"
+  ],
+  "origin": {
+   "publisher": "PENUMBRAL FANZINE",
+   "collective": "",
+   "city": "Goya Corrientes",
+   "country": "Argentina",
+   "year": "2025"
+  },
+  "original_language": "es",
+  "description_en": "An independent horror and macabre comic fanzine filled with surreal short stories.",
+  "about_en": "Created by Pablo 'Infikt' Borghi, this independent horror comic fanzine originates from Goya Corrientes, Argentina. Published in March and April 2025, it brings together gritty, spooky illustrations and unsettling narratives born from the creator's psyche.",
+  "description_original": "Un fanzine de cómics de terror y macabro independiente lleno de historias breves surrealistas.",
+  "about_original": "Creado por Pablo 'Infikt' Borghi, este fanzine de cómics de terror independiente proviene de Goya Corrientes, Argentina. Publicado en marzo y abril de 2025, reúne ilustraciones oscuras y espeluznantes junto con narraciones inquietantes nacidas de la psique del creador.",
+  "ungrounded_dropped": []
+ },
+ "translations": {
+  "en": {
+   "texts": {}
+  },
+  "pt": {
+   "texts": {}
+  },
+  "fr": {
+   "texts": {}
+  },
+  "de": {
+   "texts": {}
+  },
+  "it": {
+   "texts": {}
+  },
+  "ja": {
+   "texts": {}
+  },
+  "zh": {
+   "texts": {}
+  },
+  "ko": {
+   "texts": {}
+  },
+  "ar": {
+   "texts": {}
+  }
+ },
+ "requests_used": 11,
+ "updated_at": "2026-12-24T02:30:22+00:00",
+ "flags": [
+  "content: explicit - Pages 17 and 18 contain drawings depicting female nudity."
+ ],
+ "screen": {
+  "hate": {
+   "found": false,
+   "reason": ""
+  },
+  "right_wing": {
+   "found": false,
+   "reason": ""
+  }
+ },
+ "notes": {
+  "es": {
+   "description": "Un fanzine de cómics de terror y macabro independiente lleno de historias cortas surrealistas.",
+   "about": "Creado por Pablo 'Infikt' Borghi, este fanzine independiente de cómics de terror proviene de Goya Corrientes, Argentina. Publicado en marzo y abril de 2025, reúne ilustraciones crudas y espeluznantes y narrativas inquietantes nacidas de la psique del creador."
+  },
+  "pt": {
+   "description": "Um fanzine independente de banda desenhada de terror e macabro recheado de histórias curtas surrealistas.",
+   "about": "Criado por Pablo 'Infikt' Borghi, este fanzine independente de banda desenhada de terror vem de Goya Corrientes, Argentina. Publicado em março e abril de 2025, reúne ilustrações cruas e assustadoras e narrativas perturbadoras nascidas da mente do criador."
+  },
+  "fr": {
+   "description": "Un fanzine indépendant de bande dessinée d'horreur et macabre rempli d'histoires courtes surréalistes.",
+   "about": "Créé par Pablo 'Infikt' Borghi, ce fanzine de BD d'horreur indépendant vient de Goya Corrientes, en Argentine. Publié en mars et avril 2025, il rassemble des illustrations brutes et effrayantes ainsi que des récits troublants nés de la psyché du créateur."
+  },
+  "de": {
+   "description": "Ein unabhängiges Horror- und makabres Comic-Fanzine voller surrealer Kurzgeschichten.",
+   "about": "Erstellt von Pablo 'Infikt' Borghi, stammt dieses unabhängige Horror-Comic-Fanzine aus Goya Corrientes, Argentinien. Veröffentlicht im März und April 2025, vereint es düstere, gruselige Illustrationen und verstörende Erzählungen aus der Psyche des Schöpfers."
+  },
+  "it": {
+   "description": "Una fanzine indipendente di fumetti horror e macabri piena di racconti surreali.",
+   "about": "Creata da Pablo 'Infikt' Borghi, questa fanzine indipendente di fumetti horror proviene da Goya Corrientes, in Argentina. Pubblicata a marzo e aprile 2025, raccoglie illustrazioni grezze e spettrali e narrazioni inquietanti nate dalla mente del creatore."
+  },
+  "ja": {
+   "description": "シュールな短編がたくさん詰まった、インディーズのホラーとマカブラなコミックファンジン。",
+   "about": "パブロ・「インフィクト」・ボルギによって作られたこのインディーズホラーコミックファンジンは、アルゼンチンのゴヤ・コリエンテスから生まれました。2025年3月と4月に発行され、荒々しく不気味なイラストと、作者の精神から生まれた不穏な物語が詰まっています。"
+  },
+  "zh": {
+   "description": "一本充满超现实短篇小说的独立恐怖和诡异漫画粉丝杂志。",
+   "about": "这部独立恐怖漫画粉丝杂志由巴勃罗·“因菲克特”·博尔吉创作，源自阿根廷科连特斯省戈亚。它于2025年3月和4月出版，汇集了粗犷、怪异的插图以及诞生于创作者心灵深处的不安叙事。"
+  },
+  "ko": {
+   "description": "초현실적인 단편 소설들로 가득 찬 독립 공포 및 기괴한 만화 팬진.",
+   "about": "파블로 '인픽트' 보르기가 만든 이 독립 공포 만화 팬진은 아르헨티나 코리엔테스 고야에서 시작되었습니다. 2025년 3월과 4월에 출간되었으며, 거칠고 으스스한 일러스트와 창작자의 심리에서 탄생한 불안한 서사들을 모았습니다."
+  },
+  "ar": {
+   "description": "فanzine مستقل للقصص المصورة المرعبة والمكابرة مليء بالقصص القصيرة السريالية.",
+   "about": "تم إنشاؤه بواسطة بابلو 'إينفيكت' بورغي، هذا الـ fanzine المستقل للقصص المصورة المرعبة ينشأ من غويا كورريينتس، الأرجنتين. نُشر في مارس وأبريل 2025، ويجمع بين الرسوم التوضيحية القاسية المخيفة والروايات المقلقة الناشئة من نفسية المبدع."
+  }
+ },
+ "errors": {
+  "translate:en": [
+   "2026-12-24T02:30:22+00:00 JSONDecodeError: Unterminated string starting at: line 149 column 19 (char 26126)"
+  ]
+ },
+ "languages_per_request": 1
+}
