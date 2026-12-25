@@ -1,10 +1,10 @@
 {
-  "qualified": 2291,
+  "qualified": 2292,
   "rejected": 4302,
   "by_license": {
     "Public Domain Mark": 743,
     "CC BY-NC-SA 4.0": 481,
-    "CC0 1.0 (public domain dedication)": 402,
+    "CC0 1.0 (public domain dedication)": 403,
     "CC BY-NC 4.0": 224,
     "CC BY-SA 4.0": 142,
     "CC BY-NC-SA 3.0": 82,
@@ -17,7 +17,7 @@
     "CC BY-SA 2.5": 1
   },
   "by_country": {
-    "(unknown)": 2191,
+    "(unknown)": 2192,
     "Argentina": 79,
     "Indonesia": 10,
     "United States": 5,
@@ -28,7 +28,7 @@
     "Italy": 1
   },
   "by_language": {
-    "English": 1086,
+    "English": 1087,
     "Spanish": 369,
     "(unknown)": 351,
     "Indonesian": 142,
@@ -276,9 +276,8 @@
     "excluded collection": 2
   },
   "this_run": {
-    "rejected: NoDerivatives license": 2,
-    "rejected: no IIIF manifest": 1
+    "accepted": 1
   },
-  "ia_requests_this_run": 30,
-  "generated_at": "2026-12-25T01:52:29+00:00"
+  "ia_requests_this_run": 27,
+  "generated_at": "2026-12-25T19:20:52+00:00"
 }
