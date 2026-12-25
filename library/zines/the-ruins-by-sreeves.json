@@ -1,0 +1,256 @@
+{
+ "id": "the-ruins-by-sreeves",
+ "title": "The Ruins",
+ "maker": "S.Reeves",
+ "publisher": "",
+ "collective": "",
+ "digitized_by": "",
+ "city": "",
+ "country": "",
+ "year": "2025",
+ "original_language": "en",
+ "languages": [
+  "ar",
+  "de",
+  "en",
+  "es",
+  "fr",
+  "it",
+  "ja",
+  "ko",
+  "pt",
+  "zh"
+ ],
+ "topics": [
+  "Art & Comics",
+  "Poetry & Lit"
+ ],
+ "vibes": [
+  "melancholy",
+  "dreamy",
+  "spooky"
+ ],
+ "description": {
+  "en": "An 8-page zine featuring a short story and drawings by S.Reeves.",
+  "es": "Un fanzine de 8 páginas que incluye un cuento y dibujos de S.Reeves.",
+  "pt": "Um fanzine de 8 páginas com um conto e desenhos de S.Reeves.",
+  "fr": "Un fanzine de 8 pages comprenant une nouvelle et des dessins de S.Reeves.",
+  "de": "Ein 8-seitiges Zine mit einer Kurzgeschichte und Zeichnungen von S.Reeves.",
+  "it": "Una fanzine di 8 pagine con un racconto breve e disegni di S.Reeves.",
+  "ja": "S.Reevesによる短編小説とドローイングが収められた8ページのZine。",
+  "zh": "一本8页的杂志，包含S.Reeves的短篇小说和画作。",
+  "ko": "S.Reeves의 단편 소설과 그림이 담긴 8페이지 분량의 진.",
+  "ar": "مجلد صغير من 8 صفحات يضم قصة قصيرة ورسومات لـ S.Reeves."
+ },
+ "about": {
+  "en": "This 8-page zine was created by S.Reeves in 2025. It features a short story about a journey through strange ruins alongside atmospheric illustrations.",
+  "es": "Este fanzine de 8 páginas fue creado por S.Reeves en 2025. Incluye un cuento sobre un viaje a través de ruinas extrañas junto con ilustraciones atmosféricas.",
+  "pt": "Este fanzine de 8 páginas foi criado por S.Reeves em 2025. Ele apresenta um conto sobre uma jornada por ruínas estranhas, acompanhado de ilustrações atmosféricas.",
+  "fr": "Ce fanzine de 8 pages a été créé par S.Reeves en 2025. Il présente une nouvelle sur un voyage à travers d'étranges ruines ainsi que des illustrations atmosphériques.",
+  "de": "Dieses 8-seitige Zine wurde 2025 von S.Reeves erstellt. Es enthält eine Kurzgeschichte über eine Reise durch seltsame Ruinen sowie stimmungsvolle Illustrationen.",
+  "it": "Questa fanzine di 8 pagine è stata creata da S.Reeves nel 2025. Presenta un racconto breve su un viaggio attraverso strane rovine insieme a illustrazioni suggestive.",
+  "ja": "この8ページのZineは2025年にS.Reevesによって制作されました。奇妙な遺跡を巡る旅を描いた短編小説と、雰囲気のあるイラストが掲載されています。",
+  "zh": "这本8页的杂志由S.Reeves于2025年创作。它讲述了一个关于穿过奇异废墟的旅程的短篇故事，并配有富有氛围感的插图。",
+  "ko": "이 8페이지 분량의 진은 2025년에 S.Reeves가 만들었습니다. 기묘한 유적을 통과하는 여정을 다룬 단편 소설과 분위기 있는 일러스트가 담겨 있습니다.",
+  "ar": "تم إنشاء هذا المجلد الصغير من 8 صفحات بواسطة S.Reeves في عام 2025. ويضم قصة قصيرة عن رحلة عبر أطلال غريبة إلى جانب رسوم توضيحية ذات أجواء مميزة."
+ },
+ "license": {
+  "code": "by-nc",
+  "name": "CC BY-NC 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "share_alike": false
+ },
+ "source_url": "https://archive.org/details/the-ruins-by-sreeves",
+ "manifest_url": "https://iiif.archive.org/iiif/3/the-ruins-by-sreeves/manifest.json",
+ "page_count": 8,
+ "subjects": [
+  "zine",
+  "comic",
+  "short story"
+ ],
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/the-ruins-by-sreeves%2FThe%20Ruins%20by%20SReeves_jp2.zip%2FThe%20Ruins%20by%20SReeves_jp2%2FThe%20Ruins%20by%20SReeves_0000.jp2",
+   "width": 868,
+   "height": 1228
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/the-ruins-by-sreeves%2FThe%20Ruins%20by%20SReeves_jp2.zip%2FThe%20Ruins%20by%20SReeves_jp2%2FThe%20Ruins%20by%20SReeves_0001.jp2",
+   "width": 868,
+   "height": 1228
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/the-ruins-by-sreeves%2FThe%20Ruins%20by%20SReeves_jp2.zip%2FThe%20Ruins%20by%20SReeves_jp2%2FThe%20Ruins%20by%20SReeves_0002.jp2",
+   "width": 868,
+   "height": 1228
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/the-ruins-by-sreeves%2FThe%20Ruins%20by%20SReeves_jp2.zip%2FThe%20Ruins%20by%20SReeves_jp2%2FThe%20Ruins%20by%20SReeves_0003.jp2",
+   "width": 868,
+   "height": 1228
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/the-ruins-by-sreeves%2FThe%20Ruins%20by%20SReeves_jp2.zip%2FThe%20Ruins%20by%20SReeves_jp2%2FThe%20Ruins%20by%20SReeves_0004.jp2",
+   "width": 868,
+   "height": 1228
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/the-ruins-by-sreeves%2FThe%20Ruins%20by%20SReeves_jp2.zip%2FThe%20Ruins%20by%20SReeves_jp2%2FThe%20Ruins%20by%20SReeves_0005.jp2",
+   "width": 868,
+   "height": 1228
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/the-ruins-by-sreeves%2FThe%20Ruins%20by%20SReeves_jp2.zip%2FThe%20Ruins%20by%20SReeves_jp2%2FThe%20Ruins%20by%20SReeves_0006.jp2",
+   "width": 868,
+   "height": 1228
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/the-ruins-by-sreeves%2FThe%20Ruins%20by%20SReeves_jp2.zip%2FThe%20Ruins%20by%20SReeves_jp2%2FThe%20Ruins%20by%20SReeves_0007.jp2",
+   "width": 868,
+   "height": 1228
+  }
+ ],
+ "text": {
+  "en": [
+   "Through the valley. The hills.\nMountain passes and copses dark.\nWeird mires. The foggy breach.\nThrough the strange ways.\nInto dream fields of roses,\nblooming. Bursting.\nMeandering paths, and the\nway here lost.\nLost. Journey's end lost.\nOur burden forgotten, clutching\na secret's secret. Down into\nthe secrets. Dawn. Spring.\nEternal bright works.\nClose now the land of\nruin.",
+   "[drawing of a hooded figure walking through a dark forest of tall trees]",
+   "[drawing of a hooded figure standing in the doorway of crumbling ruins under a starry night sky]",
+   "[drawing of a person's face looking down with a sad expression]",
+   "[drawing of a hooded figure viewed from behind, looking out at a starry night sky from within a ruined stone structure]",
+   "[drawing of clouds above and a bleeding hand with a dark circular marking in the palm below]",
+   "[drawing of a stone courtyard or corridor with pillars and cobblestones]",
+   "[drawing of a seated figure with a sword, signed S.Reeves]"
+  ],
+  "es": [
+   "A través del valle. Las colinas.\nPuertos de montaña y bosquetes oscuros.\nCiénagas extrañas. La brecha brumosa.\nA través de los caminos extraños.\nHacia campos de ensueño de rosas,\nfloreciendo. Estallando.\nSenderos sinuosos, y el\ncamino aquí perdido.\nPerdido. El fin del viaje perdido.\nNuestra carga olvidada, aferrando\nel secreto de un secreto. Hacia abajo en\nlos secretos. Amanecer. Primavera.\nObras brillantes eternas.\nCierra ahora la tierra de\nruinas.",
+   "[dibujo de una figura con capucha caminando por un bosque oscuro de árboles altos]",
+   "[dibujo de una figura con capucha de pie en el umbral de ruinas derrumbadas bajo un cielo nocturno estrellado]",
+   "[dibujo de la cara de una persona mirando hacia abajo con una expresión triste]",
+   "[dibujo de una figura con capucha vista desde atrás, mirando hacia un cielo nocturno estrellado desde el interior de una estructura de piedra en ruinas]",
+   "[dibujo de nubes arriba y una mano sangrando con una marca circular oscura en la palma abajo]",
+   "[dibujo de un patio o pasillo de piedra con pilares y adoquines]",
+   "[dibujo de una figura sentada con una espada, firmado S.Reeves]"
+  ],
+  "pt": [
+   "Através do vale. As colinas.\nPasses de montanha e bosques escuros.\nPântanos estranhos. A brecha enevoada.\nAtravés dos caminhos estranhos.\nPara campos de sonho de rosas,\ndesabrochando. Explodindo.\nCaminhos sinuosos, e o\ncaminho aqui perdido.\nPerdido. Fim da jornada perdido.\nNossa carga esquecida, agarrando\no segredo de um segredo. Para baixo nos\nsegredos. Amanhecer. Primavera.\nTrabalhos brilhantes eternos.\nFecha agora a terra da\nruína.",
+   "[desenho de uma figura com capuz caminhando por uma floresta escura de árvores altas]",
+   "[desenho de uma figura com capuz em pé na porta de ruínas desmoronadas sob um céu noturno estrelado]",
+   "[desenho do rosto de uma pessoa olhando para baixo com uma expressão triste]",
+   "[desenho de uma figura com capuz vista de costas, olhando para um céu noturno estrelado de dentro de uma estrutura de pedra em ruínas]",
+   "[desenho de nuvens acima e uma mão sangrando com uma marca circular escura na palma abaixo]",
+   "[desenho de um pátio ou corredor de pedra com pilares e paralelepípedos]",
+   "[desenho de uma figura sentada com uma espada, assinado S.Reeves]"
+  ],
+  "fr": [
+   "À travers la vallée. Les collines.\nCols de montagne et bosquets sombres.\nMarais étranges. La brèche brumeuse.\nÀ travers les chemins étranges.\nDans les champs de rêves de roses,\nen floraison. Éclatant.\nSentiers sinueux, et le\nchemin ici perdu.\nPerdu. Fin du voyage perdue.\nNotre fardeau oublié, serrant\nun secret de secret. Vers le bas dans\nles secrets. Aube. Printemps.\nŒuvres brillantes éternelles.\nFerme maintenant la terre de\nruine.",
+   "[dessin d'une silhouette encapuchonnée marchant à travers une forêt sombre de grands arbres]",
+   "[dessin d'une silhouette encapuchonnée debout dans l'embrasure de ruines qui s'effondrent sous un ciel nocturne étoilé]",
+   "[dessin du visage d'une personne regardant vers le bas avec une expression triste]",
+   "[dessin d'une silhouette encapuchonnée vue de dos, regardant un ciel nocturne étoilé depuis l'intérieur d'une structure en pierre en ruine]",
+   "[dessin de nuages au-dessus et d'une main qui saigne avec une marque circulaire sombre dans la paume en dessous]",
+   "[dessin d'une cour ou d'un couloir en pierre avec des piliers et des pavés]",
+   "[dessin d'une silhouette assise avec une épée, signé S.Reeves]"
+  ],
+  "de": [
+   "Durch das Tal. Die Hügel.\nGebirgspässe und dunkle Gehölze.\nSeltsame Sümpfe. Die neblige Bresche.\nDurch die fremden Wege.\nIn Traumfelder aus Rosen,\ndie blühen. Aufbrechen.\nSchängelnde Pfade, und der\nWeg hierher verloren.\nVerloren. Des Weges Ende verloren.\nUnsere Last vergessen, das\nGeheimnis eines Geheimnisses klammernd.\nHinab in die Geheimnisse. Morgendämmerung. Frühling.\nEwige helle Werke.\nNah nun das Land der\nRuine.",
+   "[zeichnung einer kapuzengestalt, die durch einen dunklen wald aus hohen bäumen geht]",
+   "[zeichnung einer kapuzengestalt, die im türrahmen bröckelnder ruinen unter einem sternenklaren nächtlichen himmel steht]",
+   "[zeichnung eines gesichts, das mit traurigem ausdruck nach unten blickt]",
+   "[zeichnung einer kapuzengestalt von hinten gesehen, die aus einer ruinierten steinstruktur auf einen sternenklaren nachthimmel blickt]",
+   "[zeichnung von wolken oben und einer blutenden hand mit einer dunklen kreisförmigen markierung in der handfläche unten]",
+   "[zeichnung eines steinernen hofes oder korridors mit säulen und pflastersteinen]",
+   "[zeichnung einer sitzenden figur mit einem schwert, signiert S.Reeves]"
+  ],
+  "it": [
+   "Attraverso la valle. Le colline.\nPassi montani e boschetti scuri.\nPaludi bizzarre. La breccia nebbiosa.\nAttraverso le strane vie.\nNei campi di sogno di rose,\nche sbocciano. Che esplodono.\nSentieri tortuosi, e la\nvia qui perduta.\nPersa. La fine del viaggio persa.\nIl nostro fardello dimenticato, stringendo\nil segreto di un segreto. Giù nei\nsegreti. Alba. Primavera.\nEterne opere luminose.\nVicina ora la terra della\nrovina.",
+   "[disegno di una figura incappucciata che cammina attraverso una scura foresta di alberi alti]",
+   "[disegno di una figura incappucciata in piedi sulla soglia di rovine in frantumi sotto un cielo notturno stellato]",
+   "[disegno del volto di una persona che guarda in basso con un'espressione triste]",
+   "[disegno di una figura incappucciata vista da dietro, che guarda fuori verso un cielo notturno stellato dall'interno di una struttura di pietra in rovina]",
+   "[disegno di nuvole sopra e di una mano sanguinante con un segno circolare scuro nel palmo sotto]",
+   "[disegno di un cortile di pietra o corridoio con colonne e ciottoli]",
+   "[disegno di una figura seduta con una spada, firmato S.Reeves]"
+  ],
+  "ja": [
+   "谷を抜けて。丘を越え。\n山道と暗い雑木林。\n奇妙な沼地。霧深い裂け目。\n見慣れぬ道を抜けて。\nバラの夢野へと、\n咲き誇る。弾け飛ぶ。\n曲がりくねった小道、そして\nここへの道は失われた。\n失われた。旅の終わりも失われた。\n荷物は忘れ去られ、秘密の秘密を\n握りしめる。秘密の中へと降りていく。夜明け。春。\n永遠の輝かしい営み。\n今や近い、廃墟の\n国。",
+   "[高い木々の暗い森を歩くフードをかぶった人物の絵]",
+   "[星空の下、崩れかけた廃墟の出入り口に立つフードをかぶった人物の絵]",
+   "[悲しそうな表情で下を見つめる人の顔の絵]",
+   "[荒廃した石造りの構造物の内側から星空を見上げる、後ろ姿のフードをかぶった人物の絵]",
+   "[上空の雲と、手のひらに暗い円形の印がある血を流す手の下部の絵]",
+   "[柱と敷石のある石の中庭または回廊の絵]",
+   "[剣を持った座っている人物の絵、S.Reevesの署名入り]"
+  ],
+  "zh": [
+   "穿过山谷。群山。\n山口与幽暗的树林。\n诡异的沼泽。起雾的裂口。\n穿过奇诡的小路。\n进入玫瑰的梦幻之野，\n盛开。绽放。\n蜿蜒的小径，迷失了\n来时的路。\n迷失。旅程的终点已然迷失。\n我们遗忘了重担，紧紧抓住\n秘密中的秘密。深入\n秘密之中。黎明。春天。\n永恒明亮的造物。\n废墟\n的大地现在逼近。",
+   "[画着一个戴兜帽的人走在由高大树木组成的黑暗森林中]",
+   "[画着一个戴兜帽的人站在繁星点点的夜空下摇摇欲坠的废墟门口]",
+   "[画着一张带着悲伤表情向下看的脸]",
+   "[画着一个从背面看戴兜帽的人，从一座废弃的石头建筑内部望向繁星点点的夜空]",
+   "[画着上方的云彩和下方一只流血的手，手掌中心有一个黑暗的圆形标记]",
+   "[画着带有柱子和鹅卵石的石头庭院或走廊]",
+   "[画着一个坐着的人物拿着一把剑，署名 S.Reeves]"
+  ],
+  "ko": [
+   "골짜기를 지나. 언덕들을.\n산길과 어두운 숲속.\n기괴한 늪. 안개 낀 틈새.\n이상한 길들을 지나.\n장미의 꿈의 들판으로,\n피어나는. 터져 나오는.\n구불구불한 길들, 그리고\n이곳으로 오는 길을 잃다.\n길을 잃다. 여정의 끝을 잃다.\n우리의 짐은 잊힌 채, 움켜쥐고\n비밀의 비밀을. 깊숙이\n비밀 속으로. 새벽. 봄.\n영원히 눈부신 작업들.\n가까워진다 이제\n폐허의 땅이.",
+   "[키 큰 나무들이 우거진 어두운 숲을 걷는 후드 쓴 인물의 그림]",
+   "[별이 빛나는 밤하늘 아래 무너져 가는 폐허의 문 앞에 서 있는 후드 쓴 인물의 그림]",
+   "[슬픈 표정으로 아래를 내려다보는 사람의 얼굴 그림]",
+   "[무너진 돌 구조물 안에서 별이 빛나는 밤하늘을 바라보는, 뒤에서 본 후드 쓴 인물의 그림]",
+   "[위쪽의 구름과 손바닥에 어두운 원형 표식이 있는 피 흘리는 손의 그림]",
+   "[기둥과 자갈이 깔린 돌 안뜰 또는 복도의 그림]",
+   "[검을 든 채 앉아 있는 인물의 그림, S.Reeves 서명]"
+  ],
+  "ar": [
+   "عبر الوادي. التلال.\nممرات الجبال والأحراج المظلمة.\nمستنقعات غريبة. الثغرة الضبابية.\nعبر الطرق الغريبة.\nإلى حقول الورود الحالمة،\nتزهر. تتفتح.\nدروب متعرجة، وضاع\nالطريق إلى هنا.\nضاع. ضاعت نهاية الرحلة.\nنسينا حملنا، متمسكين\nبسر السر. نزولاً إلى\nالأسرار. فجر. ربيع.\nأعمال مضيئة أبدية.\nتقترب الآن أرض\nالخراب.",
+   "[رسم لشخص يرتدي قلنسوة يمشي في غابة مظلمة من الأشجار العالية]",
+   "[رسم لشخص يرتدي قلنسوة يقف في مدخل أطلال متداعية تحت سماء ليلة مرصعة بالنجوم]",
+   "[رسم وجه شخص ينظر إلى أسفل بتعبير حزين]",
+   "[رسم لشخص يرتدي قلنسوة يُرى من الخلف، يطل على سماء ليلة مرصعة بالنجوم من داخل هيكل حجري متهدم]",
+   "[رسم لسحب في الأعلى ويد تنزف مع علامة دائرية مظلمة في راحة اليد في الأسفل]",
+   "[رسم لفناء حجري أو ممر بأعمدة وأحجار رصف]",
+   "[رسم لشخصية جالسة مع سيف، توقيع S.Reeves]"
+  ]
+ },
+ "flags": [],
+ "review": {
+  "approved": true,
+  "notes": ""
+ },
+ "processing": {
+  "model": "gemini-3.5-flash-lite",
+  "requests_used": 8,
+  "processed_at": "2026-12-25T02:23:46+00:00",
+  "zine_check": {
+   "verdict": "zine",
+   "reason": "It is an independently published 8-page comic and short story zine created by S.Reeves."
+  },
+  "ungrounded_dropped": [],
+  "screen": {
+   "hate": {
+    "found": false,
+    "reason": ""
+   },
+   "right_wing": {
+    "found": false,
+    "reason": ""
+   }
+  }
+ }
+}

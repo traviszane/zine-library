@@ -1,0 +1,462 @@
+{
+ "id": "Calzones",
+ "title": "Calzones",
+ "maker": "Platohedro",
+ "publisher": "",
+ "collective": "Platohedro",
+ "digitized_by": "",
+ "city": "",
+ "country": "",
+ "year": "",
+ "original_language": "es",
+ "languages": [
+  "ar",
+  "de",
+  "en",
+  "es",
+  "fr",
+  "it",
+  "ja",
+  "ko",
+  "pt",
+  "zh"
+ ],
+ "topics": [
+  "Art & Comics",
+  "Queer & Feminist"
+ ],
+ "vibes": [
+  "nostalgic",
+  "tender",
+  "weird"
+ ],
+ "description": {
+  "en": "A tender handmade fanzine exploring underwear, personal memories, and the female experience.",
+  "es": "Un tierno fanzine hecho a mano que explora la ropa interior, los recuerdos personales y la experiencia femenina.",
+  "pt": "Um fanzine artesanal e terno que explora roupas íntimas, memórias pessoais e a experiência feminina.",
+  "fr": "Un fanzine artisanal et tendre qui explore les sous-vêtements, les souvenirs personnels et l'expérience féminine.",
+  "de": "Ein zartes handgemachtes Fanzine, das Unterwäsche, persönliche Erinnerungen und die weibliche Erfahrung erkundet.",
+  "it": "Una tenera fanzine fatta a mano che esplora l'intimo, i ricordi personali e l'esperienza femminile.",
+  "ja": "下着、個人的な記憶、そして女性の経験を掘り下げた、手作りの温かみのあるファンジン。",
+  "zh": "一本温柔的手工同人志，探索内衣、个人记忆和女性体验。",
+  "ko": "속옷, 개인적인 추억, 여성의 경험을 탐구하는 다정한 수제 팬진.",
+  "ar": "فanzine لطيف مصنوع يدوياً يستكشف الملابس الداخلية والذكريات الشخصية والتجربة النسائية."
+ },
+ "about": {
+  "en": "This collaborative fanzine titled Maleza: Calzones was made by a group of creators including Yised Hernández, Natalia López, and others, associated with Platohedro. It features personal reflections about grandmothers, intimacy, and underwear accompanied by illustrations.",
+  "es": "Este fanzine colaborativo titulado Maleza: Calzones fue hecho por un grupo de creadoras que incluye a Yised Hernández, Natalia López y otras, asociadas con Platohedro. Incluye reflexiones personales sobre las abuelas, la intimidad y la ropa interior acompañadas de ilustraciones.",
+  "pt": "Este fanzine colaborativo intitulado Maleza: Calzones foi feito por um grupo de criadoras incluindo Yised Hernández, Natalia López e outras, associadas à Platohedro. Ele traz reflexões pessoais sobre avós, intimidade e roupas íntimas acompanhadas de ilustrações.",
+  "fr": "Ce fanzine collaboratif intitulé Maleza: Calzones a été réalisé par un groupe de créatrices comprenant Yised Hernández, Natalia López et d'autres, associées à Platohedro. Il présente des réflexions personnelles sur les grands-mères, l'intimité et les sous-vêtements accompagnées d'illustrations.",
+  "de": "Dieses kollaborative Fanzine mit dem Titel Maleza: Calzones wurde von einer Gruppe von Schöpferinnen wie Yised Hernández, Natalia López und anderen in Verbindung mit Platohedro erstellt. Es enthält persönliche Reflexionen über Großmütter, Intimität und Unterwäsche, begleitet von Illustrationen.",
+  "it": "Questa fanzine collaborativa intitolata Maleza: Calzones è stata realizzata da un gruppo di creatrici tra cui Yised Hernández, Natalia López e altre, associate a Platohedro. Contiene riflessioni personali su nonne, intimità e biancheria intima accompagnate da illustrazioni.",
+  "ja": "プラトヘドロに関連するイセド・エルナンデスやナタリア・ロペスらのクリエイターグループによって作られた、Maleza: Calzonesと題されたこのコラボレーション・ファンジン。祖母、親密さ、下着についての個人的な考察がイラストとともに掲載されています。",
+  "zh": "这本名为《Maleza: Calzones》的合作同人志由包括伊塞德·埃尔南德斯、娜塔莉亚·洛佩斯等在内的一群与Platohedro相关的创作者共同制作。其中包含关于祖母、亲密关系和内衣的个人思考，并配有插图。",
+  "ko": "Platohedro와 연계된 Yised Hernández, Natalia López 등을 포함한 창작자 그룹이 만든 Maleza: Calzones라는 제목의 이 협업 팬진에는 할머니, 친밀함, 속옷에 대한 개인적인 단상들이 일러스트와 함께 담겨 있습니다.",
+  "ar": "هذا الفanzine التعاوني بعنوان Maleza: Calzones تم إنشاؤه بواسطة مجموعة من المبدعات بما في ذلك Yised Hernández و Natalia López وغيرهن، المرتبطات بـ Platohedro. يتضمن تأملات شخصية حول الجدات والأميمية والملابس الداخلية مصحوبة برسوم توضيحية."
+ },
+ "license": {
+  "code": "by-nc-sa",
+  "name": "CC BY-NC-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "share_alike": true
+ },
+ "source_url": "https://archive.org/details/Calzones",
+ "manifest_url": "https://iiif.archive.org/iiif/3/Calzones/manifest.json",
+ "page_count": 20,
+ "subjects": [
+  "Calzones",
+  "Fanzine",
+  "Platoteca",
+  "Platohedro",
+  "Feminismo"
+ ],
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/Calzones%2FCalzones_jp2.zip%2FCalzones_jp2%2FCalzones_0000.jp2",
+   "width": 3344,
+   "height": 5096
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/Calzones%2FCalzones_jp2.zip%2FCalzones_jp2%2FCalzones_0001.jp2",
+   "width": 3344,
+   "height": 5096
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/Calzones%2FCalzones_jp2.zip%2FCalzones_jp2%2FCalzones_0002.jp2",
+   "width": 3344,
+   "height": 5096
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/Calzones%2FCalzones_jp2.zip%2FCalzones_jp2%2FCalzones_0003.jp2",
+   "width": 3344,
+   "height": 5096
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/Calzones%2FCalzones_jp2.zip%2FCalzones_jp2%2FCalzones_0004.jp2",
+   "width": 3344,
+   "height": 5096
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/Calzones%2FCalzones_jp2.zip%2FCalzones_jp2%2FCalzones_0005.jp2",
+   "width": 3344,
+   "height": 5096
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/Calzones%2FCalzones_jp2.zip%2FCalzones_jp2%2FCalzones_0006.jp2",
+   "width": 3344,
+   "height": 5096
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/Calzones%2FCalzones_jp2.zip%2FCalzones_jp2%2FCalzones_0007.jp2",
+   "width": 3344,
+   "height": 5096
+  },
+  {
+   "n": 9,
+   "label": "8",
+   "image": "https://iiif.archive.org/image/iiif/3/Calzones%2FCalzones_jp2.zip%2FCalzones_jp2%2FCalzones_0008.jp2",
+   "width": 3344,
+   "height": 5096
+  },
+  {
+   "n": 10,
+   "label": "9",
+   "image": "https://iiif.archive.org/image/iiif/3/Calzones%2FCalzones_jp2.zip%2FCalzones_jp2%2FCalzones_0009.jp2",
+   "width": 3344,
+   "height": 5096
+  },
+  {
+   "n": 11,
+   "label": "10",
+   "image": "https://iiif.archive.org/image/iiif/3/Calzones%2FCalzones_jp2.zip%2FCalzones_jp2%2FCalzones_0010.jp2",
+   "width": 3344,
+   "height": 5096
+  },
+  {
+   "n": 12,
+   "label": "11",
+   "image": "https://iiif.archive.org/image/iiif/3/Calzones%2FCalzones_jp2.zip%2FCalzones_jp2%2FCalzones_0011.jp2",
+   "width": 3344,
+   "height": 5096
+  },
+  {
+   "n": 13,
+   "label": "12",
+   "image": "https://iiif.archive.org/image/iiif/3/Calzones%2FCalzones_jp2.zip%2FCalzones_jp2%2FCalzones_0012.jp2",
+   "width": 3344,
+   "height": 5096
+  },
+  {
+   "n": 14,
+   "label": "13",
+   "image": "https://iiif.archive.org/image/iiif/3/Calzones%2FCalzones_jp2.zip%2FCalzones_jp2%2FCalzones_0013.jp2",
+   "width": 3344,
+   "height": 5096
+  },
+  {
+   "n": 15,
+   "label": "14",
+   "image": "https://iiif.archive.org/image/iiif/3/Calzones%2FCalzones_jp2.zip%2FCalzones_jp2%2FCalzones_0014.jp2",
+   "width": 3344,
+   "height": 5096
+  },
+  {
+   "n": 16,
+   "label": "15",
+   "image": "https://iiif.archive.org/image/iiif/3/Calzones%2FCalzones_jp2.zip%2FCalzones_jp2%2FCalzones_0015.jp2",
+   "width": 3344,
+   "height": 5096
+  },
+  {
+   "n": 17,
+   "label": "16",
+   "image": "https://iiif.archive.org/image/iiif/3/Calzones%2FCalzones_jp2.zip%2FCalzones_jp2%2FCalzones_0016.jp2",
+   "width": 3344,
+   "height": 5096
+  },
+  {
+   "n": 18,
+   "label": "17",
+   "image": "https://iiif.archive.org/image/iiif/3/Calzones%2FCalzones_jp2.zip%2FCalzones_jp2%2FCalzones_0017.jp2",
+   "width": 3344,
+   "height": 5096
+  },
+  {
+   "n": 19,
+   "label": "18",
+   "image": "https://iiif.archive.org/image/iiif/3/Calzones%2FCalzones_jp2.zip%2FCalzones_jp2%2FCalzones_0018.jp2",
+   "width": 3344,
+   "height": 5096
+  },
+  {
+   "n": 20,
+   "label": "19",
+   "image": "https://iiif.archive.org/image/iiif/3/Calzones%2FCalzones_jp2.zip%2FCalzones_jp2%2FCalzones_0019.jp2",
+   "width": 3184,
+   "height": 5088
+  }
+ ],
+ "text": {
+  "es": [
+   "[handwritten title: MALEZA] [drawing of a utility pole with clotheslines and underwear hanging from them] [handwritten: Vol 1.] [handwritten: ♡ Calzones]",
+   "[drawing of a girl with long hair and a dog, the girl wearing underwear with 'BTS' written on it]",
+   "Mi abuela nunca disfruto que la llamase abuela,\nella siempre me corregía y me decía: “abulita,\nabuelita” dulcemente.\nEn los días de playa disfrutaba del sonido de los\ncaracoles silenciosos y de las risas ajenas, de\nusar su vestido de baño de flores y de disimular\ncon un sombrero grande sus pecas; mi abuelita\nusaba cucos blancos, de algodón; cuando me\nenseñaba a lavar la ropa y yo simulaba ponerle\nmucho cuidado a sus instrucciones, me perdía\nviendo como los extendía sobre las cuerdas y\nestos parecían aves blancas bailando en medio\ndel cielo.\nCuando me enseño a coser me dijo: ‑Mira muy\nbien vamos a ponerle este moño blanco a estos\ncalzones y veras lo fácil que es y lo lindos que\nquedan”. Mi abuela con pudor, de ese que tienen\nlas abuelas, siempre me hablo de cómo ser deli-\ncada, femenina y buena a simple vista, pero más\nallá, siempre me hablo de cómo ser una mujer\ncómoda, recursiva, constante, sexi y detodera.\nMi abuela, mi abuelita lastimosamente nunca\nme dijo en donde compraba sus cucos blancos.",
+   "Rojos, rosados, fucsias, azules, violetas,\nverdes, amarillos, negros, intensos,\naireados, pálidos, acabados, bordos de olla, ma-\ntapasiones, cucos, panties, atrapapulgas,\ncazabobos.\nA veces cómodos, a veces terribles.\nLos decorados y antiquísimos dueños de las ver-\ngüenzas.\nBolsitas de gamuza para guardar lo sagrado.\nTan encantadores como sencillos, son ricos con\nfaldas e innecesarios en los ríos, se\nlavan fácil en la ducha y hasta sirven también de\nestropajo.\nGuardan los secretos de la intimidad, los colores\nde la fertilidad y son el espacio perfecto para los\ndibujos cíclicos del universo femenino: Blanco,\namarillo, rojo, muy rojo, rojizo. Una mancha, una\nmanchita, una pintura, una inmersón.\nParecieran vitales pero a veces se es más libre\ncon los calzones abajo, afuera, o sin ellos.\nMi papá me cuenta que frente a su casa las mu-\njeres del campo venían al pueblo a comprar cosi-\ntas a la galería, y que no tenían baño, ni menos\ncalzones, así que se agachaban en un rinconcito\ny se levantaban esas faldas largas, abultadas y\ncoloridas, entonces salía el chorrito tímido pero\nconstante de semejante montaña vuelta mujer;\nun nacimiento, una quebrada, una casadita bus-\ncando el río.",
+   "[drawing of hairy legs wearing underwear and striped socks]",
+   "[collage illustration with drawings of a figure, fish, and textures] [handwritten text inside image: LOS CUCOS DE LA ABUELA] [handwritten text: CUCO]",
+   "[drawing of a person with a bird head wearing a t-shirt and underwear, standing amidst large leaves]",
+   "[drawing of a pair of legs wearing underwear standing on a chair, with leafy branches growing from the top]",
+   "[drawing of a long-haired person walking with dynamic wind-blown hair]",
+   "[drawing of a seated person against a grid-patterned oval background]",
+   "[drawing of a pair of bare legs ending at the waist in an open bowl-like opening filled with dark liquid]",
+   "[drawing of a nighttime landscape with mountains, plants, and a full moon]",
+   "[drawing of a person standing in a landscape with mountains and a cat]",
+   "[drawing of two torsos wearing underwear]",
+   "[drawing of a person blowing soap bubbles with snails inside them]",
+   "[collage illustration of a person with long hair and pattern overlays]",
+   "[drawing of three people standing together on graph paper background]",
+   "[drawing of two torsos with arms crossed and wearing underwear]",
+   "[drawing of a standing child with freckles wearing a dark sweater and underwear]",
+   "MALEZA\nEsta publicación fue realizada por:\n\n@yisedhernandez\n@natalialopezlcmbo\n@ratttus\n@una_arlequinada\n@sol_de_los_venados_\n@andreamunigadelgado\n@aixaecheverry\n@isabelramirezocampo\n\n[drawing of a pair of underwear]"
+  ],
+  "en": [
+   "[handwritten title: WEEDS] [drawing of a utility pole with clotheslines and underwear hanging from them] [handwritten: Vol 1.] [handwritten: ♡ Panties]",
+   "[drawing of a girl with long hair and a dog, the girl wearing underwear with 'BTS' written on it]",
+   "My grandma never enjoyed being called grandma, she always corrected me and told me: \"granny,\ngranny\" sweetly.\nOn beach days she enjoyed the sound of silent\nsnails and other people's laughter, wearing her\nfloral swimsuit and hiding her freckles with a\nbig hat; my granny wore white cotton knickers;\nwhen she taught me how to do laundry and I\npretended to pay close attention to her instruc-\ntions, I got lost watching how she hung them on\nthe clotheslines and they looked like white birds\ndancing in the middle of the sky.\nWhen she taught me how to sew she told me: -\nLook very well, we're gonna put this white bow\non these panties and you'll see how easy it is\nand how pretty they turn out\". My grandma,\nwith that modesty that grandmas have, always\ntold me how to be delicate, feminine and good\nat first glance, but beyond that, she always told\nme how to be a comfortable, resourceful, con-\nstant, sexy and all-around woman.\nMy grandma, my granny sadly never told me\nwhere she bought her white knickers.",
+   "Red, pink, fuchsia, blues, violets, greens,\nyellows, blacks, intense, airy, pale, washed-out,\npot-bottom maroons, passion-killers, knickers,\npanties, flea-catchers, boob-traps.\nSometimes comfortable, sometimes terrible.\nThe decorated and ancient owners of shame.\nLittle suede pouches to keep the sacred.\nAs charming as they are simple, they look great\nwith skirts and are unnecessary in rivers, they\nwash easily in the shower and even double as\na scouring pad.\nThey keep the secrets of intimacy, the colors\nof fertility and are the perfect space for the\ncyclic drawings of the feminine universe: White,\nyellow, red, very red, reddish. A stain, a little\nstain, a painting, an immersion.\nThey seem vital but sometimes you're freer\nwith your panties down, outside, or without them.\nMy dad tells me that across from his house the\ncountry women came to town to buy little things\nat the market square, and they didn't have a\nbathroom, let alone panties, so they would squat\nin a little corner and lift up those long, bulgy,\ncolorful skirts, then out would come the timid\nbut steady stream of such a mountain turned\nwoman; a spring, a creek, a little house looking\nfor the river.",
+   "[drawing of hairy legs wearing underwear and striped socks]",
+   "[collage illustration with drawings of a figure, fish, and textures] [handwritten text inside image: GRANDMA'S KNICKERS] [handwritten text: KNICKERS]",
+   "[drawing of a person with a bird head wearing a t-shirt and underwear, standing amidst large leaves]",
+   "[drawing of a pair of legs wearing underwear standing on a chair, with leafy branches growing from the top]",
+   "[drawing of a long-haired person walking with dynamic wind-blown hair]",
+   "[drawing of a seated person against a grid-patterned oval background]",
+   "[drawing of a pair of bare legs ending at the waist in an open bowl-like opening filled with dark liquid]",
+   "[drawing of a nighttime landscape with mountains, plants, and a full moon]",
+   "[drawing of a person standing in a landscape with mountains and a cat]",
+   "[drawing of two torsos wearing underwear]",
+   "[drawing of a person blowing soap bubbles with snails inside them]",
+   "[collage illustration of a person with long hair and pattern overlays]",
+   "[drawing of three people standing together on graph paper background]",
+   "[drawing of two torsos with arms crossed and wearing underwear]",
+   "[drawing of a standing child with freckles wearing a dark sweater and underwear]",
+   "WEEDS\nThis publication was made by:\n\n@yisedhernandez\n@natalialopezlcmbo\n@ratttus\n@una_arlequinada\n@sol_de_los_venados_\n@andreamunigadelgado\n@aixaecheverry\n@isabelramirezocampo\n\n[drawing of a pair of underwear]"
+  ],
+  "pt": [
+   "[handwritten title: MATO] [drawing of a utility pole with clotheslines and underwear hanging from them] [handwritten: Vol 1.] [handwritten: ♡ Calcinhas]",
+   "[drawing of a girl with long hair and a dog, the girl wearing underwear with 'BTS' written on it]",
+   "Minha avó nunca gostou que a chamasse de avó,\nela sempre me corrigia e me dizia: “vovozinha,\nvovozinha” docemente.\nNos dias de praia, ela gostava do som dos\ncaracóis silenciosos e das risadas alheias, de\nusar seu maiô de flores e de disfarçar com um\nchapéu grande suas sardas; minha vovozinha\nusava calçolas brancas, de algodão; quando me\nensinava a lavar a roupa e eu fingia prestar\nmuita atenção às suas instruções, eu me perdia\nvendo como ela as estendia nas cordas e elas\npareciam aves brancas dançando no meio\ndo céu.\nQuando me ensinou a costurar me disse: ‑Olha\nmuito bem, vamos colocar este laço branco\nnesses calções e você vai ver como é fácil e\ncomo ficam bonitos”. Minha avó com pudor,\ndaquele que as avós têm, sempre me falou de\ncomo ser delicada, feminina e boa à primeira\nvista, mas além disso, sempre me falou de\ncomo ser uma mulher confortável, desenrolada,\nconstante, sexy e pau para toda obra.\nMinha avó, minha vovozinha, infelizmente nunca\nme disse onde comprava suas calçolas brancas.",
+   "Vermelhos, rosas, fúcsias, azuis, violetas,\nverdes, amarelos, pretos, intensos,\narejados, pálidos, desbotados, marrons de panela,\napaixa-marido, calçolas, calcinhas, cata-pulgas,\npega-trouxa.\nÀs vezes confortáveis, às vezes terríveis.\nOs decorados e antiquíssimos donos das\nvergonhas.\nPequenas bolsitas de camurça para guardar o\nsagrado.\nTão charmosos quanto simples, ficam ótimos\ncom saias e desnecessários nos rios, lavam-se\nfacilmente no chuveiro e até servem de\nesponja também.\nGuardam os segredos da intimidade, as cores\nda fertilidade e são o espaço perfeito para os\ndesenhos cíclicos do universo feminino: Branco,\namarelo, vermelho, muito vermelho, avermelhado.\nUma mancha, uma manchinha, uma pintura,\numa imersão.\nParecem vitais, mas às vezes a gente é mais\nlivre com as calcinhas arriadas, fora, ou sem elas.\nMeu pai me conta que em frente à sua casa as\nmulheres do campo vinham à cidade comprar\ncoisinhas na vendinha, e não tinham banheiro,\nmuito menos calcinhas, então se agachavam num\ncantinho e levantavam aquelas saias compridas,\nvolumosas e coloridas, então saía o jorrinhom\ntímido mas constante de tamanha montanha\ntornada mulher; um nascimento, um córrego,\numa casinha procurando o rio.",
+   "[drawing of hairy legs wearing underwear and striped socks]",
+   "[collage illustration with drawings of a figure, fish, and textures] [handwritten text inside image: AS CALÇOLAS DA AVÓ] [handwritten text: CALÇOLA]",
+   "[drawing of a person with a bird head wearing a t-shirt and underwear, standing amidst large leaves]",
+   "[drawing of a pair of legs wearing underwear standing on a chair, with leafy branches growing from the top]",
+   "[drawing of a long-haired person walking with dynamic wind-blown hair]",
+   "[drawing of a seated person against a grid-patterned oval background]",
+   "[drawing of a pair of bare legs ending at the waist in an open bowl-like opening filled with dark liquid]",
+   "[drawing of a nighttime landscape with mountains, plants, and a full moon]",
+   "[drawing of a person standing in a landscape with mountains and a cat]",
+   "[drawing of two torsos wearing underwear]",
+   "[drawing of a person blowing soap bubbles with snails inside them]",
+   "[collage illustration of a person with long hair and pattern overlays]",
+   "[drawing of three people standing together on graph paper background]",
+   "[drawing of two torsos with arms crossed and wearing underwear]",
+   "[drawing of a standing child with freckles wearing a dark sweater and underwear]",
+   "MATO\nEsta publicação foi realizada por:\n\n@yisedhernandez\n@natalialopezlcmbo\n@ratttus\n@una_arlequinada\n@sol_de_los_venados_\n@andreamunigadelgado\n@aixaecheverry\n@isabelramirezocampo\n\n[drawing of a pair of underwear]"
+  ],
+  "fr": [
+   "[handwritten title: MAQUIS] [drawing of a utility pole with clotheslines and underwear hanging from them] [handwritten: Vol 1.] [handwritten: ♡ Culottes]",
+   "[drawing of a girl with long hair and a dog, the girl wearing underwear with 'BTS' written on it]",
+   "Ma grand-mère n'a jamais aimé que je l'appelle\ngrand-mère, elle me corrigeait toujours en me\ndisant : « mamie, mamie » gentiment.\nLes jours de plage, elle aimait le son des es--\ncargots silencieux et des rires des autres, porter\nson maillot de bain à fleurs et cacher ses taches\nde rousseur avec un grand chapeau ; ma mamie\nportait des culottes blanches en coton ; quand\nelle m'apprenait à faire la؛ lessive et que je\nsimulais faire très attention à ses consignes, je\nme perdais à regarder comment elle les étendait\nsur les cordes et qu'elles semblaient des oiseaux\nblancs dansant au milieu du ciel.\nQuand elle m'a appris à coudre, elle m'a dit : -\nRegarde bien, on va mettre ce nœud blanc sur\nces culottes et tu verras comme c'est facile et\ncomme elles sont jolies ». Ma grand-mère,\navec cette pudeur propre aux grand-mères, m'a\ntoujours parlé de comment être délicate, fémi-\nnine et gentille au premier abord, mais bien\nplus que ça, elle m'a toujours parlé de comment\nêtre une femme confortable, débrouillarde,\nconstante, sexy et bonne à tout faire.\nMa grand-mère, ma mamie, hélas, ne m'a ja-\nmais dit où elle achetait ses culottes blanches.",
+   "Rouges, roses, fuchsias, bleus, violets,\nverts, jaunes, noirs, intenses,\naérés, pâles, fanés, bordeaux de marmite,\nbriseur de cœurs, culottes, slims, attrape-puces,\nchasse-cousins.\nParfois confortables, parfois terribles.\nLes propriétaires décorés et antiques des hontes.\nPetites poches en suédine pour garder le sacré.\nAussi charmantes que simples, elles sont super\navec des jupes et inutiles dans les rivières,\nelles se lavent facilement sous la douche et\nservent même d'éponge.\nGardent les secrets de l'intimité, les couleurs\nde la fertilité et sont l'espace parfait pour les\ndessins cycliques de l'univers féminin : Blanc,\njaune, rouge, bien rouge, rougeâtre. Une tache,\nune petite tache, une peinture, une immersion.\nElles ont l'air vitales mais parfois on est plus\nlibre avec les culottes baissées, dehors, ou sans.\nMon papa me raconte qu'en face de chez lui,\nles paysannes venaient au village acheter des\npetites choses à la galerie, et qu'elles n'avaient\npas de toilettes, encore moins de culottes, alors\nelles s'accroupissaient dans un petit coin et\nrelevaient ces jupes longues, bouffantes et colo-\nriées, et alors sortait le petit filet timide mais\nconstant de cette montagne transformée en\nfemme ; une source, un ruisseau, une petite\nmaison cherchant la rivière.",
+   "[drawing of hairy legs wearing underwear and striped socks]",
+   "[collage illustration with drawings of a figure, fish, and textures] [handwritten text inside image: LES CULOTTES DE LA GRAND-MÈRE] [handwritten text: CULOTTE]",
+   "[drawing of a person with a bird head wearing a t-shirt and underwear, standing amidst large leaves]",
+   "[drawing of a pair of legs wearing underwear standing on a chair, with leafy branches growing from the top]",
+   "[drawing of a long-haired person walking with dynamic wind-blown hair]",
+   "[drawing of a seated person against a grid-patterned oval background]",
+   "[drawing of a pair of bare legs ending at the waist in an open bowl-like opening filled with dark liquid]",
+   "[drawing of a nighttime landscape with mountains, plants, and a full moon]",
+   "[drawing of a person standing in a landscape with mountains and a cat]",
+   "[drawing of two torsos wearing underwear]",
+   "[drawing of a person blowing soap bubbles with snails inside them]",
+   "[collage illustration of a person with long hair and pattern overlays]",
+   "[drawing of three people standing together on graph paper background]",
+   "[drawing of two torsos with arms crossed and wearing underwear]",
+   "[drawing of a standing child with freckles wearing a dark sweater and underwear]",
+   "MAQUIS\nCette publication a été réalisée par :\n\n@yisedhernandez\n@natalialopezlcmbo\n@ratttus\n@una_arlequinada\n@sol_de_los_venados_\n@andreamunigadelgado\n@aixaecheverry\n@isabelramirezocampo\n\n[drawing of a pair of underwear]"
+  ],
+  "de": [
+   "[handgeschriebener Titel: MALEZA] [Zeichnung eines Telefonmasts mit Wäscheleinen und daran hängender Unterwäsche] [handgeschrieben: Vol 1.] [handgeschrieben: ♡ Calzones]",
+   "[Zeichnung eines Mädchens mit langen Haaren und einem Hund, wobei das Mädchen Unterwäsche mit der Aufschrift 'BTS' trägt]",
+   "Meine Oma mochte es nie, Oma genannt zu werden,\nsie korrigierte mich immer und sagte liebevoll:\n„Omchen, Omchen“.\nAn Tagen am Strand genoss sie das Klange der\nstummen Muscheln und des fremden Lachens, das\nTragen ihres geblümten Badeanzugs und das\nKaschieren ihrer Sommersprossen mit einem großen\nHut; mein Omchen trug weiße Baumwollschlüpfer;\nwenn sie mir beibrachte, die Wäsche zu waschen,\nund ich so tat, als würde ich ihren Anweisungen\ngroße Aufmerksamkeit schenken, verlor ich mich\ndarin, zuzusehen, wie sie sie über die Leinen\nbreitete und diese wie weiße Vögel mitten am\nHimmel tanzten.\nAls sie mir das Nähen beibrachte, sagte sie:\n–Schau ganz genau hin, wir machen diese weiße\nSchleife an diese Schlüpfer und du wirst sehen,\nwie einfach das ist und wie hübsch sie aussehen.“\nMeine Oma sprach mit Scham, von jener Art,\ndie Omas haben, immer darüber, wie man auf den\nersten Blick zart, feminin und artig ist, aber\ndarüber hinaus sprach sie immer davon, wie man\neine bequeme, einfallsreiche, ausdauernde, sexy\nund alleskönnende Frau ist.\nMeine Oma, mein Omchen sagte mir bedauerlicher-\nweise nie, wo sie ihre weißen Schlüpfer kaufte.",
+   "Rote, rosa, fuchsienrote, blaue, violette,\ngrüne, gelbe, schwarze, intensive, aufgebrachte,\nblasse, ausgelatschte, Topfbraune, Leidenschafts-\ntöter, Schlüpfer, Höschen, Flohfänger, Trottel-\nkescher.\nManchmal bequem, manchmal schrecklich.\nDie dekorierten und uralten Besitzer der\nSchamgefühle.\nKleine Wildledertäschchen zur Aufbewahrung des\nHeiligen.\nSo charmant wie schlicht, sie sind toll zu\nRöcken und unnötig in Flüssen, sie lassen sich\nin der Dusche leicht waschen und dienen sogar\nsogar als Scheuerschwamm.\nSie bewahren die Geheimnisse der Intimität,\ndie Farben der Fruchtbarkeit und sind der\nperfekte Raum für die zyklischen Zeichnungen des\nweiblichen Universums: Weiß, gelb, rot,\nganz rot, rötlich. Ein Fleck, ein kleiner Fleck,\nein Anstrich, ein Eintauchen.\nSie scheinen lebensnotwendig zu sein, aber\nmanchmal ist man freier mit heruntergelassenen\nCalzones, draußen oder ganz ohne.\nMein Papa erzählt mir, dass vor seinem Haus\ndie Frauen vom Land ins Dorf kamen, um Kleinig-\nkeiten in der Ladenpassage zu kaufen, und dass\nsie kein Bad hatten und erst recht keine\nCalzones, also hockten sie sich in eine kleine\nEcke und hoben diese langen, bauschigen,\nfarbenfrohen Röcke hoch, dann kam der schüchterne\naber stetige Strahl dieses zur Frau gewordenen\nBerges hervor; eine Quelle, ein Bächlein,\nein kleiner Fluss auf der Suche nach dem Fluss.",
+   "[Zeichnung von behaarten Beinen in Unterwäsche und gestreiften Socken]",
+   "[Collage-Illustration mit Zeichnungen einer Figur, eines Fisches und Texturen] [handgeschriebener Text im Bild: DIE SCHLÜPFER DER OMA] [handgeschrieben: SCHLÜPFER]",
+   "[Zeichnung einer Person mit Vogelkopf, die ein T-Shirt und Unterwäsche trägt und inmitten großer Blätter steht]",
+   "[Zeichnung eines Beinpaares in Unterwäsche, das auf einem Stuhl steht, wobei aus der Oberseite blättrige Zweige wachsen]",
+   "[Zeichnung einer langhaarigen Person, die mit dynamischem, vom Wind verwehtem Haar geht]",
+   "[Zeichnung einer sitzenden Person vor einem gittermusterartigen ovalen Hintergrund]",
+   "[Zeichnung eines Paares nackter Beine, die in der Taille in einer offenen schalenartigen Öffnung enden, die mit dunkler Flüssigkeit gefüllt ist]",
+   "[Zeichnung einer nächtlichen Landschaft mit Bergen, Pflanzen und einem Vollmond]",
+   "[Zeichnung einer Person, die in einer Landschaft mit Bergen und einer Katze steht]",
+   "[Zeichnung von zwei Oberkörpern in Unterwäsche]",
+   "[Zeichnung einer Person, die Seifenblasen mit Schnecken darin bläst]",
+   "[Collage-Illustration einer Person mit langen Haaren und Musterüberlagerungen]",
+   "[Zeichnung von drei Personen, die vor Karopapier-Hintergrund zusammenstehen]",
+   "[Zeichnung von zwei Oberkörpern mit gekreuzten Armen und in Unterwäsche]",
+   "[Zeichnung eines stehenden Kindes mit Sommersprossen, das einen dunklen Pullover und Unterwäsche trägt]",
+   "MALEZA\nDiese Publikation wurde erstellt von:\n\n@yisedhernandez\n@natalialopezlcmbo\n@ratttus\n@una_arlequinada\n@sol_de_los_venados_\n@andreamunigadelgado\n@aixaecheverry\n@isabelramirezocampo\n\n[Zeichnung einer Unterhose]"
+  ],
+  "it": [
+   "[titolo scritto a mano: MALEZA] [disegno di un palo della luce con fili per stendere e biancheria intima appesa] [scritto a mano: Vol 1.] [scritto a mano: ♡ Calzones]",
+   "[disegno di una ragazza con i capelli lunghi e un cane, la ragazza indossa intimo con la scritta 'BTS']",
+   "A mia nonna non è mai piaciuto che la chiamassi\nnonna, lei mi correggeva sempre e mi diceva:\n“nonnina, nonnina” dolcemente.\nNei giorni di spiaggia si godeva il suono delle\nconchiglie silenziose e delle risate altrui,\ndi indossare il suo costume da bagno a fiori\ne di camuffare con un cappello grande le sue\nlentiggini; la mia nonnina portava mutandine\nbianche, di cotone; quando mi insegnava a\nlavare i vestiti e io fingevo di prestare molta\nattenzione alle sue istruzioni, mi perdevo a\nguardare come le stendeva sulle corde e queste\nsembravano uccelli bianchi che danzavano in\nmezzo al cielo.\nQuando mi ha insegnato a cucire mi ha detto:\n‑Guarda bene, metteremo questo fiocco bianco\na questi calzones e vedrai quanto è facile e\nquanto sono carini”. Mia nonna con pudore,\nquello che hanno le nonne, mi ha sempre par-\nlato di come essere delicata, femminile e per\nbene a prima vista, ma al di là di questo,\nmi ha sempre parlato di come essere una donna\ncomoda, intraprendente, costante, sexy e\ntuttofare.\nMia nonna, la mia nonnina purtroppo non mi\nha mai detto dove comprava le sue mutandine\nbianche.",
+   "Rossi, rosa, fucsia, blu, viola, verdi,\ngialli, neri, intensi, ariosi, pallidi, sfatti,\nmarroni da pentola, ammazza-passione, mutande,\nslip, acchiappa-pulci, pigliababbei.\nA volte comodi, a volte terribili.\nI decorati e antichissimi padroni delle\nvergogne.\nBorsette di camoscio per custodire il sacro.\nTanto affascinanti quanto semplici, sono\nsquisiti con le gonne e inutili nei fiumi,\nsi lavano facilmente sotto la doccia e servono\npure da spugnetta.\nCustodiscono i segreti dell'intimità, i colori\ndella fertilità e sono lo spazio perfetto per i\ndisegni ciclici dell'universo femminile: Bianco,\ngiallo, rosso, molto rosso, rossastro. Una\nmacchia, una macchiolina, una pittura,\nun'immersione.\nSembrano vitali ma a volte si è più liberi\ncon i calzones calati, fuori, o senza.\nMio papà mi racconta che davanti a casa sua\nle donne della campagna venivano in paese a\ncomperare cosine al negozietto, e che non\navevano il bagno, figuriamoci i calzones,\ncosì si accovacciavano in un angolino e si\nsollevatvano quelle gonne lunghe, gonfie e\ncolorate, allora usciva il filino timido ma\ncostante di una simile montagna fatta donna;\nuna sorgente, un ruscello, un fiumiciattolo\nalla ricerca del fiume.",
+   "[disegno di gambe pelose che indossano intimo e calzini a righe]",
+   "[illustrazione in collage con disegni di una figura, un pesce e texture] [testo scritto a mano all'interno dell'immagine: LE MUTANDE DELLA NONNA] [testo scritto a mano: MUTANDE]",
+   "[disegno di una persona con la testa di uccello che indossa una maglietta e biancheria intima, in piedi in mezzo a grandi foglie]",
+   "[disegno di un paio di gambe che indossano intimo in piedi su una sedia, con rami frondosi che crescono dalla parte superiore]",
+   "[disegno di una persona dai capelli lunghi che cammina con i capelli mossi dal vento in modo dinamico]",
+   "[disegno di una persona seduta su uno sfondo ovale con motivo a griglia]",
+   "[disegno di un paio di gambe nude che terminano in vita in un'apertura simile a una ciotola riempita di liquido scuro]",
+   "[disegno di un paesaggio notturno con montagne, piante e una luna piena]",
+   "[disegno di una persona in piedi in un paesaggio con montagne e un gatto]",
+   "[disegno di due toraci che indossano intimo]",
+   "[disegno di una persona che soffia bolle di sapone con lumache dentro]",
+   "[illustrazione in collage di una persona con capelli lunghi e sovrapposizioni di motivi]",
+   "[disegno di tre persone in piedi insieme su uno sfondo di carta millimetrata]",
+   "[disegno di due toraci con braccia incrociate che indossano intimo]",
+   "[disegno di un bambino in piedi con lentiggini che indossa un maglione scuro e biancheria intima]",
+   "MALEZA\nQuesta pubblicazione è stata realizzata da:\n\n@yisedhernandez\n@natalialopezlcmbo\n@ratttus\n@una_arlequinada\n@sol_de_los_venados_\n@andreamunigadelgado\n@aixaecheverry\n@isabelramirezocampo\n\n[disegno di un paio di mutande]"
+  ],
+  "ja": [
+   "[手書きのタイトル: MALEZA] [物干しロープとそこに干された下着がある電柱の絵] [手書き: Vol 1.] [手書き: ♡ カルソネス]",
+   "[「BTS」と書かれた下着を着た、長い髪の少女と犬の絵]",
+   "私の祖母は「おばあちゃん」と呼ばれるのが好きではなく、\nいつも私を訂正して優しくこう言った：\n「おばあちゃん、おばあちゃん」と。\nビーチでの日には、静かな貝殻の音や誰かの笑い声を楽しみ、\n花の模様の水着を着て、大きな帽子でそばかすを隠すのを好んだ。\n私の祖母は白くて綿のパンツをはいていた。\n彼女が洗濯の仕方を教えてくれて、私がその教えに\nすごく気を配っているふりをしているとき、私は彼女が\nロープにそれらを干していく様子に見とれてしまい、\nそれらがまるで空の真ん中で踊る白い鳥のように見えた。\n彼女が縫い物を教えてくれたとき、彼女は言った：\n「よーく見てごらん、この白いリボンをこのカルソネスに\nつけてみよう。そうすればどれだけ簡単か、\nどれだけかわいく仕上がるか分かるからね」。\n祖母は、おばあちゃんたちが持つような慎ましさを持って、\n一見してどうすれば上品で、女性らしく、良き人であれるかを\nいつも話してくれたけれど、それ以上に、\nどうすれば心地よく、器用で、粘り強く、セクシーで、\nなんでもこなせる女性であれるかをいつも話してくれた。\n私の祖母、私の可愛いおばあちゃんは、あいにく一度も、\n自分の白いパンツをどこで買っているのか教えてくれなかった。",
+   "赤、ピンク、フクシア、青、紫、緑、黄色、黒、\n強烈、風変わり、淡い、ボロボロの、鍋の底色、\n男殺し、パンツ、パンティ、ノミ取り、\nボケ捕り。\n時には快適、時には最悪。\n恥じらいの飾られた、古くからの持ち主たち。\n神聖なものをしまっておくスエードの小さな袋。\n魅力的であると同時にシンプルで、\nスカートにはぴったりだし川では不要で、\nシャワーで簡単に洗えるし、\nなんならたわし代わりにもなる。\nプライベートの秘密、豊かさの色をしまい込み、\n女性の宇宙の周期的スケッチにとって完璧な空間となる：\n白、黄色、赤、真っ赤、赤みを帯びた。一つのシミ、\n小さなシミ、一つの絵の具、一つの没入。\n生命維持に不可欠なようにも見えるけれど、\nカルソネスを下ろしたり、脱ぎ捨てたり、\nあるいは穿いていないときの方が、より自由だったりする。\nお父さんが話してくれた。家の前では、\n田舎の女の人たちが商店街へちょっとした買い物にやって来ていて、\nトイレなんかないしカルソネスなんてもっとないから、\n小さな隅っこにかがみ込んで、あの長くて膨らんだ\nカラフルなスカートをめくっていたんだって。\nすると、そんな山が女性になったかのような、\n恥ずかしがり屋だけど絶え間ないチョロチョロとした流れが飛び出す；\n一つの誕生、一つの小川、川を探す小さな水路。",
+   "[下着とボーダーの靴下を履いた毛深い足の絵]",
+   "[人物、魚、テクスチャの絵を用いたコラージュイラスト] [画像内の手書きテキスト: おばあちゃんのパンツ] [手書きテキスト: パンツ]",
+   "[大きな葉っぱの中に立ち、Tシャツと下着を着た、鳥の頭を持つ人物の絵]",
+   "[下着を着て椅子の上に立ち、上部から葉の生えた枝が伸びている一対の足の絵]",
+   "[風になびくダイナミックな髪で歩く、長髪の人物の絵]",
+   "[格子模様の楕円形の背景を背にして座っている人物の絵]",
+   "[暗い液体が満たされたボウルのような開きのある、ウエストで終わる一対の裸足の絵]",
+   "[山、植物、満月が描かれた夜の風景の絵]",
+   "[山と猫がいる風景の中に立っている人物の絵]",
+   "[下着を着た2つの胴体の絵]",
+   "[中にカタツムリが入ったシャボン玉を吹いている人物の絵]",
+   "[長い髪とパターンのオーバーレイを持つ人物のコラージュイラスト]",
+   "[方眼紙の背景の上で一緒に立っている3人の人物の絵]",
+   "[腕を組み下着を着た2つの胴体の絵]",
+   "[暗いセーターと下着を着て立っている、そばかすのある子供の絵]",
+   "MALEZA\nこの出版物は以下によって制作されました：\n\n@yisedhernandez\n@natalialopezlcmbo\n@ratttus\n@una_arlequinada\n@sol_de_los_venados_\n@andreamunigadelgado\n@aixaecheverry\n@isabelramirezocampo\n\n[パンツの絵]"
+  ],
+  "zh": [
+   "[手写标题：野草] [电线杆和挂着内裤的晾衣绳的画] [手写：第一卷] [手写：♡ 内裤]",
+   "[画着一个长发女孩和一只狗，女孩穿着写有“BTS”字样的内裤]",
+   "我奶奶从来不喜欢我叫她奶奶，\n她总是纠正我，甜甜地对我说：“小奶奶，\n小奶奶”。\n在海滩的日子里，她喜欢听寂静的\n海螺声和别人的笑声，喜欢穿她那件碎花\n泳衣，喜欢用大帽子遮住雀斑；我的小奶奶\n穿着白色的纯棉大内裤；当我\n教我洗衣服而我假装十分注意\n她的指导时，我却沉迷于看她把衣服挂在\n绳子上，它们看起来就像在空中\n翩翩起舞的白鸟。\n当她教我缝纫时，她对我说：“瞧，\n我们要在这些内裤上缝上这个白蝴蝶结，\n你就会看到它是多么简单又多么可爱。”我的奶奶\n带着那种老奶奶特有的羞涩，总是跟我讲述\n如何保持端庄、温柔、表面上的美好，但更\n重要的是，她总是跟我讲述如何做一个\n舒适、心灵手巧、坚定、性感且全能的女人。\n我的奶奶，我的小奶奶，真遗憾她从来没告诉我\n她在哪里买她的白色大内裤。",
+   "红的、粉的、亮粉的、蓝的、紫的、\n绿的、黄的、黑的、浓烈的、\n气势汹汹的、苍白的、洗旧的、深褐的、\n灭欲的、大内裤、底裤、抓蚤的、\n捕笨蛋的。\n有时舒服，有时糟糕。\n这些装饰繁复且历史悠久的羞耻守护者。\n装着神圣之物的鹿皮小包。\n既迷人又朴素，配裙子很好看，去河里时则多余，\n在淋浴时很容易洗干净，甚至还能当\n百洁布用。\n它们保守着亲密的秘密，生育力的色彩，\n也是女性宇宙循环图案的完美画布：白色、\n黄色、红色、非常红、微红。一道污渍，一小块\n污渍，一幅画，一次沉浸。\n它们似乎至关重要，但有时把内裤\n脱下、丢在一边、或者不穿反而更自由。\n我爸爸告诉我，在他家门前，乡村的妇女们\n会来到镇上的集市买些小玩意，\n她们没有厕所，更没有内裤，\n所以她们在一个小角落里蹲下，\n掀起那些长长的、蓬松的、五颜六色的裙子，\n于是，那座化为女人的宏伟山脉便流出了一股害羞但\n持久的小溪；\n一个源泉，一条小溪，一栋寻找河流的小房子。",
+   "[穿着内裤和条纹袜的长毛腿的画]",
+   "[拼贴插图，画有人物、鱼和纹理] [图片内的手写文字：奶奶的大内裤] [手写文字：大内裤]",
+   "[画着一个长着鸟头、穿着T恤和内裤的人，站在巨大的树叶之中]",
+   "[画着一双穿着内裤站在椅子上的腿，顶部生长着多叶的树枝]",
+   "[画着一个长发的人在风中吹拂着动感的头发走路]",
+   "[画着一个坐在网格图案椭圆背景前的人]",
+   "[画着一双裸露的腿，在腰部汇入一个盛满深色液体的开放碗状开口]",
+   "[画着有山脉、植物和满月的夜间风景]",
+   "[画着一个人站在有山脉和一只猫的风景中]",
+   "[画着两个穿着内裤的躯干]",
+   "[画着一个吹肥皂泡的人，泡泡里面有蜗牛]",
+   "[长发人物和图案叠加的拼贴插图]",
+   "[画着三个人站在方格纸背景前]",
+   "[画着两个双手交叉、穿着内裤的躯干]",
+   "[画着一个有雀斑、穿着深色毛衣和内裤站着的小孩]",
+   "野草\n本出版物由以下人员制作：\n\n@yisedhernandez\n@natalialopezlcmbo\n@ratttus\n@una_arlequinada\n@sol_de_los_venados_\n@andreamunigadelgado\n@aixaecheverry\n@isabelramirezocampo\n\n[一条内裤的画]"
+  ],
+  "ko": [
+   "[손글씨 제목: 잡초] [빨랫줄과 그 위에 걸린 속옷이 있는 전봇대 그림] [손글씨: 제1권] [손글씨: ♡ 속옷]",
+   "[긴 머리의 소녀와 개 한 마리의 그림, 소녀는 'BTS'가 적힌 속옷을 입고 있음]",
+   "할머니는 자기를 할머니라고 부르는 걸 절대 좋아하지 않으셨다,\n그녀는 항상 나를 바로잡아 주며 다정하게 말씀하셨지: “할머니,\n우리 할머니” 하고.\n해변에서의 날들 속에서 그녀는 고요한 소라\n소리와 남들의 웃음소리를 즐기셨고, 꽃무늬\n수영복을 입는 것을, 그리고 큰 모자로 주근깨를\n가리는 것을 즐기셨다; 우리 할머니는\n하얗고  면으로 된 헐렁한 팬티를 입으셨다; 나에게\n빨래하는 법을 가르쳐 주실 때 내가 그녀의 지시에\n아주 큰 신경을 쓰는 척하며, 빨랫줄에 그것들을\n널어놓는 모습에 넋을 잃었을 때, 그것들은 마치 하늘\n한가운데서 춤추는 하얀 새들 같아 보였다.\n바느질하는 법을 가르쳐 주실 때 그녀가 내게 말했다: ‑자,\n아주 잘 봐, 이 하얀 리본을 이 속옷들에 달아볼 거야,\n그러면 얼마나 쉽고 얼마나 예쁜지 보게 될 거란다.” 할머니는\n할머니들이 가지는 그 부끄러움을 가지고, 나에게 어떻게 하면\n언뜻 보기에 섬세하고, 여성스럽고, 착할 수 있는지 항상 말씀하셨지만, 그\n너머에서, 어떻게 하면 편안하고, 재치 있고, 한결같고, 섹시하고, 다재다능한\n여성이 될 수 있는지 항상 말씀해 주셨다.\n우리 할머니, 우리 할머니는 참 안타깝게도 그 하얀 팬티들을\n어디서 사셨는지 절대 말씀해 주지 않으셨다.",
+   "빨갛고, 분홍색이고, 핫핑크고, 파랗고, 보라색이고,\n초록색이고, 노랗고, 까맣고, 강렬하고,\n성난 듯하고, 옅고, 닳아빠지고, 팥죽색이고, 불륜\n방지용이고, 헐렁한 팬티고, 삼각 팬티고, 벼룩\n잡이고, 바보 사냥꾼.\n때로는 편안하고, 때로는 끔찍한.\n부끄러움들의 장식적이고 유서 깊은 주인들.\n성스러운 것을 보관하는 작은 스웨이드 주머니.\n매력적이면서도 소박하고, 스커트와 함께 입으면 멋지고 강가에서는\n필요 없으며, 샤워할 때 쉽게 빨리고\n수세미 대용으로도 쓸 수 있다.\n은밀함의 비밀들을 지켜주고, 풍요의 색깔들을\n간직하며, 여성 우주의 순환적 그림들을 위한\n완벽한 공간이다: 하얗고, 노랗고, 빨갛고,\n아주 빨갛고, 불그레한. 얼룩 하나, 작은\n얼룩 하나, 물감, 깊은 몰입.\n필수적인 것처럼 보이지만 때로는 팬티를\n내리거나, 벗거나, 아예 안 입을 때 더 자유로워진다.\n아빠가 내게 말해주길, 집 앞쪽에서 시골의 여자들이\n마을로 와서 상점에서 자잘한 물건들을 사곤 했는데,\n화장실도 없고 속옷도 없어서,\n작은 구석에 쪼그리고 앉아\n그 길고 풍성하며 알록달록한 치마들을 걷어올리곤 했다고 한다,\n그러면 그렇게 산이 여자가 된 것에서 수줍지만\n끊이지 않는 작은 물줄기가 솟아나왔다;\n샘솟는 물, 개울, 강을 찾아가는\n작은 집.",
+   "[속옷과 줄무늬 양말을 신은 털 많은 다리의 그림]",
+   "[인물, 물고기, 질감의 그림이 포함된 콜라주 일러스트] [이미지 안의 손글씨 텍스트: 할머니의 팬티] [손글씨 텍스트: 팬티]",
+   "[커다란 잎사귀들 사이에 서서 티셔츠와 속옷을 입은 새 머리를 한 사람의 그림]",
+   "[의자 위에 서서 속옷을 입은 한 쌍의 다리 그림, 윗부분에서 잎이 우거진 나뭇가지들이 자라남]",
+   "[역동적으로 바람에 날리는 머리카락을 휘날리며 걷는 긴 머리 사람의 그림]",
+   "[격자무늬 타원형 배경을 등지고 앉아 있는 사람의 그림]",
+   "[어두운 액체로 가득 찬 열린 그릇 같은 입구에서 허리로 끝나는 벌거벗은 한 쌍의 다리 그림]",
+   "[산, 식물, 그리고 보름달이 있는 밤 풍경 그림]",
+   "[산과 고양이가 있는 풍경 속에 서 있는 사람의 그림]",
+   "[속옷을 입은 두 개의 상체 그림]",
+   "[달팽이가 들어 있는 비누 방울을 불고 있는 사람의 그림]",
+   "[긴 머리의 사람과 패턴이 겹쳐진 콜라주 일러스트]",
+   "[모눈종이 배경을 뒤로 하고 함께 서 있는 세 사람의 그림]",
+   "[팔짱을 낀 채 속옷을 입고 있는 두 개의 상체 그림]",
+   "[어두운 스웨터와 속옷을 입은, 주근깨가 있는 서 있는 아이의 그림]",
+   "잡초\n이 간행물은 다음 사람들에 의해 제작되었습니다:\n\n@yisedhernandez\n@natalialopezlcmbo\n@ratttus\n@una_arlequinada\n@sol_de_los_venados_\n@andreamunigadelgado\n@aixaecheverry\n@isabelramirezocampo\n\n[팬티 한 벌 그림]"
+  ],
+  "ar": [
+   "[عنوان بخط اليد: أعشاب ضارة] [رسم لعمود كهرباء مع حبال غسيل وملابس داخلية معلقة عليها] [بخط اليد: المجلد 1.] [بخط اليد: ♡ سراويل داخلية]",
+   "[رسم لفتاة ذات شعر طويل ومعها كلب، الفتاة ترتدي ملابس داخلية كتب عليها 'BTS']",
+   "لم تحب جدتي أبداً أن أناديها بـ جدتي،\nكانت دائماً تصحح لي وتواسيوني قائلة: \"يا جدتي،\nيا جدتي\" بلطف.\nفي أيام الشاطئ كانت تستمتع بصوت\nالقواقع الصامتة وضحكات الآخرين، وارتداء\nثوب السباحة المزهر الخاص بها، وبإخفاء\nنمشها بقبعة كبيرة؛ كانت جدتي\nترتدي سراويل بيضاء، من القطن؛ عندما كانت\nتعلمني غسل الملابس وكنت أتظاهر بالتركيز\nالشديد على تعليماتها، كنت أشرّد وأنا أراها تنشرها\nعلى الحبال وكانت تبدو كطيور بيضاء\nترقص في وسط السماء.\nعندما علمتني الخياطة قالت لي: ‑انظري\nجيداً سنضع هذه الفيونكة البيضاء على هذه\nالسراويل وسترين كم هو سهل وكم هي جميلة”. كانت جدتي بحياء،\nمن ذلك الحياء الذي تمتلكه الجدات، تحدتثني دائماً عن كيف أكون رقيقة،\nأنثوية وطيبة للظاهر، ولكن إلى أبعد من ذلك،\nتحدثتني دائماً عن كيف أكون امرأة مريحة،\nمبدعة، ثابتة، مثيرة وشاملة لكل شيء.\nجدتي، جدتي العزيزة للأسف لم تخبرني قط\nأين كانت تشتري سراويلها البيضاء.",
+   "حمراء، وردية، فوشيا، زرقاء، بنفسجية،\nخضراء، صفراء، سوداء، فاقعة،\nغاضبة، شاحبة، مهترئة، عنابية،\nقاتلة الشهوة، سراويل قطنية، سراويل داخلية، صائدة البراغيث،\nصائدة الأغبياء.\nأحياناً مريحة، وأحياناً رهيبة.\nالمالكون المزخرفون والقدماء جداً للمخازي.\nأكياس شامواه صغيرة لحفظ ما هو مقدس.\nساحرة بقدر ما هي بسيطة، تكون رائعة مع\nالتنانير وغير ضرورية في الأنهار،\nتُغسل بسهولة تحت الدش وحتى تصلح\nكليفة جلي.\nتحفظ أسرار الحميمية، ألوان\nالخصوبة وهي المساحة المثالية للرسوم\nالدورية للكون الأنثوي: أبيض،\nأصفر، أحمر، أحمر جداً، مائل للحمرة. بقعة،\nبقعة صغيرة، طلاء، غطسة.\nتبدو حيوية ولكن أحياناً يكون المرء أكثر حرية\nوالسراويل الداخلية منخفضة، بالخارج، أو بدونها.\nيخبرني أبي أنه أمام منزله كانت نساء\nالريف يأتون إلى البلدة لشراء أشياء صغيرة من السوق،\nولم يكن لديهن حمام، ولا حتى سراويل داخلية،\nلذا كن ينحنين في زاوية صغيرة\nويرفعن تلك التنانير الطويلة، المنفوشة والمملوءة بالألوان،\nحينها كان ينطلق الخيط الصغير الخجول\nلكن الثابت لتلك الجبل الذي تحول إلى امرأة؛\nنبْع، جدول، بيت صغير\nيبحث عن النهر.",
+   "[رسم لأرجل مشعرة ترتدي ملابس داخلية وجوارب مقلمة]",
+   "[رسم كولاج مع رسومات لشخص، سمكة، وأنسجة] [نص بخط اليد داخل الصورة: سراويل الجدة] [نص بخط اليد: سروال داخلي]",
+   "[رسم لشخص برأس طائر يرتدي تي شيرت وملابس داخلية، يقف وسط أوراق شجر كبيرة]",
+   "[رسم لزوج من الأرجل ترتدي ملابس داخلية وتوقفت على كرسي، مع فروع مورقة تنمو من الأعلى]",
+   "[رسم لشخص ذو شعر طويل يمشي بينما يطير شعره بحيوية بفعل الرياح]",
+   "[رسم لشخص جالس أمام خلفية بيضاوية ذات نمط شبكي]",
+   "[رسم لزوج من الأرجل العارية تنتهي عند الخصر بفتح تشبه الوعاء المفتوح الممتلئ بسائل داكن]",
+   "[رسم لمشهد ليلي يضم جبالاً، نباتات، وقمرًا بدراً]",
+   "[رسم لشخص يقف في منظر طبيعي مع جبال وقطة]",
+   "[رسم لجذعين يرتديان ملابس داخلية]",
+   "[رسم لشخص ينفخ فقاعات صابون بداخلها قواقع]",
+   "[رسم كولاج لشخص ذو شعر طويل مع تراكبات أنماط]",
+   "[رسم لثلاثة أشخاص يقفون معاً على خلفية ورقة رسم بياني]",
+   "[رسم لجذعين ذراعاهم متقاطعتان ويرتديان ملابس داخلية]",
+   "[رسم لطفل واقف مع نمش ويرتدي سترة داكنة وملابس داخلية]",
+   "أعشاب ضارة\nتم إنجاز هذا المنشور بواسطة:\n\n@yisedhernandez\n@natalialopezlcmbo\n@ratttus\n@una_arlequinada\n@sol_de_los_venados_\n@andreamunigadelgado\n@aixaecheverry\n@isabelramirezocampo\n\n[رسم لزوج من الملابس الداخلية]"
+  ]
+ },
+ "flags": [],
+ "review": {
+  "approved": true,
+  "notes": ""
+ },
+ "processing": {
+  "model": "gemini-3.5-flash-lite",
+  "requests_used": 10,
+  "processed_at": "2026-12-25T01:54:06+00:00",
+  "zine_check": {
+   "verdict": "zine",
+   "reason": "It is an independent, small-press handmade fanzine about underwear, memory, and personal stories."
+  },
+  "ungrounded_dropped": [],
+  "screen": {
+   "hate": {
+    "found": false,
+    "reason": ""
+   },
+   "right_wing": {
+    "found": false,
+    "reason": ""
+   }
+  }
+ }
+}
