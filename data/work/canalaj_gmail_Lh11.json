@@ -1,0 +1,162 @@
+{
+ "id": "canalaj_gmail_Lh11",
+ "status": "rejected",
+ "started_at": "2026-12-26T01:51:26+00:00",
+ "entry": {
+  "id": "canalaj_gmail_Lh11",
+  "title": "L'H Confidencial, 11. Weeggee",
+  "maker": "Biblioteca la Bòbila",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "ca",
+  "language_raw": "cat",
+  "year": "2001",
+  "date_raw": "2001-01-01T00:00:00Z",
+  "license": {
+   "url": "http://creativecommons.org/publicdomain/mark/1.0/",
+   "code": "pd",
+   "name": "Public Domain Mark",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/canalaj_gmail_Lh11",
+  "manifest_url": "https://iiif.archive.org/iiif/3/canalaj_gmail_Lh11/manifest.json",
+  "page_count": 4,
+  "subjects": [
+   "Biblioteca la Bòbila",
+   "L'H Confidencial",
+   "fanzine",
+   "fotoperiodisme",
+   "Weeggee"
+  ],
+  "collections": [
+   "zines_inbox",
+   "zines"
+  ],
+  "description_raw": "L'H Confidencial, fanzine del Club de Lectura de Novel·la Negra de la Biblioteca la Bòbila de l'Hospitalet",
+  "flags": [],
+  "collected_at": "2026-11-30T16:40:16+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/canalaj_gmail_Lh11%2Flh11_jp2.zip%2Flh11_jp2%2Flh11_0000.jp2",
+   "width": 5150,
+   "height": 7401
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/canalaj_gmail_Lh11%2Flh11_jp2.zip%2Flh11_jp2%2Flh11_0001.jp2",
+   "width": 5150,
+   "height": 7401
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/canalaj_gmail_Lh11%2Flh11_jp2.zip%2Flh11_jp2%2Flh11_0002.jp2",
+   "width": 5150,
+   "height": 7401
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/canalaj_gmail_Lh11%2Flh11_jp2.zip%2Flh11_jp2%2Flh11_0003.jp2",
+   "width": 5150,
+   "height": 7401
+  }
+ ],
+ "batches": {
+  "0": {
+   "language": "ca",
+   "is_zine": {
+    "verdict": "not_zine",
+    "reason": "This is an institutional newsletter and reading club bulletin published by a public library."
+   },
+   "topics": [
+    "Photography",
+    "Poetry & Lit"
+   ],
+   "vibes": [
+    "gritty",
+    "nostalgic",
+    "earnest"
+   ],
+   "origin": {
+    "publisher": "Biblioteca la Bòbila",
+    "collective": "Club de Lectura de novel.la negra de la Biblioteca la Bòbila",
+    "city": "L'Hospitalet / Esplugues",
+    "country": "",
+    "year": "2001",
+    "evidence": [
+     "page 1: 'Biblioteca la Bòbila'",
+     "page 1: 'Butlletí del \"Club de Lectura\" de novel.la negra de la Biblioteca la Bòbila'",
+     "page 1: 'L'Hospitalet / Esplugues'",
+     "metadata: year 2001"
+    ]
+   },
+   "facts": [
+    "page 1: This publication is number 11 of L'H Confidencial, a bulletin from the black novel reading club of Biblioteca la Bòbila.",
+    "page 1: Arthur Fellig, known as Weegee, was born in 1899 in Zloczew.",
+    "page 2: Weegee worked with PM Daily from 1940 until 1945.",
+    "page 3: William Hannigan edited the Daily News photo library for three years.",
+    "page 4: Adam Lloyd Baker's novel New York Graphic was published in Barcelona by Mondadori in 2000."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": "None"
+   },
+   "texts": {
+    "1": "La Bòbila\nL'H Confidencial\nButlletí del \"Club de Lectura\" de novel.la negra de la Biblioteca la Bòbila\nNúm. 11\n[Photograph of Weegee holding a camera]\nWEEGEE\nCrim i fotoperiodisme\nLa Biblioteca la Bòbila vol retre homenatge al fotoperiodisme de successos, veritable fotografia de guerra de la jungla d'asfalt, per mitjà del seu màxim exponent, Arthur Fellig, conegut com a Weegee.\nNascut el 1899 a Zloczew, Weegee començà com a fotògraf ambulant pels carrers de Nova York i passà al fotoperiodisme amb l'ajut d'una ràdio connectada a la freqüència de la policia i d'un laboratori mòbil instal·lat en el maleter del seu cotxe. Sabia que la rapidesa era fonamental i ell arribava a l'escenari del crim abans que la policia i el forense.\nLa figura de Weegee, poc coneguda entre nosaltres, només ens ha arribat a través del film de Howard Franklin El ojo público, en què Joe Pesci interpretava un fotògraf anomenat el \"Gran Bernzy\", que fàcilment s'identificava amb Weegee\nEl fons especial dedicat al gènere negre de la Biblioteca la Bòbila compta fins el moment amb dos llibres apareguts el 1999 d'un especial interès pel que fa al fotoperiodisme de successos. L'un, Sins of the City: The Real Los Angeles Noir, recull les millors fotografies periodístiques relacionades amb el crim a L.A. des dels anys 30 fins als 50. L'altre, New York Noir, és una selecció de les millors fotografies de l'arxiu del Daily News.\nA la Biblioteca també trobareu el film El ojo público en vídeo, i fins i tot podeu llegir la primera novel·la negra d'Adam Lloyd Baker, New York Graphic, protagonitzada per Virgil Strauss, un fotoperiodista que, com Weegee, cerca aconseguir la foto que el faci famós: la instantània d'un delicte.\nBIBLIOTECA LA BÒBILA L'Hospitalet / Esplugues\n[Logo: Diputació de Barcelona Xarxa de biblioteques]\n1253983881",
+    "2": "Weegee\n\"Born Usher (Arthur) Fellig in Zloczew, Austria (now Poland) in 1899, Weegee emigrated to America with his family and grew up in a tenement on Manhattan's Lower East Side. Around 1923, he joined Acme Newspictures (which later became United Press International Photos) as a darkroom technician, occasionally filling in as a news photographer. Later, around 1935, armed with his Speed Graphic camera and working out of Police Headquarters in lower Manhattan, he began his career as a freelance press photographer. His images of dead gangsters and his own flamboyant personality established his reputation as New York's resident \"crime photographer\", a reputation and persona he nurtured to the point of ultimately stamping the backs of his pictures, \"Credit Photo by Weegee the Famous\". His territory expanded from the Bowery to Greenwich Village to the activities of the uptown social elite and his clients included such periodicals as Life, Look and Vogue as well as the \"legitimate\" newspapers, the daily tabloids and everything in between. Among the most supportive of his clients was PM Daily, founded in 1940. Weegee worked with them until 1945, when he began a short stint as a society photographer for Vogue. From around 1947 to 1951, Weegee worked periodically in Hollywood, serving as a technical consultant and playing cameo parts in several motion pictures. Between 1948 and 1967, he made several film himself, both in black and white and in color, using varying locales, from New York to Hollywood to Europe. He also served as an advisor on special effects to Stanley Kubrick for Kubrick's now classic 1964 film, Dr. Strangelove or: How I Stopped Worrying and Learned to Love the Bomb. Weegee's popular book about New York, Naked City, published in 1945, inspired the Hollywood film noir, The Naked City, although he was apparently not directly involved in the production. He authored a number of publications following Naked City, including Weegee's People (1946), Naked Hollywood (1953) and Weegee by Weegee, An Autobiography (1961), all of wich, rather than being taken entirely literally, need to be read as part of Weegee's lively attempt to create and re-create his own self-image.\nhttp://www.brown.edu/Facilities/David_Winton_Bell_Gallery/exhibits/94-95/weegee.html\nWEEGEE A INTERNET\nWEEGEE WORLD\nhttp://www.icp.org/weegee/weegee.html\nWEEGEE\nhttp://www.arthouseinc.com/weegee.html\nWEEGEE (ARTHUR FELLIG)\nhttp://www.graflex.org/articles/weegee.html\nMURDER IS MY BUSINESS\nhttp://newdeal.feri.org/pn/pn941.htm\nDAMES! STIFFS! MUGS!\nhttp://www.time.com/time/magazine/1998/dom/980112/the_arts_phot.dames_stiffs_.html\nTHE WEEGEE GALLERY PAGE\nhttp://www.geocities.com/SoHo/Museum/8376/gallery.html\nWEEGEE A LA XARXA DE BIBLIOTEQUES\nWeegee. Introduction par André Laude. Paris: Centre National de Photographie, 1985.\nLocalitzable a les biblioteques de MANRESA, BERGA, VIC (Joan Triadú), SANT DELONI. Es pot demanar en préstec interbibliotecari des de qualsevol biblioteca.\nWEEGEE AL CINEMA\nUSA. 1992. El ojo público (vídeo),\nDir.: Howard Franklin. Int.: Joe Pesci i Barbara Hershey\nEn el Nueva York de los años 40, todos conocen al \"Gran Bernzy\", fotógrafo de prensa que siempre llega al policia-. Una noche, Bernzy recibe una llamada de la bella viuda Kay Levitz, que le quiere contratar para algo insólito: investigar a un tal Portifino, socio de su difunto marido; la mujer solicita su ayuda porque puede introducirse en cualquier sitio, sin levantar sospechas. Pero nada más empezar la investigación, se descubre el cuerpo degollado de Portifino...\nL'H Confidencial 2",
+    "3": "SINS OF THE CITY THE REAL LOS ANGELES NOIR\nJim Heimann. Sins of the City: The Real Los Angeles Noir. San Francisco: Chronicle Books, 1999.\n\"In a veritable barrage of photographs from the twenties to the fifties, Sins of the City: The Real Los Angeles Noir documents the criminal misdeeds and blossoming cityscape that inspired writers and filmmakers to immortalize this most hard-bitten of metropolises. From venues as disparate as rough-and-tumble roadhouses in the middle of nowhere to urbane nightclubs catering to the Hollywood elite, a bizarre cast of characters haunt these pages. Crime lords and corrupt cops; seers, mystics, and kooks; two-bit chippies and penny-ante gumshoes, they're all here, rendered in sensational black-and-white. This fact-filled, illustrated history exposes the lurid truth about the City of the Angels as it really was back in the days of noir.\"\nEl crim a la ciutat de Los Angeles ens és conegut sobretot per mitjà del cinema i la literatura negres. Ara tenim l'oportunitat de veure'l tal com era.\nObra indispensable per a lecteurs de Raymond Chandler, Walter Mosley i James Ellroy, i per a tots els amants del cinema negre clàssic o de meravelles actuals com Chinatown, L.A. Confidential o Mulhollands Falls.\nWilliam Hannigan. New York Noir: Crime Photos from the Daily News Archive. New York: Rizzoli, 1999.\n\"During the golden age of tabloid photography -from the 1920s to the 1950s- photojournalists created some of the most innovate and enduring images in the history of photography. Photos of crimes and criminals, more than any other subject, captured the public imagination. Here for the first time is a selection of the most outstanding crime photographs from the archive of America's premier tabloid newspaper, the New York Daily News.\nAuthor William Hannigan demonstrates how these groundbreaking photos helped create the visual style that we now associate with film noir classics from Double Indemnity to Chinatown and L.A. Confidential. Narrating the history of tabloid wars of the 1920s, an introduction by Luc Sante, author of Low Life and Evidence, examines the impact of theses pictures on their original audience and how differently we see them today.\nCapturing the mystery and drama of real-life \"news noir\", the photographs in the volume are both visually sophisticated and relentlessly revealing of human nature's dark side. And eloquent portrait of a city and an epoch, this book is not to be missed by crime buffs, photography lovers, or students of New York City's past.\"\nWilliam Hannigan is an archivists who has been editing the Daily News photo library for three years.\nFons Especial dedicat al gènere negre\nL'H Confidencial 3",
+    "4": "NEW YORK GRAPHIC\nAdam Lloyd Baker. New York Graphic. Barcelona: Mondadori, 2000.\n\"Soy una cámara con el obturador abierto, totalmente pasiva, que registra sin pensar\". Obsesionado por la fotografía y lo repulsivo en todas sus expresiones, Virgil suele sintonizar la frecuencia de la policía para poder personarse antes que nadie en el lugar del delito y recoger en la película fotográfica las pesadillas que esconde la noche de Manhattan. Esta vez se trata de un sacerdote decapitado: un hombre que creía en la justicia divina ha encontrado una muerte absurda. Ninguno de los diarios importantes está, sin embargo, interesado en este catálogo de atrocidades; la única opción para el arte extremo de Virgil es el periódico de sucesos más escabroso de la ciudad: el New York Graphic. Para conseguir entrar, ha de proporcionarles la foto que le haga famoso: la instantánea de un delito. Tal vez el robo que planea su amigo Larry le permita obtenerla.\nLo que a Adam Lloyd Baker realmente le interesa son \"el azar y los accidentes absurdos que gobiernan un universo sin dios\". Hijo de un vicario inglés, empezó teología en la Universidad de Londres, pero pronto abandonó los estudios. Ha trabajado como sepulturero, en una funeraria, en un casino de Atlantic City y, actualmente, como operador de cine.\nNew York Graphic es su primera novela y una muestra excelente del género negro, cruda y en ocasiones brutal. Una vuelta de tuerca al tema de la cámara fotográfica que sustituye al ojo humano.\n\"Chaque nuit, il y avait tant de cadavres de gangsters éparpillés dans tous les coins que les rédacteurs en chef devenaient très difficiles. \"Après tot, alléguaient-ils, notre journal doit rester respectable.\" Je prenais alors quelques-unes des meilleures photos de meurtres de ma carrière. Parfois, j'utilisais même l'éclairage latéral, à la mes macchabées avaient l'air de se prélasser, comme quelqu'un qui pique un somme. Mais le marché était saturé. J'avais ma chambre si encombrée de photos de meurtres invendues que j'avais l'impressions d'habiter une annexe de la morgue municipale.\"\nWeegee\n[Photograph of book cover: Weegee Photo Poche]\nBIBLIOTECA LA BÒBILA\nPlaça de la Bòbila, 1\n08906 L'HOSPITALET\nTel. 934 80 74 38\nFax 934 38 76 67\nE-mail b.hospitalet.lb@diba.es\nHORARI\nMatins (exexcepte juliol i agost):\ndimecres, dijous i dissabte\nde 10 a 13,30 h\nTardes: de dilluns a divendres\nde 16 a 20,30 h\n[Logo: Ajuntament de L'Hospitalet]\n[Logo: Ajuntament d'Esplugues BAIX LLOBREGAT]\n[Logo: Diputació de Barcelona Area de Cultura Serveis de Biblioteques]\nL'H Confidencial 4"
+   }
+  }
+ },
+ "synthesis": {
+  "is_zine": {
+   "verdict": "not_zine",
+   "reason": "This is an institutional bulletin and reading club newsletter published by a public library."
+  },
+  "topics": [
+   "Photography",
+   "Poetry & Lit"
+  ],
+  "vibes": [
+   "gritty",
+   "nostalgic",
+   "earnest"
+  ],
+  "origin": {
+   "publisher": "Biblioteca la Bòbila",
+   "collective": "Club de Lectura de novel.la negra de la Biblioteca la Bòbila",
+   "city": "L'Hospitalet / Esplugues",
+   "country": "",
+   "year": "2001"
+  },
+  "original_language": "ca",
+  "description_en": "An institutional newsletter from a public library reading club focusing on crime photography and noir fiction.",
+  "about_en": "Published in 2001 by Biblioteca la Bòbila in L'Hospitalet / Esplugues, this issue of L'H Confidencial comes from the black novel reading club. It explores crime photojournalism and the work of photographer Weegee, alongside reviews of noir books and films.",
+  "description_original": "Un butlletí institucional d'un club de lectura de biblioteca pública centrat en la fotografia de successos i la novel·la negra.",
+  "about_original": "Publicat l'any 2001 per la Biblioteca la Bòbila a L'Hospitalet / Esplugues, aquest número de L'H Confidencial prové del club de lectura de novel·la negra. Explora el fotoperiodisme de successos i l'obra del fotògraf Weegee, juntament amb ressenyes de llibres i pel·lícules de gènere negre.",
+  "ungrounded_dropped": []
+ },
+ "translations": {},
+ "requests_used": 3,
+ "updated_at": "2026-12-26T01:53:14+00:00",
+ "errors": {
+  "read:0": [
+   "2026-12-26T01:51:48+00:00 ValueError: Gemini blocked the reply (block_reason=None, finish_reason=RECITATION)"
+  ]
+ },
+ "flags": [
+  "zine check: not_zine - This is an institutional bulletin and reading club newsletter published by a public library."
+ ]
+}

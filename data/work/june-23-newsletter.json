@@ -1,0 +1,386 @@
+{
+ "id": "june-23-newsletter",
+ "status": "done",
+ "started_at": "2026-12-26T01:50:01+00:00",
+ "entry": {
+  "id": "june-23-newsletter",
+  "title": "Barnard Zine Library Newsletter, June 2023",
+  "maker": "Barnard Zine Library",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "en",
+  "language_raw": "eng",
+  "year": "2023",
+  "date_raw": "2023-05-31T00:00:00Z",
+  "license": {
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "code": "by-nc",
+   "name": "CC BY-NC 4.0",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/june-23-newsletter",
+  "manifest_url": "https://iiif.archive.org/iiif/3/june-23-newsletter/manifest.json",
+  "page_count": 8,
+  "subjects": [
+   "zines",
+   "zine libraries",
+   "barnard zine library",
+   "policing",
+   "LCSH"
+  ],
+  "collections": [
+   "newsletters_inbox",
+   "newsletters",
+   "magazine_rack",
+   "fav-marcus_atomics",
+   "fav-s_rgio_silva143"
+  ],
+  "description_raw": "This month's newsletter includes some exciting staff news, an unexciting Instagram post, and a June \"We've Got a Zine for That\" theme reveal: Police & Policing. We share the latest new-to-us Library of Congress Subject Headings and highlight Danger Unheard zine by Kerri and NYC Research & Destroy. Finally, zine library staff divulge what's bringing them joy this month (spoiler: #HagEra).",
+  "flags": [],
+  "collected_at": "2026-12-06T21:38:07+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/june-23-newsletter%2FBZL%20Newsletter%20June%202023_jp2.zip%2FBZL%20Newsletter%20June%202023_jp2%2FBZL%20Newsletter%20June%202023_0000.jp2",
+   "width": 2481,
+   "height": 3509
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/june-23-newsletter%2FBZL%20Newsletter%20June%202023_jp2.zip%2FBZL%20Newsletter%20June%202023_jp2%2FBZL%20Newsletter%20June%202023_0001.jp2",
+   "width": 2481,
+   "height": 3509
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/june-23-newsletter%2FBZL%20Newsletter%20June%202023_jp2.zip%2FBZL%20Newsletter%20June%202023_jp2%2FBZL%20Newsletter%20June%202023_0002.jp2",
+   "width": 2481,
+   "height": 3509
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/june-23-newsletter%2FBZL%20Newsletter%20June%202023_jp2.zip%2FBZL%20Newsletter%20June%202023_jp2%2FBZL%20Newsletter%20June%202023_0003.jp2",
+   "width": 2481,
+   "height": 3509
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/june-23-newsletter%2FBZL%20Newsletter%20June%202023_jp2.zip%2FBZL%20Newsletter%20June%202023_jp2%2FBZL%20Newsletter%20June%202023_0004.jp2",
+   "width": 2481,
+   "height": 3509
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/june-23-newsletter%2FBZL%20Newsletter%20June%202023_jp2.zip%2FBZL%20Newsletter%20June%202023_jp2%2FBZL%20Newsletter%20June%202023_0005.jp2",
+   "width": 2481,
+   "height": 3509
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/june-23-newsletter%2FBZL%20Newsletter%20June%202023_jp2.zip%2FBZL%20Newsletter%20June%202023_jp2%2FBZL%20Newsletter%20June%202023_0006.jp2",
+   "width": 2481,
+   "height": 3509
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/june-23-newsletter%2FBZL%20Newsletter%20June%202023_jp2.zip%2FBZL%20Newsletter%20June%202023_jp2%2FBZL%20Newsletter%20June%202023_0007.jp2",
+   "width": 2481,
+   "height": 3509
+  }
+ ],
+ "batches": {
+  "0": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "This is an independent zine library newsletter featuring DIY aesthetics, staff notes, and zine reviews."
+   },
+   "topics": [
+    "Politics & DIY",
+    "Queer & Feminist"
+   ],
+   "vibes": [
+    "playful",
+    "earnest"
+   ],
+   "origin": {
+    "publisher": "Barnard Zine Library",
+    "collective": "Barnard Zine Library",
+    "city": "New York",
+    "country": "USA",
+    "year": "2023",
+    "evidence": [
+     "page 1: 'BARNARD ZINE LIBRARY NEWSLETTER'",
+     "metadata: year: 2023"
+    ]
+   },
+   "facts": [
+    "page 1: The newsletter is for Barnard Zine Library in June 2023.",
+    "page 2: Jenna returned from three days in Salem, MA.",
+    "page 3: Claudia Acosta completed their MLIS on June 1, 2023.",
+    "page 4: Lost items can be claimed by emailing zines@barnard.edu.",
+    "page 5: The June 'We've got a zine for that!' theme is Police & Policing.",
+    "page 6: New subject headings include Alligators and Neurodiversity."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "1": "[Title banner:] BARNARD ZINE LIBRARY NEWSLETTER\n[Drawing of a bear in sunglasses and a zine jacket holding scissors, with a zine labeled 'A RLY COOL ZINE']\nJune '23\nTAKE PRIDE IN YOUR ZINE LIBRARY\nFollow us on Instagram @barnardzinelibrary",
+    "2": "2\nDear You-\nAre you ready for the summer?\nThings are slow-er but not slow, here in the Barnard Zine Library, now that the spring semester is over.\nWe still have a lot to do, and fewer people to do it, plus we have staff doing unexpected things like taking vacations or traveling for conferences. I just got back from three days in Salem, MA with my BFF, who I met in library school and who sparked my love of zines.\nClaudia will be off to Gainesville, FL soon for a project with the Civic Media Center, which was their first zine library! And later, they'll attend the Zine Librairans unConference in San Francisco.\nBut for the moment, summer zine assistants Alex Owen and Erinma Onyewuchi, along with Claudia and me, are preparing for an MLC open house for alums, to be followed by working with lots of summer classes!\nJenna",
+    "3": "3\nEvents @ the Zine Lib\nClaudia Acosta, MLIS\nAs of June I, 2023, Barnard Library Zine Tech has completed their Masters in Library and Information Studies, with a concentration in archives.\nCongratulations, Claudia!!!\n[Photo of Claudia Acosta with a graduation cap]\nClaudia's capstone research proposal focused on archival labor in infoshops & autonomous archives.",
+    "4": "4\nInstagram Highlight\n[Drawing of a smartphone showing a photo of glasses and a bag]\nOkay, so this was our only post in May. We haven't charged either of the summer students with Ig duty yet.\nIn the meantime, if you left your glasses at the zine fair or have ever lost a water bottle at a zine workhsop, we probably have it. Email zines@barnard.edu.\n(Click to open post!)",
+    "5": "5\n\"We've got a zine for that!\"\nZines on...\nPOLICE & POLICING\n[Background text: WE KEEP US SAFE]\nSome of top subject headings used to describe the zines are\nPolice brutality\nPolitical activists\nTeenage girls\nPunk culture\nBlack lives matter movement\n[Photo: THE NEIGHBORHOOD IS WATCHING - Police car]\nClick here to learn more about our police & policing zines!",
+    "6": "6\nNew-to-Us Library of Congress Subject Headings\n- Alligators\n- California--Proposition 8 (2008)\n- Communication in families\n- Community radio\n- Film festivals\n- Global Financial Crisis, 2008-2009\n- Infertility\n- Jeans (Clothing)\n- Milwaukee (Wis.)\n- Neurodiversity\n- Olds, Sharon\n- Responsibility\n- Sexual minority college students"
+   }
+  },
+  "1": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "This is a library newsletter featuring zine reviews and staff updates."
+   },
+   "topics": [
+    "Politics & DIY",
+    "Queer & Feminist"
+   ],
+   "vibes": [
+    "earnest",
+    "playful"
+   ],
+   "origin": {
+    "publisher": "Barnard Zine Library",
+    "collective": "",
+    "city": "New York, NY",
+    "country": "",
+    "year": "2023",
+    "evidence": [
+     "page 8: Written & Published by the Barnard Zine Library in New York, NY 2023"
+    ]
+   },
+   "facts": [
+    "Page 7 mentions Danger Unheard : Deafness and the Police by Kerri of Deafula zine in collaboration with the NYC Research & Destroy anarchist collective.",
+    "Page 8 credits Jenna Freedman with compilation.",
+    "Page 8 credits Nayla Delgado BC '24 with design.",
+    "Page 8 credits Suze Myers BC'I6, Canva, & the Noun Project with graphics.",
+    "Page 8 states the newsletter was written & published by the Barnard Zine Library in New York, NY 2023."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "7": "Zine Review\n\nDanger Unheard :\nDeafness and the Police\n\nKerri of Deafula zine, in\ncollaboration with the NYC\nResearch & Destroy\nanarchist collective,\nwrites about police\nencounters in the deaf\ncommunity.\n\nThe authors advise what deaf people should\ndo when approached by the police, and how\ndespite every precaution a person can take\npolice brutality still occurs. The zine\ncontains reprints of articles about deaf\npeople killed by police.",
+    "8": "What's bringing the\nzine library staff joy\nthis month?\n\nentering their hag\nera (turning I9) and\nlearning how to cook\n-- Alex\n\nno more school work -- Claudia\n\nreuniting with family -- Erinma\n\nEsther Perbrandt gold\nmanicure -- Jenna\n\nCredits\n* Compiled by Jenna Freedman\n* Designed by Nayla Delgado BC '24\n* Graphics by Suze Myers BC'I6, Canva, &\nthe Noun Project\n* Written & Published by the Barnard Zine\nLibrary in New York, NY 2023\n\nSign up for our announcements list by emailing\nzines@barnard.edu!"
+   }
+  }
+ },
+ "synthesis": {
+  "is_zine": {
+   "verdict": "zine",
+   "reason": "This is an independent zine library newsletter featuring staff notes, updates, and zine reviews."
+  },
+  "topics": [
+   "Politics & DIY",
+   "Queer & Feminist"
+  ],
+  "vibes": [
+   "playful",
+   "earnest"
+  ],
+  "origin": {
+   "publisher": "Barnard Zine Library",
+   "collective": "Barnard Zine Library",
+   "city": "New York",
+   "country": "",
+   "year": "2023"
+  },
+  "original_language": "en",
+  "description_en": "The June 2023 newsletter from the Barnard Zine Library features staff news, subject heading updates, and zine reviews.",
+  "about_en": "This June 2023 newsletter was written and published by the Barnard Zine Library in New York, NY, compiled by Jenna Freedman and designed by Nayla Delgado. It highlights staff updates, a zine review of Danger Unheard: Deafness and the Police, and the library's monthly policing theme reveal.",
+  "description_original": "",
+  "about_original": "",
+  "ungrounded_dropped": [
+   "country='USA'"
+  ]
+ },
+ "translations": {
+  "es": {
+   "texts": {
+    "1": "[Banner de título:] BOLETÍN DE LA BIBLIOTECA DE ZINES DE BARNARD\n[Dibujo de un oso con gafas de sol y una chaqueta de zine sosteniendo tijeras, con un zine etiquetado 'A RLY COOL ZINE']\nJunio '23\nTÉN ORGULLO DE TU BIBLIOTECA DE ZINES\nSíguenos en Instagram @barnardzinelibrary",
+    "2": "2\nQueride tú-\n¿Estás listx para el verano?\nLas cosas van más lentas pero no lentas, aquí en la Biblioteca de Zines de Barnard, ahora que el semestre de primavera ha terminado.\nTodavía tenemos mucho que hacer, y menos gente para hacerlo, además tenemos personal haciendo cosas inesperadas como tomarse vacaciones o viajar a conferencias. Acabo de volver de tres días en Salem, MA con mi mejor amix, a quien conocí en la escuela de bibliotecología y quien encendió mi amor por los zines.\nClaudia se irá a Gainesville, FL pronto para un proyecto con el Civic Media Center, ¡que fue su primera biblioteca de zines! Y más tarde, asistirán a la Zine Librarians unConference en San Francisco.\nPero por el momento, lxs asistentes de zines de verano Alex Owen y Erinma Onyewuchi, junto con Claudia y yo, nos estamos preparando para una jornada de puertas abiertas del MLC para exalumnxs, ¡para luego trabajar con un montón de clases de verano!\nJenna",
+    "3": "3\nEventos @ la Biblio de Zines\nClaudia Acosta, MLIS\nA partir del 1 de junio de 2023, la técnica de zines de la Biblioteca Barnard ha completado su Maestría en Estudios de Biblioteconomía e Información, con concentración en archivos.\n¡¡¡Felicitaciones, Claudia!!!\n[Foto de Claudia Acosta con birrete de graduación]\nLa propuesta de investigación de tesis de Claudia se centró en el trabajo archivístico en infoshops y archivos autónomos.",
+    "4": "4\nDestacado de Instagram\n[Dibujo de un teléfono inteligente que muestra una foto de gafas y una bolsa]\nBueno, esta fue nuestra única publicación en mayo. Todavía no le hemos asignado la tarea de IG a ningunx de lxs estudiantes de verano.\nMientras tanto, si dejaste tus gafas en la feria de zines o alguna vez perdiste una botella de agua en un taller de zines, probablemente la tengamos. Envía un correo a zines@barnard.edu.\n(¡Haz clic para abrir la publicación!)",
+    "5": "5\n\"¡Tenemos un zine para eso!\"\nZines sobre...\nPOLICÍA Y POLICIALES\n[Texto de fondo: NOSOTRXS NOS CUIDAMOS]\nAlgunos de los encabezados de materia principales usados para describir los zines son\nBrutalidad policial\nActivistas políticos\nChicas adolescentes\nCultura punk\nMovimiento Black Lives Matter\n[Foto: EL VECINDARIO ESTÁ VIGILANDO - Coche de policía]\n¡Haz clic aquí para saber más sobre nuestros zines de policía y policiales!",
+    "6": "6\nEncabezados de Materia de la Biblioteca del Congreso Nuevos para Nosotrxs\n- Caimanes\n- California--Proposición 8 (2008)\n- Comunicación en las familias\n- Radio comunitaria\n- Festivales de cine\n- Crisis financiera global, 2008-2009\n- Infertilidad\n- Jeans (Ropa)\n- Milwaukee (Wis.)\n- Neurodiversidad\n- Olds, Sharon\n- Responsabilidad\n- Estudiantes universitarios de minorías sexuales",
+    "7": "Reseña de Zine\n\nPeligro Inaudito :\nLa Sordera y la Policía\n\nKerri del zine Deafula, en\ncolaboración con el colectivo\nanarquista de NYC\nResearch & Destroy,\nescribe sobre los encuentros\ncon la policía en la\ncomunidad sorda.\n\nLos autores aconsejan qué deben hacer las\npersonas sordas cuando son abordadas por la\npolicía, y cómo a pesar de todas las\nprecauciones que una persona pueda tomar,\nla brutalidad policial aún ocurre. El zine\ncontiene reimpresiones de artículos sobre\npersonas sordas asesinadas por la policía.",
+    "8": "What's bringing the\nzine library staff joy\nthis month?\n\nentrando en su era de\nbruja (cumpliendo 19)\ny aprendiendo a cocinar\n-- Alex\n\nno más trabajo escolar -- Claudia\n\nreuniéndose con su familia -- Erinma\n\nManicura dorada de\nEsther Perbrandt -- Jenna\n\nCréditos\n* Compilado por Jenna Freedman\n* Diseñado por Nayla Delgado BC '24\n* Gráficos por Suze Myers BC'I6, Canva, &\nthe Noun Project\n* Escrito y publicado por la Biblioteca de\nZines de Barnard en Nueva York, NY 2023\n\n¡Inscríbete a nuestra lista de anuncios\nenviando un correo a zines@barnard.edu!"
+   }
+  },
+  "pt": {
+   "texts": {
+    "1": "[Banner de título:] BOLETIM DA BIBLIOTECA DE ZINES DE BARNARD\n[Desenho de um urso de óculos de sol e jaqueta de zine segurando tesouras, com um zine rotulado 'A RLY COOL ZINE']\nJunho '23\nTENHA ORGULHO DA SUA BIBLIOTECA DE ZINES\nSiga-nos no Instagram @barnardzinelibrary",
+    "2": "2\nQueride você-\nEstás pronta para o verão?\nAs coisas estão mais devagar mas não devagar, aqui na Biblioteca de Zines de Barnard, agora que o semestre de primavera acabou.\nAinda temos muito o que fazer, e menos gente para fazer, além de termos funcionários fazendo coisas inesperadas como tirar férias ou viajar para conferências. Acabo de voltar de três dias em Salem, MA com minha melhor amige, quem conheci na faculdade de biblioteconomia e que despertou meu amor por zines.\nClaudia vai para Gainesville, FL em breve para um projeto com o Civic Media Center, que foi a primeira biblioteca de zines deles! E depois, eles vão participar da Zine Librarians unConference em São Francisco.\nMas por enquanto, os assistentes de zines de verão Alex Owen e Erinma Onyewuchi, junto com Claudia e eu, estamos nos preparando para um open house da MLC para ex-alunes, seguido de trabalhar com muitas turmas de verão!\nJenna",
+    "3": "3\nEventos @ a Biblio de Zines\nClaudia Acosta, MLIS\nA partir de 1 de junho de 2023, a técnica de zines da Biblioteca Barnard concluiu seu Mestrado em Estudos de Biblioteconomia e Informação, com concentração em arquivos.\nParabéns, Claudia!!!\n[Foto de Claudia Acosta com capelo de formatura]\nA proposta de pesquisa de conclusão de curso de Claudia focou no trabalho arquivístico em infoshops e arquivos autônomos.",
+    "4": "4\nDestaque do Instagram\n[Desenho de um smartphone mostrando uma foto de óculos e uma bolsa]\nOk, então esta foi nossa única postagem em maio. Ainda não encarregamos nenhum dos estudantes de verão do dever de IG.\nEnquanto isso, se você esqueceu seus óculos na feira de zines ou já perdeu uma garrafa de água em um oficina de zines, nós provavelmente temos. Mande um email para zines@barnard.edu.\n(Clique para abrir a postagem!)",
+    "5": "5\n\"Nós temos um zine para isso!\"\nZines sobre...\nPOLÍCIA E POLICIAMENTO\n[Texto de fundo: NÓS NOS CUIDAMOS]\nAlguns dos principais cabeçalhos de assunto usados para descrever os zines são\nBrutalidade policial\nAtivistas políticos\nAdolescentes\nCultura punk\nMovimento Black Lives Matter\n[Foto: A VIZINHANÇA ESTÁ VIGIANDO - Carro de polícia]\nClique aqui para saber mais sobre nossos zines de polícia e policiamento!",
+    "6": "6\nCabeçalhos de Assunto da Biblioteca do Congresso Novos para Nós\n- Jacarés\n- Califórnia--Proposição 8 (2008)\n- Comunicação nas famílias\n- Rádio comunitária\n- Festivais de cinema\n- Crise Financeira Global, 2008-2009\n- Infertilidade\n- Jeans (Vestuário)\n- Milwaukee (Wis.)\n- Neurodiversidade\n- Olds, Sharon\n- Responsabilidad\n- Estudantes universitários de minorias sexuais",
+    "7": "Resenha de Zine\n\nPerigo Inaudito :\nSurdez e a Polícia\n\nKerri do zine Deafula, em\ncolaboração com o coletivo\nanarquista de NYC\nResearch & Destroy,\nescreve sobre os encontros\ncom a polícia na\ncomunidade surda.\n\nOs autores aconselham o que as pessoas\nsurdas devem fazer quando abordadas pela\npolícia, e como apesar de todas as\nprecauções que uma pessoa possa tomar,\nainda ocorre brutalidade policial. O zine\ncontém reimpressões de artigos sobre\npessoas surdas mortas pela polícia.",
+    "8": "What's bringing the\nzine library staff joy\nthis month?\n\nentrando na sua era de\nhag (fazendo I9 anos)\ne aprendendo a cozinhar\n-- Alex\n\nchega de trabalho escolar -- Claudia\n\nreunindo-se com a família -- Erinma\n\nManicure dourada de\nEsther Perbrandt -- Jenna\n\nCréditos\n* Compilado por Jenna Freedman\n* Projetado por Nayla Delgado BC '24\n* Gráficos por Suze Myers BC'I6, Canva, &\nthe Noun Project\n* Escrito e Publicado pela Biblioteca de\nZines de Barnard em New York, NY 2023\n\nInscreva-se na nossa lista de anúncios\nenviando um email para zines@barnard.edu!"
+   }
+  },
+  "fr": {
+   "texts": {
+    "1": "[Bannière de titre :] BULLETIN DE LA BIBLIOTHÈQUE DE ZINES DE BARNARD\n[Dessin d'un ours avec des lunettes de soleil et une veste de zine tenant des ciseaux, avec un zine étiqueté 'A RLY COOL ZINE']\nJuin '23\nSOYEZ FIERS DE VOTRE BIBLIOTHÈQUE DE ZINES\nSuivez-nous sur Instagram @barnardzinelibrary",
+    "2": "2\nChertoi-\nEs-tu prêt·e pour l'été ?\nLes choses sont plus lents mais pas lentes, ici à la bibliothèque de zines de Barnard, maintenant que le semestre de printemps est terminé.\nNous avons encore beaucoup à faire, et moins de monde pour le faire, en plus nous avons du staff qui fait des choses inattendues comme prendre des vacances ou voyager pour des conférences. Je viens de rentrer de trois jours à Salem, MA avec ma bff, que j'ai rencontrée en école de bibliothécaires et qui a enflammé mon amour des zines.\nClaudia partira bientôt pour Gainesville, FL pour un projet avec le Civic Media Center, qui était leur première bibliothèque de zines ! Et plus tard, elles iront à la Zine Librarians unConference à San Francisco.\nMais pour l'instant, les assistants zines d'été Alex Owen et Erinma Onyewuchi, ainsi que Claudia et moi, se préparent pour une journée portes ouvertes du MLC pour les ancien·ne·s, suivie par du boulot avec plein de cours d'été !\nJenna",
+    "3": "3\nÉvénements @ la Biblio de Zines\nClaudia Acosta, MLIS\nDepuis le 1er juin 2023, la technicienne zines de la bibliothèque Barnard a complété sa maîtrise en sciences de l'information et des bibliothèques, avec une concentration en archives.\nFélicitations, Claudia !!!\n[Photo de Claudia Acosta avec une toque de fin d'études]\nLa proposition de recherche de fin d'études de Claudia portait sur le travail archivistique dans les infoshops et archives autonomes.",
+    "4": "4\nCoup de cœur Instagram\n[Dessin d'un smartphone montrant une photo de lunettes et d'un sac]\nBon, ça a été notre seule publication en mai. On n'a pas encore chargé les étudiants d'été du devoir d'IG.\nEn attendant, si tu as oublié tes lunettes à la foire aux zines ou si tu as déjà perdu une gourde à un atelier zine, on l'a sûrement. Envoie un mail à zines@barnard.edu.\n(Clique pour ouvrir la publication !)",
+    "5": "5\n\"On a un zine pour ça !\"\nZines sur...\nPOLICE ET POLICAGE\n[Texte d'arrière-plan : NOUS NOUS PROTÉGEONS]\nQuelques-uns des principaux vedettes-matière utilisées pour décrire les zines sont\nViolences policières\nMilitants politiques\nJeunes filles\nCulture punk\nMouvement Black Lives Matter\n[Photo : LE VOISINAGE SURVEILLE - Voiture de police]\nClique ici pour en savoir plus sur nos zines de police et de policage !",
+    "6": "6\nVedettes-Matière de la Bibliothèque du Congrès Nouvelles pour Nous\n- Alligators\n- Californie--Proposition 8 (2008)\n- Communication dans les familles\n- Radio communautaire\n- Festivals de cinéma\n- Crise financière mondiale, 2008-2009\n- Infertilité\n- Jeans (Vêtement)\n- Milwaukee (Wis.)\n- Neurodiversité\n- Olds, Sharon\n- Responsabilité\n- Étudiants universitaires issus de minorités sexuelles",
+    "7": "Chronique de Zine\n\nDanger Inouï :\nLa Surdité et la Police\n\nKerri du zine Deafula, en\ncolaboration avec le collectif\nanarchiste de NYC\nResearch & Destroy,\nécrit sur les interractions\navec la police dans la\ncommunauté sourde.\n\nLes auteurs conseillent ce que les sourds\ndoivent faire lorsqu'ils sont abordés par la\npolice, et comment malgré toutes les\nprécautions qu'une personne peut prendre,\nles violences policières se produisent\nquand même. Le zine contient des\nréimpressions d'articles sur des personnes\nsourdes tuées par la police.",
+    "8": "What's bringing the\nzine library staff joy\nthis month?\n\nentrer dans leur ère\nmarâtre (avoir I9 ans)\net apprendre à cuisiner\n-- Alex\n\nplus de travail scolaire -- Claudia\n\nretrouvailles en famille -- Erinma\n\nManucure dorée Esther\nPerbrandt -- Jenna\n\nCrédits\n* Compilé par Jenna Freedman\n* Conçu par Nayla Delgado BC '24\n* Graphismes par Suze Myers BC'I6, Canva, &\nthe Noun Project\n* Écrit et publié par la Bibliothèque de\nZines de Barnard à New York, NY 2023\n\nInscrivez-vous à notre liste d'annonces\nen envoyant un e-mail à zines@barnard.edu !"
+   }
+  },
+  "de": {
+   "texts": {
+    "1": "[Titelbanner:] BARNARD ZINE LIBRARY NEWSLETTER\n[Zeichnung eines Bären mit Sonnenbrille und einer Zine-Jacke, der eine Schere hält, mit einem Zine auf dem 'A RLY COOL ZINE' steht]\nJuni '23\nSEI STOLZ AUF DEINE ZINE-BIBLIOTHEK\nFolge uns auf Instagram @barnardzinelibrary",
+    "2": "2\nLiebe/r Du-\nBist du bereit für den Sommer?\nHier in der Barnard Zine Library geht es ruhiger zu, aber nicht langsam, jetzt wo das Frühlingssemester vorbei ist.\nWir haben immer noch viel zu tun und weniger Leute, die es tun, außerdem machen Mitarbeiter unerwartete Dinge wie Urlaub oder Reisen zu Konferenzen. Ich bin gerade von drei Tagen aus Salem, MA zurückgekommen, mit meiner BFF, die ich in der Bibliotheksschule kennengelernt habe und die meine Liebe zu Zines entfacht hat.\nClaudia wird bald nach Gainesville, FL aufbrechen für ein Projekt mit dem Civic Media Center, das deren erste Zine-Bibliothek war! Und später besuchen sie die Zine Librarians unConference in San Francisco.\nAber im Moment bereiten sich die Sommer-Zine-Assistenten Alex Owen und Erinma Onyewuchi zusammen mit Claudia und mir auf einen MLC-Tag der offenen Tür für Alumni vor, gefolgt von der Arbeit mit vielen Sommerkursen!\nJenna",
+    "3": "3\nEvents @ der Zine-Lib\nClaudia Acosta, MLIS\nSeit dem 1. Juni 2023 hat Barnard Library Zine Tech ihren Master in Bibliotheks- und Informationswissenschaften mit Schwerpunkt Archiven abgeschlossen.\nHerzlichen Glückwunsch, Claudia!!!\n[Foto von Claudia Acosta mit Doktorhut]\nClaudias Masterarbeits-Forschungsvorschlag konzentrierte sich auf Archivarbeit in Infoshops & autonomen Archiven.",
+    "4": "4\nInstagram Highlight\n[Zeichnung eines Smartphones, das ein Foto von einer Brille und einer Tasche zeigt]\nOkay, das war also unser einziges Posting im Mai. Wir haben noch keinen der Sommerstudierenden mit IG-Dienst beauftragt.\nIn der Zwischenzeit, wenn du deine Brille auf der Zine-Messe vergessen hast oder schon mal eine Wasserflasche bei einem Zine-Workshop verloren hast, haben wir sie wahrscheinlich. Schick eine E-Mail an zines@barnard.edu.\n(Klick, um Beitrag zu öffnen!)",
+    "5": "5\n\"Dazu haben wir ein Zine!\"\nZines über...\nPOLIZEI & POLIZEiarbeit\n[Hintergrundtext: WIR BESCHÜTZEN UNS SELBST]\nEinige der Top-Schlagwörter, die zur Beschreibung der Zines verwendet werden, sind\nPolizeigewalt\nPolitische Aktivistinnen\nTeenager-Mädchen\nPunk-Kultur\nBlack lives matter Bewegung\n[Foto: THE NEIGHBORHOOD IS WATCHING - Polizeiauto]\nKlicke hier, um mehr über unsere Polizei- und Polizeiarbeits-Zines zu erfahren!",
+    "6": "6\nNeu für uns: Library of Congress Schlagwörter\n- Alligatoren\n- Kalifornien--Proposition 8 (2008)\n- Kommunikation in Familien\n- Gemeinschaftsradio\n- Filmfestivals\n- Globale Finanzkrise, 2008-2009\n- Unfruchtbarkeit\n- Jeans (Kleidung)\n- Milwaukee (Wis.)\n- Neurodiversität\n- Olds, Sharon\n- Verantwortung\n- Sexuelle Minderheiten unter College-Studierenden",
+    "7": "Zine-Rezension\n\nDanger Unheard :\nTaubheit und die Polizei\n\nKerri vom Deafula Zine schreibt\nin Zusammenarbeit mit dem\nanarchistischen Kollektiv\nResearch & Destroy aus NYC\nüber Polizeieinsätze in der\nTauben-Gemeinschaft.\n\nDie Autorinnen raten, was taube Menschen tun sollten, wenn sie von der Polizei angesprochen werden, und wie trotz aller Vorsichtsmaßnahmen, die man treffen kann, immer noch Polizeigewalt vorkommt. Das Zine enthält Nachdrucke von Artikeln über taube Menschen, die von der Polizei getötet wurden.",
+    "8": "Was der Zine-Bibliothek-Stab\ndiesen Monat freut\n\ndie Schreckschrauben-Ära\nzu betreten (19 werden)\nund kochen lernen\n-- Alex\n\nkeine Schularbeit mehr -- Claudia\n\nFamilienwiedervereinigung -- Erinma\n\nEsther Perbrandt Gold-\nManiküre -- Jenna\n\nCredits\n* Zusammengestellt von Jenna Freedman\n* Entworfen von Nayla Delgado BC '24\n* Grafiken von Suze Myers BC'I6, Canva & dem Noun Project\n* Geschrieben & Veröffentlicht von der Barnard Zine Library in New York, NY 2023\n\nMelde dich für unseren Ankündigungs-Verteiler an, indem du eine E-Mail an zines@barnard.edu schreibst!"
+   }
+  },
+  "it": {
+   "texts": {
+    "1": "[Banner del titolo:] BARNARD ZINE LIBRARY NEWSLETTER\n[Disegno di un orso con occhiali da sole e una giacca da zine che tiene delle forbici, con una zine con l'etichetta 'A RLY COOL ZINE']\nGiugno '23\nANDAI FIERA DELLA TUA BIBLIOTECA DI ZINE\nSeguici su Instagram @barnardzinelibrary",
+    "2": "2\nCara/o Tu-\nSei pronta/o per l'estate?\nLe cose sono più lente ma non lente, qui alla Barnard Zine Library, ora che il semestre primaverile è finito.\nAbbiamo ancora molto da fare e meno persone per farlo, in più abbiamo staff che fa cose inaspettate come prendere vacanze o viaggiare per conferenze. Sono appena tornata da tre giorni a Salem, MA con la mia BFF, che ho conosciuto alla scuola di biblioteconomia e che ha acceso il mio amore per le zine.\nClaudia partirà presto per Gainesville, FL per un progetto con il Civic Media Center, che è stata la loro prima biblioteca di zine! E più tardi, parteciperanno alla Zine Librarians unConference a San Francisco.\nMa per il momento, le assistenti di zine estive Alex Owen e Erinma Onyewuchi, insieme a Claudia e me, si stanno preparando per un open house dell'MLC per gli alumni, che sarà seguito dal lavoro con un sacco di classi estive!\nJenna",
+    "3": "3\nEventi @ la Zine Lib\nClaudia Acosta, MLIS\nDal 1° giugno 2023, Barnard Library Zine Tech ha completato il suo Master in Studi di Biblioteconomia e Informazione, con una specializzazione in archivi.\nCongratulazioni, Claudia!!!\n[Foto di Claudia Acosta con un berretto di laurea]\nLa proposta di ricerca per la tesi di Claudia si è concentrata sul lavoro archivistico negli infoshops e negli archivi autonomi.",
+    "4": "4\nIn evidenza su Instagram\n[Disegno di uno smartphone che mostra la foto di occhiali e una borsa]\nOkay, quindi questo è stato il nostro unico post a maggio. Non abbiamo ancora incaricato nessuno degli studenti estivi del dovere di IG.\nNel frattempo, se hai dimenticato i tuoi occhiali alla fiera delle zine o hai mai perso una bottiglia d'acqua a un workshop di zine, probabilmente ce l'abbiamo. Invia un'email a zines@barnard.edu.\n(Clicca per aprire il post!)",
+    "5": "5\n\"Abbiamo una zine per questo!\"\nZine su...\nPOLIZIA E POLIZIOTTI\n[Testo di sfondo: CI PROTEGGIAMO DA SOLI]\nAlcune delle principali intestazioni di soggetto utilizzate per descrivere le zine sono\nBrutalità della polizia\nAttivisti politici\nRagazze adolescenti\nCultura punk\nMovimento Black lives matter\n[Foto: THE NEIGHBORHOOD IS WATCHING - Auto della polizia]\nClicca qui per saperne di più sulle nostre zine su polizia e poliziotti!",
+    "6": "6\nNuove intestazioni di soggetto della Library of Congress per noi\n- Alligatori\n- California--Proposition 8 (2008)\n- Comunicazione nelle famiglie\n- Radio comunitaria\n- Festival cinematografici\n- Crisi finanziaria globale, 2008-2009\n- Infertilità\n- Jeans (Abbigliamento)\n- Milwaukee (Wis.)\n- Neurodiversità\n- Olds, Sharon\n- Responsabilità\n- Studenti universitari di minoranze sessuali",
+    "7": "Recensione di Zine\n\nDanger Unheard :\nLa sordezza e la polizia\n\nKerri di Deafula zine, in\ncollaborazione con il\ncollettivo anarchico di NYC\nResearch & Destroy,\nscrive sugli incontri con\nla polizia nella comunità\nsorda.\n\nGli autori consigliano cosa dovrebbero fare le persone sorde quando vengono avvicinate dalla polizia, e come, nonostante tutte le precauzioni che una persona possa prendere, la brutalità della polizia si verifichi ancora. La zine contiene ristampe di articoli su persone sorde uccise dalla polizia.",
+    "8": "Cosa sta portando gioia\nallo staff della biblioteca\ndi zine questo mese?\n\nentrare nella loro era da strega\n(compiere 19 anni) e\nimparare a cucinare\n-- Alex\n\nniente più compiti scolastici -- Claudia\n\nriunirsi con la famiglia -- Erinma\n\nmanicure oro di\nEsther Perbrandt -- Jenna\n\nCrediti\n* Compilato da Jenna Freedman\n* Progettato da Nayla Delgado BC '24\n* Grafiche di Suze Myers BC'I6, Canva e\nre Noun Project\n* Scritto e pubblicato dalla Barnard Zine\nLibrary a New York, NY 2023\n\nIscriviti alla nostra mailing list degli annunci inviando un'email a\nzines@barnard.edu!"
+   }
+  },
+  "ja": {
+   "texts": {
+    "1": "[タイトルバナー:] バーナード・ジン・ライブラリー・ニュースレター\n[サングラスをかけ、ジン・ジャケットを着てハサミを持った熊の絵。『A RLY COOL ZINE』と書かれたジンを持っている]\n23年6月\n自分のジン・ライブラリーに誇りをを持とう\nInstagramでフォローしてね @barnardzinelibrary",
+    "2": "2\nあなたへ-\n夏の準備はできてる？\n春学期が終わって、ここバーナード・ジン・ライブラリーでは、事態はゆっくりだけどスローってわけじゃないよ。\nやることはたくさんあるのに人手は少なくて、そのうえ休暇を取ったり学会のために旅行したりする予期せぬことをするスタッフもいるしね。私は図書館学校で出会って私のジンへの愛に火をつけてくれたBFFと一緒に、MA州セーラムでの3日間から戻ったばかり。\nクラウディアは、最初のジン・ライブラリーであるシビック・メディア・センターでのプロジェクトのために、もうすぐFL州ゲインズビルに出発するよ！そしてその後は、サンフランシスコで開催されるジン・ライブラリアンズ・アンコンファレンスに参加する予定。\nでも今のところは、夏のジン・アシスタントのアレックス・オーウェンとエリンマ・オニェウチ、そしてクラウディアと私の4人で、卒業生向けのMLCオープンハウスの準備をしていて、そのあとはたくさんの夏期クラスと一緒に仕事をする予定！\nジェナ",
+    "3": "3\nイベント @ ジン・リブ\nクラウディア・アコスタ、MLIS\n2023年6月1日現在、バーナード・ライブラリー・ジン・テックのクラウディアが、アーカイブを専攻して図書館情報学の修士号を取得しました。\nおめでとう、クラウディア！！！\n[卒業帽をかぶったクラウディア・アコスタの写真]\nクラウディアの修了研究プロポーザルは、インフォショップや自律的アーカイブにおけるアーカイブ労働に焦点を当てていました。",
+    "4": "4\nインスタグラム・ハイライト\n[眼鏡とバッグの写真を表示しているスマートフォンの絵]\nえっと、つまりこれが5月の唯一の投稿だったよ。夏の学生のどちらにもまだIGの担当を言い渡していないんだ。\nそんなわけで、もしジン・フェアに眼鏡を置き忘れたり、ジン・ワークショップで水筒をなくしたことがあったりしたら、おそらく私たちが持ってるよ。zines@barnard.edu にメールしてね。\n（クリックして投稿を開く！）",
+    "5": "5\n「それにぴったりのジンがあるよ！」\nこんなテーマのジン...\n警察と警察活動\n[背景テキスト：私たちが自分たちを守る]\nジンを説明するためによく使われるトップの件名のいくつか：\n警察の暴力\n政治活動家\nティーンエイジャーの女の子\nパンク文化\nブラック・ライヴズ・マター運動\n[写真：THE NEIGHBORHOOD IS WATCHING - パトカー]\nここをクリックして、私たちの警察と警察活動のジンについてもっと知ろう！",
+    "6": "6\n私たちにとっての新しい議会図書館件名（Library of Congress Subject Headings）\n- ワニ\n- カリフォルニア州--提案8号 (2008年)\n- 家族内のコミュニケーション\n- コミュニティ・ラジオ\n- 映画祭\n- 世界金融危機、2008年-2009年\n- 不妊症\n- ジーンズ（衣類）\n- ミルウォーキー (ウィスコンシン州)\n- ニューロダイバーシティ\n- オールドズ、シャロン\n- 責任\n- 性的マイノリティの大学生",
+    "7": "ジン書評\n\nデンジャー・アンハード：\nろう者と警察\n\n『Deafula』ジンのケリーが、\nNYCの「リサーチ＆デストロイ」\nアナーキスト集団との協力のもと、\nろうコミュニティにおける\n警察との遭遇について書いています。\n\n著者は、ろう者が警察に声をかけられたときにどうすべきか、そしてどれだけ予防策を講じても警察の暴力がいかに発生してしまうかをアドバイスしています。このジンには、警察によって殺害されたろう者に関する記事の再録が含まれています。",
+    "8": "今月、ジン・ライブラリーの\nスタッフに喜びをもたらしているもの\n\nハグ（ババア）の時代に突入すること\n（19歳になること）と料理を学ぶこと\n-- アレックス\n\n学校の宿題がもうないこと -- クラウディア\n\n家族との再会 -- エリンマ\n\nエステル・ペルブラントのゴールド\nマニキュア -- ジェナ\n\nクレジット\n* ジェナ・フリードマンによる編集\n* ネイラ・デルガド BC '24によるデザイン\n* スーズ・マイヤー BC'I6、Canva、＆\nザ・ナウン・プロジェクトによるグラフィック\n* ニューヨーク州ニューヨークのバーナード・ジン・ライブラリーによる執筆・発行 2023年\n\nzines@barnard.edu にメールして、アナウンスメント・リストに登録してね！"
+   }
+  },
+  "zh": {
+   "texts": {
+    "1": "[标题横幅：] 巴纳德小册子图书馆通讯\n[戴太阳镜、穿小册子夹克并拿着剪刀的熊的画，旁边是一本标有“一本超酷的小册子”的小册子]\n23年6月\n为你拥有的的小册子图书馆感到自豪\n在Instagram上关注我们 @barnardzinelibrary",
+    "2": "2\n亲爱的你－\n你准备好迎接夏天了吗？\n随着春季学期的结束，巴纳德小册子图书馆这里的事情变慢了，但也谈不上慢。\n我们还有很多事情要做，但人手却变少了，而且我们的员工还在搞一些意想不到的事情，比如休假或者去外地参加会议。我刚和我的闺蜜从马萨诸塞州塞勒姆度过三天回来，我和她在图书馆学校认识的，正是她点燃了我对小册子的热爱。\n克劳迪娅很快就要去佛罗里达州盖恩斯维尔参与一个项目，合作对象是公民媒体中心，那可是他们的第一个小册子图书馆！随后，他们将前往旧金山参加小册子图书管理员非会议。\n但目前，夏季小册子助理亚历克斯·欧文和埃琳玛·奥涅乌奇，还有克劳迪娅和我，正在为面向校友的MLC开放日做准备，接下来还要应对大量的夏季课程！\n珍娜",
+    "3": "3\n小册子图书馆的活动\n克劳迪娅·阿科斯塔，图书馆学硕士\n截至2023年6月1日，巴纳德图书馆小册子技术员已完成其图书馆与信息学硕士学位，主修档案方向。\n恭喜克劳迪娅！！！\n[克劳迪娅·阿科斯塔戴着毕业帽的照片]\n克劳迪娅的毕业论文研究提案聚焦于信息店和自治档案中的档案劳工。",
+    "4": "4\nInstagram精选\n[显示一副眼镜和一个包的照片的智能手机画]\n好吧，这是我们在五月份唯一的发帖。我们还没给任何一个夏季生指派Ins值班任务呢。\n与此同时，如果你把眼镜落在了小册子市集上，或者在小册子工作坊里丢过水杯，我们大概率还留着。发邮件至 zines@barnard.edu。\n（点击打开帖子！）",
+    "5": "5\n“我们有相应的小册子！”\n关于……的小册子\n警察与警务\n[背景文字：我们保护我们自己]\n用于描述这些小册子的最主要的主题词有\n警察暴力\n政治活动家\n女青少年\n朋克文化\n黑人的命也是命运动\n[照片：街坊邻居在看着——警车]\n点击这里了解更多关于我们关于警察与警务的小册子！",
+    "6": "6\n我们图书馆新启用的国会图书馆主题词\n- 短吻鳄\n- 加利福尼亚州——第8号提案（2008年）\n- 家庭中的沟通\n- 社区广播\n- 电影节\n- 2008-2009年全球金融危机\n- 不孕不育\n- 牛仔裤（服装）\n- 密尔沃基（威斯康星州）\n- 神经多样性\n- 奥尔兹，莎朗\n- 责任\n- 性少数群体大学生",
+    "7": "小册子书评\n\n未闻之险：\n聋哑与警察\n\n来自“聋哑福拉”小册子的克里，与纽约市“研究与摧毁”无政府主义集体合作，撰写了关于聋哑社群与警察遭遇的文章。\n\n作者建议聋哑人在面对警察盘问时该怎么做，以及尽管一个人可以采取各种预防措施，但警察暴力仍然会发生。小册子中收录了关于聋哑人被警察杀害的文章的重印版。",
+    "8": "本月是什么让小册子图书馆员工感到快乐？\n\n进入他们的老太婆时代（即将19岁）并学习如何做饭 —— 亚历克斯\n\n再也没有学校作业了 —— 克劳迪娅\n\n与家人团聚 —— 埃琳玛\n\n埃斯特·佩尔布兰特金色美甲 —— 珍娜\n\n致谢\n* 由珍娜·弗里德曼汇编\n* 由内拉·德尔加多（BC '24）设计\n* 图形由苏泽·迈尔斯（BC '16）、Canva 以及 The Noun Project 提供\n* 由纽约州纽约市的巴纳德小册子图书馆撰写并出版 2023年\n\n发送电子邮件至 zines@barnard.edu 订阅我们的公告列表！"
+   }
+  },
+  "ko": {
+   "texts": {
+    "1": "[제목 배너:] 바너드 진 라이브러리 뉴스레터\n[가위와 'A RLY COOL ZINE'이라고 적힌 진을 들고 선글라스를 낀 곰 그림]\n23년 6월\n당신의 진 라이브러리에 자부심을 가지세요\n인스타그램 팔로우 @barnardzinelibrary",
+    "2": "2\n에게-\n여름 준비 되셨나요?\n봄 학기가 끝나고 지금 바너드 진 라이브러리에는 일이 조금 느슨해졌지만 그렇다고 완전히 멈춘 건 아니에요.\n할 일은 여전히 산더미인데 일할 사람은 줄었고, 게다가 휴가를 가거나 학회 참석차 여행을 가는 등 직원들이 엉뚱한 짓을 하고 있거든요. 저는 도서관 학교에서 만나 제게 진에 대한 사랑을 일깨워준 베프와 함께 매사추세츠주 세일럼에서 3일을 보내고 방금 돌아왔어요.\n클라우디아는 최초의 진 라이브러리였던 시빅 미디어 센터와의 프로젝트를 위해 조만간 플로리다주 게인즈빌로 떠날 예정이에요! 그리고 나서는 샌프란시스코에서 열리는 진 사서 언컨퍼런스에 참석할 거고요.\n하지만 지금 당장은, 여름 진 조수 인 앨릭스 오웬과 에린마 오뉴우치, 그리고 클라우디아와 저까지 모두 동문들을 위한 MLC 오픈 하우스를 준비하고 있고, 그 후에는 수많은 여름 계절 수업들과 함께 일하게 될 거예요!\n제나",
+    "3": "3\n진 도서관의 행사들\n클라우디아 아코스타, MLIS\n2023년 6월 1일 기준으로, 바너드 도서관 진 테크인 클라우디아가 아카이브 전공으로 문헌정보학 석사 학위를 취득했습니다.\n클라우디아 축하해!!!\n[학사모를 쓴 클라우디아 아코스타의 사진]\n클라우디아의 캡스톤 연구 제안서는 인포숍 및 자율 아카이브에서의 아카이브 노동에 초점을 맞추었어요.",
+    "4": "4\n인스타그램 하이라이트\n[안경과 가방 사진이 나오는 스마트폰 그림]\n자, 그러니까 이게 5월의 유일한 게시물이었어요. 아직 여름 학생들한테 인스타 담당 업무를 맡기지 않았거든요.\n그동안 혹시 진 페어에서 안경을 두고 왔거나 진 워크숍에서 물병을 잃어버린 적이 있다면, 우리가 가지고 있을 확률이 높아요. zines@barnard.edu로 이메일을 주세요.\n(클릭해서 게시물 열기!)",
+    "5": "5\n\"그에 딱 맞는 진이 있어요!\"\n~에 대한 진들...\n경찰 & 폴리싱\n[배경 텍스트: 우리 스스로를 지킨다]\n진을 설명하는 데 사용된 상위 주제어 중 일부는 다음과 같아요\n경찰 폭력\n정치 활동가\n10대 소녀들\n펑크 문화\n흑인의 생명도 소중하다 운동\n[사진: 이웃이 지켜보고 있다 - 경찰차]\n경찰 및 폴리싱 진에 대해 더 알아보려면 여기를 클릭하세요!",
+    "6": "6\n의회도서관 주제어 중 새로 도입된 것들\n- 앨리게이터\n- 캘리포니아주 -- 제8발의안 (2008년)\n- 가족 내 커뮤니케이션\n- 커뮤니티 라디오\n- 영화제\n- 2008-2009년 글로벌 금융위기\n- 불임\n- 청바지 (의류)\n- 밀워키 (위스콘신주)\n- 신경다양성\n- 올즈, 샤론\n- 책임\n- 성소수자 대학생",
+    "7": "진 리뷰\n\n들어보지 못한 위험:\n청각 장애와 경찰\n\n데푸라 진의 케리가 뉴욕의\n'연구와 파괴' 아나키스트\n콜렉티브와 협력하여\n청각 장애인 커뮤니티의\n경찰 조우에 대해 씁니다.\n\n저자들은 청각 장애인이 경찰의 접근을 받았을 때 무엇을 해야 하는지, 그리고 개인이 아무리 예방 조치를 취해도 경찰 폭력이 여전히 어떻게 발생하는지 조언합니다. 이 진에는 경찰에 의해 살해된 청각 장애인에 관한 기사들의 재인쇄본이 포함되어 있습니다.",
+    "8": "이번 달 진 도서관\n직원들을 기쁘게 하는\n것들은 무엇인가요?\n\n할머니 시대로 접어들기 (19세가 됨)와 요리 배우기 -- 앨릭스\n\n더 이상의 학교 과제는 없음 -- 클라우디아\n\n가족과의 재회 -- 에린마\n\n에스터 페르브란트 골드 매니큐어 -- 제ナ\n\n크레딧\n* 제나 프리드먼 편집\n* 나일라 델가도 BC '24 디자인\n* 수제 마이어스 BC '16, 캔바, & 더 눈 프로젝트 그래픽\n* 2023년 뉴욕주 뉴욕시 바너드 진 라이브러리 작성 및 발행\n\nzines@barnard.edu로 이메일을 보내 공지 메일링 리스트에 가입하세요!"
+   }
+  },
+  "ar": {
+   "texts": {
+    "1": "[لافتة العنوان:] نشرة مكتبة المجلات المستقلة في بارنارد\n[رسم لدب يرتدي نظارة شمسية وسترة مجلات مستقلة ويحمل مقصاً، مع مجلة تحمل علامة 'مجلة رائعة حقاً']\nيونيو '23\nافتخر بمكتبة المجلات المستقلة الخاصة بك\nتابعنا على إنستغرام @barnardzinelibrary",
+    "2": "2\nعزيزي القارئ-\nهل أنت مستعد للصيف؟\nالأمور أبطأ قليلاً ولكنها ليست بطيئة، هنا في مكتبة المجلات المستقلة في بارنارد، الآن بعد أن انتهى الفصل الدراسي الربيعي.\nلا يزال لدينا الكثير لنفعله، وأشخاص أقل للقيام بذلك، بالإضافة إلى أن لدينا موظفين يقومون بأمور غيرคาดة مثل أخذ إجازات أو السفر لحضور مؤتمرات. لقد عُدت للتو من ثلاثة أيام في سالم، ماساتشوستس مع صديقتي المقربة، التي تعرفت عليها في مدرسة المكتبات والتي أشعلت حبي للمجلات المستقلة.\nستتوجه كلوديا إلى غينسفيل، فلوريدا قريباً لمشروع مع مركز الإعلام المدني، والذي كان أول مكتبة مجلات مستقلة لهم! ولحقاً، ستحضر مؤتمر أمناء مكتبات المجلات المستقلة في سان فرانسيسكو.\nولكن في الوقت الحالي، يقوم مساعدا المجلات الصيفية أليكس أووين وإيرينما أونيويتشي، جنباً إلى جنب مع كلوديا ومعي، بالتحضير ليوم مفتوح لمركز الأبحاث والتعلم للخريجين، يليه العمل مع الكثير من الفصول الصيفية!\nجينا",
+    "3": "3\nالفعاليات في مكتبة المجلات\nكلوديا أكوستا، ماجستير في علوم المكتبات والمعلومات\nاعتباراً من 1 يونيو 2023، أكملت تقنية المجلات المستقلة في مكتبة بارنارد درجة الماجستير في دراسات المكتبات والمعلومات، مع تركيز في الأرشيف.\nمبروك يا كلوديا!!!\n[صورة لكلوديا أكوستا وهي ترتدي قبعة التخرج]\nركز مقترح بحث مشروع تخرج كلوديا على العمل الأرشيفي في المتاجر المعلوماتية والأرشيفات المستقلة.",
+    "4": "4\nأبرز ما في إنستغرام\n[رسم لهاتف ذكي يظهر صورة لنظارات وحقيبة]\nحسناً، إذن كان هذا منشورنا الوحيد في مايو. لم نكلف أيًا من طلاب الصيف بمهمة إنستغرام بعد.\nوفي الوقت نفسه، إذا نسيت نظارتك في معرض المجلات المستقلة أو فقدت زجاجة مياه في ورشة عمل للمجلات، فمن المحتمل أننا نحتفظ بها. أرسل بريداً إلكترونياً إلى zines@barnard.edu.\n(انقر لفتح المنشور!)",
+    "5": "5\n\"لدينا مجلة مستقلة لهذا الأمر!\"\nمجلات مستقلة عن...\nالشرطة والأمن\n[نص الخلفية: نحن نحمي أنفسنا]\nبعض الموضوعات الرئيسية المستخدمة لوصف المجلات المستقلة هي\nوحشية الشرطة\nالنشطاء السياسيون\nالفتيات المراهقات\nثقافة البانك\nحركة حياة السود مهمة\n[صورة: الحي يراقب - سيارة شرطة]\nانقر هنا لمعرفة المزيد عن مجلات الشرطة والأمن لدينا!",
+    "6": "6\nرؤوس موضوعات مكتبة الكونغرس الجديدة بالنسبة لنا\n- التماسيح\n- كاليفورنيا - الاقتراح 8 (2008)\n- التواصل داخل العائلات\n- راديو المجتمع\n- مهرجانات الأفلام\n- الأزمة المالية العالمية، 2008-2009\n- العقم\n- الجينز (الملابس)\n- ميلووكي (ويسكونسن)\n- التنوع العصبي\n- أولدز، شارون\n- المسؤولية\n- طلاب الجامعات من الأقليات الجنسية",
+    "7": "مراجعة مجلة مستقلة\n\nخطر لم يُسمع به:\nالصمم والشرطة\n\nتكتب كيري من مجلة ديَفولا المستقلة، بالتعاون مع تجمع \"البحث والتدمير\" الفوضوي في مدينة نيويورك، عن مواجهات الشرطة في مجتمع الصم.\n\nتقدم الكاتبة نصائح حول ما يجب على الصم فعله عند اقتراب الشرطة منهم، وكيف أنه على الرغم من كل الاحتياطات التي يمكن للشخص اتخاذها، إلا أن وحشية الشرطة لا تزال تحدث. تحتوي المجلة المستقلة على إعادة طبع لمقالات حول الصم الذين قتلوا على يد الشرطة.",
+    "8": "ما الذي يجلب السعادة\nلموظفي مكتبة المجلات المستقلة\nهذا الشهر؟\n\nالدخول في مرحلة العجوز الشمطاء (بلوغ 19 عاماً) وتعلم الطبخ -- أليكس\n\nلا مزيد من الواجبات المدرسية -- كلوديا\n\nلم الشمل مع العائلة -- إيرينما\n\nمانيكير إستر بيربراند الذهبي -- جينا\n\nفريق العمل\n* جُمِع بواسطة جينا فريدمان\n* صُمِم بواسطة نايلا دلغادو فصل '24\n* الرسومات بواسطة سوزي مايرز فصل '16، كانفا، و The Noun Project\n* كُتِب ونُشِر بواسطة مكتبة المجلات المستقلة في بارنارد في نيويورك، نيويورك 2023\n\nسجل في قائمة الإعلانات الخاصة بنا عن طريق إرسال بريد إلكتروني إلى zines@barnard.edu!"
+   }
+  }
+ },
+ "requests_used": 9,
+ "updated_at": "2026-12-26T01:51:26+00:00",
+ "flags": [],
+ "screen": {
+  "hate": {
+   "found": false,
+   "reason": ""
+  },
+  "right_wing": {
+   "found": false,
+   "reason": ""
+  }
+ },
+ "notes": {
+  "es": {
+   "description": "El boletín de junio de 2023 de la Barnard Zine Library incluye noticias del personal, actualizaciones de encabezados de materia y reseñas de fanzines.",
+   "about": "Este boletín de junio de 2023 fue escrito y publicado por la Barnard Zine Library en Nueva York, Nueva York, recopilado por Jenna Freedman y diseñado por Nayla Delgado. Destaca novedades del personal, una reseña del fanzine Danger Unheard: Deafness and the Police y la revelación del tema mensual sobre vigilancia policial de la biblioteca."
+  },
+  "pt": {
+   "description": "O boletim informativo de junho de 2023 da Barnard Zine Library traz notícias da equipe, atualizações de cabeçalhos de assunto e resenhas de zines.",
+   "about": "Este boletim de junho de 2023 foi escrito e publicado pela Barnard Zine Library em Nova York, NY, compilado por Jenna Freedman e desenhado por Nayla Delgado. Ele destaca atualizações da equipe, uma resenha do zine Danger Unheard: Deafness and the Police e a revelação do tema mensal da biblioteca sobre policiamento."
+  },
+  "fr": {
+   "description": "La lettre d'information de juin 2023 de la Barnard Zine Library présente des actualités sur l'équipe, des mises à jour de vedettes-matières et des critiques de zines.",
+   "about": "Cette lettre d'information de juin 2023 a été rédigée et publiée par la Barnard Zine Library à New York, NY, compilée par Jenna Freedman et conçue par Nayla Delgado. Elle met en avant des nouvelles de l'équipe, une critique du zine Danger Unheard: Deafness and the Police ainsi que la révélation du thème mensuel de la bibliothèque sur le maintien de l'ordre."
+  },
+  "de": {
+   "description": "Der Newsletter der Barnard Zine Library vom Juni 2023 enthält Personalia, Aktualisierungen von Schrifttumskennzeichnungen und Zine-Besprechungen.",
+   "about": "Dieser Newsletter vom Juni 2023 wurde von der Barnard Zine Library in New York, NY, verfasst und veröffentlicht, zusammengestellt von Jenna Freedman und gestaltet von Nayla Delgado. Er hebt Personalneuigkeiten, eine Besprechung des Zines Danger Unheard: Deafness and the Police sowie die Enthüllung des monatlichen Polizeithemas der Bibliothek hervor."
+  },
+  "it": {
+   "description": "La newsletter di giugno 2023 della Barnard Zine Library include notizie sullo staff, aggiornamenti sulle intestazioni di soggetto e recensioni di zine.",
+   "about": "Questa newsletter di giugno 2023 è stata scritta e pubblicata dalla Barnard Zine Library di New York, NY, compilata da Jenna Freedman e progettata da Nayla Delgado. Mette in evidenza aggiornamenti sullo staff, una recensione della zine Danger Unheard: Deafness and the Police e la rivelazione del tema mensile della biblioteca sulla polizia."
+  },
+  "ja": {
+   "description": "バーナード・ジン・ライブラリーの2023年6月のニュースレターには、スタッフのニュース、件名見出しの更新情報、ジンのレビューが掲載されています。",
+   "about": "この2023年6月のニュースレターはニューヨーク州ニューヨークのバーナード・ジン・ライブラリーによって執筆・発行され、ジェナ・フリードマンが編集し、ネイラ・デルガドがデザインしました。スタッフの近況、ジン『Danger Unheard: Deafness and the Police』のレビュー、および図書館の毎月の警察に関するテーマの発表を取り上げています。"
+  },
+  "zh": {
+   "description": "巴纳德zine图书馆2023年6月的简报包含员工动态、主题词更新以及zine书评。",
+   "about": "这份2023年6月的简报由位于纽约州纽约市的巴纳德zine图书馆撰写并出版，由珍娜·弗里德曼汇编，纳伊拉·德尔加多设计。它重点介绍了员工动态、对zine《Danger Unheard: Deafness and the Police》的书评，以及该图书馆每月的警务主题揭晓。"
+  },
+  "ko": {
+   "description": "바너드 진 라이브러리의 2023년 6월 뉴스레터에는 직원 소식, 주제어 업데이트, 진 리뷰가 담겨 있습니다.",
+   "about": "이 2023년 6월 뉴스레터는 뉴욕주 뉴욕의 바너드 진 라이브러리가 작성 및 발행하고, 제나 프리드먼이 편집했으며, 나일라 델가도가 디자인했습니다. 직원 소식과 진 리뷰 'Danger Unheard: Deafness and the Police', 그리고 도서관의 월간 경찰 테마 공개 내용을 조명합니다."
+  },
+  "ar": {
+   "description": "تتضمن نشرة يونيو 2023 من مكتبة بارنارد للزينز أخبار الموظفين وتحديثات عناوين الموضوعات ومراجعات للزينز.",
+   "about": "تم كتابة ونشر نشرة يونيو 2023 هذه بواسطة مكتبة بارنارد للزينز في نيويورك، نيويورك، وتم تجميعها بواسطة جينا فريدمان وتصميمها بواسطة نيلا ديلغادو. تسلط الضوء على تحديثات الموظفين، ومراجعةزين لـ Danger Unheard: Deafness and the Police، والكشف عن موضوع العمل الشرطي الشهري للمكتبة."
+  }
+ }
+}

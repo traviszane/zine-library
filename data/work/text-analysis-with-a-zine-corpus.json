@@ -1,0 +1,392 @@
+{
+ "id": "text-analysis-with-a-zine-corpus",
+ "status": "rejected",
+ "started_at": "2026-12-26T02:11:21+00:00",
+ "entry": {
+  "id": "text-analysis-with-a-zine-corpus",
+  "title": "Text Analysis With A Zine Corpus",
+  "maker": "Filipa Calado, Miranda Johnson, and Jenna Freedman",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "en",
+  "language_raw": "eng",
+  "year": "2022",
+  "date_raw": "2022-02-10T00:00:00Z",
+  "license": {
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "code": "by-nc",
+   "name": "CC BY-NC 4.0",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/text-analysis-with-a-zine-corpus",
+  "manifest_url": "https://iiif.archive.org/iiif/3/text-analysis-with-a-zine-corpus/manifest.json",
+  "page_count": 20,
+  "subjects": [
+   "zines",
+   "text analysis",
+   "digital humanities",
+   "corpus",
+   "Barnard Zine Library"
+  ],
+  "collections": [
+   "zines_inbox",
+   "zines",
+   "fav-thestackscat"
+  ],
+  "description_raw": "Working with transcribed zines from the Barnard Zine Library, we will engage participants in the ethics and steps of creating a corpus and how to explore them using Voyant-Tools and a pre-written Python script. Corpus metadata highlight zine creators holding one or more minoritized identities. All are welcome, and no coding experience is necessary. This workshop is hosted by Filipa Calado (CUNY GC Ph.D student), Jenna Freedman (Barnard Zine Library curator), and Miranda Johnson (University of Wisconsin-Madison, MLIS student).",
+  "flags": [],
+  "collected_at": "2026-12-05T21:18:58+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/text-analysis-with-a-zine-corpus%2FText%20Analysis%20with%20a%20Zine%20Corpus_jp2.zip%2FText%20Analysis%20with%20a%20Zine%20Corpus_jp2%2FText%20Analysis%20with%20a%20Zine%20Corpus_0000.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/text-analysis-with-a-zine-corpus%2FText%20Analysis%20with%20a%20Zine%20Corpus_jp2.zip%2FText%20Analysis%20with%20a%20Zine%20Corpus_jp2%2FText%20Analysis%20with%20a%20Zine%20Corpus_0001.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/text-analysis-with-a-zine-corpus%2FText%20Analysis%20with%20a%20Zine%20Corpus_jp2.zip%2FText%20Analysis%20with%20a%20Zine%20Corpus_jp2%2FText%20Analysis%20with%20a%20Zine%20Corpus_0002.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/text-analysis-with-a-zine-corpus%2FText%20Analysis%20with%20a%20Zine%20Corpus_jp2.zip%2FText%20Analysis%20with%20a%20Zine%20Corpus_jp2%2FText%20Analysis%20with%20a%20Zine%20Corpus_0003.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/text-analysis-with-a-zine-corpus%2FText%20Analysis%20with%20a%20Zine%20Corpus_jp2.zip%2FText%20Analysis%20with%20a%20Zine%20Corpus_jp2%2FText%20Analysis%20with%20a%20Zine%20Corpus_0004.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/text-analysis-with-a-zine-corpus%2FText%20Analysis%20with%20a%20Zine%20Corpus_jp2.zip%2FText%20Analysis%20with%20a%20Zine%20Corpus_jp2%2FText%20Analysis%20with%20a%20Zine%20Corpus_0005.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/text-analysis-with-a-zine-corpus%2FText%20Analysis%20with%20a%20Zine%20Corpus_jp2.zip%2FText%20Analysis%20with%20a%20Zine%20Corpus_jp2%2FText%20Analysis%20with%20a%20Zine%20Corpus_0006.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/text-analysis-with-a-zine-corpus%2FText%20Analysis%20with%20a%20Zine%20Corpus_jp2.zip%2FText%20Analysis%20with%20a%20Zine%20Corpus_jp2%2FText%20Analysis%20with%20a%20Zine%20Corpus_0007.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 9,
+   "label": "8",
+   "image": "https://iiif.archive.org/image/iiif/3/text-analysis-with-a-zine-corpus%2FText%20Analysis%20with%20a%20Zine%20Corpus_jp2.zip%2FText%20Analysis%20with%20a%20Zine%20Corpus_jp2%2FText%20Analysis%20with%20a%20Zine%20Corpus_0008.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 10,
+   "label": "9",
+   "image": "https://iiif.archive.org/image/iiif/3/text-analysis-with-a-zine-corpus%2FText%20Analysis%20with%20a%20Zine%20Corpus_jp2.zip%2FText%20Analysis%20with%20a%20Zine%20Corpus_jp2%2FText%20Analysis%20with%20a%20Zine%20Corpus_0009.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 11,
+   "label": "10",
+   "image": "https://iiif.archive.org/image/iiif/3/text-analysis-with-a-zine-corpus%2FText%20Analysis%20with%20a%20Zine%20Corpus_jp2.zip%2FText%20Analysis%20with%20a%20Zine%20Corpus_jp2%2FText%20Analysis%20with%20a%20Zine%20Corpus_0010.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 12,
+   "label": "11",
+   "image": "https://iiif.archive.org/image/iiif/3/text-analysis-with-a-zine-corpus%2FText%20Analysis%20with%20a%20Zine%20Corpus_jp2.zip%2FText%20Analysis%20with%20a%20Zine%20Corpus_jp2%2FText%20Analysis%20with%20a%20Zine%20Corpus_0011.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 13,
+   "label": "12",
+   "image": "https://iiif.archive.org/image/iiif/3/text-analysis-with-a-zine-corpus%2FText%20Analysis%20with%20a%20Zine%20Corpus_jp2.zip%2FText%20Analysis%20with%20a%20Zine%20Corpus_jp2%2FText%20Analysis%20with%20a%20Zine%20Corpus_0012.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 14,
+   "label": "13",
+   "image": "https://iiif.archive.org/image/iiif/3/text-analysis-with-a-zine-corpus%2FText%20Analysis%20with%20a%20Zine%20Corpus_jp2.zip%2FText%20Analysis%20with%20a%20Zine%20Corpus_jp2%2FText%20Analysis%20with%20a%20Zine%20Corpus_0013.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 15,
+   "label": "14",
+   "image": "https://iiif.archive.org/image/iiif/3/text-analysis-with-a-zine-corpus%2FText%20Analysis%20with%20a%20Zine%20Corpus_jp2.zip%2FText%20Analysis%20with%20a%20Zine%20Corpus_jp2%2FText%20Analysis%20with%20a%20Zine%20Corpus_0014.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 16,
+   "label": "15",
+   "image": "https://iiif.archive.org/image/iiif/3/text-analysis-with-a-zine-corpus%2FText%20Analysis%20with%20a%20Zine%20Corpus_jp2.zip%2FText%20Analysis%20with%20a%20Zine%20Corpus_jp2%2FText%20Analysis%20with%20a%20Zine%20Corpus_0015.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 17,
+   "label": "16",
+   "image": "https://iiif.archive.org/image/iiif/3/text-analysis-with-a-zine-corpus%2FText%20Analysis%20with%20a%20Zine%20Corpus_jp2.zip%2FText%20Analysis%20with%20a%20Zine%20Corpus_jp2%2FText%20Analysis%20with%20a%20Zine%20Corpus_0016.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 18,
+   "label": "17",
+   "image": "https://iiif.archive.org/image/iiif/3/text-analysis-with-a-zine-corpus%2FText%20Analysis%20with%20a%20Zine%20Corpus_jp2.zip%2FText%20Analysis%20with%20a%20Zine%20Corpus_jp2%2FText%20Analysis%20with%20a%20Zine%20Corpus_0017.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 19,
+   "label": "18",
+   "image": "https://iiif.archive.org/image/iiif/3/text-analysis-with-a-zine-corpus%2FText%20Analysis%20with%20a%20Zine%20Corpus_jp2.zip%2FText%20Analysis%20with%20a%20Zine%20Corpus_jp2%2FText%20Analysis%20with%20a%20Zine%20Corpus_0018.jp2",
+   "width": 1651,
+   "height": 2550
+  },
+  {
+   "n": 20,
+   "label": "19",
+   "image": "https://iiif.archive.org/image/iiif/3/text-analysis-with-a-zine-corpus%2FText%20Analysis%20with%20a%20Zine%20Corpus_jp2.zip%2FText%20Analysis%20with%20a%20Zine%20Corpus_jp2%2FText%20Analysis%20with%20a%20Zine%20Corpus_0019.jp2",
+   "width": 1651,
+   "height": 2550
+  }
+ ],
+ "batches": {
+  "0": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "not_zine",
+    "reason": "This is a slide presentation about zines rather than a zine itself."
+   },
+   "topics": [
+    "Politics & DIY"
+   ],
+   "vibes": [
+    "earnest",
+    "playful"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "2022",
+    "evidence": [
+     "metadata: year: 2022"
+    ]
+   },
+   "facts": [
+    "page 1: Filipa Calado, Jenna Freedman, and Miranda Johnson present at #NYCDHWeek22",
+    "page 3: Session thanks Columbia Libraries Ask A Librarian and Alicia Peaker",
+    "page 5: Project concept outlined in September 2021"
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": "none"
+   },
+   "texts": {
+    "1": "Text Analysis with a #ZineCorpus\nFilipa Calado @Caladoscope, Jenna Freedman @zinelib, and Miranda Johnson present at #NYCDHWeek22\nPlease feel encouraged to enter your name, location, and reason(s) for attending this session in the chat! & download the zip file.",
+    "2": "The Corpus\n#ZineCorpus",
+    "3": "Introduction\nFilipa (she), Miranda (they), Jenna (she)\nThank yous\n- Columbia Libraries Ask A Librarian\n- Alicia Peaker\n- All of the zine creators who said yes!\nWhat this session is\n- Insight into a work in progress\n- Invitation to experiment respectfully with zines in text analysis\n- introductory\nWhat this session isn't\n- Using python despite what we said in the description sorry\n- Ready for distant reading\n- Complete\nQuestions/discussion: type into chat\n#ZineCorpus",
+    "4": "Building the Corpus: Motivations and Goals\n- Experimenting with how zines might fit into DH work\n- Desire to see zines studied as sources of information, not just objects\n  o Big Question: what is gained and lost with step away from physical/visual object?\n- Outreach— get more people reading zines!\n#ZineCorpus",
+    "5": "Building the Corpus: September 2021\n- A bit about me\n- Basic project concept already outlined\n  o Corpus of plain text transcriptions\n  o Some access point/place for metadata\n- Already decided to focus on previously digitized zines\n- Experimentation with Voyant\n#ZineCorpus",
+    "6": "Building the Corpus: Pilot Phase\n- 5 zines chosen for range of format, genre, author identity\n- Creating the catalog\n  o Modified xZINECOREx\n  o Added author identity access points\n  o Linked sheets system\n- Communication around consent and permissions\n- Began transcription\n#ZineCorpus"
+   }
+  },
+  "1": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "This is a slide deck presentation about building a zine corpus created by library interns and curators."
+   },
+   "topics": [
+    "Politics & DIY"
+   ],
+   "vibes": [
+    "earnest",
+    "urgent"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "2022",
+    "evidence": [
+     "metadata: 'year': '2022'"
+    ]
+   },
+   "facts": [
+    "page 10: Miranda Johnson wrote an email to SWARM Collective members on behalf of the Barnard Zine Library on Dec 17, 2021 regarding the zine Femme whore.",
+    "page 10: The zine Femme whore was written in 2014 by SWARM members for Sex Worker Open University."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": true,
+    "notes": "page 10 contains an email address (mj3064@columbia.edu) for Miranda Johnson."
+   },
+   "texts": {
+    "7": "Building the Corpus:\nPilot Phase— What We Learned\n\n• Author identity set up was WAY\ntoo complicated\n  o Eliminated linked sheet\n  system\n• Moved to opt-out language for\nsecond phase\n• Transcription learning curve\n  o Transcribing for text analysis\n  o OCR and time estimates\n\n#ZineCorpus",
+    "8": "Building the Corpus:\nTranscription Phase\n\n• Selecting Zines\n  o Attempting a representative\n  sample\n• Transcription process\n  o OCR\n  o Copy and Paste by section\n  o Clean up\n• Continuing to play with\nrepresenting identity categories\n\n#ZineCorpus",
+    "9": "Building the Corpus:\nDecision Making\n\n• New corpus format\n\n• Technical vs. Ethical\nconsiderations\n  o No easy split for this\n  project!\n\n#ZineCorpus",
+    "10": "Building the Corpus:\nDecision Making\n\nPermissions\n\n• Striving for clear but casual,\nfriendly, and concise\n\n[Email screenshot]\nMiranda Johnson <mj3064@columbia.edu>\nDec 17, 2021, 6:12 PM\nto contact, zines ▼\nHi SWARM Collective members,\n\nI'm Miranda Johnson, and I'm writing to you on behalf of the Barnard Zine Library as an intern working on our Zine Corpus project. With your permission, we would like to include the 2014 zine Femme whore, written by SWARM members for Sex Worker Open University, in the project.\n\nWe are in the beginning stages of creating the zine corpus, which will be a dataset of sharable zine text files that could eventually be used for digital humanities textual analysis. The corpus itself will consist of a spreadsheet with links to the plain text files (including your zine!). The goal of this little PDF → text file conversion project is to facilitate research by scholars, researchers, zinesters (inside and outside of Barnard) and the public, embedding zines more deeply into digital scholarship. We want to encourage people to consider zines as sources of information in their own right, rather than just as objects, and zinemakers as active participants in important conversations.\n\nFemme whore is in our collection and it's also available as a PDF on our Barnard Zines with Online Links list, which is why we'd like to include it. Please let us know if you'd like to opt-out of our zine experiment!\n\nResearchers in our library are often interested in race, ethnicity, gender, sexuality, etc. in zines, so we are including descriptors in the spreadsheet to make those identities more visible. We will only include information that is in the zine itself or that you want to provide to us.\n\nSeveral of us are zine makers or hold one or more minoritized identities ourselves and we intend to proceed with close attention to the needs of the creators whose works comprise our corpus. Have a great day, and feel free to ask us any questions!\n\nWarmth and Solidarity,\nMiranda\n(they/them)\n\n#ZineCorpus",
+    "11": "Building the Corpus:\nDecision Making\n\nPermissions\n\n• Opt-in vs. opt-out?\n  o Previous permissions\n  o Quick timeline\n\n• No opt-outs, several\nnon-responses\n\n• Cases of shaky contact info\n  o collectives/anthologies?\n\n#ZineCorpus",
+    "12": "Building the Corpus:\nDecision Making\n\nRepresenting Creators’ Identities\n\n• Anticipated author identity markers as\nmajor access points\n\n• Creator-preferred language vs.\nstandard vocabulary for ease of\naccess\n  o Include both creator term and\n\"umbrella group\", linked sheets\n  o Alicia Peaker’s reminder:\n\"corpus, not a database!\"\n  o Umbrella terms →\n  marginalized/not marginalized/\n  none given\n\n#ZineCorpus"
+   }
+  },
+  "2": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "This is a slide presentation excerpt from a zine-related workshop and community corpus."
+   },
+   "topics": [
+    "Queer & Feminist",
+    "Politics & DIY"
+   ],
+   "vibes": [
+    "earnest",
+    "urgent"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "2022",
+    "evidence": [
+     "metadata: 'year': '2022'"
+    ]
+   },
+   "facts": [
+    "Page 13: Mentioned that creator identity model includes ID markers for anthology zines and outside research was not used for inference.",
+    "Page 14: Discussed corpus building challenges including biases toward recent born-digital, OCR-compatible materials, and author contact response times.",
+    "Page 15: Mentioned that current creator identity model collapses racial categories and includes both women and trans people in gender categories.",
+    "Page 17: Provided instructions on choosing frequent words in corpus tools such as Cirrus or Terms panes."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "13": "Building the Corpus: Decision Making\n\nRepresenting Creators' Identities\n• ID markers for anthology zines\n  ◦ Inclusive or exclusive\n  ◦ But not very clear in catalog\n• How much inference to do?\n  Outside research?\n  ◦ Decided on none\n\n#ZineCorpus",
+    "14": "Building the Corpus: Challenges\n\n• Approximating a representative\nselection. Biases toward:\n  ◦ Recent, born digital\n  ◦ OCR compatible - PDF and\n  typed vs. handwritten\n  ◦ Interested me\n• Author contact info and response\n  times\n• My lack of digital humanities\n  background\n  ◦ harder to predict user needs\n\n#ZineCorpus",
+    "15": "Building the Corpus: Going Forward\n\nRe-evaluate?\n• Current creator identity model\ncollapses racial categories\n  ◦ Especially hard to square\n  when some zines are\n  explicitly pushing back against\n  this (e.g. Our Sea of Islands)\n• Similarly, gender category\ncurrently includes both women\nand trans people of all genders\n\n#ZineCorpus",
+    "16": "Building the Corpus: Going Forward\n\nBut mostly...\n\nNEEDS MORE ZINES!\n\n#ZineCorpus",
+    "17": "Exploring Tool Paths\n\nChoose one word from the 10 most frequent words in the\ncorpus (check the Cirrus or Terms pane).\n\nThen, choose two or three texts in the corpus where this\nword is used very frequently (check the titles on the\nX-axis in the Trends pane).\n\nFinally, explore how this word appears within these\ndifferent texts in the corpus. You might consider:\n• What other words appear in close proximity with\nthis word? (TermsBerry, Links, Collocates)\n• How does the usage of this word compare with\nother frequent words within each text (Trends,\nBubblines)?\n• While using the tool, consider the benefit for\nanalysis. How might this tool help to identify an\narea of research?\n• Or, just play around!\n\nRemember: To change the tool, click the four dark\nrectangles at the top right of each pane. On most panes,\nyou can \"clear\" or \"reset\" the data if you want to explore a\ndifferent word. And on some of them, you can directly\ntype or input the word that you want to explore.\n\n#ZineCorpus",
+    "18": "Exploring Individual Tools\n\nIn the blue navigation bar at the top of the\nscreen, click on the four little rectangles on the\ntop right.\n\nUnder \"Corpus Tools\", choose one of the tools\nlisted, such as \"Loom\", \"MicroSearch\"\n\"Dreamscape\" or \"Veliza\".\n\nWhen the tool is open, explore some of the\noptions for configuring the tool on the bottom\nright.\n\nWhile using the tool, consider the benefit for\nanalysis. How might this tool help to identify an\narea of research?\n\nOr, just play around!\n\nRemember: To change the tool, click the four dark\nrectangles at the top right of each pane. On most panes,\nyou can \"clear\" or \"reset\" the data if you want to explore a\ndifferent word. And on some of them, you can directly\ntype or input the word that you want to explore.\n\n#ZineCorpus"
+   }
+  },
+  "3": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "not_zine",
+    "reason": "This is a workshop presentation slide deck rather than an independent self-published zine."
+   },
+   "topics": [
+    "Politics & DIY"
+   ],
+   "vibes": [
+    "earnest",
+    "urgent"
+   ],
+   "origin": {
+    "publisher": "Barnard Zine Library",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "2022",
+    "evidence": [
+     "metadata: 'Barnard Zine Library'",
+     "metadata: '2022'"
+    ]
+   },
+   "facts": [
+    "Page 19: Mentions a progressive stack and Eve Tuck on Twitter.",
+    "Page 20: Provides contact emails for Filipa (fcalado@qc.cuny.edu), Miranda (miri.o.johnson@gmail.com), and Jenna (jfreedma@barnard.edu)."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "19": "Discussion\nWe'll take a progressive stack and ask you to keep these questions in mind (per Eve Tuck on Twitter):\na) make sure it is really a question;\nb) make sure you aren’t actually trying to say that you should have given the workshop;\nc) figure out if the question needs to be posed and answered in front of everyone;\n#ZineCorpus",
+    "20": "Follow Up\nFilipa fcalado@qc.cuny.edu\nMiranda miri.o.johnson@gmail.com\nJenna jfreedma@barnard.edu\n#ZineCorpus"
+   }
+  }
+ },
+ "synthesis": {
+  "is_zine": {
+   "verdict": "not_zine",
+   "reason": "This is a slide presentation deck about building a zine corpus and text analysis workshops rather than a standalone zine."
+  },
+  "topics": [
+   "Queer & Feminist",
+   "Politics & DIY"
+  ],
+  "vibes": [
+   "earnest",
+   "playful",
+   "urgent"
+  ],
+  "origin": {
+   "publisher": "Barnard Zine Library",
+   "collective": "",
+   "city": "",
+   "country": "",
+   "year": "2022"
+  },
+  "original_language": "en",
+  "description_en": "A presentation slide deck outlining the creation of a transcribed zine corpus for digital humanities text analysis.",
+  "about_en": "This presentation was created for a workshop at NYCDHWeek22 by Filipa Calado, Jenna Freedman, and Miranda Johnson. It explores the methodologies, permissions, and ethical considerations of building a plain-text zine corpus using materials from the Barnard Zine Library.",
+  "description_original": "",
+  "about_original": "",
+  "ungrounded_dropped": []
+ },
+ "translations": {},
+ "requests_used": 5,
+ "updated_at": "2026-12-26T02:12:19+00:00",
+ "flags": [
+  "content: personal info - page 10 contains an email address (mj3064@columbia.edu) for Miranda Johnson.",
+  "zine check: not_zine - This is a slide presentation deck about building a zine corpus and text analysis workshops rather than a standalone zine."
+ ]
+}

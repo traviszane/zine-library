@@ -1,0 +1,157 @@
+{
+ "id": "DGActualityWithoutContextMUM1972",
+ "status": "rejected",
+ "started_at": "2026-12-26T01:49:33+00:00",
+ "entry": {
+  "id": "DGActualityWithoutContextMUM1972",
+  "title": "DG Actuality Without Context MUM 1972",
+  "maker": "David Griffiths",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "en",
+  "language_raw": "eng",
+  "year": "1972",
+  "date_raw": "1972-01-01T00:00:00Z",
+  "license": {
+   "url": "http://creativecommons.org/publicdomain/mark/1.0/",
+   "code": "pd",
+   "name": "Public Domain Mark",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/DGActualityWithoutContextMUM1972",
+  "manifest_url": "https://iiif.archive.org/iiif/3/DGActualityWithoutContextMUM1972/manifest.json",
+  "page_count": 4,
+  "subjects": [
+   "universities",
+   "students",
+   "draft resisters",
+   "University of Melbourne",
+   "mass media",
+   "David Griffiths",
+   "Victoria",
+   "Australia"
+  ],
+  "collections": [
+   "zines_inbox",
+   "zines"
+  ],
+  "description_raw": "Actuality Without Context written by David Griffiths, MUM (Melbourne University Magazine), University of Melbourne, 1972, pp. 102 - 104 - interdependent relationship with mass media, threefold responsibility of mass media, the press and student dissent and the coverage of the police raid on the University of Melbourne seeking draft resisters.",
+  "flags": [],
+  "collected_at": "2026-12-01T10:13:09+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/DGActualityWithoutContextMUM1972%2FDG_Actuality_Without_Context_MUM_1972_jp2.zip%2FDG_Actuality_Without_Context_MUM_1972_jp2%2FDG_Actuality_Without_Context_MUM_1972_0000.jp2",
+   "width": 5100,
+   "height": 7018
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/DGActualityWithoutContextMUM1972%2FDG_Actuality_Without_Context_MUM_1972_jp2.zip%2FDG_Actuality_Without_Context_MUM_1972_jp2%2FDG_Actuality_Without_Context_MUM_1972_0001.jp2",
+   "width": 5100,
+   "height": 7018
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/DGActualityWithoutContextMUM1972%2FDG_Actuality_Without_Context_MUM_1972_jp2.zip%2FDG_Actuality_Without_Context_MUM_1972_jp2%2FDG_Actuality_Without_Context_MUM_1972_0002.jp2",
+   "width": 5100,
+   "height": 7018
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/DGActualityWithoutContextMUM1972%2FDG_Actuality_Without_Context_MUM_1972_jp2.zip%2FDG_Actuality_Without_Context_MUM_1972_jp2%2FDG_Actuality_Without_Context_MUM_1972_0003.jp2",
+   "width": 5100,
+   "height": 7018
+  }
+ ],
+ "batches": {
+  "0": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "not_zine",
+    "reason": "This is an article from an academic/university magazine (Melbourne University Magazine)."
+   },
+   "topics": [
+    "Politics & DIY"
+   ],
+   "vibes": [
+    "urgent",
+    "earnest"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "Melbourne University Magazine",
+    "city": "Melbourne",
+    "country": "Australia",
+    "year": "1972",
+    "evidence": [
+     "page 2: 'Melbourne's Professor Derham has written'",
+     "page 4: '1st Floor, 374 Bourke Street, Melbourne, 3000'",
+     "metadata: year: 1972"
+    ]
+   },
+   "facts": [
+    "Page 2 features a quote by Marshall McLuhan.",
+    "Page 2 features comments by Professor J.J. Auchmuty and Professor Derham.",
+    "Page 3 discusses student dissent and draft resisters taking refuge in the Union Building at the University of Melbourne in September of the previous year.",
+    "Page 4 is authored by David Griffiths.",
+    "Page 4 includes an advertisement for the Postmaster-General's Department at 374 Bourke Street, Melbourne."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "1": "[front cover illustration showing a stylized figure walking and a person in glasses behind]",
+    "2": "actuality without context\n\nLeasing our eyes and\nears and nerves to\ncommercial interests is\nlike handing over the\ncommon speech to a\nprivate corporation, or\nlike giving the earth's\natmos-phere to a\ncompany as a\nmonopoly.\n   Marshall McLuhan\n\n   We all develop an\ninterdependent relationship\nwith the mass media - feeding\non each others weaknesses.\nGiving the public what it\nwants means giving the public\nwhat it is used to. The public\nholds, for example, certain\npopular expectations of\nnewspapers - assumptions\nabout what they should look\nlike, what they should say and\nwhat they should cover.\n\n   Unfortunately, this\nrelationship has not been\nadequately delineated for mass\nmedia research has shared\nthese failings:\n* Sophisticated research\n  techniques have been\n  handicapped by\n  primitive theories.\n* Descriptive research has\n  prevailed over analytical\n  research.\n* Research has tended to\n  consist of a superficial\n  before and after\n  analysis.\n* The media have been\n  studied in isolation from\n  the political, economic\n  and social context.\n\n   We can say, however,\nthat mass media\ncommunication involves the\ninteraction of four variables:\nsource, message, channel and\naudience. This communication\nprocess is complex, and\nqueries about the influence of\nthe mass media necessitate\n\nthese sorts of questions:\nWhat is \"news\"? How does the\nmass media define news? What\nfactors condition the values,\nattitudes and expectations of\njournalists? What is the\nconsequence of this\nconditioning? What factors\ndetermine whether an event\nwill become news? How does\nthe communication system\naffect the news gathering\nprocess?\n   I suggest the following\nhypothesis - that the mass\nmedia have a threefold\nresponsibility to:\n* Provide a meaningful\n  analysis of events and\n  issues.\n* Explain and analyse\n  conflicting ideas and\n  beliefs.\n* Present, clarify and\n  assess the goals, values\n  and institutions of\n  society.\n\n   We then need to ask\nthree questions about any\nnews report?\n* Does it enable people to\n  make informed and\n  intelligent decisions?\n* Does it help people to\n  understand the events\n  being reported?\n* Does it clarify or\n  mystify the issues arising\n  from these events?\n   The answers depend, of\ncourse, on a whole series of\ninter-related assumptions\nabout the comprehensiveness,\ncontext, relevance, balance\nand significance of each news\nreport. The difficulties\npresented by such assumptions\nare seen in these comments by\nthe Chairman of the\nAustralian Vice Chancellors'\nCommittee, Professor J.J.\nAuchmuty:\n   By its willingness to give\ndisproportionate\npublicity to\n\nunimportant activities of\nsmall minorities, the\npress must be held\npartly responsible for\nthe continuance of\nstudent problems which\nhave occurred in\nuniversities in recent\ntimes.\n   The press cannot please\neverybody but Vice\nChancellors would like\nto see a better balanced\nand more reliable\nreporting of university\naffairs.\n   Professor Auchmuty is a\nvictim of the public relations\nphobia described by Sir\nKenneth Wheare:\n   All universities want a\ngood press. By that they\nmean either no mention\nat all in the papers or,\nalternatively, frequent\nmention and always\nfavorable.\n   The Professor would like\nto see less reports about\nstudent activism, restricted\nquotas and inadequate\nfinance, and more reports\nabout research activities,\nteaching methods and course\nchanges. Vice Chancellors do\nmake token concessions in\nattempting to explain media\nmisbehaviour. Melbourne's\nProfessor Derham has written:\n   Why is there so little\nbalance in the reporting\nof university activities?\nMainly because\nnewspapers are not\nprimarily interested in\ninforming readers. They\nare primarily interested\nin exciting, stimulating\nand entertaining their\nreaders. A university\ngoing about its lawful\noccasions is not news.\nUnruly behaviour by\nstudents is news it\nseems.\n102",
+    "3": "   University news in the\npress, radio and television\nusually deals with items about\nspecific individuals or events.\nThis phenomena is what\nStuart Hall has called\n\"actuality without context\" -\nevents divorced from their\nrelevant context.\n\nTHE PRESS AND STUDENT\nDISSENT\n\n   Student dissent is, for\ninstance, portrayed as a clear\nblack and white issue -\nanarchy versus order. This\ntreatment is, of course,\nsymptomatic of a failure to\ntreat minorities seriously, give\nminorities meaningful\nopportunities to express their\nviews, and attempt a serious\nanalysis of minority motives\nand views.\n   The mass media are not\ninterested in discerning trends,\nexplaining movements and\ndealing with philosophical\nconcepts because these are\nambiguous, imprecise and\ncomplex. The consequence is a\nplethora of distorted news\nstories based on\nmisunderstandings and\nmisperceptions - stories about\nconflict, accident, tragedy,\ndeath, crisis, confrontation\nand violence, which are\nritualistically separated from\nthe complex interplay of\nsocial, economic and political\nfactors contributing to the\nevent reported.\n   All mass media reports\nof marches, lock-ins and sit-ins\nshare certain characteristics:\n* VIOLENCE. There is an\n  emphasis on actual or\n  potential violence.\n* ELITISM. The\n  viewpoints that get the\n  most space are the\n  viewpoints of officials.\n* INCIDENTS. Violent\n  incidents are given\n  disproportionate\n  publicity\n* REASONS. The reasons\n  for the protest are\n  dismissed with such\n  phrases as\n  anti-Springbok,\n\n[collage: illustration of a person with paper saying AND IN THE NEWS TODAY, THE WORLD SITUATION LOOKS PRETTY BAD, FOLKS...]\n\nanti-Vietnam or\nanti-conscription.\n   The assumption that\nProfessors Derham and\nAuchmuty share, however, is\nthat events and issues are\nintrinsically positive (good for\nthe image of the university) or\nnegative (bad for the image of\nthe university) e.g., student\ndissent is negative whereas\nresearch is positive. But there\nis a difference between an\nevent and aspects of an event.\nI suggest, for example, that\nthe relevant argument about\nstudent dissent is how it is\nreported - not whether it\nshould be reported.\n   The Sun, The Age, The\nAustralian and The Herald\ncarried 1065½ column inches\non student dissent in\nSeptember last year when four\ndraft resisters took refuge in\nthe Union Building, University\nof Melbourne. Most of these\ncolumn inches concerned the\nCommonwealth Police raid on\n30 September.\n   The Herald \"broke\" the\nstory on 30/9/71 with an\nessentially descriptive\n\nsummary headlined:\n100 RAID UNI., BUT\nMISS DRAFT 4.\n   But, having reported\ndifferent sides of a\ncontroversy does not relieve\nnewspapers from a\nresponsibility to judge the\n\"truth\" of the arguments. The\nHerald journalist, who was\npresent during the raid, wrote\na \"balanced\" story which\nportrayed a clear-cut event as\nconfused and contradictory.\nThe failure to link the events\nto the larger realities of\nconscription, political\nrepression and dissent\nconfirmed an already\nestablished media image that\ndraft resistance and student\ndissent are without purpose or\nreason. The Herald reported\nthe raid in terms of this\npre-existing image. Incidents\nwere selected and interpreted\nfor their consistency with this\nimage. The story was also\ntypical of reflex journalism -\nopinion offered as fact,\nundocumented assertions open\nto question, unsupported\nopinion, unsupportable\n103",
+    "4": "opinion, neglect of relevant\ndetails, inexact terminology\nand accuracy sacrificed for\nrhetorical effectiveness.\n   The Herald's first\nedition front-page story\ncarried three pictures:\n* A 12 column inch photo\n  of a Commonwealth\n  Police Inspector who\n  \"sits in pain after a\nfalling chair hit his\nhead\".\n* A 72 column inch photo\n  of police smashing\n  doors.\n* A 13 column inch photo\n  of Deputy\n  Commissioner Davies.\n   But, the second and\nsubsequent editions carried\nonly one front page\nphotograph - an enlarged\nphoto (29½ col. in.) of the\n\"injured\" police inspector.\n   We can now return to\nStuart Hall's \"actuality\nwithout context\". The Herald\nstory ignored or underplayed\n\n[collage: illustration of a landscape with MR. STRIPES BAZZAR OFF G.P.O. MELB. AUST.]\n\nthese aspects:\n* The fact that the\n  students offered no\n  resistance.\n* The fact that the police\n  did not produce a\n  warrant.\n* The fact that the only\n  \"violence\" was police\n  violence.\n* The fact that the police\n  had a pre-prepared\n  statement on the\n  student violence that\n  \"occurred\" during the\n  raid.\n* The reasons for draft\n  resistance.\n\n* The reasons why the\n  draft resisters took\n  in the Union Building.\n   The consequence of all\nthis was a mischievous story\nthat divorced an event from\nthe context which would have\nmade the event under-\nstandable. But, mischief-\nvousness is the inevitable\nconsequence of a mass media\nwhich:\n* encourages conformity\n  for its own sake;\n* promotes the status quo;\n* entertains and distracts,\n  rather than informs and\n  stimulates;\n* lacks meaningful\n  controversy;\n* excludes minorities from\n  effective participation in\n  the community; and,\n  deceives the majority of\n  people into accepting\n  secondhand impressions\n  as reality.\n\nDAVID GRIFFITHS\n\nSatisfaction\n\nIS\na\nbig\nword\n\nYOU CAN FIND IT IN THE P.M.G.\nExperience the feeling of working in\na big, progressive organization. The\nP.M.G. has the biggest range of careers\nand unlimited opportunities for advance-\nment. Have a chat with the P.M.G. Staff\nRecruitment Officer today. Call or write:\n1st Floor, 374 Bourke Street,\nMelbourne, 3000. Telephone 67 7766.\nWeekdays and Saturday mornings.\n\nPOSTMASTER-\nGENERAL'S\nDEPARTMENT\n104"
+   }
+  }
+ },
+ "synthesis": {
+  "is_zine": {
+   "verdict": "not_zine",
+   "reason": "This is an article from an academic or university magazine rather than an independent zine."
+  },
+  "topics": [
+   "Politics & DIY"
+  ],
+  "vibes": [
+   "urgent",
+   "earnest",
+   "defiant"
+  ],
+  "origin": {
+   "publisher": "",
+   "collective": "Melbourne University Magazine",
+   "city": "Melbourne",
+   "country": "Australia",
+   "year": "1972"
+  },
+  "original_language": "en",
+  "description_en": "An analytical article examining mass media coverage of student dissent and a police raid at the University of Melbourne.",
+  "about_en": "Written by David Griffiths and published in the Melbourne University Magazine in 1972, this piece examines the media's handling of student dissent and draft resistance. It critiques how mainstream newspapers reported on a September 1971 police raid at the University of Melbourne. The article reflects the political tensions and student activism surrounding the Vietnam War era.",
+  "description_original": "",
+  "about_original": "",
+  "ungrounded_dropped": []
+ },
+ "translations": {},
+ "requests_used": 2,
+ "updated_at": "2026-12-26T01:50:01+00:00",
+ "flags": [
+  "zine check: not_zine - This is an article from an academic or university magazine rather than an independent zine.",
+  "about note: years not found in sources ['1971']"
+ ]
+}
