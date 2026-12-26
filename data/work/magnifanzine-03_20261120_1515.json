@@ -1,0 +1,595 @@
+{
+ "id": "magnifanzine-03_20261120_1515",
+ "status": "reading",
+ "started_at": "2026-12-26T18:05:35+00:00",
+ "entry": {
+  "id": "magnifanzine-03_20261120_1515",
+  "title": "MAGNIFAN[ZINE] #03",
+  "maker": "MAGNIVERSO: Universo Magnífico®",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "pt",
+  "language_raw": "por",
+  "year": "2026",
+  "date_raw": "2026-09-29T00:00:00Z",
+  "license": {
+   "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "code": "by-nc-sa",
+   "name": "CC BY-NC-SA 4.0",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/magnifanzine-03_20261120_1515",
+  "manifest_url": "https://iiif.archive.org/iiif/3/magnifanzine-03_20261120_1515/manifest.json",
+  "page_count": 36,
+  "subjects": [
+   "arte",
+   "criatividade",
+   "desenho",
+   "quadrinhos",
+   "cultura pop",
+   "educação criativa",
+   "universo ficcional",
+   "personagens",
+   "histórias",
+   "imaginação",
+   "Magniverso",
+   "zine",
+   "revista digital",
+   "conteúdo educativo",
+   "ilustração",
+   "desenvolvimento criativo",
+   "Gloria in te Domine"
+  ],
+  "collections": [
+   "opensource"
+  ],
+  "description_raw": "A MAGNIFAN(ZINE) é um informativo criativo da Magniverso que reúne arte, histórias, projetos, entrevistas e conteúdos inspiradores em um formato leve, acessível e cheio de identidade. Mais do que uma revista, é um espaço onde o universo magnífico da marca ganha vida, conectando público, criatividade e propósito em cada página.",
+  "flags": [],
+  "collected_at": "2026-12-06T21:45:51+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/magnifanzine-03_20261120_1515%2FMagnifanzine_03_jp2.zip%2FMagnifanzine_03_jp2%2FMagnifanzine_03_0000.jp2",
+   "width": 2550,
+   "height": 3300
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/magnifanzine-03_20261120_1515%2FMagnifanzine_03_jp2.zip%2FMagnifanzine_03_jp2%2FMagnifanzine_03_0001.jp2",
+   "width": 2550,
+   "height": 3300
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/magnifanzine-03_20261120_1515%2FMagnifanzine_03_jp2.zip%2FMagnifanzine_03_jp2%2FMagnifanzine_03_0002.jp2",
+   "width": 1267,
+   "height": 1639
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/magnifanzine-03_20261120_1515%2FMagnifanzine_03_jp2.zip%2FMagnifanzine_03_jp2%2FMagnifanzine_03_0003.jp2",
+   "width": 1275,
+   "height": 1650
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/magnifanzine-03_20261120_1515%2FMagnifanzine_03_jp2.zip%2FMagnifanzine_03_jp2%2FMagnifanzine_03_0004.jp2",
+   "width": 2550,
+   "height": 3300
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/magnifanzine-03_20261120_1515%2FMagnifanzine_03_jp2.zip%2FMagnifanzine_03_jp2%2FMagnifanzine_03_0005.jp2",
+   "width": 1267,
+   "height": 1639
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/magnifanzine-03_20261120_1515%2FMagnifanzine_03_jp2.zip%2FMagnifanzine_03_jp2%2FMagnifanzine_03_0006.jp2",
+   "width": 2550,
+   "height": 3300
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/magnifanzine-03_20261120_1515%2FMagnifanzine_03_jp2.zip%2FMagnifanzine_03_jp2%2FMagnifanzine_03_0007.jp2",
+   "width": 833,
+   "height": 1078
+  },
+  {
+   "n": 9,
+   "label": "8",
+   "image": "https://iiif.archive.org/image/iiif/3/magnifanzine-03_20261120_1515%2FMagnifanzine_03_jp2.zip%2FMagnifanzine_03_jp2%2FMagnifanzine_03_0008.jp2",
+   "width": 2550,
+   "height": 3300
+  },
+  {
+   "n": 10,
+   "label": "9",
+   "image": "https://iiif.archive.org/image/iiif/3/magnifanzine-03_20261120_1515%2FMagnifanzine_03_jp2.zip%2FMagnifanzine_03_jp2%2FMagnifanzine_03_0009.jp2",
+   "width": 1267,
+   "height": 1639
+  },
+  {
+   "n": 11,
+   "label": "10",
+   "image": "https://iiif.archive.org/image/iiif/3/magnifanzine-03_20261120_1515%2FMagnifanzine_03_jp2.zip%2FMagnifanzine_03_jp2%2FMagnifanzine_03_0010.jp2",
+   "width": 2550,
+   "height": 3300
+  },
+  {
+   "n": 12,
+   "label": "11",
+   "image": "https://iiif.archive.org/image/iiif/3/magnifanzine-03_20261120_1515%2FMagnifanzine_03_jp2.zip%2FMagnifanzine_03_jp2%2FMagnifanzine_03_0011.jp2",
+   "width": 1267,
+   "height": 1639
+  },
+  {
+   "n": 13,
+   "label": "12",
+   "image": "https://iiif.archive.org/image/iiif/3/magnifanzine-03_20261120_1515%2FMagnifanzine_03_jp2.zip%2FMagnifanzine_03_jp2%2FMagnifanzine_03_0012.jp2",
+   "width": 1267,
+   "height": 1639
+  },
+  {
+   "n": 14,
+   "label": "13",
+   "image": "https://iiif.archive.org/image/iiif/3/magnifanzine-03_20261120_1515%2FMagnifanzine_03_jp2.zip%2FMagnifanzine_03_jp2%2FMagnifanzine_03_0013.jp2",
+   "width": 1275,
+   "height": 1650
+  },
+  {
+   "n": 15,
+   "label": "14",
+   "image": "https://iiif.archive.org/image/iiif/3/magnifanzine-03_20261120_1515%2FMagnifanzine_03_jp2.zip%2FMagnifanzine_03_jp2%2FMagnifanzine_03_0014.jp2",
+   "width": 1267,
+   "height": 1639
+  },
+  {
+   "n": 16,
+   "label": "15",
+   "image": "https://iiif.archive.org/image/iiif/3/magnifanzine-03_20261120_1515%2FMagnifanzine_03_jp2.zip%2FMagnifanzine_03_jp2%2FMagnifanzine_03_0015.jp2",
+   "width": 961,
+   "height": 1243
+  },
+  {
+   "n": 17,
+   "label": "16",
+   "image": "https://iiif.archive.org/image/iiif/3/magnifanzine-03_20261120_1515%2FMagnifanzine_03_jp2.zip%2FMagnifanzine_03_jp2%2FMagnifanzine_03_0016.jp2",
+   "width": 1267,
+   "height": 1639
+  },
+  {
+   "n": 18,
+   "label": "17",
+   "image": "https://iiif.archive.org/image/iiif/3/magnifanzine-03_20261120_1515%2FMagnifanzine_03_jp2.zip%2FMagnifanzine_03_jp2%2FMagnifanzine_03_0017.jp2",
+   "width": 2550,
+   "height": 3300
+  },
+  {
+   "n": 19,
+   "label": "18",
+   "image": "https://iiif.archive.org/image/iiif/3/magnifanzine-03_20261120_1515%2FMagnifanzine_03_jp2.zip%2FMagnifanzine_03_jp2%2FMagnifanzine_03_0018.jp2",
+   "width": 2550,
+   "height": 3300
+  },
+  {
+   "n": 20,
+   "label": "19",
+   "image": "https://iiif.archive.org/image/iiif/3/magnifanzine-03_20261120_1515%2FMagnifanzine_03_jp2.zip%2FMagnifanzine_03_jp2%2FMagnifanzine_03_0019.jp2",
+   "width": 1275,
+   "height": 1650
+  },
+  {
+   "n": 21,
+   "label": "20",
+   "image": "https://iiif.archive.org/image/iiif/3/magnifanzine-03_20261120_1515%2FMagnifanzine_03_jp2.zip%2FMagnifanzine_03_jp2%2FMagnifanzine_03_0020.jp2",
+   "width": 1275,
+   "height": 1650
+  },
+  {
+   "n": 22,
+   "label": "21",
+   "image": "https://iiif.archive.org/image/iiif/3/magnifanzine-03_20261120_1515%2FMagnifanzine_03_jp2.zip%2FMagnifanzine_03_jp2%2FMagnifanzine_03_0021.jp2",
+   "width": 1275,
+   "height": 1650
+  },
+  {
+   "n": 23,
+   "label": "22",
+   "image": "https://iiif.archive.org/image/iiif/3/magnifanzine-03_20261120_1515%2FMagnifanzine_03_jp2.zip%2FMagnifanzine_03_jp2%2FMagnifanzine_03_0022.jp2",
+   "width": 672,
+   "height": 869
+  },
+  {
+   "n": 24,
+   "label": "23",
+   "image": "https://iiif.archive.org/image/iiif/3/magnifanzine-03_20261120_1515%2FMagnifanzine_03_jp2.zip%2FMagnifanzine_03_jp2%2FMagnifanzine_03_0023.jp2",
+   "width": 2550,
+   "height": 3300
+  },
+  {
+   "n": 25,
+   "label": "24",
+   "image": "https://iiif.archive.org/image/iiif/3/magnifanzine-03_20261120_1515%2FMagnifanzine_03_jp2.zip%2FMagnifanzine_03_jp2%2FMagnifanzine_03_0024.jp2",
+   "width": 2550,
+   "height": 3300
+  },
+  {
+   "n": 26,
+   "label": "25",
+   "image": "https://iiif.archive.org/image/iiif/3/magnifanzine-03_20261120_1515%2FMagnifanzine_03_jp2.zip%2FMagnifanzine_03_jp2%2FMagnifanzine_03_0025.jp2",
+   "width": 2550,
+   "height": 3300
+  },
+  {
+   "n": 27,
+   "label": "26",
+   "image": "https://iiif.archive.org/image/iiif/3/magnifanzine-03_20261120_1515%2FMagnifanzine_03_jp2.zip%2FMagnifanzine_03_jp2%2FMagnifanzine_03_0026.jp2",
+   "width": 2550,
+   "height": 3300
+  },
+  {
+   "n": 28,
+   "label": "27",
+   "image": "https://iiif.archive.org/image/iiif/3/magnifanzine-03_20261120_1515%2FMagnifanzine_03_jp2.zip%2FMagnifanzine_03_jp2%2FMagnifanzine_03_0027.jp2",
+   "width": 612,
+   "height": 792
+  },
+  {
+   "n": 29,
+   "label": "28",
+   "image": "https://iiif.archive.org/image/iiif/3/magnifanzine-03_20261120_1515%2FMagnifanzine_03_jp2.zip%2FMagnifanzine_03_jp2%2FMagnifanzine_03_0028.jp2",
+   "width": 612,
+   "height": 792
+  },
+  {
+   "n": 30,
+   "label": "29",
+   "image": "https://iiif.archive.org/image/iiif/3/magnifanzine-03_20261120_1515%2FMagnifanzine_03_jp2.zip%2FMagnifanzine_03_jp2%2FMagnifanzine_03_0029.jp2",
+   "width": 612,
+   "height": 792
+  },
+  {
+   "n": 31,
+   "label": "30",
+   "image": "https://iiif.archive.org/image/iiif/3/magnifanzine-03_20261120_1515%2FMagnifanzine_03_jp2.zip%2FMagnifanzine_03_jp2%2FMagnifanzine_03_0030.jp2",
+   "width": 612,
+   "height": 792
+  },
+  {
+   "n": 32,
+   "label": "31",
+   "image": "https://iiif.archive.org/image/iiif/3/magnifanzine-03_20261120_1515%2FMagnifanzine_03_jp2.zip%2FMagnifanzine_03_jp2%2FMagnifanzine_03_0031.jp2",
+   "width": 612,
+   "height": 792
+  },
+  {
+   "n": 33,
+   "label": "32",
+   "image": "https://iiif.archive.org/image/iiif/3/magnifanzine-03_20261120_1515%2FMagnifanzine_03_jp2.zip%2FMagnifanzine_03_jp2%2FMagnifanzine_03_0032.jp2",
+   "width": 612,
+   "height": 792
+  },
+  {
+   "n": 34,
+   "label": "33",
+   "image": "https://iiif.archive.org/image/iiif/3/magnifanzine-03_20261120_1515%2FMagnifanzine_03_jp2.zip%2FMagnifanzine_03_jp2%2FMagnifanzine_03_0033.jp2",
+   "width": 748,
+   "height": 968
+  },
+  {
+   "n": 35,
+   "label": "34",
+   "image": "https://iiif.archive.org/image/iiif/3/magnifanzine-03_20261120_1515%2FMagnifanzine_03_jp2.zip%2FMagnifanzine_03_jp2%2FMagnifanzine_03_0034.jp2",
+   "width": 748,
+   "height": 968
+  },
+  {
+   "n": 36,
+   "label": "35",
+   "image": "https://iiif.archive.org/image/iiif/3/magnifanzine-03_20261120_1515%2FMagnifanzine_03_jp2.zip%2FMagnifanzine_03_jp2%2FMagnifanzine_03_0035.jp2",
+   "width": 1275,
+   "height": 1650
+  }
+ ],
+ "batches": {
+  "0": {
+   "language": "pt",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is an independent self-published digital zine/informative publication from Magniverso."
+   },
+   "topics": [
+    "Art & Comics",
+    "Personal & Diary"
+   ],
+   "vibes": [
+    "nostalgic",
+    "earnest",
+    "hopeful"
+   ],
+   "origin": {
+    "publisher": "MAGNIVERSO: Universo Magnífico®",
+    "collective": "MAGNIVERSO",
+    "city": "",
+    "country": "",
+    "year": "2026",
+    "evidence": [
+     "page 1: '2026 MAGNIVERSO: Universo Magnífico'",
+     "page 3: '© 2026 MAGNIVERSO: Universo Magnífico®'"
+    ]
+   },
+   "facts": [
+    "Page 2 states the issue is Ano I, No 03, 3o trimestre (jul-set), with a launch date of 29 de september de 2026.",
+    "Page 2 states Washington \"WH\" Ribeiro is the creator of Magniverso.",
+    "Page 4 states Toninho Gomes was an artist who passed away on September 10 at age 76.",
+    "Page 6 mentions catequist Juliane is from Paróquia de Sant'Ana."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "1": "INFORMATIVO TRIMESTRAL No 03 JUL/AGO/SET'26\n(c) 2026 MAGNIVERSO: Universo Magnifico - GLORIA IN TE DOMINE\nMAGNIFAN ZINE\nFEIRA LITERÁRIA\nTaquarivaí celebra a literatura e a imaginação em seu grande evento!\nPOPMON: OFICINA DE DESENHO\nCriatividade e imaginação marcam a participação da Magniverso em Taquarivaí!\nE MAIS:\nEROS GAMES\nEntre controles, memórias e novas fases: Eros Reis numa entrevista especial!\nBAGUNÇA NA NET\nOs 3 Bagunceiros chegam para agitar as redes sociais da Magniverso.\nOS VERDADEIROS SUPER-HERÓIS\nDESCUBRA COMO O LIVRO \"FORÇA-TAREFA: OS PROFISSIONAIS\", PRIMEIRA AVENTURA DE FICÇÃO E SUSPENSE DA MAGNIVERSO, TRANSFORMA PROFISSIONAIS DO COTIDIANO EM INSPIRAÇÃO PARA UMA EQUIPE CAPAZ DE ENFRENTAR O EXTRAORDINÁRIO.\nMAGNIVERSO UNIVERSO MAGNÍFICO",
+    "2": "EDITORIAL\nA VIDA É FEITA DE BOAS HISTÓRIAS\nUma edição que celebra as profissões que inspiram e as lembranças que nos conectam. Entre vocações, encontros e novas aventuras, reunimos histórias que dão ainda mais vida ao Universo Magnífico.\nToda história tem uma origem. Força-Tarefa: Os Profissionais, nosso novo lançamento, nasceu da imaginação e da admiração pelas profissões dos meus pais, o Policial e a Professora. Dessa memória afetiva surgiu uma aventura de ficção, ação e mistério que homenageia os heróis reais. Embora não seja possível representar todas as profissões, desejo que cada leitor reconheça na história a dedicação, a coragem e a essência de sua própria vocação, mesmo daquelas que permanecem no anonimato.\nA nostalgia também marca esta edição. Na entrevista com Eros Reis, revisitamos as lembranças da adolescência na Eros Games, entre jogos e descobertas que fizeram parte de uma geração. Já Flávio Lisboa transformou sua paixão por objetos antigos no Museu Oficina, preservando histórias e fragmentos de outras épocas. Agradeço aos dois pela acolhida e por compartilharem conosco suas trajetórias.\nNa Educação, Juliane Stadler nos aproxima do cotidiano da catequese, revelando os preparativos e a dedicação envolvidos nesse importante serviço voluntário de formação e partilha da fé com as crianças. Meu agradecimento por dividir conosco essa missão construída com carinho e dedicação.\nTambém guardamos boas lembranças da participação da Magniverso na 1a Feira Literária de Taquarivaí. Agradeço a toda a equipe pela parceria, pelo acolhimento e pela oportunidade de compartilhar o universo POPMON com tantas crianças e famílias.\nE por falar em universo autoral, esta terceira edição traz um pouco sobre Os 3 Bagunceiros, trio de irmãos (inspirado nas minhas próprias aventuras com meus irmãos), que chega para agitar as redes sociais da Magniverso com peraltices tecnológicas, confusões e muita interatividade.\nPor fim, esta edição é dedicada à memória de Toninho Gomes, artista querido e amigo que deixou sua marca na arte naïf e na vida de tantas pessoas. Sua trajetória nos lembra que a vida é feita de histórias - algumas contadas em palavras, outras eternizadas em obras de arte. Que sua sensibilidade e seu talento continuem inspirando gerações.\nWashington \"WH\" Ribeiro\nCriador da Magniverso\nAno I - No 03 - 2026\n3o trimestre (jul-set)\nLançamento: 29 de setembro de 2026\n[QR Code]\nESCANEIE E ENTRE NO UNIVERSO MAGNÍFICO!",
+    "3": "MAGNIFAN ZINE\nJUL/AGO/SET'26\nPÁGINA 20\nSUMÁRIO\n[Photo from Lit Fair at Page 14]\nPÁGINA 16\nPÁGINA 18\nNESTA EDIÇÃO\n04 ARTE\nUma homenagem a Toninho Gomes e sua trajetória celebrando seu legado na arte naïf.\n06 EDUCAÇÃO\nAcompanhamos a catequese Juliane Stadler nos preparativos para a catequese e o carinho envolvido nessa missão.\n08 ENTRETENIMENTO\nFlávio Lisboa e sua coleção de antiguidades que deu origem ao Museu Oficina, em Itararé.\n10 ENTREVISTA I EROS REIS\n34 DICAS & TRUQUES\n35 ESPAÇO DA VITÓRIA\n36 PASSATEMPO I OS 3 BAGUNCEIROS\n(c) 2026 MAGNIVERSO: Universo Magnífico® - Os personagens e ilustrações originais são propriedade intelectual da MAGNIVERSO: Universo Magnífico®. Alguns personagens e artes podem pertencer a seus respectivos autores, sendo utilizados mediante autorização. É proibida a utilização, reprodução ou distribuição sem autorização prévia. Todos os direitos reservados. GLORIA IN TE DOMINE.",
+    "4": "ARTE\nMAIS DO QUE PINTAR, TONINHO GOMES REGISTRAVA NAS TELAS A HISTÓRIA, A ARQUITETURA E A IDENTIDADE DE ITAPEVA. UM DOS GRANDES NOMES DA ARTE NAÏF DO SUDOESTE PAULISTA, CUJA IMPORTÂNCIA MERECE SER LEMBRADA E VALORIZADA. SEU LEGADO FOI MUITO ALÉM DAS PINTURAS.\nO povo de Itapeva se despediu de Antônio Gomes, o querido Toninho, artista naïf, pintor e desenhista que faleceu em 10 de setembro, aos 76 anos no Lar Vicentino onde o próprio dizia viver feliz entre grandes amigos. Nascido em 13 de agosto de 1950, dedicou sua vida a retratar a identidade e as paisagens de sua cidade. Com mais de 17.933 registros visuais, entre pinturas e desenhos em centenas de cadernos, Toninho documentou fachadas, bairros e vilas, transformando o cotidiano em memória artística.\nSua primeira exposição aconteceu em 1982, na Faculdade de Ciências Humanas do Sul Paulista. Ao longo da carreira, expôs na Casa da Cultura Cícero Marques, no Banco do Brasil, na Câmara Municipal e em feiras regionais, além do Pavilhão do Anhembi, em São Paulo.\nToninho também representou Itapeva na televisão, participando de A Cidade Faz o Show, da TV Cultura, em 1988, e do Cidade x Cidade, com Gugu Liberato, no SBT, em 1989. Em 2006, pela sua contribuição à cultura e à memória local, recebeu o título honorífico de Comendador de Itapeva, uma homenagem à relevância de seu trabalho artístico, deixando nas telas e nos desenhos um registro precioso da cidade que tanto amou, perpetuando sua história por meio da sua arte. Obrigado Toninho!\nToninho com seu certificado de Comendador do Município, uma forma de agradecimento do povo por eternizar Itapeva em sua arte.\n04 MAGNIFAN[ZINE] I N° 03",
+    "5": "Sua obra, nossa história\nCaminhando pelas ruas de Itapeva, Toninho registrava casas e paisagens em desenhos que, posteriormente, ganhavam estudos coloridos a lápis e se transformavam em pinturas sobre tela. Seu olhar sensível preservou em cores vivas a Itapeva dos anos 80 e 90, deixando obras que eternizaram a memória, a arquitetura e a identidade da cidade.\nAo lado, a Praça Anchieta dos anos 80, eternizada pelo artista. Abaixo, o prédio do Fórum com o famoso \"carrinho vermelho\" (à esquerda) e o Campo dos Eucaliptos, um dos 80 painéis que, juntos, formam toda a cidade de Itapeva da época.\nEm destaque\nAlgumas aparições, entrevistas e participações de Toninho Gomes que você pode conferir no Youtube.\nA Cidade Faz O Show\nTransmitido pela TV Cultura, o programa tornou-se um dos registros mais marcantes de Itapeva revelando a cidade daquela época. (1988)\nAcesse: https://www.youtube.com/watch?v=Aafujyc-KAE&t=1643s\nCidade X Cidade\nApresentado por Gugu, o programa teve Itapeva contra Penápolis, com Toninho como atração que garantiu pontos para a cidade. (1989)\nAcesse: https://www.youtube.com/watch?v=wGUfwO4U9Ks\nA História de Itapeva\nDocumentário produzido pela Secretaria Municipal de Cultura, que resgata a história e a memória de Itapeva. (2011)\nAcesse: https://www.youtube.com/watch?v=CN_MIKIVLTM&t=1733s\nAbraço Solidário\nRegistro de WH Ribeiro, pela WHTV, durante o Abraço Solidário em prol da restauração da Estação Ferroviária Ramos de Azevedo. (2020)\nAcesse: https://www.youtube.com/watch?v=INXQDWfg00o&t=285s\nNosso DEBRET brasileiro\nA pedido do governo municipal da época, Toninho Gomes recriou a histórica pintura de Jean-Baptiste Debret, que passou por Itapeva em 1827 e registrou a antiga Vila de Itapeva da Faxina.\nAo reinterpretar a paisagem retratada pelo artista francês, Toninho produziu uma obra que também se tornou icônica para a cidade, eternizando suas transformações e reafirmando a importância de seu legado artístico para a memória e a identidade itapevenses.\nAs duas versões da pintura de Debret recriadas por Toninho encontram-se atualmente no prédio da Escola Municipal Cel. Acácio Piedade.\nVersão de Toninho Gomes\nVersão original feito por Debret\n\"Gosto da cidade e pra mim interessa é preservar a história dela\"\nToninho Gomes durante sua participação no programa Cidade x Cidade (SBT)\n05",
+    "6": "EDUCAÇÃO\nCatequese: onde a fé encontra a alegria de aprender.\nA catequese é muito mais do que aprender histórias bíblicas ou memorizar orações. É um caminho de descobertas, convivência e formação cristã, no qual as crianças aprendem a colocar em prática valores como amor ao próximo, respeito, solidariedade, perdão e fraternidade.\nCada encontro é uma oportunidade de cultivar a fé, despertar bons sentimentos e compreender os ensinamentos de Jesus no dia a dia. Nesse caminho, a Primeira Eucaristia representa um momento especial: a celebração de uma etapa importante na caminhada de fé e na aproximação com Cristo.\nA MAGNIFAN(ZINE) acompanhou de perto a catequista Juliane, da Paróquia de Sant'Ana, conhecendo os bastidores dessa missão e descobrindo como a dedicação e o acolhimento ajudam a transformar cada encontro em uma experiência de fé e aprendizado.\nA catequista Juliane (acima) e alguns de seus catequizandos, compartilhando momentos de fé e aprendizado.\n06 MAGNIFAN[ZINE] I N° 03"
+   }
+  },
+  "1": {
+   "language": "pt",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "The publication explicitly calls itself a zine ('MAGNIFAN(ZINE)')."
+   },
+   "topics": [
+    "Art & Comics"
+   ],
+   "vibes": [
+    "nostalgic",
+    "playful",
+    "earnest"
+   ],
+   "origin": {
+    "publisher": "MAGNIVERSO: Universo Magnífico®",
+    "collective": "MAGNIVERSO",
+    "city": "",
+    "country": "",
+    "year": "2026",
+    "evidence": [
+     "metadata: maker: MAGNIVERSO: Universo Magnífico®",
+     "metadata: year: 2026",
+     "page 8: 'MAGNIFAN[ZINE] | N° 03'"
+    ]
+   },
+   "facts": [
+    "Page 7 mentions the celebration of the Catechist Day on the last Sunday of August in Brazil.",
+    "Page 8 notes that Oficina Hobby / Museu Oficina is located in Itararé (SP).",
+    "Page 9 mentions Flávio Lisboa's work regarding the 1932 Constitutionalist Revolution and its itinerant museum.",
+    "Page 10 states that Eros Games was founded in 1998 in Itapeva, interior of São Paulo."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "7": "Preparando os nossos encontros [heading]\nO dia a dia dos preparativos [subheading]\nConhecer, Celebrar e Viver Jesus! [text next to bible illustration]\n[photo of children in a classroom and a group of catechists]\nAo longo da semana, a jornada da catequista começa com a escolha dos temas, a elaboração de exercícios e a criação de atividades que tornam os ensinamentos cristãos mais próximos da realidade das crianças. Muito além da leitura bíblica, são propostas que estimulam a solidariedade, o respeito, a partilha e a união. As reuniões semanais entre as catequistas também são momentos de orientação, troca de experiências e alinhamento com a comunidade paroquial. Já aos sábados, é hora de transformar toda essa preparação em encontros especiais, em um ambiente que une espiritualidade, aprendizado e ludicidade. Entre orações, dinâmicas, brincadeiras e reflexões, a fé ganha significado e os valores de Cristo encontram espaço para florescer no coração de cada criança.\nPlanejar também é um ato de evangelizar! Nas reuniões semanais, catequistas compartilham experiências, organizam atividades e preparam cada encontro com carinho e dedicação, para que a catequese seja cada vez mais acolhedora, significativa e capaz de aproximar os catequizandos de Jesus.\n[photo of altar and child setting up]\nEntre brincadeiras, atividades e momentos de oração, a espiritualidade e o aprendizado lúdico se unem para tomar cada encontro uma experiência de fé, alegria e comunhão.\nDIA DA CATEQUISTA\nO Dia do Catequista é celebrado no último domingo de agosto, no Brasil, durante o Mês Vocacional da Igreja Católica. A data homenageia homens e mulheres que dedicam seu tempo e sua fé à missão de anunciar o Evangelho e formar novos cristãos.\nNosso carinho e reconhecimento todos os catequistas que, voluntariamente, dedicam seu tempo, sua fé e seu coração à missão de evangelizar. Que Deus abençoe essa caminhada de amor, acolhimento e dedicação, fortalecendo cada um na bonita missão de semear os ensinamentos de Cristo e cultivar valores que seguirão as crianças por toda a vida!\n07 [page number]",
+    "8": "ENTRETENIMENTO [tag]\nOFICINA HOBBY\nCOLECIONAR É PRESERVAR [heading]\nEm Itararé (SP), Flávio Lisboa transformou uma paixão de infância em um espaço dedicado à memória e à história.\nO colecionismo acompanha Flávio Lisboa há muito mais tempo do que existe a Oficina Hobby. Desde criança, ele já guardava objetos que despertavam sua curiosidade: chaveiros, selos, moedas, brinquedos e outras pequenas peças que, para muitos, poderiam parecer sem importância.\nHá cerca de 21 anos, esse interesse ganhou novos contornos. Flávio mantinha uma loja de impressão e, depois de vendê-la, decidiu aproveitar o espaço para montar uma oficina dedicada aos carros antigos que também faziam parte de sua paixão. O que começou como um lugar para cuidar de veículos logo passou a receber outros tipos de objetos.\nEm suas buscas, especialmente em ferros-velhos, Flávio encontrava placas, peças, equipamentos, objetos domésticos e inúmeros itens antigos que estavam sendo descartados. Em vez de enxergá-los como sucata, passou a reconhecer neles algo que ia além do valor material: a memória de uma época.\nAssim, aquilo que inicialmente era uma oficina foi pouco a pouco se transformando em um espaço de preservação. Desta forma, a Oficina Hobby tornou-se o Museu Oficina, reunindo objetos de diferentes períodos, origens e usos.\n[collage of museum photos: guitars, vintage objects, toy trucks, toy cars]\n[facebook icon] CONHEÇA MAIS OU AGENDE SUA VISITA EM: www.facebook.com/museuophicina\n08 MAGNIFAN[ZINE] | N° 03",
+    "9": "MUSEU\nOPHICINA [heading]\nHá cerca de sete ou oito anos, o interesse de Flávio pela história da Revolução Constitucionalista de 1932 o levou a resgatar objetos e documentos que poderiam se perder com o tempo. Mas ele não queria que esse acervo permanecesse guardado. Assim nasceu o Museu Itinerante, criado para levar essas memórias a diferentes cidades da região, passando por cerca de 15 municípios.\nHá dois anos, esse trabalho ganhou uma nova dimensão com o convite do Banco do Brasil para integrar o projeto Memórias, levando a exposição para dentro das agências e também para escolas, prefeituras e outros espaços. Desde então, foram 21 exposições em agências e 34 ações externas, ampliando o alcance de um acervo que nasceu do colecionismo e encontrou na circulação uma forma de manter a história viva.\n[photo of gas mask and helmets]\n[photo of Flávio Lisboa]\nAo resgatar objetos que seriam descartados, Flávio preserva fragmentos da memória coletiva e, de certa forma, realiza um gesto comum à arte: ressignificar o objeto. Assim, cada objeto deixa de ser apenas aquilo que um dia foi para se tornar testemunho de uma época, despertando lembranças e permitindo novas descobertas. É essa uma das grandes riquezas do colecionismo: dar novos significados ao que poderia ser esquecido e manter o passado vivo no presente.\n09 [page number]",
+    "10": "MATÉRIA ESPECIAL [tag]\nEROS\nREIS\nE A ERA DOS GAMES [heading]\nDo sonho de um garoto gamer ao universo de conteúdo que conecta gerações.\nAntes de colecionar consoles, Eros Reis conheceu o outro lado da tela: do quem queria jogar, mas não tinha condições de comprar um videogame. Enquanto os amigos se divertiam com seus aparelhos, ele observava. Chegou até a trabalhar em uma locadora durante a semana para poder levar um videogame emprestado para casa no fim de semana.\nMas essa história não termina em uma tela de Game Over. Em Itapeva, no interior paulista, Eros transformou a vontade de infância em um propósito: criar um espaço onde outras pessoas pudessem jogar, mesmo sem ter um console próprio.\nEm 1998, nasceu sua locadora: a Eros Games. E a estrutura inicial tinha um detalhe digno de uma boa história gamer: uma televisão retirada de casa, apoiada sobre uma caixa de laranja. Foi assim, com criatividade e disposição, que começou uma iniciativa que colocava a diversão acima do luxo e buscava tornar os jogos mais acessíveis.\nAolongo dos anos, chegou a reunir mais de cem aparelhos em sua coleção. Mas, nem todos permaneceram com ele, pois, Eros vendeu 55 consoles para construir o quarto de suas filhas. Uma escolha que mostra que, por trás da paixão pelo colecionismo, existem prioridades que vão muito além dos jogos.\nO interesse pelos videogames antigos ajuda a explicar por que consoles e jogos clássicos continuam despertando tanta curiosidade. Para muitos adultos, reencontrar um aparelho da infância é reviver tardes com amigos, desafios aparentemente impossíveis e a emoção de finalmente vencer aquela fase que parecia interminável.\nEros também percebeu esse valor afetivo nos jogos. Más do que possuir equipamentos, a experiência está nas lembranças que eles carregam e na diversão que proporcionam — sentimentos capazes de aproximar gerações.\n[photo of Eros Games store interior with arcades and gaming setups]\nEm 2021, a Eros Games ganhou um novo capítulo com a reabertura na casa de seu criador, mantendo viva a paixão pelos videogames e o encontro entre gerações.\nSEMPRE UM NOVO LEVEL [footer tag]\n10 MAGNIFAN[ZINE] | N° 03",
+    "11": "[top banner: JOGOS CONEXÕES HISTÓRIAS]\nDa locadora às redes: uma paixão que continua conectando jogadores\nSe antes o encontro acontecia diante de uma televisão na locadora, hoje as redes sociais ampliam as possibilidades de compartilhar essa paixão. Como um influenciador digital, Eros leva o universo gamer para o ambiente virtual, aproximando jogadores, colecionadores e admiradores da cultura dos videogames.\nNesse espaço, a nostalgia ganha novos formatos e alcança públicos de diferentes idades. O que começou um sonho de infância continua encontrando maneiras de chegar a outras pessoas, agora também por meio das telas dos celulares e das comunidades digitais.\nPor isso, revisitar a trajetória de Eros Reis é também voltar a uma época em que cada partida tinha seu ritual e cada jogo novo representava uma aventura. Nossa entrevista com Eros Reis resgata não apenas a história de um empreendimento, mas um pedaço da cultura gamer de Itapeva. Afinal, toda vida tem suas fases. Algunas são difíceis, outras exigem coragem para recomeçar. E há aquelas que merecem ser jogadas novamente — nem que seja apenas na memória.\nA MAGNIFAN(ZINE) agradece a Eros Reis pela conversa e pela acolhida. Que essa história continue inspirando novos jogadores a descobrir que, às vezes, um grande sonho começa com pouco mais do que uma televisão, uma caixa de laranja e muita vontade de jogar.\n[sidebar: CONFIRA NO INSTA with photo of Eros Reis holding gaming magazine]\nDa paixão pelos games ao alcance das redes: Eros compartilha conteúdos com uma comunidade de mais de 45 mil seguidores no Instagram!\nPRÓXIMA FASE: ENTREVISTA EXCLUSIVA [bottom banner]\n11 [page number]",
+    "12": "ENTREVISTA [tag]\nEntre controles, consoles e muitas lembranças, Eros Reis construiu uma trajetória marcada pela paixão pelos videogames e pela cultura gamer. Nesta edição, a MAGNIFAN(ZINE) conversou com o criador da Eros Games para revisar sua história, conhecer seu trabalho com o colecionismo e descobrir como a nostalgia dos games continua conquistando espaço também nas redes sociais.\n1 - EROS, VAMOS COMEÇAR PELO COMEÇO DESSA AVENTURA! SABEMOS QUE NA INFÂNCIA, VOCÊ NÃO TINHA VIDEOGAME E CHEGAVA A TRABALHAR EM UMA LOCADORA PARA PODER LEVAR UM CONSOLE EMPRESTADO NO FIM DE SEMANA. COMO AQUELE GAROTO SE TORNOU UM COLECIONADOR, TÉCNICO DE INFORMÁTICA E REFERÊNCIA NA CULTURA RETOGAMER?\nLiteralmente, eu olhava meus amigos, ficava trabalhando na locadora Alfa, se esforçando para caramba. Gostava muito de comprar revista, era o que dava para comprar na época, tá? Eu, honestamente, ia na casa dos meus colegas e ficava feliz quando eles ganhavam um aparelho, porque pelo menos você podia ficar olhando eles jogarem. Mas faz parte. A infância sempre foi complicada e difícil, mas foi a promessa que eu fiz para mim mesmo: que eu nunca ia beber, mas que eu ia ter qualquer videogame que eu quisesse. E, né, funcionou. Mas vou ser sincero, não foi fácil conseguir. Sempre foi trabalhoso. A coleção que eu tenho hoje é um resquício da minha locadora, junto com outros itens que fui acumulando com o tempo. Mas a parte de referência sem querer; eu sempre gostei muito de ler e amo isso na parte de videogame. Eu realmente amo o videogame.\n2 - EM MEADOS DE 1998, VOCÊ TIROU UMA TV DE CASA, COLOCOU EM CIMA DE UMA CAIXA DE LARANJA E ABRIU SUA LOCADORA EM ITAPEVA. COMO FORAM OS PRIMEIROS ANOS DA EROS GAMES? ALGUM JOGADOR JÁ ENTROU TÍMIDO E SAIU COMO SE TIVESSE ACABADO DE ZERAR A VIDA?\nHonestamente... o Gauldino! Eu lembro o nome do primeiro jogador que entrou na locadora. Rapaz gente boa, pessoa humilde, sabe? Foi para esse tipo de pessoa que eu construí a Eros: para quem não pudesse ter um console, poder experimentar. Sério, eu fiquei muito feliz. Jaqueline emprestou uma\n[callout box: \"A infância sempre foi complicada e difícil, but foi a promessa que eu fiz para mim mesmo: que eu nunca ia beber, mas que eu ia ter qualquer videogame que eu quisesse.\"]\ndas TVs dela também. Eu peguei e usei as caixas de laranja que o meu pai vendia, entendeu? Foi, olha, foi muito desafiador. Uma coisa que eu descobri depois de muitos anos é que eu deveria ter tirado um pro labore — que para quem não sabe é o salário do dono. E não, eu nunca tirei um salário para mim! Vê se pode. Eu devia ter tirado, né? Eu simplesmente reinvestia tudo na própria loja. Sempre foi assim, tudo, tudo, tudo. Quando eu comprou minha primeira TV de 29 polegadas, quando a loja ficou pronta com todas as cinco TVs de 29 interligadas... tava online na época para a criançadinha poder jogar o Xbox, era maior legal. E fez o melhor que eu pude para a criançadinha se divertir. A minha intenção era sempre fazer quem não pudesse ter se sentir em casa na locadora. Eu sempre tentei isso.\n12 MAGNIFAN[ZINE] | N° 03"
+   }
+  },
+  "2": {
+   "language": "por",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is an indie fanzine publication titled MAGNIFAN[ZINE] featuring local culture, art, and interviews."
+   },
+   "topics": [
+    "Art & Comics",
+    "Poetry & Lit"
+   ],
+   "vibes": [
+    "nostalgic",
+    "playful",
+    "earnest"
+   ],
+   "origin": {
+    "publisher": "MAGNIVERSO: Universo Magnífico®",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "2026",
+    "evidence": [
+     "maker: MAGNIVERSO: Universo Magnífico®",
+     "year: 2026",
+     "page 14: 'MAGNIFAN[ZINE] | N° 03'"
+    ]
+   },
+   "facts": [
+    "Page 13 features an interview with Eros about the Eros Games arcade and his video game collection.",
+    "Page 15 advertises the book 'Força-Tarefa Os Profissionais' by Washington 'WH' Ribeiro, published by UICLAP.",
+    "Page 16 reports on the 1st Feira Literária de Taquaraivaí held from August 25 to 29, 2026.",
+    "Page 18 details the POPMON creative creatures drawing workshop led by Washington WH Ribeiro and 10-year-old Vitória Maria Vit Stadler."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": "None"
+   },
+   "texts": {
+    "13": "3 - A EROS GAMES ERA MAIS DO QUE UM COMÉRCIO: ERA UMA ESPÉCIE DE PARQUE DE DIVERSÕES DEMOCRÁTICO. NAQUELA ÉPOCA, QUEM JOGAVA MAIS: OS CLIENTES OU O PRÓPRIO DONO, QUE PRECISAVA FINGIR QUE ESTAVA TRABALHANDO?\n\nHonestamente, os clientes. Uma coisa que sempre me deixava contente era que na época tinha muito engraxate — não que eu ficasse feliz por ter engraxate trabalhando na rua, mas eu via a piazada que não tinha direito de entrar nas outras locadoras porque sempre estavam com a mão suja de graxa, mas era trabalho digno! Eu falava: \"Cara, senta e joga\". Eles olhavam com o olho lacrimejando e diziam: \"Cara, vai sujar o controle\". Eu respondia: \"Meu, eu limpo. O importante aqui é você se divertir\". Para mim, isso sempre foi um mote de vida. Eu sempre quis deixar todo mundo ter a experiência de jogar, não importa se você entrava com a roupa mais simples ou com a mais rica que existisse. Ia ser tratado da mesma maneira. E acredite: o dono jogava muito pouco perto do que queria, viu?\n\n[photo of people playing video games in a store]\n\n4 - SABEMOS QUE O UNIVERSO GAMER MUDOU BASTANTE DESDE OS TEMPOS DOS CARTUCHOS E DAS LOCADORAS. EXISTE UM PLANO DE REABRIR AS PORTAS DA LOJA FÍSICA EM ITAPEVA?\n\nHonestamente, não. A minha época já passou. Hoje é só fazer vídeo, me divertir com os amigos. A locadora Alfa reabriu recentemente e eu literalmente me diverti jogando lá com os meus amigos. Só isso. A minha função agora é me divertir com a família e com os amigos jogando videogame. A parte de atendimento fica para os outros; desejo muita sorte aos jovens empreendedores da vida aí! A minha parte já está feita. Agora é só fazer vídeo sem noção para o YouTube e o Instagram.\n\n[highlight box]\n\"Eu sempre quis deixar todo mundo ter a experiência de jogar, não importa se você entrava com a roupa mais simples ou com a mais rica que existisse. Ia ser tratado da mesma maneira. E acredite: o dono jogava muito pouco perto do que queria, viu?\"\n[/highlight box]\n\n[photo of store owner standing inside his arcade/shop]\n\n5 - SUA COLEÇÃO É PRATICAMENTE UM MUSEU DA HISTÓRIA DOS VIDEOGAMES! QUAL É A PEÇA MAIS RARA OU ESPECIAL QUE VOCÊ GUARDA E QUE JAMAIS TROCARIA NEM POR TODOS OS JOGOS DO MUNDO?\n\nEssa pergunta é maldosa! São dois aparelhos, e isso já aconteceu na minha vida. Eu tive que vender coleções inteiras quando era mais novo para ajudar minha mãe ou para servir de capital de giro para a loja, e ia remontando tudo de pouco em pouco. Mas o que eu não abro mão de jeito nenhum é do meu Neo Geo. Eu gosto muito dele! E vocês vão dar risada, mas também tem o Game Boy que eu ganhei da minha avó. Esses dois são invendíveis, introcáveis e insubstituíveis. Se você chegar com uma Ferrari, eu não troco neles. Vê se pode!\n\n6 - VOCÊ REVELOU QUE JÁ REUNIU MAIS DE CEM CONSOLES NA SUA COLEÇÃO, MAS CONTOU QUE VENDEU 55 DELES PARA CONSTRUIR O QUARTO DAS SUAS FILHAS. QUAL CONSOLE FOI MAIS DIFÍCIF DE DEIXAR PARTIR? TEVE ARREPENDIMENTO OU FOI UM SACRIFÍCIO DE PAI HERÓI?\n\nFoi um dos meus Neo Geos — eu tinha dois, e vender um deles, juro por Deus, doeu na minha alma. Mas eu fiquei tão feliz quando o quarto das minhas meninas ficou pronto que valeu muito a pena. Foi muito videogame... muito mesmo, que possivelmente eu nunca mais vou conseguir recomprar. Vendi um Atari Jaguar, vendi tanta coisa... Mas faz parte. O importante é que deixei o sorriso no rosto delas.\n\n[page number] 13",
+    "14": "[top banner: ENTREVISTA]\n\n7 - COMO PAI, VOCÊ JÁ PEDIU AJUDA PARA PROTEGER A FILHA DE ASSÉDIOS EM UM JOGO ONLINE. COMO TÉCNICO DE INFORMÁTICA, INFLUENCIADOR E PAI, COMO VOCÊ ENXERGA A SEGURANÇA DAS CRIANÇAS NO UNIVERSO GAMER? É POSSÍVEL PRESERVAR A DIVERSÃO E A LIBERDADE DE JOGAR SEM DEIXAR DE LADO O RESPEITO, A PRIVACIDADE E OS CUIDADOS COM QUEM ESTÁ DO OUTRO LADO DA TELA?\n\nTudo depende dos pais. Os pais têm que ficar de olho sempre no que o filho está jogando. Se possível, dê uma olhada, converse sobre o que ele está jogando, com quem está jogando, jogue junto se puder, mas acima de tudo: dê atenção ao seu filho. O filho precisa de atenção e ele vai conseguir isso, seja de você ou de um estranho. Então, você tem que tomar muito cuidado para que essa atenção venha de dentro de casa.\n\n[highlight box]\n\"Eu tive que vender coleções inteiras quando era mais novo para ajudar minha mãe ou para servir de capital de giro para a loja, e ia remontando tudo de pouco em pouco. Mas o que eu não abro mão de jeito nenhum é do meu Neo Geo. Eu gosto muito dele!\"\n[/highlight box]\n\n8 - É VERDADE QUE VOCÊ CHAMOU WASHINGTON WH RIBEIRO, CRIADOR DA MAGNIVERSO, PARA ILUSTRAR UMA VERSÃO DE ALGUNS CONTOS DE UMA DE SUAS FILHAS? COMO SURGIU ESSA PARCERIA?\n\nSim! O Washington sempre foi uma pessoa muito talentosa, absurdamente criativa. A minha filha tinha feito umas tirinhas muito legais e eu resolvi propor essa criação. Eu paguei dando um Super Nintendo — que hoje está valendo uma pequena fortuna — e eu ainda estou aguardando uma seqüência, viu, seu Washington?(risos)\n\n[photo of two people inside an arcade setting]\n\n9 - SEUS VÍDEOS ESTÃO VIRALIZANDO E CONQUISTANDO FÃS. COMO É TRANSFORMAR SUA PAIXÃO POR GAMES EM CONTEÚDO E QUAL FOI A REAÇÃO MAIS INESPERADA QUE VOCÊ RECEBEU DE ALGUÉM QUE REENCONTROU A NOSTALGIA ATRAVÉS DELES?\n\nOlha, foi muito estranho, honestamente falando. Eu não imaginei que fosse acontecer isso, não fiz com essa intenção. Literalmente, eu só gravei os vídeos como se fossem uma base de arquivo para os meus netos que eu ainda não tenho — e, por favor, meninas, demorem! I só queria que os meus netos vissem um avô explicando o que cada videogame da coleção dele significa e representa. Basicamente é isso. Eu achava que ia ter uns dois views, e olha lá! Eu tinha 416 inscritos, não vou esquecer esse número nunca. Mas aí levei o meu primeiro susto quando estava no mercado e escutei de longe: \"Pô, Eros, seu vídeo ficou muito bom, hein?\". Eu pensei: \"Ai, meu Deus do céu, alguém viu!\". E a partir daí começou o caos.\n\n10 - PARA ENCERRAR: SE PUDESSE ESCOLHER UM JOGO PARA REPRESENTAR SUA HISTÓRIA, DA INFÂNCIA À EROS GAMES, QUAL SERIA? E POR QUÊ? ATRAVÉS DELES?\n\nCaraca, aí você me matou, hein? Vai ter que ser dois: Top Gear 1 do Super Nintendo, que eu amo de paixão, e o Daytona USA de arcade. Eu amo os demais, mas esses dois são os meus preferidos e me representam de verdade. O primeiro é pura perseverança, perseverança e mais um pouquinho de perseverança. O outro é dedicação — muita dedicação —, das quais que te levam longe. Espero que tenham gostado!\n\n[photo grid of arcade store details]\n\n[social media handles]\n@erosreis\n@erosreis1\n\n[page number] 14 | MAGNIFAN[ZINE] | N° 03",
+    "15": "[top logo: MAGNIVERSO - UNIVERSO MAGNÍFICO]\n\n[main title banner]\nLANÇAMENTO!\n\n[sub banner]\nFORÇA-TAREFA OS PROFISSIONAIS\n\n[promotional cover image of the book next to the text showing a group of heroes and a giant mechanical worm]\n\nUma equipe. Um propósito. Um novo desafio.\n\nBombeiro, Enfermeira, Professor, Policial e Promotor. Profissionais comuns, formando uma força extraordinária contra o mal.\n\n[callout button]\nGARANTA JÁ SEU EXEMPLAR!\n\n[badges]\nAção e Aventura\nDiversidade e União\nHeróis do Cotidiano\n\n[publisher logo]\n✔UICLAP\n\n[author note]\nWASHINGTON \"WH\" RIBEIRO",
+    "16": "[top tag: NA MÍDIA]\n\n[collage header: FEIRA LITERÁRIA TAQUARIVAÍ 01 LIVRO]\n\n[huge headline]\nUMA FEIRA DE TODOS\n\n[event info boxes]\n25 a 29 AGO/2026\nGinásio Municipal \"Siqueirãão\" Taquaraivaí/SP\nEntrada gratuita\n\nDe Xaropinho a oficinas de desenho, a primeira Feira Literária do município reuniu livros, arte, diversão e experiências para toda a família.\n\nQuem visitou a 1ª Feira Literária de Taquaraivaí encontrou muito mais do que livros. Durante cinco dias, o Ginásio Municipal Siqueirão se transformou em um espaço de encontro entre literatura, arte, educação e entretenimento, com atrações para crianças, jovens e adultos.\n\nUm dos grandes destaques foi o humorista Eduardo Mascarenhas, que animou o público com seu personagem Xaropinho. A programação também reuniu escritores, apresentações culturais, contação de histórias, oficinas de desenho e karaokê. Cenários temáticos preparados para fotografias deram ao público a oportunidade de registrar a visita.\n\nA literatura ocupou lugar central na feira, com venda de livros e a participação de autores como Passarinho, Marcelo Nogueira e Regina Marques Mendes, autora da obra infantil Palhoça, o Palhaço-Espantalho de Palha. Um dos gestos mais significativos foi a distribuição de livros\n\naos alunos da rede pública municipal, incentivando o contato com a leitura e ampliando o acesso das crianças ao universo literário.\n\nA programação também contou com a exposição de artes de Ceiça Mendes e a participação dos autores WH Ribeiro e Vit Stadler apresentando ao público o universo de POPMON: Criaturas Criativas através de oficinas de desenho (veja mais a seguir).\n\nA primeira edição deixou como marca a integração entre educação, cultura e lazer. Por trás da programação, a dedicação da equipe da Prefeitura de Taquaraivaí foi fundamental para receber os visitantes e viabilizar as diversas atividades. Ao reunir escritores, artistas, estudantes, famílias e atrações populares em um mesmo espaço, Taquaraivaí mostrou que incentivar a leitura também pode ser uma experiência coletiva, acessível e repleta de descobertas.\n\n[social media callout box]\nfeira_literaria_taquarivai\nFeira Literária Taquaraivaí\nO Instagram da Feira Literária de Taquaraivaí começou a ganhar vida antes mesmo do evento e continua no ar para manter vivas as lembranças, compartilhar os bons momentos e alimentar a expectativa por uma próxima edição.\n\n[page number] 16 | MAGNIFAN[ZINE] | N° 03",
+    "17": "[top banner: A FEIRA EM IMAGENS]\n\n[photo 1: A escritora Regina Marques Mendes levou à Feira Literária seu personagem Palhoça, de O Palhoça: O Palhaço-Espantalho de Palha, que ganhou vida e encantou o público!]\n\n[photo 2: No Espaço de Artes, a criançada soltou a imaginação, experimentou cores e deu asas à criatividade!]\n\n[photo 3: O karaokê foi uma das atrações que animaram a feira, reunindo alunos e professores.]\n\n[photo 4: A artista visual Ceiça Mendes levou suas pinturas à feira, acrescentando ainda mais cores ao evento. Um encontro especial entre literatura e artes visuais!]\n\n[photo 5: O Ginásio do Seiqueirão reuniu famílias, estudantes, escritores e artistas em uma programação que mostrou como a cultura pode ser acessível, interativa e cheia de boas surpresas.]\n\n[photo 6: Os autores Veronisse Gnoatto e Marcelo Nogueira com suas obras: reflexões sobre prosperidade, superação e os desafios da vida.]\n\n[photo 7: A pintura de rosto fez sucesso não apenas entre as crianças: jovens e adultos mostraram que a diversão não tem idade!]\n\n[photo 8: O humorista Eduardo Mascarenhas levou Xaropinho à Feira Literária e garantiu momentos de diversão para o público. Com seu jeito irreverente, o personagem foi um dos grandes destaques da programação!]\n\n[Three thematic category boxes]\nLIVROS & HISTÓRIAS\nContações de histórias, venda de livros e encontros aproximaram leitores de diferentes gerações do universo literário.\n\nARTE & CRIATIVIDADE\nOficinas e atividades mostraram que a leitura também pode encontrar novas formas de expressão por meio da arte.\n\nCOMUNIDADE\nEscolas, escritores, artistas, educadores e moradores participaram de uma programação construída para todas as idades.\n\n[photo 9: group photo of participants and organizers]\n\n[highlight box]\n\"Uma Feira Literária começa com livros, mas ganha vida quando histórias, ideias e pessoas se encontram.\"\n[/highlight box]\n\n[page number] 17",
+    "18": "[top tag: MATÉRIA EXCLUSIVA]\n\n[main title]\nPOPMON CRIATURAS CRIATIVAS A OFICINA\n\n[subtitle]\nDUAS OFICINAS, MUITA IMAGINAÇÃO E NOVOS PERSONAGENS SAINDO DO PAPEL! O PROJETO POPMON AGITOU A FEIRA LITERÁRIA DE TAQUARIVAÍ, MOSTRANDO QUE, QUANDO A CRIATIVIDADE ENTRA EM CENA, QUALQUER CRIANÇA PODE SER AUTORA DE UM UNIVERSO MAGNÍFICO!\n\nA imaginação tomou conta da Feira Literária de Taquaraivaí! Em duas oficinas de desenho, o projeto POPMON, da Magniverso, reuniu crianças em uma experiência de criação coletiva, na qual personagens ganharam forma, novas ideias surgiram e o universo de POPMON: Criaturas Criativas foi muito além das páginas do livro.\n\nÀ frente das atividades, o arte-educador Washington WH Ribeiro compartilhou sua experiência de uma década com cursos e oficinas de arte. Ao seu lado, Vitória Maria Vit Stadler, com apenas 10 anos, surpreendeu e encantou os participantes ao ensinar, passo a passo, como desenhar algumas de suas próprias criações. A pequena artista mostrou, na prática, que a criatividade não tem idade — e que crianças também podem inspirar e ensinar umas às outras.\n\nO entusiasmo tomou conta das oficinas, com algumas crianças inventando criaturas e ampliando o universo do livro com ideias originais.\n\n[photo 1: Pai e filha compartilharam técnicas e ideias, mostrando aos pequenos artistas que a criatividade cresce quando o conhecimento é compartilhado.]\n\n[photo collage showing children drawing and participating in the workshop]\n\n[page number] 18 | MAGNIFAN[ZINE] | N° 03"
+   }
+  },
+  "3": {
+   "language": "por",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is an independent fanzine tied to the Magniverso fictional universe and community."
+   },
+   "topics": [
+    "Art & Comics",
+    "Sci-Fi & Weird"
+   ],
+   "vibes": [
+    "playful",
+    "earnest",
+    "nostalgic"
+   ],
+   "origin": {
+    "publisher": "MAGNIVERSO: Universo Magnífico®",
+    "collective": "MAGNIVERSO",
+    "city": "",
+    "country": "",
+    "year": "2026",
+    "evidence": [
+     "page 20: '© 2026. OS 3 BAGUNCEIROS [...] MAGNIVERSO: Universo Magnífico®'",
+     "page 22: '© 2026. FORÇA-TAREFA: OS PROFISSIONAIS [...] MAGNIVERSO: Universo Magnífico®'"
+    ]
+   },
+   "facts": [
+    "Page 19 states that POPMON: Criaturas Criativas is a book created by Washington WH Ribeiro and Vit Stadler.",
+    "Page 20 introduces 'Os 3 Bagunceiros' created by Washington Ribeiro de Almeida for Magniverso.",
+    "Page 23 states that Washington 'WH' Ribeiro created Magniverso and Força-Tarefa: Os Profissionais.",
+    "Page 23 notes that the inspiration for Força-Tarefa came from a 2014 news broadcast about trust in professions."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": "None"
+   },
+   "texts": {
+    "19": "[photo of WH Ribeiro and Vit Stadler talking into a microphone with children listening] WH Ribeiro e Vit Stadler conduziram uma conversa descontraída sobre o universo POPMON, inspirando as crianças a criar e dar vida às próprias ideias. No último dia da Feira Literária, a Magniverso apresentou ao público o processo criativo por trás de POPMON: Criaturas Criativas. Em uma abordagem lúdica, Washington WH Ribeiro compartilhou com os professores técnicas que podem ser aplicadas em sala de aula para estimular a imaginação e a expressão artística dos alunos. A atividade também contou com uma dinâmica de criação coletiva: cada participante sugeriu elementos para compor um novo personagem — e até o Prefeito de Taquarivaí entrou na brincadeira! A expectativa cresceu a cada contribuição, até que a criatura foi revelada ao final, arrancando reações animadas do público e mostrando a força da imaginação compartilhada. Nosso agradecimento ao Prefeito Municipal Rubens Carlos Souto de Barros, à Secretaria de Educação Ana [photo of authors with officials holding book] [photo of group holding book] Paula de Melo Moreira, à Secretária de Assistência Social Renata Rodrigues Manoel Ribeiro e, de maneira especial, à Dani Brito, Assistente Social e nosso contato direto, por todo o carinho, acolhimento e parceria. Agradecemos também a toda a equipe envolvida pela organização e logística, que tornaram essa experiência possível e acolheram tão bem os autores WH Ribeiro e Vit Stadler, pai e filha, e Juliane Stadler, esposa e mãe, que esteve ao nosso lado ajudando a registrar esse momento tão especial em família. [logo: COLEÇÃO POPMON CRIATURAS CRIATIVAS] [drawing of monsters] POPMON: Criaturas Criativas é um livro da Magniverso que transforma desenhos em personagens cheios de personalidade! Criado a partir da imaginação e da parceria entre pai e filha, o livro convida crianças e adultos a desenhar, inventar criaturas e explorar o universo da criatividade. Entre nessa aventura e descubra seus próprios POPMON! Adquira seu exemplar pelo link: https://loja.uiclap.com/titulo/ua170883 [bottom right: 19]",
+    "20": "[top left: NOVIDADE] © 2026. OS 3 BAGUNCEIROS e todos os personagens citados são criações de Washington Ribeiro de Almeida e propriedade da MAGNIVERSO: Universo Magnífico® [artwork of three kids in futuristic tech suits shooting energy blasts] Os 3 Bagunceiros [green bold text: BAGUNCANDO A NET] Um trio de irmãos chega para invadir as redes sociais da Magniverso com peraltices tecnológicas, confissões interativas e muita criatividade! Entre invenções malucas, brincadeiras inesperadas e aventuras digitais, eles prometem virar a internet de cabeça para baixo! [bottom left: 20 MAGNIFAN[ZINE] | Nº 03]",
+    "21": "[top banner: MAGNIFAN[ZINE]] Três irmãos superinteligentes, cheios de ideias e criatividade, mas que vivem disputando para provar quem é o mais esperto! Essa é a turma dos 3 Bagunceiros, personagens do Universo Mirim (UM) da MAGNIVERSO que descobriram que nem toda competição termina em vitória. Quando o terrível Dr. Castigo ameaça sua família, eles precisam deixar as rivalidades de lado e descobrir que a verdadeira força está na união. Afinal, juntos são muito mais poderosos! Agora, os irmãos unem suas habilidades também nas redes sociais, trazendo atividades, desafios e passatempos divertidos para o público. E, nessa missão, contam com uma ajudante muito especial: a Máquina de Atualização Rápida e Inteligência Artificial, a M.A.R.I.A., que dá uma mãozinha para transformar ideias em novas brincadeiras. A seguir, você conhecerá cada um dos Endiabrados 3 Bagunceiros que promete bagunçar toda a MAGNIVERSO! [box: MIGUELITO - IDADE: 12 anos. O irmão mais velho é o detetive e estrategista da turma. Adora investigar, bolar planos e desenvolver artefatos incendiários. Afinal, por ser o mais velho, acredita que já tem idade para brincar com fogo!] [box: GABI - IDADE: 9 anos. A irmã do meio nasceu conectada! Influenciadora digital e fera em tecnologia, consegue invadir sistemas, criar aplicativos e encontrar soluções digitais para quase qualquer desafio.] [box: RAFINHA - IDADE: 6 anos. O caçula é o mais peralta! Especialista em desmontar tudo para descobrir como funciona e transformar peças em máquinas e equipamentos. Inteligência e atitude não falta neste bagunceiro.] [bottom right: 21]",
+    "22": "[top left: MATÉRIA DE CAPA] © 2026. FORÇA-TAREFA: OS PROFISSIONAIS e todos os personagens citados são criações de Washington Ribeiro de Almeida e propriedade da - MAGNIVERSO: Universo Magnífico® [full page AI-style art of five professionals in tactical gear / uniforms: firefighter, medic, detective, tech specialist, police officer] [instagram badge: Veja mais no nosso INSTA! @magniverso.oficial] [bottom left: 22 . MAGNIFAN[ZINE] | Nº 03]",
+    "23": "[top header: AGÊNCIA BRASILEIRA PRIVADA DE PROTEÇÃO, INTELIGÊNCIA E SECRETO - CLASSIFICAÇÃO SECRETO] QUANDO A VIDA REAL INSPIRA O MAGNÍFICO De trabalhadores do cotidiano a protagonistas de uma aventura extraordinária: conheça a história por trás de Força-Tarefa: Os Profissionais, livro que transforma profissões comuns em inspiração para uma equipe de heróis do impossível. por Bir Orieb Era uma noite de 2014 quando Washington \"WH\" Ribeiro, criador da Magniverso, assistia ao telejornal quando uma pesquisa chamou sua atenção: quais são as profissões em que os brasileiros mais confiam? A matéria dizia sobre um levantamento feito para descobrir quais são as instituições e áreas sociais, bem como, sobre a credibilidade atribuída a diferentes profissões. Assim, profissões ligadas à área da saúde e educação encabeçaram a lista. Mas o primeiro lugar ficou com o bombeiro, pela sua atuação de resgate e salvamento de vidas. Mais do que números, o resultado despertou uma reflexão: por que algumas profissões despertam tanto respeito e confiança? A resposta estava justamente naquilo que elas representam: serviço, responsabilidade, cuidado, coragem e compromisso com o próximo. Essa reflexão ganhou ainda mais significado pela história familiar de WH Ribeiro, pois, seu pai foi policial e sua mãe, professora — duas referências que marcaram sua formação e ajudaram a construir sua visão sobre trabalho, vocação e responsabilidade. Curiosamente, a lembrança dos pais se juntou à pesquisa sobre a credibilidade das profissões, às notícias sobre a atuação de promotores, policiais, bombeiros e outros profissionais, além dos exemplos encontrados entre amigos e familiares. E, para alguém apaixonado por quadrinhos, filmes e séries de ação e ficção científica, uma pergunta acabou surgindo quase naturalmente: E se, em uma história em que tudo parece exigir super-heróis, os problemas fossem resolvidos por heróis de verdade? Foi a partir dessa ideia que Força-Tarefa: Os Profissionais começou a ganhar forma. Na história, o cotidiano dá lugar ao extraordinário. Um ataque surreal, situações extremas, conspirações, aparições e acontecimentos que parecem ultrapassar os limites da realidade colocam os personagens diante de desafios dignos de uma grande aventura de ação e ficção científica. Mas existe uma diferença fundamental: não há a necessidade de superpoderes para enfrentar o extraordinário. Policiais, bombeiros, enfermeiros, professores, promotores e outros profissionais entram em cena utilizando aquilo que realmente possuem: conhecimento, experiência, coragem, responsabilidade e, principalmente, a vocação de fazer o que precisa ser feito. Assim, a fantasia se torna uma forma de homenagear a realidade. A seguir você confere como esta primeira grande aventura misto de thriller político e ficção científica leva profissões presentes no cotidiano para uma situação completamente fora dele, digna dos grandes universos de ficção. Mais do que trabalhadores ou heróis - eles são profissionais! [bottom right: 23]",
+    "24": "[top title: CINCO PROFISSÕES, UMA EQUIPE] Promotor, enfermeira, bombeiro, policial e professor formam a equipe central de Força-Tarefa: Os Profissionais. Mais do que representar diferentes áreas de atuação, os cinco personagens foram construídos para refletir a diversidade de origens, experiências e perspectivas que compõem o Brasil. Vindos de diferentes regiões e realidades, eles carregam consigo histórias pessoais, valores e maneiras distintas de enxergar o mundo. Essas diferenças também se manifestam em suas posições políticas e ideológicas. Em um país marcado por intensos debates e polarizações, a convivência entre os protagonistas reproduz conflitos que fazem parte da própria sociedade. A princípio, trabalhar em equipe não parece uma tarefa simples. Cada profissional possui sua personalidade, seus métodos e sua própria visão sobre como enfrentar os problemas. Porém, quando uma ameaça extraordinária surge, as diferenças precisam dar lugar a um objetivo comum. É nesse contraste que a história encontra uma de suas principais forças: eles não precisam pensar da mesma maneira para trabalhar juntos. Suas competências são diferentes, mas complementares, e é justamente a combinação dessas habilidades que torna a equipe capaz de enfrentar desafios que nenhum deles conseguiria superar sozinho. Em Força-Tarefa: Os Profissionais, a diversidade não é um obstáculo a ser eliminado, mas uma força a ser compreendida. Afinal, diante do magnífico, talvez a maior habilidade de uma equipe seja descobrir encontrar um propósito capaz de unir diferentes pessoas. [art of the five professionals walking] [bottom left: 24 MAGNIFAN[ZINE] | Nº 03]"
+   }
+  },
+  "4": {
+   "language": "pt",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is explicitly labeled as a zine ('MAGNIFAN[ZINE]') and discusses independent creative/fictional universes."
+   },
+   "topics": [
+    "Art & Comics",
+    "Sci-Fi & Weird"
+   ],
+   "vibes": [
+    "earnest",
+    "nostalgic",
+    "playful"
+   ],
+   "origin": {
+    "publisher": "MAGNIVERSO: Universo Magnífico®",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "2026",
+    "evidence": [
+     "maker: MAGNIVERSO: Universo Magnífico®",
+     "year: 2026"
+    ]
+   },
+   "facts": [
+    "The publication is titled MAGNIFAN[ZINE] #03 (page 26)",
+    "It features a fictional project titled 'Força-Tarefa: Os Profissionais' (page 25)",
+    "Character profiles include Enzo Flama, a firefighter (page 26)",
+    "Character profiles include Ítalo Justus, a prosecutor (page 26)",
+    "Antagonist organization 'Anaconda' is introduced (page 28)"
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "25": "AGÊNCIA BRASILEIRA PRIVADA DE PROTEÇÃO, INTELIGÊNCIA E SERVIÇOS SECRETOS - SER/SEC - DISCERNIMENTO . PREVENÇÃO . RESULTADO [Classification box top right] CLASSIFICAÇÃO SECRETO ACESSO RESTRITO CONFORME LEI Nº 2.202/1981 E NORMAS INTERNAS DA SER/SEC\n\nA ficção como convite à reflexão\n\nConheça as ideias por trás de Força-Tarefa: Os Profissionais e descubra como heróis comuns, conspirações fictícias e fenômenos extraordinários podem despertar questionamentos sobre a sociedade, a verdade e o mundo em que vivemos.\n\n[Yellow callout box] A OBRA PROPÕE UMA PERGUNTA: E SE OS HERÓIS DE QUE PRECISAMOS FOSSEM PESSOAS COMUNS, MOVIDAS PELA VOCAÇÃO, PELA CORAGEM E PELA COMPROMISSO COM O PRÓXIMO?\n\nEm Força-Tarefa: Os Profissionais, a ficção vai além da aventura e do entretenimento: torna-se uma alegoria para refletir sobre a sociedade, o poder, a verdade, a ética e a responsabilidade coletiva. Ao colocar profissionais comuns — bombeiro, enfermeira, professor, policial e promotor — no centro de acontecimentos extraordinários, a obra propõe uma pergunta: e se os heróis de que precisamos fossem pessoas comuns, movidas pela vocação, pela coragem e pelo compromisso com o próximo?\n\nA narrativa não pretende atacar partidos, defender correntes políticas ou promover qualquer ideologia. Seu propósito é construir um mundo ficcional crível, no qual questões da realidade servem de cenário para uma trama que mistura especulações, conspirações imaginárias, mistérios científicos e relatos sobre fenômenos inexplicados, como aparições de objetos voadores não identificados e possíveis encontros com seres extraterrestres.\n\nEntre o cotidiano e o fantástico, Força-Tarefa: Os Profissionais convida o leitor a questionar certezas, considerar diferentes perspectivas e refletir sobre os limites entre verdade, interpretação e imaginação. Afinal, mesmo quando a história ultrapassa a realidade, as perguntas que ela desperta continuam profundamente humanas.\n\n[Caption under artwork] Em Força-Tarefa: Os Profissionais, os maiores heróis não precisam de superpoderes, precisam descobrir o que são capazes de fazer juntos. [Page number bottom right] 25",
+    "26": "PROFISSIONAIS ALÉM DO DEVER\n\nBombeiro, enfermeira, policial, promotor e professor. Cada um carrega suas próprias convicções, habilidades e desafios, mas todos compartilham algo em comum: o compromisso com a vida, a justiça e o bem coletivo. Quando uma ameaça misteriosa coloca o país em risco, suas trajetórias se cruzam em uma missão que exigirá muito mais do que conhecimento profissional. Unidos por circunstâncias extraordinárias, eles descobrirão que a verdadeira força não está apenas naquilo que sabem fazer, mas naquilo que são capazes de enfrentar juntos.\n\n[Profile 1: O Bombeiro]\nO BOMBEIRO\nNOME: ENZO FLAMA\nIDADE: 38 anos\nPERFIL:\nPrimeiro Sargento do Pelotão Azul do Corpo de Bombeiros do Estado de São Paulo, Enzo é mineiro de origem e herói por vocação. Líder forjado entre o fogo, a perda e a culpa. Sua deficiência auditiva não o impede de perceber aquilo que muitos ignoram: os medos, as dores e os pedidos de ajuda escondidos nas pessoas. Corajoso e resiliente, aprendeu que liderar não significa apenas abrir caminhos, mas também inspirar outros a continuar — mesmo quando avançar exige o maior dos sacrifícios.\n\n[Profile 2: O Promotor]\nO PROMOTOR\nNOME: ÍTALO JUSTUS\nIDADE: 40 anos\nPERFIL:\nPaulistano, rigoroso e incorruptível, Ítalo acredita que a justiça não deve se curvar ao poder, à influência ou à conveniência. Inteligente, analítico e estrategista, enfrenta as falhas do sistema com determinação, mesmo quando a verdade ameaça sua própria segurança. Convive com midríase na pupila esquerda, condição que aumenta sua sensibilidade à luz intensa e o leva a usar óculos com lentes fumê, acentuando sua fisionomia austera e implacável. Por trás dessa postura, carrega o peso de suas convicções e a coragem de enfrentar aqueles que acreditam estar acima da lei.\n\n[Bottom left] 26 MAGNIFAN[ZINE] | N° 03",
+    "27": "[Profile 1: A Enfermeira]\nA ENFERMEIRA\nNOME: ANDRÉA BAYMER\nIDADE: 30 anos\nPERFIL:\nGaúcha, sensível e determinada, Andréa une conhecimento técnico, empatia e coragem diante das situações mais extremas. Enfermeira por vocação, destaca-se pela inteligência aguçada, pela capacidade de analisar cenários complexos e por uma memória visual excepcional, que lhe permite reconhecer detalhes que passariam despercebidos aos demais. Diante do perigo, mantém a serenidade e age com precisão, colocando o bem-estar coletivo acima dos próprios interesses. Para ela, salvar vidas não é apenas uma profissão, mas um compromisso inabalável com a dignidade humana.\n\n[Profile 2: A Policial]\nA POLICIAL\nNOME: ADRIANA BRAGA\nIDADE: 34 anos\nPERFIL:\nCarioca, determinada e perspicaz, Adriana combina coragem, disciplina e instinto investigativo. De personalidade forte e princípios inabaláveis, é uma defensora incansável da justiça e do combate à violência, especialmente contra os mais vulneráveis. Especialista em infiltração e investigação, enfrenta situações de alto risco com inteligência e sangue-frio. Para ela, proteger vidas vai além do dever policial: é um compromisso pessoal com a justiça e com uma sociedade mais segura.\n\n[Profile 3: O Professor]\nO PROFESSOR\nNOME: LUCAS MALÊ\nIDADE: 35 anos\nPERFIL:\nBaiano, intelectual e ferrenho nas convicções, Lucas combina curiosidade científica, raciocínio estratégico e uma visão de mundo que ultrapassa os limites da sala de aula. Observador e inventivo, busca compreender os fenômenos, questionar certezas e encontrar soluções onde outros enxergam apenas obstáculos. Embora tenha o perfil de um acadêmico, não hesita em ir a campo quando o conhecimento se torna essencial para enfrentar o desconhecido. Para ele, ensinar é despertar possibilidades — e aprender é nunca deixar de explorar.\n\n[Bottom right] 27",
+    "28": "DO OUTRO LADO DA MISSÃO\n\nNas sombras, uma aliança reúne criminosos, manipuladores e figuras dispostas a ultrapassar qualquer limite para alcançar seus objetivos. Entre eles está a ANACONDA, organização que atua sob as ordens de uma misteriosa figura conhecida apenas como O Mandante. Cada integrante possui suas próprias motivações, habilidades e métodos — mas todos estão ligados por uma mesma ameaça. Quem são eles e o que realmente pretendem? Essa é uma história que os profissionais ainda terão de descobrir.\n\n[Profile 1: Incendiário Insano]\nINCENDIÁRIO INSANO\nMovido por uma obsessão destrutiva, o Incendíário transforma o fogo em instrumento de medo e devastação. Uma figura mascarada cuja identidade permanece um mistério, alimentando o medo e as especulações sobre quem se esconde por trás daquela máscara. Entre incêndios, explosões e operações calculadas, o Incendíário surge como uma ameaça imprevisível, capaz de converter qualquer cenário em um campo de batalha.\n\n[Profile 2: Bioterrorista]\nBIOTERRORISTA\nMauro Labourgene é um nome que desperta interesse em meio a uma trama marcada por interesses ocultos e disputas de poder. Inteligente e reservado, esse cientista enxerga o conhecimento como instrumento de poder. Fascinado pelas possibilidades da biologia, ultrapassa fronteiras éticas que outros jamais ousariam cruzar. Para ele, a ciência não precisa servir à vida: pode ser usada para alterá-la, manipulá-la e transformá-la em arma. Sua inteligência torna suas ambições ainda mais perigosas.\n\n[Bottom left] 28 MAGNIFAN[ZINE] | N° 03",
+    "29": "[Profile 1: Senhor do Tráfego]\nSENHOR DO TRÁFICO\nUma figura temida, cuja presença está associada à força, à violência e à trajetória marcada por conflitos. Insano, violento e absolutamente imprevisível, Toro Del Soro é o tipo de homem cuja presença transforma o medo em regra. Sua mente parece operar por uma lógica própria, oscilando entre a crueldade calculada e impulsos perturbadores. À frente do submundo do crime, representa uma ameaça que vai além da força bruta: é impossível prever até onde sua loucura pode chegar.\n\n[Profile 2: Doutrinadora]\nDOUTRINADORA\nDalva Drummond é uma figura influente ligada à AlfaEduca, cuja atuação no universo da educação desperta atenção e questionamentos. Articulada e segura diante do público, sabe construir uma imagem de autoridade e credibilidade. Em um ambiente onde conhecimento e influência caminham lado a lado, sua presença acrescenta novas interrogações a uma trama em que nem tudo é o que parece.\n\n[Profile 3: Rábula]\nRÁBULA\nUma anomalia que desafia qualquer tentativa de classificação. Sua existência parece contrariar os limites conhecidos sem jurisdição da lógica e da própria realidade. Ousado e perturbador, transita por fronteiras que outros sequer imaginam ultrapassar. Mais do que uma ameaça convencional, é um enigma vivo atuante principalmente dentro do ordenamento jurídico brasileiro — uma presença que faz questionar se tudo aquilo que chamamos de impossível realmente existe.\n\n[Bottom right] 29",
+    "30": "ENTRE ALIADOS E ADVERSÁRIOS\n\nFiguras que cruzam os caminhos da Força-Tarefa, movidas por interesses, segredos e alianças inesperadas — em um jogo no qual nem todos estão do mesmo lado, e poucos revelam suas verdadeiras intenções.\n\n[Profile 1: Michele Navarro]\nMICHELE NAVARRO\nÍntegra, intrépida e talentosa, Michele é uma das melhores jornalistas da LKTV e uma profissional cuja determinação ultrapassa os limites da reportagem convencional. Incansável na busca pela verdade, não hesita em recorrer a improvisações, infiltrações e métodos pouco ortodoxos para alcançar a informação. Mas, por trás da imagem profissional, guarda segredos que podem mudar o rumo dos acontecimentos.\n\n[Profile 2: Barão L.O.B.O.]\nBARÃO L.O.B.O.\nLuiz Otávio Bastos Oliveira\nProprietário da TV Lobo e da Lobo Comunicações, L.O.B.O. é um magnata da mídia e rival de Leon Kauffman. Em um mercado movido por audiência e influência, a disputa entre os dois ultrapassa a concorrência televisiva.\n\n[Profile 3: Leon Kauffman (Seu Leão)]\nLEON KAUFFMAN (SEU LEÃO)\nEx-apresentador e proprietário da LKTV, Leon é um nome influente na comunicação brasileira. Experiente e estrategista, construiu sua trajetória diante das câmeras e nos bastidores, mas também guarda segredos que prefere manter longe dos holofotes.\n\n[Bottom left] 30 MAGNIFAN[ZINE] | N° 03"
+   }
+  },
+  "5": {
+   "language": "por",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is an independent fan zine from the Magniverso universe featuring creative tutorials and comics."
+   },
+   "topics": [
+    "Art & Comics"
+   ],
+   "vibes": [
+    "playful",
+    "earnest"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "MAGNIVERSO: Universo Magnífico®",
+    "city": "",
+    "country": "",
+    "year": "2026",
+    "evidence": [
+     "maker: MAGNIVERSO: Universo Magnífico®",
+     "year: 2026"
+    ]
+   },
+   "facts": [
+    "Washington Ribeiro de Almeida, known as WH Ribeiro, created Força-Tarefa: Os Profissionais (page 32).",
+    "WH Ribeiro is an art-educator, writer, and illustrator with a background in Law and Visual Arts (page 32).",
+    "The publication is MAGNIFAN[ZINE] #03 (page 32, 34, 36)."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "31": "[confidential stamp] INFIDENCIAL\nCLASSIFICAÇÃO SECRETO\nAGENTE DELTA\nIntegrante da Ser/Sec, Delta atua em operações que exigem discrição, disciplina e preparo. Sua identidade profissional está ligada a uma organização cercada por protocolos e informações confidenciais.\nCEZAR NETTO\nRepórter atento e perspicaz, Cezar transita pelo universo jornalístico com habilidade e profissionalismo. Por trás da rotina de notícias, porém, esconde uma missão que vai muito além das aparências.\nCORONEL HERNANDES\nDiretor da LaborExer, divisão do Exército dedicada à investigação de fenômenos extraterrestres, Hernandes comanda pesquisas e operações envolvendo ocorrências que desafiam o conhecimento convencional. Sua atuação permanece sob rigoroso sigilo militar.\nSGT AYRA ZAHARA\nSargento da LaborExer e engenheira especializada em tecnologia, Ayra combina disciplina militar, inteligência técnica e criatividade. Responsável pelo desenvolvimento de equipamentos e vestimentas tecnológicas transforma conhecimento e inovação em recursos essenciais para missões extraordinárias.\nSEVERO DINIZ\nDeputado federal e presidente da Câmara, Severo assume interinamente a Presidência da República após a viagem do presidente e do vice-presidente a Repúblida de El Fidel. Diante da oportunidade política, passa a movimentar sua campanha presidencial, em meio a interesses que ultrapassam o discurso público.\nORTEGA\nLobista influente e parceiro de Severo Diniz, Ortega atua nos bastidores do poder, articulando interesses e abrindo caminhos onde a política e os negócios se encontram.\n[page number] 31",
+    "32": "[dossiê literário autor, obra, processo criativo]\nO AUTOR\nA trajetória de Washington Ribeiro de Almeida, conhecido como WH Ribeiro, reúne experiências que contribuíram para a cons-trução de Força-Tarefa: Os Profissionais. Com formação em Direito e experiência como servidor público, o autor desenvolveu um olhar atento às estruturas sociais, às relações de poder e às contradições que atravessam a sociedade. Essa vivência ajudou a compor o contexto de uma narrativa que explora conspirações, interesses ocultos e dilemas éticos.\nParalelamente, sua atuação como artista visual e arte-educador acrescenta outra perspectiva: a sensibilidade para compreender as pessoas por trás de suas funções, reconhecendo suas fragilidades, convicções e motivações. Esse encontro entre a análise crítica do Direito e o olhar humano da Arte-Educação contribuiu para criar protagonistas que não dependem de super-poderes, mas encontram na vocação e no compromisso coletivo a força para enfrentar o extraordinário.\nEm sua ficção, WH Ribeiro combina essas duas perspectivas - a racional e a sensível - para construir uma aventura que entretanto, provoca questionamentos e convida o leitor a enxergar a complexidade do mundo para além das aparências.\n[dossier badge: AGÊNCIA BRASILEIRA PRIVADA DE PROTEÇÃO, INTELIGÊNCIA E SERVIÇOS SECRETOS - SER/SEC - PROTOCOLO N. 2402-PROCESSO] WH RIBEIRO\nNome verdadeiro: Washington Ribeiro de Almeida\nAtuação: Arte-educador, escritor e ilustrador.\nFormação: Bacharel em Direito e licenciado em Artes Visuais. Pós-graduado em Direito Educacional.\nBase de Operações: MAGNIVERSO: Universo Magnífico, marca e estúdio criativo dedicado à arte, educação e entretenimento.\nHabilidades: Utiliza a imaginação para criar histórias e projetos que estimulam a reflexão sobre a sociedade, o Brasil e o mundo em que vivemos.\n\"Entre a razão que questiona as estruturas e a sensibilidade que compreende as pessoas, nasce a ficção capaz de transformar o extraordinário em reflexão sobre a realidade.\" - WH Ribeiro\n[page number] 32 MAGNIFAN[ZINE] Nº 03",
+    "33": "[processo criativo] CONFIDENCIAL\nDA IDEIA À CAPA\nO passo a passo da criação da capa do livro\n[1] PRIMEIROS ESBOÇOS\nReunião dos esboços originais dos trajes dos protagonistas, desenvolvidos individual e manualmente e utilizados como referência para a composição visual.\n[2] COMPOSIÇÃO da CAPA\nEm seguida, foi projetada a criação do esboço original da capa, reunindo os personagens em uma cena que traduzisse a identidade e a proposta narrativa de Força-Tarefa: Os Profissionais. De diversos rascunhos, a imagem ao lado foi escolhida para ser trabalhada para o próximo e decisivo passo.\n[3] IDENTIDADE E TÍTULO\nAntes da finalização visual, foram definidos o título da obra e o desenvolvimento do logotipo, estabelecendo uma identidade visual própria para o livro. A proposta era traduzir, em uma mesma linguagem gráfica, o clima de formalidade burocrática da realidade e a atmosfera heroica, misteriosa e conspiratória do universo extraordinário\n[4] ACABAMENTO E COLORIZAÇÃO\nAplicação de recursos de inteligência artificial como ferramenta de apoio à colorização e ao refinamento estético, a partir de um prompt minuciosamente elaborado, orientando a pintura, os efeitos visuais e os retoques artísticos com precisão.\nO objetivo foi alcançar uma apresentação mais cinema-tográfica e comercial, preservando integralmente a concepção artística e a composição original do autor.\n[yellow sticky note] E agora ficou ainda mais fácil garantir o seu exemplar! Acesse a loja exclusiva da UICLAP, adquira seu livro e embarque nessa grande aventura com a gente!\n[page number] 33",
+    "34": "[dicas & truques] MAGNIVERSO UNIVERSO MAGNÍFICO\nOS 4 PASSOS da criação\nSIGA COMIGO NA CRIAÇÃO DE UM PERSONAGEM USANDO ESSES 4 PASSOS PARA GUIAR A IMAGINAÇÃO ATÉ O PAPEL E VEJA COMO É SIMPLES E DIVERTIDO PARA FAZER EM CASA:\n1 IMAGINE \"Ah, vá...\"\nPARECE MEIO ÓBVIO, MAS, QUANDO SE PENSA EM CRIAR ALGO, NOSSA MENTE TRAZ DIVERSAS INFORMAÇÕES E ISSO É BOM. OLHE POR ALGUNS MINUTOS A PAUTA BRANCA DO PAPEL E VISUALIZE OS ARQUÉTIPOS ATÉ ESCOLHER O QUE MAIS TE INTERESSA. NO MEU CASO, ENTRE HERÓIS, MONSTROS E PIRATAS, LEMBREI DE ALGUNS GUERREIROS.\n2 SELECIONE \"um-duni-tê...\"\nQUANDO SE IMAGINA DE FORMA ALEATÓRIA, MUITAS COISAS PASSAM PELA MENTE. POR ISSO NESTA ETAPA VOCÊ DEVE SELECIONAR UM ARQUÉTIPO. NO MEU CASO, EU HAVIA ESCOLHIDO GUERREIROS, MAS, EXISTEM DIVERSOS TIPOS DELES: SAMURAIS, ARQUEIROS, BÁRBAROS, VIKINGS... ENTÃO ESCOLHO UM EM ESPECÍFICO - NINJAS! AUTOMATICAMENTE, APENAS PERSONAGENS DESTE TIPO INVADEM MINHA IMAGINAÇÃO. LEMBRE-SE: QUANTO MAIS VOCÊ AFUNILA UM TEMA, MAIS A IMAGINAÇÃO FOCARÁ DENTRO DE SUA PROPOSTA.\n3 PESQUISE \"Ok Google, busque sobre...\"\nPESQUISAR NÃO É APENAS VER OS PERSONAGENS QUE VOCÊ GOSTA E CRIAR ALGO EM CIMA DELES. ISSO VAI VERDADE É CÓPIA, É PLÁGIO E NÃO É LEGAL. NO NOSSO EXEMPLO, ESCOLHI UM NINJA. MAS, QUANTOS NINJAS DA FICÇÃO VOCÊ JÁ CONHECE? É PRECISO IR ALÉM. HÁ AQUELE QUE CRIOU UM ROBÔ VENDO FOTOS DE PERSONAGENS ROBÔS E O OUTRO QUE CRIOU UM ROBÔ ORIGINAL FOLHEANDO UMA REVISTA DE PEÇAS DE MECÂNICA. POR ISSO, OUSE EM SUA PESQUISA. NO MEU CASO, ALÉM DE FOTOS DE NINJAS DA FICÇÃO E DA VIDA REAL (SIM, ELES EXISTEM MESMO), EU RESOLVI BUSCAR UNS ACESSÓRIOS CURIOSOS E LER UM POUCO ALGUNS ARTIGOS SOBRE O ASSUNTO. ACHEI UM SOBRE NINJAS E ZUMBIS. TÁ AÍ BOA SUGESTÃO...\n4 CRIE \"woo-hoo, é lá vamos nós...\"\nANTES, PRECISO DEFINIR QUE ESTILO DE DESENHO VOU APRESENTAR MEU PERSONAGEM. O ARQUÉTIPO \"NINJA\" TEM COMO ESTEREÓTIPO UM SER SOMBRIO E ASTUTO, ÓTIMO PARA UM MANGÁ VIOLENTO, MAS, QUERIA ALGO MAIS FANTASIOSO E DIVERTIDO, ASSIM, FIZ ELE MEIO CARTOON E MENOS CONVENCIONAL.\nARQUÉTIPO é um modelo ou padrão que serve de ponto de partida para criar um personagem. Por exemplo: MAGO, HERÓI ou VILÃO. Já o ESTEREÓTIPO é a imagem preconcebida que temos sobre ele. Pensou num mago velho, barbudo e de manto? Esse é o estereótipo! Mas nada impede de criar um mago jovem, um herói covarde ou um vampiro banguela. Afinal, fugir do esperado é uma ótima maneira de dar originalidade à imaginação!\n[copyright notice] © 2018 Washington Ribeiro de Almeida. Estúdio Magniverso: Universo Magnífico\n[page number] 34 MAGNIFAN[ZINE] Nº 03",
+    "35": "[top banner] DICAS PRA DETONAR NO DESENHO\n[top right banner] HOMEM DAS CAVERNAS, CRIATIVIDADE & IMAGINAÇÃO PARTE 02\n[top box] QUE TAL CRIAR UM HOMEM DAS CAVERNAS UTILIZANDO ALGUMAS FORMAS? VEJA COMO É SIMPLES! SUGESTÃO: REPITA O PROCESSO E CRIE OUTRO TIPO DE PERSONAGEM COM AS MESMAS FORMAS E DIVIRTA-SE!\n[drawing steps]\n1 COMECEMOS ESBOÇANDO AS PRIMEIRAS FORMAS DA CABEÇA E DO TRONCO DO PERSONAGEM, LEMBRANDO QUE AS SETAS ESTÃO AQUI SÓ PARA AJUDAR A VOCÊ EXERCITAR A DESENVOLTURA NA HORA DE TRAÇAR.\n2 FAZEMOS O NARIZ RETANGULAR COM ARESTAS ARREDONDADAS, LINHAS QUE DEMARCAM AS VESTES E AS PERNAS, TRIÂNGULOS REDONDOS PARA OS PÉS E APENAS LINHAS CURVAS NAS LATERAIS JÁ QUE O PERSONAGEM ESTARÁ COM OS BRAÇOS PARA TRÁS.\n3 POR FIM, COLOCAMOS OS DEMAIS DETALHES COMO CABELO, OLHOS, BOCA, DENTE, ESTAMPAS DA ROUPA, DENTRE OUTROS. DEPOIS É SÓ ARTE; FINALIZAR E PRONTO: TÁ AÍ SEU HOMEM DAS CAVERNAS. UGA-UGA!\nCONFIRA ESSA DICA NA PRÁTICA EM NOSSO STORY OU NOS DESTAQUES\n/MAGNIVERSO.OFICIAL\n[Espaço da Vitória]\nDICA MAGNÍFICA!\nQue tal criar seu próprio personagem e depois usar a IA para descobrir como ele ficaria em outros estilos?\nA ideia não é melhorar o traço da criança, mas explorar novas possibilidades, técnicas, cores e formas de representar sua criação.\nFoi assim que a artista mirim Vitória \"Vit Stadler\" experimentou uma nova versão do Curupira, que vamos mostrar por aqui!\nLembre-se: a imaginação é sua, a IA é apenas mais uma ferramenta para\n[page number] 35",
+    "36": "[passatempo] ENCONTRE OS ITENS NESTA BAGUNÇA\n[itens box] TÊNIS, CANIVETE, CUECÃO\n[perigo gás tóxico / projeto juízo final / cuidado alta voltagem]\nUma pequena amostra do que os 3 Bagunceiros vão aprontar no confronto com seu arqui-inimigo, o Dr. Castigo! A resposta para essa divertida atividade você confere nas nossas redes sociais. Nos vemos por lá!\n[instagram / facebook / web / tiktok] @MAGNIVERSO.OFICIAL REINICIAR O NÚCLEO!\n[page number] 36 MAGNIFAN[ZINE] Nº 03"
+   }
+  }
+ },
+ "synthesis": null,
+ "translations": {},
+ "requests_used": 6,
+ "updated_at": "2026-12-26T18:07:21+00:00"
+}
