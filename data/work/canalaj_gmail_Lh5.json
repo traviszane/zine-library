@@ -1,0 +1,151 @@
+{
+ "id": "canalaj_gmail_Lh5",
+ "status": "rejected",
+ "started_at": "2026-12-27T01:37:26+00:00",
+ "entry": {
+  "id": "canalaj_gmail_Lh5",
+  "title": "L'H Confidencial, 5. Petra Delicado",
+  "maker": "Biblioteca la Bòbila",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "ca",
+  "language_raw": "cat",
+  "year": "2000",
+  "date_raw": "2000-01-01T00:00:00Z",
+  "license": {
+   "url": "http://creativecommons.org/publicdomain/mark/1.0/",
+   "code": "pd",
+   "name": "Public Domain Mark",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/canalaj_gmail_Lh5",
+  "manifest_url": "https://iiif.archive.org/iiif/3/canalaj_gmail_Lh5/manifest.json",
+  "page_count": 4,
+  "subjects": [
+   "L'H Confidencial",
+   "Biblioteca la Bòbila",
+   "fanzine",
+   "novel·la negra",
+   "Petra Delicado",
+   "Alicia Giménez Bartlett"
+  ],
+  "collections": [
+   "zines_inbox",
+   "zines"
+  ],
+  "description_raw": "L'H Confidencial, fanzine del Club de Lectura de Novel·la Negra de la Biblioteca la Bòbila de l'Hospitalet",
+  "flags": [],
+  "collected_at": "2026-11-30T16:40:48+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/canalaj_gmail_Lh5%2Flh5_jp2.zip%2Flh5_jp2%2Flh5_0000.jp2",
+   "width": 5150,
+   "height": 7401
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/canalaj_gmail_Lh5%2Flh5_jp2.zip%2Flh5_jp2%2Flh5_0001.jp2",
+   "width": 5150,
+   "height": 7401
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/canalaj_gmail_Lh5%2Flh5_jp2.zip%2Flh5_jp2%2Flh5_0002.jp2",
+   "width": 5150,
+   "height": 7401
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/canalaj_gmail_Lh5%2Flh5_jp2.zip%2Flh5_jp2%2Flh5_0003.jp2",
+   "width": 5150,
+   "height": 7401
+  }
+ ],
+ "batches": {
+  "0": {
+   "language": "ca",
+   "is_zine": {
+    "verdict": "not_zine",
+    "reason": "This is an institutional library newsletter produced by Biblioteca la Bòbila."
+   },
+   "topics": [
+    "Poetry & Lit"
+   ],
+   "vibes": [
+    "earnest",
+    "nostalgic"
+   ],
+   "origin": {
+    "publisher": "Biblioteca la Bòbila",
+    "collective": "Club de Lectura de novel·la negra",
+    "city": "L'Hospitalet",
+    "country": "",
+    "year": "2000",
+    "evidence": [
+     "page 1: 'Biblioteca la Bòbila'",
+     "page 1: 'Butlletí del \"Club de Lectura\" de novel.la negra de la Biblioteca la Bòbila'",
+     "metadata: 'year: 2000'"
+    ]
+   },
+   "facts": [
+    "page 1: L'H Confidencial is issue number 5.",
+    "page 1: It is a bulletin of the 'Club de Lectura' for noir fiction from Biblioteca la Bòbila.",
+    "page 4: The library is located at Plaça de la Bòbila, 1, 08906 L'Hospitalet."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "1": "L'H Confidencial\nButlletí del \"Club de Lectura\" de novel.la negra de la Biblioteca la Bòbila\nNúm. 5\nPETRA DELICADO\nALICIA GIMÉNEZ BARTLETT\nEls que creien que la novel·la policíaca espanyola estava acabada, ara tenen la possibilitat de canviar d'opinió. Des del naixement del Pepe Carvalho de Vázquez Montbán durant la primera meitat dels setanta, la Barcelona negra no havia tingut, però, un personatge prou carismàtic per recordar.\nAra, la Biblioteca la Bòbila us proposa la lectura de les aventures de Petra Delicado i el sots-inspector Fermín Garzón, obra de l'escriptora Alicia Giménez Bartlett.\nUna sèrie policíaca que de moment la formen tres títols: Ritos de muerte (1996), Día de perros (1997) i Mensajeros de la oscuridad (1999). Ambientada a la Barcelona dels noranta, les trames són de la màxima actualitat: violacions, gossos d'atac, les sectes. Temes que la mateixa autora reconeix que treu de la premsa diària. Però potser el més interessant del cicle és la relació professional i d'amistat dels dos protagonistes. Petra Delicado i Fermín Garzón. Una parella literària com Don Quijote i Sancho Panza, o si voleu ja dins del gènere policíac com Sherlock Holmes i el doctor Watson.\nPetra Delicado, dues vegades divorciada, advocada i inspectora de policia que va pels quaranta; Fermín Garzón, amb els seixanta fets, sots-inspector i vidu. Potser els coneixeu per la poc afortunada sèrie televisiva que se n'ha fet.\nCom passa sovint, l'original és molt superior a la còpia.\nBona lectura!\n\"Alicia Giménez Bartlett nace en Almansa, Albacete, el 10 de junio de 1951. Estudia Filología Española en la Universidad de Valencia y se doctora en Literatura Española en la de Barcelona, ciudad en la que reside desde 1975.\nEn 1981 publica un estudio sobre Gonzalo Torrente Ballester y el Ministerio de Cultura la beca para escribir un ensayo publicado con varios autores en 1987. Su primera novela, Exit, llega en 1984. En los años noventa crea el personaje de la inspectora Petra Delicado que se convertirá en protagonista de sus siguientes novelas. Obtiene el premio Femenino Lumen en 1997 por la novela Una habitación ajena. En 1999 se estrena en televisión una serie de 13 capítulos basada en las aventuras de Petra Delicado con Ana Belén en el papel de Petra Delicado y Santiago Segura en el de Fermín Garzón y se publica una nueva novela de Petra, Mensajeros de la oscuridad.\"\nBIBLIOTECA LA BÒBILA / L'Hospitalet / Esplugues\n1253983805",
+    "2": "Plaza & Janés ficha a Alicia Giménez Bartlett\nLa serie televisiva basada en sus novelas policíacas realzan el auge de la escritora\nBARCELONA -- La escritora Alicia Giménez Bartlett ha fichado por Plaza & Janés. A partir de ahora, las novelas policíacas de la autora llevarán el sello de esta editorial. Alicia Giménez Bartlett se estrenó en el género de la novela negra con el titulo Ritos de muerte (Grijalbo). El éxito de su primera incursión en las intrigas policiales la animó a dar vida de nuevo a Petra Delicado, la abogada que protagoniza también la segunda novela de la saga, Día de perros (Grijalbo), localizada en la Barcelona que despierta de la euforia olímpica.\nPero Alicia Giménez Bartlett ha sido más noticia en los últimos meses porque Petra Delicado cobrará vida en la televisión. Del negro sobre blanco, la detective pasará a tener volumen. El rostro y la voz los cederá Ana Belén, que interpretará a Petra Delicado en la serie de Tele 5 que se está rodando y que se estrenará esta primavera. Santiago Segura acompañará a Ana Belén en la primera incursión televisiva de Petra Delicado y de su creadora, que nunca antes había escrito historias para ser vistas.\nLa expectación creada alrededor de la serie, que tendrá 13 capítulos, ha aumentado la fama de Alicia Giménez Bartlett. Y la editorial Plaza & Janés no ha querido desperdiciar el auge que la escritora disfruta ahora, aunque ya se apreció desde Ritos de muerte.\nPetra Delicado, ya en la cuarentena, fue abogada antes de adentrarse en los entresijos policiales. Alicia Giménez Bartlett la describe como una \"mujer culta y sofisticada\". El subinspector Fermín Garzón --que no tiene nada que ver con el juez-- comparte trabajo y amistad con ella. Estos son los dos personajes que encamarán Ana Belén y Santiago Segura en la televisión.\nLos capítulos ya se están rodando con los guiones basados en las 13 historias que ha escrito la autora. La serie se emitirá esta primavera en Tele 5 en horario de máxima audiencia.\n\"El Mundo\", 21 gener 1999\nBIBLIOGRAFIA D'ALICIA GIMÉNEZ BARTLETT\nTorrente Ballester (1981)\nEl elefante herido (1982)\nExit (1984)\nPájaros de oro (1986)\nGonzalo Torrente Ballester: premio de literatura en lengua castellana \"Miguel de Cervantes\" 1985 (1987)\nCaldos en el valle (1989)\nEl cuarto corazón (1991)\nVida sentimental de un camionero (1993)\nLa última copa del verano (1995)\nRitos de muerte (1996)\nDía de perros (1997)\nUna habitación ajena (1997). Premio Femenino Lumen\nMensajeros de la oscuridad (1999)\nObres col·lectives\n\"Muerte en el gimnasio\", en Historias de detectives (1998)\n\"El mejor perfume de una mujer\", en 6 amores de mujer (1998)\n\"Modelados en barro\", en Damas del crimen (1998)\n«Petra Delicado», una «atípica» intriga policiaca\nF. C.\nMADRID.- La intriga policiaca de Petra Delicado se convertirá, a partir del próximo otoño, en una apuesta cuasi cinematográfica de Tele 5 para tratar de romper el mimetismo actual de las series. Su protagonista, Ana Belén, elogió ayer el carácter «atípico» de la producción. Y lo hizo en un acto de presentación al que acudieron todos los intérpretes (Santiago Segura, Aitor Mazo, etcétera) y el director, Julio Sánchez.\nEl Mundo, 4 marzo 1999\nRITOS DE MUERTE, TRADUÏDA A L'ALEMANY: SPANISCHE BLUMEN\n\"Ein Vergewaltiger treibt in den Straßen von Barcelona sein Unwesen: Sein Kennzeichen (...) gibt Hauptkommissar Petra Delicado und ihrem Mitarbeiter Fermin Garzón Rätsel auf. (...) Ein hintergründiger und witzig-ironischer Roman aus Spanien mit einer unkonventionellen und selbstbewußten Frau im Mittelpunkt.\"\nL'H Confidencial 2",
+    "3": "RITOS DE MUERTE\n\"Esta novela es quizás demasiado extensa y prolija en las descripciones, pero Giménez Bartlett ha creado unos buenos personajes: la inspectora Petra Delicado y el subinspector Fermín Garzón. Ella dejó de ser pasante en el despacho de su primer marido para hacerse policía. Es asignada al servicio de documentación de una comisaría de Barcelona y no tiene experiencia de trabajo en la calle. Él acaba de ser trasladado de Salamanca y anda hecho un lío con el catalán. Su jefe los pone a trabajar juntos en un caso de violación. A Fermín no le gusta nada tener a una mujer por jefa. Petra parece inventarse cada día su papel. Bien resueltos algunos temas, como la presencia de la ciudad o la presión de la televisión sensacionalista. La pareja tiene futuro.\"\nEl País/Babelia, 24 agosto 1996\nDÍA DE PERROS\n\"A Petra Delicado y Fermín Garzón, inspectores de policia creados por la pluma de la escritora Alicia Giménez Bartlett (Almansa, 1951), se les ha encomendado resolver un caso aparentemente poco brillante: el asesinato a golpes de un marginado. La única pista para iniciar las pesquisas es el perro del fallecido. Éste es el inquietante punto de partida de Día de perros (Grijalbo), novela con la que Giménez Bartlett retoma el género negro con el que ya lidió en Ritos de muerte, el primer caso de la inspectora Delicado. Escribiendo novela negra, reconoció ayer la autora -premio de novela Femenino Lumen 1997-, \"no sólo aprendo muchísimo, sino que me divierto\". Confesión que quiso completar en renglón seguido: \"Para mí, la novela negra no es un género menor\".\nEn Día de perros, Giménez Bartlett aborda la singular relación que se establece entre los inspectores Delicado y Garzón y el único y canino testigo de la mortal paliza. En este sentido, la autora de Una habitación ajena destacó que una de las tareas previas a la redacción de la novela fue la de documentarse e informarse sobre todo aquello relacionado con los perros. Sobre los protagonistas humanos, la autora destacó su \"torpeza profesional\". Un recurso, reconoció, \"que permite al lector ir al mismo tiempo que las investigaciones policiales\".\nUna de las características de la novela, ambientada en Barcelona, es el componente humorístico. \"Pese a tener una trama policiaca, el humor ocupa el 80%\" apuntó. \"Si desconoces el mundo del hampa, si no eres forense, ni agente secreto, ni guardia, tienes que suplir tus desconocimientos con sentido del humor\". Un recurso, señaló Giménez Bartlett, que le permite \"ir a contracorriente de otros autores españoles del género que crean historias muy desgarradas\".\nGiménez Bartlett llegó a la novela negra de la mano de la también escritora Patricia D. Cornwell. \"Después de leer alguno de sus libros, pensé: \"Creo que también soy capaz de hacerlo\". Sobre sus primeros pasos en el género, la autora reconoció \"estar aprendiendo poco a poco\". Lentitud que quiso justificar: \"Una de las bazaas de la novela negra es que no te permite experimentación alguna\".\nSobre la notable presencia femenina en la nómina de escritorores de novela negra --Ruth Rendell, Elizabeth George, Barbara Vine, Sarah Lovett y Minette Walters, entre otras--, Giménez Bartlett apuntó: \"Una posible explicación sería que las mujeres queremos hacer cosas más trascendentes y menos frívolas\".\nLa escritora adelantó que está preparando una tercera entrega de los casos de la inspectora Delicado porque, en su opinión, \"este tipo de género pide cierta periodicidad\". Por último, anunció que una productora madrileña iniciará el año próximo el rodaje de Ritmo de muerte.\nCarlos González, El País, 19 septiembre 1997\nALICIA GIMÉNEZ BARTLETT\nDÍA DE PERROS\nL'H Confidencial 3",
+    "4": "MENSAJEROS DE LA OSCURIDAD\nAlicia Giménez-Bartlett es una escritora que tiene carácter y también sensibilidad. Dos factores que no siempre van unidos por una simple conjunción. Pues, a veces, parecen buscarse mutuamente las cosquillas, y en otras, cada uno encuentra islas del tesoro diferentes y lejanas. De tales batallas suelen nacer tipos literarios complejos y narrativamente ricos. De ahí que esta novelista, autora, entre otros títulos, de Una habitación ajena, Premio Femenino Lumen 1997, hace unos años, dar vida a un personaje tan significativo y personal como es la inspectora de policía Petra Delicado, una policía-detective, siempre acompañada del subinspector Garzón, que investiga en la Barcelona actual los casos más rebuscados.\nEl tercer volumen de la saga, Mensajeros en la oscuridad, es un texto en el que volvemos a encontrarnos con los personajes del mundo de Petra: el mecanismo narrativo funciona como un reloj de precisión, y el lector, sobre todo a partir de la mitad del libro, se ve sumergido en un ritmo trepidante que le lleva hasta la última página sin parar. El sentido de la delicadeza no le permitió a Giménez-Bartlett poner el título que le correspondía a la entrega: «El caso de los penes cortados». Pues todo empieza por ahí: la llegada de sucesivos paquetes con los apéndices seccionados. Tal asunto le permitirá a la autora manifestar una de las partes de su carácter, y que no siempre funciona bien literariamente: Petra se lanza a continuas manifestaciones feministas y de un cierto izquierdismo infantil.\nEn un curioso cambio de plano narrativo, protagonista lleva su investigación a la Rusia actual, hasta el punto de que realiza el acto sexual en la misma tumba de Lenin. A partir de ahí, conoceremos sectas de puros que realizan sangrientas prácticas y seguiremos tanto el proceso interior de una Petra policía, divorciada y en permanente conflicto consigo misma, como el exterior de un caso con mafias rusas y estudiantes de medicina enloquecidos.\nCon Petra Delicado la autora parece haber encontrado un buen filón. Y creo que sus lectores buscarán con interés cada una de sus próximas entregas. El crítico no le va a buscar grandes pegas a ésta última: apenas sugerirle que profundice más en los problemas personales de su personaje y que deje sus discursos políticos y moralizantes para otra manera más didáctica de novelar.\nJoaquin Arnaiz, El Mundo/La Esfera\nALICIA GIMÉNEZ BARTLETT ENTREVISTA\nMÁS: ¿Por qué ese interés por el género policiaco?.\nAlicia Giménez Bartlett: Pues porque te permite la posibilidad de que en broma se puedan decir cosas muy serias. Bueno, en broma no. Sería más correcto decir en el ámbito de un genero muy específico, en el que hay que cumplir unas reglas establecidas que el lector ya espera. Aparte de esas reglas, puedes añadir todo lo que tú quieras.\nMÁS: ¿Por qué llegaste al género, por afinidad con otros autores?.\nAGB: No, es más bien resultado de que me gusta mucho experimentar con diferentes cosas, ir variando. Hasta que pensé que por qué no hacia una novela negra. Ya que el genero negro moderno no estaba metido en la experiencia personal como antes, sino que se permitían derivaciones hacia temas psicológicos y sociales... temas que me interesaban y con los que ya había trabajado, pues me animé.\nMÁS: Llevas ya tres libros, Ritos de muerte, Día de perros y este Mensajeros de la oscuridad, protagonizados por la inspectora Petra Delicado. ¿Escribir una y otra vez sobre los mismos personajes te facilita el trabajo o todo lo contrario?\nAGB: Hombre, es más complicado técnicamente. Hay que intentar por todos los medios que no se repitan demasiado los esquemas. No sólo porque creo que eso acabaría por aburrir a la gente sino además porque me aburriría yo al escribirlos. Entonces hay que variar, que los propios personajes vayan evolucionando, procuro que cada caso los cambie de alguna manera. Si hiciera siempre lo mismo, y no variara nada en absoluto... ¡es que seria espantoso pasar un año machacando la misma idea!. Asi me divierto mas.\n...més informació a:\nhttp://www.maslibros.com/entrevistas/12alicia/12alicia2.htm\nAltres webs amb informació sobre Giménez Bartlett:\nhttp://www.mujerweb.com/vaixell/arte/articulos/escritores.htm\nBIBLIOTECA LA BÒBILA\nPlaça de la Bòbila, 1\n08906 L'HOSPITALET\nTel. 934 80 74 38\nFax 934 38 76 67\nE-mail b.hospitalet.lb@diba.es\nHORARI\nMatins (excepte juliol i agost):\ndimecres, dijous i dissabte\nde 10 a 13,30 h\nTardes: de dilluns a divendres\nde 16 a 20,30 h\nAjuntament de L'Hospitalet\nAjuntament d'Esplugues\nBAIX LLOBREGAT\nDiputació de Barcelona\nL'H Confidencial 4"
+   }
+  }
+ },
+ "synthesis": {
+  "is_zine": {
+   "verdict": "not_zine",
+   "reason": "This is an institutional library newsletter produced by Biblioteca la Bòbila."
+  },
+  "topics": [
+   "Poetry & Lit"
+  ],
+  "vibes": [
+   "earnest",
+   "nostalgic"
+  ],
+  "origin": {
+   "publisher": "Biblioteca la Bòbila",
+   "collective": "Club de Lectura de novel·la negra",
+   "city": "L'Hospitalet",
+   "country": "",
+   "year": "2000"
+  },
+  "original_language": "ca",
+  "description_en": "An institutional library newsletter from Biblioteca la Bòbila focusing on noir fiction and author Alicia Giménez Bartlett.",
+  "about_en": "This is issue number 5 of L'H Confidencial, a bulletin of the noir fiction reading club from Biblioteca la Bòbila in L'Hospitalet, published in 2000. It features reviews, articles, and an interview dedicated to Spanish writer Alicia Giménez Bartlett and her character Petra Delicado.",
+  "description_original": "Un butlletí institucional de la biblioteca de la Biblioteca la Bòbila centrat en la novel·la negra i l'autora Alicia Giménez Bartlett.",
+  "about_original": "Aquest és el número 5 de L'H Confidencial, un butlletí del club de lectura de novel·la negra de la Biblioteca la Bòbila de l'Hospitalet, publicat l'any 2000. Inclou ressenyes, articles i una entrevista dedicats a l'escriptora espanyola Alicia Giménez Bartlett i el seu personatge Petra Delicado.",
+  "ungrounded_dropped": []
+ },
+ "translations": {},
+ "requests_used": 2,
+ "updated_at": "2026-12-27T01:37:50+00:00",
+ "flags": [
+  "zine check: not_zine - This is an institutional library newsletter produced by Biblioteca la Bòbila."
+ ]
+}

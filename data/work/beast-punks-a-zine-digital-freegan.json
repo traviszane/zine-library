@@ -1,0 +1,558 @@
+{
+ "id": "beast-punks-a-zine-digital-freegan",
+ "status": "done",
+ "started_at": "2026-12-27T01:34:25+00:00",
+ "entry": {
+  "id": "beast-punks-a-zine-digital-freegan",
+  "title": "BEAST PUNKS: A ZINE",
+  "maker": "Digital Freegan",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "en",
+  "language_raw": "eng",
+  "year": "2024",
+  "date_raw": "2024-01-29T00:00:00Z",
+  "license": {
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "code": "cc0",
+   "name": "CC0 1.0 (public domain dedication)",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/beast-punks-a-zine-digital-freegan",
+  "manifest_url": "https://iiif.archive.org/iiif/3/beast-punks-a-zine-digital-freegan/manifest.json",
+  "page_count": 16,
+  "subjects": [
+   "zine",
+   "vegan",
+   "punk",
+   "therian"
+  ],
+  "collections": [
+   "zines_inbox",
+   "zines",
+   "fav-augistena_lov",
+   "fav-birds_n_bones",
+   "fav-callicore88_",
+   "fav-mastermind93"
+  ],
+  "description_raw": "A visual zine about rebelling against human supremacy from the inside and out",
+  "flags": [],
+  "collected_at": "2026-11-29T21:41:47+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/beast-punks-a-zine-digital-freegan%2FBEAST%20PUNKS_%20A%20ZINE%20-%20Digital%20Freegan_jp2.zip%2FBEAST%20PUNKS_%20A%20ZINE%20-%20Digital%20Freegan_jp2%2FBEAST%20PUNKS_%20A%20ZINE%20-%20Digital%20Freegan_0000.jp2",
+   "width": 703,
+   "height": 994
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/beast-punks-a-zine-digital-freegan%2FBEAST%20PUNKS_%20A%20ZINE%20-%20Digital%20Freegan_jp2.zip%2FBEAST%20PUNKS_%20A%20ZINE%20-%20Digital%20Freegan_jp2%2FBEAST%20PUNKS_%20A%20ZINE%20-%20Digital%20Freegan_0001.jp2",
+   "width": 703,
+   "height": 994
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/beast-punks-a-zine-digital-freegan%2FBEAST%20PUNKS_%20A%20ZINE%20-%20Digital%20Freegan_jp2.zip%2FBEAST%20PUNKS_%20A%20ZINE%20-%20Digital%20Freegan_jp2%2FBEAST%20PUNKS_%20A%20ZINE%20-%20Digital%20Freegan_0002.jp2",
+   "width": 703,
+   "height": 994
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/beast-punks-a-zine-digital-freegan%2FBEAST%20PUNKS_%20A%20ZINE%20-%20Digital%20Freegan_jp2.zip%2FBEAST%20PUNKS_%20A%20ZINE%20-%20Digital%20Freegan_jp2%2FBEAST%20PUNKS_%20A%20ZINE%20-%20Digital%20Freegan_0003.jp2",
+   "width": 703,
+   "height": 994
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/beast-punks-a-zine-digital-freegan%2FBEAST%20PUNKS_%20A%20ZINE%20-%20Digital%20Freegan_jp2.zip%2FBEAST%20PUNKS_%20A%20ZINE%20-%20Digital%20Freegan_jp2%2FBEAST%20PUNKS_%20A%20ZINE%20-%20Digital%20Freegan_0004.jp2",
+   "width": 703,
+   "height": 994
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/beast-punks-a-zine-digital-freegan%2FBEAST%20PUNKS_%20A%20ZINE%20-%20Digital%20Freegan_jp2.zip%2FBEAST%20PUNKS_%20A%20ZINE%20-%20Digital%20Freegan_jp2%2FBEAST%20PUNKS_%20A%20ZINE%20-%20Digital%20Freegan_0005.jp2",
+   "width": 703,
+   "height": 994
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/beast-punks-a-zine-digital-freegan%2FBEAST%20PUNKS_%20A%20ZINE%20-%20Digital%20Freegan_jp2.zip%2FBEAST%20PUNKS_%20A%20ZINE%20-%20Digital%20Freegan_jp2%2FBEAST%20PUNKS_%20A%20ZINE%20-%20Digital%20Freegan_0006.jp2",
+   "width": 703,
+   "height": 994
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/beast-punks-a-zine-digital-freegan%2FBEAST%20PUNKS_%20A%20ZINE%20-%20Digital%20Freegan_jp2.zip%2FBEAST%20PUNKS_%20A%20ZINE%20-%20Digital%20Freegan_jp2%2FBEAST%20PUNKS_%20A%20ZINE%20-%20Digital%20Freegan_0007.jp2",
+   "width": 703,
+   "height": 994
+  },
+  {
+   "n": 9,
+   "label": "8",
+   "image": "https://iiif.archive.org/image/iiif/3/beast-punks-a-zine-digital-freegan%2FBEAST%20PUNKS_%20A%20ZINE%20-%20Digital%20Freegan_jp2.zip%2FBEAST%20PUNKS_%20A%20ZINE%20-%20Digital%20Freegan_jp2%2FBEAST%20PUNKS_%20A%20ZINE%20-%20Digital%20Freegan_0008.jp2",
+   "width": 703,
+   "height": 994
+  },
+  {
+   "n": 10,
+   "label": "9",
+   "image": "https://iiif.archive.org/image/iiif/3/beast-punks-a-zine-digital-freegan%2FBEAST%20PUNKS_%20A%20ZINE%20-%20Digital%20Freegan_jp2.zip%2FBEAST%20PUNKS_%20A%20ZINE%20-%20Digital%20Freegan_jp2%2FBEAST%20PUNKS_%20A%20ZINE%20-%20Digital%20Freegan_0009.jp2",
+   "width": 703,
+   "height": 994
+  },
+  {
+   "n": 11,
+   "label": "10",
+   "image": "https://iiif.archive.org/image/iiif/3/beast-punks-a-zine-digital-freegan%2FBEAST%20PUNKS_%20A%20ZINE%20-%20Digital%20Freegan_jp2.zip%2FBEAST%20PUNKS_%20A%20ZINE%20-%20Digital%20Freegan_jp2%2FBEAST%20PUNKS_%20A%20ZINE%20-%20Digital%20Freegan_0010.jp2",
+   "width": 703,
+   "height": 994
+  },
+  {
+   "n": 12,
+   "label": "11",
+   "image": "https://iiif.archive.org/image/iiif/3/beast-punks-a-zine-digital-freegan%2FBEAST%20PUNKS_%20A%20ZINE%20-%20Digital%20Freegan_jp2.zip%2FBEAST%20PUNKS_%20A%20ZINE%20-%20Digital%20Freegan_jp2%2FBEAST%20PUNKS_%20A%20ZINE%20-%20Digital%20Freegan_0011.jp2",
+   "width": 703,
+   "height": 994
+  },
+  {
+   "n": 13,
+   "label": "12",
+   "image": "https://iiif.archive.org/image/iiif/3/beast-punks-a-zine-digital-freegan%2FBEAST%20PUNKS_%20A%20ZINE%20-%20Digital%20Freegan_jp2.zip%2FBEAST%20PUNKS_%20A%20ZINE%20-%20Digital%20Freegan_jp2%2FBEAST%20PUNKS_%20A%20ZINE%20-%20Digital%20Freegan_0012.jp2",
+   "width": 703,
+   "height": 994
+  },
+  {
+   "n": 14,
+   "label": "13",
+   "image": "https://iiif.archive.org/image/iiif/3/beast-punks-a-zine-digital-freegan%2FBEAST%20PUNKS_%20A%20ZINE%20-%20Digital%20Freegan_jp2.zip%2FBEAST%20PUNKS_%20A%20ZINE%20-%20Digital%20Freegan_jp2%2FBEAST%20PUNKS_%20A%20ZINE%20-%20Digital%20Freegan_0013.jp2",
+   "width": 703,
+   "height": 994
+  },
+  {
+   "n": 15,
+   "label": "14",
+   "image": "https://iiif.archive.org/image/iiif/3/beast-punks-a-zine-digital-freegan%2FBEAST%20PUNKS_%20A%20ZINE%20-%20Digital%20Freegan_jp2.zip%2FBEAST%20PUNKS_%20A%20ZINE%20-%20Digital%20Freegan_jp2%2FBEAST%20PUNKS_%20A%20ZINE%20-%20Digital%20Freegan_0014.jp2",
+   "width": 703,
+   "height": 994
+  },
+  {
+   "n": 16,
+   "label": "15",
+   "image": "https://iiif.archive.org/image/iiif/3/beast-punks-a-zine-digital-freegan%2FBEAST%20PUNKS_%20A%20ZINE%20-%20Digital%20Freegan_jp2.zip%2FBEAST%20PUNKS_%20A%20ZINE%20-%20Digital%20Freegan_jp2%2FBEAST%20PUNKS_%20A%20ZINE%20-%20Digital%20Freegan_0015.jp2",
+   "width": 703,
+   "height": 994
+  }
+ ],
+ "batches": {
+  "0": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "The publication is identified as a zine in metadata and uses DIY cut-and-paste aesthetics."
+   },
+   "topics": [
+    "Politics & DIY",
+    "Art & Comics"
+   ],
+   "vibes": [
+    "gritty",
+    "angry",
+    "defiant"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "Digital Freegan",
+    "city": "",
+    "country": "",
+    "year": "2024",
+    "evidence": [
+     "metadata: \"maker\": \"Digital Freegan\"",
+     "metadata: \"year\": \"2024\""
+    ]
+   },
+   "facts": [
+    "Page 4 mentions an article about a goat named Fred in Hackettstown, New Jersey, dated September 12, 2018."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "1": "[drawing of a red moon with three scratch marks] BEAST PUNKS",
+    "2": "scavenged\nfrom the\ntrash bins\nof the internet",
+    "3": "IF GOD IS NOT LOVE,\nTHEN I WILL DEFY HIM.\nA GOD WHO IS CRUEL AND\nUNJUST IS ONE I WOULD\nSPEND MY ENTIRE LIFE\nRAILING AGAINST.",
+    "4": "THE\nANIMAL LIBERATIONIST\nVol 5 No. 9\nHackettstwon, New Jersey\nWednesday, September 12, 2018\n[column 1]\nFreedom Fighter\nby Sarat Colling\nAnimals have attempted, and\nsometimes succeeded in, rescuing\nor retaliating on behalf of others\nin need. Often, they must break\nfree themselves before turning\naround and freeing their fellow\ncaptives. Consider the story of\nFred, a goat who lived free in\nHackettstown, New Jersey, for\none year. Around late summer\nof 2017, Fred was being held at\nan animal auction house in\nHackettstown, destined to be sold\nand slaughtered. But before this\ncould happen, he made a bold\nmove and broke out. Now, some\nmay have thought this would be\nthe last anyone heard of Fred, but\nhe had different ideas. He decided\nto stay around the town, popping\nup to be seen from time to time,\nespecially near the local police\nstation (a daring move). And so,\nhis popularity grew. In August\n2018, Fred the Urban Legend\nbecame Fred the Potential Liber-\nator when dozens of farmed ani-\nmals at the same auction house\ninexplicably broke free. Coincid-\nence? It doesn't appear that way.\nThe local police department con-\nfirmed that Fred had been sighted\nnear the auction house just hours\nbefore the latest breakout.\n[column 2 photo of a goat in a parking lot]\nPictured: Fred in a parking lot in Hackettstown.\nFred's resistance and transgressions were motivated\nby a personal and collective struggle for liberation.\n[column 2 continued]\nThen, the following day,\nFred turned up at the site\nof the breakout and was\nspotted by the auction\nmanager headbutting the\ngate that was holding the\nrecently recaptured farmed\nanimals. The manager\nshooed Fred away and was\nquick to share his assess-\nment that Fred had instig-\nated the mass breakout.\n[column 3]\nPerhaps Fred was not\njust interested in his\nown freedom, but, like\nother animal activists,\nwanted his fellow\nbeings to experience\nthis freedom too.\nSarat Colling is an environmentalist,\nvegan, and critical animal studies\nwriter. She is the author of Animal\nResistance in the Global Capitalist Era.",
+    "5": "WANTED\n$ REWARD $\n[photo of two dogs with black bars over their eyes]\nWe're comfrotable in a Euro-American traditon of thinking about\nthe human as a caretaker for animals. The household pet is\nunderstood to be a sign of human benevolence. We imagine\nthe human-pet relationship through the framework of love.\nThe question is: is this love or is this in fact domestication?\nWhile we imagine that we have accesss to the pet's unconscious\nworld and that we know what the pet wants, there might be\nanother world in which they're actually plotting freedom and\nescape. What we understand as love could be a kind of\nsubterfuge in which the pet awaits a moment when it can\nmake a dash to freedom.\nBut, because we cannot imagine that animals might refuse us,\nmight resist us, might rebel against us, we classify it as\npathological behavior on the part of the actual animal.",
+    "6": "AFTER A TIGER ATTACK IN A RUSSIAN CIRCUS,\nWHEN ASKED WHETHER THEY WOULD\nKILL THE TIGER, THE TRAINER SAID,\n[drawing of a tiger behind prison bars]\n\" IF WE WERE TO KILL EVERY TIGER THAT\nATTACKS US, THERE WOULDN'T BE ANY LEFT\""
+   }
+  },
+  "1": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "The publication is a visual zine combining punk aesthetics, DIY artwork, and political commentary."
+   },
+   "topics": [
+    "Art & Comics",
+    "Music & Punk"
+   ],
+   "vibes": [
+    "defiant",
+    "gritty",
+    "urgent"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "Digital Freegan",
+    "city": "",
+    "country": "",
+    "year": "2024",
+    "evidence": [
+     "metadata: 'maker': 'Digital Freegan'",
+     "metadata: 'year': '2024'"
+    ]
+   },
+   "facts": [
+    "The zine is titled BEAST PUNKS: A ZINE and was created by Digital Freegan in 2024."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "7": "when we're allowed to live freely,\ncrocodiles, bears and other large\npredators indicate our preparedness\nto coexist with the otherness\nof the Earth,\n[painting of a crocodile in water]\nand to recognize ourselves in mutual,\necological terms as part of\nthe food chain, eaten as well as eater",
+    "8": "[drawing of a cow with meat cuts labeled: CHUCK, RIB, SHORT LOIN, ROUND, FLANK, SHORT PLATE, etc.]\nIf the world as a whole is alive and filled with spirit,\ntreating everything as an exploitable object looks\nlike the greatest crime in all of history.\n[map of the United States with state names]",
+    "9": "Racism sees certain human beings\nas less than human, as nonhuman.\n[drawing of a figure in the dark driving donkey-eared people]\nThere is a social human-animal\ndivide that is not about biology,\n[drawing of a man and a donkey-eared person crying]\nbut is about an\nideal human and the anti-human\n[drawing of a donkey-eared person with a mug and pool table]\nThe opposite of a human\nis not going to be an animal.\n[drawing of a donkey-eared person smoking a cigar]\nIt's going to be another human\nbeing who doesn't fullfill the\nrequirements of being a full human.\n[drawing of donkey-eared figures in pens labeled 'SOLD TO THE SALT MINES' and 'BOU... CIRCUS']\nMany of us, especially if you're\na racialized person, when you\nfeel like you're not being\ntreated well, what do you say?\n[drawing of a donkey-eared person screaming] I FEEL\nLIKE I'M NOT\nA HUMAN!",
+    "10": "WHAT OTHERS CALL\nA REBELLIOUS PHASE\nI CALL THE SUDDEN\nREALIZATION\n[drawing of a raccoon punk with mohawk, leather jacket, and anarchist symbol]\nI DON'T DESERVE TO BE\nTREATED LIKE GARBAGE",
+    "11": "YOU EAT LIKE A PIG\nYOU ROOM IS SUCH\nA PIG STY\nYOU SMELL\nLIKE SHIT\nPIGHEADED\nIMBECILE\nREALLY FATTENING\nUP ARE YA?\nYOU DISGUSTING PIG\n[drawing of a pig character with sunglasses and mustache smoking]\nBETTER A PIG\nTHAN A FASCIST",
+    "12": "we imagine a world where\nenemies live alongside friends,\nwhere we welcome bodies of\nall different shapes and sizes,\nwhere we can all be\nour most authentic\nselves\n[painting of a deer and a tiger]"
+   }
+  },
+  "2": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "The publication is part of a self-described DIY zine with anti-copyright notices."
+   },
+   "topics": [
+    "Queer & Feminist",
+    "Politics & DIY"
+   ],
+   "vibes": [
+    "weird",
+    "tender",
+    "defiant"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "Digital Freegan",
+    "city": "",
+    "country": "",
+    "year": "2024",
+    "evidence": [
+     "metadata: maker: Digital Freegan",
+     "metadata: year: 2024"
+    ]
+   },
+   "facts": [
+    "page 16: Features an anti-copyright notice encouraging distribution, remixing, and archiving."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "13": "Everybody has lots of ways of feeling and all those ways of feeling are fine. It's what we do with those feelings that matter in this life, [collage of strange creature and animals] I trust that you're growing in ways that will help you with whatever feelings you may have. I hope you're able grow to respect whoever you are inside.",
+    "14": "QUEER AND ALTERNATIVE IDENTITIES AREN'T JUST SOMETHING CREATED SOLELY BY HUMANS [collage of a strange creature with babies] BUT ARE SOMETHING THAT WE'RE TAKING PART IN AS WE COLLABORATE WITH EARTH'S SYSTEMS TO MEND LOST OR ENDANGERED CONNECTIONS.",
+    "15": "THESE MANY IDENTITIES ARE NOT LIMITED TO QUEERNESS WITH ITS HUMAN-CENTRIC HISTORIES [collage of a strange creature's body and legs] BUT ARE PERHAPS BETTER DESCRIBED BY A PARADIGM OF STRANGENESS, A QUEERING OF PERSONHOOD ITSELF.",
+    "16": "[drawing of a heart with an anarchist symbol] anti-copyright distribute, remix, archive to your hearts content"
+   }
+  }
+ },
+ "synthesis": {
+  "is_zine": {
+   "verdict": "zine",
+   "reason": "The publication is identified as a zine in metadata and features DIY cut-and-paste aesthetics and political commentary."
+  },
+  "topics": [
+   "Politics & DIY",
+   "Art & Comics"
+  ],
+  "vibes": [
+   "defiant",
+   "gritty",
+   "urgent"
+  ],
+  "origin": {
+   "publisher": "",
+   "collective": "Digital Freegan",
+   "city": "",
+   "country": "",
+   "year": "2024"
+  },
+  "original_language": "en",
+  "description_en": "A visual zine about rebelling against human supremacy from the inside and out.",
+  "about_en": "Created by Digital Freegan in 2024, this visual zine explores animal liberation, anti-authoritarianism, and human-animal relations through a DIY punk lens. It features collages, artwork, and writings reflecting on freedom, resistance, and ecological coexistence.",
+  "description_original": "",
+  "about_original": "",
+  "ungrounded_dropped": []
+ },
+ "translations": {
+  "es": {
+   "texts": {
+    "1": "[dibujo de una luna roja con tres arañazos] BEAST PUNKS",
+    "2": "saqueado\nde los\ncontenedores\nde basura de internet",
+    "3": "SI DIOS NO ES AMOR,\nENTONCES LO DESAFIARÉ.\nUN DIOS QUE ES CRUEL E\nINJUSTO ES ALGUIEN CONTRA\nQUIEN PASARÍA TODA MI VIDA\nPROTESTANDO.",
+    "4": "EL\nLIBERTADOR DE ANIMALES\nVol 5 No. 9\nHackettstwon, Nueva Jersey\nMiércoles, 12 de septiembre de 2018\n[columna 1]\nLuchador por la libertad\npor Sarat Colling\nLos animales han intentado, y\na veces logrado, rescatar o\nvengar a otros necesitados.\nA menudo, deben liberarse a sí\nmismos antes de darse la vuelta y\nliberar a sus compañeros cautivos.\nConsidera la historia de Fred, una\ncabra que vivió libre en\nHackettstown, Nueva Jersey, durante\nun año. A finales del verano de\n2017, Fred estaba retenido en una\nsubasta de animales en\nHackettstown, destinado a ser\nvendido y sacrificado. Pero antes de\nque esto pudiera suceder, dio un\npaso audaz y se escapó. Ahora bien,\nalgunos habrán pensado que esta\nsería la última vez que se sabría\nde Fred, pero él tenía otros planes.\nDecidió quedarse por el pueblo,\napareciendo para dejarse ver de\nvez en cuando, especialmente\ncerca de la comisaría de policía\n(un movimiento atrevido). Y así,\nsu popularidad creció. En agosto\nde 2018, Fred la Leyenda Urbana\nse convirtió en Fred el Potencial\nLiberador cuando decenas de\nanimales de granja en la misma\nsubasta escaparon inexplicablemente.\n¿Coincidencia? No lo parece.\nEl departamento de policía local\nconfirmó que habían visto a Fred\ncerca de la casa de subastas pocas\nhoras antes de la última fuga.\n[columna 2 foto de una cabra en un estacionamiento]\nEn la foto: Fred en un estacionamiento en Hackettstown.\nLa resistencia y las transgresiones de Fred estuvieron motivadas\nby una lucha personal y colectiva por la liberación.\n[columna 2 continuación]\nLuego, al día siguiente,\nFred apareció en el lugar\nde la fuga y el gerente de\nla subasta lo vio dándole\ncabezazos a la puerta que\nretenía a los animales de\ngranja recientemente\n recapturados. El gerente\nespantó a Fred y se\napuró a compartir su\nevaluación de que Fred\nhaba instigado la fuga masiva.\n[columna 3]\nTal vez Fred no solo estaba\ninteresado en su propia\nlibertad, sino que, como\notros activistas de los\nanimales, quería que sus\ncompañeros seres también\nexperimentaran esta libertad.\nSarat Colling es una escritora\necologista, vegana y de estudios\ncríticos sobre los animales. Es la\nautora de Animal Resistance in\nthe Global Capitalist Era.",
+    "5": "SE BUSCA\n$ RECOMPENSA $\n[foto de dos perros con barras negras sobre los ojos]\nNos sentimos cómodos en una tradición euroamericana de pensar en\nel humano como cuidador de los animales. Se entiende que la\nmascota doméstica es un signo de benevolencia humana. Imaginamos\nla relación humano-mascota a través del marco del amor.\nLa pregunta es: ¿es esto amor o es de hecho domesticación?\nAunque imaginemos que tenemos acceso al mundo inconsciente\nde la mascota y que sabemos lo que quiere la mascota, podría haber\notro mundo en el que en realidad estén tramando la libertad y\nla huida. Lo que entendemos como amor podría ser una especie de\nsubterfugio en el que la mascota espera un momento en el que pueda\ndar el salto hacia la libertad.\nPero, debido a que no podemos imaginar que los animales puedan\nnegarse a nosotros, puedan resistirse a nosotros, puedan rebelarse\ncontra nosotros, lo clasificamos como un comportamiento patológico\npor parte del animal real.",
+    "6": "DESPUÉS DE UN ATAQUE DE TIGRE EN UN CIRCO RUSO,\nCUANDO LE PREGUNTARON SI\nMATARÍAN AL TIGRE, EL ADIESTRADOR DIJO,\n[dibujo de un tigre tras barrotes de prisión]\n\"SI FUÉRAMOS A MATAR A CADA TIGRE QUE\nNOS ATACA, NO QUEDARÍA NINGUNO\"",
+    "7": "cuando se nos permite vivir libremente,\nlos cocodrilos, osos y otros grandes\ndepredadores indican nuestra disposición\na coexistir con la alteridad de la Tierra,\n[pintura de un cocodrilo en el agua]\ny a reconocernos en términos mutuos\ny ecológicos como parte de la cadena\nalimentaria, comidos además de comedores",
+    "8": "[dibujo de una vaca con cortes de carne etiquetados: CHUCK, RIB, SHORT LOIN, ROUND, FLANK, SHORT PLATE, etc.]\nSi el mundo en su conjunto está vivo y lleno de espíritu,\ntratar todo como un objeto explotable parece\nel mayor crimen de toda la historia.\n[mapa de los Estados Unidos con nombres de estados]",
+    "9": "El racismo ve a ciertos seres humanos\ncomo menos que humanos, como no humanos.\n[dibujo de una figura en la oscuridad arreando a personas con orejas de burro]\nHay una división social entre\nhumano y animal que no se trata de biología,\n[dibujo de un hombre y una persona con orejas de burro llorando]\nsino de un humano\nideal y del antihumano\n[dibujo de una persona con orejas de burro con una taza y una mesa de billar]\nLo opuesto a un humano\nno va a ser un animal.\n[dibujo de una persona con orejas de burro fumando un puro]\nVa a ser otro ser humano\nque no cumple con los\nrequisitos de ser un humano completo.\n[dibujo de figuras con orejas de burro en corrales etiquetados 'VENDIDO A LAS MINAS DE SAL' y 'CIRCO BOU...']\nMuchos de nosotros, especialmente si eres\nuna persona racializada, cuando\nsientes que no te están\ntratando bien, ¿qué dices?\n[dibujo de una persona con orejas de burro gritando] ¡SIENTO QUE NO SOY\nUN HUMANO!",
+    "10": "LO QUE OTROS LLAMAN\nUNA FASE REBELDE\nYO LO LLAMO LA REPENTINA\nCONCIENCIA DE QUE\n[dibujo de un mapache punk con cresta, chaqueta de cuero y símbolo anarquista]\nNO MEREZCO SER TRATADO\nCOMO BASURA",
+    "11": "COMES COMO UN CERDO\nTU CUARTUCHO ES UNA\nPUTA POCILGA\nHUELES\nA MIERDA\nNECIO\nIMBÉCIL\nTE ESTÁS PONIENDO\nBIEN GORDO, ¿EH?\nCERDO ASQUEROSO\n[dibujo de un personaje de cerdo con gafas de sol y bigote fumando]\nMÁS VALE CERDO\nQUE FASCISTA",
+    "12": "imaginamos un mundo donde\nlos enemigos viven junto a los amigos,\ndonde acogemos cuerpos de\ntodas las formas y tamaños,\ndonde todos podemos ser\nnuestro yo más auténtico\n[pintura de un ciervo y un tigre]",
+    "13": "Todo el mundo tiene muchas formas de sentir y todas esas formas de sentir están bien. Lo que hacemos con esos sentimientos es lo que importa en esta vida, [collage de criatura extraña y animales] confío en que estás creciendo de maneras que te ayudarán con cualquier sentimiento que puedas tener. Espero que puedas llegar a respetar quienquiera que seas por dentro.",
+    "14": "LAS IDENTIDADES QUEER Y ALTERNATIVAS NO SON SOLO ALGO CREADO EXCLUSIVAMENTE POR LOS HUMANOS [collage de una criatura extraña con bebés] SINO ALGO EN LO QUE PARTICIPAMOS MIENTRAS COLABORAMOS CON LOS SISTEMAS DE LA TIERRA PARA REPARAR CONEXIONES PERDIDAS O EN PELIGRO.",
+    "15": "ESTAS MÚLTIPLES IDENTIDADES NO SE LIMITAN A LA QUEERNUD CON SUS HISTORIAS CENTRADAS EN LO HUMANO [collage del cuerpo y las patas de una criatura extraña] SINO QUE TAL VEZ SE DESCRIBEN MEJOR MEDIANTE UN PARADIGMA DE EXTRAÑEZA, UNA QUEERIZACIÓN DE LA PERSONALIDAD MISMA.",
+    "16": "[dibujo de un corazón con un símbolo anarquista] anticopyright distribuye, remezcla, archiva a tu antojo"
+   }
+  },
+  "pt": {
+   "texts": {
+    "1": "[desenho de uma lua vermelha com três arranhões] BEAST PUNKS",
+    "2": "garimpado\ndas lixeiras\nda internet",
+    "3": "SE DEUS NÃO É AMOR,\nENTÃO EU VOU O DESAFIAR.\nUM DEUS QUE É CRUEL E\nINJUSTO É ALGUÉM CONTRA\nQUEM EU PASSARIA MINHA VIDA\nINTEIRA PROTESTANDO.",
+    "4": "O\nLIBERTÁRIO ANIMAL\nVol 5 No. 9\nHackettstwon, Nova Jersey\nQuarta-feira, 12 de setembro de 2018\n[coluna 1]\nLutador pela Liberdade\npor Sarat Colling\nOs animais tentaram, e às vezes\nconseguiram, resgatar ou retaliar\nem nome de outros necessitados.\nMuitas vezes, eles devem se livrar\npor conta própria antes de se voltarem\ne libertarem seus companheiros\ncativos. Considere a história de Fred,\numa cabra que viveu livre em\nHackettstown, Nova Jersey, por um\nano. Perto do final do verão de\n2017, Fred estava preso em uma\ncasa de leilão de animais em\nHackettstown, destinado a ser vendido\ne abatido. Mas antes que isso pudesse\nacontecer, ele deu um passo ousado\ne escapou. Agora, alguns podem\nter pensado que esta seria a última\nvez que alguém ouviria falar de\nFred, mas ele tinha outros planos.\nEle decidiu ficar pela cidade, aparecendo\npara ser visto de vez em quando,\nespecialmente perto da delegacia de\npolícia local (um movimento ousado).\nE assim, sua popularidade cresceu.\nEm agosto de 2018, Fred a Lenda Urbana\nse tornou Fred o Potencial Libertador\nquando dezenas de animais de fazenda\nna mesma casa de leilão escaparam\ninexplicavelmente. Coincidência?\nNão parece ser o caso. O departamento\nde polícia local confirmou que Fred\nhavia sido visto perto da casa de leilão\npoucas horas antes da última fuga.\n[coluna 2 foto de uma cabra em um estacionamento]\nRetratado: Fred em um estacionamento em Hackettstown.\nA resistência e as transgressões de Fred foram motivadas\npor uma luta pessoal e coletiva pela libertação.\n[coluna 2 continuação]\nEntão, no dia seguinte,\nFred apareceu no local\nda fuga e foi visto pelo\ngerente do leilão dando\ncabeçadas no portão que\nsegurava os animais de\nfazenda recentemente\n recapturados. O gerente\nexpulsou Fred e foi\nrápido em compartilhar\nsua avaliação de que Fred\nhavia instigado a fuga em massa.\n[coluna 3]\nTalvez Fred não estivesse\ninteressado apenas em sua\nprópria liberdade, mas,\ncomo outros ativistas\nanimais, quisesse que\nseus companheiros seres\ntambém experimentassem\nessa liberdade.\nSarat Colling é uma ambientalista,\nvegana e escritora de estudos críticos\n animais. Ela é autora de Animal\nResistance in the Global Capitalist Era.",
+    "5": "PROCURADO\n$ RECOMPENSA $\n[foto de dois cães com barras pretas sobre os olhos]\nSentimo-nos confortáveis em uma tradição euro-americana de pensar\no humano como um cuidador dos animais. O animal de estimação\nda casa é entendido como um sinal de benevolência humana.\nImaginamos a relação humano-pet através do arcabouço do amor.\nA questão é: isso é amor ou é de fato domesticação?\nEmbora imaginemos que temos acesso ao mundo inconsciente do\nanimal de estimação e que sabemos o que ele quer, pode haver\noutro mundo em que eles estão realmente tramando liberdade e fuga.\nO que entendemos como amor pode ser um tipo de subterfúgio em\nque o pet aguarda o momento em que pode dar uma disparada rumo à liberdade.\nMas, porque não conseguimos imaginar que os animais possam\nnos recusar, possam nos resistir, possam se rebelar contra nós,\nclassificamos isso como comportamento patológico por parte do animal real.",
+    "6": "APÓS UM ATAQUE DE TIGRE EM UM CIRCO RUSSO,\nQUANDO QUESTIONADO SE\nMATARIAM O TIGRE, O TREINADOR DISSE,\n[desenho de um tigre atrás de grades de prisão]\n\"SE FOSSEMOS MATAR CADA TIGRE QUE\nNOS ATACA, NÃO SOBRARIA NENHUM\"",
+    "7": "quando nos é permitido viver livremente,\ncrocodilos, ursos e outros grandes\npredadores indicam nossa prontidão\npara coexistir com a alteridade da Terra,\n[pintura de um crocodilo na água]\ne para nos reconhecer em termos mútuos\ne ecológicos como parte da cadeia\nalimentar, comidos tanto quanto comedores",
+    "8": "[desenho de uma vaca com cortes de carne rotulados: CHUCK, RIB, SHORT LOIN, ROUND, FLANK, SHORT PLATE, etc.]\nSe o mundo como um todo está vivo e cheio de espírito,\ntratar tudo como um objeto explotável parece\no maior crime de toda a história.\n[mapa dos Estados Unidos com nomes de estados]",
+    "9": "O racismo vê certos seres humanos\ncomo menos que humanos, como não-humanos.\n[desenho de uma figura no escuro conduzindo pessoas com orelhas de burro]\nHá uma divisão social entre humano\ne animal que não é sobre biologia,\n[desenho de um homem e uma pessoa com orelhas de burro chorando]\nmas sobre um humano\nideal e o anti-humano\n[desenho de uma pessoa com orelhas de burro com uma caneca e mesa de sinuca]\nO oposto de um humano\nnão vai ser um animal.\n[desenho de uma pessoa com orelhas de burro fumando um charuto]\nVai ser outro ser humano\nque não preenche os\nrequisitos de ser um humano completo.\n[desenho de figuras com orelhas de burro em cercados rotulados 'VENDIDO PARA AS MINAS DE SAL' e 'CIRCO BOU...']\nMuitos de nós, especialmente se você\né uma pessoa racializada, quando\nvocê sente que não está sendo\nbem tratado, o que você diz?\n[desenho de uma pessoa com orelhas de burro gritando] EU SINTO\nQUE NÃO SOU\nUM HUMANO!",
+    "10": "O QUE OS OUTROS CHAMAM\nDE FASE REBELDE\nEU CHAMOS DE A SÚBITA\nCONSCIENTIZAÇÃO DE QUE\n[desenho de um guaxinim punk com moicano, jaqueta de couro e símbolo anarquista]\nEU NÃO MEREÇO SER TRATADO\nCOMO LIXO",
+    "11": "VOCÊ COME COMO UM PORCO\nSEU QUARTO É UMA\nPORRA DE UMA POCILGA\nVOCÊ CHEIRA\nA MERDA\nCABEÇA DE PORCO\nIMBECIL\nESTÁ ENGORDANDO\nBEM, É?\nSEU PORCO NOJENTO\n[desenho de um personagem de porco com óculos de sol e bigode fumando]\nMELHOR UM PORCO\nDO QUE UM FASCISTA",
+    "12": "imaginamos um mundo onde\ninimigos vivem ao lado de amigos,\nonde acolhemos corpos de\ntodos os formatos e tamanhos,\nonde todos podemos ser\nnossos eus mais autênticos\n[pintura de um cervo e um tigre]",
+    "13": "Todo mundo tem várias maneiras de sentir e todas essas maneiras de sentir são boas. É o que fazemos com esses sentimentos que importa nesta vida, [colagem de criatura estranha e animais] confio que você está crescendo de maneiras que o ajudarão com quaisquer sentimentos que você possa ter. Espero que você consiga crescer para respeitar quem quer que seja por dentro.",
+    "14": "IDENTIDADES QUEER E ALTERNATIVAS NÃO SÃO APENAS ALGO CRIADO EXCLUSIVAMENTE POR HUMANOS [colagem de uma criatura estranha com bebês] MAS SÃO ALGO DE QUE PARTICIPAMOS ENQUANTO COLABORAMOS COM OS SISTEMAS DA TERRA PARA REPARAR CONEXÕES PERDIDAS OU AMEAÇADAS DE EXTINÇÃO.",
+    "15": "ESSAS MUITAS IDENTIDADES NÃO SE LIMITAM À QUEERNESS COM SUAS HISTÓRIAS CENTRADAS NO HUMANO [colagem do corpo e das pernas de uma criatura estranha] MAS SÃO TALVEZ MELHOR DESCRITAS POR UM PARADIGMA DE ESTRANHEZA, UMA QUEERIZAÇÃO DA PRÓPRIA PESSOA.",
+    "16": "[desenho de um coração com um símbolo anarquista] anti-copyright distribua, remixe, arquive o quanto quiser"
+   }
+  },
+  "fr": {
+   "texts": {
+    "1": "[dessin d'une lune rouge avec trois éraflures] BEAST PUNKS",
+    "2": "récupéré\ndans les\npoubelles\ninternet",
+    "3": "SI DIEU N'EST PAS AMOUR,\nALORS JE LE DÉFIERAI.\nUN DIEU QUI EST CRUEL ET\nINJUSTE EST QUELQU'UN CONTRE\nQUI JE PASSERAIS TOUTE MA VIE\nÀ RÂLER.",
+    "4": "LE\nLIBÉRATEUR DES ANIMAUX\nVol 5 No. 9\nHackettstwon, New Jersey\nMercredi 12 septembre 2018\n[colonne 1]\nCombattant de la liberté\npar Sarat Colling\nLes animaux ont tenté, et ont parfois\nréussi, à secourir ou à riposter au nom\nd'autres dans le besoin. Souvent,\nils doivent se libérer eux-mêmes avant\nde se retourner et de libérer leurs\nconfrères captifs. Considérez l'histoire\nde Fred, une chèvre qui a vécu libre\nà Hackettstown, dans le New Jersey,\npendant un an. Vers la fin de l'été\n2017, Fred était détenu dans une\nmaison de vente aux enchères d'animaux\nà Hackettstown, destiné à être vendu\net abattu. Mais avant que cela ne\npuisse se produire, il a fait un geste\naudacieux et s'est échappé. Maintenant,\ncertains ont pu penser que ce serait\nla dernière fois qu'on entendrait\nparler de Fred, mais il avait d'autres\nprojets. Il a décidé de rester en ville,\napparaissant de temps en temps,\nsurtout près du poste de police\nlocal (un geste audacieux). Et ainsi,\nsa popularité a grandi. En août\n2018, Fred la Légende Urbaine est\ndevenu Fred le Libérateur Potentiel\nquand des dizaines d'animaux d'élevage\nde la même maison de ventes aux\nenchères se sont inexplicablement\néchappés. Coïncidence ? Cela n'en a\npas l'air. Le département de police\nlocal a confirmé que Fred avait été\naperçu près de la maison de ventes\nquelques heures avant la dernière évasion.\n[colonne 2 photo d'une chèvre dans un parking]\nPhoto : Fred dans un parking à Hackettstown.\nLa résistance et les transgressions de Fred étaient motivées\npar une lutte personnelle et collective pour la libération.\n[colonne 2 suite]\nPuis, le lendemain,\nFred est apparu sur le\nsite de l'évasion et a été\nrepéré par le directeur des\nenchères en train de donner\ndes coups de boule au portail\nqui retenait les animaux\nd'élevage récemment\nrecapturés. Le directeur\na chassé Fred et s'est\nempressé de partager son\névaluation selon laquelle\nFred avait instigué\nl'évasion massive.\n[colonne 3]\nPeut-être que Fred ne s'inté-\nressait pas seulement à sa\npropre liberté, mais, comme\nd'autres militants des animaux,\nwanted souhaitait que ses\nsemblables fassent aussi\nl'expérience de cette liberté.\nSarat Colling est une écologiste,\nvégane et autrice d'études critiques\nsur les animaux. Elle est l'autrice de\nAnimal Resistance in the Global\nCapitalist Era.",
+    "5": "RECHERCHÉ\n$ RÉCOMPENSE $\n[photo de deux chiens avec des barres noires sur les yeux]\nNous sommes à l'aise dans une tradition euro-américaine qui\nconsidère l'humain comme le gardien des animaux. L'animal de\ncompagnie est compris comme un signe de bienveillance humaine.\nNous imaginons la relation humain-animal de compagnie à travers\nle prisme de l'amour. La question est : est-ce de l'amour ou est-ce\nen fait de la domesticité ? Alors que nous imaginons avoir accès\nau monde inconscient de l'animal et savoir ce qu'il veut, il\npourrait y avoir un autre monde où il complote en réalité sa\nliberté et son évasion. Ce que nous comprenons comme de l'amour\npourrait être une sorte de subterfuge où l'animal attend un\nmoment pour s'enfuir vers la liberté.\nMais, parce que nous ne pouvons pas imaginer que les animaux\npuissent nous refuser, nous résister, se rebeller contre nous,\nnous classons cela comme un comportement pathologique de la\npart de l'animal en question.",
+    "6": "APRÈS UNE ATTAQUE DE TIGRE DANS UN CIRQUE RUSSE,\nLORSQU'ON LEUR A DEMANDÉ S'ILS\nTUERAIENT LE TIGRE, LE DRESSEUR A DIT,\n[dessin d'un tigre derrière des barreaux de prison]\n\" SI NOUS DEVIONS TUER CHAQUE TIGRE QUI\nNOUS ATTAQUE, IL N'Y EN AURAIT PLUS UN SEUL\"",
+    "7": "quand on nous laisse vivre librement,\nles crocodiles, les ours et autres grands\nprédateurs indiquent notre disposition\nà coexister avec l'altérité de la Terre,\n[peinture d'un crocodile dans l'eau]\net à nous reconnaître en des termes mutuels\net écologiques comme faisant partie de\nla chaîne alimentaire, mangés autant que mangeurs",
+    "8": "[dessin d'une vache avec des morceaux de viande étiquetés : CHUCK, RIB, SHORT LOIN, ROUND, FLANK, SHORT PLATE, etc.]\nSi le monde dans son ensemble est vivant et plein d'esprit,\ntraiter tout comme un objet exploitable ressemble\nau plus grand crime de toute l'histoire.\n[carte des États-Unis avec les noms des états]",
+    "9": "Le racisme voit certains êtres humains\ncomme moins qu'humains, comme non-humains.\n[dessin d'une figure dans le noir conduisant des personnes aux oreilles d'âne]\nIl y a une division sociale humain-animal\nqui ne relève pas de la biologie,\n[dessin d'un homme et d'une personne aux oreilles d'âne qui pleurent]\nmais d'un humain\nidéal et de l'anti-humain\n[dessin d'une personne aux oreilles d'âne avec une chope et une table de billard]\nL'opposé d'un humain\nne va pas être un animal.\n[dessin d'une personne aux oreilles d'âne fumant un cigare]\nÇa va être un autre être humain\nqui ne remplit pas les\nconditions pour être un humain à part entière.\n[dessin de figures aux oreilles d'âne dans des enclos étiquetés 'VENDU AUX MINES DE SEL' et 'CIRCO...']\nBeaucoup d'entre nous, surtout si vous\nêtes une personne racisée, quand\nvous avez l'impression de ne pas être\nbien traité, qu'est-ce que vous dites ?\n[dessin d'une personne aux oreilles d'âne qui crie] J'AI L'IMPRESSION\nQUE JE NE SUIS PAS\nUN HUMAIN !",
+    "10": "CE QUE LES AUTRES APPELENT\nUNE PHASE DE RÉBÉLLION\nJE L'APPELLE LA SOUDAINE\nPRISE DE CONSCIENCE QUE\n[dessin d'un raton laveur punk avec crête, blouson en cuir et symbole anarchiste]\nJE NE MÉRITE PAS D'ÊTRE\nTRAITÉ COMME UN DÉCHET",
+    "11": "TU MANGES COMME UN COCHON\nTA CHAMBRE EST UNE\nVRAIE PORCHERIE\nTU SENDS\nLA MERDE\nTÊTE DE COCHON\nIMBÉCILE\nTU TE METS\nBIEN À GROSSIR, HEIN ?\nGROS COCHON DÉGUEULASSE\n[dessin d'un cochon avec des lunettes de soleil et une moustache qui fume]\nMIEUX VAUT UN COCHON\nQU'UN FASCISTE",
+    "12": "nous imaginons un monde où\nles ennemis côtoient les amis,\noù nous accueillons des corps de\ntoutes formes et de toutes tailles,\noù nous pouvons tous être\nnotre moi le plus authentique\n[peinture d'un cerf et d'un tigre]",
+    "13": "Tout le monde a plein de façons de ressentir et toutes ces façons de ressentir sont valables. C'est ce qu'on fait de ces sentiments qui compte dans cette vie, [collage d'une créature étrange et d'animaux] j'ai confiance que tu grandis d'une manière qui t'aidera avec n'importe quel sentiment que tu pourrais avoir. J'espère que tu réussiras à grandir pour respecter qui que tu sois à l'intérieur.",
+    "14": "LES IDENTITÉS QUEER ET ALTERNATIVES NE SONT PAS JUSTE QUELQUE CHOSE CRÉÉ UNIQUEMENT PAR LES HUMAINS [collage d'une créature étrange avec des bébés] MAIS SONT QUELQUE CHOSE AUXQUELLES NOUS PRENONS PART EN COLLABORANT AVEC LES SYSTÈMES DE LA TERRE POUR RÉPARER LES CONNEXIONS PERDUES OU MENACÉES.",
+    "15": "CES NOMBREUSES IDENTITÉS NE SE LIMITENT PAS À LA QUEERNESS AVEC SES HISTOIRES CENTRÉES SUR L'HUMAIN [collage du corps et des jambes d'une créature étrange] MAIS SONT PEUT-ÊTRE MIEUX DÉCRITES PAR UN PARADIGME D'étrangeté, UNE QUÉÉRISATION DE LA PERSONNE ELLE-MÊME.",
+    "16": "[dessin d'un cœur avec un symbole anarchiste] anti-copyright distribue, remixe, archive à ton gré"
+   }
+  },
+  "de": {
+   "texts": {
+    "1": "[Zeichnung eines roten Mondes mit drei Kratzspuren] BEAST PUNKS",
+    "2": "zusammengeklaubt\naus den\nMülltonnen\ndes Internets",
+    "3": "WENN GOTT NICHT LIEBE IST,\nDANN WERDE ICH IHN TROTZEN.\nEIN GOTT, DER GRAUSAM UND\nUNGERECHT IST, IST EINER, GEGEN\nDEN ICH MEIN GANZES LEBEN\nLANG WETTERN WÜRDE.",
+    "4": "DER\nTIERBEFREIER\nVol 5 No. 9\nHackettstown, New Jersey\nMittwoch, 12. September 2018\n[Spalte 1]\nFreiheitskämpfer\nvon Sarat Colling\nTiere haben versucht und\nmanchmal darin Erfolg gehabt,\nandere in Not zu retten oder\nfür sie Vergeltung zu üben.\nOft müssen sie sich selbst\nbefreien, bevor sie sich umdrehen\nund ihre Mitgefangenen befreien.\nMan betrachte die Geschichte von\nFred, einer Ziege, die ein\nJahr lang frei in Hackettstown,\nNew Jersey, lebte. Um den\nspäten Sommer 2017 herum wurde\nFred in einem Tierauktionshaus\nin Hackettstown festgehalten,\nverurteilt zum Verkauf und\nSchlachthaus. Doch bevor dies\ngeschehen konnte, machte er\neinen mutigen Zug und brach aus.\nNun, manche mochten gedacht\nhaben, dies sei das Letzte,\nwas man von Fred hörte, aber\ner hatte andere Pläne. Er\nentschied sich, in der Stadt zu\nbleiben, tauchte von Zeit zu\nZeit auf, besonders nahe der\nörtlichen Polizeiwache (ein\nwaghalsiger Zug). Und so\nwachste seine Beliebtheit. Im\nAugust 2018 wurde Fred die\nStadtlegende zu Fred dem\nmöglichen Befreier, als Dutzende\nvon Nutzieren im selben\nAuktionhaus unerklärlicherweise\nausbrachen. Zufall? Sieht\nnicht danach aus. Die örtliche\nPolizeibehörde bestätigte, dass\nFred nur Stunden vor dem\nletzten Ausbruch in der Nähe\ndes Auktionshauses gesichtet\nworden war.\n[Spalte 2 Foto einer Ziege auf einem Parkplatz]\nAbgebildet: Fred auf einem Parkplatz in Hackettstown.\nFreds Widerstand und Übertretungen waren motiviert\ndurch einen persönlichen und kollektiven Befreiungskampf.\n[Spalte 2 Fortsetzung]\nAm nächsten Tag dann\ntauchte Fred am Ort des\nAusbruchs auf und wurde\nvon dem Auktionsleiter\nbeobachtet, wie er gegen\ndas Tor stieß, das die\nkürzlich wieder eingefangenen\nNutztiere festhielt.\nDer Leiter scheuchte Fred\nweg und teilte schnell\nseine Einschätzung mit,\ndass Fred den Massenausbruch\nangezettelt hatte.\n[Spalte 3]\nVielleicht war Fred nicht\nnur an seiner eigenen\nFreiheit interessiert,\nsondern wollte, wie\nandere Tieraktivisten,\ndass auch seine\nMitgeschöpfe diese\nFreiheit erleben.\nSarat Colling ist Umweltschützerin,\nVeganerin und Autorin im Bereich der\nkritischen Tierforschung. Sie ist die\nAutorin von Animal Resistance in the Global Capitalist Era.",
+    "5": "GESUCHT\n$ BELOHNUNG $\n[Foto von zwei Hunden mit schwarzen Balken über den Augen]\nWir fühlen uns wohl in einer euro-amerikanischen Tradition,\ndas Menschsein als Fürsorger für Tiere zu betrachten.\nDas Haustier wird als Zeichen menschlicher Wohlwollen verstanden.\nWir stellen uns die Mensch-Haustier-Beziehung\nim Rahmen der Liebe vor.\nDie Frage ist: Ist das Liebe oder in Wirklichkeit Domestizierung?\nWährend wir uns einbilden, Zugang zur unbewussten\nWelt des Haustiers zu haben und zu wissen, was es will,\ngibt es vielleicht eine andere Welt, in der sie\nin Wahrheit Freiheit und Flucht planen.\nWas wir als Liebe verstehen, könnte eine Art\nTäuschung sein, in der das Haustier auf einen Moment wartet,\nin dem es zur Freiheit durchstarten kann.\nAber weil wir uns nicht vorstellen können, dass Tiere uns\nablehnen, uns widerstehen, gegen uns rebellieren könnten,\nklassifizieren wir dies als pathologisches Verhalten\nseitens des tatsächlichen Tieres.",
+    "6": "NACH EINEM TIGERANGRIFF IN EINEM RUSSISCHEN ZIRKUS,\nAUF DIE FRAGE, OB SIE DEN TIGER TÖTEN WÜRDEN,\nSAGTE DER DRESDEUR:\n[Zeichnung eines Tigers hinter Gefängnisgittern]\n\"WENN WIR JEDEN TIGER TÖTEN WÜRDEN, DER UNS\nANGREIFT, WÄRKE KEINER MEHR ÜBRIG\"",
+    "7": "wenn uns erlaubt wird, frei zu leben,\nzeigen Krokodile, Bären und andere große\nRaubtiere unsere Bereitschaft,\nmit dem Anderssein der Erde zu koexistieren,\n[Gemälde eines Krokodils im Wasser]\nund uns in gegenseitigen,\nökologischen Begriffen als Teil der\nNahrungskette zu erkennen, als Fressender\nsowie als Gefressener",
+    "8": "[Zeichnung einer Kuh mit beschrifteten Fleischstücken: HALS, RADE, ROSTBRATEN, KEULE, BAUCH, etc.]\nWenn die Welt als Ganzes lebendig und von Geist erfüllt ist,\nsieht die Behandlung von allem als ausbeutbares Objekt\nwie das größte Verbrechen in der gesamten Geschichte aus.\n[Karte der Vereinigten Staaten mit Bundesstaatsnamen]",
+    "9": "Rassismus sieht bestimmte Menschen\nals weniger als Mensch, als unmenschlich an.\n[Zeichnung einer Gestalt im Dunkeln, die eselohrige Menschen antreibt]\nEs gibt eine soziale Mensch-Tier-\nSpaltung, die nichts mit Biologie zu tun hat,\n[Zeichnung eines Mannes und eines eselohrigen Menschen beim Weinen]\nsondern mit einem\nidealen Menschen und dem Unmenschen\n[Zeichnung eines eselohrigen Menschen mit Tasse und Billardtisch]\nDas Gegenteil eines Menschen\nwird kein Tier sein.\n[Zeichnung eines eselohrigen Menschen, der eine Zigarre raucht]\nEs wird ein anderer Mensch sein,\nder die Anforderungen\neines vollen Menschen nicht erfüllt.\n[Zeichnung von eselohrigen Gestalten in Gattern mit der Aufschrift 'VERKAUFT AN DIE SALZMINEN' und 'BOU... ZIRKUS']\nViele von uns, besonders wenn du\neine rassistisch diskriminierte Person bist,\nwas sagst du, wenn du das Gefühl hast,\ndass du nicht gut behandelt wirst?\n[Zeichnung eines eselohrigen Menschen, der schreit] ICH FÜHLE MICH\nWIE EIN UNMENSCH!",
+    "10": "WAS ANDERE EINE\nREBELLISCHE PHASE NENNEN,\nNENNE ICH DIE PLÖTZLICHE\nERKENNTNIS\n[Zeichnung eines Waschbär-Punks mit Irokesenschnitt, Lederjacke und Anarchisten-Symbol]\nICH VERDIENE ES NICHT,\nWIE MÜLL BEHANDELT ZU WERDEN",
+    "11": "DU FRISST WIE EIN SCHWEIN\nDEIN ZIMMER IST EIN SAUSTALL\nDU STINKST WIE SCHEISSE\nSCHWEINSKOPF\nIMBEZILL\nWIRST JA ORDENTLICH DICK,\nWAS?\nDU EKHAFTES SCHWEIN\n[Zeichnung eines Schweinecharakters mit Sonnenbrille und Schnurrbart, der raucht]\nLIEBER EIN SCHWEIN\nALS EIN FASCHIST",
+    "12": "wir stellen uns eine Welt vor, in der\nFeinde neben Freunden leben,\nin der wir Körper all verschiedener\nFormen und Größen willkommen heißen,\nin der wir alle unsere authentischsten\nSelbste sein können\n[Gemälde eines Hirsches und eines Tigers]",
+    "13": "Jeder hat viele Arten zu fühlen, und all diese Arten zu fühlen sind in Ordnung. Es ist das, was wir mit diesen Gefühlen anfangen, was in diesem Leben zählt, [Kollage einer seltsamen Kreatur und Tieren] ich vertraue darauf, dass du auf Weisen wächst, die dir bei allen Gefühlen helfen, die du haben magst. Ich hoffe, du kannst lernen, jeden zu respektieren, der du im Inneren bist.",
+    "14": "QUEERE UND ALTERNATIVE IDENTITÄTEN SIND NICHT NUR ETWAS, DAS ALLEIN VON MENSCHEN GESCHAFFEN WURDE, [Kollage einer seltsamen Kreatur mit Babys] SONDERN ETWAS, WORAN WIR TEILHABEN, WÄHREND WIR MIT DEN SYSTEMEN DER ERDE ZUSAMMENARBEITEN, UM VERLORENE ODER GEFÄHRDETE VERBINDUNGEN ZU FLECKEN.",
+    "15": "DIESE VIELE IDENTITÄTEN SIND NICHT AUF QUEERSEIN MIT SEINEN MENSCHLICH ZENTRIERTEN GESCHICHTEN BESCHRÄNKT, [Kollage des Körpers und der Beine einer seltsamen Kreatur] SONDERN WERDEN VIELLEICHT BESSER DURCH EIN PARADIGMA DER FREMDHEIT BESCHRIEBEN, EINEM QUERELLEN DER PERSONSEIN SELBST.",
+    "16": "[Zeichnung eines Herzens mit einem Anarchisten-Symbol] Anti-Copyright verteilen, remixen, archivieren nach Herzenslust"
+   }
+  },
+  "it": {
+   "texts": {
+    "1": "[disegno di una luna rossa con tre graffi] BEAST PUNKS",
+    "2": "racimolato\ndai bidoni\ndella spazzatura\ndel web",
+    "3": "SE DIO NON È AMORE,\nALLORA LO SFIDERÒ.\nUN DIO CHE È CRUDELE E\nINGIUSTO È QUALCUNO CONTRO CUI\nPASSEREI L'INTERA VITA\nA SCLERARE.",
+    "4": "IL\nLIBERATORE ANIMALE\nVol 5 No. 9\nHackettstown, New Jersey\nMercoledì, 12 settembre 2018\n[colonna 1]\nCombattente per la libertà\ndi Sarat Colling\nGli animali hanno tentato, e\ntalvolta sono riusciti, a salvare\no ritorsioni per conto di altri\nin difficoltà. Spesso devono liberarsi\nda soli prima di girarsi e liberare\ni loro compagni prigionieri.\nConsiderate la storia di Fred,\nuna capra che ha vissuto libera\na Hackettstown, nel New Jersey,\nper un anno. Verso la fine dell'estate\ndel 2017, Fred era detenuto in\nun'asta di animali a Hackettstown,\ndestinato a essere venduto e\nmacellato. Ma prima che ciò\npotesse accadere, ha fatto una mossa\nardita ed è evaso. Ora, alcuni\navranno pensato che questa sarebbe\nstata l'ultima volta che si sentiva\nparlare di Fred, ma lui aveva idee\ndiverse. Ha deciso di rimanere in\ncittà, spuntando fuori di tanto in\ntanto, specialmente vicino alla\nstazione di polizia locale (una\nmossa audace). E così, la sua\npopolarità è cresciuta. Nell'agosto\ndel 2018, Fred la Leggenda Urbana\nè diventato Fred il Potenziale\nLiberatore quando dozzine di\nanimali da allevamento nella stessa\ncasta sono inspiegabilmente evasi.\nCoincidenza? Non sembra proprio.\nIl dipartimento di polizia locale ha\nconfermato che Fred era stato\navvistato vicino all'asta solo ore\nprima dell'ultima evasione.\n[colonna 2 foto di una capra in un parcheggio]\nNella foto: Fred in un parcheggio a Hackettstown.\nLa resistenza e le trasgressioni di Fred erano motivate\nda una lotta personale e collettiva per la liberazione.\n[colonna 2 continua]\nPoi, il giorno dopo,\nFred si è presentato sul\nluogo dell'evasione ed è\nstato avvistato dal\nresponsabile dell'asta\nmentre dava testate al\ncancello che tratteneva gli\nanimali da allevamento\nrecentemente catturati.\nIl responsabile ha scacciato\nFred ed è stato rapido nel\ncondividere la sua\nvalutazione secondo cui\nFred aveva istigato l'evasione di massa.\n[colonna 3]\nForse Fred non era\ninteressato solo alla\npropria libertà, ma,\ncome altri attivisti\nper gli animali,\nvoleva che anche i suoi\ncompagni vivessero\nquesta libertà.\nSarat Colling è un'ambientalista,\nvegana e scrittrice di studi critici\nsugli animali. È l'autrice di\nAnimal Resistance in the Global\nCapitalist Era.",
+    "5": "RICERCATO\n$ RICOMPENSA $\n[foto di due cani con barre nere sugli occhi]\nCi sentiamo a nostro agio in una tradizione euro-americana\nche pensa all'umano come custode degli animali.\nL'animale domestico è inteso come segno di benevolenza umana.\nImmaginiamo la relazione umano-animale attraverso la cornice dell'amore.\nLa questione è: questo è amore o è in realtà domesticazione?\nMentre immaginiamo di avere accesso al mondo inconscio\ndell'animale domestico e di sapere cosa vuole, potrebbe esserci\nun altro mondo in cui in realtà stanno complottando libertà ed evasione.\nCiò che intendiamo per amore potrebbe essere una sorta\ndi sotterfugio in cui l'animale domestico attende il momento\nin cui può scattare verso la libertà.\nMa, poiché non possiamo immaginare che gli animali possano rifiutarci,\nresisterci, ribellarsi a noi, lo classifichiamo come\ncomportamento patologico da parte dell'animale stesso.",
+    "6": "DOPO UN ATTACCO DI TIGRE IN UN CIRCO RUSSO,\nQUANDO GLI È STATO CHIESTO SE AVREBBERO\nUCCISO LA TIGRE, IL DOMATORE HA DETTO:\n[disegno di una tigre dietro le sbarre della prigione]\n\"SE DOVESSIMO UCCIDERE OGNI TIGRE CHE\nCI ATTACCA, NON NE RIMARREBBE UNA\"",
+    "7": "quando ci è permesso di vivere liberamente,\ncoccodrilli, orsi e altri grandi\npredatori indicano la nostra prontezza\na coesistere con l'alterità\ndella Terra,\n[dipinto di un coccodrillo nell'acqua]\ne a riconoscerci in termini reciproci ed\necologici come parte della catena alimentare,\nmangiati così come mangiatori",
+    "8": "[disegno di una mucca con i tagli di carne etichettati: COLLO, COSTATA, LOMBO, COSCIA, FIANCO, ecc.]\nSe il mondo nel suo insieme è vivo e pieno di spirito,\ntrattenere tutto come un oggetto sfruttabile sembra\nil crimine più grande di tutta la storia.\n[mappa degli Stati Uniti con i nomi degli stati]",
+    "9": "Il razzismo vede certi esseri umani\ncome meno che umani, come non umani.\n[disegno di una figura al buio che guida persone con le orecchie d'asino]\nEsiste una divisione sociale\numano-animale che non riguarda la biologia,\n[disegno di un uomo e di una persona con le orecchie d'asino che piangono]\nma riguarda un\numano ideale e l'anti-umano\n[disegno di una persona con le orecchie d'asino con una tazza e un biliardo]\nL'opposto di un umano\nnon sarà un animale.\n[disegno di una persona con le orecchie d'asino che fuma un sigaro]\nSarà un altro essere umano\nche non soddisfa i requisiti\ndi essere un umano completo.\n[disegno di figure con le orecchie d'asino in recinti con la scritta 'VENDUTO ALLE MINIERE DI SALE' e 'CIRCO BOU...']\nMolti di noi, specialmente se sei\nuna persona razzializzata,\nquando ti senti trattato male,\ncosa dici?\n[disegno di una persona con le orecchie d'asino che urla] MI SENTO\nCOME SE NON FOSSI\nUN UMANO!",
+    "10": "QUELLO CHE GLI ALTRI CHIAMANO\nUNA FASE RIBELLE\nIO LA CHIAMO LA SUDDEN\nREALIZATION\n[disegno di un procione punk con cresta, giubbotto di pelle e simbolo anarchico]\nNON MERITO DI ESSERE\nTRATTATO COME SPAZZATURA",
+    "11": "MANGI COME UN MAIALE\nLA TUA STANZA È UN PORCILE\nPUSHI COME LA MERDA\nTESTA DI CAZZO\nIMBECILLE\nTI STAI PROPRIO\nINGrassando, EH?\nMAIALE SCHIFOSO\n[disegno di un maiale con occhiali da sole e baffi che fuma]\nMEGLIO UN MAIALE\nCHE UN FASCISTA",
+    "12": "immaginiamo un mondo in cui\ni nemici vivono accanto agli amici,\ndove accogliamo corpi di\ntutte le forme e dimensioni,\ndove possiamo essere tutti\ni nostri stessi autentici\n[dipinto di un cervo e di una tigre]",
+    "13": "Ognuno ha un sacco di modi di sentire e tutti quei modi di sentire vanno bene. È quello che facciamo con quei sentimenti che conta in questa vita, [collage di una strana creatura e animali] confido che tu stia crescendo in modi che ti aiuteranno con qualsiasi sentimento tu possa avere. Spero che tu riesca a crescere per rispettare chiunque tu sia dentro.",
+    "14": "LE IDENTITÀ QUEER E ALTERNATIVE NON SONO SOLO QUALCOSA CREATO ESCLUSIVAMENTE DAGLI UMANI [collage di una strana creatura con piccoli] MA SONO QUALCOSA A CUI PRENDIAMO PARTE MENTRE COLLABORIAMO CON I SISTEMI DELLA TERRA PER RIPARARE CONNESSIONI PERSE O IN PERICOLO.",
+    "15": "QUESTE TANTE IDENTITÀ NON SONO LIMITATE ALLA QUEERNESS CON LE SUE STORIE CENTRATE SULL'UMANO [collage del corpo e delle gambe di una strana creatura] MA SONO FORSE MEGLIO DESCRIZIONI DA UN PARADIGMA DI STRANEZZA, UN QUEERING DELLA PERSONA STESSA.",
+    "16": "[disegno di un cuore con un simbolo anarchico] anti-copyright distribuisci, remix, archivia quanto ti pare"
+   }
+  },
+  "ja": {
+   "texts": {
+    "1": "[3つのひっかき傷がある赤い月の絵] BEAST PUNKS",
+    "2": "インターネットの\nゴミ箱から\n拾い集めた",
+    "3": "もし神が愛ではないなら、\n私は神に反逆する。\n残忍で不当な神など、\n私が一生をかけて\n非難し続ける対象だ。",
+    "4": "ジ・\nアニマル・リベレーショニスト\nVol 5 No. 9\nニュージャージー州ハケットstown\n2018年9月12日 水曜日\n[カラム 1]\nフリーダム・ファイター\nサラ・コリング著\n動物たちは、助けを必要とする\n他者のために救助や報復を試み、\n時には成功してきた。しばしば、\n彼らは自分自身を解放してから\n振り返り、仲間の捕虜たちを\n解放しなければならない。\nニュージャージー州ハケットスタウンで\n1年間自由に暮らしたヤギ、\nフレッドの話を考えてみよう。\n2017年の夏終わり頃、フレッドは\nハケットスタウンの動物オークション\nハウスに捕らえられ、売却され\n屠殺される運命にあった。\nしかし、これが起こる前に、彼は\n大胆な行動に出て脱走した。\nさて、これでフレッドの噂は\n最後だと思った者もいたかも\nしれないが、彼は違う考えを\n持っていた。彼は町に留まることを\n選び、時々姿を現した。\n特に地元の警察署の近くで\n（大胆な行動だ）。そして、\n彼の人気は高まった。\n2018年8月、都市伝説だった\nフレッドは、同じオークションハウスの\n家畜数十頭が不可解に脱走した際、\n潜在的な解放者フレッドとなった。\n偶然か？そうは見えない。\n地元の警察署は、最後の脱走の\nわずか数時間前にフレッドが\nオークションハウスの近くで目撃\nされたことを確認した。\n[カラム2 パーキングエリアにいるヤギの写真]\n写真：ハケットスタウンの駐車場にいるフレッド。\nフレッドの抵抗と逸脱の動機は、\n解放のための個人的および集団的な闘争であった。\n[カラム2 続き]\nそして翌日、フレッドは\n脱走現場に現れ、\n新しく再捕獲された\n家畜を閉じ込めていた\nフェンスに頭突きをしている\nところをオークションの\nマネージャーに目撃された。\nマネージャーはフレッドを\n追い払い、フレッドが\n集団脱走を扇動したという\n見解を素早く共有した。\n[カラム 3]\nおそらくフレッドは\n自分の自由だけに\n興味があったのでは\nなく、他の動物活動家のように、\n仲間たちにもこの自由を\n体験してほしかったのだろう。\nサラ・コリングは環境活動家、\nヴィーガンであり、クリティカル・\nアニマル・スタディーズのライター。\n著書に『Animal Resistance in the\nGlobal Capitalist Era』がある。",
+    "5": "指名手配\n$ 懸賞金 $\n[黒いバーで目が隠された2匹の犬の写真]\n私たちは、人間を動物の世話役とみなす\n欧米の伝統に心地よさを感じている。\n家庭のペットは、人間の慈悲の証と\n理解されている。\n私たちは人間とペットの関係を愛の枠組みを通して想像する。\n問題は、これが愛なのか、それとも実は家畜化なのかということだ。\n私たちがペットの無意識の世界にアクセスでき、\nペットが何を望んでいるかを知っていると想像する一方で、\n彼らが実際には自由と脱走を企てている\n別の世界が存在するかもしれない。\n私たちが愛と理解しているものは、ペットが自由への\nダッシュをする瞬間を待ち構えている一種の\nごまかしであるかもしれない。\nしかし、動物が私たちを拒絶するかもしれない、\n私たちに抵抗するかもしれない、\n私たちに反逆するかもしれないと私たちは想像できないため、\nそれを実際の動物側の病的な行動として分類するのだ。",
+    "6": "ロシアのサーカスでトラが襲撃事件を起こした後、\nそのトラを殺すかどうか尋ねられた調教師は言った：\n[牢獄の鉄格子の後ろにいるトラの絵]\n「私たちを襲うすべてのトラを殺していたら、\n1匹も残らなくなるだろう」",
+    "7": "私たちが自由に生きることを許されるとき、\nワニ、クマ、その他の大型の\n捕食者たちは、私たちが地球の\n異質さと共生する覚悟があることを示し、\n[水の中にいるワニの絵]\n食物連鎖の一部として食べられる側であり\n食べる側であるという相互の生態学的用語で\n自分自身を認識することを示している",
+    "8": "[「チャック」「リブ」「ショートロイン」「ラウンド」「フランク」「ショートプレート」などの肉の部位がラベル付けされた牛の絵]\nもし世界全体が生き生きとしており、精神に満ちているならば、\nすべてを搾取可能な対象として扱うことは、\n歴史上最大の犯罪のように見える。\n[州名が入ったアメリカ合衆国の地図]",
+    "9": "人種差別は、特定の人間を\n人間以下、非人間とみなす。\n[ロバの耳をした人々を暗闇の中で率いる人物の絵]\n生物学に関するものではない\n社会的ヒューマン・アニマル分断が存在するが、\n[泣いている男とロバの耳をした人の絵]\nそれは理想的な人間と\n反人間に関するものだ\n[マグカップとビリヤード台を持つロバの耳をした人の絵]\n人間の反対は\n動物ではない。\n[1本の葉巻を吸うロバの耳をした人の絵]\n完全な人間の要件を\n満たさない別の人間である。\n[「塩鉱山に売却」および「BOU... サーカス」とラベル付けされた柵の中にいるロバの耳をした人物たちの絵]\n私たちの多く、特に人種差別を\n受けている人なら、うまく扱われて\nいないと感じたとき、何と言うだろうか？\n[叫んでいるロバの耳をした人の絵] 私は\n人間ではない\nような気がする！",
+    "10": "他人が反抗期と呼ぶものを\n私はこう呼ぶ\n突然の気づき\n[モヒカン、革ジャン、アキスト記号を身につけたパンクなアライグマの絵]\n私はゴミのように扱われる\n筋合いはない",
+    "11": "豚みたいに食べるな\nお前の部屋は豚小屋だ\nクソみたいな臭いがする\n豚頭\nバカヤロー\nいい加減太ってきたな？\nこの気持ち悪い豚\n[サングラスと口ひげをつけてタバコを吸う豚のキャラクターの絵]\nファシストよりは\n豚のほうがましだ",
+    "12": "私たちは、敵が友人の隣で生き、\nあらゆる異なる形やサイズの体を歓迎し、\n私たちが皆自分自身の最も本物の\n自分でいられる世界を想像する\n[シカとトラの絵]",
+    "13": "誰もがたくさんの感じ方を持っており、それらの感じ方はすべて素晴らしい。この人生で重要なのは、私たちがその感情で何をするかだ。[奇妙な生き物と動物のコラージュ] あなたが持っているかもしれないどんな感情にも役立つ方法で成長していることを私は信じている。内面のどんな自分であれ、尊重できるように成長できることを願っている。",
+    "14": "クィアやオルタナティブなアイデンティティは、人間だけによって作られたものではなく、[奇妙な生き物と赤ちゃんのコラージュ] 失われた、または絶滅危惧種のつながりを修復するために地球のシステムと協力しながら私たちが参加しているものである。",
+    "15": "これらの多くのアイデンティティは、人間中心の歴史を持つクィアネスに限定されず、[奇妙な生き物の体と脚のコラージュ] おそらく「奇妙さ（ストレンジネス）」のパラダイム、つまり人間性自体のクィア化によってよりよく説明されるだろう。",
+    "16": "[アキスト記号のあるハートの絵] アンチ・コピライト 配布、リミックス、アーカイブは気の済むまでどうぞ"
+   }
+  },
+  "zh": {
+   "texts": {
+    "1": "[drawing of a red moon with three scratch marks] BEAST PUNKS",
+    "2": "scavenged\nfrom the\ntrash bins\nof the internet",
+    "3": "IF GOD IS NOT LOVE,\nTHEN I WILL DEFY HIM.\nA GOD WHO IS CRUEL AND\nUNJUST IS ONE I WOULD\nSPEND MY ENTIRE LIFE\nRAILING AGAINST.",
+    "4": "THE\nANIMAL LIBERATIONIST\nVol 5 No. 9\nHackettstwon, New Jersey\nWednesday, September 12, 2018\n[column 1]\nFreedom Fighter\nby Sarat Colling\nAnimals have attempted, and\nsometimes succeeded in, rescuing\nor retaliating on behalf of others\nin need. Often, they must break\nfree themselves before turning\naround and freeing their fellow\ncaptives. Consider the story of\nFred, a goat who lived free in\nHackettstown, New Jersey, for\none year. Around late summer\nof 2017, Fred was being held at\nan animal auction house in\nHackettstown, destined to be sold\nand slaughtered. But before this\ncould happen, he made a bold\nmove and broke out. Now, some\nmay have thought this would be\nthe last anyone heard of Fred, but\nhe had different ideas. He decided\nto stay around the town, popping\nup to be seen from time to time,\nespecially near the local police\nstation (a daring move). And so,\nhis popularity grew. In August\n2018, Fred the Urban Legend\nbecame Fred the Potential Liber-\nator when dozens of farmed ani-\nmals at the same auction house\ninexplicably broke free. Coincid-\nence? It doesn't appear that way.\nThe local police department con-\nfirmed that Fred had been sighted\nnear the auction house just hours\nbefore the latest breakout.\n[column 2 photo of a goat in a parking lot]\nPictured: Fred in a parking lot in Hackettstown.\nFred's resistance and transgressions were motivated\nby a personal and collective struggle for liberation.\n[column 2 continued]\nThen, the following day,\nFred turned up at the site\nof the breakout and was\nspotted by the auction\nmanager headbutting the\ngate that was holding the\nrecently recaptured farmed\nanimals. The manager\nshooed Fred away and was\nquick to share his assess-\nment that Fred had instig-\nated the mass breakout.\n[column 3]\nPerhaps Fred was not\njust interested in his\nown freedom, but, like\nother animal activists,\nwanted his fellow\nbeings to experience\nthis freedom too.\nSarat Colling is an environmentalist,\nvegan, and critical animal studies\nwriter. She is the author of Animal\nResistance in the Global Capitalist Era.",
+    "5": "WANTED\n$ REWARD $\n[photo of two dogs with black bars over their eyes]\nWe're comfrotable in a Euro-American traditon of thinking about\nthe human as a caretaker for animals. The household pet is\nunderstood to be a sign of human benevolence. We imagine\nthe human-pet relationship through the framework of love.\nThe question is: is this love or is this in fact domestication?\nWhile we imagine that we have accesss to the pet's unconscious\nworld and that we know what the pet wants, there might be\nanother world in which they're actually plotting freedom and\nescape. What we understand as love could be a kind of\nsubterfuge in which the pet awaits a moment when it can\nmake a dash to freedom.\nBut, because we cannot imagine that animals might refuse us,\nmight resist us, might rebel against us, we classify it as\npathological behavior on the part of the actual animal.",
+    "6": "AFTER A TIGER ATTACK IN A RUSSIAN CIRCUS,\nWHEN ASKED WHETHER THEY WOULD\nKILL THE TIGER, THE TRAINER SAID,\n[drawing of a tiger behind prison bars]\n\" IF WE WERE TO KILL EVERY TIGER THAT\nATTACKS US, THERE WOULDN'T BE ANY LEFT\"",
+    "7": "when we're allowed to live freely,\ncrocodiles, bears and other large\npredators indicate our preparedness\nto coexist with the otherness\nof the Earth,\n[painting of a crocodile in water]\nand to recognize ourselves in mutual,\necological terms as part of\nthe food chain, eaten as well as eater",
+    "8": "[drawing of a cow with meat cuts labeled: CHUCK, RIB, SHORT LOIN, ROUND, FLANK, SHORT PLATE, etc.]\nIf the world as a whole is alive and filled with spirit,\ntreating everything as an exploitable object looks\nlike the greatest crime in all of history.\n[map of the United States with state names]",
+    "9": "Racism sees certain human beings\nas less than human, as nonhuman.\n[drawing of a figure in the dark driving donkey-eared people]\nThere is a social human-animal\ndivide that is not about biology,\n[drawing of a man and a donkey-eared person crying]\nbut is about an\nideal human and the anti-human\n[drawing of a donkey-eared person with a mug and pool table]\nThe opposite of a human\nis not going to be an animal.\n[drawing of a donkey-eared person smoking a cigar]\nIt's going to be another human\nbeing who doesn't fullfill the\nrequirements of being a full human.\n[drawing of donkey-eared figures in pens labeled 'SOLD TO THE SALT MINES' and 'BOU... CIRCUS']\nMany of us, especially if you're\na racialized person, when you\nfeel like you're not being\ntreated well, what do you say?\n[drawing of a donkey-eared person screaming] I FEEL\nLIKE I'M NOT\nA HUMAN!",
+    "10": "WHAT OTHERS CALL\nA REBELLIOUS PHASE\nI CALL THE SUDDEN\nREALIZATION\n[drawing of a raccoon punk with mohawk, leather jacket, and anarchist symbol]\nI DON'T DESERVE TO BE\nTREATED LIKE GARBAGE",
+    "11": "YOU EAT LIKE A PIG\nYOU ROOM IS SUCH\nA PIG STY\nYOU SMELL\nLIKE SHIT\nPIGHEADED\nIMBECILE\nREALLY FATTENING\nUP ARE YA?\nYOU DISGUSTING PIG\n[drawing of a pig character with sunglasses and mustache smoking]\nBETTER A PIG\nTHAN A FASCIST",
+    "12": "we imagine a world where\nenemies live alongside friends,\nwhere we welcome bodies of\nall different shapes and sizes,\nwhere we can all be\nour most authentic\nselves\n[painting of a deer and a tiger]",
+    "13": "Everybody has lots of ways of feeling and all those ways of feeling are fine. It's what we do with those feelings that matter in this life, [collage of strange creature and animals] I trust that you're growing in ways that will help you with whatever feelings you may have. I hope you're able grow to respect whoever you are inside.",
+    "14": "QUEER AND ALTERNATIVE IDENTITIES AREN'T JUST SOMETHING CREATED SOLELY BY HUMANS [collage of a strange creature with babies] BUT ARE SOMETHING THAT WE'RE TAKING PART IN AS WE COLLABORATE WITH EARTH'S SYSTEMS TO MEND LOST OR ENDANGERED CONNECTIONS.",
+    "15": "THESE MANY IDENTITIES ARE NOT LIMITED TO QUEERNESS WITH ITS HUMAN-CENTRIC HISTORIES [collage of a strange creature's body and legs] BUT ARE PERHAPS BETTER DESCRIBED BY A PARADIGM OF STRANGENESS, A QUEERING OF PERSONHOOD ITSELF.",
+    "16": "[drawing of a heart with an anarchist symbol] anti-copyright distribute, remix, archive to your hearts content"
+   }
+  },
+  "ko": {
+   "texts": {
+    "1": "[drawing of a red moon with three scratch marks] BEAST PUNKS",
+    "2": "scavenged\nfrom the\ntrash bins\nof the internet",
+    "3": "IF GOD IS NOT LOVE,\nTHEN I WILL DEFY HIM.\nA GOD WHO IS CRUEL AND\nUNJUST IS ONE I WOULD\nSPEND MY ENTIRE LIFE\nRAILING AGAINST.",
+    "4": "THE\nANIMAL LIBERATIONIST\nVol 5 No. 9\nHackettstwon, New Jersey\nWednesday, September 12, 2018\n[column 1]\nFreedom Fighter\nby Sarat Colling\nAnimals have attempted, and\nsometimes succeeded in, rescuing\nor retaliating on behalf of others\nin need. Often, they must break\nfree themselves before turning\naround and freeing their fellow\ncaptives. Consider the story of\nFred, a goat who lived free in\nHackettstown, New Jersey, for\none year. Around late summer\nof 2017, Fred was being held at\nan animal auction house in\nHackettstown, destined to be sold\nand slaughtered. But before this\ncould happen, he made a bold\nmove and broke out. Now, some\nmay have thought this would be\nthe last anyone heard of Fred, but\nhe had different ideas. He decided\nto stay around the town, popping\nup to be seen from time to time,\nespecially near the local police\nstation (a daring move). And so,\nhis popularity grew. In August\n2018, Fred the Urban Legend\nbecame Fred the Potential Liber-\nator when dozens of farmed ani-\nmals at the same auction house\ninexplicably broke free. Coincid-\nence? It doesn't appear that way.\nThe local police department con-\nfirmed that Fred had been sighted\nnear the auction house just hours\nbefore the latest breakout.\n[column 2 photo of a goat in a parking lot]\nPictured: Fred in a parking lot in Hackettstown.\nFred's resistance and transgressions were motivated\nby a personal and collective struggle for liberation.\n[column 2 continued]\nThen, the following day,\nFred turned up at the site\nof the breakout and was\nspotted by the auction\nmanager headbutting the\ngate that was holding the\nrecently recaptured farmed\nanimals. The manager\nshooed Fred away and was\nquick to share his assess-\nment that Fred had instig-\nated the mass breakout.\n[column 3]\nPerhaps Fred was not\njust interested in his\nown freedom, but, like\nother animal activists,\nwanted his fellow\nbeings to experience\nthis freedom too.\nSarat Colling is an environmentalist,\nvegan, and critical animal studies\nwriter. She is the author of Animal\nResistance in the Global Capitalist Era.",
+    "5": "WANTED\n$ REWARD $\n[photo of two dogs with black bars over their eyes]\nWe're comfrotable in a Euro-American traditon of thinking about\nthe human as a caretaker for animals. The household pet is\nunderstood to be a sign of human benevolence. We imagine\nthe human-pet relationship through the framework of love.\nThe question is: is this love or is this in fact domestication?\nWhile we imagine that we have accesss to the pet's unconscious\nworld and that we know what the pet wants, there might be\nanother world in which they're actually plotting freedom and\nescape. What we understand as love could be a kind of\nsubterfuge in which the pet awaits a moment when it can\nmake a dash to freedom.\nBut, because we cannot imagine that animals might refuse us,\nmight resist us, might rebel against us, we classify it as\npathological behavior on the part of the actual animal.",
+    "6": "AFTER A TIGER ATTACK IN A RUSSIAN CIRCUS,\nWHEN ASKED WHETHER THEY WOULD\nKILL THE TIGER, THE TRAINER SAID,\n[drawing of a tiger behind prison bars]\n\" IF WE WERE TO KILL EVERY TIGER THAT\nATTACKS US, THERE WOULDN'T BE ANY LEFT\"",
+    "7": "when we're allowed to live freely,\ncrocodiles, bears and other large\npredators indicate our preparedness\nto coexist with the otherness\nof the Earth,\n[painting of a crocodile in water]\nand to recognize ourselves in mutual,\necological terms as part of\nthe food chain, eaten as well as eater",
+    "8": "[drawing of a cow with meat cuts labeled: CHUCK, RIB, SHORT LOIN, ROUND, FLANK, SHORT PLATE, etc.]\nIf the world as a whole is alive and filled with spirit,\ntreating everything as an exploitable object looks\nlike the greatest crime in all of history.\n[map of the United States with state names]",
+    "9": "Racism sees certain human beings\nas less than human, as nonhuman.\n[drawing of a figure in the dark driving donkey-eared people]\nThere is a social human-animal\ndivide that is not about biology,\n[drawing of a man and a donkey-eared person crying]\nbut is about an\nideal human and the anti-human\n[drawing of a donkey-eared person with a mug and pool table]\nThe opposite of a human\nis not going to be an animal.\n[drawing of a donkey-eared person smoking a cigar]\nIt's going to be another human\nbeing who doesn't fullfill the\nrequirements of being a full human.\n[drawing of donkey-eared figures in pens labeled 'SOLD TO THE SALT MINES' and 'BOU... CIRCUS']\nMany of us, especially if you're\na racialized person, when you\nfeel like you're not being\ntreated well, what do you say?\n[drawing of a donkey-eared person screaming] I FEEL\nLIKE I'M NOT\nA HUMAN!",
+    "10": "WHAT OTHERS CALL\nA REBELLIOUS PHASE\nI CALL THE SUDDEN\nREALIZATION\n[drawing of a raccoon punk with mohawk, leather jacket, and anarchist symbol]\nI DON'T DESERVE TO BE\nTREATED LIKE GARBAGE",
+    "11": "YOU EAT LIKE A PIG\nYOU ROOM IS SUCH\nA PIG STY\nYOU SMELL\nLIKE SHIT\nPIGHEADED\nIMBECILE\nREALLY FATTENING\nUP ARE YA?\nYOU DISGUSTING PIG\n[drawing of a pig character with sunglasses and mustache smoking]\nBETTER A PIG\nTHAN A FASCIST",
+    "12": "we imagine a world where\nenemies live alongside friends,\nwhere we welcome bodies of\nall different shapes and sizes,\nwhere we can all be\nour most authentic\nselves\n[painting of a deer and a tiger]",
+    "13": "Everybody has lots of ways of feeling and all those ways of feeling are fine. It's what we do with those feelings that matter in this life, [collage of strange creature and animals] I trust that you're growing in ways that will help you with whatever feelings you may have. I hope you're able grow to respect whoever you are inside.",
+    "14": "QUEER AND ALTERNATIVE IDENTITIES AREN'T JUST SOMETHING CREATED SOLELY BY HUMANS [collage of a strange creature with babies] BUT ARE SOMETHING THAT WE'RE TAKING PART IN AS WE COLLABORATE WITH EARTH'S SYSTEMS TO MEND LOST OR ENDANGERED CONNECTIONS.",
+    "15": "THESE MANY IDENTITIES ARE NOT LIMITED TO QUEERNESS WITH ITS HUMAN-CENTRIC HISTORIES [collage of a strange creature's body and legs] BUT ARE PERHAPS BETTER DESCRIBED BY A PARADIGM OF STRANGENESS, A QUEERING OF PERSONHOOD ITSELF.",
+    "16": "[drawing of a heart with an anarchist symbol] anti-copyright distribute, remix, archive to your hearts content"
+   }
+  },
+  "ar": {
+   "texts": {
+    "1": "[drawing of a red moon with three scratch marks] BEAST PUNKS",
+    "2": "scavenged\nfrom the\ntrash bins\nof the internet",
+    "3": "IF GOD IS NOT LOVE,\nTHEN I WILL DEFY HIM.\nA GOD WHO IS CRUEL AND\nUNJUST IS ONE I WOULD\nSPEND MY ENTIRE LIFE\nRAILING AGAINST.",
+    "4": "THE\nANIMAL LIBERATIONIST\nVol 5 No. 9\nHackettstwon, New Jersey\nWednesday, September 12, 2018\n[column 1]\nFreedom Fighter\nby Sarat Colling\nAnimals have attempted, and\nsometimes succeeded in, rescuing\nor retaliating on behalf of others\nin need. Often, they must break\nfree themselves before turning\naround and freeing their fellow\ncaptives. Consider the story of\nFred, a goat who lived free in\nHackettstown, New Jersey, for\none year. Around late summer\nof 2017, Fred was being held at\nan animal auction house in\nHackettstown, destined to be sold\nand slaughtered. But before this\ncould happen, he made a bold\nmove and broke out. Now, some\nmay have thought this would be\nthe last anyone heard of Fred, but\nhe had different ideas. He decided\nto stay around the town, popping\nup to be seen from time to time,\nespecially near the local police\nstation (a daring move). And so,\nhis popularity grew. In August\n2018, Fred the Urban Legend\nbecame Fred the Potential Liber-\nator when dozens of farmed ani-\nmals at the same auction house\ninexplicably broke free. Coincid-\nence? It doesn't appear that way.\nThe local police department con-\nfirmed that Fred had been sighted\nnear the auction house just hours\nbefore the latest breakout.\n[column 2 photo of a goat in a parking lot]\nPictured: Fred in a parking lot in Hackettstown.\nFred's resistance and transgressions were motivated\nby a personal and collective struggle for liberation.\n[column 2 continued]\nThen, the following day,\nFred turned up at the site\nof the breakout and was\nspotted by the auction\nmanager headbutting the\ngate that was holding the\nrecently recaptured farmed\nanimals. The manager\nshooed Fred away and was\nquick to share his assess-\nment that Fred had instig-\nated the mass breakout.\n[column 3]\nPerhaps Fred was not\njust interested in his\nown freedom, but, like\nother animal activists,\nwanted his fellow\nbeings to experience\nthis freedom too.\nSarat Colling is an environmentalist,\nvegan, and critical animal studies\nwriter. She is the author of Animal\nResistance in the Global Capitalist Era.",
+    "5": "WANTED\n$ REWARD $\n[photo of two dogs with black bars over their eyes]\nWe're comfrotable in a Euro-American traditon of thinking about\nthe human as a caretaker for animals. The household pet is\nunderstood to be a sign of human benevolence. We imagine\nthe human-pet relationship through the framework of love.\nThe question is: is this love or is this in fact domestication?\nWhile we imagine that we have accesss to the pet's unconscious\nworld and that we know what the pet wants, there might be\nanother world in which they're actually plotting freedom and\nescape. What we understand as love could be a kind of\nsubterfuge in which the pet awaits a moment when it can\nmake a dash to freedom.\nBut, because we cannot imagine that animals might refuse us,\nmight resist us, might rebel against us, we classify it as\npathological behavior on the part of the actual animal.",
+    "6": "AFTER A TIGER ATTACK IN A RUSSIAN CIRCUS,\nWHEN ASKED WHETHER THEY WOULD\nKILL THE TIGER, THE TRAINER SAID,\n[drawing of a tiger behind prison bars]\n\" IF WE WERE TO KILL EVERY TIGER THAT\nATTACKS US, THERE WOULDN'T BE ANY LEFT\"",
+    "7": "when we're allowed to live freely,\ncrocodiles, bears and other large\npredators indicate our preparedness\nto coexist with the otherness\nof the Earth,\n[painting of a crocodile in water]\nand to recognize ourselves in mutual,\necological terms as part of\nthe food chain, eaten as well as eater",
+    "8": "[drawing of a cow with meat cuts labeled: CHUCK, RIB, SHORT LOIN, ROUND, FLANK, SHORT PLATE, etc.]\nIf the world as a whole is alive and filled with spirit,\ntreating everything as an exploitable object looks\nlike the greatest crime in all of history.\n[map of the United States with state names]",
+    "9": "Racism sees certain human beings\nas less than human, as nonhuman.\n[drawing of a figure in the dark driving donkey-eared people]\nThere is a social human-animal\ndivide that is not about biology,\n[drawing of a man and a donkey-eared person crying]\nbut is about an\nideal human and the anti-human\n[drawing of a donkey-eared person with a mug and pool table]\nThe opposite of a human\nis not going to be an animal.\n[drawing of a donkey-eared person smoking a cigar]\nIt's going to be another human\nbeing who doesn't fullfill the\nrequirements of being a full human.\n[drawing of donkey-eared figures in pens labeled 'SOLD TO THE SALT MINES' and 'BOU... CIRCUS']\nMany of us, especially if you're\na racialized person, when you\nfeel like you're not being\ntreated well, what do you say?\n[drawing of a donkey-eared person screaming] I FEEL\nLIKE I'M NOT\nA HUMAN!",
+    "10": "WHAT OTHERS CALL\nA REBELLIOUS PHASE\nI CALL THE SUDDEN\nREALIZATION\n[drawing of a raccoon punk with mohawk, leather jacket, and anarchist symbol]\nI DON'T DESERVE TO BE\nTREATED LIKE GARBAGE",
+    "11": "YOU EAT LIKE A PIG\nYOU ROOM IS SUCH\nA PIG STY\nYOU SMELL\nLIKE SHIT\nPIGHEADED\nIMBECILE\nREALLY FATTENING\nUP ARE YA?\nYOU DISGUSTING PIG\n[drawing of a pig character with sunglasses and mustache smoking]\nBETTER A PIG\nTHAN A FASCIST",
+    "12": "we imagine a world where\nenemies live alongside friends,\nwhere we welcome bodies of\nall different shapes and sizes,\nwhere we can all be\nour most authentic\nselves\n[painting of a deer and a tiger]",
+    "13": "Everybody has lots of ways of feeling and all those ways of feeling are fine. It's what we do with those feelings that matter in this life, [collage of strange creature and animals] I trust that you're growing in ways that will help you with whatever feelings you may have. I hope you're able grow to respect whoever you are inside.",
+    "14": "QUEER AND ALTERNATIVE IDENTITIES AREN'T JUST SOMETHING CREATED SOLELY BY HUMANS [collage of a strange creature with babies] BUT ARE SOMETHING THAT WE'RE TAKING PART IN AS WE COLLABORATE WITH EARTH'S SYSTEMS TO MEND LOST OR ENDANGERED CONNECTIONS.",
+    "15": "THESE MANY IDENTITIES ARE NOT LIMITED TO QUEERNESS WITH ITS HUMAN-CENTRIC HISTORIES [collage of a strange creature's body and legs] BUT ARE PERHAPS BETTER DESCRIBED BY A PARADIGM OF STRANGENESS, A QUEERING OF PERSONHOOD ITSELF.",
+    "16": "[drawing of a heart with an anarchist symbol] anti-copyright distribute, remix, archive to your hearts content"
+   }
+  }
+ },
+ "requests_used": 10,
+ "updated_at": "2026-12-27T01:36:06+00:00",
+ "errors": {
+  "read:0": [
+   "2026-12-27T01:34:52+00:00 ValueError: Gemini blocked the reply (block_reason=None, finish_reason=RECITATION)"
+  ]
+ },
+ "flags": [],
+ "screen": {
+  "hate": {
+   "found": false,
+   "reason": ""
+  },
+  "right_wing": {
+   "found": false,
+   "reason": ""
+  }
+ },
+ "notes": {
+  "es": {
+   "description": "Un fanzine visual sobre cómo rebelarse contra la supremacía humana por dentro y por fuera.",
+   "about": "Creado por Digital Freegan en 2024, este fanzine visual explora la liberación animal, el antiautoritarismo y las relaciones humano-animales a través de una lente punk DIY. Incluye collages, obras de arte y escritos que reflexionan sobre la libertad, la resistencia y la coexistencia ecológica."
+  },
+  "pt": {
+   "description": "Um fanzine visual sobre a rebelião contra a supremacia humana por dentro e por fora.",
+   "about": "Criado por Digital Freegan em 2024, este fanzine visual explora a libertação animal, o anti-autoritarismo e as relações entre humanos e animais através de uma lente punk DIY. Inclui colagens, obras de arte e textos que refletem sobre a liberdade, a resistência e a coexistência ecológica."
+  },
+  "fr": {
+   "description": "Un fanzine visuel sur la rébellion contre la suprématie humaine, de l'intérieur comme de l'extérieur.",
+   "about": "Créé par Digital Freegan en 2024, ce fanzine visuel explore la libération animale, l'anti-autoritarisme et les relations entre humains et animaux à travers un prisme punk DIY. Il propose des collages, des œuvres d'art et des écrits qui invitent à réfléchir sur la liberté, la résistance et la coexistence écologique."
+  },
+  "de": {
+   "description": "Ein visuelles Zine über die Rebellion gegen die menschliche Vorherrschaft von innen und außen.",
+   "about": "Erstellt von Digital Freegan im Jahr 2024, erforscht dieses visuelle Zine tierische Befreiung, Antiautoritarismus und das Verhältnis zwischen Mensch und Tier durch eine DIY-Punk-Linse. Es enthält Collagen, Kunstwerke und Schriften, die über Freiheit, Widerstand und ökologische Koexistenz nachdenken."
+  },
+  "it": {
+   "description": "Una fanzine visiva sulla ribellione contro la supremazia umana, dentro e fuori.",
+   "about": "Creato da Digital Freegan nel 2024, questo fanzine visivo esplora la liberazione animale, l'antiautoritarismo e le relazioni tra umani e animali attraverso una lente punk DIY. Presenta collage, opere d'arte e scritti che riflettono sulla libertà, sulla resistenza e sulla coesistenza ecologica."
+  },
+  "ja": {
+   "description": "人間中心主義に内側と外側から反逆することを描いたビジュアル・ジンです。",
+   "about": "Digital Freeganによって2024年に制作されたこのビジュアル・ジンは、DIYパンクの視点を通して、動物解放、反権威主義、人間と動物の関係を探求しています。自由、抵抗、生態系の共生について考えるコラージュ、アートワーク、文章が掲載されています。"
+  },
+  "zh": {
+   "description": "一本关于从内到外反抗人类至上主义的视觉独立杂志。",
+   "about": "由 Digital Freegan 于 2024 年创作，这本视觉杂志通过 DIY 朋克的视角探讨了动物解放、反威权主义以及人与动物的关系。其中包含反思自由、抵抗和生态共存的拼贴画、艺术作品和文章。"
+  },
+  "ko": {
+   "description": "내면과 외면에서 인간의 우월성에 반항하는 것에 관한 시각적 진(zine)입니다.",
+   "about": "Digital Freegan이 2024년에 만든 이 시각적 진은 DIY 펑크의 시선을 통해 동물 해방, 반권위주의, 인간과 동물의 관계를 탐구합니다. 자유, 저항, 생태적 공존을 성찰하는 콜라주, 예술 작품, 글이 담겨 있습니다."
+  },
+  "ar": {
+   "description": "مجلة مستقلة بصرية حول التمرد على تفوق الإنسان من الداخل والخارج.",
+   "about": "صنعتها Digital Freegan في عام 2024، وتستكشف هذه المجلة البصرية تحرير الحيوان، ومناهضة السلطوية، والعلاقات بين البشر والحيوانات من خلال عدسة البانك المستقلة (DIY). تضم كولاجات وأعمال فنية وكتابات تتأمل في الحرية والمقاومة والتعايش البيئي."
+  }
+ }
+}

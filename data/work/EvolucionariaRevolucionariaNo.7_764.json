@@ -1,0 +1,265 @@
+{
+ "id": "EvolucionariaRevolucionariaNo.7_764",
+ "status": "done",
+ "started_at": "2026-12-27T01:36:06+00:00",
+ "entry": {
+  "id": "EvolucionariaRevolucionariaNo.7_764",
+  "title": "Evolucionaria Revolucionaria no. 7",
+  "maker": "B",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "",
+  "language_raw": "",
+  "year": "",
+  "date_raw": "",
+  "license": {
+   "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "code": "cc0",
+   "name": "CC0 1.0 (public domain dedication)",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/EvolucionariaRevolucionariaNo.7_764",
+  "manifest_url": "https://iiif.archive.org/iiif/3/EvolucionariaRevolucionariaNo.7_764/manifest.json",
+  "page_count": 4,
+  "subjects": [
+   "politics",
+   "reading",
+   "writing"
+  ],
+  "collections": [
+   "evolucionaria_revolucionaria",
+   "zines"
+  ],
+  "description_raw": "fanzine electrodomestico de uso politico y transpersonal",
+  "flags": [],
+  "collected_at": "2026-12-01T10:24:55+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/EvolucionariaRevolucionariaNo.7_764%2FER7sbb_jp2.zip%2FER7sbb_jp2%2FER7sbb_0000.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/EvolucionariaRevolucionariaNo.7_764%2FER7sbb_jp2.zip%2FER7sbb_jp2%2FER7sbb_0001.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/EvolucionariaRevolucionariaNo.7_764%2FER7sbb_jp2.zip%2FER7sbb_jp2%2FER7sbb_0002.jp2",
+   "width": 2481,
+   "height": 3508
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/EvolucionariaRevolucionariaNo.7_764%2FER7sbb_jp2.zip%2FER7sbb_jp2%2FER7sbb_0003.jp2",
+   "width": 2481,
+   "height": 3508
+  }
+ ],
+ "batches": {
+  "0": {
+   "language": "es",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is a small-press fanzine featuring poetry and literary selections."
+   },
+   "topics": [
+    "Poetry & Lit"
+   ],
+   "vibes": [
+    "nostalgic",
+    "earnest"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "Buenos Aires",
+    "country": "Argentina",
+    "year": "2010",
+    "evidence": [
+     "page 1: 'Buenos Aires, Argentina, enero 2010, ©B y Sandro Barrella'"
+    ]
+   },
+   "facts": [
+    "Page 1 states the publication date as January 2010 in Buenos Aires, Argentina.",
+    "Page 1 mentions copyright by B and Sandro Barrella.",
+    "Page 4 credits the cover manuscript to Francisco Madariaga."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "1": "EVOLUCIONARIA REVOLUCIONARIA\n~ nuestro abuelo es el demonio con cara de babuino ~\n[handwritten poem titled CRIOllo del UNIVERSO, signed Francisco Madariaga (1984)]\nBuenos Aires, Argentina, enero 2010, ©B y Sandro Barrella",
+    "2": "1.\nLos períodos prolongados de calma favorecen ciertas ilusiones ópticas. Una de ellas es la suposición de que la inviolabilidad del domicilio se funda en la Constitución, se encuentra asegurada por ella. En realidad, la inviolabilidad del domicilio se basa en el padre de familia que aparece en la puerta de la casa acompañado de sus hijos y empuñando un hacha en la mano. Sólo que esta verdad no siempre se halla a la vista, y tampoco constituye una objeción contra las Constituciones. Lo que vale es el viejo adagio: \"Es el hombre el que sale garante del juramento, no el juramento el que sale garante del hombre\". Este es uno de los motivos de que encuentre tan escasas simpatías en el pueblo la nueva legislación. En teoría no está mal eso de \"inviolabilidad del domicilio\"; pero vivimos en unos tiempos en que un funcionario le va pasando al siguiente el picaporte de la puerta de nuestra casa.\nErnst Jünger\n2.\nSupongamos entonces que tenemos no sólo una breve filmación sobre la muerte de Kennedy [la filmación amateur que se dio a conocer oficialmente], sino una docena de filmaciones análogas, en cuanto planos-secuencias que reproducen subjetivamente el presente de la muerte del presidente. En el mismo momento en el que también por razones puramente documentales (supongamos, en una sala de proyección de la policía que desarrolla las investigaciones) veamos de corrido todos estos planos-secuencias subjetivos, es decir, los integremos entre sí aunque no materialmente, ¿qué estaremos haciendo? Hacemos una especie de montaje, aunque extremadamente elemental. ¿Y qué cosa obtenemos con este montaje? Obtenemos una multiplicación de \"presentes\", como si una acción, en vez de desarrollarse de una sola vez frente a nuestros ojos, se desarrollase varias veces. Esta multiplicación de \"presentes\"",
+    "3": "suprime en realidad el presente, lo vuelve banal, cada uno de estos presentes postula la relatividad del otro, su carácter inadmisible, su imprecisión, su ambigüedad.\nAl observarla para una investigación policial –que es la menos interesada en cualquier hecho estético, y está muy preocupada, en cambio, en el valor documental de las pequeñas filmaciones proyectadas como testimonios oculares de un hecho real que debe ser reconstruido en su exactitud–, la primera pregunta que nos haremos es: ¿cuál de estas filmaciones nos representa mejor una aproximación a la realidad de los hechos? Hay tantos pobres ojos y oídos (o filmadoras y magnetófonos) ante los cuales ha pasado un capítulo irreversible de la realidad, presentándose a cada par de estos órganos naturales o de estos instrumentos técnicos de modo diverso (campo, contracampo, plano general, plano americano, primer plano, y todas las angulaciones posibles): ahora bien, cada uno de estos modos en los cuales la realidad se ha presentado es extremadamente pobre, aleatorio, casi da pena, si se piensa que uno es solo y tantos, infinitamente tantos, son los otros.\nPier Paolo Pasolini\n3.\nNo ve, como antes, el enorme aguacate\nbajo la noche pequeña\nsino la falsificación de la luz\nuno y el mismo es el cuerpo del árbol\ny el de la luna\nviolentamente separados\npor la cultura\nque no admite\nel ojo en la órbita de la luna\nla luna en el ciclo del fruto\nel fruto en la órbita del ojo\nasí\nno es extraño que esté la luna\nen el cerebro del observador",
+    "4": "lo sobrenatural\nes haber imaginado que existe la distancia.\nLeopoldo Castilla\n4.\nLos enfermos tienen fama de ser buenos consejeros y por eso todos los ministros son enfermos, incluso enfermos muy postrados. Tienen devotos empleados a sueldo a quienes envían de aquí para allá y gracias a cuyos informes mandan y gobiernan.\nAlgunos toman decisiones sobre barcos y asuntos del mar sin haber podido nunca ir hasta allá, aun cuando les suelnan [sic] transportar de buen grado, excepto si tienen fiebre. Pero en tal caso es raro que sean ministros, sólo serán consejeros, aunque de primer orden, y cuando las circunstancias sean graves, consejeros de quienes ningún ministro, por muy enfermo que esté, podría prescindir. \"De los enfermos viene la sabiduría, de los febriles la luz\", proverbio que siempre tienen en cuenta.\nHenri Michaux\nDATA\nMANUSCRITO TAPA: FRANCISCO MADARIAGA\n1. Ernst Jünger, tomado de La emboscadura (1951), Barcelona, 2002. Trad. Andrés Sánchez Pascual.\n2. Pier Paolo Pasolini, tomado de Empirismo herético (1967), Córdoba, 2005. Trad. Esteban Nicotra.\n3. Leopoldo Castilla, en Versión de la materia, Madrid, 1982.\n4. Henri Michaux, tomado de En otros lugares (1948), Madrid, 1983. Trad. Julia Escobar."
+   }
+  }
+ },
+ "synthesis": {
+  "is_zine": {
+   "verdict": "zine",
+   "reason": "It is a small-press fanzine featuring poetry and literary selections."
+  },
+  "topics": [
+   "Poetry & Lit"
+  ],
+  "vibes": [
+   "nostalgic",
+   "earnest"
+  ],
+  "origin": {
+   "publisher": "",
+   "collective": "",
+   "city": "Buenos Aires",
+   "country": "Argentina",
+   "year": "2010"
+  },
+  "original_language": "es",
+  "description_en": "A literary fanzine featuring translated excerpts, poetry, and political reflections.",
+  "about_en": "Created in Buenos Aires, Argentina, in January 2010 by B and Sandro Barrella, this small-press fanzine features literary selections and poems by authors such as Francisco Madariaga, Ernst Jünger, Pier Paolo Pasolini, Leopoldo Castilla, and Henri Michaux. It reflects a thoughtful curation of political and transpersonal readings.",
+  "description_original": "Un fanzine literario que presenta selecciones poéticas, extractos traducidos y reflexiones políticas.",
+  "about_original": "Creado en Buenos Aires, Argentina, en enero de 2010 por B y Sandro Barrella, este fanzine de pequeña tirada presenta selecciones literarias y poemas de autores como Francisco Madariaga, Ernst Jünger, Pier Paolo Pasolini, Leopoldo Castilla y Henri Michaux. Refleja una cuidadosa selección de lecturas políticas y transpersonales.",
+  "ungrounded_dropped": []
+ },
+ "translations": {
+  "en": {
+   "texts": {
+    "1": "EVOLUCIONARIA REVOLUCIONARIA\n~ nuestro abuelo es el demonio con cara de babuino ~\n[handwritten poem titled CRIOllo del UNIVERSO, signed Francisco Madariaga (1984)]\nBuenos Aires, Argentina, enero 2010, ©B y Sandro Barrella",
+    "2": "1.\nLos períodos prolongados de calma favorecen ciertas ilusiones ópticas. Una de ellas es la suposición de que la inviolabilidad del domicilio se funda en la Constitución, se encuentra asegurada por ella. En realidad, la inviolabilidad del domicilio se basa en el padre de familia que aparece en la puerta de la casa acompañado de sus hijos y empuñando un hacha en la mano. Sólo que esta verdad no siempre se halla a la vista, y tampoco constituye una objeción contra las Constituciones. Lo que vale es el viejo adagio: \"Es el hombre el que sale garante del juramento, no el juramento el que sale garante del hombre\". Este es uno de los motivos de que encuentre tan escasas simpatías en el pueblo la nueva legislación. En teoría no está mal eso de \"inviolabilidad del domicilio\"; pero vivimos en unos tiempos en que un funcionario le va pasando al siguiente el picaporte de la puerta de nuestra casa.\nErnst Jünger\n2.\nSupongamos entonces que tenemos no sólo una breve filmación sobre la muerte de Kennedy [la filmación amateur que se dio a conocer oficialmente], sino una docena de filmaciones análogas, en cuanto planos-secuencias que reproducen subjetivamente el presente de la muerte del presidente. En el mismo momento en el que también por razones puramente documentales (supongamos, en una sala de proyección de la policía que desarrolla las investigaciones) veamos de corrido todos estos planos-secuencias subjetivos, es decir, los integremos entre sí aunque no materialmente, ¿qué estaremos haciendo? Hacemos una especie de montaje, aunque extremadamente elemental. ¿Y qué cosa obtenemos con este montaje? Obtenemos una multiplicación de \"presentes\", como si una acción, en vez de desarrollarse de una sola vez frente a nuestros ojos, se desarrollase varias veces. Esta multiplicación de \"presentes\"",
+    "3": "suprime en realidad el presente, lo vuelve banal, cada uno de estos presentes postula la relatividad del otro, su carácter inadmisible, su imprecisión, su ambigüedad.\nAl observarla para una investigación policial –que es la menos interesada en cualquier hecho estético, y está muy preocupada, en cambio, en el valor documental de las pequeñas filmaciones proyectadas como testimonios oculares de un hecho real que debe ser reconstruido en su exactitud–, la primera pregunta que nos haremos es: ¿cuál de estas filmaciones nos representa mejor una aproximación a la realidad de los hechos? Hay tantos pobres ojos y oídos (o filmadoras y magnetófonos) ante los cuales ha pasado un capítulo irreversible de la realidad, presentándose a cada par de estos órganos naturales o de estos instrumentos técnicos de modo diverso (campo, contracampo, plano general, plano americano, primer plano, y todas las angulaciones posibles): ahora bien, cada uno de estos modos en los cuales la realidad se ha presentado es extremadamente pobre, aleatorio, casi da pena, si se piensa que uno es solo y tantos, infinitamente tantos, son los otros.\nPier Paolo Pasolini\n3.\nNo ve, como antes, el enorme aguacate\nbajo la noche pequeña\nsino la falsificación de la luz\nuno y el mismo es el cuerpo del árbol\ny el de la luna\nviolentamente separados\npor la cultura\nque no admite\nel ojo en la órbita de la luna\nla luna en el ciclo del fruto\nel fruto en la órbita del ojo\nasí\nno es extraño que esté la luna\nen el cerebro del observador",
+    "4": "lo sobrenatural\nes haber imaginado que existe la distancia.\nLeopoldo Castilla\n4.\nLos enfermos tienen fama de ser buenos consejeros y por eso todos los ministros son enfermos, incluso enfermos muy postrados. Tienen devotos empleados a sueldo a quienes envían de aquí para allá y gracias a cuyos informes mandan y gobiernan.\nAlgunos toman decisiones sobre barcos y asuntos del mar sin haber podido nunca ir hasta allá, aun cuando les suelnan [sic] transportar de buen grado, excepto si tienen fiebre. Pero en tal caso es raro que sean ministros, sólo serán consejeros, aunque de primer orden, y cuando las circunstancias sean graves, consejeros de quienes ningún ministro, por muy enfermo que esté, podría prescindir. \"De los enfermos viene la sabiduría, de los febriles la luz\", proverbio que siempre tienen en cuenta.\nHenri Michaux\nDATA\nMANUSCRITO TAPA: FRANCISCO MADARIAGA\n1. Ernst Jünger, tomado de La emboscadura (1951), Barcelona, 2002. Trad. Andrés Sánchez Pascual.\n2. Pier Paolo Pasolini, tomado de Empirismo herético (1967), Córdoba, 2005. Trad. Esteban Nicotra.\n3. Leopoldo Castilla, en Versión de la materia, Madrid, 1982.\n4. Henri Michaux, tomado de En otros lugares (1948), Madrid, 1983. Trad. Julia Escobar."
+   }
+  },
+  "pt": {
+   "texts": {
+    "1": "EVOLUCIONARIA REVOLUCIONARIA\n~ nosso avô é o demônio com cara de babuíno ~\n[handwritten poem titled CRIOllo del UNIVERSO, signed Francisco Madariaga (1984)]\nBuenos Aires, Argentina, janeiro 2010, ©B y Sandro Barrella",
+    "2": "1.\nOs períodos prolongados de calma favorecem certas ilusões ópticas. Uma delas é a suposição de que a inviolabilidade do domicílio se funda na Constituição, se encontra assegurada por ela. Na realidade, a inviolabilidade do domicílio baseia-se no pai de família que aparece na porta de casa acompanhado dos filhos e empunhando um machado na mão. Só que essa verdade nem sempre está à vista, e tampouco constitui uma objeção contra as Constituições. O que vale é o velho adágio: \"É o homem que sai fiador do juramento, não o juramento que sai fiador do homem\". Este é um dos motivos de encontrar tão poucas simpatias no povo a nova legislação. Em teoria não está mal isso de \"inviolabilidade do domicílio\"; mas vivemos em tempos em que um funcionário vai passando para o seguinte a maçaneta da porta da nossa casa.\nErnst Jünger\n2.\nSupongamos entonces que tenemos no sólo una breve filmación sobre la muerte de Kennedy [la filmación amateur que se dio a conocer oficialmente], sino una docena de filmaciones análogas, en cuanto planos-secuencias que reproducen subjetivamente el presente de la muerte del presidente. En el mismo momento en el que también por razones puramente documentales (supongamos, en una sala de proyección de la policía que desarrolla las investigaciones) veamos de corrido todos estos planos-secuencias subjetivos, es decir, los integremos entre sí aunque no materialmente, ¿qué estaremos haciendo? Hacemos una especie de montaje, aunque extremadamente elemental. ¿Y qué cosa obtenemos con este montaje? Obtenemos una multiplicación de \"presentes\", como si una acción, en vez de desarrollarse de una sola vez frente a nuestros ojos, se desarrollase varias veces. Esta multiplicación de \"presentes\"",
+    "3": "suprime na verdade o presente, torna-o banal, cada um destes presentes postula a relatividade do outro, o seu caráter inadmissível, a sua imprecisão, a sua ambiguidade.\nAo observá-la para uma investigação policial – que é a menos interessada em qualquer fato estético, e está muito preocupada, em contrapartida, com o valor documental dos pequenos filmes projetados como testemunhos oculares de um fato real que deve ser reconstruído na sua exatidão –, a primeira pergunta que nos faremos é: qual destes filmes nos representa melhor uma aproximação à realidade dos fatos? Há tantos pobres olhos e ouvidos (ou câmaras e gravadores) diante dos quais passou um capítulo irreversível da realidade, apresentando-se a cada par destes órgãos naturais ou destes instrumentos técnicos de modo diverso (campo, contracampo, plano geral, plano americano, primeiro plano, e todas as angulações possíveis): ora bem, cada um destes modos nos quais a realidade se apresentou é extremamente pobre, aleatório, quase dá pena, se se pensa que um é só e tantos, infinitamente tantos, são os outros.\nPier Paolo Pasolini\n3.\nNão vê, como antes, o enorme abacate\nsob a noitada pequena\nsenão a falsificação da luz\num e o mesmo é o corpo da árvore\ne o da lua\nviolentamente separados\npela cultura\nque não admite\no olho na órbita da lua\na lua no ciclo do fruto\no fruto na órbita do olho\nassim\nnão é estranho que esteja a lua\nno cérebro do observador",
+    "4": "o sobrenatural\né ter imaginado que existe a distância.\nLeopoldo Castilla\n4.\nOs doentes têm fama de ser bons conselheiros e por isso todos os ministros são doentes, inclusive doentes muito prostrados. Têm devotos empregados assalariados a quem enviam de lá para cá e graças cujos informes mandam e governam.\nAlguns tomam decisões sobre barcos e assuntos do mar sem nunca terem podido ir até lá, ainda que lhes costumem [sic] transportar de bom grado, exceto se têm febre. Mas em tal caso é raro que sejam ministros, apenas serão conselheiros, ainda que de primeira ordem, e quando as circunstâncias forem graves, conselheiros de quem nenhum ministro, por muito doente que esteja, poderia prescindir. \"Dos doentes vem a sabedoria, dos febris a luz\", provérbio que têm sempre em conta.\nHenri Michaux\nDATA\nMANUSCRITO TAPA: FRANCISCO MADARIAGA\n1. Ernst Jünger, tomado de La emboscadura (1951), Barcelona, 2002. Trad. Andrés Sánchez Pascual.\n2. Pier Paolo Pasolini, tomado de Empirismo herético (1967), Córdoba, 2005. Trad. Esteban Nicotra.\n3. Leopoldo Castilla, en Versión de la materia, Madrid, 1982.\n4. Henri Michaux, tomado de En otros lugares (1948), Madrid, 1983. Trad. Julia Escobar."
+   }
+  },
+  "fr": {
+   "texts": {
+    "1": "EVOLUCIONARIA REVOLUCIONARIA\n~ notre grand-père est le démon au visage de babouin ~\n[handwritten poem titled CRIOllo del UNIVERSO, signed Francisco Madariaga (1984)]\nBuenos Aires, Argentine, janvier 2010, ©B y Sandro Barrella",
+    "2": "1.\nLes périodes prolongées de calme favorisent certaines illusions d'optique. L'une d'elles est la supposition que l'inviolabilité du domicile se fonde sur la Constitution, se trouve assurée par elle. En réalité, l'inviolabilité du domicile se base sur le père de famille qui apparaît sur le seuil de la maison accompagné de ses enfants et brandissant une hache à la main. Sauf que cette vérité n'est pas toujours visible, et ne constitue pas non plus une objection contre les Constitutions. Ce qui vaut, c'est le vieux dicton : \"C'est l'homme qui se porte garant du serment, non le serment qui se porte garant de l'homme\". C'est l'un des motifs pour lesquels la nouvelle législation ne trouve que si peu de sympathies auprès du peuple. En théorie, cette histoire d'",
+    "3": "suprime en realidad el presente, lo vuelve banal, cada uno de estos presentes postula la relatividad del otro, su carácter inadmisible, su imprecisión, su ambigüedad.\nAl observarla para una investigación policial –que es la menos interesada en cualquier hecho estético, y está muy preocupada, en cambio, en el valor documental de las pequeñas filmaciones proyectadas como testimonios oculares de un hecho real que debe ser reconstruido en su exactitud–, la primera pregunta que nos haremos es: ¿cuál de estas filmaciones nos representa mejor una aproximación a la realidad de los hechos? Hay tantos pobres ojos y oídos (o filmadoras y magnetófonos) ante los cuales ha pasado un capítulo irreversible de la realidad, presentándose a cada par de estos órganos naturales o de estos instrumentos técnicos de modo diverso (campo, contracampo, plano general, plano americano, primer plano, y todas las angulaciones posibles): ahora bien, cada uno de estos modos en los cuales la realidad se ha presentado es extremadamente pobre, aleatorio, casi da pena, si se piensa que uno es solo y tantos, infinitamente tantos, son los otros.\nPier Paolo Pasolini\n3.\nNo ve, como antes, el enorme aguacate\nbajo la noche pequeña\nsino la falsificación de la luz\nuno y el mismo es el cuerpo del árbol\ny el de la luna\nviolentamente separados\npor la cultura\nque no admite\nel ojo en la órbita de la luna\nla luna en el ciclo del fruto\nel fruto en la órbita del ojo\nasí\nno es extraño que esté la luna\nen el cerebro del observador",
+    "4": "lo sobrenatural\nes haber imaginado que existe la distancia.\nLeopoldo Castilla\n4.\nLos enfermos tienen fama de ser buenos consejeros y por eso todos los ministros son enfermos, incluso enfermos muy postrados. Tienen devotos empleados a sueldo a quienes envían de aquí para allá y gracias a cuyos informes mandan y gobiernan.\nAlguns toman decisiones sobre barcos y asuntos del mar sin haber podido nunca ir hasta allá, aun cuando les suelnan [sic] transportar de buen grado, excepto si tienen fiebre. Pero en tal caso es raro que sean ministros, sólo serán consejeros, aunque de primer orden, y cuando las circunstancias sean graves, consejeros de quienes ningún ministro, por muy enfermo que esté, podría prescindir. \"De los enfermos viene la sabiduría, de los febriles la luz\", proverbio que siempre tienen en cuenta.\nHenri Michaux\nDATA\nMANUSCRITO TAPA: FRANCISCO MADARIAGA\n1. Ernst Jünger, tomado de La emboscadura (1951), Barcelona, 2002. Trad. Andrés Sánchez Pascual.\n2. Pier Paolo Pasolini, tomado de Empirismo herético (1967), Córdoba, 2005. Trad. Esteban Nicotra.\n3. Leopoldo Castilla, en Versión de la materia, Madrid, 1982.\n4. Henri Michaux, tomado de En otros lugares (1948), Madrid, 1983. Trad. Julia Escobar."
+   }
+  },
+  "de": {
+   "texts": {
+    "1": "EVOLUCIONARIA REVOLUCIONARIA\n~ unser Großvater ist der Teufel mit einem Pavizingesicht ~\n[handgeschriebenes Gedicht betitelt CRIOllo del UNIVERSO, unterzeichnet von Francisco Madariaga (1984)]\nBuenos Aires, Argentinien, Januar 2010, ©B y Sandro Barrella",
+    "2": "1.\nLängere Phasen der Windstille begünstigen gewisse optische Täuschungen. Eine davon ist die Annahme, die Unverletzlichkeit der Wohnung gründe sich auf die Verfassung, werde von ihr garantiert. In Wirklichkeit stützt sich die Unverletzlichkeit der Wohnung auf den Familienvater, der mit seinen Kindern an der Hand und einer Axt in der Faust in der Haustür erscheint. Nur ist diese Wahrheit nicht immer sichtbar und stellt auch keinen Einwand gegen die Verfassungen dar. Es gilt das alte Sprichwort: \"Der Mann bürgt für den Eid, nicht der Eid für den Mann.\" Dies ist einer der Gründe, warum die neue Gesetzgebung beim Volk so wenig Sympathie findet. In der Theorie ist das gar nicht schlecht mit der \"Unverletzlichkeit der Wohnung\"; aber wir leben in Zeiten, in denen ein Beamter dem nächsten die Türklinke unseres Hauses in die Hand drückt.\nErnst Jünger\n2.\nNehmen wir also an, wir hätten nicht nur einen kurzen Film über Kennedys Tod [den Amateurfilm, der offiziell bekannt gegeben wurde], sondern ein Dutzend ähnlicher Filme, und zwar als Plansekunden, die subjektiv die Gegenwart des Todes des Präsidenten wiedergeben. In genau dem Moment, in dem wir uns – auch aus rein dokumentarischen Gründen (nehmen wir an, in einem Vorführraum der ermittelnden Polizei) – all diese subjektiven Plansekunden hintereinander ansehen, sie also miteinander verbinden, wenn auch nicht materiell, was tun wir da? Wir machen eine Art Montage, wenn auch eine äußerst elementare. Und was erhalten wir durch diese Montage? Wir erhalten eine Multiplikation von \"Gegenwarten\", als ob eine Handlung, anstatt sich nur einmal vor unseren Augen abzuspielen, sich mehrmals abspielte. Diese Multiplikation von \"Gegenwarten\"",
+    "3": "hebt in Wirklichkeit die Gegenwart auf, sie banalisiert sie, jede dieser Gegenwarten postuliert die Relativität der anderen, ihren unzulässigen Charakter, ihre Ungenauigkeit, ihre Mehrdeutigkeit.\nWenn man sie für eine polizeiliche Ermittlung betrachtet – die am wenigsten an ästhetischen Fakten interessiert ist, sondern sich stattdessen große Sorgen um den dokumentarischen Wert der kleinen Filme macht, die als Zeugenaussagen über eine reale Tatsache projiziert werden, welche in ihrer Exaktheit rekonstruiert werden muss –, wird die erste Frage, die wir uns stellen, lauten: Welche dieser Filmdokumente stellt für uns am ehesten eine Annäherung an die Realität der Ereignisse dar? Es gibt so viele arme Augen und Ohren (oder Filmkameras und Tonbandgeräte), an denen ein unwiderrufliches Kapitel der Realität vorbeigegangen ist und die sich jedem Paar dieser natürlichen Organe oder technischen Instrumente auf unterschiedliche Weise präsentiert haben (Halbtotale, Gegenschuß, Totalale, Amerikanische Einstellung, Nahaufnahme und alle möglichen Blickwinkel): Nun, jede dieser Arten, in denen sich die Realität präsentiert hat, ist extrem armselig, zufällig, fast erbärmlich, wenn man bedenkt, dass die eine einzeln und so viele, unendlich viele die anderen sind.\nPier Paolo Pasolini\n3.\nEr sieht nicht wie früher die riesige Avocadofrucht\nunter der kleinen Nacht\nsondern die Fälschung des Lichts\neins und dasselbe ist der Körper des Baumes\nund der des Mondes\ngewaltsam getrennt\ndurch die Kultur\ndie nicht zulässt\ndas Auge in der Umlaufbahn des Mondes\nden Mond im Kreislauf der Frucht\ndie Frucht in der Umlaufbahn des Auges\nso\nist es nicht wunderlich, dass der Mond steht\nim Gehirn des Betrachters",
+    "4": "das Übernatürliche\nist sich vorzustellen, dass es Distanz gibt.\nLeopoldo Castilla\n4.\nKranke haben den Ruf, gute Ratgeber zu sein, und deshalb sind alle Minister Kranke, sogar sehr daniederliegende Kranke. Sie haben bezahlte Devote, die sie kreuz und quer losschicken und dank deren Berichten sie herrschen und regieren.\nEinige treffen Entscheidungen über Schiffe und Meeresangelegenheiten, ohne jemals dorthin gereist zu sein, selbst wenn man sie gerne transportiert, es sei denn, sie haben Fieber. Aber in einem solchen Fall sind sie selten Minister, sie sind dann nur Ratgeber, wenn auch erster Ordnung, und wenn die Umstände ernst sind, Ratgeber, auf die kein Minister, so krank er auch sein mag, verzichten könnte. \"Von den Kranken kommt die Weisheit, von den Fiebernden das Licht\", ein Sprichwort, das sie immer im Hinterkopf behalten.\nHenri Michaux\nDATA\nMANUSKRIPT EINBAND: FRANCISCO MADARIAGA\n1. Ernst Jünger, entnommen aus Der Waldsteig (1951), Barcelona, 2002. Übers. Andrés Sánchez Pascual.\n2. Pier Paolo Pasolini, entnommen aus Ketzerrischer Empirismus (1967), Córdoba, 2005. Übers. Esteban Nicotra.\n3. Leopoldo Castilla, in Versión de la materia, Madrid, 1982.\n4. Henri Michaux, entnommen aus An anderen Orten (1948), Madrid, 1983. Übers. Julia Escobar."
+   }
+  },
+  "it": {
+   "texts": {
+    "1": "EVOLUCIONARIA REVOLUCIONARIA\n~ nostro nonno è il diavolo dalla faccia di babbuino ~\n[poesia manoscritta intitolata CRIOllo del UNIVERSO, firmata Francisco Madariaga (1984)]\nBuenos Aires, Argentina, gennaio 2010, ©B y Sandro Barrella",
+    "2": "1.\nI periodi di calma prolungata favoriscono certe illusioni ottiche. Una di queste è la supposizione che l'inviolabilità del domicilio si fondi sulla Costituzione, sia da essa garantita. In realtà, l'inviolabilità del domicilio si basa sul padre di famiglia che compare sulla soglia di casa accompagnato dai figli e impugnando un'ascia in mano. Solo che questa verità non è sempre sotto gli occhi di tutti, e non costituisce nemmeno un'obiezione contro le Costituzioni. Ciò che vale è il vecchio adagio: \"È l'uomo che fa da garante al giuramento, non il giuramento che fa da garante all'uomo\". Questo è uno dei motivi per cui la nuova legislazione riscuote così poche simpatie nel popolo. In teoria non è male quell'idea dell'\"inviolabilità del domicilio\"; ma viviamo in tempi in cui un funzionario passa all'altro la maniglia della porta di casa nostra.\nErnst Jünger\n2.\nSupponiamo allora di avere non solo un breve filmato sulla morte di Kennedy [il filmato amatoriale che è stato diffuso ufficialmente], ma una dozzina di filmati analoghi, intesi come piani-sequenza che riproducono soggettivamente il presente della morte del presidente. Nello stesso momento in cui, anche per ragioni puramente documentarie (supponiamo, in una sala di proiezione della polizia che conduce le indagini), vediamo di fila tutti questi piani-sequenza soggettivi, cioè li integriamo tra loro anche se non materialmente, cosa stiamo facendo? Facciamo una specie di montaggio, sebbene estremamente elementare. E cosa otteniamo con questo montaggio? Otteniamo una moltiplicazione di \"presenti\", come se un'azione, anziché svolgersi una sola volta davanti ai nostri occhi, si svolgesse più volte. Questa moltiplicazione di \"presenti\"",
+    "3": "sopprime in realtà il presente, lo rende banale, ciascuno di questi presenti postula la relatività dell'altro, il suo carattere inammissibile, la sua imprecisione, la sua ambiguità.\nOsservandolo per un'indagine di polizia – che è la meno interessata a qualsiasi fatto estetico, ed è invece molto preoccupata per il valore documentario dei piccoli filmati proiettati come testimonianze oculari di un fatto reale che deve essere ricostruito nella sua esattezza –, la prima domanda che ci faremo sarà: quale di questi filmati ci rappresenta meglio un'approssimazione alla realtà dei fatti? Ci sono così tanti poveri occhi e orecchie (o cineprese e registratori) davanti ai quali è passato un capitolo irreversibile della realtà, presentandosi a ciascuna di queste coppie di organi naturali o di strumenti tecnici in modo diverso (campo, controcampo, campo totale, piano americano, primo piano e tutte le angolazioni possibili): ebbene, ciascuno di questi modi in cui la realtà si è presentata è estremamente povero, casuale, quasi fa pena, se si pensa che uno è solo e tanti, infinitamente tanti, sono gli altri.\nPier Paolo Pasolini\n3.\nNon vede, come prima, l'enorme avocado\nsotto la piccola notte\nma la falsificazione della luce\nuno e lo stesso è il corpo dell'albero\ne quello della luna\nviolentemente separati\ndalla cultura\nche non ammette\nl'occhio nell'orbita della luna\nla luna nel ciclo del frutto\nil frutto nell'orbita dell'occhio\ncosì\nnon c'è da stupirsi che ci sia la luna\nnel cervello dell'osservatore",
+    "4": "il sovrannaturale\nè aver immaginato che esista la distanza.\nLeopoldo Castilla\n4.\nI malati hanno la fama di essere buoni consiglieri e per questo tutti i ministri sono malati, persino malati molto prostrati. Hanno devoti impiegati stipendiati che mandano di qua e di là e grazie ai cui rapporti comandano e governano.\nAlcuni prendono decisioni su navi e questioni di mare senza essere mai potuti andare laggiù, anche se di solito li fanno viaggiare volentieri, tranne se hanno la febbre. Ma in tal caso è raro che siano ministri, saranno solo consiglieri, sebbene di primo ordine, e quando le circostanze sono gravi, consiglieri di cui nessun ministro, per quanto malato sia, potrebbe fare a meno. \"Dai malati viene la saggezza, dai febbricitanti la luce\", proverbio che tengono sempre a mente.\nHenri Michaux\nDATA\nMANOSCRITTO COPERTINA: FRANCISCO MADARIAGA\n1. Ernst Jünger, tratto da L'imboscata (1951), Barcellona, 2002. Trad. Andrés Sánchez Pascual.\n2. Pier Paolo Pasolini, tratto da Empirismo eretico (1967), Córdoba, 2005. Trad. Esteban Nicotra.\n3. Leopoldo Castilla, in Versión de la materia, Madrid, 1982.\n4. Henri Michaux, tratto da Altrove (1948), Madrid, 1983. Trad. Julia Escobar."
+   }
+  },
+  "ja": {
+   "texts": {
+    "1": "EVOLUCIONARIA REVOLUCIONARIA\n~ 私たちの祖父はヒヒの顔をした悪魔だ ~\n[手書きの詩、タイトルは CRIOllo del UNIVERSO、フランシスコ・マダリアガの署名入り (1984)]\nブエノスアイレス、アルゼンチン、2010年1月、©B y Sandro Barrella",
+    "2": "1.\n長引く平穏な期間は、ある種の目の錯覚を助長する。その一つが、住居の不可侵性は憲法に基づいており、憲法によって保証されているという思い込みである。実際には、住居の不可侵性は、子供たちを連れ、手に斧を握って家の扉に姿を現す一家の主に基づいている。ただ、この真実は常に目の前にあるわけではなく、憲法に対する異議申し立てになるわけでもない。「誓約の保証人となるのは人間であって、人間の保証人となるのは誓約ではない」という古い格言が価値を持つ。これが、新法が民衆の間でほとんど共感を呼んでいない理由の一つである。「住居の不可侵」という理論は悪くない。だが私たちは、ある役人が私たちの家のドアのノブを次の役人へと次々に手渡していくような時代に生きているのだ。\nエルンスト・ユンガー\n2.\nそれでは、ケネディの死に関する短い映像［公式に公開されたアマチュア映像］だけでなく、大統領の死の現在を主観的に再現する長回し（ワンカット）のショットとして、同様の映像が十数本あると仮定しよう。純粋に資料的な理由からも（例えば、捜査を行っている警察の試写室で）、これらすべての主観的な長回しショットを最初から最後まで通して見るとき、つまり物理的ではなくともそれらを互いに統合するとき、私たちは何をしているのだろうか？ 私たちは一種のモンタージュを行っているのだ。極めて初歩的なものではあるが。そして、このモンタージュによって何が得られるのか？ 私たちの目の前で一度きりで展開するはずのアクションが、何度も展開するかのように、「現在」の多重化が得られるのだ。この「現在」の多重化は",
+    "3": "現実には現在を消去し、それを陳腐なものにし、これらすべての現在は互いの相対性、その容認できない性格、その不確かさ、その曖昧性を前提とする。\n警察の捜査のためにそれを観察する場合――それはあらゆる美的事実には最も関心がなく、正確さに従って再構築されなければならない現実の事実の目撃証言として投影された小さな映像の資料的価値について大いに懸念しているのだが――私たちが自分自身に投げかける最初の質問はこうだろう：これらの映像のうちどれが、出来事の現実に最も近づいていることを私たちに示しているだろうか？ あまりにも多くの哀れな目や耳（あるいは映画撮影機や録音機）があり、その前を現実の取り返しのつかない一章が通り過ぎていった。それらの自然的器官や技術的機器のあらゆるペアに対して、現実の現れ方はさまざまであった（フル・ショット、反転ショット、ロング・ショット、アメリカン・ショット、クローズアップ、そして可能なあらゆるアングル）：さて、現実がこのように現れたそれぞれの方法は、極めて貧しく、偶然的であり、一方が唯一であり、他方が無数に、無限に存在することを考えると、ほとんど哀れなほどである。\nピエル・パオロ・パゾリーニ\n3.\n彼は以前のように見えない、巨大なアボカドを\n小さな夜の下で\nむしろ光の偽造を\n木の本性と\n月の本性は一つにして同じもの\n激しく引き裂かれている\n文化によって\n認めない\n月の軌道にある目を\n果実の循環にある月を\n目の軌道にある果実を\nこのように\n月があることは不思議ではない\n観察者の脳の中に",
+    "4": "超自然とは\n距離が存在すると想像したことである。\nレオポルド・カスティージャ\n4.\n病人は良き相談役として評判が高く、それゆえすべての大臣は病人であり、それも非常に衰弱した病人である。彼らには給与をもらう献身あふれる使用人たちがおり、あちこちに派遣されて、その報告のおかげで彼らは君臨し統治する。\nある者たちは、そこに行ったことが一度もないにもかかわらず、船や海の事柄について決定を下す。もっとも熱病にでもかかっていなければ、喜んでそこへ運ばれることもあるのだが。しかしそのような場合、彼らが大臣であることはまれであり、せいぜい第一級の相談役であり、事態が重大なときには、どんなに病んでいる大臣であっても決して手放すことのできない相談役となる。「知恵は病める者から、光は熱にうなされる者から来る」、彼らが常に心に留めている格言である。\nアンリ・ミショー\nDATA\n表紙原稿：フランシスコ・マダリアガ\n1. エルンスト・ユンガー、『森林隠遁者』（1951年）、バルセロナ、2002年。訳：アンドレス・サンチェス・パスクアル。\n2. ピエル・パオロ・パゾリーニ、『異端の empiricism』（1967年）、コルドバ、2005年。訳：エステバン・ニコトラ。\n3. レオポルド・カスティージャ、『Versión de la materia』、マドリード、1982年。\n4. アンリ・ミショー、『他の場所で』（1948年）、マドリード、1983年。訳：フリア・エスコバル。"
+   }
+  },
+  "zh": {
+   "texts": {
+    "1": "EVOLUCIONARIA REVOLUCIONARIA\n~ 我们的祖父是狒狒脸的恶魔 ~\n[handwritten 题为 CRIOllo del UNIVERSO 的诗，署名 Francisco Madariaga (1984)]\n布宜诺斯艾利斯，阿根廷，2010年1月，©B 和 Sandro Barrella",
+    "2": "1.\n长时间的平静往往会助长某些视错觉。其中之一便是认为住宅不受侵犯的权利是建立在宪法基础上的，并受到宪法的保障。实际上，住宅不可侵犯的基础是出现在房门口、身旁带着孩子并手里挥舞着一把斧头的家长。只是这一真相并非总是显而易见，它也不构成对宪法的反驳。真正有效的是那句老话：“是人为誓言作保，而不是誓言为人作保。”这也是新立法在人民中赢得如此之少的好感的原因之一。从理论上讲，“住宅不可侵犯”这说法并没错；但我们生活在一个官员们将我们家大门的门把手一个接一个地向下传递的时代。\n恩斯特·容格\n2.\n那么，假设我们不仅有一段关于肯尼迪之死的短片[官方公布的那段业余录像]，而且还有一打类似影像，它们作为主观呈现总统死亡现场的长镜头。就在同样出于纯粹文献原因的时刻（比如，在进行调查的警察放映厅里），我们将所有这些主观长镜头连续看一遍，也就是说，即使在物质上没有整合它们，也将它们综合起来，我们在做些什么？我们制造了一种蒙太奇，尽管是极其基础的。通过这种蒙结，我们得到了什么？我们得到了“现在”的倍增，就好像一个行动不是在我们的眼前一次性发生，而是发生了好几次。这种“现在”的倍增",
+    "3": "实际上消除了现在，使其变得平庸，这些现在中的每一个都假设了另一个的相对性、其不可接受性、其不精确性、其模糊性。\n通过一次警察调查来观察它——这种调查对任何美学事实最不感兴趣，相反，它非常关心作为目击证词的小型录像的文献价值，这些事实必须在其准确性中被重建——我们要问的第一个问题是：这些录像中，哪一个最能代表我们对事实真相的接近？有那么多可怜的眼睛和耳朵（或摄像机和录音机），现实的一个不可逆转的章节曾在它们面前流过，以各种各样的方式呈现在每一对这些自然器官或技术仪器面前（主观镜头、反打镜头、全景、中景、特写，以及所有可能的角度）：然而，现实呈现的这些方式中的每一种都是极其贫乏的、随意的、几乎令人遗憾的，如果人们认为一个是唯一的，而其他的是无数的、无限多的。\n皮埃尔·保罗·帕索里尼\n3.\n他看不见，如从前那般，巨大的鳄梨树\n在小小的夜色下\n而是看见了光的伪造\n树的身体\n和月亮的身体\n本是一体\n却被文化\n暴力地分离开来\n文化不容许\n眼睛位于月亮的轨道上\n月亮位于果实的周期中\n果实位于眼睛的轨道上\n因此\n月亮出现在观察者的脑海中\n也就不足为奇了",
+    "4": "超自然\n就是想象出距离的存在。\n莱奥波尔多·卡斯蒂利亚\n4.\n病人们享有出谋划策的崇高声誉，正因如此，所有的部长都是病人，甚至是病入膏肓的病人。他们养着拿着薪水的忠实雇员，把他们差遣到各处，并依靠他们的报告来发号施令、进行统治。\n有些人对船只和海洋事务做出决定，却从未能亲自去过那里，尽管他们很乐意让人运送他们，除非他们发烧。但在这种情况下，他们很少担任部长，而只会是顾问，尽管是一流的顾问，而在情况严重时，他们是任何再病重的部长也无法离开的顾问。“智慧来自病人，光明来自发烧友”，这是他们一直铭记在心的谚语。\n亨利·米肖\nDATA\nMANUSCRITO 篇首：弗朗西斯科·马达里亚加\n1. 恩斯特·容格，选自《林中退守》（1951），巴塞罗那，2002。安德烈斯·桑切斯·帕斯夸尔译。\n2. 皮埃尔·保罗·帕索里尼，选自《异端经验》（1967），科尔多瓦，2005。埃斯特班·尼科特拉译。\n3. 莱奥波尔多·卡斯蒂利亚，载于《物质的版本》，马德里，1982。\n4. 亨利·米肖，选自《在其他地方》（1948），马德里，1983。胡ulia·埃斯科巴译。"
+   }
+  },
+  "ko": {
+   "texts": {
+    "1": "EVOLUCIONARIA REVOLUCIONARIA\n~ 우리 할아버지는 개누리 얼굴을 한 악마야 ~\n[handwritten 'CRIOllo del UNIVERSO'라는 제목의 시, 프란시스코 마다리아가 서명 (1984)]\n부에노스아이레스, 아르헨티나, 2010년 1월, ©B 및 산드로 바렐라",
+    "2": "1.\n장기간의 평온은 특정한 시각적 착각을 조장한다. 그중 하나는 주거의 불가침성이 헌법에 근거를 두고 있으며 헌법에 의해 보장된다는 가정이다. 실제로 주거의 불가침성은 도끼를 한 손에 쥐고 아이들을 동반한 채 집 문앞에 나타나는 가장에게 기초하고 있다. 단지 이 진실이 언제나 눈에 보이는 곳에 있는 것은 아니며, 그것이 헌법에 대한 반대가 되는 것도 아니다. 중요한 것은 오래된 속담이다. \"맹세의 보증이 되는 것은 인간이지, 인간의 보증이 되는 것은 맹세가 아니다.\" 이것이 새로운 입법부가 대중 속에서 그토록 적은 호감을 얻는 이유 중 하나이다. 이론적으로 \"주거의 불가침\"이라는 것은 나쁘지 않다; 하지만 우리는 한 공무원이 우리 집 문고리를 다음 공무원에게 차례로 넘겨주는 그런 시대에 살고 있다.\n에른스트 융거\n2.\n그렇다면 케네디의 죽음에 대한 짧은 촬영본[공식적으로 공개된 아마추어 촬영본]뿐만 아니라, 대통령의 죽음의 현재를 주관적으로 재현하는 롱테이크로서 수많은 유사한 촬영본들이 우리에게 있다고 가정해 보자. 순전히 기록적인 이유로(예를 들어, 조사를 진행 중인 경찰의 상영실에서) 우리가 이 모든 주관적 롱테이크들을, 즉 물리적으로는 아닐지라도 서로 통합하면서 처음부터 끝까지 함께 보는 바로 그 순간에, 우리는 무엇을 하고 있는 것인가? 우리는 일종의 몽타주를 하고 있는 것이다, 비록 극도로 기초적인 것이긴 하지만. 그리고 우리는 이 몽타주로 무엇을 얻는가? 우리는 \"현재\"의 증식을 얻는다, 마치 하나의 행동이 우리의 눈앞에서 단 한 번에 일어나는 것이 아니라 여러 번 일어나는 것처럼 말이다. 이 \"현재\"의 증식은",
+    "3": "실제로 현재를 말살하며, 그것을 진부하게 만들고, 이 각각의 현재들은 다른 것의 상대성, 그 용납 불가능성, 그 불확실성, 그 모호함을 가정한다.\n어떤 미학적 사실에도 가장 관심이 없고, 그 대신 실제 사건의 정확성 속에서 재구성되어야 하는 실제 사건의 목격자 증언으로 상영되는 소규모 촬영본들의 문서적 가치에 매우 관심이 많은 경찰 조사를 위해 그것을 관찰할 때, 우리가 스스로에게 던질 첫 번째 질문은 이것이다: 이 촬영본들 중 어느 것이 우리에게 사건의 진실에 대한 접근을 가장 잘 나타내는가? 현실의 돌이킬 수 없는 한 장이 그 앞에서 지나쳐 갔던 수많은 불쌍한 눈과 귀들(또는 카메라와 녹음기들)이 있다. 이 자연적 기관들의 각 쌍이나 이 기술적 기구들의 각 쌍 앞에 현실은 다양한 방식으로 나타났다(바야흐로 샷, 역 샷, 풀 샷, 아메리칸 샷, 클로즈업, 그리고 가능한 모든 각도들): 자, 현실이 나타난 이 각각의 방식들은 극도로 빈약하고, 우연적이며, 거의 애처로울 지경이다, 우리가 단 하나인 것과 수없이 많은, 무한히 많은 다른 것들을 생각할 때 말이다.\n피에르 파올로 파솔리니\n3.\n그는 전처럼 보지 않는다, 거대한 아보카도를\n작은 밤 아래서\n대신 빛의 위조를 본다\n나무의 몸과\n달의 몸은 하나이자 동일하지만\n문화에 의해\n폭력적으로 갈라놓아졌다\n문화는 허용하지 않는다\n달의 궤도에 눈을 두는 것을\n열매의 순환 속에 달을 두는 것을\n눈의 궤도에 열매를 두는 것을\n그리하여\n달이 관찰자의 뇌 속에 있는 것은\n이상한 일이 아니다",
+    "4": "초자연적인 것은\n거리가 존재한다고 상상한 것이다.\n레오폴도 카스티야\n4.\n병자들은 좋은 조언자라는 평판이 있고, 그래서 모든 장관들은 병자들이다, 심지어 매우 쇠약한 병자들조차도 그렇다. 그들에게는 이리저리 보내는 월급 받는 독실한 직원들이 있으며, 그들의 보고 덕분에 장관들은 명령하고 통치한다.\n어떤 이들은 갈 수 있었던 적이 한 번도 없음에도 배와 바다의 일에 대해 결정을 내린다, 비록 그들이 열이 날 때를 제외하고는 기꺼이 그들을 이동시켜 주긴 하지만 말이다. 하지만 그런 경우 그들이 장관이 되는 경우는 드물고, 오직 최고 수준의 고문일 뿐이며, 상황이 심각할 때, 아무리 병든 장관이라도 없이는 살 수 없는 그런 고문들이 된다. \"병자들로부터 지혜가 오고, 열병 환자들로부터 빛이 온다\", 그들이 항상 염두에 두는 속담이다.\n앙리 미쇼\nDATA\nMANUSCRITO 표지: 프란시스코 마다리아가\n1. 에른스트 융거, 『숲에 숨다』(1951)에서 발췌, 바르셀로나, 2002. 안드레스 산체스 파스쿠알 역.\n2. 피에르 파올로 파솔리니, 『이단적 경험』(1967)에서 발췌, 코르도바, 2005. 에스테반 니코트라 역.\n3. 레오폴도 카스티야, 『물질의 버전』에서, 마드리드, 1982.\n4. 앙리 미쇼, 『다른 곳에서』(1948)에서 발췌, 마드리드, 1983. 훌리아 에스코바 역."
+   }
+  },
+  "ar": {
+   "texts": {
+    "1": "EVOLUCIONARIA REVOLUCIONARIA\n~ جدنا هو الشيطان بوجه البابون ~\n[handwritten قصيدة بعنوان CRIOllo del UNIVERSO، بتوقيع فرانسيسكو مادارياغا (1984)]\nبوينس آيرس، الأرجنتين، يناير 2010، ©B وساندرو باريلا",
+    "2": "1.\nفترات الهدوء الطويلة تشجع بعض الأوهام البصرية. وأحدها هو الافتراض بأن حرمة المنزل مؤسسة على الدستور، ومضمونة به. في الواقع، حرمة المنزل تقوم على رب الأسرة الذي يظهر عند باب المنزل مصحوباً بأبنائه وممسكاً بفأس في يده. إلا أن هذه الحقيقة لا تكون وا للعيان دائماً، وهي لا تشكل أيضاً اعتراضاً ضد الدساتير. ما يهم هو المثل القديم: \"الإنسان هو من يضمن اليمين، وليس اليمين هو من يضمن الإنسان\". هذا هو أحد أسباب إيجاد التشريع الجديد لتعاطف ضئيل للغاية بين الشعب. نظرياً ليس سيئاً ذلك الشيء الخاص بـ\"حرمة المنزل\"؛ لكننا نعيش في أوقات يقوم فيها موظف بتمرير مقبض باب منزلنا إلى الموظف التالي.\nإرنست يونغر\n2.\nلنفرض إذن أن لدينا ليس فقط فيلماً قصيراً عن مقتل كينيدي [الفيلم الهاوي الذي تم إعلانه رسمياً]، بل العشرات من الأفلام المماثلة، كلقطات-متسلسلة تعيد إنتاج حاضر مقتل الرئيس بشكل ذاتي. في نفس اللحظة التي نرى فيها أيضاً لأسباب توثيقية بحتة (لنفرض، في صالة عرض تابعة للشرطة تجري التحقيقات) كل هذه اللقطات-المتسلسلة الذاتية متتالية، أي ندمجها ببعضها حتى وإن لم يكن مادياً، ماذا سنكون فاعلين؟ نصنع نوعاً من المونتاج، وإن كان أساسياً للغاية. وماذا نحصل من هذا المونتاج؟ نحصل على مضاعفة للـ\"حواضر\"، كما لو أن فعلاً، بدلاً من أن يتطور مرة واحدة أمام أعيننا، يتطور عدة مرات. هذه المضاعفة للـ\"حواضر\"",
+    "3": "تلغي الحاضر في الواقع، وتجعله ابتذالياً، كل واحد من هذه الحواضر يفترض نسبية الآخر، طابعه غير المقبول، عدم دقتها، غموضها.\nعند مراقبتها لتحقيق شرطي - وهو الأقل اهتماماً بأي حقيقة جمالية، والمهتم جداً، بالمقابل، بالقيمة التوثيقية للأفلام الصغيرة المعروضة كشهادات بصرية لحقيقة واقعة يجب إعادة بنائها بدقتها - فإن السؤال الأول الذي سنطرحه على أنفسنا هو: أي من هذه الأفلام يمثل لنا بشكل أفضل تقارباً مع حقيقة الوقائع؟ هناك الكثير من العيون والآذان المسكينة (أو كاميرات التصوير وأجهزة التسجيل) التي مر أمامها فصل لا رجعة فيه من الواقع، عارضاً نفسه على كل زوج من هذه الأعضاء الطبيعية أو هذه الأدوات التقنية بطريقة مختلفة (لقطة واسعة، لقطة عكسية، لقطة عامة، لقطة أمريكية، لقطة مقربة، وكل الزوايا الممكنة): والآن، كل طريقة من هذه الطرق التي ظهر بها الواقع هي فقيرة للغاية، عشوائية، تكاد تكون مثيرة للشفقة، إذا فكرنا في أن المرء واحد والآخرون كثر، بلا حصر كثر.\nبيير باولو بازوليني\n3.\nلا يرى، كما كان من قبل، الأفوكادو الضخم\nتحت الليل الصغير\nبل يرى زيف النور\nواحد هو جسد الشجرة\nوجسد القمر\nمفصولين بعنف\nبواسطة الثقافة\nالتي لا تقبل\nالعين في مدار القمر\nالقمر في دورة الثمرة\nالثمرة في مدار العين\nهكذا\nليس غريباً أن يكون القمر\nفي دماغ الملاحظ",
+    "4": "الشيء الخارق للطبيعة\nهو تخيل أن المسافة موجودة.\nليوبولدو كاستييا\n4.\nالمرضى يتمتعون بسمعة كونهم مستشارين جيدين ولهذا السبب كل الوزراء مرضى، بل مرضى طريحين جداً. لديهم أتباع موظفون مأجورون يرسلونهم هنا وهناك وبفضل تقاريرهم يأمرون ويحكمون.\nبعضهم يتخذ قرارات بشأن السفن وشؤون البحر دون أن يتمكنوا أبداً من الذهاب إلى هناك، حتى لو كانوا ينقلونهم بكل سرور، إلا إذا كانت لديهم حمى. ولكن في مثل هذه الحالة نادراً ما يكونون وزراء, سيكونون مجرد مستشارين، وإن كانوا من الدرجة الأولى، وعندما تكون الظروف خطيرة، مستشارين لا يمكن لأي وزير، مهما كان مريضاً، الاستغناء عنهم. \"من المرضى تأتي الحكمة، ومن المحمومين يأتي النور\"، مثل يأخذونه دائماً بعين الاعتبار.\nهنري ميشو\nDATA\nMANUSCRITO الغلاف: فرانسيسكو مادارياغا\n1. إرنست يونغر، مأخوذ من الكمين (1951)، برشلونة، 2002. ترجمة أندريس سانشيز باسكوال.\n2. بيير باولو بازوليني، مأخوذ من التجريبية الهرطوقية (1967)، قرطبة، 2005. ترجمة إستيبان نيكوترا.\n3. ليوبولدو كاستييا، في إصدار المادة، مدريد، 1982.\n4. هنري ميشو، مأخوذ من في أماكن أخرى (1948)، مدريد، 1983. ترجمة جوليا إسكوبار."
+   }
+  }
+ },
+ "requests_used": 7,
+ "updated_at": "2026-12-27T01:37:01+00:00",
+ "flags": [],
+ "screen": {
+  "hate": {
+   "found": false,
+   "reason": ""
+  },
+  "right_wing": {
+   "found": false,
+   "reason": ""
+  }
+ },
+ "notes": {
+  "es": {
+   "description": "Un fanzine literario que incluye fragmentos traducidos, poesía y reflexiones políticas.",
+   "about": "Creado en Buenos Aires, Argentina, en enero de 2010 por B y Sandro Barrella, este fanzine de tiraje pequeño presenta selecciones literarias y poemas de autores como Francisco Madariaga, Ernst Jünger, Pier Paolo Pasolini, Leopoldo Castilla y Henri Michaux. Refleja una cuidada selección de lecturas políticas y transpersonales."
+  },
+  "pt": {
+   "description": "Um fanzine literário que apresenta trechos traduzidos, poesia e reflexões políticas.",
+   "about": "Criado em Buenos Aires, na Argentina, em janeiro de 2010 por B e Sandro Barrella, este fanzine de pequena editora traz seleções literárias e poemas de autores como Francisco Madariaga, Ernst Jünger, Pier Paolo Pasolini, Leopoldo Castilla e Henri Michaux. Ele reflete uma curadoria atenciosa de leituras políticas e transpessoais."
+  },
+  "fr": {
+   "description": "Un fanzine littéraire comprenant des extraits traduits, de la poésie et des réflexions politiques.",
+   "about": "Créé à Buenos Aires, en Argentine, en janvier 2010 par B et Sandro Barrella, ce fanzine de petite édition propose des sélections littéraires et des poèmes d'auteurs tels que Francisco Madariaga, Ernst Jünger, Pier Paolo Pasolini, Leopoldo Castilla et Henri Michaux. Il reflète une sélection soignée de lectures politiques et transpersonnelles."
+  },
+  "de": {
+   "description": "Ein literarisches Fanzine mit übersetzten Ausschnitten, Poesie und politischen Reflexionen.",
+   "about": "Erstellt im Januar 2010 in Buenos Aires, Argentinien, von B und Sandro Barrella, enthält dieses Kleinverlag-Fanzine literarische Auswahl und Gedichte von Autoren wie Francisco Madariaga, Ernst Jünger, Pier Paolo Pasolini, Leopoldo Castilla und Henri Michaux. Es spiegelt eine sorgfältige Kuratierung politischer und transpersonaler Lektüren wider."
+  },
+  "it": {
+   "description": "Una fanzine letteraria che include estratti tradotti, poesia e riflessioni politiche.",
+   "about": "Creata a Buenos Aires, in Argentina, nel gennaio 2010 da B e Sandro Barrella, questa fanzine di piccola editoria presenta selezioni letterarie e poesie di autori come Francisco Madariaga, Ernst Jünger, Pier Paolo Pasolini, Leopoldo Castilla e Henri Michaux. Riflette un'attenta curatela di letture politiche e transpersonali."
+  },
+  "ja": {
+   "description": "翻訳された抜粋、詩、政治的考察を特色とする文学系ファンジン。",
+   "about": "2010年1月にアルゼンチンのブエノスアイレスでBとサンドロ・バレッラによって創刊されたこの小規模プレスのファンジンは、フランシスコ・マダリアガ、エルンスト・ユンガー、ピエル・パオロ・パゾリーニ、レオポルド・カスティジャ、アンリ・ミショーなどの作家による文学の抜粋や詩を掲載しています。政治的およびトランスパーソナルな読書の思慮深いキュレーションを反映しています。"
+  },
+  "zh": {
+   "description": "一本收录了翻译节选、诗歌和政治思考的文学粉丝杂志。",
+   "about": "这份独立小众粉丝杂志于2010年1月由B和桑德罗·巴雷拉在阿根廷布宜诺斯艾利斯创立，收录了弗朗西斯科·马达利亚加、恩斯特·荣格、皮埃尔·保罗·帕索里尼、莱奥波尔多·卡斯蒂利亚和亨利·米肖等作家的文学精选和诗歌。它体现了对政治和超个人阅读的深思熟虑的策展。"
+  },
+  "ko": {
+   "description": "번역된 발췌문, 시, 정치적 성찰을 담은 문학 팬진.",
+   "about": "2010년 1월 아르헨티나 부에노스아이레스에서 B와 산드로 바렐라가 창간한 이 소규모 출판 팬진은 프란시스코 마다리아가, 에른스트  Jünger, 피에르 파올로 파졸리니, 레오폴도 카스티야, 앙리 미쇼 등의 작가들의 문학 선정작과 시를 담고 있습니다. 이는 정치적 및 초개인적 독서에 대한 사려 깊은 큐레이션을 반영합니다."
+  },
+  "ar": {
+   "description": "مجلد أدبي يضم مقتطفات مترجمة، وشعراً، وتأملات سياسية.",
+   "about": "تم إنشاؤه في بوينس آيرس، الأرجنتين، في يناير 2010 بواسطة B وساندرو باريلا، ويضم هذا المجلد المستقل الصغير مختارات أدبية وقصائد لمؤلفين مثل فرانسيسكو مادارياجا، وإرنست يونغر، وبير باولو پازوليني، وليوبولدو كاستيلا، وهنري ميشو. وهو يعكس اختياراً مدروساً للقراءات السياسية وعابرة الشخصية."
+  }
+ }
+}

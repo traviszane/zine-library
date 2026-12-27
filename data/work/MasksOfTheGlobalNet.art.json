@@ -1,0 +1,118 @@
+{
+ "id": "MasksOfTheGlobalNet.art",
+ "status": "failed",
+ "started_at": "2026-12-27T01:37:01+00:00",
+ "entry": {
+  "id": "MasksOfTheGlobalNet.art",
+  "title": "Masks of the global NET.ART",
+  "maker": "The N.I.E.I.",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "",
+  "language_raw": "",
+  "year": "",
+  "date_raw": "",
+  "license": {
+   "url": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+   "code": "by-nc-sa",
+   "name": "CC BY-NC-SA 3.0",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/MasksOfTheGlobalNet.art",
+  "manifest_url": "https://iiif.archive.org/iiif/3/MasksOfTheGlobalNet.art/manifest.json",
+  "page_count": 4,
+  "subjects": [
+   "fanzine",
+   "net.art",
+   "netart",
+   "publication",
+   "junkjet",
+   "niei",
+   "identity"
+  ],
+  "collections": [
+   "zines_inbox",
+   "zines"
+  ],
+  "description_raw": "In Junk Jet #3 flux-us! flux-you! issue",
+  "flags": [],
+  "collected_at": "2026-12-03T16:10:05+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/MasksOfTheGlobalNet.art%2Fjj1_jp2.zip%2Fjj1_jp2%2Fjj1_0000.jp2",
+   "width": 2906,
+   "height": 4040
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/MasksOfTheGlobalNet.art%2Fjj1_jp2.zip%2Fjj1_jp2%2Fjj1_0001.jp2",
+   "width": 2906,
+   "height": 4040
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/MasksOfTheGlobalNet.art%2Fjj1_jp2.zip%2Fjj1_jp2%2Fjj1_0002.jp2",
+   "width": 2906,
+   "height": 4040
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/MasksOfTheGlobalNet.art%2Fjj1_jp2.zip%2Fjj1_jp2%2Fjj1_0003.jp2",
+   "width": 2906,
+   "height": 4040
+  }
+ ],
+ "batches": {
+  "0": {
+   "texts": {
+    "1": "",
+    "2": "",
+    "3": "",
+    "4": ""
+   },
+   "skipped": "2026-12-27T01:37:26+00:00 ValueError: Gemini blocked the reply (block_reason=None, finish_reason=RECITATION)",
+   "language": "",
+   "is_zine": {
+    "verdict": "unsure",
+    "reason": "pages not transcribed"
+   },
+   "topics": [],
+   "vibes": [],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "",
+    "evidence": []
+   },
+   "facts": [],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   }
+  }
+ },
+ "synthesis": null,
+ "translations": {},
+ "requests_used": 2,
+ "updated_at": "2026-12-27T01:37:26+00:00",
+ "errors": {
+  "read:0": [
+   "2026-12-27T01:37:20+00:00 ValueError: Gemini blocked the reply (block_reason=None, finish_reason=RECITATION)",
+   "2026-12-27T01:37:26+00:00 ValueError: Gemini blocked the reply (block_reason=None, finish_reason=RECITATION)"
+  ]
+ }
+}

@@ -1,0 +1,374 @@
+{
+ "id": "the-uncle-walt-sessions",
+ "status": "done",
+ "started_at": "2026-12-27T01:16:54+00:00",
+ "entry": {
+  "id": "the-uncle-walt-sessions",
+  "title": "The Uncle Walt Sessions",
+  "maker": "Eddie the Okay",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "",
+  "language_raw": "english-handwritten",
+  "year": "2025",
+  "date_raw": "2025-01-01T00:00:00Z",
+  "license": {
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "code": "by-nc",
+   "name": "CC BY-NC 4.0",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/the-uncle-walt-sessions",
+  "manifest_url": "https://iiif.archive.org/iiif/3/the-uncle-walt-sessions/manifest.json",
+  "page_count": 8,
+  "subjects": [
+   "Zine",
+   "Lovely_Crafts"
+  ],
+  "collections": [
+   "zines_inbox",
+   "zines"
+  ],
+  "description_raw": "I went to Disneyland and wrote about it. Pirate it.",
+  "flags": [],
+  "collected_at": "2026-12-05T21:24:56+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/the-uncle-walt-sessions%2FThe%20Uncle%20Walt%20Sessions_jp2.zip%2FThe%20Uncle%20Walt%20Sessions_jp2%2FThe%20Uncle%20Walt%20Sessions_0000.jp2",
+   "width": 1486,
+   "height": 2336
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/the-uncle-walt-sessions%2FThe%20Uncle%20Walt%20Sessions_jp2.zip%2FThe%20Uncle%20Walt%20Sessions_jp2%2FThe%20Uncle%20Walt%20Sessions_0001.jp2",
+   "width": 1467,
+   "height": 2230
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/the-uncle-walt-sessions%2FThe%20Uncle%20Walt%20Sessions_jp2.zip%2FThe%20Uncle%20Walt%20Sessions_jp2%2FThe%20Uncle%20Walt%20Sessions_0002.jp2",
+   "width": 1255,
+   "height": 2048
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/the-uncle-walt-sessions%2FThe%20Uncle%20Walt%20Sessions_jp2.zip%2FThe%20Uncle%20Walt%20Sessions_jp2%2FThe%20Uncle%20Walt%20Sessions_0003.jp2",
+   "width": 1548,
+   "height": 2384
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/the-uncle-walt-sessions%2FThe%20Uncle%20Walt%20Sessions_jp2.zip%2FThe%20Uncle%20Walt%20Sessions_jp2%2FThe%20Uncle%20Walt%20Sessions_0004.jp2",
+   "width": 1501,
+   "height": 2309
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/the-uncle-walt-sessions%2FThe%20Uncle%20Walt%20Sessions_jp2.zip%2FThe%20Uncle%20Walt%20Sessions_jp2%2FThe%20Uncle%20Walt%20Sessions_0005.jp2",
+   "width": 1712,
+   "height": 2684
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/the-uncle-walt-sessions%2FThe%20Uncle%20Walt%20Sessions_jp2.zip%2FThe%20Uncle%20Walt%20Sessions_jp2%2FThe%20Uncle%20Walt%20Sessions_0006.jp2",
+   "width": 1372,
+   "height": 2135
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/the-uncle-walt-sessions%2FThe%20Uncle%20Walt%20Sessions_jp2.zip%2FThe%20Uncle%20Walt%20Sessions_jp2%2FThe%20Uncle%20Walt%20Sessions_0007.jp2",
+   "width": 1599,
+   "height": 2436
+  }
+ ],
+ "batches": {
+  "0": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is a hand-drawn, self-published comic booklet critiquing Disneyland."
+   },
+   "topics": [
+    "Art & Comics",
+    "Politics & DIY"
+   ],
+   "vibes": [
+    "chaotic",
+    "funny",
+    "weird"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "2025",
+    "evidence": [
+     "metadata: year: 2025"
+    ]
+   },
+   "facts": [
+    "page 1: The zine is titled 'The Uncle Walt Sessions' by Eddie The Okay.",
+    "page 1: The price listed on the cover is $1."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": "None"
+   },
+   "texts": {
+    "1": "THE UNCLE WALT SESSIONS [drawing of a castle and a crowned mouse smoking a cigarette] / [bubble] For what I learned at Disneyland. / by Eddie The Okay / ONLY $1",
+    "2": "Q: Who is the Land of Walt for? / A: All who worship him & that he loves back. / [drawing of a boat labeled S.S. Small World with mouse-eared figures] / Ex: Apolitical & friendly U.S.A families",
+    "3": "Q: What does the Land of Walt have to offer? / A: All that's listed: / -The World's Fair / -Old Space Samurai / -The Public Domain (trademark pending) / -[crossed out text] / -Mexico / [drawing of a skull] -& more!",
+    "4": "Q: What does the Land of Walt have to eat? / A: The overpriced Churro / -Hunny Rice Crispies / -Big Soda / -Super Cool Sourdough / -Chocolates / -Pizza / -$8 Skillets -> actual size / -& who can forget GRENADES! / [drawings of food items and a bag labeled DIED]",
+    "5": "Q: Are Mickey & Walt Gods? / A: unfortunately yes. / ALL HAIL CHAIRMAN MOUSE / [drawings of mouse figures and a ghost saying 'Get me out of here!']",
+    "6": "Q: What is creativity? / A: Chaos + The Unpredictable + Nightmares + Daydreams = Heaven/Hell = True Creativity / (more variables can be added) / [drawing of a distressed character with mouse ears]"
+   }
+  },
+  "1": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "The text explicitly refers to itself as a zine and features DIY artwork."
+   },
+   "topics": [
+    "Art & Comics"
+   ],
+   "vibes": [
+    "weird",
+    "chaotic",
+    "playful"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "Lovely Crafts",
+    "city": "",
+    "country": "",
+    "year": "2024",
+    "evidence": [
+     "page 8: 'EST. 2024'",
+     "page 8: '[boxed logo: LOVELY CRAFTS]'"
+    ]
+   },
+   "facts": [
+    "page 8: The zine is associated with LOVELY CRAFTS.",
+    "page 8: The Instagram handle is @theeddieartshow.",
+    "page 8: The publication is established in 2024."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "7": "[drawing of Uncle Walt inside a bordered frame with a collar, surrounded by decorative squiggles and text]\nKEEP MOVING FOWARD\nUNCLE WALT\n- END OF SESSIONS\nversion, Violence, mystery, etc.",
+    "8": "ALL LEMMINGS WERE BRUTALLY MUTILATED IN THE MAKING OF THIS ZINE.*\n[arrow pointing down to a drawing of a severed, haloed lemming surrounded by flies]\nEST. 2024\n[boxed logo: LOVELY CRAFTS]\n@theeddieartshow\n*Don't worry, they have no feelings!"
+   }
+  }
+ },
+ "synthesis": {
+  "is_zine": {
+   "verdict": "zine",
+   "reason": "It is a hand-drawn, self-published comic booklet critiquing Disneyland that explicitly refers to itself as a zine."
+  },
+  "topics": [
+   "Art & Comics",
+   "Politics & DIY"
+  ],
+  "vibes": [
+   "chaotic",
+   "funny",
+   "weird"
+  ],
+  "origin": {
+   "publisher": "",
+   "collective": "Lovely Crafts",
+   "city": "",
+   "country": "",
+   "year": "2024"
+  },
+  "original_language": "en",
+  "description_en": "A hand-drawn comic zine by Eddie the Okay critiquing Disneyland with humor and chaos.",
+  "about_en": "The Uncle Walt Sessions is a hand-drawn comic booklet created by Eddie the Okay after visiting Disneyland, featuring DIY artwork and commentary. Associated with Lovely Crafts and established in 2024, the zine offers a satirical look at the theme park experience. It is priced at one dollar and invites readers to pirate the work.",
+  "description_original": "",
+  "about_original": "",
+  "ungrounded_dropped": []
+ },
+ "translations": {
+  "es": {
+   "texts": {
+    "1": "LAS SESIONES DEL TÍO WALT [dibujo de un castillo y un ratón coronado fumando un cigarrillo] / [burbuja] Por lo que aprendí en Disneyland. / por Eddie The Okay / SÓLO $1",
+    "2": "¿P: Para quién es la Tierra de Walt? / R: Todos los que lo adoran y a quienes él ama de vuelta. / [dibujo de un barco etiquetado S.S. Small World con figuras de orejas de ratón] / Ej: Familias de EE. UU. apolíticas y amigables",
+    "3": "¿P: Qué tiene para ofrecer la Tierra de Walt? / R: Todo lo que se lista: / -La Feria Mundial / -Viejo Samurái Espacial / -El Dominio Público (marca pendiente) / -[texto tachado] / -México / [dibujo de una calavera] /-¡y más!",
+    "4": "¿P: Qué hay para comer en la Tierra de Walt? / R: El Churro sobrevalorado / -Arroz Krispies de Miel / -Refresco Grande / -Pan Sourdough Super Chido / -Chocolates / -Pizza / -Sartenes de $8 -> tamaño real / -¡y quién puede olvidar las GRANADAS! / [dibujos de comida y una bolsa etiquetada como MURIÓ]",
+    "5": "¿P: Son Mickey y Walt Dioses? / R: desafortunadamente sí. / SALVE EL PRESIDENTE RATÓN / [dibujos de figuras de ratones y un fantasma que dice '¡Sácame de aquí!']",
+    "6": "¿P: Qué es la creatividad? / R: Caos + Lo Impredecible + Pesadillas + Sueños despiertos = Cielo/Infierno = Creatividad Verdadera / (se pueden agregar más variables) / [dibujo de un personaje angustiado con orejas de ratón]",
+    "7": "[dibujo del Tío Walt dentro de un marco con cenefa y cuello, rodeado de garabatos decorativos y texto]\nSIGUE ADELANTE\nTÍO WALT\n- FIN DE LAS SESIONES\nversión, Violencia, misterio, etc.",
+    "8": "TODOS LOS LEMMINGS FUERON BRUTALMENTE MUTILADOS EN LA ELABORACIÓN DE ESTE FANZINE.*\n[flecha apuntando hacia abajo a un dibujo de un lemming decapitado con halo rodeado de moscas]\nEST. 2024\n[logotipo en caja: MANUALIDADES LINDAS]\n@theeddieartshow\n*¡No se preocupen, no tienen sentimientos!"
+   }
+  },
+  "pt": {
+   "texts": {
+    "1": "AS SESSÕES DO TIO WALT [desenho de um castelo e um rato coroado fumando um cigarro] / [balão] Pelo que aprendi na Disneyland. / por Eddie The Okay / APENAS $1",
+    "2": "P: Para quem é a Terra de Walt? / R: Todos que o adoram e a quem ele ama de volta. / [desenho de um barco rotulado S.S. Small World com figuras de orelhas de rato] / Ex: Famílias dos E.U.A. apolíticas e amigáveis",
+    "3": "P: O que a Terra de Walt tem a oferecer? / R: Tudo o que está listado: / -A Feira Mundial / -Velho Samurai Espacial / -O Domínio Público (marca registrada pendente) / -[texto tachado] / -México / [desenho de uma caveira] /-& mais!",
+    "4": "P: O que tem para comer na Terra de Walt? / R: O Churro superfaturado / -Rice Crispies de Mel / -Refrigerante Grande / -Sourdough Super Legal / -Chocolates / -Pizza / -Frigideiras de $8 -> tamanho real / -& quem pode esquecer as GRANADAS! / [desenhos de itens de comida e uma sacola rotulada MORREU]",
+    "5": "P: Mickey & Walt são Deuses? / R: infelizmente sim. / SALVE O PRESIDENTE RATO / [desenhos de figuras de ratos e um fantasma dizendo 'Me tire daqui!']",
+    "6": "P: O que é criatividade? / R: Caos + O Imprevisível + Pesadelos + Sonhos acordados = Céu/Inferno = Criatividade Verdadeira / (mais variáveis podem ser adicionadas) / [desenho de um personagem angustiado com orelhas de rato]",
+    "7": "[desenho do Tío Walt dentro de uma moldura com borda e gola, cercado por rabiscos decorativos e texto]\nSIGA EM FRENTE\nTIO WALT\n- FIM DAS SESSÕES\nversão, Violência, mistério, etc.",
+    "8": "TODOS OS LEMMINGS FORAM BRUTALMENTE MUTILADOS NA CRIAÇÃO DESTE ZINE.*\n[seta apontando para baixo para um desenho de um lemming decapitado com halo cercado por moscas]\nEST. 2024\n[logotipo em caixa: ARTESANATOS AMÁVEIS]\n@theeddieartshow\n*Não se preocupem, eles não têm sentimentos!"
+   }
+  },
+  "fr": {
+   "texts": {
+    "1": "LES SESSIONS DE ONCLE WALT [dessin d'un château et d'une souris couronnée fumant une cigarette] / [bulle] Pour ce que j'ai appris à Disneyland. / par Eddie The Okay / SEULEMENT $1",
+    "2": "Q : À qui appartient le Pays de Walt ? / R : À tous ceux qui l'adorent et qu'il aime en retour. / [dessin d'un bateau étiqueté S.S. Small World avec des personnages aux oreilles de souris] / Ex : Familles américaines apolitiques et sympathiques",
+    "3": "Q : Qu'est-ce que le Pays de Walt a à offrir ? / R : Tout ce qui est listé : / -La Foire Internationale / -Vieux Samouraï de l'Espace / -Le Domaine Public (marque en attente) / -[texte barré] / -Le Mexique / [dessin d'un crâne] /-et plus encore !",
+    "4": "Q : Qu'y a-t-il à manger au Pays de Walt ? / R : Le Churro hors de prix / -Rice Crispies au Miel / -Grand Soda / -Sourdough Trop Cool / -Chocolats / -Pizza / -Poêles à $8 -> taille réelle / -et comment oublier les GRENADES ! / [dessins de nourriture et un sac étiqueté MORT]",
+    "5": "Q : Mickey et Walt sont-ils des Dieux ? / R : malheureusement oui. / SALUT AU PRÉSIDENT SOURIS / [dessins de silhouettes de souris et d'un fantôme disant 'Sortez-moi d'ici !']",
+    "6": "Q : Qu'est-ce que la créativité ? / R : Chaos + L'Imprévisible + Cauchemars + Rêves éveillés = Paradis/Enfer = Vraie Créativité / (plus de variables peuvent être ajoutées) / [dessin d'un personnage angoissé avec des oreilles de souris]",
+    "7": "[dessin de Oncle Walt dans un cadre bordé avec un col, entouré de gribouillis décoratifs et de texte]\nCONTINUEZ D'AVANCER\nONCLE WALT\n- FIN DES SESSIONS\nversion, Violence, mystère, etc.",
+    "8": "TOUS LES LEMMINGS ONT ÉTÉ BRUTALEMENT MUTILÉS DANS LA FABRICATION DE CE ZINE.*\n[flèche pointant vers le bas vers le dessin d'un lemming décapité avec une auréole entouré de mouches]\nEST. 2024\n[logo encadré : JOLIS ARTISANATS]\n@theeddieartshow\n*Ne vous inquiétez pas, ils n'ont pas de sentiments !"
+   }
+  },
+  "de": {
+   "texts": {
+    "1": "THE UNCLE WALT SESSIONS [Zeichnung eines Schlosses und einer gekrönten Maus, die eine Zigarette raucht] / [Sprechblase] Für das, was ich im Disneyland gelernt habe. / von Eddie The Okay / NUR 1 $",
+    "2": "F: Für wen ist das Land von Walt? / A: Alle, die ihn anbeten & die er zurückliebt. / [Zeichnung eines Bootes mit der Aufschrift S.S. Small World und Figuren mit Mauseohren] / Bsp.: Unpolitische & freundliche US-amerikanische Familien",
+    "3": "F: Was hat das Land von Walt zu bieten? / A: Alles Folgende: / -Die Weltausstellung / -Alte Weltraum-Samurai / -Die Gemeinfreiheit (Markenschutz läuft) / -[durchgestrichener Text] / -Mexiko / [Zeichnung eines Totenkopfs] -& mehr!",
+    "4": "F: Was gibt es im Land von Walt zu essen? / A: Den überteuerten Churro / -Hunny Rice Crispies / -Riesen-Limo / -Super Coole Sauerteig / -Pralinen / -Pizza / -8-$-Pfannen -> Originalgröße / -& wer kann GRENADEN vergessen! / [Zeichnungen von Lebensmitteln und einer Tüte mit der Aufschrift GESTORBEN]",
+    "5": "F: Sind Mickey & Walt Götter? / A: leider ja. / HEIL DIR, VORSITZENDER MAUS / [Zeichnungen von Mausfiguren und einem Geist, der sagt: 'Holt mich hier raus!']",
+    "6": "F: Was ist Kreativität? / A: Chaos + Das Unvorhersehbare + Alpträume + Tagträume = Himmel/Hölle = Wahre Kreativität / (weitere Variablen können hinzugefügt werden) / [Zeichnung einer verzweifelten Figur mit Mauseohren]",
+    "7": "[Zeichnung von Onkel Walt in einem umrandeten Rahmen mit Kragen, umgeben von dekorativen Schnörkeln und Text]\nGEH WEITER VORWÄRTS\nONKEL WALT\n- ENDE DER SESSIONS\nVersion, Gewalt, Geheimnis usw.",
+    "8": "ALLE LEMMINGE WURDEN BEI DER ERSTELLUNG DIESES ZINES BRUTAL VERSTÜMMELT.*\n[Pfeil, der nach unten auf die Zeichnung eines enthaupteten Lemmings mit Heiligenschein zeigt, umgeben von Fliegen]\nGEGR. 2024\n[eingerahmtes Logo: LOVELY CRAFTS]\n@theeddieartshow\n*Keine Sorge, die haben keine Gefühle!"
+   }
+  },
+  "it": {
+   "texts": {
+    "1": "THE UNCLE WALT SESSIONS [disegno di un castello e di un topolino coronato che fuma una sigaretta] / [fumetto] Per quello che ho imparato a Disneyland. / di Eddie The Okay / SOLO 1 $",
+    "2": "D: Per chi è la Terra di Walt? / R: Tutti coloro che lo adorano e che lui ricambia con amore. / [disegno di una barca con la scritta S.S. Small World e figure con le orecchie da topo] / Es: Famiglie statunitensi apolitiche e amichevoli",
+    "3": "D: Cosa ha da offrire la Terra di Walt? / R: Tutto ciò che è elencato: / -L'Esposizione Universale / -Vecchi Samurai dello Spazio / -Il Pubblico Dominio (marchio in corso di registrazione) / -[testo barrato] / -Messaggio / [disegno di un teschio] - e altro!",
+    "4": "D: Cosa c'è da mangiare nella Terra di Walt? / R: Il Churro sovraprezzato / -Hunny Rice Crispies / -Bibitone / -Super Cool Sourdough / -Cioccolatini / -Pizza / -Padelle da 8 $ -> dimensioni reali / - e come dimenticare le GRANATE! / [disegni di cibo e di una borsa con la scritta MORTO]",
+    "5": "D: Mickey e Walt sono Dei? / R: purtroppo sì. / SALVE A TE, PRESIDENTE TOPO / [disegni di figure di topi e di un fantasma che dice 'Tiratemi fuori di qui!']",
+    "6": "D: Cos'è la creatività? / R: Caos + L'Imprevedibile + Incubi + Sogni ad occhi aperti = Paradiso/Inferno = Vera Creatività / (si possono aggiungere altre variabili) / [disegno di un personaggio disperato con le orecchie da topo]",
+    "7": "[disegno di Zio Walt all'interno di una cornice bordata con colletto, circondato da scarabocchi decorativi e testo]\nCONTINUA AD ANDARE AVANTI\nZIO WALT\n- FINE DELLE SESSIONI\nversione, violenza, mistero, ecc.",
+    "8": "TUTTI I LEMMING SONO STATI BRUTALMENTE MUTILATI DURANTE LA CREAZIONE DI QUESTO ZINE.*\n[freccia che punta verso il basso a un disegno di un lemming mozzato con aureola circondato da mosche]\nEST. 2024\n[logo racchiuso in un riquadro: LOVELY CRAFTS]\n@theeddieartshow\n*Non preoccupatevi, non hanno sentimenti!"
+   }
+  },
+  "ja": {
+   "texts": {
+    "1": "THE UNCLE WALT SESSIONS [お城と王冠をかぶりタバコを吸うネズミの絵] / [吹き出し] ディズニーランドで学んだことのために。 / エディ・ジ・オッケー著 / たったの $1",
+    "2": "Q: ウォルトの国は誰のためのもの？ / A: 彼を崇拝し、彼が愛し返す者すべて。 / [S.S.スモール・ワールドと書かれた船と耳がネズミの姿をした人物たちの絵] / 例：非政治的で友好的なアメリカの家族",
+    "3": "Q: ウォルトの国には何がある？ / A: 挙げられたすべて： / -万国博覧会 / -古い宇宙の侍 / -パブリックドメイン（商標出願中） / -[消されたテキスト] / -メキシコ / [ドクロの絵] -＆もっと多く！",
+    "4": "Q: ウォルトの国で何が食べられる？ / A: ぼったくりのチュロス / -ハニー・ライスクリスピー / -ビッグソーダ / -超クールなサワードウ / -チョコレート / -ピザ / -8ドルのスキレット -> 実寸大 / -そして手榴弾を忘れるな！ / [食べ物の絵と「DIED」と書かれた袋の絵]",
+    "5": "Q: ミッキーとウォルトは神様？ / A: 残念ながらそうだ。 / 鼠主席万歳 / [ネズミの姿をした人物たちと「ここから出してくれ！」と言っている幽霊の絵]",
+    "6": "Q: 創造性とは何か？ / A: 混沌 ＋ 予測不能 ＋ 悪夢 ＋ 白昼夢 ＝ 天国／地獄 ＝ 真の創造性 / （さらに変数を追加できます） / [ネズミの耳をつけた絶望しているキャラクターの絵]",
+    "7": "[装飾的な落書きとテキストに囲まれ、襟付きの枠線の中に入ったウォルトおじさんの絵]\n前進し続けろ\nウォルトおじさん\n- セッション終了\nバージョン、暴力、ミステリーなど。",
+    "8": "このジンの作成において、すべてのレミングが残虐に切断されました。* / [ハエに囲まれた、頭のない光輪をつけたレミングの絵を指す下向きの矢印] / 設立 2024年 / [ボックス化されたロゴ：ラブリー・クラフツ] / @theeddieartshow / *心配しないで、彼らに感情はないから！"
+   }
+  },
+  "zh": {
+   "texts": {
+    "1": "沃尔特叔叔特辑 [城堡和戴着王冠抽烟的老鼠的画] / [气泡框] 为了我在迪士尼乐园学到的东西。 / 埃迪·还行著 / 只要 1 美元",
+    "2": "问：沃尔特乐园是给谁开的？ / 答：所有崇拜他且被他爱的人。 / [画着一艘标有“小小世界号”且载有米老鼠耳朵人物的船] / 例如：超赞且友善的美国家庭",
+    "3": "问：沃尔特乐园能提供什么？ / 答：列出的所有东西： / -世界博览会 / -老派太空武士 / -公有领域（商标申请中） / -[划掉的文字] / -墨西哥 / [一个骷髅的画] -还有更多！",
+    "4": "问：沃尔特乐园有什么吃的？ / 答：贵得要死的吉事果 / -蜂蜜米饼 / -超大汽水 / -超级酷炫酸面包 / -巧克力 / -披萨 / -8美元平底锅 -> 实际大小 / -谁能忘得了手榴弹！ / [食物画作和一个标有“死”的袋子]",
+    "5": "问：米奇和沃尔特是神吗？ / 答：不幸的是，是的。 / 伟大领袖米老鼠万岁 / [画着米老鼠形象和一个说“放我出去！”的幽灵]",
+    "6": "问：什么是创造力？ / 答：混乱 + 不确定性 + 噩梦 + 白日梦 = 天堂/地狱 = 真正的创造力 / （可以添加更多变量） / [画着一个戴着米老鼠耳朵、神情痛苦的角色]",
+    "7": "[带边框的画框内画着沃尔特叔叔，戴着领子，周围有装饰性乱涂乱画和文字]\n继续前进\n沃尔特叔叔\n- 特辑结束\n版本，暴力，神秘等。",
+    "8": "制作本杂志时，所有旅鼠都受到了残忍的肢解。*\n[箭头指向一只被苍蝇包围的、断头且头上有光环的旅鼠的画]\n成立于 2024 年\n[带框徽标：可爱工艺]\n@theeddieartshow\n*别担心，它们没有感情！"
+   }
+  },
+  "ko": {
+   "texts": {
+    "1": "월트 삼촌 세션 [성 그림과 담배 피는 왕관 쓴 생쥐] / [말풍선] 디즈니랜드에서 배운 것들을 위해. / 괜찮은 에디 지음 / 단돈 1달러",
+    "2": "Q: 월트의 땅은 누구를 위한 것인가? / A: 그를 숭배하고 그가 사랑하는 모든 이들을 위해. / [S.S. 스몰 월드라고 적힌 배와 생쥐 귀를 한 인물들의 그림] / 예: 정치색 없고 친근한 미국 가족들",
+    "3": "Q: 월트의 땅에는 무엇이 있는가? / A: 여기에 나열된 모든 것: / -세계 박람회 / -늙은 우주 무사 / -퍼블릭 도메인 (상표 출원 중) / -[취소선 처리된 텍스트] / -멕시코 / [해골 그림] -그 외 등등!",
+    "4": "Q: 월트의 땅에서 뭘 먹을 수 있나? / A: 터무니없이 비싼 추러스 / -꿀 쌀과자 / -빅 소다 / -존나 쿨한 사워도우 / -초콜릿 / -피자 / -8달러짜리 무쇠팬 -> 실제 크기 / -그리고 수류탄을 잊을 수 없지! / [음식 그림들과 DIED라고 적힌 봉지]",
+    "5": "Q: 미키랑 월트가 신인가? / A: 유감스럽게도 그렇다. / 마우스 위원장 동지 만세 / [생쥐 인물들의 그림과 '나 좀 여기서 내보내줘!'라고 말하는 유령 그림]",
+    "6": "Q: 창의력이란 무엇인가? / A: 혼돈 + 예측 불가능성 + 악몽 + 백일몽 = 천국/지옥 = 진정한 창의력 / (변수는 더 추가될 수 있음) / [생쥐 귀를 달고 괴로워하는 캐릭터 그림]",
+    "7": "[테두리 안에 깃을 하고 있는 월트 삼촌 그림, 주변에 장식용 낙서와 텍스트]\n계속 전진하라\n월트 삼촌\n- 세션 끝\n버전, 폭력, 미스터리 등.",
+    "8": "이 진(zine)을 만드는 과정에서 모든 나밍들이 잔인하게 훼손되었습니다.*\n[파리 떼에 둘러싸인, 목이 잘리고 후광이 1있는 나밍의 그림을 가리키는 아래쪽 화살표]\n2024년 설립\n[박스 처리된 로고: 사랑스러운 공예품]\n@theeddieartshow\n*걱정마, 걔넨 감정이 없거든!"
+   }
+  },
+  "ar": {
+   "texts": {
+    "1": "جلسات العم والت [رسمة قلعة وفأر يرتدي تاجاً ويدخن سيجارة] / [فقاعة كلام] لأجل ما تعلمته في ديزني لاند. / بقلم إدي المزيون / فقط بـ 1 دولار",
+    "2": "س: لمن تكون أرض والت؟ / ج: لكل من يعبده ويحبهم بالمقابل. / [رسمة قارب مكتوب عليه S.S. Small World مع شخصيات بأذني فأر] / مثال: عائلات أمريكية ودودة وغير مسيسة",
+    "3": "س: ماذا تقدم أرض والت؟ / ج: كل ما هو مدرج: / -معرض العالم / -ساموراي الفضاء العجوز / -الملكية العامة (العلامة التجارية قيد التسجيل) / -[نص مشطوب] / -المكسيك / -[رسمة جمجمة] والمزيد!",
+    "4": "س: ماذا يوجد للأكل في أرض والت؟ / ج: تشوروز المبالغ في سعره / -رقائق أرز بالعسل / -صودا كبيرة / -خبز عجينة حامضة كول جداً / -شوكولاتة / -بيتزا / -مقالي بـ 8 دولارات -> الحجم الحقيقي / -ومن يمكنه أن ينسى القنابل اليدوية! / [رسومات لأطعمة وكيس مكتوب عليه موت]",
+    "5": "س: هل ميكي والت آلهة؟ / ج: لسوء الحظ نعم. / يحيا الرئيس الماوس / [رسومات لشخصيات فئران وشبح يقول 'أخرجوني من هنا!']",
+    "6": "س: ما هو الإبداع؟ / ج: الفوضى + ما لا يمكن التنبؤ به + الكوابيس + أحلام اليقظة = جنة/جحيم = الإبداع الحقيقي / (يمكن إضافه المزيد من المتغيرات) / [رسمة لشخصية منزعجة بأذني فأر]",
+    "7": "[رسمة للعم والت داخل إطار محدد مع ياقة، محاطة بخربشات تزينية ونصوص]\nاستمر في التقدم\nالعم والت\n- نهاية الجلسات\nنسخة، عنف، غموض، إلخ.",
+    "8": "تم تشويه جميع اللاموس بوحشية أثناء صناعة هذا الزين.*\n[سهم يشير لأسفل نحو رسمة لقارض ليمنج مقطوع الرأس وله هالة ومحاط بالذباب]\nتأسست 2024\n[شعار محاط بإطار: حرف جميلة]\n@theeddieartshow\n*لا تقلقوا، ليس لديهم مشاعر!"
+   }
+  }
+ },
+ "requests_used": 8,
+ "updated_at": "2026-12-27T01:17:48+00:00",
+ "flags": [],
+ "screen": {
+  "hate": {
+   "found": false,
+   "reason": ""
+  },
+  "right_wing": {
+   "found": false,
+   "reason": ""
+  }
+ },
+ "notes": {
+  "es": {
+   "description": "Un fanzine de cómic hecho a mano por Eddie the Okay que critica Disneyland con humor y caos.",
+   "about": "The Uncle Walt Sessions es un librito de cómics dibujado a mano creado por Eddie the Okay tras visitar Disneyland, con ilustraciones y comentarios hechos por uno mismo. Asociado con Lovely Crafts y establecido en 2024, el fanzine ofrece una mirada satírica a la experiencia del parque temático. Cuesta un dólar e invita a los lectores a piratear la obra."
+  },
+  "pt": {
+   "description": "Um fanzine de banda desenhada feito à mão por Eddie the Okay que critica a Disneyland com humor e caos.",
+   "about": "The Uncle Walt Sessions é um pequeno livro de banda desenhada desenhado à mão criado por Eddie the Okay após visitar a Disneyland, com arte DIY e comentários. Associado à Lovely Crafts e fundado em 2024, o fanzine oferece um olhar satírico sobre a experiência no parque temático. Custa um dólar e convida os leitores a piratear a obra."
+  },
+  "fr": {
+   "description": "Un fanzine de BD dessiné à main levée par Eddie the Okay qui critique Disneyland avec humour et chaos.",
+   "about": "The Uncle Walt Sessions est un petit livret de BD dessiné à la main créé par Eddie the Okay après une visite à Disneyland, avec des illustrations et des commentaires faits maison. Associé à Lovely Crafts et fondé en 2024, le fanzine offre un regard satirique sur l'expérience du parc d'attractions. Il coûte un dollar et invite les lecteurs à pirater l'œuvre."
+  },
+  "de": {
+   "description": "Ein handgezeichnetes Comic-Zine von Eddie the Okay, das Disneyland mit Humor und Chaos kritisiert.",
+   "about": "The Uncle Walt Sessions ist ein handgezeichnetes Comic-Heft, das von Eddie the Okay nach einem Besuch in Disneyland erstellt wurde, mit DIY-Grafiken und Kommentaren. Verbunden mit Lovely Crafts und gegründet im Jahr 2024, bietet das Zine einen satirischen Blick auf das Freizeitparkerlebnis. Es kostet einen Dollar und lädt die Leser ein, das Werk zu raubkopieren."
+  },
+  "it": {
+   "description": "Una fanzine a fumetti disegnata a mano da Eddie the Okay che critica Disneyland con umorismo e caos.",
+   "about": "The Uncle Walt Sessions è un opuscolo a fumetti disegnato a mano creato da Eddie the Okay dopo aver visitato Disneyland, con illustrazioni e commenti in stile fai-da-te. Associato a Lovely Crafts e fondato nel 2024, la fanzine offre uno sguardo satirico sull'esperienza del parco a tema. Costa un dollaro e invita i lettori a piratare l'opera."
+  },
+  "ja": {
+   "description": "エディ・ザ・オーケー（Eddie the Okay）による手描きコミックジンで、ユーモアとカオスをもってディズニーランドを批判しています。",
+   "about": "『ジ・アンクル・ウォルト・セッションズ（The Uncle Walt Sessions）』は、エディ・ザ・オーケーがディズニーランドを訪れた後に制作した手描きのコミック小冊子で、DIYのアートワークとコメントが特徴です。「ラブリー・クラフツ（Lovely Crafts）」に関連し、2024年に創刊されたこのジンは、テーマパーク体験への風刺的な視点を提供しています。価格は1ドルで、読者に作品を海賊版化するよう促しています。"
+  },
+  "zh": {
+   "description": "一本由 Eddie the Okay 手绘的漫画杂志，以幽默和混乱的方式批判迪士尼乐园。",
+   "about": "《The Uncle Walt Sessions》是 Eddie the Okay 在参观迪士尼乐园后创作的手绘漫画小册子，包含DIY插图和评论。该杂志与 Lovely Crafts 相关联，成立于 2024 年，以讽刺的视角展现了主题乐园的体验。售价一美元，并邀请读者盗版该作品。"
+  },
+  "ko": {
+   "description": "에디 더 오케이(Eddie the Okay)가 유머와 혼돈 속에서 디즈니랜드를 비평하는 손그림 만화 진.",
+   "about": "'The Uncle Walt Sessions'는 에디 더 오케이가 디즈니랜드를 방문한 후 제작한 손그림 만화 소책자로, DIY 아트워크와 논평을 담고 있습니다. Lovely Crafts와 연관되어 2024년에 창간된 이 진은 테마파크 경험에 대한 풍자적인 시선을 제공합니다. 가격은 1달러이며 독자들에게 작품을 해적판으로 만들라고 권합니다."
+  },
+  "ar": {
+   "description": "مجرلة كوميدية مرسومة باليد من قبل إيدي ذا أوكي تنتقد ديزني ل랜드 الفكاهة والفوضى.",
+   "about": "The Uncle Walt Sessions هي كتيب قصص مصورة مرسومة باليد أنشأها إيدي ذا أوكي بعد زيارة ديزني ل랜드، وتضم أعمالاً فنية وتعليقات اصنعها بنفسك. ترتبط المجلة بـ Lovely Crafts وتأسست في عام 2024، وتציر نظرة ساخرة على تجربة المتنزه الترفيهي. سعره دولار واحد ويدعو القراء قرصنة العمل."
+  }
+ }
+}
