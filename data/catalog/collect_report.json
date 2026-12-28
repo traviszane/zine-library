@@ -1,11 +1,11 @@
 {
-  "qualified": 2292,
+  "qualified": 2293,
   "rejected": 4311,
   "by_license": {
     "Public Domain Mark": 743,
     "CC BY-NC-SA 4.0": 481,
     "CC0 1.0 (public domain dedication)": 403,
-    "CC BY-NC 4.0": 224,
+    "CC BY-NC 4.0": 225,
     "CC BY-SA 4.0": 142,
     "CC BY-NC-SA 3.0": 82,
     "CC BY 4.0": 75,
@@ -17,7 +17,7 @@
     "CC BY-SA 2.5": 1
   },
   "by_country": {
-    "(unknown)": 2192,
+    "(unknown)": 2193,
     "Argentina": 79,
     "Indonesia": 10,
     "United States": 5,
@@ -32,7 +32,7 @@
     "Spanish": 369,
     "(unknown)": 351,
     "Indonesian": 142,
-    "Italian": 67,
+    "Italian": 68,
     "German": 54,
     "Catalan": 54,
     "Portuguese": 43,
@@ -276,9 +276,8 @@
     "excluded collection": 2
   },
   "this_run": {
-    "rejected: NoDerivatives license": 2,
-    "rejected: page count 119 outside 4-80": 3
+    "accepted": 1
   },
-  "ia_requests_this_run": 28,
-  "generated_at": "2026-12-27T18:30:19+00:00"
+  "ia_requests_this_run": 27,
+  "generated_at": "2026-12-28T01:42:14+00:00"
 }
