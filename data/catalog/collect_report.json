@@ -1,6 +1,6 @@
 {
   "qualified": 2293,
-  "rejected": 4311,
+  "rejected": 4312,
   "by_license": {
     "Public Domain Mark": 743,
     "CC BY-NC-SA 4.0": 481,
@@ -268,7 +268,7 @@
   ],
   "rejection_reasons": {
     "NoDerivatives license": 3432,
-    "page count outside 4-80": 570,
+    "page count outside 4-80": 571,
     "no IIIF manifest": 219,
     "non-zine term": 49,
     "unknown Creative Commons license type": 34,
@@ -276,8 +276,8 @@
     "excluded collection": 2
   },
   "this_run": {
-    "accepted": 1
+    "rejected: page count 2 outside 4-80": 1
   },
-  "ia_requests_this_run": 27,
-  "generated_at": "2026-12-28T01:42:14+00:00"
+  "ia_requests_this_run": 26,
+  "generated_at": "2026-12-28T23:22:53+00:00"
 }
