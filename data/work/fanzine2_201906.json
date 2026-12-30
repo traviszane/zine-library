@@ -1,0 +1,426 @@
+{
+ "id": "fanzine2_201906",
+ "status": "failed",
+ "started_at": "2026-12-30T02:39:47+00:00",
+ "entry": {
+  "id": "fanzine2_201906",
+  "title": "A Las Cosas Por Su Nombre Vol 2",
+  "maker": "Manyjunkie",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "es",
+  "language_raw": "spa",
+  "year": "2015",
+  "date_raw": "2015-01-01T00:00:00Z",
+  "license": {
+   "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "code": "by-nc",
+   "name": "CC BY-NC 4.0",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/fanzine2_201906",
+  "manifest_url": "https://iiif.archive.org/iiif/3/fanzine2_201906/manifest.json",
+  "page_count": 18,
+  "subjects": [
+   "fanzine",
+   "a las cosas por su nombre"
+  ],
+  "collections": [
+   "zines_inbox",
+   "zines"
+  ],
+  "description_raw": "segunda edición del fanzine a las cosas por su nombre",
+  "flags": [],
+  "collected_at": "2026-12-02T11:50:16+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/fanzine2_201906%2FA-Las-Cosas-Por-Su-Nombre-Vol-2_jp2.zip%2FA-Las-Cosas-Por-Su-Nombre-Vol-2_jp2%2FA-Las-Cosas-Por-Su-Nombre-Vol-2_0000.jp2",
+   "width": 5100,
+   "height": 6601
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/fanzine2_201906%2FA-Las-Cosas-Por-Su-Nombre-Vol-2_jp2.zip%2FA-Las-Cosas-Por-Su-Nombre-Vol-2_jp2%2FA-Las-Cosas-Por-Su-Nombre-Vol-2_0001.jp2",
+   "width": 5100,
+   "height": 6601
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/fanzine2_201906%2FA-Las-Cosas-Por-Su-Nombre-Vol-2_jp2.zip%2FA-Las-Cosas-Por-Su-Nombre-Vol-2_jp2%2FA-Las-Cosas-Por-Su-Nombre-Vol-2_0002.jp2",
+   "width": 5100,
+   "height": 6601
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/fanzine2_201906%2FA-Las-Cosas-Por-Su-Nombre-Vol-2_jp2.zip%2FA-Las-Cosas-Por-Su-Nombre-Vol-2_jp2%2FA-Las-Cosas-Por-Su-Nombre-Vol-2_0003.jp2",
+   "width": 5100,
+   "height": 6601
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/fanzine2_201906%2FA-Las-Cosas-Por-Su-Nombre-Vol-2_jp2.zip%2FA-Las-Cosas-Por-Su-Nombre-Vol-2_jp2%2FA-Las-Cosas-Por-Su-Nombre-Vol-2_0004.jp2",
+   "width": 5100,
+   "height": 6601
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/fanzine2_201906%2FA-Las-Cosas-Por-Su-Nombre-Vol-2_jp2.zip%2FA-Las-Cosas-Por-Su-Nombre-Vol-2_jp2%2FA-Las-Cosas-Por-Su-Nombre-Vol-2_0005.jp2",
+   "width": 5100,
+   "height": 6601
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/fanzine2_201906%2FA-Las-Cosas-Por-Su-Nombre-Vol-2_jp2.zip%2FA-Las-Cosas-Por-Su-Nombre-Vol-2_jp2%2FA-Las-Cosas-Por-Su-Nombre-Vol-2_0006.jp2",
+   "width": 5100,
+   "height": 6601
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/fanzine2_201906%2FA-Las-Cosas-Por-Su-Nombre-Vol-2_jp2.zip%2FA-Las-Cosas-Por-Su-Nombre-Vol-2_jp2%2FA-Las-Cosas-Por-Su-Nombre-Vol-2_0007.jp2",
+   "width": 5100,
+   "height": 6601
+  },
+  {
+   "n": 9,
+   "label": "8",
+   "image": "https://iiif.archive.org/image/iiif/3/fanzine2_201906%2FA-Las-Cosas-Por-Su-Nombre-Vol-2_jp2.zip%2FA-Las-Cosas-Por-Su-Nombre-Vol-2_jp2%2FA-Las-Cosas-Por-Su-Nombre-Vol-2_0008.jp2",
+   "width": 5100,
+   "height": 6601
+  },
+  {
+   "n": 10,
+   "label": "9",
+   "image": "https://iiif.archive.org/image/iiif/3/fanzine2_201906%2FA-Las-Cosas-Por-Su-Nombre-Vol-2_jp2.zip%2FA-Las-Cosas-Por-Su-Nombre-Vol-2_jp2%2FA-Las-Cosas-Por-Su-Nombre-Vol-2_0009.jp2",
+   "width": 5100,
+   "height": 6601
+  },
+  {
+   "n": 11,
+   "label": "10",
+   "image": "https://iiif.archive.org/image/iiif/3/fanzine2_201906%2FA-Las-Cosas-Por-Su-Nombre-Vol-2_jp2.zip%2FA-Las-Cosas-Por-Su-Nombre-Vol-2_jp2%2FA-Las-Cosas-Por-Su-Nombre-Vol-2_0010.jp2",
+   "width": 5100,
+   "height": 6601
+  },
+  {
+   "n": 12,
+   "label": "11",
+   "image": "https://iiif.archive.org/image/iiif/3/fanzine2_201906%2FA-Las-Cosas-Por-Su-Nombre-Vol-2_jp2.zip%2FA-Las-Cosas-Por-Su-Nombre-Vol-2_jp2%2FA-Las-Cosas-Por-Su-Nombre-Vol-2_0011.jp2",
+   "width": 5100,
+   "height": 6601
+  },
+  {
+   "n": 13,
+   "label": "12",
+   "image": "https://iiif.archive.org/image/iiif/3/fanzine2_201906%2FA-Las-Cosas-Por-Su-Nombre-Vol-2_jp2.zip%2FA-Las-Cosas-Por-Su-Nombre-Vol-2_jp2%2FA-Las-Cosas-Por-Su-Nombre-Vol-2_0012.jp2",
+   "width": 5100,
+   "height": 6601
+  },
+  {
+   "n": 14,
+   "label": "13",
+   "image": "https://iiif.archive.org/image/iiif/3/fanzine2_201906%2FA-Las-Cosas-Por-Su-Nombre-Vol-2_jp2.zip%2FA-Las-Cosas-Por-Su-Nombre-Vol-2_jp2%2FA-Las-Cosas-Por-Su-Nombre-Vol-2_0013.jp2",
+   "width": 5100,
+   "height": 6601
+  },
+  {
+   "n": 15,
+   "label": "14",
+   "image": "https://iiif.archive.org/image/iiif/3/fanzine2_201906%2FA-Las-Cosas-Por-Su-Nombre-Vol-2_jp2.zip%2FA-Las-Cosas-Por-Su-Nombre-Vol-2_jp2%2FA-Las-Cosas-Por-Su-Nombre-Vol-2_0014.jp2",
+   "width": 5100,
+   "height": 6601
+  },
+  {
+   "n": 16,
+   "label": "15",
+   "image": "https://iiif.archive.org/image/iiif/3/fanzine2_201906%2FA-Las-Cosas-Por-Su-Nombre-Vol-2_jp2.zip%2FA-Las-Cosas-Por-Su-Nombre-Vol-2_jp2%2FA-Las-Cosas-Por-Su-Nombre-Vol-2_0015.jp2",
+   "width": 5100,
+   "height": 6601
+  },
+  {
+   "n": 17,
+   "label": "16",
+   "image": "https://iiif.archive.org/image/iiif/3/fanzine2_201906%2FA-Las-Cosas-Por-Su-Nombre-Vol-2_jp2.zip%2FA-Las-Cosas-Por-Su-Nombre-Vol-2_jp2%2FA-Las-Cosas-Por-Su-Nombre-Vol-2_0016.jp2",
+   "width": 5100,
+   "height": 6601
+  },
+  {
+   "n": 18,
+   "label": "17",
+   "image": "https://iiif.archive.org/image/iiif/3/fanzine2_201906%2FA-Las-Cosas-Por-Su-Nombre-Vol-2_jp2.zip%2FA-Las-Cosas-Por-Su-Nombre-Vol-2_jp2%2FA-Las-Cosas-Por-Su-Nombre-Vol-2_0017.jp2",
+   "width": 5100,
+   "height": 6601
+  }
+ ],
+ "batches": {
+  "0": {
+   "language": "es",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is a self-published political fanzine with independent commentary, low-fi aesthetics, and DIY distribution."
+   },
+   "topics": [
+    "Politics & DIY",
+    "Food & Culture"
+   ],
+   "vibes": [
+    "angry",
+    "urgent",
+    "defiant"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "2015",
+    "evidence": [
+     "metadata: 'year': '2015'"
+    ]
+   },
+   "facts": [
+    "Page 1: The zine is titled 'A Las Cosas Por Su Nombre' Number 02 and costs $20.",
+    "Page 1: Includes a DVD.",
+    "Page 2: The editorial notes that the DVD included is the documentary 'De la servidumbre moderna'.",
+    "Page 5: Written by Manyjunkie."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": "None"
+   },
+   "texts": {
+    "1": "[drawing of a pig pushing a shopping cart] A las cosas por su nombre!! Numero 02 costo: $20 DEVALUADOS INCLUYE DVD ¿PORKE LA GENTE DEBE SER VEGETARIANA? Organización social en el anarquismo DE 100 A 200 AÑOS DE MENTIRAS Y REPRESION = BIENVENIDO AL BICENTENARIO Y MUCHO MAS... [attribution] Andy Singer",
+    "2": "NOTA EDITORIAL POR FIN DESPUES DE MUCHO TIEMPO SALE EL SEGUNDO NUMERO DE \"...A LAS COSAS POR SU NOMBRE!!! EN ESTE NÚMERO INCLUIMOS UN DVD DE REGALO, CON EL DOCUMENTAL \"DE LA SERVIDUMBRE MODERNA\", DEL CUAL AGRADECEMOS A SUS CREADORES LA DISPOSICION DE DESCARGA LIBRE, EN SOLIDARIDAD A TAN BUEN TRABAJO LO HEMOS ESTADO DISTRIBUYENDO Y PROYECTANDO DE MODO GRATUITO. ANTE LA ERA SOCIAL QUE VIVIMOS, DONDE LOS MEDIOS DE COMUNICACIÓN Y LA POBLACION OPTAN POR LA IMBECILIDAD Y LA INCULTURA, NI HABLAR DE LOS MODELOS A SEGUIR Y LOS PATRONES DE CONDUCTA Y ESTETICA IMPLANTADOS POR EL SISTEMA MERCANTIL A JOVENES Y NIÑOS, QUE EN CIERTA FORMA SON LAS ESPONJAS DE ESTE GRAN VERTEDERO DE PORQUERIA QUE ES LA TELEVISION, A LA CUAL TENEMOS UNA FIRME CAMPAÑA DE OPOSICION. TANTA PORQUERIA EN LOS MEDIOS OFICIALES DE CONFUSION NOS HACEN RETOMAR LA PLUMA Y NO CLAUDICAR EN DIFUNDIR UN POCO DE INFORMACION Y DE CULTURA, A CADA LECTOR ESPERAMOS DEJARLE ALGO POSITIVO Y EN BIEN A SU INTELECTO DEJAMOS HABLAR AL SANTO: [meme image: man in mask holding a stick] Lee un Libro o ¡Te Madreo!",
+    "3": "ORGANIZACIÓN SOCIAL EN EL ANARQUISMO HACE YA DOS NÚMEROS ATRÁS QUE ESCRIBI UN TEMA SOBRE LO QUE ES EL ANARQUISMO Y EL CONCEPTO ERRÓNEO QUE SE MANEJA EN LOS MEDIOS DE COMUNICACIÓN, MUCHO SE HABLA SOBRE EL TEMA Y \"TODOS SOMOS ANARQUISTAS\", LA MAYORÍA DE LA \"ENTE QUE CONOZCO QUE ESTA INICIÁNDOSE EN ESTE CAMINO CARECE DE UNA IDEA, O TIENE UNA IDEA TOTALMENTE CONTRARIA AL MODO DE ORGANIZACIÓN PROPUESTA POR ACTIVISTAS ANARQUISTAS A LO LARGO DE LA HISTORIA, POR OTRO LADO LA FALTA DE TEXTOS ANARQUISTAS ES ENORME EN LOS MEDIOS IMPRESOS LOCALES Y LA CAMPAÑA DE DESINFORMACIÓN EMPRENDIDA SOBRE EL TEMA TAMBIÉN LO DIFICULTA UN POCO PARA AQUEL INICIADO EN EL CONCEPTO ANARQUISTA DEL MOVIMIENTO LIBERTARIO. [drawing of an anarchist flag] POR OTRO LADO NO HAY IDEA O LEY QUE DIGA A QUE DEBE DE HACERSE COMO DICEN LOS TEXTOS, SIMPLEMENTE SON LOS IDEALISTAS QUE MAS CLARAMENTE HAN ESCRITO LOS CONCEPTOS Y LA FORMA DE ORGANIZACIÓN DEL ANARQUISMO. ENTRE LOS ESCRITORES MAS DESTACADOS TE RECOMENDARÍA A ERRICO MALATESTA, PIOTR PROKOTKIN, MIJAIL BAKUNIN, RICAERDO FLORES MAGON, ETC... PARA EMPEZAR, MUCHO SE DICE SOBRE QUE SI EL ANARQUISMO LLEGA A TODO VAYA SER CAOS Y ROBOS, COSA MUY FALSA, EL ANARQUISMO PROPONE QUE LA PROPIEDAD PRIVADA DEBE DE ABOLIRSE, ASI TODO BIEN MATERIAL ES UN BIEN COMUNITARIO Y DEBE SER USADO SIN DISTINCIÓN PARA SATISFACER ESAS NECESIDADES, EL OBJETIVO NO ES VER LA VIVIENDA O LOS MEDIOS DE PRODUCCIÓN COMO UN BIEN PRIVATIVO QUE ENRIQUEZCAN A UNOS CUANTOS, SINO QUE REALMENTE DEN LA FUNCIÓN PARA LA QUE FUE CREADO, PARA DAR UN SERVICIO Y CREAR SOLUCIONES A LOS PROBLEMAS DE LA SOCIEDAD, COSA QUE CON LA PROPIEDAD PRIVADA SOLO ES UNA ILUSIÓN CASI IMPOSIBLE DE ALCANZAR PARA GRAN PARTE DE LA POBLACIÓN MUNDIAL.",
+    "4": "AHORA, TAMBIÉN EL QUE HALLA TASA GENTE VIVIENDO EN LA CALLE NO ES POR FALTA DE VIVIENDA, ES POR EL USO CAPITALISTA QUE SE LE DA AL SUELO Y ASI ESTE ES PRIVATIVO HASTA SER REDITUABLE PARA EL DUEÑO, PERMITIENDO ASI QUE HAYA TANTOS EDIFICIOS Y CASAS ABANDONADAS, LO MISMO SUCEDE CON LOS CENTROS DE TRABAJO, HAY MUCHOS LOCALES Y FABRICAS ABANDONADAS QUE PODRÍAN SER UTILIZADOS COMO CENTROS SOCIALES OCUPADOS (SCO) QUE SE ENCARGUEN DE DIFUNDIR LIBREMENTE MATERIAL CULTURAL O SE AUTOGESTIONEN COOPERATIVAS ANARQUISTAS ENTRE LOS TRABAJADORES. OTRA DE LOS TABÚS QUE POSEE MUCHA GENTE QUE SE DICE ANARQUISTA ES EL CREER QUE EL TRABAJO SE ACABARÍA Y QUE NADIE QUERRIA TRABAJAR, LO CIERTO ES QUE NECESITAMOS TRABAJAR PARA SATISFACER NUESTRAS NECESIDADES, EL ANARQUISMO SE BASA EN EL TRABAJO ORGANIZADO POR LOS TRABAJADORES Y EL APOYO MUTUO ENTRE ESTOS, LA ORGANIZACIÓN SE DA POR COOPERATIVAS DONDE LAS DESICIONES IMPORTANTES SE RESUELVEN MEDIANTE ASAMBLEA A PUERTAS ABIERTAS PARA PERMITIR LA PARTICIPACION DEL TRABAJADOR Y ASI PODER DAR A CONOCER SUS NECESIDADES LABORALES, TAMBIEN SE PROPONE PUESTOS ROTATIVOS PARA SALIR DEL SISTEMA TRADICIONAL DE ESTANCAMIENTO Y FRUSTRACION PERSONAL QUE DEJA UN SOLO PUESTO DE POR VIDA, ASI PERMITIMOS AL TRABAJADOR CONOCER EL SISTEMA DE PRODUCCION COMPLETO Y SE INTEREZA EN LO QUE HACE. OTRA VENTAJA ES LA LIBERTAD DE ELECCION DE OFICIO EL CUAL PERMITE DISMINUIR EL CRIMEN YA QUE CADA QUIEN PUEDE DEDICARSE A LO QUE MAS LE GUSTE. AHORA EN LO SOCIAL EL ANARQUISMO PROPONE LA ABOLICION DEL ESTADO Y LAS JERARQUIAS SOCIALES, BASADO EN LA INUTILIDAD DE LOS GOBIERNOS PARA RESOLVER LOS PROBLEMAS DE LOS PUEBLOS, ASI COMO LA COMPLICIDAD DE LOS GOBIERNOS CON BANQUEROS Y EMPRESARIOS PARA OBSTACULIZAR EL AVANCE DE LA SOCIEDAD HAN PERMITIDO MAYORES INJUSTICIAS QUE LAS QUE DICEN RESOLVER. EL ANARQUISMO CONSIDERA QUE LOS CIUDADANOS SON LOS UNICOS CAPACEZ DE RESOLVER SUS PROBLEMAS MEDIANTE LA ASAMBLEA COMUNITARIA Y DE ORGANIZACIÓN ESPORADICA. LA PROPUESTA DE EDUCACION TAMBIEN ES REVOLUCIONARIA YA QUE SE PROPONE QUE LA EDUCACION DEBE DE SER CIENTIFICA Y TOTALMENTE DESVINCULADA DE DOGMAS RELIGIOSOS. EN LO RELIGIOSO EL ANARQUISMO EN UN INICIO SE OPONIA A LA CREENCIA DE LA EXISTENCIA TEOLOGICA, LO CIERTO ES QUE LA OPOSICION SURGE HACIA LAS INSTITUCIONES RELIGIOSAS, ESTO DEVIDO A QUE DICHAS IGLESIAS SIEMPRE HAN TENIDO EL OBJETIVO DE CONTROLAR A LAS MASAS PARA SU SOMETIMIENTO. ESTO",
+    "5": "CON LA BASE DE QUE LOS PRINCIPIOS ANARQUISTAS DEBEN SER REGIDOS POR LA CIENCIA Y NO POR LA SUPERSTICION POPULAR. HOY EN DIA CON EL NACIMIENTO DE LA PARAPSICOLOGIA COMO CIENCIA Y LA EVIDENCIA DE FENOMENOS PARANORMALES SE HA ABIERTO UN POCO A CONTEMPLAR ESTE CONCEPTO DE LA VIDA ESPIRITUAL, OTRO DE LOS PUNTEROS DEL IDEAL ANARQUISTA ES EL ESPIRITU RENOVADOR DE LAS IDEAS Y LA ORGANIZACIÓN DE ACUERDO A LAS NECESIDADES DE CADA EPOCA, AVANCES CIENTIFICOS Y TIPO DE PROBLEMATICAS SOCIALES, POR LO TANTO SI LA CIENCIA HA ENCONTRADO CAMINOS PARA ESTUDIAR EL AMBITO DE LA ENERGIA ESPIRITUAL SERIA MUY CONTRADICTORIO DECIRSE ANARQUISTA Y NEGAR LA EVIDENCIA PARANORMAL COMO UN FENOMENO DE PSICOSIS COLECTIVA, SOLO QUE LOS INSTITUTOS DE MEDICION (MAQUINAS) TAMBIEN PUEDAN SUGESTIONARSE HASTA TENER UNA PSICOSIS (COMENTARIO SARCASTICO PARA LOS ESCEPTICOS). ESTO NO QUIERE DECIR QUE SE DEBA CREER EN LA TEOLOGIA, SOMOS ENERGIA Y HAY MUCHA ENERGIA QUE DESCONOCEMOS, ASI QUE LO MEJOR ES TENER UNA MENTALIDAD ABIERTA O AGNÓSTICA, PERO ESTO ES ALGO MUY INDIVIDUAL Y RESPETABLE. BUENO ESTA ES UNA LIGERA EMBARRADA DEL TIPO DE ORGANIZACIÓN SOCIAL PROPUESTA POR LOS ANARQUISTAS, LES DEJO UN ESCRITO DE PEDRO KROPOTKIN SOBRE \"EL COMUNISMO ANARQUISTA\" DONDE EXPLICA MAS DETALLADO ESTE TEMA, PUEDES LEERLO MAS ADELANTE EN ESTA PUBLICACION. REDACTADO POR: MANYJUNKIE \"DE 100 A 200 AÑOS DE MENTIRAS Y REPRESIÓN\"",
+    "6": "[drawing of an eagle fighting a snake] Durante varios años hemos sido engañados y manipulados ¿cosa nueva? ¡no!, definitivamente la educación en México es de lo peor y para colmo nos inculcan un sentido patriótico basado en mentiras ¿será algún complejo de inferioridad en base a las tradiciones estadounidenses?, la cual está plagada de \"heroísmos\" y México queriendo no quedar al margen ha tratado de crear ese tipo de identidad en los mexicanos. Bueno para no seguir con más cosas vamos al punto; les comentaba que durante años en México los ciudadanos hemos sido engañados y manipulados ya que tenemos una gloriosa independencia mexicana y una no menospreciada revolución mexicana (¿?), realmente no encuentro en esta actual sociedad que algo de ello se haya cumplido ya que en cualquiera de las dos se luchó para realizar la \"libertad de México\" del dominio extranjero, y... ¿realmente alcanzamos esa libertad de la que tanto presumen nuestros seudo gobernantes? Lo explicare en los siguientes puntos:"
+   }
+  },
+  "1": {
+   "language": "es",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is a self-published DIY fanzine focusing on punk history, anarchism, and social critique."
+   },
+   "topics": [
+    "Music & Punk",
+    "Politics & DIY"
+   ],
+   "vibes": [
+    "urgent",
+    "angry",
+    "defiant"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "movimiento anarco punk",
+    "city": "",
+    "country": "",
+    "year": "2015",
+    "evidence": [
+     "page 9: 'Redactado Por: Manson'",
+     "page 9: 'movimiento anarco punk'",
+     "metadata: year 2015"
+    ]
+   },
+   "facts": [
+    "Page 9 states the text was written by Manson.",
+    "Page 9 mentions the 'movimiento anarco punk'.",
+    "Page 10 mentions the origins of punk rock in the 1970s and hardcore in the 1980s.",
+    "Page 11 cites historian Richard Cross's text 'Los hippies ahora visten de negro (Crass y el movimiento anarco-punk, 1977-1984)'."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "7": "1) La intervención de la economía extranjera en México: La cual hasta la fecha se sigue dando y con la misma multitud de compañías explotando a los obreros mexicanos, con largas jornadas de trabajo y para colmo con una mano de obra mal pagada, pero ¡claro!, los mexicanos ya engañados creen que por trabajar para una empresa trasnacional ganan bien y hasta para colmo ven a los demás civiles de arriba hacia abajo como si fueran mejores; solo dire que no son mejores, que solo son mediocres a los cuales bi9gen les vendieron la idea. [collage: title THE REVOLUTION WILL NOT BE TELEVISED]\n2) Hablando de un cambio ideológico, cultural y social: ¿Qué se supone tendría que ser la revolución?, veamos el significado de la palabra:\nRevolución: Es el cambio o transformación radical y profunda respecto al pasado inmediato. Se puede producir en varios ámbitos al mismo tiempo, tales como económicos, culturales, religiosos, políticos, sociales, militares, etc. Los cambios revolucionarios, además de radicales y profundos, y sobre todo traer consecuencias trascendentales, han de percibirse como súbitos y violentos, como una ruptura del orden establecido o una discontinuidad evidente con el estado anterior de las cosas, que afecte de forma decisiva a las estructuras. Si no es así, debería hablarse mejor de una evolución, de",
+    "8": "una transición o de una crisis. Si lo que falta es su carácter trascendental, debería hablarse mejor de una revuelta. Las revoluciones son consecuencia de procesos históricos y de construcciones colectivas, para que una revolución exista es necesario que haya una nueva unión de intereses frente a una vieja unión de estos.\nNos basaremos un poco a nuestra historia (bueno lo que nos enseñaron), la cual fue iniciada por los burgueses de esos tiempos (diremos a su máximo representante \"Madero\") y los cuales convencieron a campesinos (desesperados por la situación que vivían en esos tiempo) que les brindarían tierras y una libertad que costo muy cara y que poco a poco se fue perdiendo (en balde la sangre derramada de la gente). Finalmente alcanzados los intereses de los burgueses quicieron frenarla lucha armada diciendo a Zapata y Villa que finalmente se había derrocado a Díaz, pero como Zapata y Villa realmente luchaban por sus ideales continuaron la lucha, desafortunadamente ya todos conocemos el trágico fin de estos dos mártires. Para no hacerlo largo la serie de traiciones que se dieron dentro del mismo nuevo gobierno (hablando de asesinatos) con ello al final de cuentas que los derrocados retomaron el poder, pero a lo largo de los años la historia ha sido modificada con la finalidad de tapar la cruda realidad, así que tú solo razona, investiga y crea tu propio criterio. Así que ¿cuál revolución?, la verdadera revolución e",
+    "9": "independencia se lograra cuando tú y todos los demás se creen criterios; cimienten sus ideologías luchuen por ellas. [collage: text TUCK]\nDesafortunadamente al pueblo lo tienen sumido en la ignorancia, tanto que hoy en día miles ó mejor dicho millones de personas quieren digerir la información atravez del televisor o la radio (los cuales son elementos del sistema para mantenernos sumidos en la ignorancia y no actuemos), decídete, abre tu mente y reacciona, aún estamos a tiempo de lograr un cambio. Investiga, lee, aprende y lucha, ya no te sumas en la Tv o la radio que no te enseñan y si tienes Pc enséñate a usarla y no solo para que estés pegado al Messenger (aprende que realmente el internet es un mundo enorme de información que desafortunadamente los gobiernos están luchando por manipularlo y no poder tener acceso a toda la información).\nRedactado Por: Manson\nmovimiento anarco punk",
+    "10": "ES SABIDO QUE EL BOOM DE LA MUSICA PUNK TOMA SU FUERZA A MEDIADOS DE LA DECADA DE LOS 70´S DEL SIGLO XX , DESPUES AL PERDER EL SENTIDO COMERCIAL QUE ALCANZARIA EL PUNK TOMARIA NUEVOS RUMBOS HACIA UNA IDENTIDAD MAS RADICAL.\nEN BUENA FORMA LA INFLUENCIA DE LAS BANDAS DE PUNK ROCK LLEVARIAN A LA JUVENTUD A TOMAR BANDERAS MAS RADICALES, EN UN PRINCIPIO EL PUNK TRAIA SOLO LA PROPUESTA DESTROY, SE MENCIONABA LA ANARQUIA O EL NAZISMO PARA ASUSTAR A LAS ABUELAS DE LA POST GUERRA EN UN AFAN DE RUPTURA DE LA JUVENTUD HACIA LO ESTABLECIDO CUANDO REALMENTE NO HABIA BANDERAS, SOLO ERA LA BUSQUEDA DE LA IDENTIDAD Y PASAR UN BUEN RATO CON LOS AMIGOS DEL BARRIO. DIGAMOS QUE DESPUES DE LA GIRA QUE LOS RAMONES HARIAN POR U.S.A INFLUIRIA BASTANTE EN LA FORMACION DE MAS BANDAS A LO LARGO DEL TERRITORIO ESTADOUNIDENSE, SALDRIAN BANDAS COMO THE CLASH QUE SE SOLIDARISABAN CON MOVIMIENTOS OBREROS (PERO SE VENDIAN A LAS GRANDES DISQUERAS), EN INGLATERRA TAMBIEN LOS SEX PITOLS USARIAN LA PALABRA ANARQUIA EN LA CANCION ANARCHY IN U.K (AUNQUE NUNCA FUERON ACTIVISTAS ANARQUISTAS), UNA INFINIDAD DE BANDAS DE PUNK ROCKCOMOTheDamned, TheBuzzcocks, Slaughter and theDogs, X-RaysPex and TheRaincoats TRAIAN LETRAS QUE ROMPIAN CON LOS DOGMAS SOCIALES.\nPERO NO ES SINO HASTA LOS 80´S CUANDO CON EL NACIMIENTO DEL HARD CORE SE EMPEZO A RADICALIZAR EL MOVIMIENTO, BANDAS COMO THE CRASS CRITICARIAN A LAS BANDAS QUE SE DECIAN RADICALES Y SE HABIAN VENDIDO A LAS DISQUERAS CALLENDO AL MISMO NIVEL QUE UN PRODUCTO MAS PARA VENDER, EL MOVIMIENTO DE WASHINGTON D.C Y NUEVA YORK SERIAN DE LOS MAS FUERTES Y CON MAS PROPUESTA, MINOR TREATH SERIA LA PRIMER BANDA QUE LLEVARIA LA PROPUESTA STRAIGHT EDGE , ESTE MOVIMIENTO TRAE LA PROPUESTA DE NO CONSUMIR TOXINAS (ALCOHOL, DROGA Y CARNE) Y DE DECIR QUE NO A TODO LO QUE EL SISTEMA OFRECE PARA ATONTAR A LA POBLACION , ASI MUCHAS BANDAS SEGUIRIAN EL EJEMPLO DE THE CRASS AL EMPEZAR HA HACER SUS PROPIAS PRODUCCIONES SIN DEPENDER DE LOS GRANDES EMPRESARIOS y otras seguirían vendiéndose",
+    "11": "como hasta hoy en dia Green day o theoffspring entre otras bandas que son meras simulaciones de lo que hoy en dia es el movimiento anarco punk, grandes bandas de hardcore de los 80 serianthebadbrains, minortreath, agnosticfront, circlejerk, d.oa. etc\nEs a finales de los 70 (1977) cuando el movimiento punk empieza a perder fuerza, como menciona el historiador británico Richard Cross en su texto “LOS HIPPIES AHORA VISTEN DE NEGRO (CRASS Y EL MOVIMIENTO ANARCO-PUNK, 1977-1984)”\n...en retrospectiva, la esencia punk de total rechazo a una sociedad “recta” (si no esta contextualizada) parece efímera. A finales de 1977 la integridad de la crítica punk parecía desmoronarse rápidamente. Lo que había nacido como un asalto cultural y musical sin concesiones en un statu quo clasificado, había caído en los procesos de “incorporación” y “mercantilización”. Las bandas punks que antes denunciaban a lasgrandes empresas, ahora eran parte de firmar contratos lucrativos con enormes sellos discográficos, deseosos de empaquetar y promover sus mensajes de rebeldía. Minoristas especializados comienzan a imitar el estilo punk experimentando con la moda y los adornos comenzando a comercializar nuevas líneas de “ropa punk”standardizadas. El punk rock no es negociable pero la hostilidad hacia el mercado y el mainstream parecían estar derrumbándose. Fue, en palabras deun observador cínico “comprado, limpiado, y sobrealimentado” para convertirse en “sólo otro producto barato para la cabeza del consumidor”. Sin embargo, al mismo tiempo que el punk parecía estar perdiendo su forma, Surgió una corriente dentro del movimiento que se declara comprometida con la persecución de los ideales punk y decidida a redescubrir lo que consideraba la intención auténtica y original del punk.",
+    "12": "La historia del nacimiento del punk rock en Gran Bretaña y en los EE.UU. está siendo investigada en cada detalle por la historiografía de esta “nueva ola” de la música, la moda, el arte y la cultura –que, junto con las biografías individuales, ofrece información de las diferentes subculturas dentro del punk, y del desarrollo de las escenas locales. Sin embargo, a pesar de la proliferación de esos estudios en los últimos años, la historia política del punk es dolorosamente escasa. La historia punk que puede ser denominada como la más radical política y estéticamente – el anarco-punk – sigue siendo prácticamente poco investigada. En la avalancha de publicaciones sobre diferentes aspectos del fenómeno punk que han aparecido en los últimos años, impresiona que con frecuencia la experiencia anarco-punk este ausente. Aunque se han publicado algunas cosas cortas sobre Crass, la mayoría de los debates en la actualidad tanto del mundo académico y de la literatura popular sobre el punk simplemente excluyen al anarco-punk de su marco de referencia. Esta es una omisión evidente dada la complejidad crítica del anarco-punk sobre la práctica del punk, y el profundo significado que Crass y otros artistas tuvieron en el ambiente del punk. En parte, la exclusión del anarco-punk de la mayoría de las historias del género es un reflejo de la resistencia de muchos autores de confrontar la crítica anarco-punk de la práctica del punk “convencional”. Sin embargo, es también la consecuencia involuntaria de la propia sensibilidadanarco-punk ferozmente independiente, que a menudo generaba una separación efectiva de la corriente del punk rock “ortodoxo”...\nHoy por hoy a mas de 35 años de haber nacido Del punk rock el movimiento anarco punk ha sido PADRE DE MUCHOS GENEROS MUSICALES, TRANSFORMARIA Y ROMPERIA CON LA MODA COMERCIAL CON EL HASLO TU MISMO (DYI), INFLUENCIARIA MUCHOS MOVIMIENTOS MUSICALES CON LA IDEOLOGIA Y SOBRE TODO SE SIGUE RENOVANDO CON EL CRUST, EL GRIND, EL NOISE Y EL RAP CORE ENTRE MUCHAS VARIANTES Y FUSIONES QUE CADA MUSICO Y GRUPO APORTARIA A LA ESCENA CULTURAL LIBERTARIA . EL PUNK POR SU TEMATICA MINORITARIA Y MARGINAL SE EXTENDERIA POR TODO EL MUNDO ENCONTRANDO ADEPTOS EN UCRANIA, ESPAÑA, MEXICO, PORTUGAL , BRASIL , CHILE , ARGENTINA , FRANCIA , ALEMANIA , JAPON , CHINA, GRECIA , COLOMBIA , PERU , VENEZUELA , ETCETERA .\nENTONCES ES CON EL NACIMIENTO DEL MOVIMIENTO ANARCO PUNK CON LO QUE SE EMPEZARIA A LLEVAR UNA PROPUESTA Y UN MENSAJE DE"
+   }
+  },
+  "2": {
+   "language": "es",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is an independently produced fanzine featuring anarchist and vegetarian content."
+   },
+   "topics": [
+    "Politics & DIY",
+    "Food & Culture"
+   ],
+   "vibes": [
+    "urgent",
+    "angry",
+    "defiant"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "MANYJUNKIE",
+    "city": "",
+    "country": "REPUBLICA MEXICANA",
+    "year": "2015",
+    "evidence": [
+     "page 13: 'POR MANYJUNKIE'",
+     "page 18: 'ESTADO FALLIDO LLAMADO REPUBLICA MEXICANA'",
+     "metadata: year '2015'"
+    ]
+   },
+   "facts": [
+    "Page 13: The author or creator is listed as MANYJUNKIE.",
+    "Page 17: Includes the DVD 'De la servidumbre moderna'.",
+    "Page 18: Refers to the political context of the 'Republica Mexicana'."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "13": "ACTIVISMO ANARQUISTA Y PROPUESTA DE RUPTURA DE LOS DOGMAS SOCIALES HACIA LA LIBERACION DEL SER HUMANO , ACTUALMENTE EL MOVIMIENTO SE ORGANIZA EN COLECTIVOS Y A NIVEL INTERNACIONAL ESTA LA COORDINADORA IAP (INTERNACIONAL ANARCO PUNK) Y EN CADA PAIS HAY UNA INFINIDAD DE COLECTIVOS E INDIVIDUOS QUE HACEN ACTIVISMO LIBERTARIO DENTRO DEL ANARCO PUNK Y MUCHOS PUNK ROCKERS SE SIGUEN UNIENDO A LLEVAR UN CAMBIO MAS POSITIVO Y NO TAN AUTO DESTRUCTIVO, UNA INFINIDAD DE MOVIMIENTOS SIMPATIZAN Y APOYAN A LOS ANARCO PUNKS, LA PROPUESTA DE UNIR AL PUEBLO A TRAVEZ DE LA CONCIENCIA COLECTIVA , DESDE SUS INICIOS DEL PUNK SE DIO UNA FUSION COMO SUCEDIÓ EN EL MOVIMIENTO SKINHEAD, UNA MUESTRA CLARA ES THE CLASH QUE EXPERIMENTARIA CON EL REGGAE , ASI COMO BAD BRAINS DESPUES TOCARIAN REGGAE Y DUB, LA FUSION PUNK Y SKA TAMBIEN TOMARIAN PUNTOS EN COMUN EN EL COMBATE AL FASCISMO , OTRA BANDA QUE FUSIONARIA RAP, PUNK, SKA Y REGGAE SERIA TODOS TUS MUERTOS.\n\nMUCHAS CORRIENTES SE HAN NUTRIDO DEL PUNK Y EL ANARCO PUNK , TODA ESTA GENTE ENCONTRARIA UN PUNTO EN COMUN, LA LUCHA CONTRA LA OPRESION Y LA BUSQUEDA DE UN MUNDO MEJOR CONSTRUYENDOLO UNO MISMO, ES MUY COMUN SEGUIR VIENDO PUNK ROCKERS QUE SIGUEN IDOLATRANDO A SUS IDOLOS PLASTICOS, ASI COMO BANDAS MODERNAS DE POP DISTORCIONADO QUE SE HACEN LLAMAR PUNK, UNA SOLA COSA ES SEGURA EN TODA ESTA PARAFERNALIA , LAS VERDADERAS BANDAS ANARCO PUNK NO SE VENDEN.\n\nPOR MANYJUNKIE\n\n[Drawing of an anatomical skull and spine] [Sticker: A-circle logo and text FUCK THE SYSTEM on American flag]",
+    "14": "[Header: ¿Por qué la gente debe ser vegetariana? | Andy Singer]\n\nLOS ESTUDIOS DE LA EVOLUCIÓN HUMANA HAN DEMOSTRADO QUE NUESTROS ANTEPASADOS ERAN VEGETARIANOS POR NATURALEZA. LA ESTRUCTURA DEL CUERPO HUMANO NO ES APROPIADA PARA COMER CARNE. ESTO SE DEMOSTRÓ EN UN ENSAYO SOBRE LA ANATOMÍA COMPARADA DEL DR. GS HUNTINGEN DE LA UNIVERSIDAD DE COLUMBIA. SEÑALÓ QUE LOS CARNÍVOROS TIENEN UN CORTO INTESTINO DELGADO Y GRUESO. SU INTESTINO DELGADO ES CARACTERÍSTICAMENTE MUY RECTO Y LISO. EN CONTRASTE, LOS ANIMALES VEGETARIANOS TIENEN TANTO EL INTESTINO DELGADO DE LARGO Y UN INTESTINO GRUESO, LARGO. DEBIDO AL BAJO CONTENIDO DE FIBRA Y LA DENSIDAD DE ALTO VALOR PROTEICO DE LA CARNE, LOS INTESTINOS NO REQUIEREN MUCHO TIEMPO PARA ABSORBER LOS NUTRIENTES, POR LO QUE EL INTESTINO DE LOS CARNÍVOROS SON DE LONGITUD MÁS CORTA QUE LAS DE LOS ANIMALES VEGETARIANOS.\n\n[Illustration of head and digestive system diagram] LOS ANIMALES SON VEGETARIANOS POR NATURALEZA LOS SERES HUMANOS, COMO OTROS, TIENEN TANTO EL INTESTINO DELGADO Y GRUESO LARGO. JUNTOS, NUESTROS INTESTINOS SON APROXIMADAMENTE VEINTE Y OCHO PIES (OCHO METROS Y MEDIO) DE LONGITUD. EL INTESTINO DELGADO SE PLIEGA SOBRE SÍ MISMO MUCHAS VECES, Y SUS PAREDES SON RUGOSAS, NO SIN PROBLEMAS. DEBIDO A QUE SON MÁS LARGOS QUE LOS ENCONTRADOS EN LOS CARNÍVOROS, LA CARNE QUE COMEMOS PERMANECE EN NUESTROS INTESTINOS DURANTE UN LARGO PERÍODO DE TIEMPO. POR CONSIGUIENTE, LA CARNE SE PUDRE PRODUCIENDO TOXINAS. ESTAS TOXINAS SE HAN IMPLICADO COMO UNA CAUSA DE CÁNCER DE COLON, Y TAMBIÉN AUMENTAR LA CARGA SOBRE EL HÍGADO, QUE TIENE LA FUNCIÓN DE DESHACERSE DE TOXINAS. ESTO PUEDE CAUSAR CIRROSIS E INCLUSO CÁNCER DEL HÍGADO.\n\nLA CARNE CONTIENE MUCHA PROTEÍNA UROKINASA Y UREA, QUE SE SUMAN A LA CARGA EN LOS RIÑONES, Y PUEDE DESTRUIR LA FUNCIÓN RENAL. HAY CATORCE GRAMOS DE PROTEÍNA UROKINASA POR CADA LIBRA DE CARNE. SI LAS CÉLULAS VIVIENTES SE PONEN EN PROTEÍNA UROKINASA LÍQUIDA, SU FUNCIÓN METABÓLICA SE DEGENERA. ADEMÁS, LA CARNE NO CONTIENE CELULOSA O FIBRA, Y LA FALTA DE FIBRA PRODUCE ESTREÑIMIENTO. SE SABE QUE EL ESTREÑIMIENTO PUEDE CAUSAR CÁNCER RECTAL Y HEMORROIDES.\n\nEL COLESTEROL Y GRASAS SATURADAS EN LA CARNE TAMBIÉN CREAN ENFERMEDADES CARDIOVASCULARES. LAS ENFERMEDADES CARDIOVASCULARES SON LA PRIMERA CAUSA DE MUERTE EN LOS ESTADOS UNIDOS.\n\nEL CÁNCER ES LA SEGUNDA CAUSA DE MUERTE. LOS EXPERIMENTOS INDICAN QUE LA QUEMA Y EL ASADO DE CARNE PRODUCE UN ELEMENTO QUÍMICO (METILCOLANTRENO), QUE ES UN PODEROSO CARCINÓGENO. LOS RATONES QUE RECIBIERON ESTE",
+    "15": "PRODUCTO QUÍMICO DESARROLLARON CÁNCER, COMO TUMORES ÓSEOS, CÁNCER DE LA SANGRE, EL CÁNCER DE ESTÓMAGO, ETC\n\nLA INVESTIGACIÓN HA DEMOSTRADO QUE LOS RATONES ALIMENTADOS CON LECHE DE UNA MUJER CON CÁNCER DE MAMA, TAMBIÉN PUDIERON DESARROLLAR CÁNCER. CUANDO LAS CÉLULAS CANCEROSAS HUMANAS FUERON INYECTADAS EN ANIMALES, LOS ANIMALES TAMBIÉN DESARROLLARON CÁNCER. SI LA CARNE QUE COMEMOS CADA DÍA VIENE DE ANIMALES QUE ORIGINALMENTE TENÍAN TALES TRASTORNOS, Y NOS INTRODUCIMOS EN NUESTRO CUERPO, HAY UNA BUENA PROBABILIDAD DE QUE TAMBIÉN SE TENDRÁN LAS ENFERMEDADES.\n\nLA MAYORÍA DE LA GENTE ASUME QUE LA CARNE ES LIMPIA Y SEGURA, QUE SE HACEN INSPECCIONES EN LAS CARNICERÍAS. HAY DEMASIADO GANADO, CERDOS, AVES DE CORRAL, ET. ES MUY DIFÍCIL COMPROBAR SI UN PEDAZO DE CARNE TIENE CÁNCER, NI QUE DECIR EL VERIFICAR CADA ANIMAL. EN LA ACTUALIDAD, LA INDUSTRIA DE LA CARNE SÓLO CORTA LA CABEZA CUANDO TIENE UN PROBLEMA, O CORTA LA PIERNA QUE ESTÁ ENFERMA. SÓLO LAS PARTES MALAS SON REMOVIDAS Y EL RESTO SE VENDE.\n\nEL FAMOSO VEGETARIANO, DR. JH KELLOGG DIJO: CUANDO COMEMOS ALIMENTOS VEGETARIANOS, NO TIENEN QUE PREOCUPARSE DE QUÉ TIPO DE ENFERMEDAD MURIÓ A CAUSA DE LOS ALIMENTOS. ESTO HACE QUE LA COMIDA SEA PLACENTERA!\n\n[Damaged text block] HAY AÚN OTRO MOTIVO DE PREOCUPACIÓN. ANTIBIÓTICOS, ASÍ COMO OTRAS DRO\" AS, INCLUYENDO ESTEROIDES Y HORMONAS DE CRECIMIENTO SON AÑADIDO A LA [Damaged text block] ALIMENTACIÓN ANIMAL O SE INYECTA DIRECTAMENTE EN LOS ANIMALES. SE HA [Damaged text block] INFORMADO DE QUE LAS PERSONAS QUE COMEN ESTOS ANIMALES ABSORBERÁN [Damaged text block] ESTAS DRO\" AS EN SUS CUERPOS. EXISTE LA POSIBILIDAD DE QUE LOS ANTIBIÓTICOS [Damaged text block] EN LA CARNE ESTÉN DISMINUYENDO LA EFECTIVIDAD DE LOS ANTIBIÓTICOS PARA USO [Damaged text block] HUMANO.\n\n[Damaged text block] HAY AL\" UNAS PERSONAS QUE CONSIDERAN QUE LA DIETA VE\" ETARIANA NO ES LO [Damaged text block] SUFICIENTEMENTE NUTRITIVA. UN EXPERTO CIRUJANO ESTADOUNIDENSE, EL DR. [Damaged text block] MILLER, EJERCIÓ LA MEDICINA DURANTE CUARENTA AÑOS EN FORMOSA. SE [Damaged text block] ESTABLECIÓ UN HOSPITAL ALLÁ, DONDE TODAS LAS COMIDAS ERAN VE\" ETARIANOS, [Damaged text block] LOS MIEMBROS DEL PERSONAL, ASÍ COMO DE LOS PACIENTES. ÉL DIJO, \"EL RATÓN ES [Damaged text block] UN TIPO DE ANIMAL QUE PUEDE SOPORTAR SU VIDA CON LA DIETA TANTO [Damaged text block] VE\" ETARIANOS Y NO VE\" ETARIANOS. SI DOS RATONES ESTÁN SEPARADOS, CON UN [Damaged text block] CONSUMO DE CARNE Y EL OTRO COMIDA VE\" ETARIANA, ENCONTRAMOS QUE SU [Damaged text block] CRECIMIENTO Y DESARROLLO SON LA MISMA, PERO QUE EL RATÓN VE\" ETARIANO VIVE [Damaged text block] MÁS Y TIENE MAYOR RESISTENCIA A LAS ENFERMEDADES. ADEMÁS, CUANDO LOS DOS [Damaged text block] RATONES SE ENFERMARON, EL RATÓN VE\" ETARIANO SE RECUPERÓ MÁS RÁPIDO [Damaged text block] LUE\" O A\" RE\" Ó: \"LA MEDICINA QUE NOS HA DADO LA CIENCIA MODERNA HA [Damaged text block] MEJORADO MUCHO, PERO SÓLO PUEDE TRATAR LAS ENFERMEDADES. SIN EMBAR\" O, [Damaged text block] PUEDE MANTENER NUESTRA SALUD.\" SEÑALÓ QUE, EL \"ALIMENTO DE LAS PLANTAS ES [Damaged text block] -UNA FUENTE MÁS DIRECTA DE NUTRICIÓN QUE LA CARNE. LA \" ENTE COME ANIMALES, [Damaged text block] PERO LA FUENTE DE NUTRICIÓN PARA LOS ANIMALES QUE COMEMOS SON LAS [Damaged text block] PLANTAS. LAS VIDAS DE LA MAYORÍA DE LOS ANIMALES SON CORTAS, Y LOS ANIMALES [Damaged text block] TIENEN CASI TODOS LAS ENFERMEDADES QUE LA \" UMANIDAD TIENE. ES MUY [Damaged text block] PROBABLE QUE LAS ENFERMEDADES DE LA \" UMANIDAD PROVIENEN DE COMER LA [Damaged text block] CARNE DE ANIMALES ENFERMOS. Así que,",
+    "16": "¿POR QUÉ LA GENTE NO OBTIENE SU NUTRICIÓN DIRECTAMENTE DE LAS PLANTAS? El Dr. Miller sugirió que sólo necesitamos cereales, legumbres y verduras para obtener todos los nutrientes que necesitamos para mantener una buena salud.\n\nMucha gente tiene la idea de que la proteína animal es \"superior\" a la planta de proteína, porque el primero se considera una proteína completa, y el último es incompleto. La verdad es que algunas proteínas vegetales son completas, y que la combinación de alimentos puede crear proteínas completas de varios alimentos de proteína incompleta.\n\nEn marzo de 1988, la American Dietetic Association anunció que: \"Es la posición de la ADA que las dietas vegetarianas son saludables y nutricionalmente adecuados cuando forma adecuada.\"\n\nA menudo se cree falsamente que los consumidores de carne son más fuertes que los vegetarianos, pero en un experimento realizado por el profesor Irving Fisher, de la Universidad de Yale con 32 vegetarianos y 15 comedores de carne mostró que los vegetarianos tienen más resistencia que quienes comen carne. Había gente extiende los brazos durante el tiempo que sea posible. El resultado de la prueba fue muy claro. Entre la carne del 15-comedores, sólo dos personas podían tener los brazos extendidos de quince a treinta minutos, sin embargo, entre los 32 vegetarianos, 22 personas extendieron sus brazos entre quince y treinta minutos, 15 personas por más de treinta minutos, para 9 personas más de una hora, 4 personas por más de dos horas, y un vegetariano mantuvo sus brazos por más de tres horas.\n\nMuchos atletas corredores de larga distancia mantienen una dieta vegetariana durante el tiempo anterior a las competiciones. La Dra. Barbara Más, un experto en la terapia vegetariana, completó un ciento diez carrera de una milla en veinte y siete horas y treinta minutos. Una mujer de cincuenta y seis años de edad, rompió todos los registros en poder de los hombres jóvenes. \"Quero ser un ejemplo\n\n[Illustration: plate with fork, knife, and round food item]",
+    "17": "para demostrar que las personas que toman una dieta vegetariana completa podrá disfrutar de un cuerpo fuerte, una mente clara, y una vida purificada\" .\n\n¿El vegetal tiene suficientes proteínas en su dieta? La Organización Mundial de la Salud recomienda que el 4,5% de las calorías diarias se deriva de la proteína. El trigo tiene 17% de sus calorías como proteínas, el brócoli tiene un 45% y el arroz tiene el 8%. Es muy fácil tener una dieta rica en proteínas sin comer carne. Con la ventaja adicional de evitar las numerosas enfermedades causadas por las dietas altas en grasa, tales como enfermedades del corazón y muchos tipos de cáncer, el vegetarianismo es claramente la mejor elección.\n\nLa relación entre el consumo excesivo de carne y otros alimentos de origen animal que contengan altos niveles de grasas saturadas, y la enfermedad cardíaca, cáncer de mama, cáncer de colon y los accidentes cerebro vasculares quedó demostrado. Otras enfermedades que a menudo no pueden curarse y, a veces por una dieta vegetariana baja grasa incluyen: cálculos renales, cáncer de próstata, diabetes, úlcera péptica, litiasis biliar, síndrome de colon irritable, artritis, enfermedad de las encías, acné, cáncer de páncreas, el cáncer de estómago, hipoglicemia, estreñimiento , la diverticulosis, hipertensión, osteoporosis, cáncer de ovario, hemorroides, obesidad y asma.\n\nNo hay mayor riesgo para la salud que comer carne, aparte de fumar\n\nFuente: http://cuidandomimundo.com\n\nEN ESTE FANZINE SE INCLUYO EL DVD \"DE LA SERVIDUMBRE MODERNA\"",
+    "18": "EN FORMATO DIGITAL LO ENCUENTRAS DISPONIBLE EN\n\nHTTP://WWW.MEGAUPLOAD.COM/?D=02BLW53X\n\nESPERAMOS QUE ESTE ZINE LES FUERA UTIL O DE MENOS SIENTAN PERDER SU TIEMPO CON UNA LITERATURA QUE SE OPONE AL CONTENIDO VACIO QUE ENCONTRAMOS DIARIAMENTE CIRCULANDO EN LOS PUESTOS DE REVISTAS.\n\nEN ESTE BICENTENARIO DE MENTIRAS, TRAICIONES Y GUERRA SUCIA POR PARTE DE LOSDIRIGENTES EN TURNO DE ESTE ESTADO FALLIDO LLAMADO REPUBLICA MEXICANA\n\nPOR PARTE DE ESTE MEDIO TAMBIEN POR ULTIMO TE RECOMIENDO REVISES LA PAGINA DE NOTICIAS DIGITALHTTP://NOTICIASDIGITAL.NETO BUSCA SUS VIDEOS EN YOUTUBEHTTP://WWW.YOUTUBE.COM/USER/NOTICIASDIGITAL\n\n[Illustration with red background: figures holding cameras and spray paint, text: la se[A-circle]reación defiende [A-circle]ompartiéndola]\n\n[Copyright icons and text for Dominio público, Copyright, Licencias Creative Commons, Copyleft, Anti-copyright]"
+   }
+  }
+ },
+ "synthesis": {
+  "is_zine": {
+   "verdict": "zine",
+   "reason": "It is a self-published DIY fanzine featuring independent political and cultural commentary."
+  },
+  "topics": [
+   "Politics & DIY",
+   "Food & Culture"
+  ],
+  "vibes": [
+   "urgent",
+   "angry",
+   "defiant"
+  ],
+  "origin": {
+   "publisher": "",
+   "collective": "movimiento anarco punk",
+   "city": "",
+   "country": "REPUBLICA MEXICANA",
+   "year": "2015"
+  },
+  "original_language": "es",
+  "description_en": "An independent political fanzine discussing anarchism, the history of punk, and vegetarianism.",
+  "about_en": "Created by Manyjunkie and written by contributors like Manson in 2015 within the Mexican anarcho-punk movement, this zine combines social critique, the history of punk rock, and a vegetarian manifesto. It includes the documentary 'De la servidumbre moderna' on DVD to oppose mainstream media culture and government narratives.",
+  "description_original": "Un fanzine político independiente que discute el anarquismo, la historia del punk y el vegetarianismo.",
+  "about_original": "Creado por Manyjunkie y escrito por colaboradores como Manson en 2015 dentro del movimiento anarco-punk mexicano, este fanzine combina la crítica social, la historia del punk rock y un manifiesto vegetariano. Incluye el documental 'De la servidumbre moderna' en DVD para oponerse a la cultura de los medios masivos y a las narrativas gubernamentales.",
+  "ungrounded_dropped": []
+ },
+ "translations": {
+  "en": {
+   "texts": {}
+  },
+  "pt": {
+   "texts": {}
+  },
+  "fr": {
+   "texts": {}
+  },
+  "de": {
+   "texts": {}
+  },
+  "it": {
+   "texts": {}
+  },
+  "ja": {
+   "texts": {}
+  },
+  "zh": {
+   "texts": {}
+  },
+  "ko": {
+   "texts": {}
+  },
+  "ar": {
+   "texts": {}
+  }
+ },
+ "requests_used": 10,
+ "updated_at": "2026-12-30T02:44:22+00:00",
+ "flags": [],
+ "screen": {
+  "hate": {
+   "found": false,
+   "reason": ""
+  },
+  "right_wing": {
+   "found": false,
+   "reason": ""
+  }
+ },
+ "notes": {
+  "es": {
+   "description": "Un fanzine político independiente que habla sobre anarquismo, la historia del punk y el vegetarianismo.",
+   "about": "Creado por Manyjunkie y escrito por colaboradores como Manson en 2015 dentro del movimiento anarcopunk mexicano, este fanzine combina crítica social, la historia del punk rock y un manifiesto vegetariano. Incluye el documental 'De la servidumbre moderna' en DVD para oponerse a la cultura de los medios masivos y a las narrativas del gobierno."
+  },
+  "pt": {
+   "description": "Um fanzine político independente que discute anarquismo, a história do punk e o vegetarianismo.",
+   "about": "Criado por Manyjunkie e escrito por colaboradores como Manson em 2015 dentro do movimento anarcopunk mexicano, este fanzine combina crítica social, a história do punk rock e um manifesto vegetariano. Inclui o documentário 'De la servidumbre moderna' em DVD para se opor à cultura da mídia de massa e às narrativas do governo."
+  },
+  "fr": {
+   "description": "Un fanzine politique indépendant qui parle d'anarchisme, de l'histoire du punk et de végétarisme.",
+   "about": "Créé par Manyjunkie et écrit par des collaborateurs comme Manson en 2015 au sein du mouvement anar-punk mexicain, ce fanzine combine critique sociale, histoire du punk rock et manifeste végétarien. Il inclut le documentaire 'De la servidumbre moderna' en DVD pour s'opposer à la culture des médias dominants et aux discours du gouvernement."
+  },
+  "de": {
+   "description": "Ein unabhängiges politisches Fanzine über Anarchismus, die Geschichte des Punk und Vegetarismus.",
+   "about": "Erstellt von Manyjunkie und geschrieben von Autoren wie Manson im Jahr 2015 innerhalb der mexikanischen Anarcho-Punk-Bewegung, verbindet dieses Fanzine Sozialkritik, die Geschichte des Punkrock und ein vegetarisches Manifest. Es enthält die Dokumentation 'De la servidumbre moderna' auf DVD, um sich der Mainstream-Medienkultur und den Regierungsnarrativen zu widersetzen."
+  },
+  "it": {
+   "description": "Una fanzine politica indipendente che discute di anarchia, storia del punk e vegetarianismo.",
+   "about": "Creato da Manyjunkie e scritto da collaboratori come Manson nel 2015 all'interno del movimento anarcopunk messicano, questo fanzine unisce critica sociale, la storia del punk rock e un manifesto vegetariano. Include il documentario 'De la servidumbre moderna' in DVD per opporsi alla cultura dei media mainstream e alle narrazioni del governo."
+  },
+  "ja": {
+   "description": "無政府主義、パンクの歴史、菜食主義について語る、独立系の政治的ファンジン。",
+   "about": "2015年にメキシコのパンク・アナーキスト運動の中でManyjunkieによって作られ、Mansonなどの寄稿者によって書かれたこのファンジンは、社会批判、パンク・ロックの歴史、菜食主義のマニフェストを組み合わせています。メインストリームのメディア文化や政府の物語に対抗するため、DVDでドキュメンタリー『De la servidumbre moderna』が付属しています。"
+  },
+  "zh": {
+   "description": "一本探讨无政府主义、朋克历史和素食主义的独立政治杂志。",
+   "about": "由Manyjunkie于2015年在墨西哥无政府朋克运动中创作，并由Manson等撰稿人共同编写，这本杂志结合了社会批判、朋克摇滚历史和素食主义宣言。它附带DVD纪录片《现代奴役》（De la servidumbre moderna），以反对主流媒体文化和政府叙事。"
+  },
+  "ko": {
+   "description": "아나키즘, 펑크의 역사, 채식주의를 다루는 독립 정치 팬진.",
+   "about": "2015년 멕시코 아나코 펑크 운동 안에서 Manyjunkie가 만들고 Manson 같은 기고자들이 쓴 이 팬진은 사회 비판, 펑크 록의 역사, 채식주의 선언문을 결합하고 있습니다. 주류 미디어 문화와 정부의 내러티브에 반대하기 위해 DVD로 다큐멘터리 'De la servidumbre moderna'를 포함하고 있습니다."
+  },
+  "ar": {
+   "description": "مجرلة فanzine سياسية مستقلة تناقش الأناركية، وتاريخ البಂಕ್، والنباتية.",
+   "about": "تم إنشاؤها بواسطة Manyjunkie وكتابتها بواسطة مساهمين مثل Manson في عام 2015 ضمن الحركة الأناركية البنكية المكسيكية، وتجمع هذه المجرلة بين النقد الاجتماعي، وتاريخ موسيقى البنک روك، وبيان نباتي. وهي تتضمن الفيلم الوثائقي 'De la servidumbre moderna' على قرص DVD لمعارضة ثقافة وسائل الإعلام السائدة والروايات الحكومية."
+  }
+ },
+ "errors": {
+  "translate:en": [
+   "2026-12-30T02:43:18+00:00 ValueError: Gemini blocked the reply (block_reason=None, finish_reason=RECITATION)",
+   "2026-12-30T02:44:22+00:00 ValueError: Gemini blocked the reply (block_reason=None, finish_reason=RECITATION)"
+  ]
+ },
+ "languages_per_request": 1
+}
