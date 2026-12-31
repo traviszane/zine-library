@@ -1,0 +1,521 @@
+{
+ "id": "0037-fauno-2-1997",
+ "status": "translating",
+ "started_at": "2026-12-31T02:33:22+00:00",
+ "entry": {
+  "id": "0037-fauno-2-1997",
+  "title": "Fauno 2",
+  "maker": "Unknown",
+  "publisher": "",
+  "city": "",
+  "country": "Argentina",
+  "coverage_raw": "Argentina",
+  "original_language": "es",
+  "language_raw": "spa",
+  "year": "1997",
+  "date_raw": "1997-11-01T00:00:00Z",
+  "license": {
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "code": "cc0",
+   "name": "CC0 1.0 (public domain dedication)",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/0037-fauno-2-1997",
+  "manifest_url": "https://iiif.archive.org/iiif/3/0037-fauno-2-1997/manifest.json",
+  "page_count": 28,
+  "subjects": [
+   "zines",
+   "fanzine",
+   "counterculture",
+   "anarchism",
+   "music"
+  ],
+  "collections": [
+   "zines_inbox",
+   "zines"
+  ],
+  "description_raw": "Fanzine hecho en Argentina",
+  "flags": [],
+  "collected_at": "2026-11-29T06:23:41+00:00",
+  "digitized_by": "HD LAB - CONICET"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/0037-fauno-2-1997%2F0037-fauno-2-1997_jp2.zip%2F0037-fauno-2-1997_jp2%2F0037-fauno-2-1997_0000.jp2",
+   "width": 3736,
+   "height": 5029
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/0037-fauno-2-1997%2F0037-fauno-2-1997_jp2.zip%2F0037-fauno-2-1997_jp2%2F0037-fauno-2-1997_0001.jp2",
+   "width": 3727,
+   "height": 5051
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/0037-fauno-2-1997%2F0037-fauno-2-1997_jp2.zip%2F0037-fauno-2-1997_jp2%2F0037-fauno-2-1997_0002.jp2",
+   "width": 3826,
+   "height": 5093
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/0037-fauno-2-1997%2F0037-fauno-2-1997_jp2.zip%2F0037-fauno-2-1997_jp2%2F0037-fauno-2-1997_0003.jp2",
+   "width": 3826,
+   "height": 5093
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/0037-fauno-2-1997%2F0037-fauno-2-1997_jp2.zip%2F0037-fauno-2-1997_jp2%2F0037-fauno-2-1997_0004.jp2",
+   "width": 3826,
+   "height": 5093
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/0037-fauno-2-1997%2F0037-fauno-2-1997_jp2.zip%2F0037-fauno-2-1997_jp2%2F0037-fauno-2-1997_0005.jp2",
+   "width": 3826,
+   "height": 5093
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/0037-fauno-2-1997%2F0037-fauno-2-1997_jp2.zip%2F0037-fauno-2-1997_jp2%2F0037-fauno-2-1997_0006.jp2",
+   "width": 3826,
+   "height": 5093
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/0037-fauno-2-1997%2F0037-fauno-2-1997_jp2.zip%2F0037-fauno-2-1997_jp2%2F0037-fauno-2-1997_0007.jp2",
+   "width": 3826,
+   "height": 5093
+  },
+  {
+   "n": 9,
+   "label": "8",
+   "image": "https://iiif.archive.org/image/iiif/3/0037-fauno-2-1997%2F0037-fauno-2-1997_jp2.zip%2F0037-fauno-2-1997_jp2%2F0037-fauno-2-1997_0008.jp2",
+   "width": 3826,
+   "height": 5093
+  },
+  {
+   "n": 10,
+   "label": "9",
+   "image": "https://iiif.archive.org/image/iiif/3/0037-fauno-2-1997%2F0037-fauno-2-1997_jp2.zip%2F0037-fauno-2-1997_jp2%2F0037-fauno-2-1997_0009.jp2",
+   "width": 3826,
+   "height": 5093
+  },
+  {
+   "n": 11,
+   "label": "10",
+   "image": "https://iiif.archive.org/image/iiif/3/0037-fauno-2-1997%2F0037-fauno-2-1997_jp2.zip%2F0037-fauno-2-1997_jp2%2F0037-fauno-2-1997_0010.jp2",
+   "width": 3826,
+   "height": 5093
+  },
+  {
+   "n": 12,
+   "label": "11",
+   "image": "https://iiif.archive.org/image/iiif/3/0037-fauno-2-1997%2F0037-fauno-2-1997_jp2.zip%2F0037-fauno-2-1997_jp2%2F0037-fauno-2-1997_0011.jp2",
+   "width": 3826,
+   "height": 5093
+  },
+  {
+   "n": 13,
+   "label": "12",
+   "image": "https://iiif.archive.org/image/iiif/3/0037-fauno-2-1997%2F0037-fauno-2-1997_jp2.zip%2F0037-fauno-2-1997_jp2%2F0037-fauno-2-1997_0012.jp2",
+   "width": 3826,
+   "height": 5093
+  },
+  {
+   "n": 14,
+   "label": "13",
+   "image": "https://iiif.archive.org/image/iiif/3/0037-fauno-2-1997%2F0037-fauno-2-1997_jp2.zip%2F0037-fauno-2-1997_jp2%2F0037-fauno-2-1997_0013.jp2",
+   "width": 3826,
+   "height": 5093
+  },
+  {
+   "n": 15,
+   "label": "14",
+   "image": "https://iiif.archive.org/image/iiif/3/0037-fauno-2-1997%2F0037-fauno-2-1997_jp2.zip%2F0037-fauno-2-1997_jp2%2F0037-fauno-2-1997_0014.jp2",
+   "width": 3826,
+   "height": 5093
+  },
+  {
+   "n": 16,
+   "label": "15",
+   "image": "https://iiif.archive.org/image/iiif/3/0037-fauno-2-1997%2F0037-fauno-2-1997_jp2.zip%2F0037-fauno-2-1997_jp2%2F0037-fauno-2-1997_0015.jp2",
+   "width": 3826,
+   "height": 5093
+  },
+  {
+   "n": 17,
+   "label": "16",
+   "image": "https://iiif.archive.org/image/iiif/3/0037-fauno-2-1997%2F0037-fauno-2-1997_jp2.zip%2F0037-fauno-2-1997_jp2%2F0037-fauno-2-1997_0016.jp2",
+   "width": 3826,
+   "height": 5093
+  },
+  {
+   "n": 18,
+   "label": "17",
+   "image": "https://iiif.archive.org/image/iiif/3/0037-fauno-2-1997%2F0037-fauno-2-1997_jp2.zip%2F0037-fauno-2-1997_jp2%2F0037-fauno-2-1997_0017.jp2",
+   "width": 3826,
+   "height": 5093
+  },
+  {
+   "n": 19,
+   "label": "18",
+   "image": "https://iiif.archive.org/image/iiif/3/0037-fauno-2-1997%2F0037-fauno-2-1997_jp2.zip%2F0037-fauno-2-1997_jp2%2F0037-fauno-2-1997_0018.jp2",
+   "width": 3826,
+   "height": 5093
+  },
+  {
+   "n": 20,
+   "label": "19",
+   "image": "https://iiif.archive.org/image/iiif/3/0037-fauno-2-1997%2F0037-fauno-2-1997_jp2.zip%2F0037-fauno-2-1997_jp2%2F0037-fauno-2-1997_0019.jp2",
+   "width": 3826,
+   "height": 5093
+  },
+  {
+   "n": 21,
+   "label": "20",
+   "image": "https://iiif.archive.org/image/iiif/3/0037-fauno-2-1997%2F0037-fauno-2-1997_jp2.zip%2F0037-fauno-2-1997_jp2%2F0037-fauno-2-1997_0020.jp2",
+   "width": 3826,
+   "height": 5093
+  },
+  {
+   "n": 22,
+   "label": "21",
+   "image": "https://iiif.archive.org/image/iiif/3/0037-fauno-2-1997%2F0037-fauno-2-1997_jp2.zip%2F0037-fauno-2-1997_jp2%2F0037-fauno-2-1997_0021.jp2",
+   "width": 3826,
+   "height": 5093
+  },
+  {
+   "n": 23,
+   "label": "22",
+   "image": "https://iiif.archive.org/image/iiif/3/0037-fauno-2-1997%2F0037-fauno-2-1997_jp2.zip%2F0037-fauno-2-1997_jp2%2F0037-fauno-2-1997_0022.jp2",
+   "width": 3826,
+   "height": 5093
+  },
+  {
+   "n": 24,
+   "label": "23",
+   "image": "https://iiif.archive.org/image/iiif/3/0037-fauno-2-1997%2F0037-fauno-2-1997_jp2.zip%2F0037-fauno-2-1997_jp2%2F0037-fauno-2-1997_0023.jp2",
+   "width": 3826,
+   "height": 5093
+  },
+  {
+   "n": 25,
+   "label": "24",
+   "image": "https://iiif.archive.org/image/iiif/3/0037-fauno-2-1997%2F0037-fauno-2-1997_jp2.zip%2F0037-fauno-2-1997_jp2%2F0037-fauno-2-1997_0024.jp2",
+   "width": 3826,
+   "height": 5093
+  },
+  {
+   "n": 26,
+   "label": "25",
+   "image": "https://iiif.archive.org/image/iiif/3/0037-fauno-2-1997%2F0037-fauno-2-1997_jp2.zip%2F0037-fauno-2-1997_jp2%2F0037-fauno-2-1997_0025.jp2",
+   "width": 3826,
+   "height": 5093
+  },
+  {
+   "n": 27,
+   "label": "26",
+   "image": "https://iiif.archive.org/image/iiif/3/0037-fauno-2-1997%2F0037-fauno-2-1997_jp2.zip%2F0037-fauno-2-1997_jp2%2F0037-fauno-2-1997_0026.jp2",
+   "width": 3723,
+   "height": 5013
+  },
+  {
+   "n": 28,
+   "label": "27",
+   "image": "https://iiif.archive.org/image/iiif/3/0037-fauno-2-1997%2F0037-fauno-2-1997_jp2.zip%2F0037-fauno-2-1997_jp2%2F0037-fauno-2-1997_0027.jp2",
+   "width": 3801,
+   "height": 5023
+  }
+ ],
+ "batches": {
+  "0": {
+   "language": "spa",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is an independent fanzine focused on local music scenes and underground news."
+   },
+   "topics": [
+    "Music & Punk"
+   ],
+   "vibes": [
+    "gritty",
+    "urgent",
+    "defiant"
+   ],
+   "origin": {
+    "publisher": "Jardombo Records",
+    "collective": "",
+    "city": "Alta Gracia",
+    "country": "Argentina",
+    "year": "1997",
+    "evidence": [
+     "page 3: 'ES UNA EDICIÓN DE JARDOMBO RECORDS - OLMOS 608, ALTA GRACIA (5186), CÓRDOBA'",
+     "page 3: 'NOVIEMBRE DE 1997'"
+    ]
+   },
+   "facts": [
+    "Fauno is a zine subtitled 'revista de escenas y mutations' published in November 1997 (page 1).",
+    "It is published by Jardombo Records based in Alta Gracia, Córdoba, Argentina (page 3)."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "1": "FAUNO\nREVISTA DE ESCENAS Y MUTACIONES\nNOVIEMBRE 1997\n$2\nnotas\nTELONEROS\nEL PROBLEMA DE SER TELONERO\nKIM Y KELLY DEAL\nENTREVISTA ESPECIAL A LAS LIDERES DE THE BREEDERS\nNO SABE NO CONTESTA\nENTREVISTA A JULIO SOBRE LA SEPARACION DE LA BANDA\nel caset contiene musica de\nSAYON\nMEDIUM\nLA GALLINA DEGOLLADA\nELECTROSHOCK\nPOLE POSITION\nEGO NON FUI\ncomentarios noticias y mucho más\n[drawing of a hand holding an amplifier]",
+    "2": "SEREMOS DESTRUIDOS\nCONSEGUILA EN LAS DISQUERIAS MAS COPADAS\nUNICAMENTE EN CASET\nJARDOMBO RECORDS",
+    "3": "FAUNO\nNro2\nNOVIEMBRE 1997\nREVISTA DE ESCENAS Y MUTACIONES\nEDITORIAL\nCuando dos meses\nFAUNO . Esta ter\npoder brindar ma\neditadas en el cas\na incluir, de esta m\nRock. De esta for\nCórdoba. No podemos\nlamentablemente se\nprobocando que los\npúblico en general\nAgradecemos a todos\npropuestas y material\nRock en Córdoba siga\nDIRECCIÓN GENERAL:\nCOLABORACIÓN:\nADELA CONSTAN\nDIAGRAMACIÓN:\n0547-21284. ES UNA ED\nALTA GRACIA (5186)\ndequeruza@hotmail.com.\nINTELECTUAL EN TRAMITE",
+    "4": "NOTICIAS\n- HIERROCK entró a estudios Tarkus el pasado 26 de septiembre para grabar su CD debut, que contendrá 10 temas. Además han sido seleccionados por La Metro para grabar un video clip a cargo de Luciano Boffelli, que presumiblemente será filmado en las salinas, el tema seleccionado es \"No lo quiero más\".\n- Los FOO FIGHTERS cambiaron de guitarrista, ahora en el lugar de Pat Smear, encontramos a Franz Stahl, amigo de la adolescencia de Dave Grohl. Siguiendo con los ex-NIRVANA, la nueva banda de Krist Novoselic y la venezolana Yva Las Vegas, SWEET 75, no ha tenido un buen arranque con las ventas de su primer disco.\n- La banda rosarina THE BOYS HAVE PENIS, están seleccionando realizador para un video clip, el tema seleccionado seguramente será \"Shark Attack\", del CD de reciente aparición.\n- MECHANICAL FUNK RELIGION se ha quedado sin guitarrista, mientras encuentranreemplazante para Toty, la banda suena con un músico invitado.\n- Y las que se quedaron sin baterista son las bandas porteñas LA ESTRELLA, EL HORREO y nada más y nada menos que A.N.I.M.A.L.\n- BMG está por sacar un álbum doble recopilando la historia de CAIFANES, y se comenta que tendrá algunas sorpresas.\n- Al y Janie Hendrix, padre y hermanastra de JIMI HENDRIX y propietarios legales desde 1996 de la producción del músico, publicarán un nuevo álbum con diez temas inéditos que llevará el nombre de \"South Saturn Delta\". La familia del músico ya reeditó los cuatro discos oficiales de Hendrix y también uno inédito titulado \"The first ray of the rising sun\". \"South..\" contendrá \"diez grabaciones inéditas y cinco temas no disponibles por estar descatalogados\" aseguró Janie.\n- Al final HAMMER no viajó a Australia por problemas de la organización, probablemente lo hagan el año entrante. Mientras tanto han viajado a Chile y están terminando el material de su próximo disco.\n- THE BREEDERS, BAD BRAINS, FISHBONE, CALVERA, y Fermin de NEGU GORRIAK ,han estado colaborando en el nuevo álbum de TIJUANA NO, que según los comentarios de algunos afortunados se las trae.\n- TIMMY O'TOOL entró a estudios el pasado mes de septiembre para grabar un EP de cinco temas.\n- A los chicos de SCRAPS se les agotó la primera edición de su material en poco menos de dos meses, además han incluido un par de temas en el compilado \"Argentina Skamanía\" que editó El Kuraka Discos.",
+    "5": "- Para principios de año se espera la edición de un CD compilando lo más nuevo del rock nacional, hasta ahora los nombres que se barajan son IGUANA LOVERS, NED FLANDERS, SSHHHH, FUMANCHÚ, SUGAR TAMPAXXX, ELECTRÁ, POLE POSITION, ULTRAVIOLETA, SEREMOS DESTRUIDOS y los recientemente desaparecidos NO SABE NO CONTESTA.\n- DAVID BOWIE filmó en New York el video clip del tema \"I'm afraid of americans\" con la colaboración de Trent Reznor.\n- THE PROCESS, sufrió dos bajas en estos últimos meses, primero fueron algunos de sus instrumentos, que fueron robados junto con la PC que contenía el material en bruto de su primer demo, y después fue el cantante; así que todavía tendremos que esperar más para escucharlos.\n- NATAS OINOMED, EGO NON FUI, ARMANDO FLORES, CARIDAD CANELÓN y MEDIUM son las bandas que confiaron a 3N Producciones, su suerte artística, para procurar así revalorizar la situación del rock cordobés. Para contactos: Gerardo Greco, TE: 051-255904.\n- Melopea, el sello de Nebbia editará algunas bandas que participaron en la noche de cierre de los 30 años de rock que se desarrolló en el Teatro Griego, ha trascendido que serán de la partida: NEBBIA, DEL GUERCIO, AÑO LUZ con \"quién se ha tomado todo el vino\", LA ACEITOSA \"Laurita\", LOS NAVARROS \"Mal\", MAUSSER \"Tu destino\", SAVIA NUEVA \"Me divierto un poco\", PROFUNDO CARMESÍ \"Profunda Carmencita\", LA GANGOSA \"Chico malo\", S.BARBOSA \"Gato negro blues\", y DR.PERRO y MR.CAN con el tema del mismo nombre. Es de destacar que presumiblemente quedarán afuera bandas de la talla de HAMMER, ROLO CASAS, ARMANDO FLORES entre otros.\n- El Vaticano calificó de vulgar a la película \"The butcher boy\" de Neil Jordan, donde SINEAD O'CONNOR personifica a una virgen María un tanto \"humana\".\n- Las próximas fechas en Córdoba son: 14/11 CABALLEROS DE LA QUEMA; 5/12 L7D, RESORTES ANTAGÓNICOS y RAPSODIA; 12/12 PELIGROSOS GORRIONES, TURF 20/12 VIEJAS LOCAS",
+    "6": "- ARIEL ROTH terminó de grabar su disco en New York y según cuentan va a sorprender a propios y extraños\n- Los pibes de ELECTRA ( ex-TRILOGÍA) metieron tres temas en el compilado que está por sacar Buenos Aires Records.\n- En el compilado \"Yo soy nadie\" del sello independiente La Mosca producciones , cuenta con la participación de: LA PERCANNTA con los temas \"Chocolate\" y \"Papi Blues\", INSOLUBLE con \"Lejos de vos\" y \"Fácil se va\", ZONA MUERTA \"Existe un solo ídolo y es tu cerebro\" y \"Humanidad\", PABLO KRANTZ (cantante de PESA NERVIOS) con \"Tenía 18 cuando mi viejo me echó\" (MENOS QUE CERO como invitados) y \"Los tres marineros\", LOS ARGONAUTAS con \"Testigos\" y \"Solo de vos\" y CAE LA PLUMA con \"Sumerge\" y \"Luna Park\".\n- Parece que pronto estará dentro de la discografía inédita \"Stud Free Pub'85\" un CD de LOS REDONDOS con buen sonido y buenos temas como \"mi genio amor\", \"Una tal Brigitte Bardot\", etc.\n- U2 una de las bandas más esperadas en la Argentina se presentará en febrero del '98.\n- Está próximo a salir el film de Jarmush llamado como el último álbum en vivo de CRAZY HORSE (la banda de NEIL YOUNG) \"Year of the horse\" donde se intercalan ensayos y conciertos de CRAZY HORSE con tomas de 1976, 86 y 96, mezclando alta tecnología con tecnología casera.\n- LOS SIETE DELFINES comenzaron su gira \"Venta Directa\" donde con la entrada al espectáculo se venderá el nuevo disco de la banda llamado Dark.\n- ¡Sí! \"Kettle Whistle\" saldrá para fin de año, ¿qué? el nuevo disco de JANE'S ADDICTION que se acaba de reunir con nueva formación: Stephen Perkins y Perry Farrel quienes habian formado PORNO FOR PYROS, a los que se sumaron Dave Navarro y Flea que dejaron momentáneamente a los RED HOT CHILI PEPPERS. Eric Avery no quiso formar parte de esta nueva aventura de JANE'S ADDICTION. El nuevo disco tendrá dos canciones nuevas y el resto serán tomas raras de sus viejos temas.\n- Del recital por los \"20 años de lucha, ni un paso atrás\" que organizaran las Madres de Plaza de Mayo, saldrá un video y un disco doble. Cabe recordar que fueron de la partida: L.GIECO, A.N.I.M.A.L., ACTITUD MARÍA MARTA, LOS PIOJOS, DIVIDIDOS, ATTAQUE 77, T.T.M., BERSUIT VERGARABAT, LA RENGA, RÁTA BLANCA, MALÓN, LAS PELOTAS y CABALLEROS DE LA QUEMA. Había sido anunciada la presentación de RAGE AGAINST THE MACHINE, que no pudieron estar a raíz de un esguince de tobillo que sufriera Zack de la Rocha."
+   }
+  },
+  "1": {
+   "language": "spa",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is an independent underground music fanzine from Argentina covering local and international bands."
+   },
+   "topics": [
+    "Music & Punk",
+    "Politics & DIY"
+   ],
+   "vibes": [
+    "gritty",
+    "defiant",
+    "urgent"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "Córdoba",
+    "country": "Argentina",
+    "year": "1997",
+    "evidence": [
+     "page 9: 'distribuir esta producción independiente en la provincia de Córdoba'",
+     "page 7: 'LOS VISITANTES se lanzan a una gira universitaria nacional que los traerá nuevamente por Córdoba'",
+     "metadata: year 1997",
+     "metadata: country Argentina"
+    ]
+   },
+   "facts": [
+    "Page 7 mentions concerts and releases for late 1997 and early 1998.",
+    "Page 9 mentions Jardombo Records distributing Seremos Destruidos in Córdoba province.",
+    "Page 11 has an article written by Andrés Espíndola and Julio Ferreyra about the struggles of opening bands (teloneros)."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "7": "- En abril vienen los ROLLING STONES a presentar \"Puentes a Babilonia\", aunque por lo que se comenta de los shows de esta gira, pocos son los temas de esta placa que tocan, prefiriendo los viejos temas que los llevaron a ser lo que son. ¿En Córdoba?.\n- LOS VISITANTES se lanzan a una gira universitaria nacional que los traerá nuevamente por Córdoba.\n- El flaco SPINETTA y LOS RATONES PARANOICOS filmaron sendos unpluggeds para la MTV. LOS RATONES tocaron sus temas más conocidos con la colaboración de PAPPO y CHARLY GARCÍA, mientras que el Flaco tocó ocho canciones inéditas junto a LOS SOCIOS DEL DESIERTO y RODOLFO GARCÍA: \"Correr frente a ti\", \"Sueños de hoy\", \"Musulmán\"\", \"Tía Amanda\", etc. Ya estan preparando los discos de estos espectaculos.\n- Se graba por cuarta vez \"La Biblia\", esta vez VOX DEI adicionará un bonus track llamado \"Obertura: el manto de Elías\". Para noviembre estará en las bateas.\n- Después de \"freejack\" (1992) MICK JAGGER vuelve a los sets de filmación, donde hará, en la nueva película de Bent, de cantante de un pub en el Berlín de los 30. Además producirá la biografía del poeta galés Dylan Thomas.\n- Max Calavera, ex- líder de SEPULTURA, producirá el nuevo álbum de A.N.I.M.A.L.\n- Está por salir el \"Greatest hits\" de SOUND GARDEN, que incluye algunas rarezas.\n- R.E.M. grabará a principios de febrero su próximo disco, que será producido por Paul Mc Carthy.\n- Hay rumores de que para el año que viene PINK FLOYD comenzará una gira mundial junto a ROGER WATERS, quién se fuera de la banda en el 86 en no tan buenos términos.\n- Está próximo a aparecer el disco triple de los shows \"Tibetan Freedom Concert\", con la colaboración de PEARL JAM, SMASHING PUMPKINS, RADIO HEAD, BEASTIE BOYS, BJÖRK, etc.\n- Próximos lanzamientos: LOS PIOJOS para enero del 98', ULTRASUAVE (en cualquier momento saca \"Azul\"), lo mismo pasa con CROSSTOWN TRAFFIC, ESTELARES y LOS ARGONAUTAS, \"Una dia perfecto\" ATTAQUE 77 y \"Verde\"de GATO DE QUILMES.\n[photo of R.E.M.]\n[photo of LOS VISITANTES]\n[drawing of a face with text 'UKUKU'S']\nGrabaciones\nDiscos\nCasets\nRemeras\nGorras\nAlta Gracia\nAv. Belgrano 180\n[small logo 'FAUNO SUB']",
+    "8": "- Recientes lanzamientos: TURF, con \"Una pila de vida\", EOY con \"El otro yo del otro yo: la esencia\", PELIGROSOS GORRIONES con \"Antiflash\", NACIÓN HIP HOP, \"Versus\"de IKV, \"Canciones para aprender a bailar\"de los HC chilenos PÁNICO, ÉL MATADERO \"bienvenidos a casa\", \"Todo niño sensible sabrá de lo que estamos hablando\" de FUN PEOPLE, SCRAPS con \"Avarovia\", LA DOBLADA \"Elogio al mal paso\", \"Vitelli's Hell\"de EGO NON FUI, \"Perfectos Idiotas\"de los mendocinos KARAMELO SANTO, CATUPECU MACHU con \"Dale\", TINTOREROS con \"Traicion\", \"Una 22 en la cartera\"del cantante de PESANERVIOS, Pablo Krantz, MASOKA \"Celebracion Oveja\", CURLY con \"No soy de comer tortas\", entre un montón más que nos estamos olvidando.\n- Los metaleros estan de parabienes, porque el 23 de noviembre en Obras estaran BRUCE DICKINSON, SCORPIONS y DIO, mientras que en Ferro estaran el 12 de diciembre MEGADETH, WHITESNAKE, QUEENSRYCHE, RIFF, HALOGENA.\n- Ya esta el resultado del concurso \"Ahora Las Bandas\" y los diez elegidos son ELECTRA, ULRICA, LA REVUELTA, MILONGA CIT, LOS HERMANOS DE MARTIN, LAS TETAS DE ALEJANDRA, 17 CROMOSOMAS, PERMISO JEREMIAS, LA BOUCHARD, GANDINI Y LO BRUCHNO; siendo esta última la seleccionada para grabar su álbum debut.\n- Sale una caja conteniendo seis simples de NIRVANA, \"Smells like teen spirit\", \"In bloom\", \"Come as you are\", \"Lithium\", \"Heart shaped box\" y \"All apologies\", más un par de temas en vivo y cosas raras.\n-Otro compilado más (y van!!), esta vez de la revista Revolver, el que contendrá tres partes, una de remixes (Audio Perú, DDTroniks, Tumbas, etc.), otro de pop ( Turf, Satélite, Los Villanos, etc.) y otro de alternativos (EOY, Suarez, Los Peligrosos, etc.). Para diciembre a solo $10,00.\n[photo of FUN PEOPLE]\n[photo of CATUPECU MACHU]\n[ad for Hi-Fi Mix audio production with details: masterizacion, multicopiado en cassettes y cd, venta de dat, mini disck, cd virgen, cassettes y cintas abiertas, address 25 de Mayo 414, Tel/fax: (051) 240406 -5000- Córdoba, logo 'FAUNO SUB']",
+    "9": "SEREMOS DESTRUIDOS\n[drawing of a creature with text 'SEREMOS DESTRUIDOS']\n[drawing of NATAS CINOMED TE OBSERVA]\nEsta es su primer poducción que fue hecha de forma independiente y que cuenta con un muy buen sonido logrado por el técnico de grabación Eduardo Fabiano. A lo largo de los ocho temas que componen este caset con el mismo nombre de la banda, SEREMOS DESTRUIDOS deja bien en claro que el Hardcore que les gusta está dotado de gran complejidad y sutiles pero potentes arreglos. El lado A comienza con una introducción que deja patente que lo de ellos es más que mera fuerza y potencia, sino que también hay melodía, lo que logran con un base bien compacta a cargo de Leopoldo y Rodrigo, lo que permite a la guitarra de Ramiro jugar un poco más con arreglos y climas (también agregó algunas máquinas); esto sumado a una buena labor vocal de Tiro Loko, hace de esta producción \"una joyita\". Las letras de los temas se centran en la descripción del hombre de estos tiempos y sus flaquezas pero sin caer en la queja por la queja misma. Es un honor para JARDOMBO RECORDS el haber contado con su participación en el anterior número de FAUNO y ahora de distribuir esta producción independiente en la provincia de Córdoba. Hasta el momento podés conseguirla en Ukuku's, Lado B, Waikiki y comunicandote con JARDOMBO, pronto podrás conseguirla en otras disquerías independientes de la zona.\n[ad for LADO-B MUSICA listing bands like 3 COLOURS RED, DIVINE COMEDY, NICK CAVE, CHEMICAL BROTHERS, DAFT PUNK, PRODIGY, BLUR, OASIS, etc., address gral. paz 70 - local 20 - cba, logo 'FAUNO SUB']",
+    "10": "TELONEROS\n[drawing of a figure with a speaker head playing guitar and a cassette recorder on the floor, logo 'FAUNO SUB']\n\"La única vez que nos invitaron y no tuvimos que llevar nada fue con los Demonios, pero porque los chicos son amigos de Paula\" Chino de Ultrasuave.\n\"Las bandas soportes son más bien un mal necesario para los organizadores y la banda grande las necesita solo por los equipos\" Julio de NSNC.\n\"Es una bosta, no podés probar sonido, siempre sonás menos y con la gente quedás pegado como banda soporte; es un riesgo\" Camilo de Ego Non Fui.\nPara muchas bandas del interior que no tienen muchas chances de tocar o que no han llegado a tener una cantidad considerable de público, el hecho de ser teloneros de una banda foranea (generalmente de capital) es importante por los posibles grandes réditos que esto puede acarrear. El status que genera ser soportes de una banda grosa para mucha gente e incluso para algunas bandas es muy importante porque de esa forma se estaría demostrando lo bien que están haciendo las cosas y lo buenos que son. \"Por algo los han elegido, no cualquiera es telonero\" (ilusos); el cartel que da ser teloneros en un show groso es grande también, teniendo en cuenta que por lo general se hacen grandes pegatinas de afiches, las radios comentan el espectáculo y los diarios sacan artículos del mismo (ilusos!); tocar para mucha gente es uno de los argumentos de peso y más acá en Córdoba que los shows autogestionados por las bandas son poco frecuentados por el público (otra vez ilusos); por último la posibilidad de compartir un escenario, hacer contactos y conectarse con músicos de cierta trayectoria es francamente tentador \"ya veo que les gusta y nos vamos a tocar a Buenos Aires con ellos\"(pobres ilusos)",
+    "11": "ONEROS\nPero lo que realmente sucede es otra cosa diametralmente opuesta a esta visiones optimistas. Porque el status que se consigue teloneando a cualquier banda es un fantasma que pintan los organizadores, los cuales eligen a los teloneros de dos formas: al invitar a la banda de sus amigos con \"leche\" para tocar, o invitando a cualquier banda que suene más o menos bien pero que tenga buenos equipos pra prestarles a los músicos de afuera. La elección del telonero no tiene nada que ver con sus propios méritos o con la afinidad musical.\nLa banda soporte no gana en cartel porque es totalmente olvidada por la prensa que se hace antes y después del show; salvo excepciones los afiches de promocion mencionan a las bandas soportes con el mismo tamaño de letra que el lugar donde se pueden adquirir las anticipadas o directamente no los nombran (esto tambien tiene que ver con el hecho de ser elegidos a último momento ante la necesidad de equipos). Los medios gráficos, que ya por sí tienen bastante restringido el espacio para el rock, se limitan, en el mejor de los casos, a mencionar de que tal banda fue soporte pero no agregan ni siquiera si estuvieron bien o mal. lo mismo sucede con programas de radio y TV, que se llenan la boca hablando de rock, pero que se olvidan invariablemente de las bandas que abren; directamente no existen.\nEl grueso de la gente que va a ver determinada banda que ya se ha ganado un espacio, solo va a verla a ella y a nadie más. No va porque le guste el rock sino solo esa banda, y le importa tres pedos quién esté de soporte; y aún más, le molesta que haya una banda antes que la de de fondo, que lo unico qe hace es \"retrazar el comienzo del verdadero show\" y por eso se ganan los insultos de los asistentes mas intolerantes.\nPor último, casi nunca se hacen más contactos que el intercambio teléfonos o alguna cinta, por la sencilla razón de que los músicos foráneos llegan a último momento y cuando el show empieza cada cual está concentrado en ocupar su lugar y hacer lo que le corresponde; mientras el telonero toca, la otra banda está preparándose en los camarines; y de esa forma no hay posibilidad de que se conozcan y intercambien ideas y por ende, menos algún contacto que pueda llegar a tener cierta viabilidad. Ni que decir si la banda viene con el traje de estrella de rock porque ahí ni siquiera habrá el mínimo diálslogo.\nIndudablemente que esta perspectiva funesta cede en los casos en que hay un contacto previo entre ambas bandas que permite una revalorización de la banda más chica, o en los casos de festivales autogestionados en donde la banda con más trayectoria no viene a hacer su show sino a participar de un espectáculo en donde las bandas tienen cierta línea musical que mantienen en gran medida la atención del público.\nConcluyendo: para una banda telonear un show es una cuestión muy importante porque en algunas circunstancias se pueden sacar buenos réditos, pero en la gran mayoría de los casos es totalmente contraproducente por las faltas de respeto a que se ve sujeta, porque el organizador la usa descaradamente para satisfacer sus necesidades, la prensa la olvida invariablemte, la gente no le presta atención y para otra banda solo será un nombre más; en definitiva, un total menosprecio y una banda que permite que no la respeten y no valoren lo que hace, es una banda que ni siquiera se respeta a sí misma.\nPor Andrés Espíndola y Julio Ferreyra\n[small logo 'FAUNO SUB']",
+    "12": "PRODUCCIONES\n[photo collage with band pictures and 'SAYON' logo]\n\"Car Wash\" es la primera producción independiente de POSITION que a pesar de cosas son sorpren[...]\nDe recientísima aparición, esta primera producción de EGO NON FUI, se hizo esperar bastante, para una banda que ya hace tiempo ha ganado un lugar importante en la escena local, que tiene grandes posibilidades de trascender a otros lugares... [texto sobre EGO NON FUI y sus influencias, canciones como Vitelli's Hell, etc.]\n[small logo 'FAUNO SUB']"
+   }
+  },
+  "2": {
+   "language": "es",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is an independent fanzine featuring underground music bands from Argentina."
+   },
+   "topics": [
+    "Music & Punk"
+   ],
+   "vibes": [
+    "gritty",
+    "urgent",
+    "defiant"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "Córdoba",
+    "country": "Argentina",
+    "year": "1997",
+    "evidence": [
+     "page 17: 'EEUU 2528 Bo. San Vicente (5006) Córdoba'",
+     "metadata: 'year': '1997'",
+     "metadata: 'country': 'Argentina'"
+    ]
+   },
+   "facts": [
+    "Page 14 states that ELECTROSHOCK formed in early May.",
+    "Page 14 states that EGO NON FUI formed in October 1995.",
+    "Page 15 states that POLE POSITION formed in early 1995.",
+    "Page 16 states that MEDIUM formed on May 1, 1990.",
+    "Page 16 states that LA GALLINA DEGOLLADA formed in 1992.",
+    "Page 17 states that SAYON formed in mid-1995."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": true,
+    "notes": "Pages 14, 15, 16, and 17 contain published contact phone numbers and a mailing address for band members."
+   },
+   "texts": {
+    "13": "[drawing of a hand holding a speaker]\nFAUNO 2\nELECTROSHOCK POLEPOSITION EGONONFUI LAGALLINADEGOLLADAMEDIUMSAYON",
+    "14": "ELECTROSHOCK\nBanda formada a principios de mayo este año, integrada por Ale en voz, (ex integrante de MAYO FRANCÉS, VACÍO DE FOGLIATO Y MARES Y OTROS SOLES), Américo en bajo (ex-MAYO FRANCÉS Y VACÍO DE FOGLIATO) y Carlos en batería (ex-NO SABE NO CONTESTA).\nEl grupo es escencialmente un trío de bases sobre las que se cantan letras con un estilo muy minimalista y simple. Carlos, uno de sus integrantes, define esta música como un \"pop-rock-punk de los ochenta que no es tan duro por la ausencia de guitarras distorsionadas y que no es tan blando por la ausencia de teclados ambientales o vientos\".\nAlejandro por su parte agrega que la \"banda esta todavía abierta a nuevas cabezas pensantes que quieran ingresar, pero siempre dejando en claro que la banda ya está formada y en todo caso, buscamos algún otro instrumento melódico que enriquezca y defina nuestro sonido, eso no quiere decir que no aceptemos sugerencias, estamos abiertos al cambio\". Queda claro que la banda es una reunión de personas con gustos muy disímiles en lo que respecta a música, como rock, tango y cuarteto (Américo); punk-rock, ska y reggae (Ale) y pop (Carlos); es por ello que la música puede parecer algo extraña y mezclada, aunque el resultado final no sea un rejunte sino una fusión compacta y básica de estilos diversos, con los que se espera llegar a un sonido propio e identificatorio. Para el futuro esperan tocar en el circuito habitual de pubs, para lo cual están envueltos en la tarea de grabar nuevo material con el agregado de guitarras a cargo de Darío un amigo de la banda y ex compañero de Ale en sus tres proyectos anteriores y que hiciera algunas pruebas en los inicios de ELECTROSHOCK.\n\nEGO NON FUI\nSe forma en octubre de 1995 y debuta el 15 de ese mismo mes en el Encuentro de Jazz y Música Latinoamericana 95'. La formación entonces era: Leo Di Giusto en batería, Pola Cornella en guitarra, Marcos Acuña en guitarra, Pablo Suarez en Voz y Camilo Fernández en bajo. Estos dos últimos se habían unido al grupo después de disolver \"KING CHARLES\", una banda de funk que nunca llegó a ser. La mixtura de diferentes gustos e influencias musicales caracterizó a la banda desde un principio aunque con el pasar del tiempo se fueron puliendo aristas alejando el producto final de lo que era en sus comienzos.\nA finales del 95' graban el primer demo, que contenía 5 temas y un pequeño libro con ilustraciones y letras. En 1996 Pola deja la banda y semanas después se suma el saxofonista Esteban Sosa, completando así la formación actual. Este es un año por demás movido para EGO NON FUI; fueron teloneros de TODOS TUS MUERTOS, participaron de la inauguración de FM La Rocka junto a CATUPECU MACHU, LOS BRUJOS, Y LOS VISITANTES, también fueron de la partida en el Nuevo Rock Argentino 96'; además de participar en más de diez fechas autogestionadas. Con muy buenas críticas de parte de la prensa, a fines de 1996 se comienza a gestar su primer producción independiente \"Vitelli's Hell\" que acaba de llegar a las bates; este proyecto los mantuvo ocupados gran parte del 97'. Para contactos con la banda podés comunicarte con Camilo al 051-884199",
+    "15": "POLEPOSITION\nSe formó a principios de 1995, como un proyecto paralelo de Luis (guitarra y voz) que en ese momento formaba parte de SOMA, siendo el resto de sus miembros Nicolás (guittarra), Federico (bajo) y Guido (batería). El nombre que estos cuatro apasionados por el automovilismo pusieron a la banda es el mismo que el del video juego de la Commodore 64 que todavía continua amenizando los momentos previos a cada ensayo. No tratan de definir su música (lo que los condena al rótulo de alternativos) pero tampoco ocultan sus preferencias por SMASHING PUMPKINS, THE CURE, ALICE IN CHAINS y STP que se convierten en sus influencias musicales más inmediatas. POLE POSITION fue una de las bandas que participó en el homenaje a PIXIES y SONIC YOUTH \"Wave of Kool Things\" que organizara Gato de Quilmes (ver EL FAUNO N#1), versionando Dirty Boots de SY. Entre los meses de enero y marzo de este año, se instalaron en la fábrica de jabón en polvo \"Buintel Química\" a grabar el material de su primera producción independiente \"Car Wash\" que contiene además de los temas incluídos en el FAUNO, Invazzión, Sonata caribeña, Cata-tonic, Gran premio, Morulai y Me lleva. En el mes de junio se presentaron en el Ciclo Molotov (donde han pasado los más promisorios representantes de los nuevos sonidos del rock) junto a INDRA e IGUANA LOVERS, evento que lamentablemente no fue transmitido por FM La Rocka (Bs.As.) como lo venía haciendo hasta ese momento. Próximamente POLE POSITION incluirá tres temas en el compilado de la revista Petronilo, de inminente aparición y un tema en un CD compilación de los más nuevo de la escena roquera nacional (ver sección de noticias). En sus presentaciones POLE POSITION suele homenajear a los asistentes con regalos sorpresa y souveniers; ya llevan entregados 500 autitos, 300 imanes para heladera con forma de autos y 200 tuercas mecano, además de información actualizada de la banda. Podés formar parte del POLE POSITION TEAM, club de socios que te asegura descuentos en casets y remeras de la banda, sorteos en los recitales y que te mantendrán al tanto de las actividades de la banda. Comunicate con Elizabeth al 01-783-3852.",
+    "16": "MEDIUM\nFormados el 1 de mayo de 1990, con Pablo Lombardi en bajo, Enrique Paglia en batería, y Sebastián Altamirano en voz y guitarra. MEDIUM ha recorrido un largo camino en estos siete años, acumulando una larga serie de presentaciones en la provincia y en Capital Federal. A poco de formados se incorpora Leonardo Barral en primera guitarra ante la necesidad de mejorar el sonido de la banda. Es con esta fomación que graba su primera producción titulada \"Entre el cielo y el infierno\" que contenía 4 temas. En el año 1992 la banda participa en el álbum compilado \"Rock Made In\", con dos temas de su autoría, que fuera editado en disco. En el año 1993 Sebastián sufre una afección de la garganta y de esa forma se incorpora Maximiliano Alonzo en voz. En el año 1994 reciben en el pub Vía Cerino de Capital Federal, el premio a la mejor banda de Hard Rock del año, evento que fuera televisado por el canal de cable I-Sat. Después de dos años de haber ingresado Maximiliano deja la banda y en su lugar se incorpora Germán \"Pitufo\" Rodriguez, cambiando su rumbo musical. Luego de un tiempo y por problemas personales Leandro se aleja de la banda, quedando MEDIUM integrado por Germán Rodriguez en Voz, Sebastián Altamirano en guitarra, Pablo Lombardi en Bajo y Enrique Paglia en batería. En este lapso de tiempo la banda ha grabado más de ocho demos, la última grabación data del año 1996, de la cual se incluyen en el FAUNO, dos temas de ella. Para contactos comunicarse con Sebastián al TE 051-810480.\n\nLA GALLINA DEGOLLADA\nSus comienzos se remontan al año 1992, oportunidad en que el Ateo, Pablo y Miguel deciden formar LA GALLINA DEGOLLADA, cuyo nombre deriva del cuento de Horacio Quiroga. Tras una larga búsqueda pasaron muchos guitarrista, al final quedó el ex bajista de TANDEM, siendo la formación actual de la banda: En voces, Ateo Recors; en bajo Pablo Krowsty, en tones del infierno Miguel y en la viola Lukita Fuma-T. Desde el año 1993 vienen presentándose en pubs y festivales de esta capital y algunas ciudades del interior. En una primera época sus shows se caracterizaban por la violencia que desencadenaban tanto abajo como arriba del escenario. En el verano del año 96 graban un demo de 3 temas, So'Boleta, Enojado y Malcom X este último que incluimos en este número. Debido a lo que expresan sus letras respecto de la marihuana son considerados una \"banda problema\", carátula que les ha cerrado ciertas puertas y oportunidades, cuestión que no parece molestarles. Mientras aspiran a tener un \"fan club situado en alguna dependencia donde alojen menores con problemas sociales...\", se encuentran trabajando en una producción independiente de 12 temas, la que podrás conseguir en un par de meses. Para contactos comunicarse con Miguel o Pablo al 051-559433.",
+    "17": "[drawings of a creature's head and a bottle with leaves and claws]\nSAYON es una banda formada a mediados de 1995, por Diego en guitarra y voz, Leo en batería, Pablo en bajo y Nicolás como segunda guitarra; luego Pablo decide dejar la banda y Nicolás toma el lugar del bajo, quedando esta formación hasta la actualidad. SAYON (que es sinónimo de verdugo) tiene como temática central de sus letras los problemas sociales y de la humanidad que se reflejan en el hambre, las guerras, la marginación, las sectas, etc.; y reconoce influencias musicales del heavy metal, hardcore y trash, sin olvidar algunas reminiscencias de la música industrial, alternativa y funk. Se presentaron por primera vez el 26 de agosto del 95' en un festival organizado por ellos mismos junto a otras cuatro bandas del género. En abril del 96' son invitados a telonear a NEPAL y URANIO 238 junto a W.O.L.TRASH en el Club Alas Argentinas. Para el mes de julio comparten una gira por Salta y Jujuy junto a NATIVIDAD, ASESINO VIOLETA (Bs.As.) y HAMMER. El 29 de septiembre de ese año se presentan en la Estación Mitre teloneando a HAMMER y LETHAL. En Mayo del año pasado grabaron un demo de cuatro temas (fe oscura, autoextinción, símbolos de impiedad y R.U.A.N.D.A.) que los dejó conformes y con muchas expectativas para grabar más temas con más tiempo y mejor calidad. Esto recién se concretó en los meses de febrero y marzo de este año en que entraron a grabar en estudios Tarkus el material de su primera producción independiente llamada \"Esfuerzo por sentimiento\", que contiene, aparte de los tres temas incluidos en el FAUNO, \"afectada minoría\", \"peste marginal\", \"R.U.A.N.D.A.\", \"símbolos de impiedad\", \"autoextinción\" y \"personal agonía\". Para comunicarse con SAYON podés hacerlo llamando al 051-553351 (Nicolás) o por carta a EEUU 2528 Bo. San Vicente (5006) Córdoba.",
+    "18": "[collage over photo of a face, with small photos of four band members labeled Charly, Julio, Mauricio, Roberto]\nNS/NC\n[partially obscured text columns]"
+   }
+  },
+  "3": {
+   "language": "es",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is an independent counterculture music fanzine featuring band interviews and reviews."
+   },
+   "topics": [
+    "Music & Punk"
+   ],
+   "vibes": [
+    "gritty",
+    "urgent",
+    "earnest"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "Argentina",
+    "year": "1997",
+    "evidence": [
+     "metadata: year '1997', country 'Argentina'"
+    ]
+   },
+   "facts": [
+    "Page 20: Condena Perpetua was formed in early 1994.",
+    "Page 21: Juventud Clandestina was formed in April 1993 by high school students.",
+    "Page 21: Scraps formed in Rosario in 1991.",
+    "Page 22: Los Fabulosos Cadillacs performed at Teatro Griego for an audience of around 1500 people to celebrate the first anniversary of FM La Rocka 97.5."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "19": "- ¿A qué se debe esta separación que tomó al público de sorpresa?\nBueno, creo que el grupo de personas que conformábamos la banda, habíamos llegado a un punto de inflexión y necesitábamos seguir con nuestros proyectos personales, ya sean musicales o no.\n- ¿O sea que la terminó en buenos términos y puede haber alguna reunión en el futuro, por ejemplo, en mi cumpleaños?.\nSí, terminó en buenos términos como no podía ser de otra manera porque somos amigos. Pero esto no significa que vayamos a tocar en tu cumpleaños.\n- ¿Cuál fue la repercusión que sintieron ustedes que tuvo en el público?\nBueno, creo que los más allegados a la banda sintieron algo de tristeza, pero los ochenta mil personas que fueron a ver a Soda Stereo esa misma noche ni se enteraron (risas). Hablado en serio...uno hace música para comunicarse y desde ese punto de vista los números son algo secundario. Por lo menos, nuestros allegados, ahora van a tener la posibilidad de escuchar a dos bandas.\n- Justamente eso te iba a preguntar, ¿cuáles son los proyectos para el futuro?\nBien, Charly ya tenía su banda paralela mientras aún seguíamos con NO SABE NO CONTESTA, que es ELECTROSHOCK, banda que particularmente me gusta mucho. Y voy estoy ormando una banda con Sicka, en bajo y nuestra reciente incorporación Desiderio Rolón 660. Creo que todavía estamos muy cruditos debido al cambio musical, producto de los deseos e intensiones que tenemos y a la falta de un baterista humano.\n- ¿Y Mauricio y Tito qué hacen?\nSiguen con sus estudios universitarios, lo cual creo que es muy importante para ellos. :-Cambiando de tema ¿Cómo ves la escena local?\nLa escena local, musicalmente, no tiene nada que envidiar a nadie, recalco esto porque siempre se trató a las bandas cordobesas como inferiores a otras de otros lados. Sin embargo, las personas que tienen la posibilidad de que estas bandas puedan surgir, parece que no piensan lo mismo. Entonces la escena local se mueve como siempre lo hizo, con bandas que demuestran tener gran creatividad, ganas y perseverancia, con productores que no hacen una mierda por ellos y con un sin número de gente que no valora el hecho artístico que estas bandas generan.\n- ¿Y cual es la solución para esto que comentás?\nCreo que la solución esta en las manos de los que tienen los medios, sobre todo económicos. Las bandas ya lo hacen todo: crean, ensayan, tocan, organizan fiestas y se mueven de un lugar a otro\npara conseguir un lugar donde tocar, también producen y distribuyen sus propias grabaciones. Pero tanto los medios como los productores y las entiades oficiales no ofrecen un espacio real para este movimiento. Son ellos los que tienen la solución y no hacen nada. Indudablemente el rock en Córdoba no es un negocio que reditue y lo que no reditua no sirve, es así como encaran el ejercicio de la cultura.\n- Sin embargo NO SABE NO CONTESTA hizo bastantes cosas ¿Cómo se las arreglaron?\nEs una lucha, indudablemete hemos podido hacer un montón de cosas, pero no se nos facilitó ningún medio, no hay ninguna infraestructura montada para esto, por lo tanto el tiempo te puede desgastar, y es esta infraestructura la que necesitamos, pero nadie se anima a encamrlá.\n- Pero concretamente ¿Cómo hicieron ustedes para lograrlo?\nY bueno pusimos plata de nuestro bolsillo y recibimos el apoyo incondicional de nuestros amigos. Asi logramos sacar dos producciones independientes, que distribuye JARDOMBO, grabadas en nuestra sala de ensayo, que no es una sala sino la casa de uno de los integrantes También el año pasado logramos hacer un ciclo de fiestas en lugares que alquilábamos y pagábamos con lo recaudado en ellas, estas eran la Fiestas De Queruza, casi el único espacio donde se podía tocar ya que en Córdoba se habían cerrado todas las puertas; así pasaron un montón de grupos de Alta Gracia, Córdoba y Buenos Aires... en cualquier momento empiezan de nuevo.\n- ¿A quién rescatás musicalmente en Córdoba?\nRescato a todas las bandas que en si demuestren estar haciendo algo que los satisface a pleno, más allá de mis gustos personales. Pero si me preguntas sobre gustos personales, me gustan LAS ABUELAS MECÁNICAS, RAPSODIA, ELECTROSHOCK Y SAN EMILIANO.\n- ¿Cuándo debuta tu nueva banda?\nComo dije antes todavía estamos empezando y estamos empezando de cero, ya que como usuario de máquinas de ritmo soy muy buen dibujante. Es más, ni siquiera tenemos nombre y lo que estamos haciendo por el momento es ensayar y tratar de plasmar y unificar ideas.\n- ¡Esperamos contar con su colaboración para cuando tengan algo grabado!\nPor supuesto, valoro mucho esta revista, ya que tiene muy en cuenta a los músicos locales.\n[drawing of a small figure at bottom right]",
+    "20": "[Illustration of a padlock with headphones]\nA principios de 1994, CONDENA PERPETUA, logra una formación estable, la cual se componía de Sergio Lucero en voz y guitarras, José Gago en bajo, y Hernán Cobo en batería; cultivando un género punk casi estricto; descubren la tecnología MIDI, cuando les surge la necesidad de escribir sus partituras para registrarlas en SADAIC. Esto sumado a la incorporación de pedales de efecto a la guitarra y la voz, hace que al rótulo punk, se le agregue el concepto Tecno. En 1996, CONDENA PERPETUA entra por primera vez a estudios para grabar \"No me importa\" y \"No queremos\" que fueron editados en el compilado \"Dando Vuelta la Realidad\" junto a bandas como ADRENALINA, ARISTYOCRACIA, BERSAKERS, AMENAZA, VISIÓN NOCTURNA Y TRICKTITUM. \"AMENAZA y CONDENA PERPETUA se perfilan como lo más logrado y la fuerza de ARISTTOCRACIA les abre crédito para el futuro\" revista Madhouse (N#59 pag.40). A causa de diferencias musicales devino la separación amistosa de la banda a fines del 96. Sin embargo, siendo Sergio el autor de los temas decidió buscar nuevos músicos y continuar con CONDENA PERPETUA. Durante 1997 mientras Sergio prueba musicos, decide terminar de grabar varios temas que tenia empezados, así nace \"Tecno Punk\", última producción de la banda, que contó con la colaboración de Hernán Cobo en batería, Fabián Alfonzo en bajo, Yolanda Quiroga en coros y Fernando Estevez en saxo. Este CD se vende exclusivamente en los Shows o por internet. La formación actual es: Sergio Lucero en voz y guitarra, Roberto Altamirano en bajo y Roberto Gomez en batería. Es de destacar que CONDENA PERPETUA asume en su música un compromiso social y político, no limitándose a lo estrictamente musical, como claramente puede verse en sus letras.\n[Advertisement block for Jekill & Hyde, revistas-libros-afiches- cine y música, galería Cinerama - loc. 73 - C.B.A.]",
+    "21": "En abril de 1993, siendo aún estudiantes secundarios, Diego Bianchi en guitarra y coros, Dino Fumagalli en voz, Matías Marty en bajo y coros, y Juan Manuel García Montiel en batería, forman JUVENTUD CLANDESTINA. La banda procura incluir en todos sus temas una dosis de melodía y arreglos elaborados para no caer en la monotonía y el aburrimiento, asegurando ser una banda en crecimiento que busca su propio estilo. En la trayectoria de la banda se destacan la presentación a beneficio del Hospital Muñiz para las madres con Sida, en la Cárcel de Caseros, en el anfiteatro del Parque Centenario para un festival organizado por la dirección artística del Teatro San Marín; además fueron invitados por Pappo para participar en su concierto por sus 25 años con la música, evento denominado Fierrock que no se llevó a cabo por razones climáticas. Actualmente JUVENTUD CLANDESTINA organiza sus propios recitales invitando a bandas amigas, para de esta forma terminar con la venta obligatoria de entradas que los dueños de pubs exigen. Están trabajando en una producción independiente la cual contaría con 11 temas, y que seria obsequiada en los recitales de la banda.\n[Advertisement block for SCRAPS]\nSCRAPS se formó en la ciudad de Rosario en el año 1991 con Fernando en voz, Kamikaze en bajo, Vanyo en guitarra, Hamburguesa en Teclados, Pizzin en batería, Xeio en Saxo, Nico y Vignoli en Trompetas. Gracias a innumerables presentaciones junto a Babasónicos, Fun People, Los Brujos, Flema, Las Plantas de Shiva, y a su poderio en vivo tiene un lugar de importancia en la escena Ska nacional. Sus influencias pasan por bandas como Big Audio Dynamite, Tha Clash, Los Toreros Muertos, Bad Manners, Selecter, Specials, Dead Kennedy's entre otros. Se han presentado en diversos lugares, Rosario, Paraná, Santa Fe, Buenos Aires, impactando al público tanto por su música como por la imagen y la puesta en escena. Sus letras se basan en aspectos sociales, visiones irónicas de la realidad, su ciudad, etc, y dejando en claro su postura contestataria. \"AVAROVIA\" es su primer material para el sello Pinhead Records que lleva ya más de 500 copias vendidas en dos meses. Los once temas que contiene el caset mezclan Clan Ska, Funk, Reggae, Beat, Hardcore, etc; lo que los convierte en una banda accesible para los oídos del público medio. La banda incluyó dos temas en el compilado \"Argentina Skamania\" editado en CD por El Kuraca Discos, además se encuentra presentando su poderoso show por varias partes del país, y en los próximos meses harán lo propio en Córdoba capital y Rio IV. Esperamos verlos.\n[Advertisement block for DISQUERÍA SONORAMA, URQUIZA 60 - ALTA GRACIA]",
+    "22": "[Title: SHOWS]\nLOS CADILLACS\nEI FAUNO estuvo presenciando el fabuloso recital de los FABULOSOS (valga la redundancia) CADILLACS, que contó con la presencia de 1500 personas aproximadamente que llenaron la casi totalidad del Teatro Griego. La excusa para esta presentación de \"Fabulosos Calavery\" fue el festejo del primer año de emision de la FM La Rocka 97.5. Con treinta minutos de atrazo el espectáculo abrió con \"El muerto\", tema que sintetiza la temática y dirección musical de los últimos dos álbumes, continuando con temas de sus anteriores trabajos y finalizando con los clásicos de siempre: Silencio Hospital, Mal Bicho, Vasos, Etc. Es de destacar la poca comunicación que mantuvieron con su público y el bajo volumen del sonido, pero a pesar de estas \"pequeñas\" falencias, LOS FABULOSOS sonaron muy bien. También estrenaron nuevo integrante, el guitarrista Ariel Minimal (líder de PEZ, ex LOS MINIMAL y MARTES MENTA) que expuso una desconocida veta latina que dotó de nuevos aires a la banda luego de la partida del saxofonista Sergio Rotman (lider de CIENFUEGOS).\nEGO - CATUPECU\nUna vez más el FAUNO, presente en los eventos que interesan a la nación, que en esta oportunidad fue el recital a cargo de EGO NON FUI y CATUPECU MACHU que, el día viernes 7 de noviembre en Río Pub, presentó \"Dale\".\nUna vez más La Rocka nos tuvo preparado una noche con el mejor rock de estos últimos años, la noche comenzó a la 1 y media con un set compactísimo de EGO NON FUI, como nos tienen acostumbrados desde hace tiempo; sin más palabras, ¡BARBARO!. Casi finalizando su show subieron dos lanzallamas de sexo femenino, que quisieron besar a Camilo, el bajista, pero no lo alcanzaron ni a palos. De la segunda mitad de la noche se hizo cargo un CATUPECU MACHU cargado de energía roqueraza que a pesar de tener incovenientes con el equipo de bajo, hizo levantar al público que a duras penas llenaba el lugar. Tanto fue así que a pesar de tener que tocar un tema solo con la guitarra y su distorsión, la gente se sintió al pelo, al ver una banda que a pesar de todo le pone el pecho a la situación y que sin importarle un pedo, hace lo suyo arriba del escenario. Viva el rock vivo y con sangre en las venas.\n[Advertisement block for PILMAIQUEN VIDRIERÍA]",
+    "23": "[Full page collage/poster featuring images of Kelly Deal and text 'LAS DEAL' and 'Kelly']",
+    "24": "La nueva cuestión de Kelly. La guitarrista de The Breeders comienza de nuevo después de dejar el hábito. Puede haber modas en la música y en la ropa, la cantante y guitarrista Kelly Deal se pregunta si tal vez las drogas también pueden tener sus modas. Si esto es cierto, entonces la heroína, la adicción de que Deal acaba de librarse, es la sustancia de moda. Hasta la Rolling Stone se ha puesto en campaña de criticar el uso de heroína. \"Por un tiempo hubo elementos especiales para el crack\" dice Deal. \"Tal vez las drogas son como la ropa y vienen por modas\". La heroína hace poco se llevó al tecladista de Smashing Pumpkins Jonathan Melvoin y hizo que Jimmy Chamberlin fuera echado de la banda igual que Shannon Hoon de Blind Melon (quien también jugaba con cocaína). La adicción del cantante de Stone Temple Pilots Scott Weland descarriló a la banda. No nos olvidemos del pobre Kurt Cobain. Kelly Deal, quien estaba al frente de The Breeders con su hermana Kim, se unió a la multitud, después de estar muy mal tratada y ha cambiado su vida. Para ella, sin embargo las drogas no fueron una vida \"una vida\". Desde que tenía cinco años tomaba remedios para la tos. Me encerraba en el armario y tomaba codeína\". \"¿Es raro Sabés? Supongo que es bastante común... personalidades adictivas.\" El resultado es THE KELLY DEAL 6000, un nuevo grupo que recientemente lanzó su álbum debut \"Go to the Sugar Altar\", bajo su propio sello Nice Records. \"La música es algo que me encanta hacer. Y no pensaba que no me las podía arreglar sin drogas, también pensaba que no podía ir al bar sin estar dada vuelta. siempre las ponía juntas pero fue bueno darme cuenta de que no tenía que estar de la cabeza para escribir música copada\". A pesar de que ayudaba a hacer las canciones para The Breeders, Deal dice que esta fue su primera incursión en escribir letras. \"estaba de la cabeza todo el tiempo. No tenía las herramientas para estar sobria y perseberar y todo lo demás que hace falta. Si existe algo llamado creatividad, esa estaba siempre al máximo\" dice de sus años en The Breeders. Hacer el disco fue un componente integral de la recuperacion de su adicción; a pesar de que no tenía la intención de sacar un disco y formar una banda. \"Las canciones no fueron escritas por algo en especial. Empece a escribir en mayo del año pasado cuando entré en tratamiento. Y entonces, el 2 de agosto cuando salí de ahí, entré en el estudio de grabación\" dice, y agrega que muchas de las canciones estan basadas en historias que escucho de otra gente mientras estaba en tratamiento. \"No es como; oh si soy yo. estoy en tratamiento, es mas bien, conoci a este tipo y me conto sobre esto y está relmente bueno\" THE KELLY DEAL 6000 será su salida creativa para un futuro predecible y contesta todas las preguntas sobre The Breeders con lo que ella llama \"una respuesta comodín\". \"es la banda de mi hermana\".\nKelly Deal admite que sobriedad fue la clave para concretar su primer proyecto fuera de The Breeders. Pero aún después de que la cuestión de la heroína la mandara a rehabilitación, Deal dice que no siente que tenga que probar nada con su nuevo disco \"Go to The Sugar Altar\". \"No fue tan melodramático\" dice la cantante que lidera de THE KELLY DEAL 6000 \"En ese momento hacer cualquier cosa era importante.\" Era una guitarrista novata cuando se junto con su hermana gemela Kim, que formó The Breeders en 1992. Un año más tarde la banda lanzó su álbum \"Last Splash\". De acuerdo con Deal es muy común que la gente crea que \"no tenga idea de lo que estoy haciendo\". \"Hago las cosas rapido y como salgan\", dice Deal del disco, \"me gusta que sea así. Me siento muy presumida por esto. De eso se trata el rock: todos pueden hacerlo. Estoy contenta de ser una prueba de esto\". Deal dice que su esfuerzo como solista es también especial porque fue su primer experiencia escribiendo temas. \"Empecé a escribir sola durante el tratamiento. Lleve mi guitarra acústica conmigo. No sé como tocar los primeros acordes de Escalera al Cielo, no sé tocar canciones de los Beatles, entonces cada vez que agarraba la guitarra ponía lo mio, le puse palabras que no me avergonzaran al cantar y evolucionaron en canciones.\" Deal se enganchó con su colega músico Jesse Colin Roff quien también estaba en tratamiento. El la ayudó a juntar a los 6000, originalmente llamados SOLID STATE. \"Go to The Sugar Altar\", nació poco después y fue lanzado bajo el sello propio de Deal, Nice Records. Deal dice que fue \"hacerca del viaje, no del destino\". Deal fue ayudada por Dave Shouse de THE GRIFTERS y por Jimmy Flemion de THE FROGS. Lo de la sobriedad está funcionando. \"Fue más fácil de lo que pensé que seria. Estoy descubriendo que puedo hacer cosas tan estúpidas como tener mi propio sello. Solo fue gracias a estar sobria que las cosas salieron así. Es una buena recompensa si se quiere\"."
+   }
+  },
+  "4": {
+   "language": "spa",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is an independent music fanzine featuring band interviews, reader letters, and DIY contact info."
+   },
+   "topics": [
+    "Music & Punk",
+    "Politics & DIY"
+   ],
+   "vibes": [
+    "gritty",
+    "earnest"
+   ],
+   "origin": {
+    "publisher": "Jardombo Records",
+    "collective": "El Fauno",
+    "city": "Alta Gracia",
+    "country": "Argentina",
+    "year": "1997",
+    "evidence": [
+     "page 28: 'JARDOMBO RECORDS'",
+     "page 28: 'OLMOS 608 - ALTA GRACIA (5186)'",
+     "metadata: year '1997'"
+    ]
+   },
+   "facts": [
+    "page 25: Kim Deal formed THE AMPS after The Breeders went on hiatus.",
+    "page 25: The Amps' first album 'Pacer' came out in 1995 on 4AD/Elektra.",
+    "page 26: Claudio De Palma from Lanús wrote a letter to the zine about independent music.",
+    "page 26: Jardombo Records released cassettes by No Sabe No Contesta.",
+    "page 28: Jardombo Records is located at Olmos 608, Alta Gracia."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": true,
+    "notes": "Page 26 contains a reader's personal name, home address, and apartment number (Claudio De Palma, Pringles 2022 depto.3 (1824) Lanús)."
+   },
+   "texts": {
+    "25": "Con The Breeders en suspenso reduce su sonido\ny forma THE AMPS. Dayton, Ohio, la ciudad que\nexplota bandas como maíz. Acá hay un sumario:\nGUIDED BY VOICES, BRAINIAC, THE TASTIS,\nTHE METOD, THE AFGHAN WIGS, y quien nos\ncompete hoy, THE AMPS. Una especie de super\ngrupo de la escena de Dayton, THE AMPS tiene a\nuna tal Tammy Ampersand al frente. ¿Nunca\nescuchaste hablar de ella?, probá con \"Kim Deal\".\nAh, ahora estamos en territorio familiar. Kim Deal,\nex-pixies quien, junto a su hermana gemela\nKelly y Tanya Donelly, formó The Breeders como\nbanda paralela. Esta pasó a ser su única banda\ndespués de que se separara de Frank Black de\nPixies, entonces The Breeders lannzó \"The Last\nSplash\" en 1993. La banda está actualmente en\nsuspenso, debido principalmente a que Kelly Deal\nestá teniendo problemas con la heroína. Mientras\ntanto, Kim y el bajista de The Breeders , Jim Mac\nPherson, tomaron un par de miembros de THE\nTASTIES y empezaron a tocar como THE AMPS.\nEl primer álbum de la banda, \"Pacer\", salió en\n1995 bajo el sello 4AD, la misma división de\nElektra que sacó The Breeders y Pixies. Grabado\nen seis diferentes estudios de Norteamérica y uno\nen Irlanda, la guitarra base de baja fidelidad de\n\"Pacer\" fue una decepción para la mayoría de los\nfans de The Breeders, quienes esperaban al\nmenos un arreglo rápido a la estructura bizarra de\nlas canciones, a las voces llenas de efectos y al\ngroove pop- punk- ruidoso que llevó a \"The Last\nSplash\" a la cima. Contactada recientemente en\nsu casa de Oakwood, un tranquilo suburbio de su\npueblo, Deal habló con nosotros sobre la vida en\nOhio, la biología y sobre el Marqués de Sade. -\n¿Entonces Dayton es la respuesta del\nmedioeste a Seattle?. - (Risas) La única gente\nque va a ver bandas acá son otras bandas. (Un bip\nsuena atrás) Esperá, me está llegando un Fax....\nme cago!, esta revista británica me sigue\nmandando faxes con la misma pregunta a cada\nrato. Veamos que quieren (risas) mirá, quieren\nsaber que autor ha sido una influencia importante\nen mi trabajo. ¡ja!. -¿No te importa la pregunta? -\nJamás he conectado la música con libros, pará, no.\nNo es del todo cierto \"Cannonball\" fue inspirado\npor los escritos del Marqués de Sade - ¿Qué? ¿\"I'll\nbe the long in your reggae song\" (seré el\ncampanazo en tu canción reggae) fue inspirado\npor el Marqués?. - Bueno, no justamente ese\nverso. Pero el mensaje de la canción en sí, se toma\nen broma al Marqués de Sade y su libertina\nposición de que si era más rico que alguien\nentonces podían ser utilizados por él. Juegos.\nDecía \"Vamos, la vida no es un concurso\". -\n¿Entonces sos bastante anti-Sade?. -No sé.\n\nDespués descubrí que le\nchupaba los mocos de la\nnariz a la gente y pensé que\nla gente más bien mandaba.\n-¿Que te parece los\nfenómenos de Dayton?\nParece ser un suelo\nbastante fértil para ser un\npueblo chico. -Si, hay\nmuchas buenas bandas que\nson de acá; pero lo irónico es\nque acá en Dayton nadie lo\nsabe. No hay una escena\nmusical agitada ni nada de\neso. Los chicos solo quieren\nver a BUSH y a PEARL JAM. No les importa si la\nmúsica es buena, si no tiene un nombre\nreconocido no les interesa. -¿Si está tan muerto\nporque vivís acá?. - Es lindo acá. Tengo un lindo\npatio con ardillas. Mirá, yo no soy de esas\npersonas que se apegan al lugar donde viven. La\nverdad, lo único que me interesa en fumar\nmarihuana y hacer música, asi que no me importa\ndonde esté es siempre y cuando pueda hacer esto.\nEsto suena patético, estoy segura, pero es la\nverdad y me gusta la honestidad, especialmente\nporque me importa un carajo lo que piense la\ngente. -¿En Dayton sos Kim Deal la estrella de\nrock o la chica rara de la otra cuadra?. -Un poco\nde las dos cosas. Cuando The Breeders estaba de\nmoda, y el video de \"Cannonball\" salía por la tele, la\ngente me conocía porque tenemos MTV, acá.\nAhora más o menos se han olvidado, lo que me\nparece bien. De todas formas siempre me dejan\nsola, está bárbaro. -¿Tenies un titulo en biología\n¿Si no fueras música estarías metida en\nciencia?. -Si, supongo que sí. La biología era lo\nmío. Para mí, la matemática era imposible. Puras\nideas intangibles enganchas idea con idea, con\nidea, con idea, y yo era mala para eso. Necesito\nalgo real, que pueda tocar y con la biología\nsimplemente visualizás y memorizás, eso sí\npuedo. -¿Habrá alguna vez otro disco de The\nBreeders?. -Si ninguno de nosotros está en la\ncárcel, vamos a hacer uno pronto, si. -¿Hay\nalguna ciudad donde te gustaría tocar, donde\nno hayas tocado todavía?. - Me gustaría tocar en\nBrasil o Indonesia. Y me encantaría tocar en\nJamaica. Escuche que si a la gente le gustas,\nempiezan a tirar tiros al aire. ¿No seria bárbaro?.\n[drawing of a face in the upper right corner]",
+    "26": "[collage background with stamps and numbers]\n\n\"Antes que nada, me presento, mi nombre es Claudio y\nsoy un porteño amante del rock nacional y sobre todo del\nrock independiente hecho a pulmón, de esta manera es\nque conocí a los chicos de SEREMOS DESTRUIDOS,\nlos cuales conocen mis inquietudes y me hicieron llegar\nla revista y el primer cassette de EL FAUNO, a un precio\nasombroso para este país y con un material\nbuenísimo. Mi intención con esta nota es ... averiguaron\nand mangazo, ya que a veces es bastante difícil conseguir\nmaterial e información de bandas de otras provincias y\nlos pocos negocios que hay en Buenos Aires que pueden\nvender este material lo hace bastante inaccesible, por\neso me pareció una barbaridad el precio de la revista con\nel cassette. Entonces, mi idea es ver que posibilidades\nhay de hacerme llegar desde información hasta el\nsouvenir más preciado que pueda desear un\ncoleccionista como yo. También veo que ya van por el\ncuarto cassette en la compañía, también me gustaría\nsaber cuáles fueron los anteriores y cómo conseguirlos.\nEsperando sepan disculpar tanto mangazo junto y con\nganas de que puedan satisfacer alguna de mis\ninquietudes y que cuando saquen el próximo número de\nEL FAUNO, se olviden de uno como yo. Chau y hasta\npronto. Claudio De Palma, Pringles 2022 depto.3 (1824)\nLanús.\n\nEstimado Claudio, nos pone muy bien lo que nos\ncontás, porque nos da la pauta de que estamos por buen\ncamino. Para hacer más fácil tu acceso a las bandas que\nsalen en el FAUNO, es que a partir de este número\nincluimos direcciones y teléfonos para que te\ncomuniques directamente con ellas, además publicamos\ntu dirección para las dudas alguna banda quiera contribuir\ncon tu colección de bandas independientes. Respecto de\nlos otros casets que ha editado JARDOMBO\nRECORDS, son las dos producciones independientes de\nNO SABE NO CONTESTA, \"No sabe no contesta\" y\n\"Maravillosamente inútil\" y un simple de la misma\nbanda llamado \"Pájaro de tormentas\" los que muy\npronto podrás conseguir en Parque Rivadavia. Gracias y\nesperamos que este número también te guste.",
+    "27": "VENDEMOS\nremeras BUZOS MOCHILAS PANTALONES\n\"ROCK\"\nTATUAJES artísticos / material totalmente descartable / máxima higiene / completa esterilización / estudio avalado por la asociación cordobesa de tatuadores profesionales\ncolocación de AROS / perforaciones en ombligo / ceja, nariz, oreja / aros de acero quirúrgico / perforación con material descartable\nTUCUMAN 41 - CORDOBA\n[logo: ROOF ROCK ROCKERIA TUCUMAN 41]\nDESCONTROL ROCKERIA\nX Remeras\nX Anillos\nX Busos\nX Banderas\nX Accesorios\n27 DE ABRIL 276 - LOCAL 2\nGAL. PASEO DEL MILAGRO\nTATUAJES ARTÍSTICOS\n[logo: SK TATTOO with skull and swords]\nTINTAS VEGETALES A COLOR\nCOMPLETA ESTERILIZACIÓN\nAGUJAS Y MATERIALES DESCARTABLES\n25 DE MAYO 44 - LOCAL 49\nGALERÍA COMERCIAL",
+    "28": "[logo: JARDOMBO RECORDS with drawing of a figure on a motorcycle]\nOLMOS 608 - ALTA GRACIA (5186) - Fax: 0547-20577\nE-mail: dequeruza@hotmail.com"
+   }
+  }
+ },
+ "synthesis": {
+  "is_zine": {
+   "verdict": "zine",
+   "reason": "It is an independent fanzine featuring underground music scenes, band interviews, and DIY news from Argentina."
+  },
+  "topics": [
+   "Music & Punk",
+   "Politics & DIY"
+  ],
+  "vibes": [
+   "gritty",
+   "urgent",
+   "defiant"
+  ],
+  "origin": {
+   "publisher": "Jardombo Records",
+   "collective": "El Fauno",
+   "city": "Alta Gracia",
+   "country": "Argentina",
+   "year": "1997"
+  },
+  "original_language": "es",
+  "description_en": "An independent Argentine fanzine from November 1997 covering local music scenes, band interviews, and underground news.",
+  "about_en": "Published in November 1997 by Jardombo Records in Alta Gracia, Argentina, this issue of Fauno serves as a vital chronicle of the underground rock and punk scenes in Córdoba and beyond. It features interviews with bands like The Breeders and No Sabe No Contesta, local gig reviews, and independent music news. Crafted with a gritty, defiant DIY spirit, it documents the struggles and creativity of local musicians facing indifferent media and promoters.",
+  "description_original": "Un fanzine independiente argentino de noviembre de 1997 que cubre escenas musicales locales, entrevistas a bandas y noticias underground.",
+  "about_original": "Publicado en noviembre de 1997 por Jardombo Records en Alta Gracia, Argentina, este número de Fauno funciona como una crónica vital de las escenas de rock y punk underground en Córdoba y más allá. Incluye entrevistas con bandas como The Breeders y No Sabe No Contesta, reseñas de recitales locales y noticias de música independiente. Elaborado con un espíritu autogestivo, descarnado y desafiante, documenta las luchas y la creatividad de los músicos locales frente a medios y promotores indiferentes.",
+  "ungrounded_dropped": []
+ },
+ "translations": {},
+ "requests_used": 8,
+ "updated_at": "2026-12-31T02:36:13+00:00",
+ "flags": [
+  "content: personal info - Pages 14, 15, 16, and 17 contain published contact phone numbers and a mailing address for band members.",
+  "content: personal info - Page 26 contains a reader's personal name, home address, and apartment number (Claudio De Palma, Pringles 2022 depto.3 (1824) Lanús)."
+ ],
+ "screen": {
+  "hate": {
+   "found": false,
+   "reason": ""
+  },
+  "right_wing": {
+   "found": false,
+   "reason": ""
+  }
+ },
+ "notes": {}
+}

@@ -1,0 +1,661 @@
+{
+ "id": "8-en_20250723_202507",
+ "status": "done",
+ "started_at": "2026-12-31T02:12:01+00:00",
+ "entry": {
+  "id": "8-en_20250723_202507",
+  "title": "Liminal #8 EN",
+  "maker": "Linus Andryushchenko",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "en",
+  "language_raw": "eng",
+  "year": "2025",
+  "date_raw": "2025-05-01T00:00:00Z",
+  "license": {
+   "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "code": "by-nc-sa",
+   "name": "CC BY-NC-SA 4.0",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/8-en_20250723_202507",
+  "manifest_url": "https://iiif.archive.org/iiif/3/8-en_20250723_202507/manifest.json",
+  "page_count": 20,
+  "subjects": [
+   "comics",
+   "fanzine",
+   "comix",
+   "blackandwhite",
+   "art",
+   "illustration",
+   "liminal"
+  ],
+  "collections": [
+   "comics_inbox",
+   "comics",
+   "folkscanomy",
+   "fav-gal_gadot_aka_wonder_women",
+   "fav-under_to_tv"
+  ],
+  "description_raw": " ",
+  "flags": [],
+  "collected_at": "2026-12-07T03:34:50+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/8-en_20250723_202507%2F8EN_jp2.zip%2F8EN_jp2%2F8EN_0000.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/8-en_20250723_202507%2F8EN_jp2.zip%2F8EN_jp2%2F8EN_0001.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/8-en_20250723_202507%2F8EN_jp2.zip%2F8EN_jp2%2F8EN_0002.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/8-en_20250723_202507%2F8EN_jp2.zip%2F8EN_jp2%2F8EN_0003.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/8-en_20250723_202507%2F8EN_jp2.zip%2F8EN_jp2%2F8EN_0004.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/8-en_20250723_202507%2F8EN_jp2.zip%2F8EN_jp2%2F8EN_0005.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/8-en_20250723_202507%2F8EN_jp2.zip%2F8EN_jp2%2F8EN_0006.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/8-en_20250723_202507%2F8EN_jp2.zip%2F8EN_jp2%2F8EN_0007.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 9,
+   "label": "8",
+   "image": "https://iiif.archive.org/image/iiif/3/8-en_20250723_202507%2F8EN_jp2.zip%2F8EN_jp2%2F8EN_0008.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 10,
+   "label": "9",
+   "image": "https://iiif.archive.org/image/iiif/3/8-en_20250723_202507%2F8EN_jp2.zip%2F8EN_jp2%2F8EN_0009.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 11,
+   "label": "10",
+   "image": "https://iiif.archive.org/image/iiif/3/8-en_20250723_202507%2F8EN_jp2.zip%2F8EN_jp2%2F8EN_0010.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 12,
+   "label": "11",
+   "image": "https://iiif.archive.org/image/iiif/3/8-en_20250723_202507%2F8EN_jp2.zip%2F8EN_jp2%2F8EN_0011.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 13,
+   "label": "12",
+   "image": "https://iiif.archive.org/image/iiif/3/8-en_20250723_202507%2F8EN_jp2.zip%2F8EN_jp2%2F8EN_0012.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 14,
+   "label": "13",
+   "image": "https://iiif.archive.org/image/iiif/3/8-en_20250723_202507%2F8EN_jp2.zip%2F8EN_jp2%2F8EN_0013.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 15,
+   "label": "14",
+   "image": "https://iiif.archive.org/image/iiif/3/8-en_20250723_202507%2F8EN_jp2.zip%2F8EN_jp2%2F8EN_0014.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 16,
+   "label": "15",
+   "image": "https://iiif.archive.org/image/iiif/3/8-en_20250723_202507%2F8EN_jp2.zip%2F8EN_jp2%2F8EN_0015.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 17,
+   "label": "16",
+   "image": "https://iiif.archive.org/image/iiif/3/8-en_20250723_202507%2F8EN_jp2.zip%2F8EN_jp2%2F8EN_0016.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 18,
+   "label": "17",
+   "image": "https://iiif.archive.org/image/iiif/3/8-en_20250723_202507%2F8EN_jp2.zip%2F8EN_jp2%2F8EN_0017.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 19,
+   "label": "18",
+   "image": "https://iiif.archive.org/image/iiif/3/8-en_20250723_202507%2F8EN_jp2.zip%2F8EN_jp2%2F8EN_0018.jp2",
+   "width": 1749,
+   "height": 2481
+  },
+  {
+   "n": 20,
+   "label": "19",
+   "image": "https://iiif.archive.org/image/iiif/3/8-en_20250723_202507%2F8EN_jp2.zip%2F8EN_jp2%2F8EN_0019.jp2",
+   "width": 1749,
+   "height": 2481
+  }
+ ],
+ "batches": {
+  "0": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is an independent self-published comic zine."
+   },
+   "topics": [
+    "Art & Comics",
+    "Sci-Fi & Weird"
+   ],
+   "vibes": [
+    "weird",
+    "gritty",
+    "melancholy"
+   ],
+   "origin": {
+    "publisher": "Les Éditions de la Marge",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "2025",
+    "evidence": [
+     "page 1: 'Les Éditions de la Marge'",
+     "page 1: 'May - June 2025'"
+    ]
+   },
+   "facts": [
+    "Page 1 states the issue is Liminal 8, May - June 2025, published by Les Éditions de la Marge.",
+    "Page 2 mentions the creator is struggling with InDesign and uses a physical format.",
+    "Page 2 states Liminal is on Mastodon at https://mastodon.art/@flesh_and_wires."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "1": "[drawing of a comic panel page] 8 LIMINAL May - June 2025 // Les Éditions de la Marge [QR code]",
+    "2": "EDITORIAL\nBinge-reading webcomics (The Dancing Bones, Bicycle Boy et Rising Sand specifically) led me to think about what I wanted to do with Liminal.\nI eventually came to the conclusion that there was no way to fit my ideas into a short format. One-page comic-strips are an art form that I am yet to master. My stories need space to spread ; the next one will probably fill several issues. I allow it to spill out, after all, it's coherent with the topic.\nThe « instalment » format of webcomics is really inspiring, but it implies a specific uploading schedule that would be hard to manage on the long term.\nAlso, I decided to get rid of the « Béton Monstre » section, because I wanted to focus more on comics and lore. I also feel like the topic deserves a longer format, higher-quality images and more developed analyses... basically a whole zine.\nOne day, when I'll be done struggling with InDesign, Liminal will transcend the limitation of the flesh and go full digital. But for now, I'm way too attached to physical format.\n[drawing of person in gas mask]\n[logo] Liminal is on Mastodon : https://mastodon.art/@flesh_and_wires\n2",
+    "3": "[full page drawing of a city map]",
+    "4": "[drawing of a large building] WE NO LONGER KNOW WHAT TO DO\n[drawing of roof structure] WE THOUGHT WE HAD FOUND A WAY TO HALT ITS GROWTH, BUT ...\n4",
+    "5": "... JUST THIS WEEK, THE BUILDING HAS SIGNIFICANTLY EXPANDED.\nLOOK!\n... SEE ALL THESE NEW SECTIONS?\nTHAT'S CRAZY ...\nIT HASN'T BEEN UPDATED SINCE ...\nI HAVE GOOD NEWS!\nTHE ISSUE HAS BEEN SOLVED!\nMY COLLEAGUES FROM SIMULTECH CONSUMER SERVICE ...\nHAVE JUST COMPLETED THE CONSTRUCTION OF THIRTY-TWO LOAD-BEARING WALLS.\nTHEY'LL PREVENT THE NORMAL FROM SPREADING.\n5",
+    "6": "THOSE WALLS DON'T PREVENT ANYTHING!\nHAVE YOU SEEN ALL THE NEW CORRIDORS THAT FORMED OVERNIGHT?\nFORTY-TWO PEOPLE GOT LOST IN THE SPAN OF TWO WEEKS!\nINCLUDING MR MAYOR!\nWHAT HAPPENED TO HIM?\nHE WENT OUT LOOKING FOR THE OTHERS ...\nIT'S BEEN FIVE DAYS SINCE HE'S GONE. WE HAVEN'T HEARD ANYTHING FROM HIM.\nWE APOLOGIZE FOR THE INCONVENIENCE ...\nINCONVENIENCE? THE MAP IS THE ONLY INTERFACE WE HAVE BETWEEN THE NORMAL AND THE REAL ...\n... AND MR MAYOR IS THE ONLY ONE WHO CAN ALTER IT!\n6"
+   }
+  },
+  "1": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "The metadata describes this item as an independent comics fanzine."
+   },
+   "topics": [
+    "Art & Comics",
+    "Sci-Fi & Weird"
+   ],
+   "vibes": [
+    "gritty",
+    "weird",
+    "melancholy"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "2025",
+    "evidence": [
+     "metadata: 2025"
+    ]
+   },
+   "facts": [],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": "None of the specified content filters apply."
+   },
+   "texts": {
+    "7": "JUNKSPACE\nSOUNDS SERIOUS\nSERIOUS BUT NOT UNCOMMON\nIT'S SURPRISING THAT THE SIMULTECH FOLKS ARE HAVING SUCH A HARD TIME WITH IT.\nWHAT ARE WE TO DO, THEN?\nFIRST, LET'S FIND THE ADMINISTRATOR.\nTHEN, WE'LL SEE.\n7",
+    "8": "THEY REALLY THOUGHT SOME CONCRETE COULD SOLVE THE PROBLEM?\nI GUESS THEY COULDN'T JUST SHOW UP EMPTY HANDED\n...\nSCRRR\n8",
+    "9": "9",
+    "10": "OI!\nISN'T THAT A PERSON?\n10",
+    "11": "CROUNCH\n11",
+    "12": "HI THERE!\nDID YOU GET LOST HERE TOO?\nLOST?\nWHAT ARE YOU TALKING ABOUT?\nI LIVE HERE.\nHOW COME?\nHAVEN'T YOU NOTICED THAT THIS PLACE IS FALLING APART?\nCROUNCH\n12"
+   }
+  },
+  "2": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "The metadata lists fanzine and the work is a self-published comic and conceptual dictionary."
+   },
+   "topics": [
+    "Art & Comics",
+    "Sci-Fi & Weird"
+   ],
+   "vibes": [
+    "gritty",
+    "weird",
+    "nostalgic"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "2025",
+    "evidence": [
+     "metadata: 'year': '2025'"
+    ]
+   },
+   "facts": [
+    "Page 17 has the date 31/05/2025.",
+    "Page 18 has the date 15/06/2025.",
+    "Page 17 and 18 use the name LIMINAL."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "13": "[comic panel with characters talking in an architectural space] WELL, THE TOPOS IS GROWING. IT'S JUST PROGRESS, WE'VE GOTTA ADAPT TO IT! PROGRESS? ABSOLUTELY. IN THE FUTURE, WE'LL ALL BE EATING DRYWALL. WE MIGHT AS WELL GET PREPARED! BY THE WAY, HAVE YOU SEEN THE MAYOR? GUY WITH THE SCARF? YEAH, I SAW HIM WALK BY. HE CROSSED THE LOBBY... ...THEN CLIMBED TO FLOOR 38. IF YOU SAY SO...",
+    "14": "[comic panel showing characters walking in a large building] THANKS! GOOD LUCK GUYS! CHECK THIS OUT. I'VE NEVER SEEN ANYTHING LIKE THIS! THAT'S FUCKED UP... NOW I GET WHY THOSE FOLKS WERE SO WORRIED.",
+    "15": "[comic panel showing characters and a tall figure in a corridor] HEY, ISN'T THAT...",
+    "16": "[comic panel showing a towering atrium with a figure high up] MR MAYOR! 16",
+    "17": "NORMAL n. c., plur : normals [icon of house with diamond] A normal is a dominant construct supervising the inner organization of a topos. It is enacted by various language acts (such as law, rituals, vernacular expressions, oral traditions and so on...) and defines what is culturally accepted as truth. The normal springs from a majority-myth. The latter is either organically 'grown' or implanted. The majority-myth is deployed in relation to one or several minority-myth(s) : it grows against them but depends on their existance. When this balance is broken, the normal is compromised. Depending on the topos, a normal can be more or less permeable. The more opaque it is, the less resistant. The spread of the normal is an active process. The inhabitants of the topos take part in its maintenance. In some cases, an administrator is responsible for it, but they cannot make it work without the inhabitants' participation. A contradiction, an interference of generalized neglect are usual causes of the malfunction of a normal. LIMINAL 31/05/2025 17",
+    "18": "TOPOS n.c., plur.: topoi [icon of overlapping diamonds] A topos is an association of at least two people sharing a common normal. It can have a geographical location, institutions or laws, depending on the wishes of its inhabitants. A topos is usually supervized by an administrator, a person tasked with the preservations of the coherence between the real and the normal. However, this is not a pre-requisite : some topoi are cooperative or maintained by an administrative commitee, for instance. There is an infinite number of topoi in the Structure, which complicates the elaboration of a single definition. Their only common caractéristique is their human origin : all of them are designed and run by subjectivated entities. Neither animals nor autonomous agents can build them (although they can maintain a pre-existing topos). Coursivan psychogeographer Lafarge describes the topos as « a network of relationships rather than a stable institution », highlighting both the importance of the cooperation of inhabitants and the fluid nature of topos-like mythical constructs. LIMINAL 15/06/2025 18"
+   }
+  },
+  "3": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is an independently published art zine with a colophon, creator contact, and creative commons license."
+   },
+   "topics": [
+    "Art & Comics"
+   ],
+   "vibes": [
+    "weird",
+    "gritty"
+   ],
+   "origin": {
+    "publisher": "Les Éditions de la Marge",
+    "collective": "",
+    "city": "Paris",
+    "country": "",
+    "year": "2025",
+    "evidence": [
+     "page 20: 'Les Éditions de la Marge'",
+     "page 20: 'Paris, 2025'"
+    ]
+   },
+   "facts": [
+    "page 20: Published by Les Éditions de la Marge in Paris, 2025.",
+    "page 20: Contact email is artbylinus3@protonmail.com.",
+    "page 20: Website is https://linusandryu.wixsite.com/labbylinus."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "19": "[full-page abstract black-and-white map or grid illustration]",
+    "20": "Les Éditions de la Marge\nParis, 2025\nContact: artbylinus3@protonmail.com\nhttps://linusandryu.wixsite.com/labbylinus\n[Creative Commons icons]\nCreative Common, all rights belong to the author, no commercial use"
+   }
+  }
+ },
+ "synthesis": {
+  "is_zine": {
+   "verdict": "zine",
+   "reason": "It is an independent self-published comic zine featuring original art and lore."
+  },
+  "topics": [
+   "Art & Comics",
+   "Sci-Fi & Weird"
+  ],
+  "vibes": [
+   "weird",
+   "gritty",
+   "melancholy"
+  ],
+  "origin": {
+   "publisher": "Les Éditions de la Marge",
+   "collective": "",
+   "city": "Paris",
+   "country": "",
+   "year": "2025"
+  },
+  "original_language": "en",
+  "description_en": "An independent comic and conceptual dictionary zine exploring architecture, weird spaces, and lore.",
+  "about_en": "This zine, titled Liminal #8, was created by Linus Andryushchenko and published by Les Éditions de la Marge in Paris in 2025. It combines narrative comics about a continuously expanding building with conceptual dictionary entries on 'normal' and 'topos'.",
+  "description_original": "",
+  "about_original": "",
+  "ungrounded_dropped": []
+ },
+ "translations": {
+  "es": {
+   "texts": {
+    "1": "[dibujo de una página de viñetas de cómic] 8 LIMINAL Mayo - Junio 2025 // Les Éditions de la Marge [código QR]",
+    "2": "EDITORIAL\nLeer webcómics del tirón (específicamente The Dancing Bones, Bicycle Boy y Rising Sand) me hizo pensar en lo que quería hacer con Liminal.\nAl final llegué a la conclusión de que era imposible encajar mis ideas en un formato corto. Las tiras cómicas de una sola página son un arte que todavía no domino. Mis historias necesitan espacio para expandirse; la siguiente probablemente ocupe varios números. Dejo que se desborde; al fin y al cabo, es coherente con el tema.\nEl formato por «entregas» de los webcómics mola mucho, pero implica un ritmo de publicación específico que sería difícil de gestionar a largo plazo.\nAdemás, decidí quitar la sección «Béton Monstre», porque quería centrarme más en los cómics y el lore. También siento que el tema se merece un formato más largo, imágenes de mejor calidad y análisis más desarrollados... básicamente un fanzine entero.\nAlgún día, cuando acabe de pelearme con InDesign, Liminal trascenderá las limitaciones de la carne y se pasará al formato 100% digital. Pero por ahora, le tengo demasiado apego al formato físico.\n[dibujo de persona con máscara de gas]\n[logotipo] Liminal está en Mastodon: https://mastodon.art/@flesh_and_wires\n2",
+    "3": "[dibujo a página completa de un mapa de la ciudad]",
+    "4": "[dibujo de un edificio grande] YA NO SABEMOS QUÉ HACER\n[dibujo de la estructura del techo] CREÍMOS QUE HABÍAMOS ENCONTRADO UNA MANERA DE FRENAR SU CRECIMIENTO, PERO...\n4",
+    "5": "... JUSTO ESTA SEMANA, EL EDIFICIO SE HA EXPANDIDO CONSIDERABLEMENTE.\n¡MIRA!\n... ¿VES TODAS ESTAS SECCIONES NUEVAS?\nQUÉ LOCURA...\nNO SE HA ACTUALIZADO DESDE...\n¡TENGO BUENAS NOTICIAS!\n¡EL PROBLEMA SE HA RESUELTO!\nMIS COLEGAS DEL SERVICIO DE CONSUMIDORES DE SIMULTECH...\nACaban DE TERMINAR LA CONSTRUCCIÓN DE TREINTA Y DOS PAREDES DE CARGA.\nEVITARÁN QUE LO NORMAL SE EXPANDA.\n5",
+    "6": "¡ESTOS MUROS NO EVITAN NADA!\n¿HAS VISTO TODOS LOS PASILLOS NUEVOS QUE SE HAN FORMADO DE LA NOCHE A LA MAÑANA?\n¡CUARENTA Y DOS PERSONAS SE PERDIERON EN EL ESPACIO DE DOS SEMANAS!\n¡INCLUIDO EL SEÑOR ALCALDE!\n¿QUÉ LE PASÓ?\nSALIó A BUSCAR A LOS DEMÁS...\nFALTAN CINCO DÍAS DESDE QUE SE FUE. NO SABEMOS NADA DE ÉL.\nDISCULPEN LAS MOLESTIAS...\n¿MOLESTIAS? ¡EL MAPA ES LA ÚNICA INTERFAZ QUE TENEMOS ENTRE LO NORMAL Y LO REAL...\n... ¡Y EL SEÑOR ALCALDE ES EL ÚNICO QUE PUEDE ALTERARLO!\n6",
+    "7": "JUNKSPACE\nSUENA GRAVE\nGRAVE PERO NO POCO COMÚN\nES SORPRENDENTE QUE LOS DE SIMULTECH TENGAN TANTOS PROBLEMAS CON ELLO.\n¿QUÉ HACEMOS ENTONCES?\nPRIMERO, BUSQUEMOS AL ADMINISTRADOR.\nLUEGO YA VEREMOS.\n7",
+    "8": "¿DE VERDAD PENSARON QUE UN POCO DE HORMIGÓN PODRÍA RESOLVER EL PROBLEMA?\nSupongo que no podían simplemente aparecer con las manos vacías\n...\nSCRRR\n8",
+    "9": "9",
+    "10": "¡EH!\n¿NO ES ESA UNA PERSONA?\n10",
+    "11": "CRAC\n11",
+    "12": "¡HOLA!\n¿TE PERDISTE AQUÍ TAMBIÉN?\n¿PERDIDO?\n¿DE QUÉ ESTÁS HABLANDO?\nVIVO AQUÍ.\n¿CÓMO ES POSIBLE?\n¿NO TE HAS DADO CUENTA DE QUE ESTE LUGAR SE ESTÁ CAYENDO A PEDAZOS?\nCRAC\n12",
+    "13": "[viñeta de cómic con personajes hablando en un espacio arquitectónico] BUENO, EL TOPO ESTÁ CRECIENDO. ¡ES SOLO PROGRESO, TENEMOS QUE ADAPTARNOS! ¿PROGRESO? TOTALMENTE. EN EL FUTURO, TODOS ESTAREMOS COMIENDO PLADUR. ¡MÁS VALE QUE NOS PREPAREMOS! A PROPÓSITO, ¿HAS VISTO AL ALCALDE? ¿UN TIPO CON BUFANDA? SÍ, LO VÍ PASAR. CRUZÓ EL VESTÍBULO... ...LUEGO SUBIÓ AL PISO 38. SI TÚ LO DICES...",
+    "14": "[viñeta de cómic que muestra a personajes caminando en un edificio grande] ¡GRACIAS! ¡BUENA SUERTE, CHICOS! MIRA ESTO. ¡NUNCA HABÍA VISTO ALGO ASÍ! QUÉ FLIPANTE... AHORA ENTIENDO POR QUÉ ESA GENTE ESTABA TAN PREOCUPADA.",
+    "15": "[viñeta de cómic que muestra a personajes y una figura alta en un pasillo] OYE, ¿NO ES ESE...",
+    "16": "[viñeta de cómic que muestra un atrio imponente con una figura en lo alto] ¡EL SEÑOR ALCALDE! 16",
+    "17": "NORMAL s. m., plur.: normales [icono de casa con rombo] Un normal es un constructo dominante que supervisa la organización interna de un topos. Se promulga mediante diversos actos lingüísticos (como leyes, rituales, expresiones vernáculas, tradiciones orales, etc.) y define lo que se acepta culturalmente como verdad. Lo normal surge de un mito de mayoría. Este último se 'cultiva' orgánicamente o se implanta. El mito de mayoría se despliega en relación con uno o varios mitos de minoría: crece en su contra pero depende de su existencia. Cuando este equilibrio se rompe, lo normal se ve comprometido. Dependiendo del topos, un normal puede ser más o menos permeable. Cuanto más opaco sea, menos resistencia tendrá. La propagación de lo normal es un proceso activo. Los habitantes del topos participan en su mantenimiento. En algunos casos, un administrador es el responsable, pero no puede hacerlo funcionar sin la participación de los habitantes. Una contradicción o una interferencia de abandono generalizado son causas habituales del mal funcionamiento de un normal. LIMINAL 31/05/2025 17",
+    "18": "TOPOS s. m., plur.: topoi [icono de rombos superpuestos] Un topos es una asociación de al menos dos personas que comparten un normal común. Puede tener una ubicación geográfica, instituciones o leyes, según los deseos de sus habitantes. Un topos suele estar supervisado por un administrador, una persona encargada de preservar la coherencia entre lo real y lo normal. Sin embargo, esto no es un requisito previo: algunos topos son cooperativos o están mantenidos por un comité administrativo, por ejemplo. Hay un número infinito de topoi en la Estructura, lo que complica la elaboración de una sola definición. Su única característica común es su origen humano: todos están diseñados y dirigidos por entidades subjetivadas. Ni los animales ni los agentes autónomos pueden construirlos (aunque pueden mantener un topos preexistente). El psicogeógrafo de Coursives, Lafarge, describe el topos como «una red de relaciones más que una institución estable», destacando tanto la importancia de la cooperación de los habitantes como la naturaleza fluida de los constructos míticos similares a los topos. LIMINAL 15/06/2025 18",
+    "19": "[ilustración abstracta a página completa de mapa o cuadrícula en blanco y negro]",
+    "20": "Les Éditions de la Marge\nParís, 2025\nContacto: artbylinus3@protonmail.com\nhttps://linusandryu.wixsite.com/labbylinus\n[Iconos de Creative Commons]\nCreative Commons, todos los derechos pertenecen al autor, sin uso comercial"
+   }
+  },
+  "pt": {
+   "texts": {
+    "1": "[desenho de uma página de painel de banda desenhada] 8 LIMINAL Maio - Junho 2025 // Les Éditions de la Marge [código QR]",
+    "2": "EDITORIAL\nLer webcomics de uma vez só (The Dancing Bones, Bicycle Boy e Rising Sand em específico) levou-me a pensar sobre o que queria fazer com o Liminal.\nAcabei por chegar à conclusão de que não havia maneira de encaixar as minhas ideias num formato curto. As tiras cómicas de uma página só são uma arte que ainda não domino. As minhas histórias precisam de espaço para respirar; a próxima provavelmente vai ocupar vários números. Deixo-a transbordar, afinal de contas, é coerente com o tema.\nO formato de «episódios» dos webcomics é mesmo inspirador, mas implica um calendário de publicação específico que seria difícil de gerir a longo prazo.\nAlém disso, decidi livrar-me da secção «Béton Monstre», porque queria focar-me mais na banda desenhada e no lore. Também sinto que o tema merece um formato mais longo, imagens de melhor qualidade e análises mais desenvolvidas... basicamente um fanzine inteiro.\nUm dia destes, quando acabar de me lixar com o InDesign, o Liminal vai transcender as limitações da carne e passar totalmente para o digital. Mas por enquanto, estou demasiado apegado ao formato físico.\n[desenho de pessoa com máscara de gás]\n[logótipo] O Liminal está no Mastodon: https://mastodon.art/@flesh_and_wires\n2",
+    "3": "[desenho de página inteira de um mapa da cidade]",
+    "4": "[desenho de um edifício grande] JÁ NÃO SABEMOS O QUE FAZER\n[desenho da estrutura do telhado] ACHÁVAMOS QUE TÍNHAMOS ENCONTRADO UMA MANEIRA DE TRAVAR O SEU CRESCIMENTO, MAS...\n4",
+    "5": "... AINDA NESTA SEMANA, O EDIFÍCIO EXPANDIU-SE SIGNIFICATIVAMENTE.\nOLHA!\n... VÊS TODAS ESTAS SECÇÕES NOVAS?\nÉ DE LOUCOS...\nNÃO É ATUALIZADO DESDE...\nTENHO BOAS NOTÍCIAS!\nO PROBLEMA FOI RESOLVIDO!\nOS MEUS COLEGAS DO SERVIÇO AO CONSUMIDOR DA SIMULTECH...\nACABAM DE CONCLUIR A CONSTRUÇÃO DE TRINTA E DOIS PAREDÕES DE SUPORTE.\nVÃO IMPEDIR QUE O NORMAL SE ESPALHE.\n5",
+    "6": "ESTAS PAREDES NÃO IMPEDEM NADA!\nVISTE TODOS OS CORREDORES NOVOS QUE SE FORMARAM DA NOITE PARA O DIA?\nQUARENTA E DUAS PESSOAS PERDERAM-SE NO ESPAÇO DE DUAS SEMANAS!\nINCLUINDO O SENHOR PRESIDENTE DA CÂMARA!\nO QUE LHE ACONTECEU?\nFOI À PROCURA DOS OUTROS...\nJÁ PASSARAM CINCO DIAS DESDE QUE ELE SAIU. NÃO TEMOS QUAISQUER NOTÍCIAS DELE.\nPEDIMOS DESCUPA PELO INCONVÉNIO...\nINCONVÉNIO? O MAPA É A ÚNICA INTERFACE QUE TEMOS ENTRE O NORMAL E O REAL...\n... E O SENHOR PRESIDENTE DA CÂMARA É O ÚNICO QUE O PODE ALTERAR!\n6",
+    "7": "JUNKSPACE\nSOA A GRAVE\nGRAVE MAS NÃO INCOMUM\nÉ SURPREENDENTE QUE O PESSOAL DA SIMULTECH ESTEJA A TER TANTA DIFICULDADE COM ISSO.\nO QUE DEVEMOS FAZER ENTÃO?\nPRIMEIRO, VAMOS ENCONTRAR O ADMINISTRADOR.\nDEPOIS VEMOS.\n7",
+    "8": "ELAS ACHAVAM MESMO QUE UM POUCO DE CIMENTO PODIA RESOLVER O PROBLEMA?\nImagino que não pudessem simplesmente aparecer de mãos a abanar\n...\nSCRRR\n8",
+    "9": "9",
+    "10": "ÓH!\nISSO NÃO É UMA PESSOA?\n10",
+    "11": "CRUNCH\n11",
+    "12": "OLÁ!\nTAMBÉM TE PERDISTE POR AQUI?\nPERDIDO?\nDO ESTÁS TU A FALAR?\nEU VIVO AQUI.\nCOMO É POSSIBÍVEL?\nNÃO REPARASTE QUE ESTE LUGAR ESTÁ A DESMORONAR-SE?\nCRUNCH\n12",
+    "13": "[painel de banda desenhada com personagens a falar num espaço arquitetónico] BEM, O TOPOS ESTÁ A CRESCER. É SÓ O PROGRESSO, TEMOS DE NOS ADAPTAR A ELE! PROGRESSO? ABSOLUTAMENTE. NO FUTURO, VAMOS ESTAR TODOS A COMER PAINÉIS DE GESSO. MAIS VALE PREPARARMO-NOS! JÁ AGORA, VISTE O PRESIDENTE DA CÂMARA? UM TIPO COM CACHECOL? SIM, VI-O PASSAR. CRUZOU O ÁTRIO... ...DEPOIS SUBIU AO PISO 38. SE TU O DIZES...",
+    "14": "[painel de banda desenhada que mostra personagens a caminhar num edifício grande] OBRIGADO! BOA SORTE, PESSOAL! VEJAM ISTO. NUNCA TINHA VISTO NADA ASSIM! QUE COISA MALUCA... AGORA PERCEBO POR QUE É QUE ESSE PESSOAL ESTAVA TÃO PREOCUPADO.",
+    "15": "[painel de banda desenhada que mostra personagens e uma figura alta num corredor] OLHA, AQUELE NÃO É O...",
+    "16": "[painel de banda desenhada que mostra um átrio imponente com uma figura lá no alto] SENHOR PRESIDENTE DA CÂMARA! 16",
+    "17": "NORMAL s. m., plur.: normais [ícone de casa com diamante] Um normal é um construto dominante que supervisiona a organização interna de um topos. É promulgado através de vários atos de linguagem (como leis, rituais, expressões vernáculas, tradições orais, etc.) e define o que é culturalmente aceites como verdade. O normal surge de um mito de maioria. Este último é 'cultivado' organicamente ou implantado. O mito de maioria é implementado em relação a um ou vários mitos de minoria: cresce contra eles, mas depende da sua existência. Quando este equilíbrio é quebrado, o normal fica comprometido. Dependendo do topos, um normal pode ser mais ou menos permeável. Quanto mais opaco for, menor será a resistência. A propagação do normal é um processo ativo. Os habitantes do topos participam na sua manutenção. Nalguns casos, um administrador é o responsável, mas ele não o consegue fazer funcionar sem a participação dos habitantes. Uma contradição, uma interferência de negligência generalizada são causas comuns para o mau funcionamento de um normal. LIMINAL 31/05/2025 17",
+    "18": "TOPOS s. m., plur.: topoi [ícone de diamantes sobrepostos] Um topos é uma associação de pelo menos duas pessoas que partilham um normal comum. Pode ter uma localização geográfica, instituições ou leis, dependendo dos desejos dos seus habitantes. Um topos é normalmente supervisionado por um administrador, uma pessoa encarregue da preservação da coerência entre o real e o normal. No entanto, isto não é um pré-requisito: alguns topos são cooperativos ou mantidos por uma comissão administrativa, por exemplo. Há um número infinito de topoi na Estrutura, o que complica a elaboração de uma única definição. A sua única característica comum é a sua origem humana: todos eles são desenhados e geridos por entidades subjetivadas. Nem os animais nem os agentes autónomos os podem construir (embora possam manter um topos pré-existente). O psicogeógrafo de Coursives, Lafarge, descreve o topos como «uma rede de relações em vez de uma instituição estável», destacando tanto a importância da cooperação dos habitantes como a natureza fluida dos construtos míticos semelhantes ao topos. LIMINAL 15/06/2025 18",
+    "19": "[ilustração de mapa ou grelha abstrata a preto e branco de página inteira]",
+    "20": "Les Éditions de la Marge\nParis, 2025\nContacto: artbylinus3@protonmail.com\nhttps://linusandryu.wixsite.com/labbylinus\n[Ícones Creative Commons]\nCreative Commons, todos os direitos pertencem ao autor, sem uso comercial"
+   }
+  },
+  "fr": {
+   "texts": {
+    "1": "[drawing of a comic panel page] 8 LIMINAL May - June 2025 // Les Éditions de la Marge [QR code]",
+    "2": "EDITORIAL\nBinge-reader des webcomics (The Dancing Bones, Bicycle Boy et Rising Sand en particulier) m'a poussé à réfléchir à ce que je voulais faire de Liminal.\nJ'ai fini par arriver à la conclusion qu'il était impossible de faire tenir mes idées dans un format court. Les bandes dessinées d'une page sont un art que je ne maîtrise pas encore. Mes histoires ont besoin d'espace pour se déployer ; la prochaine fera probablement plusieurs numéros. Je la laisse déborder, après tout, c'est cohérent avec le sujet.\nLe format « par épisodes » des webcomics est vraiment inspirant, mais il implique un rythme de publication spécifique qui serait dur à gérer sur le long terme.\nAussi, j'ai décidé de virer la section « Béton Monstre », parce que je voulais me concentrer davantage sur les comics et le lore. J'ai aussi l'impression que le sujet mérite un format plus long, des images de meilleure qualité et des analyses plus poussées... bref, un zine entier.\nUn jour, quand j'aurai fini de galérer avec InDesign, Liminal transcendera les limites de la chair et passera au tout numérique. Mais pour l'instant, je suis bien trop attaché au format physique.\n[drawing of person in gas mask]\n[logo] Liminal est sur Mastodon : https://mastodon.art/@flesh_and_wires\n2",
+    "3": "[full page drawing of a city map]",
+    "4": "[drawing of a large building] ON NE SAIT PLUS QUOI FAIRE\n[drawing of roof structure] ON PENSAIT AVOIR TROUVÉ UN MOYEN DE FREINER SA CROISSANCE, MAIS...\n4",
+    "5": "... JUSTEMENT CETTE SEMAINE, LE BÂTIMENT S'EST CONSIDÉRABLEMENT ÉTENDU.\nREGARDE !\n... TU VOIS TOUTES CES NOUVELLES SECTIONS ?\nC'EST DINGUE...\nÇA N'A PAS ÉTÉ MIS À JOUR DEPUIS...\nJ'AI UNE BONNE NOUVELLE !\nLE PROBLÈM A ÉTÉ RÉSOLU !\nMES COLLÈGUES DU SERVICE CONSOMMATEUR DE SIMULTECH...\nVIENNENT DE TERMINER LA CONSTRUCTION DE TRENTE-DEUX MURS PORTEURS.\nILS VONT EMPÊCHER LE NORMAL DE SE PROPAGE.\n5",
+    "6": "CES MURS N'EMPÊCHENT RIEN !\nTU AS VU TOUS LES NOUVEAUX COULOIRS QUI SE SONT FORMÉS EN UNE NUIT ?\nQUARANTE-DEUX PERSONNES SE SONT PERDUES EN L'ESPACE DE DEUX SEMAINES !\nDONT M. LE MAIRE !\nQU'EST-CE QU'I LUI EST ARRIVÉ ?\nIL EST SORTI CHERCHER LES AUTRES...\nÇA FAIT CINQ JOURS QU'IL EST PARTI. ON N'A PLUS DE NOUVELLES.\nNOUS NOUS EXCUSONS POUR LA GÊNE OCCASIONNÉE...\nLA GÊNE ? LA CARTE EST LA SEULE INTERFACE QU'ON A ENTRE LE NORMAL ET LE RÉEL...\n... ET M. LE MAIRE EST LE SEUL QUI PUISSE LA MODIFIER !\n6",
+    "7": "JUNKSPACE\nÇA A L'AIR SÉRIEUX\nSÉRIEUX MAIS PAS RARE\nC'EST SURPRENANT QUE LES GENS DE SIMULTECH GALÈRENT AUTANT AVEC ÇA.\nQU'EST-CE QU'ON FAIT, ALORS ?\nD'ABORD, TROUVONS L'ADMINISTRATEUR.\nENSUITE, ON VERRA.\n7",
+    "8": "ILS PENSAIENT VRAIMENT QU'UN PEU DE BÉTON POUVAIT RÉSODRE LE PROBLÈMEME ?\nJe suppose qu'ils ne pouvaient pas débarquer les mains vides\n...\nSCRRR\n8",
+    "9": "9",
+    "10": "HÉ !\nC'EST PAS QUELQU'UN, ÇA ?\n10",
+    "11": "CROUNCH\n11",
+    "12": "SALUT !\nTU T'ES PERDU ICI AUSSI ?\nPERDU ?\nQU'EST-CE QUE TU RACONTES ?\nJ'HABITE ICI.\nCOMMENT ÇA ?\nTU N'AS PAS REMARQUÉ QUE CET ENDROIT EST EN TRAIN DE S'EFFONDRER ?\nCROUNCH\n12",
+    "13": "[comic panel with characters talking in an architectural space] BAH, LE TOPOS EST EN TRAIN DE GRANDIR. C'EST JUSTE LE PROGRÈS, FAUT S'Y ADAPTER ! LE PROGRÈS ? CARRÉMENT. DANS LE FUTUR, ON MANGERA TOUS DU PLACO. AUTANT SE PRÉPARER ! D'AILLEURS, VOUS AVEZ VU LE MAIRE ? UN TYPE AVEC UNE ÉCHARPE ? OUAIS, JE L'AI VU PASSER. IL A TRAVERSÉ LE HALL... ...PUIS IL A MONTI À L'ÉTAGE 38. SI TU LE DIS...",
+    "14": "[comic panel showing characters walking in a large building] MERCI ! BONNE CHANCE LES GARS ! MATEZ ÇA. J'AI JAMAIS VU UN TRUC PAREIL ! C'EST ABUSÉ... MAINTENANT JE COMPRENDS POURQUOI CES GENS ÉTAIENT AUSSI INQUIETS.",
+    "15": "[comic panel showing characters and a tall figure in a corridor] HÉ, C'EST PAS...",
+    "16": "[comic panel showing a towering atrium with a figure high up] M. LE MAIRE ! 16",
+    "17": "NORMAL n. m., plur. : normals [icon of house with diamond] Un normal est un construit dominant qui supervise l'organisation interne d'un topos. Il est décrété par divers actes de langage (tels que la loi, les rituels, les expressions vernaculaires, les traditions orales, etc.) et définit ce qui est culturellement accepté comme vérité. Le normal découle d'un mythe de majorité. Ce dernier est soit 'cultivé' organiquement, soit implanté. Le mythe de majorité est déployé par rapport à un ou plusieurs mythes de minorité : il grandit contre eux mais dépend de leur existence. Lorsque cet équilibre est rompu, le normal est compromis. Selon le topos, un normal peut être plus ou moins perméable. Plus il est opaque, moins il oppose de résistance. La propagation du normal est un processus actif. Les habitants du topos participent à son maintien. Dans certains cas, un administrateur en est responsable, mais il ne peut pas le faire fonctionner sans la participation des habitants. Une contradiction, une interférence de négligence généralisée sont des causes habituelles du dysfonctionnement d'un normal. LIMINAL 31/05/2025 17",
+    "18": "TOPOS n. m., plur. : topoi [icon of overlapping diamonds] Un topos est une association d'au moins deux personnes partageant un normal commun. Il peut avoir une localisation géographique, des institutions ou des lois, selon les souhaits de ses habitants. Un topos est généralement supervisé par un administrateur, une personne chargée de préserver la cohérence entre le réel et le normal. Cependant, ce n'est pas un prérequis : certains topos sont coopératifs ou maintenus par un comité administratif, par exemple. Il y a un nombre infini de topoi dans la Structure, ce qui complique l'élaboration d'une définition unique. Leur seule caractéristique commune est leur origine humaine : tous sont conçus et gérés par des entités subjectivées. Ni les animaux ni les agents autonomes ne peuvent les construire (bien qu'ils puissent maintenir un topos préexistant). Le psychogéographe coursivan Lafarge décrit le topos comme « un réseau de relations plutôt qu'une institution stable », soulignant à la fois l'importance de la coopération des habitants et la nature fluide des constructions mythiques de type topos. LIMINAL 15/06/2025 18",
+    "19": "[full-page abstract black-and-white map or grid illustration]",
+    "20": "Les Éditions de la Marge\nParis, 2025\nContact : artbylinus3@protonmail.com\nhttps://linusandryu.wixsite.com/labbylinus\n[Creative Commons icons]\nCreative Common, tous droits appartiennent à l'auteur, pas d'utilisation commerciale"
+   }
+  },
+  "de": {
+   "texts": {
+    "1": "[Zeichnung einer Comic-Panel-Seite] 8 LIMINAL Mai - Juni 2025 // Les Éditions de la Marge [QR-Code]",
+    "2": "EDITORIAL\nDas exzessive Lesen von Webcomics (insbesondere The Dancing Bones, Bicycle Boy und Rising Sand) brachte mich dazu, darüber nachzudenken, was ich mit Liminal anstellen will.\nSchließlich kam ich zu dem Schluss, dass es unmöglich ist, meine Ideen in ein kurzes Format zu quetschen. Einseitige Comicstrips sind eine Kunstform, die ich noch nicht gemeistert habe. Meine Geschichten brauchen Raum, um sich auszubreiten; die nächste wird wahrscheinlich mehrere Ausgaben füllen. Ich lasse sie überfließen, schließlich passt das zum Thema.\nDas „Fortsetzungs“-Format von Webcomics ist echt inspirierend, setzt aber einen festen Upload-Zeitplan voraus, der auf lange Sicht schwer zu managen wäre.\nAußerdem habe ich beschlossen, die Rubrik „Béton Monstre“ wegzulassen, weil ich mich mehr auf Comics und Lore konzentrieren möchte. Ich finde auch, dass das Thema ein längeres Format, hochwertigere Bilder und ausgefeiltere Analysen verdient ... im Grunde ein ganzes Zine.\nEines Tages, wenn ich mit InDesign fertig gekämpft habe, wird Liminal die Beschränkungen des Fleisches hinter sich lassen und komplett digital werden. Aber im Moment hänge ich viel zu sehr am physischen Format.\n[Zeichnung einer Person in Gasmaske]\n[Logo] Liminal ist auf Mastodon: https://mastodon.art/@flesh_and_wires\n2",
+    "3": "[ganzseitige Zeichnung einer Stadtkarte]",
+    "4": "[Zeichnung eines großen Gebäudes] WIR WISSEN NICHT MEHR, WAS WIR TUN SOLLEN\n[Zeichnung der Dachstruktur] WIR DACHTEN, WIR HÄTTEN EINEN WEG GEFUNDEN, SEIN WACHSTUM ZU STOPPEN, ABER ...\n4",
+    "5": "... GERADE DIESE WOCHE HAT SICH DAS GEBÄUDE MASSIV AUSGEDEHNT.\nSCHAU MAL!\n... SIEHST DU ALL DIE NEUEN ABSCHNITTEN?\nIST DOCH WAHNSINN ...\nES WURDE SEIT ... NICHT MEHR AKTUALISIERT\nICH HABE GUTE NACHRICHTEN!\nDAS PROBLEM WURDE GELÖST!\nMEINE KOLLEGEN VOM SIMULTECH KUNDENDIENST ...\nHABEN GERADE DEN BAU VON ZWEIUNDDREISSIG TRAGENDEN WÄNDEN ABGESCHLOSSEN.\nSIE WERDEN VERHINDERN, DASS SICH DAS NORMALE AUSBREITET.\n5",
+    "6": "DIESE WÄNDE VERHINDERN GAR NICHTS!\nHAST DU ALL DIE NEUEN GÄNGE GESEHEN, DIE SICH ÜBER NACHT GEBILDET HABEN?\nZWEIUNDVIERZIG LEUTE HABEN SICH INNERHALB VON ZWEI WOCHEN VERIRRT!\nEINSCHLIESSLICH HERRN BÜRGERMEISTER!\nWAS IST MIT HIM PASSIERT?\nER IST LOSGEGANGEN, UM DIE ANDEREN ZU SUCHEN ...\nES IST SCHON FÜNF TAGE HER, SEIT ER WEG IST. WIR HABEN NIX MEHR VON IHM GEHÖRT.\nWIR ENTSCHULDIGEN UNS FÜR DIE UNANNEHMLICHKEITEN ...\nUNANNEHMLICHKEITEN? DIE KARTE IST DIE EINZIGE SCHNITTSTELLE, DIE WIR ZWISCHEN DEM NORMALEN UND DER WIRKLICHKEIT HABEN ...\n... UND HERR BÜRGERMEISTER IST DER EINZIGE, DER SIE VERÄNDERN KANN!\n6",
+    "7": "JUNKSPACE\nKLINGT ERNST\nERNST, ABER NICHT UNGEWÖHNLICH\nES IST ÜBERRASCHEND, DASS DIE LEUTE VON SIMULTECH SOLCHE PROBLEME DAMIT HABEN.\nWAS SOLLEN WIR ALSO TUN?\nFÜRSTENS, LASST UNS DEN ADMINISTRATOR FINDEN.\nDANN SEHN WIR WEITER.\n7",
+    "8": "SIE DACHTEN WIRKLICH, ETWAS BETON KÖNNTE DAS PROBLEM LÖSEN?\nICH SCHÄTZE, SIE KONNTEN NICHT EINFACH MIT LEEREN HÄNDEN AUFTAUCHEN\n...\nSCRRR\n8",
+    "9": "9",
+    "10": "EY!\nIST DAS DA ETWA JEMAND?\n10",
+    "11": "KRATZ\n11",
+    "12": "HALLO!\nHast du dich hier auch verirrt?\nVERIRRT?\nWON VON REDEST DU?\nICH LEBE HIER.\nWIE KOMMT DAS?\nHAST DU ETWA NICHT GEMERKT, DASS DIESER ORT AUSEINANDERFÄLLT?\nKRATZ\n12",
+    "13": "[Comic-Panel mit Figuren, die sich in einem architektonischen Raum unterhalten] NUN, DER TOPOS WÄCHST. ES IST HALT FORTSCHRITT, WIR MÜSSEN UNS ANPASSEN! FORTSCHRITT? ABSOLUT. IN ZUKUNFT WERDEN WIR ALLE TROCKENBAUESSEN. DA KÖNNEN WIR UNS AUCH GLEICH DRAUF VORBEREITEN! ÜBRIGENS, HAST DU DEN BÜRGERMEISTER GESEHEN? TYP MIT DEM SCHAL? JA, ICH HABE IHN VORBEILAUFEN SEHEN. ER IST DURCH DIE LOBBY GEGANGEN... ...DANN IN STOCKWERK 38 GEKIEGT. WENN DU MEINST...",
+    "14": "[Comic-Panel mit Figuren, die in einem großen Gebäude herumgehen] DANKE! VIEL GLÜCK, JUNGS! ZIEHT EUCH DAS MAL REIN. ICH HABE NOCH NIE ETWAS ÄHNLICHES GESEHEN! DAS IST KRANK... JETZT VERSTEHE ICH, WARUM DIESE LEUTE SO BESORGT WAREN.",
+    "15": "[Comic-Panel mit Figuren und einer großen Gestalt in einem Flur] HEY, IST DAS NICHT...",
+    "16": "[Comic-Panel mit einem aufragenden Atrium und einer Gestalt weit oben] HERR BÜRGERMEISTER! 16",
+    "17": "NORMAL N., Plur.: Normals [Icon eines Hauses mit Diamanten] Ein Normal ist ein dominantes Konstrukt, das die innere Organisation eines Topos überwacht. Es wird durch verschiedene Sprachakte (wie Gesetze, Rituale, Umgangssprache, mündliche Überlieferungen usw.) ins Leben gerufen und definiert, was kulturell als Wahrheit akzeptiert wird. Das Normal entspringt einem Mehrheitsmythos. Letzterer ist entweder organisch gewachsen oder eingepflanzt. Der Mehrheitsmythos wird in Beziehung zu einem oder mehreren Minderheitsmythen entfaltet: Er wächst gegen sie, ist aber von ihrer Existenz abhängig. Wenn dieses Gleichgewicht bricht, ist das Normal gefährdet. Je nach Topos kann ein Normal mehr oder weniger durchlässig sein. Je undurchsichtiger es ist, desto weniger widerstandsfähig. Die Ausbreitung des Normals ist ein aktiver Prozess. Die Bewohner des Topos beteiligen sich an seiner Aufrechterhaltung. In einigen Fällen ist ein Administrator dafür verantwortlich, aber er kann es nicht ohne die Beteiligung der Bewohner funktionieren lassen. Ein Widerspruch oder die Interferenz allgemeiner Vernachlässigung sind übliche Ursachen für die Fehlfunktion eines Normals. LIMINAL 31.05.2025 17",
+    "18": "TOPOS n. c., plur.: topoi [Icon von sich überlappenden Diamanten] Ein Topos ist eine Vereinigung von mindestens zwei Personen, die ein gemeinsames Normal teilen. Er kann einen geografischen Standort, Institutionen oder Gesetze haben, je nach den Wünschen seiner Bewohner. Ein Topos wird normalerweise von einem Administrator beaufsichtigt, einer Person, die mit der Wahrung der Kohärenz zwischen der Wirklichkeit und dem Normal betraut ist. Dies ist jedoch keine Voraussetzung: Einige Topoi sind kooperativ oder werden beispielsweise von einem Verwaltungsausschuss aufrechterhalten. Es gibt eine unendliche Anzahl von Topoi in der Struktur, was die Ausarbeitung einer einzigen Definition kompliziert. Ihre einzige gemeinsame Eigenschaft ist ihr menschlicher Ursprung: Sie alle werden von subjektivierten Entitäten entworfen und betrieben. Weder Tiere noch autonome Agenten können sie bauen (obwohl sie einen bereits existierenden Topos aufrecht erhalten können). Der coursivische Psychogeograf Lafarge beschreibt den Topos als „ein Beziehungsnetzwerk statt einer stabilen Institution“, was sowohl die Bedeutung der Kooperation der Bewohner als auch die fluide Natur toposähnlicher mythischer Konstrukte hervorhebt. LIMINAL 15.06.2025 18",
+    "19": "[ganzseitige abstrakte Schwarz-Weiß-Karten- oder Rasterillustration]",
+    "20": "Les Éditions de la Marge\nParis, 2025\nKontakt: artbylinus3@protonmail.com\nhttps://linusandryu.wixsite.com/labbylinus\n[Creative Commons-Icons]\nCreative Commons, alle Rechte verbleiben beim Autor, keine kommerzielle Nutzung"
+   }
+  },
+  "it": {
+   "texts": {
+    "1": "[disegno di una pagina di un pannello a fumetti] 8 LIMINAL Maggio - Giugno 2025 // Les Éditions de la Marge [QR code]",
+    "2": "EDITORIALE\nLeggere webcomic a raffica (The Dancing Bones, Bicycle Boy e Rising Sand in particolare) mi ha portato a riflettere su cosa volessi fare con Liminal.\nAlla fine sono giunto alla conclusione che non c'era modo di far entrare le mie idee in un formato breve. Le strisce a fumetti di una sola pagina sono una forma d'arte che devo ancora padroneggiare. Le mie storie hanno bisogno di spazio per espandersi; la prossima probabilmente occuperà diversi numeri. Lascio che trabocchi, d'altronde è coerente con il tema.\nIl formato «a puntate» dei webcomic è davvero stimolante, ma implica un programma di pubblicazione specifico che sarebbe difficile da gestire a lungo termine.\nInoltre, ho deciso di sbarazzarmi della sezione «Béton Monstre», perché volevo concentrarmi di più sui fumetti e sul lore. Sento anche che l'argomento merita un formato più lungo, immagini di qualità superiore e analisi più approfondite... in pratica un intero zine.\nUn giorno, quando avrò finito di lottare con InDesign, Liminal trascenderà i limiti della carne e diventerà totalmente digitale. Ma per ora sono troppo legato al formato fisico.\n[disegno di una persona con maschera antigas]\n[logo] Liminal è su Mastodon: https://mastodon.art/@flesh_and_wires\n2",
+    "3": "[disegno a pagina intera di una mappa della città]",
+    "4": "[disegno di un grande edificio] NON SAPPIAMO PIÙ COSA FARE\n[disegno della struttura del tetto] PENSÁVAMO DI AVER TROVATO UN MODO PER ARRESTARE LA SUA CRESCITA, MA...\n4",
+    "5": "... PROPRIO QUESTA SETTIMANA, L'EDIFICIO SI È ESPASO NOTEVOLMENTE.\nGUARDA!\n... VEDI TUTTE QUESTE NUOVE SEZIONI?\nÈ PAZZESCO...\nNON VIENE AGGIORNATO DAL...\nHO UNA BUONA NOTIZIA!\nIL PROBLEMA È STATO RISOLTO!\nI MIEI COLLEGHI DEL SERVIZIO CLIENTI SIMULTECH...\nHANNO APPENA TERMINATO LA COSTRUZIONE DI TRENTADUE MURI PORTANTI.\nIMPEDIRANNO AL NORMALE DI ESPANDERSI.\n5",
+    "6": "QUEI MURI NON IMPEDISCONO NIENTE!\nHAI VISTO TUTTI I NUOVI CORRIDOI CHE SI SONO FORMATI DURANTE LA NOTTE?\nQUARANTADUE PERSONE SI SONO PERSE NELL'ARCO DI DUE SETTIMANE!\nCOMPRESO IL SIGNOR SINDACO!\nCOSA GLI È SUCCESSO?\nÈ USCITO A CERCARE GLI ALTRI...\nSONO CINQUE GIORNI CHE SE N'È ANDATO. NON ABBIAMO PIÙ NOTIZIE.\nCI SCUSIAMO PER IL DISAGIO...\nDISAGIO? LA MAPPA È L'UNICA INTERFACCIA CHE ABBIAMO TRA IL NORMALE E IL REALE...\n... E IL SIGNOR SINDACO È L'UNICO CHE PUÒ MODIFICARLA!\n6",
+    "7": "JUNKSPACE\nSEMBA GRAVE\nGRAVE MA NON RARO\nÈ SORPRENDENTE CHE QUELLI DI SIMULTECH ABBIANO COSÌ TANTI PROBLEMI CON QUESTO.\nCOSA DOBBIAMO FARE, QUINDI?\nPRIMO, TROVIAMO L'AMMINISTRATORE.\nPOI VEDREMO.\n7",
+    "8": "PENSAVANO DAVVERO CHE UN PO' DI CEMENTO POTESSE RISOLVERE IL PROBLEMA?\nIMMAGINO CHE NON POTESSERO PRESENTARSI A MANI VUOTE\n...\nSCRRR\n8",
+    "9": "9",
+    "10": "EHI!\nNON È QUELLA UNA PERSONA?\n10",
+    "11": "CRUNCH\n11",
+    "12": "CIAO!\nTI SEI PERSO ANCHE TU QUI?\nPERSO?\nDI COSA STAI PARLANDO?\nIO VIVO QUI.\nCOME MAI?\nNON TI SEI ACCORTO CHE QUESTO POSTO STA CADENDO A PEZZI?\nCRUNCH\n12",
+    "13": "[fumetto con personaggi che parlano in uno spazio architettonico] BEH, IL TOPOS STA CRESCENDO. È SOLO PROGRESSO, DOBBIAMO ADATTARCI! PROGRESSO? ASSOLUTAMENTE. IN FUTURO MAGNEREMO TUTTI CARTONGESSO. TANTO VALE PREPARARSI! A PROPOSITO, HAI VISTO IL SINDACO? QUELLO CON LA SCIARPA? SÌ, L'HO VISTO PASSARE. HA ATTRAVERSATO LA LOBBY... ...POI È SALITO AL 34ESIMO PIANO. SE LO DICI TU...",
+    "14": "[fumetto che mostra personaggi che camminano in un grande edificio] GRAZIE! BUONA FORTUNA RAGAZZI! GUARDATE QUA. NON HO MAI VISTO NIENTE DEL GENERE! È ASSURDO... ORA CAPISCO PERCHÉ QUELLA GENTE ERA COSÌ PREOCCUPATA.",
+    "15": "[fumetto che mostra personaggi e una figura alta in un corridoio] EHI, QUELLO NON È...",
+    "16": "[fumetto che mostra un atrio imponente con una figura in alto] SIGNOR SINDACO! 16",
+    "17": "NORMALE s. m., plur.: normali [icona di casa con diamante] Un normale è un costrutto dominante che supervisiona l'organizzazione interna di un topos. Viene promulgato attraverso vari atti linguistici (come leggi, rituali, espressioni vernacolari, tradizioni orali e così via...) e definisce ciò che è culturalmente accettato come verità. Il normale scaturisce da un mito della maggioranza. Quest'ultimo è 'cresciuto' organicamente o impiantato. Il mito della maggioranza è dispiegato in relazione a uno o più miti della minoranza: cresce contro di essi ma dipende dalla loro esistenza. Quando questo equilibrio si rompe, il normale viene compromesso. A seconda del topos, un normale può essere più o meno permeabile. Più è opaco, meno è resistente. La diffusione del normale è un processo attivo. Gli abitanti del topos partecipano al suo mantenimento. In alcuni casi, un amministratore ne è responsabile, ma non può farlo funzionare senza la partecipazione degli abitanti. Una contraddizione, un'interferenza di abbandono generalizzato sono cause comuni del malfunzionamento di un normale. LIMINAL 31/05/2025 17",
+    "18": "TOPOS s. m., plur.: topoi [icona di diamanti sovrapposti] Un topos è un'associazione di almeno due persone che condividono un normale comune. Può avere una posizione geografica, istituzioni o leggi, a seconda dei desideri dei suoi abitanti. Un topos è solitamente supervisionato da un amministratore, una persona incaricata della conservazione della coerenza tra il reale e il normale. Tuttavia, questo non è un prerequisito: alcuni topos sono cooperativi o gestiti da un comitato amministrativo, per esempio. Esiste un numero infinito di topos nella Struttura, il che complica l'elaborazione di un'unica definizione. La loro unica caratteristica comune è la loro origine umana: tutti sono progettati e gestiti da entità soggettivate. Né gli animali né gli agenti autonomi possono costruirli (sebbene possano mantenere un topos preesistente). Lo psicogeografo di Coursiva Lafarge descrive il topos come «una rete di relazioni piuttosto che un'istituzione stabile», evidenziando sia l'importanza della cooperazione degli abitanti sia la natura fluida dei costrutti mitici simili a topos. LIMINAL 15/06/2025 18",
+    "19": "[illustrazione a pagina intera di una mappa astratta in bianco e nero o di una griglia]",
+    "20": "Les Éditions de la Marge\nParigi, 2025\nContatto: artbylinus3@protonmail.com\nhttps://linusandryu.wixsite.com/labbylinus\n[Icone Creative Commons]\nCreative Commons, tutti i diritti appartengono all'autore, nessun uso commerciale"
+   }
+  },
+  "ja": {
+   "texts": {
+    "1": "[コミックのコマページのイラスト] 8 LIMINAL 2025年5月 - 6月 // Les Éditions de la Marge [QRコード]",
+    "2": "EDITORIAL\nウェブコミック（特に『The Dancing Bones』『Bicycle Boy』『Rising Sand』）をイッキ読みしたことが、Liminalで何がやりたいのかを考えるきっかけになった。\n結局、自分のアイデアを短いフォーマットに収める方法なんてないと気づいた。1ページのコミックストリップなんて、まだマスターしていない芸術の域だ。僕の物語には広がるためのスペースが必要なんだ。次回作はたぶん何号にもわたるだろう。あふれ出させるさ、だって結局そのほうがテーマにしっくりくるんだから。\nウェブコミックの「連載」形式って本当に刺激的だけど、長期的に管理するのは難しそうな特定のアップロードスケジュールが前提になる。\nそれに、「Béton Monstre」のセクションをなくすことにした。もっとコミックと設定（ロア）に集中したかったからだ。それに、このテーマにはもっと長いフォーマット、より高画質な画像、そしてもっと深掘りした考察が必要だと感じている……要するに、ジン丸ごと一冊分だ。\nいつかInDesignとの格闘が終わったら、Liminalは肉体の限界を超えて完全なデジタルに移行するだろう。でも今のところは、物理フォーマットに愛着が湧きすぎて無理だ。\n[ガスマスクをつけた人物のイラスト]\n[ロゴ] LiminalはMastodonにいます: https://mastodon.art/@flesh_and_wires\n2",
+    "3": "[都市の地図の見開きイラスト]",
+    "4": "[大きな建物のイラスト] 俺たちはもう何をすべきかわからない\n[屋根の構造のイラスト] 成長を止める方法を見つけたと思ったんだが……\n4",
+    "5": "……まさに今週、建物は大幅に拡張した。\n見てくれ！\n……この新しいセクションの数々を見ただろ？\nやばい……\n……から更新されていないんだ\n朗報がある！\n問題は解決された！\nシムルテック（Simultech）カスタマーサービスの同僚たちが……\nちょうど32の耐力壁の建設を完了したところだ。\nあれが『正常』の広がりを防いでくれる。\n5",
+    "6": "あんな壁じゃ何も防げねぇよ！\n一晩でできた新しい通路を全部見たか？\nたった2週間の間に42人が迷子になったんだぞ！\n市長も含めてな！\n市長に何があったんだ？\n他の連中を探しに行ったきりだ……\nあいつが行っちまってからもう5日だ。何の音沙汰もない。\nご不便をおかけして申し訳ありません……\n不便だって？ マップは『正常』と『現実』の間の唯一のインターフェースなんだぞ……\n……そして市長はそれを変えられる唯一の人間なんだ！\n6",
+    "7": "ジャンクスペース\nヤバいな\nヤバいが、珍しくはない\nシムルテックの連中がここまで苦戦しているとは驚きだが。\nじゃあ、どうすればいいんだ？\nまずは、管理者をみつけよう。\nそれからだ。\n7",
+    "8": "コンクリート風情で問題が解決できると本気で思ってたのか？\n手ぶらで現れるわけにもいかなかったんだろ\n……\nジャリッ\n8",
+    "9": "9",
+    "10": "おい！\nあれって人じゃないか？\n10",
+    "11": "ボリッ\n11",
+    "12": "やあ！\n君もここで迷子になったのか？\n迷子？\n何言ってんだ？\n俺はここに住んでるんだよ。\nなんでだよ？\nここがボロボロになってるのに気づいてないのか？\nボリッ\n12",
+    "13": "[建築空間で話すキャラクターたちを描いたコミックのコマ] まあ、トポスは成長しているんだ。ただの進歩さ、適応しなきゃな！ 進歩だって？ まったくその通り。未来には僕らみんない草ボードを食うことになるのさ。今のうちに準備しておいたほうがいいかもね！ ところで、市長を見かけなかったか？ スカーフをした男？ ああ、通り過ぎるのを見たよ。ロビーを横切って……それから38階に上がっていったな。そういうことにしておくよ……",
+    "14": "[大きな建築物の中を歩くキャラクターたちを描いたコミックのコマ] サンキュー！ がんばれよお前ら！ これを見てくれ。こんなの見たことないぞ！ やばすぎるだろ……あの連中があんなに焦ってた理由が今分かったわ。",
+    "15": "[廊下にいるキャラクターたちと背の高い人物を描いたコミックのコマ] おい、あれって……",
+    "16": "[高いところにいる人物とそびえ立つアトリウムを描いたコミックのコマ] 市長！ 16",
+    "17": "正常（ノマル） 名詞、複数：ノマルス [ダイヤマークの家アイコン] 正常（ノマル）とは、トポスの内部組織を監督する支配的な構造体のことである。それは様々な言語行為（法律、儀式、土着の表現、口承など……）によって制定され、文化的に真実として受け入れられるものを定義する。正常はマジョリティ神話から湧き出る。後者は有機的に「成長」するか、あるいは埋め込まれる。マジョリティ神話は1つまたは複数のマイノリティ神話に関連して展開される：それらに逆らって成長するが、その存在に依存している。このバランスが崩れると、正常が損なわれる。トポスによって、正常は多かれ少なかれ透過性を持つ。不透明であればあるほど、抵抗力は低い。正常の広がりは能動的なプロセスである。トポスの住人たちはその維持に参加する。場合によっては管理者がその責任を負うが、住人の参加なしには機能させることができない。矛盾、一般化したネグレクトの干渉などは、正常の誤作動の一般的な原因である。 LIMINAL 2025年5月31日 17",
+    "18": "トポス 名詞、複数：トポイ [重なり合うダイヤマークのアイコン] トポスとは、共通の正常を共有する少なくとも2人の人間の結びつきである。住人の希望に応じて、地理的な場所、制度、法律を持つことができる。トポスは通常、現実と正常の間のコヒーレンスの維持を任された人物である管理者によって監督される。しかし、これは必須条件ではない：例えば、いくつかのトポスは協力的であるか、管理委員会によって維持されている。構造（ストラクチャー）の中には無限の数のトポスが存在するため、単一の定義の作成が複雑になっている。それらの唯一の共通の特性はその人間的起源である：それらはすべて主体化された存在によって設計され、運営されている。動物も自律エージェントもそれらを構築することはできない（既存のトポスを維持することはできるが）。クルシヴァの精神地理学者ラファージュは、トポスを「安定した機関というよりも関係性のネットワーク」と表現し、住民の協力の重要性とトポスのような神話的構造の流動的な性質の両方を強調している。 LIMINAL 2025年6月15日 18",
+    "19": "[見開きの抽象的な白黒の地図またはグリッドのイラスト]",
+    "20": "Les Éditions de la Marge\nパリ、2025年\n連絡先: artbylinus3@protonmail.com\nhttps://linusandryu.wixsite.com/labbylinus\n[クリエイティブ・コモンズのアイコン]\nクリエイティブ・コモンズ、すべての権利は著作者に帰属し、商用利用は禁止されています"
+   }
+  },
+  "zh": {
+   "texts": {
+    "1": "[手绘漫画分格页面] 8 LIMINAL 2025年5月 - 6月 // Les Éditions de la Marge [二维码]",
+    "2": "编者按\n一口气读完全网漫画（特别是《The Dancing Bones》、《Bicycle Boy》和《Rising Sand》）让我开始思考自己究竟想用Liminal来做什么。\n我最终得出结论，我的想法根本无法塞进短篇格式里。单页漫画是我尚未掌握的艺术形式。我的故事需要空间去蔓延；下一个故事大概会占好几期。我决定让它肆意流淌，毕竟，这和主题很契合。\n网络漫画的“连载”形式真的很鼓舞人心，但它意味着一种节奏固定的更新日程，长期来看很难驾驭。\n另外，我决定砍掉“Béton Monstre”这个板块，因为我想把更多精力放在漫画和世界观（lore）上。我也觉得这个主题值得拥有更长的篇幅、更高质量的图片以及更深入的分析……说白了就是一整本独立 zine。\n总有一天，当我不再跟InDesign苦苦纠缠时，Liminal将超越肉体的局限，全面走向数字化。但就目前而言，我对实体版有着太深的执念。\n[戴防毒面具的人的素描]\n[标志] Liminal已入驻Mastodon：https://mastodon.art/@flesh_and_wires\n2",
+    "3": "[全页城市地图素描]",
+    "4": "[大型建筑素描] 我们再也不知道该怎么办了\n[屋顶结构素描] 我们以为找到了阻止它生长的方法，但是……\n4",
+    "5": "……就在这周，这座建筑明显膨胀了。\n看呐！\n……看到所有这些新出现的区域了吗？\n太疯狂了……\n这里自打……起就再也没更新过了\n我有好消息！\n问题已经解决了！\n我来自西穆尔科技（Simultech）客服部门的同事们……\n刚刚完成了三十堵承重墙的建设。\n它们能阻止常态继续蔓延。\n5",
+    "6": "这些墙根本阻止不了任何东西！\n你看到一夜之间长出来的那些新走廊了吗？\n短短两周内就有四十二个人迷路了！\n连市长先生也在其中！\n他怎么了？\n他出去找其他人了……\n他离开已经五天了。我们一点他的消息都没有。\n对于给您带来的不便，我们深表歉意……\n不便？地图是我们连接常态与现实的唯一界面……\n……而且市长先生是唯一能修改它的人！\n6",
+    "7": "垃圾空间（Junkspace）\n听起来很严重\n情况严重但并不罕见\n真没想到西穆尔科技（Simultech）的人居然会在这上面栽这么大的跟头。\n那我们该怎么办？\n首先，把管理员找出来。\n然后，走一步看一步。\n7",
+    "8": "他们居然觉得浇点混凝土就能解决问题？\n我猜他们总不能空着手来吧\n……\n沙沙\n8",
+    "9": "9",
+    "10": "喂！\n那不是个人吗？\n10",
+    "11": "咯吱\n11",
+    "12": "嗨咯！\n你也在这里迷路了吗？\n迷路？\n你在说什么呢？\n我住这儿。\n怎么会？\n难道你没发现这地方正在分崩离析吗？\n咯吱\n12",
+    "13": "[角色在建筑空间中对话的漫画分格] 嗯，拓扑（topos）正在生长。这只是进步，我们得适应它！进步？完全同意。将来我们都会靠吃干墙为生。我们最好提前做好准备！顺便问一下，你看到市长了吗？那个戴围巾的家伙？对，我看到他走过去了。他穿过了大堂…………然后爬到了第38层。如果你这么说的话……",
+    "14": "[展示角色在大建筑中行走地漫画分格] 谢谢！祝你们好运，伙计们！快看这个。我从来没见过这种场面！真他妈操蛋……现在我明白为什么那些家伙那么焦虑了。",
+    "15": "[展示角色与走廊中高大身影的漫画分格] 嘿，那不是……",
+    "16": "[展示高耸中庭及高处身影的漫画分格] 市长先生！ 16",
+    "17": "常态（normal） 名词，复数：常态es [带菱形的房屋图标] 常态是一种主导性建构，负责监督某个拓扑（topos）内部的组织结构。它通过各种语言行为（如法律、仪式、白话表达、口头传统等……）得以实施，并定义了在文化上被接受为真理的事物。常态源自多数派神话（majority-myth）。后者要么是有机“生长”出来的，要么是被植入的。多数派神话是相对于一个或数个少数派神话（minority-myth）而展开的：它迎着它们生长，却又依赖它们的存在。当这种平衡被打破时，常态就会受到损害。根据拓扑的不同，常态的渗透性或高或低。它越不透明，抵抗力就越弱。常态的扩张是一个活跃的过程。拓扑的居民参与了它的维护。在某些情况下，由管理员对其负责，但如果没有居民的参与，管理员也无法让它运转。矛盾、普遍忽视的干扰通常是常态发生故障的原因。LIMINAL 2025/05/31 17",
+    "18": "拓扑（topos） 名词，复数：topoi [重叠菱形图标] 拓扑是至少两个人共享一个共同常态的联合体。根据其居民的意愿，它可拥有地理位置、机构或法律。拓扑通常由管理员监督，该管理员的任务是保持现实与常态之间的一致性。然而，这不是必要条件：例如，有些拓扑是合作维护的，或是由行政委员会维护的。结构（Structure）中存在着无限数量的拓扑，这使得制定单一的定义变得极为复杂。它们唯一的共同特征是其人类起源：所有这些拓扑都是由具备主体性的实体设计和运营的。无论是动物还是自主代理都无法构建它们（尽管它们可以维护现有的拓扑）。库尔西万（Coursivan）心理地理学家拉法格（Lafarge）将拓扑描述为“一种关系网络，而非一个稳定的机构”，这既突出了居民合作的重要性，又强调了类似拓扑的神话建构的流变本质。LIMINAL 2025/06/15 18",
+    "19": "[全页抽象黑白地图或网格插图]",
+    "20": "Les Éditions de la Marge\n巴黎，2025年\n联系方式：artbylinus3@protonmail.com\nhttps://linusandryu.wixsite.com/labbylinus\n[知识共享图标]\n知识共享，所有权利归作者所有，不得用于商业用途"
+   }
+  },
+  "ko": {
+   "texts": {
+    "1": "[만화 패널 페이지 드로잉] 8 LIMINAL 2025년 5월 - 6월 // Les Éditions de la Marge [QR 코드]",
+    "2": "편집장 노트\n웹툰을 폭서(Binge-reading)하면서 (특히 <The Dancing Bones>, <Bicycle Boy>, <Rising Sand>) Liminal로 무엇을 하고 싶은지 생각하게 되었다.\n나는 결국 내 아이디어를 짧은 형식에 우겨넣을 방법이 없다는 결론에 도달했다. 한 페이지짜리 만화 스트립은 내가 아직 마스터하지 못한 예술 형식이다. 내 이야기는 퍼져나갈 공간이 필요하다; 다음 이야기는 아마 여러 호를 채우게 될 것이다. 나는 그것이 넘쳐흐르도록 내버려 둘 것이다, 결국 그게 주제와 일치하니까.\n웹툰의 «회차» 형식은 정말 영감을 주지만, 장기적으로 관리하기 어려운 특정한 업로드 일정을 의미한다.\n또한, 만화와 로어(lore)에 더 집중하고 싶었기 때문에 «Béton Monstre» 섹션을 없애기로 결정했다. 그리고 이 주제는 더 긴 분량, 더 고품질의 이미지, 그리고 더 발전된 분석이 어울린다고 느낀다... 기본적으로 통째로 하나의 진(zine)이 될 만하다.\n언젠가 InDesign과의 사투가 끝날 때쯤이면, Liminal은 육체의 한계를 초월하여 완전히 디지털화될 것이다. 하지만 지금으로서는, 물리적 형식에 너무 애착이 간다.\n[방독면을 쓴 사람의 드로잉]\n[로고] Liminal은 Mastodon에 있습니다: https://mastodon.art/@flesh_and_wires\n2",
+    "3": "[도시 지도가 그려진 전면 페이지 드로잉]",
+    "4": "[커다란 건물의 드로잉] 우리는 이제 무엇을 해야 할지 모른다\n[지붕 구조의 드로잉] 우리는 그것의 성장을 멈출 방법을 찾았다고 생각했으나, 하지만...\n4",
+    "5": "...바로 이번 주에 건물이 엄청나게 확장되었다.\n봐!\n...이 모든 새로운 구역들이 보이는가?\n미쳤어...\n이곳은 ...이후로 업데이트된 적이 없다\n좋은 소식이 있어!\n문제가 해결되었다!\n시뮬테크(Simultech) 소비자 서비스 소속 내 동료들이...\n방금 서중벽(load-bearing wall) 서른두 개를 완공했거든.\n그것들이 노멀(normal)이 퍼져나가는 걸 막아줄 거야.\n5",
+    "6": "그 벽들은 아무것도 못 막아!\n하룻밤 사이에 생긴 새로운 복도들이 보이지 않아?\n2주 사이에 마흔두 명이 길을 잃었다고!\n시장님을 포함해서 말이야!\n그분은 어떻게 되셨지?\n다른 사람들을 찾으러 나가셨지...\n안 가신 지 5일이 되었어. 아무 소식도 들리지 않아.\n불편을 드려 죄송합니다...\n불편? 지도는 노멀과 리얼 사이의 유일한 인터페이스란 말이야...\n...그리고 시장님은 그것을 바꿀 수 있는 유일한 분이고!\n6",
+    "7": "정크스페이스 (Junkspace)\n심각해 보이네\n심각하지만 흔하지 않은 건 아니야\n시뮬테크(Simultech) 양반들이 이 일로 이렇게 쩔쩔매고 있다니 놀랍군.\n그럼 우린 뭘 해야 하지?\n일단 관리자를 찾자.\n그러고 나서, 생각해보자.\n7",
+    "8": "그들은 정말 콘크리트 쪼가리가 문제를 해결할 수 있을 거라고 생각한 걸까?\n빈손으로 나타날 순 없었겠지 뭐\n...\n스ㅡㅡㅡ윽\n8",
+    "9": "9",
+    "10": "어이!\n저기 사람 아니야?\n10",
+    "11": "와그작\n11",
+    "12": "안녕!\n너도 여기서 길을 잃었니?\n길을 잃었다고?\n 무슨 소리야?\n난 여기서 살아.\n어째서?\n이곳이 붕괴하고 있다는 걸 눈치채지 못했단 말이야?\n와그작\n12",
+    "13": "[건축 공간에서 대화하는 캐릭터들이 있는 만화 패널] 글쎄, 토포스(topos)가 자라고 있어. 그냥 진화 같은 거지, 우리는 거기에 적응해야 해! 진화라고? 물론이지. 미래에는 우리 모두 건식벽(drywall)을 먹고 살게 될 거야. 미리 준비해두는 게 좋을걸! 그나마나, 시장님 못 봤어? 스카프 한 사람 말이야? 응, 지나가는 거 봤어. 로비 건너서... ...38층으로 올라가더라고요. 그렇다니까...",
+    "14": "[커대한 건물 안을 걷는 캐릭터들이 보이는 만화 패널] 고마워! 다들 행운을 빌어! 이것 좀 봐. 이런 건 태어나서 처음 봐! X나 좆됐네... 저 사람들이 그렇게 걱정하던 이유를 이제야 알겠어.",
+    "15": "[복도에 있는 캐릭터들과 키 큰 인물이 보이는 만화 패널] 이봐, 저거 혹시...",
+    "16": "[높은 곳에 있는 인물과 함께 솟아오른 아트륨이 보이는 만화 패널] 시장님! 16",
+    "17": "노멀(normal) 명사, 복수: 노멀들 [다이아몬드가 있는 집 아이콘] 노멀이란 토포스의 내부 조직을 감독하는 지배적인 구조물이다. 그것은 다양한 언어적 행위(법, 의식, 토속적 표현, 구전 등...)를 통해 제정되며 진실로 문화적으로 용인되는 것을 정의한다. 노멀은 다수파-신화(majority-myth)로부터 솟아난다. 후자는 유기적으로 '자라나거나' 이식된다. 다수파-신화는 하나 혹은 여러 개의 소수파-신화(minority-myth)와 관련하여 배포된다: 그것은 그들에 대항하여 자라나지만 그들의 존재에 의존한다. 이 균형이 깨질 때, 노멀은 손상된다. 토포스에 따라 노멀은 더 혹은 덜 투과성이 높을 수 있다. 불투명할수록 저항력은 떨어진다. 노멀의 확산은 능동적인 과정이다. 토포스의 주민들은 그것의 유지에 동참한다. 어떤 경우에는 관리자가 책임을 지지만, 주민들의 참여 없이는 그것을 작동시킬 수 없다. 모순, 일반화된 방치의 간섭은 노멀 오작동의 흔한 원인들이다. LIMINAL 2025/05/31 17",
+    "18": "토포스(topos) 명사, 복수: 토포이 [겹쳐진 다이아몬드 아이콘] 토포스는 공통의 노멀을 공유하는 최소 두 사람의 연합이다. 거주자들의 바람에 따라 지리적 위치, 제도 또는 법률을 가질 수 있다. 토포스는 대개 현실과 노멀 사이의 일관성 유지를 임무로 하는 인물인 관리자에 의해 감독된다. 하지만 이것이 전제조건은 아니다: 예를 들어 일부 토포스는 협력적이거나 행정 위원회에 의해 유지된다. 구조(Structure)에는 무한한 수의 토포스가 존재하며, 이는 단일 정의의 정립을 복잡하게 만든다. 그들의 유일한 공통 특성은 인간 기원이라는 점이다: 그들 모두는 주체화된 개체들에 의해 설계되고 운영된다. 동물도 자율 에이전트도 그것들을 지을 수 없다(기존의 토포스를 유지할 수는 있지만 말이다). 쿠르시바(Coursivan)의 심리지리학자 라파르주(Lafarge)는 토포스를 «안정적인 제도라기보다는 관계의 네트워크»라고 묘사하며, 주민들의 협력의 중요성과 토포스 같은 신화적 구조의 유동적 본질을 모두 강조한다. LIMINAL 2025/06/15 18",
+    "19": "[전면 페이지 추상적 흑백 지도 또는 격자 일러스트]",
+    "20": "Les Éditions de la Marge\n파리, 2025\n연락처: artbylinus3@protonmail.com\nhttps://linusandryu.wixsite.com/labbylinus\n[크리에이티브 커먼즈 아이콘]\n크리에이티브 커먼즈, 모든 권리는 저작자에게 있으며 상업적 이용 불가"
+   }
+  },
+  "ar": {
+   "texts": {
+    "1": "[رسم لصفحة لوحة قصص مصورة] 8 LIMINAL مايو - يونيو 2025 // Les Éditions de la Marge [رمز الاستجابة السريعة]",
+    "2": "الافتتاحية\nقراءة القصص المصورة على الويب بنهم (تحديداً The Dancing Bones، وBicycle Boy، وRising Sand) جعلني أفكر فيما أردت القيام به مع Liminal.\nلقد توصلت في النهاية إلى استنتاج مفاده أنه لا توجد طريقة لتناسب أفكاري في شكل قصير. شرائط القصص المصورة ذات الصفحة الواحدة هي شكل فني لم أتقنه بعد. تحتاج قصصي إلى مساحة لكي تنتشر؛ ومن المرجح أن يملأ القصص القادم عدة أعداد. أنا اسمح لها بالتدفق بحرية، ففي النهاية، هذا متسق مع الموضوع.\nإن شكل «الحلقات» في القصص المصورة على الويب ملهم حقاً، لكنه يفرض جدول رفع محدد قد يكون من الصعب إدارته على المدى الطويل.\nأيضاً، قررت التخلص من قسم «Béton Monstre»، لأنني أردت التركيز بشكل أكبر على القصص المصورة والتراث (lore). أشعر أيضاً أن الموضوع يستحق شكلاً أطول، وصوراً أعلى جودة، وتحليلات أكثر تعمقاً... باختصار مجلة كاملة (zine).\nذات يوم، عندما أنتهي من صراعي مع برنامج InDesign، ستتجاوز Liminal قيود الجسد وتتحول بالكامل إلى الرقمية. لكن في الوقت الحالي، أنا متعلق جداً بالشكل المادي.\n[رسم لشخص يرتدي قناع غاز]\n[شعار] Liminal على منصة مستودون (Mastodon): https://mastodon.art/@flesh_and_wires\n2",
+    "3": "[رسم لصفحة كاملة لخريطة مدينة]",
+    "4": "[رسم لمبنى كبير] لم نعد نعرف ما يجب فعله\n[رسم لهيكل السقف] اعتقدنا أننا وجدنا طريقة لوقف نموه، لكن ...\n4",
+    "5": "... هذا الأسبوع فقط، توسع المبنى بشكل ملحوظ.\nانظر!\n... أترى كل هذه الأقسام الجديدة؟\nهذا جنون ...\nلم يتم تحديثه منذ ...\nلدي أخبار سارة!\nتم حل المشكلة!\nزملائي من خدمة عملاء سيموليتك (Simultech) ...\nأنهوا للتو بناء اثنتين وثلاثين جداراً حاملاً.\nسوف يمنعون المألوف (normal) من الانتشار.\n5",
+    "6": "هذه الجدران لا تمنع شيئاً!\nألم تر كل الممرات الجديدة التي تشكلت بين عشية وضحاها؟\nضاعت اثنان وأربعون شخصاً في غضون أسبوعين!\nبما في ذلك السيد العمدة!\nماذا حدث له؟\nخرج للبحث عن الآخرين ...\nلقد مضى خمسة أيام منذ أن ذهب. لم نسمع أي خبر عنه.\nنحن نعتذر عن الإزعاج ...\nإزعاج؟ الخريطة هي الواجهة الوحيدة التي لدينا بين المألوف (normal) والواقع ...\n... والسيد العمدة هو الوحيد الذي يمكنه تغييرها!\n6",
+    "7": "جينكسبايس (Junkspace)\nيبدو الأمر خطيراً\nخطير ولكنه ليس غير مألوف\nمن المدهش أن يواجه أصحاب سيموليتك (Simultech) وقتاً عصيباً في التعامل معه.\nإذن، ماذا علينا أن نفعل؟\nأولاً، دعنا نجد المسؤول.\nبعد ذلك، سنرى.\n7",
+    "8": "هل اعتقدوا حقاً أن بعض الأسمنت يمكن أن يحل المشكلة؟\nأعتقد أنه لم يكن بإمكانهم الحضور وفيدهم خالية\n...\nشكرررر\n8",
+    "9": "9",
+    "10": "أهلاً!\nأليس هذا شخصاً ما؟\n10",
+    "11": "كراونش (CROUNCH)\n11",
+    "12": "مرحباً!\nهل ضللت طريقك هنا أيضاً؟\nضللت طريقي؟\nعما تتحدث؟\nأنا أعيش هنا.\nكيف ذلك؟\nألم تلاحظ أن هذا المكان يتداعى؟\nكراونش (CROUNCH)\n12",
+    "13": "[لوحة قصص مصورة لشخصيات تتحدث في مساحة معمارية] حسناً، التوبوس (topos) ينمو. إنه مجرد تقدم، وعلينا التكيف معه! تقدم؟ بالتأكيد. في المستقبل، سنكون جميعاً نأكل الحوائط الجافة (drywall). من الأفضل أن نستعد! بالمناسبة، هل رأيت العمدة؟ الرجل الذي يرتدي وشاحاً؟ نعم، رأيته يمر. لقد عبر الرهو... ...ثم صعد إلى الطابق 38. إذا كنت تقول ذلك...",
+    "14": "[لوحة قصص مصورة تظهر شخصيات تمشي في مبنى كبير] شكراً! حظاً سعيماً يا شباب! انظر إلى هذا. لم أكن أرى شيئاً مثله قط! هذا تباً سيء... الآن أدرك لماذا كان هؤلاء الناس قلقين للغاية.",
+    "15": "[لوحة قصص مصورة تظهر شخصيات وشخصية طويلة في ممر] مهلاً، أليس هذا...",
+    "16": "[لوحة قصص مصورة تظهر ردهة شاهقة مع شخصية في الأعلى] السيد العمدة! 16",
+    "17": "المألوف (normal) اسم نكرة، الجمع: normals [أيقونة منزل مع ماسة] المألوف هو بناء مهيمن يشرف على التنظيم الداخلي للتوبوس (topos). يتم تفعيله من خلال أفعال لغوية مختلفة (مثل القانون، والطقوس، والتعبيرات العامية، والتقاليد الشفهية وما إلى ذلك...) ويحدد ما يتم قبوله ثقافياً كحقيقة. ينشأ المألوف من أسطورة الأغلبية (majority-myth). والأخيرة إما «تنمو» بشكل عضوي أو يتم زرعها. يتم نشر أسطورة الأغلبية فيما يتعلق بواحدة أو عدة أساطير أقلية (minority-myth): فهي تنمو ضدهم ولكنها تعتمد على وجودهم. عندما ينكسر هذا التوازن، يتعرض المألوف للخطر. اعتماداً على التوبوس، يمكن أن يكون المألوف قابلاً للنفاذ بدرجة أو بأخرى. كلما كان أكثر عتمة، كلما قلّت مقاومته. إن انتشار المألوف هو عملية نشطة. يشارك سكان التوبوس في الحفاظ عليه. في بعض الحالات، يكون المسؤول مسؤولاً عن ذلك، ولكن لا يمكنهم جعله يعمل بدون مشاركة السكان. التناقض، أو تداخل الإهمال المعمم هي الأسباب المعتادة لخلل المألوف. LIMINAL 31/05/2025 17",
+    "18": "التوبوس (topos) اسم نكرة، الجمع: topoi [أيقونة ماسات متداخلة] التوبوس هو اتحاد ل شخصين على الأقل يتشاركون مألوفاً مشتركاً. يمكن أن يكون لها موقع جغرافي أو مؤسسات أو قوانين، اعتماداً على رغبات سكانها. عادة ما يشرف على التوبوس مسؤول، وهو شخص مهمته الحفاظ على التوافق بين الواقع والمألوف. ومع ذلك، هذا ليس شرطاً مسبقاً: فبعض التوبوسات تعاونية أو تتم صيانتها بواسطة لجنة إدارية، على سبيل المثال. يوجد عدد لا نهائي من التوبوسات في البنية (Structure)، مما يزيد من تعقيد وضع تعريف واحد. صفتهم المشتركة الوحيدة هي أصلهم البشري: وكلها مصممة وتديرها كيانات ذاتية. لا يمكن للحيوانات ولا الوكلاء المستقلين بناءها (على الرغم من أنه يمكنهم الحفاظ على توبوس موجود مسبقاً). يصف الجغرافي النفسي كورسيفان (Coursivan) لافارج (Lafarge) التوبوس بأنه «شبكة علاقات وليست مؤسسة مستقرة»، مسلطاً الضوء على أهمية تعاون السكان والطبيعة السائلة للتركيبات الأسطورية الشبيهة بالتوبوس. LIMINAL 15/06/2025 18",
+    "19": "[خريطة تجريدية بالأبيض والأسود أو توضيح شبكي لصفحة كاملة]",
+    "20": "Les Éditions de la Marge\nباريس، 2025\nللاتصال: artbylinus3@protonmail.com\nhttps://linusandryu.wixsite.com/labbylinus\n[أيقونات المشاع الإبداعي]\nالمشاع الإبداعي، جميع الحقوق ملك للمؤلف، لا تجاري الاستخدام"
+   }
+  }
+ },
+ "requests_used": 13,
+ "updated_at": "2026-12-31T02:15:25+00:00",
+ "flags": [],
+ "screen": {
+  "hate": {
+   "found": false,
+   "reason": ""
+  },
+  "right_wing": {
+   "found": false,
+   "reason": ""
+  }
+ },
+ "notes": {
+  "es": {
+   "description": "Un fanzine independiente de cómics y diccionario conceptual que explora la arquitectura, los espacios extraños y la mitología.",
+   "about": "Este fanzine, titulado Liminal #8, fue creado por Linus Andryushchenko y publicado por Les Éditions de la Marge en París en 2025. Combina cómics narrativos sobre un edificio en constante expansión con entradas de diccionario conceptual sobre 'normal' y 'topos'."
+  },
+  "pt": {
+   "description": "Um fanzine independente de banda desenhada e dicionário conceptual que explora a arquitetura, os espaços estranhos e a mitologia.",
+   "about": "Este fanzine, intitulado Liminal #8, foi criado por Linus Andryushchenko e publicado por Les Éditions de la Marge em Paris em 2025. Combina BD narrativa sobre um edifício em expansão contínua com entradas de dicionário conceptual sobre 'normal' e 'topos'."
+  },
+  "fr": {
+   "description": "Un fanzine indépendant de bande dessinée et de dictionnaire conceptuel qui explore l'architecture, les espaces étranges et la mythologie.",
+   "about": "Ce fanzine, intitulé Liminal #8, a été créé par Linus Andryushchenko et publié par Les Éditions de la Marge à Paris en 2025. Il associe des bandes dessinées narratives sur un bâtiment en expansion continue à des entrées de dictionnaire conceptuel sur le 'normal' et le 'topos'."
+  },
+  "de": {
+   "description": "Ein unabhängiges Comic- und Konzeptwörterbuch-Zine, das Architektur, seltsame Räume und Mythologie erforscht.",
+   "about": "Dieses Zine mit dem Titel Liminal #8 wurde von Linus Andryushchenko erstellt und 2025 von Les Éditions de la Marge in Paris veröffentlicht. Es verbindet narrative Comics über ein sich ständig ausdehnendes Gebäude mit konzeptionellen Wörterbucheinträgen zu 'normal' und 'topos'."
+  },
+  "it": {
+   "description": "Una fanzine indipendente di fumetti e dizionario concettuale che esplora l'architettura, gli spazi strani e la mitologia.",
+   "about": "Questa fanzine, intitolata Liminal #8, è stata creata da Linus Andryushchenko e pubblicata da Les Éditions de la Marge a Parigi nel 2025. Combina fumetti narrativi su un edificio in continua espansione con voci di dizionario concettuale su 'normal' e 'topos'."
+  },
+  "ja": {
+   "description": "建築、奇妙な空間、そして神話を掘り下げた、インディーズのコミックとコンセプト辞書のzine。",
+   "about": "『リミナル #8』と題されたこのzineは、ライナス・アンドリュシチェンコによって制作され、2025年にパリのレ・エディション・ドゥ・ラ・マージより出版されました。絶えず拡張し続ける建物についての物語性のあるコミックと、「正常」や「トポス」に関するコンセプト辞書の項目を組み合わせています。"
+  },
+  "zh": {
+   "description": "一本探讨建筑、奇异空间和神话的独立漫画与概念词典zine。",
+   "about": "这本名为《Liminal #8》的zine由Linus Andryushchenko创作，并于2025年在巴黎由Les Éditions de la Marge出版。它将关于一座不断扩张的建筑的叙事漫画与关于“正常”和“拓扑”的概念词典词条结合在一起。"
+  },
+  "ko": {
+   "description": "건축, 기이한 공간, 신화를 탐구하는 독립 만화 및 개념 사전 진.",
+   "about": "Liminal #8이라는 제목의 이 진은 리누스 안드류셴코가 만들고 2025년 파리의 레 에디시옹 드 라 마르주에서 출판했습니다. 끊임없이 확장되는 건물에 관한 서사 만화와 '정상' 및 '토포스'에 대한 개념 사전 항목을 결합하고 있습니다."
+  },
+  "ar": {
+   "description": "مجرلة (زين) مستقلة للقصص المصورة والقاموس المفاهيمي تستكشف العمارة، والمساحات الغريبة، والأساطير.",
+   "about": "هذه المجرلة، التي تحمل عنوان Liminal #8، ابتكرها لينوس أندريوشينكو ونشرتها دار Les Éditions de la Marge في باريس عام 2025. وهي تجمع بين قصص مصورة سردية حول مبنى في توسع مستمر ومداخل قاموس مفاهيمي عن 'العادي' و'التوبوس'."
+  }
+ }
+}

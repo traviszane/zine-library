@@ -1,0 +1,370 @@
+{
+ "id": "HSPVol1.0",
+ "status": "done",
+ "started_at": "2026-12-31T02:26:10+00:00",
+ "entry": {
+  "id": "HSPVol1.0",
+  "title": "HSP Vol 1.0",
+  "maker": "nthngftr",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "en",
+  "language_raw": "eng",
+  "year": "2017",
+  "date_raw": "2017-04-21T00:00:00Z",
+  "license": {
+   "url": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+   "code": "by-nc-sa",
+   "name": "CC BY-NC-SA 3.0",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/HSPVol1.0",
+  "manifest_url": "https://iiif.archive.org/iiif/3/HSPVol1.0/manifest.json",
+  "page_count": 10,
+  "subjects": [
+   "education",
+   "divergent thinking",
+   "diy",
+   "zine"
+  ],
+  "collections": [
+   "zines_inbox",
+   "zines",
+   "fav-nicole_resseguie-snyder",
+   "fav-sb1620"
+  ],
+  "description_raw": "HSP vol 1 Happy Shiny People, what started as a newsletter (and still is) is now also a retro-made zine. Made with paper, a razor blade, and glue. And a typewriter. And a printer, a bit. Focuses on education and divergent thinking in/about education.",
+  "flags": [],
+  "collected_at": "2026-12-02T17:15:08+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/HSPVol1.0%2FHSP%20vol%201.0_jp2.zip%2FHSP%20vol%201.0_jp2%2FHSP%20vol%201.0_0000.jp2",
+   "width": 5100,
+   "height": 6601
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/HSPVol1.0%2FHSP%20vol%201.0_jp2.zip%2FHSP%20vol%201.0_jp2%2FHSP%20vol%201.0_0001.jp2",
+   "width": 5100,
+   "height": 6601
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/HSPVol1.0%2FHSP%20vol%201.0_jp2.zip%2FHSP%20vol%201.0_jp2%2FHSP%20vol%201.0_0002.jp2",
+   "width": 5100,
+   "height": 6591
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/HSPVol1.0%2FHSP%20vol%201.0_jp2.zip%2FHSP%20vol%201.0_jp2%2FHSP%20vol%201.0_0003.jp2",
+   "width": 5100,
+   "height": 6612
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/HSPVol1.0%2FHSP%20vol%201.0_jp2.zip%2FHSP%20vol%201.0_jp2%2FHSP%20vol%201.0_0004.jp2",
+   "width": 5100,
+   "height": 6597
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/HSPVol1.0%2FHSP%20vol%201.0_jp2.zip%2FHSP%20vol%201.0_jp2%2FHSP%20vol%201.0_0005.jp2",
+   "width": 5100,
+   "height": 6615
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/HSPVol1.0%2FHSP%20vol%201.0_jp2.zip%2FHSP%20vol%201.0_jp2%2FHSP%20vol%201.0_0006.jp2",
+   "width": 5100,
+   "height": 6556
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/HSPVol1.0%2FHSP%20vol%201.0_jp2.zip%2FHSP%20vol%201.0_jp2%2FHSP%20vol%201.0_0007.jp2",
+   "width": 5100,
+   "height": 6597
+  },
+  {
+   "n": 9,
+   "label": "8",
+   "image": "https://iiif.archive.org/image/iiif/3/HSPVol1.0%2FHSP%20vol%201.0_jp2.zip%2FHSP%20vol%201.0_jp2%2FHSP%20vol%201.0_0008.jp2",
+   "width": 5100,
+   "height": 6570
+  },
+  {
+   "n": 10,
+   "label": "9",
+   "image": "https://iiif.archive.org/image/iiif/3/HSPVol1.0%2FHSP%20vol%201.0_jp2.zip%2FHSP%20vol%201.0_jp2%2FHSP%20vol%201.0_0009.jp2",
+   "width": 5100,
+   "height": 6580
+  }
+ ],
+ "batches": {
+  "0": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is a self-produced zine focusing on education and divergent thinking."
+   },
+   "topics": [
+    "Politics & DIY"
+   ],
+   "vibes": [
+    "playful",
+    "chaotic",
+    "earnest"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "NTHNGFTR",
+    "city": "Boston",
+    "country": "",
+    "year": "2017",
+    "evidence": [
+     "page 2: 'This was built in April 2017. This is a NTHNGFTR production.'",
+     "page 2: 'EdCamp Boston 2017'"
+    ]
+   },
+   "facts": [
+    "Page 2 states the zine was built in April 2017 as an NTHNGFTR production with serial number 003.001a.",
+    "Page 2 references EdCamp Boston 2017 group notes in its table of contents.",
+    "Page 3 mentions EdCamp Boston Session 2."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "1": "[Cover page] [drawing of a head with a hole in it] [upside-down text: EVIL OMNI MEGA CORP SHAREHOLDERS MEETING NOTES vol 1] [text: NTHNGFTR] [collage text: bsh / bin / future / Vol. 1]",
+    "2": "[Table of Contents]\n2. - EdCamp Boston 2017 Chaordic Path group notes\n3. - Chart of tools to introduce chaos\n4. - Bring order to chaos\n5. - Make your own tools\n6. - Kubrick and Index Cards\n7. - Relational Databases\n8. - Werner's Rules\n10. - Mobile Tech & Learning\n13. - GTD: a beginner's guide\n14. - Self Check #1\n15. - Whimsy and Biasi s in design\n16. - Self Check #2\n17. - A Reminder\n\nThis was built in April 2017.\nThis is a NTHNGFTR production.\ns/n 003.001a\n\n[Box: SELF*CHECK, Part 2: Everything Is Awful and I'm Not Okay: questions to ask before giving up]\nAre you hydrated?\nIf not, have a glass of water.\nHave you eaten in the past three hours?\nIf not, get some food - something with protein, not just simple carbs. Perhaps some nuts or hummus?\nHave you showered in the past day?\nIf not, take a shower right now.\nHave you stretched your legs in the past day?\nIf not, do so right now. If you don't have the energy for a run or trip to the gym, just walk around the block, then keep walking as long as you please. If the weather's crap, drive to a big box store (e.g. Target) and go on a brisk walk through the aisles you normally skip.\nHave you said something nice to someone in the past day?\nDo so, whether online or in person. Make it genuine;\nwait until you see something really wonderful about someone, and tell them about it.\nHave you moved your body to music in the past day?\nIf not, jog for the length of an EDM song at your favorite tempo, or just dance around the room for the length of an upbeat song.\nHave you cuddled a living being in the past two days?\nDon't be afraid to ask for hugs from friends or friends' pets. Most of them will enjoy the cuddles too; you're not imposing on them.\nHave you been a therapist in the past few days?\nIf not, hang on until your next therapy visit and talk through things then.\nHave you changed any of your medications in the past couple of weeks, including skipped doses or a change in generic prescription brand?\nThat may be screwing with your head. Give things a few days, then talk to your doctor if it doesn't settle down.\n\nIf daytime: are you dressed?\nIf not, put on clean clothes that aren't\npajamas. Give yourself permission to wear\nsomething special, whether it's a funny t-shirt or a pretty dress.\n\nIf nighttime: are you sleepy and fatigued but\nresisting going to sleep?\nPut on pajamas, make yourself cozy in bed with a\nteaddy bear and the sound of falling rain, and close\nyour eyes for fifteen minutes - no electronic screens\nallowed. If you're still awake after that, you can get\nup again; no pressure.\n\nDo you feel ineffective?\nPause right now and get something small completed,\nwhether it's responding to an e-mail, loading up the\ndishwasher, or packing your gym bag for the next\ntrip. Good job!\n\nDo you feel unattractive?\nTake a goddamn selfie. Your friends will remind\nyou how great you look, and you'll fight\nyou know about your looks. Don't let\nsociety's restrictions on what beauty can look like.\n\nDo you feel paralyzed by indecision?\nGive yourself ten minutes to sit back and figure out a\ngame plan for the day. If a particular decision or\nproblem is still being a roadblock, simply set it aside\nfor now. Right now, the important part is to break\ndeadlock through small tasks, even if it means doing something\ntrivial.\n\nHave you over-exerted yourself lately -\nphysically, emotionally, socially, or\nintellectually?\nThat can take a toll that lingers for days. Give\nyourself a break in that area, whether it's physical\nrest, some time alone, or relaxing with some silly\nentertainment.\n\nHave you waited a week?\nSometimes our perception of life is skewed, and we\ncan't even tell that we're not thinking clearly, and\nthere's no obvious external cause. It happens. Keep\nyourself going for a full week, whatever it takes, and\nsee if you still feel the same way then.\n\nYou've made it this far, and you will make it through. You are stronger than you think.",
+    "3": "CHAORDIC PATH SESSION NOTES\n\nJust the right amount of Chaos!\n#EDCAMPBOS SESSION 2\n\n[Diagram: circles representing Camos (Doom), Chaos, Order, Stifling Control]\n\n[Diagrams: Whimsy Matters and Voyager spacecraft diagram]",
+    "4": "ONCE CHAOS BRINGS IDEAS, PUSH IT TO USEFULNESS WITH ORDER\n\nThe universe *always* moves towards entropy, and humans natively push back against that. It's part of what we do. Chaos brings the new, but our ability to push the gem we've found back into a *shape* is what often makes that thing useful. Like it or not, data structures are human.",
+    "5": "It's ok to...\nsay \"I don't know\"\nask for more clarity\nsay you don't understand\nask what acronyms stand for\nask why, and why not\nforget things\nintroduce yourself\ndepend on the team\nask for help\nnot know everything\nhave loud days, to talk, joke and laugh\nput your headphones on\nsay \"No\" when you're too busy\nmake mistakes\nsing\nsigh\nnot check your email out of hours\nnot check your email constantly during hours\njust Slack it\nwalk over and ask someone face-to-face\ngo somewhere else to concentrate\noffer feedback on other people's work\nchallenge things you're not comfortable with\nsay yes when anyone does a coffee run\nprefer tea\nsnack\nhave a messy desk\nhave a tidy desk\nwork how you like to work\nask the management to fix it\nhave off-days\n\n[Box: SELF CARE MATTERS. DON'T neglect it.]\n\n[Diagram: Tools to introduce chaos to invite divergent thinking]",
+    "6": "[Flowchart: Getting Things Done Flowchart]"
+   }
+  },
+  "1": {
+   "texts": {
+    "7": "",
+    "8": "",
+    "9": "",
+    "10": ""
+   },
+   "skipped": "2026-12-31T02:27:11+00:00 ValueError: Gemini blocked the reply (block_reason=None, finish_reason=RECITATION)",
+   "language": "",
+   "is_zine": {
+    "verdict": "unsure",
+    "reason": "pages not transcribed"
+   },
+   "topics": [],
+   "vibes": [],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "",
+    "evidence": []
+   },
+   "facts": [],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   }
+  }
+ },
+ "synthesis": {
+  "is_zine": {
+   "verdict": "zine",
+   "reason": "It is a self-produced zine focusing on education and divergent thinking."
+  },
+  "topics": [
+   "Politics & DIY"
+  ],
+  "vibes": [
+   "playful",
+   "chaotic",
+   "earnest"
+  ],
+  "origin": {
+   "publisher": "",
+   "collective": "NTHNGFTR",
+   "city": "Boston",
+   "country": "",
+   "year": "2017"
+  },
+  "original_language": "en",
+  "description_en": "A retro-made zine focusing on education, divergent thinking, and wellness.",
+  "about_en": "Produced in April 2017 by NTHNGFTR in Boston, this zine grew out of EdCamp Boston 2017 group notes. Created using paper, a razor blade, glue, and a typewriter, it explores tools for introducing chaos, self-care checklists, and learning.",
+  "description_original": "",
+  "about_original": "",
+  "ungrounded_dropped": []
+ },
+ "translations": {
+  "es": {
+   "texts": {
+    "1": "[Página de cubierta] [dibujo de una cabeza con un agujero] [texto al revés: NOTAS DE LA REUNIÓN DE ACCIONISTAS DE EVIL OMNI MEGA CORP vol 1] [texto: NTHNGFTR] [texto de collage: bsh / bin / future / Vol. 1]",
+    "2": "[Índice]\n2. - Notas de grupo del Camino Caórdico de EdCamp Boston 2017\n3. - Tabla de herramientas para introducir caos\n4. - Traer orden al caos\n5. - Haz tus propias herramientas\n6. - Kubrick y Fichas\n7. - Bases de datos relacionales\n8. - Las Reglas de Werner\n10. - Tecnología móvil y aprendizaje\n13. - GTD: guía para principiantes\n14. - Autoevaluación n.° 1\n15. - El capricho y Biasi en el diseño\n16. - Autoevaluación n.° 2\n17. - Un recordatorio\n\nEsto fue creado en abril de 2017.\nEsto es una producción de NTHNGFTR.\ns/n 003.001a\n\n[Cuadro: AUTO*EVALUACIÓN, Parte 2: Todo es una mierda y no estoy bien: preguntas que hacer antes de rendirse]\n¿Estás hidratado?\nSi no, tómate un vaso de agua.\n¿Has comido en las últimas tres horas?\nSi no, come algo, algo con proteína, no solo carbohidratos simples. ¿Tal vez unos frutos secos o hummus?\n¿Te has duchado en el último día?\nSi no, dúchate ahora mismo.\n¿Has estirado las piernas en el último día?\nSi no, hazlo ahora mismo. Si no tienes energía para correr o ir al gimnasio, da una vuelta a la manzana y sigue caminando todo el tiempo que quieras. Si el clima está de la chingada, ve en auto a una tienda grande (por ejemplo, Target) y da una caminata rápida por los pasillos que normalmente te saltas.\n¿Le has dicho algo bonito a alguien en el último día?\nHazlo, ya sea en línea o en persona. Haz que sea sincero;\nespera hasta ver algo realmente maravilloso en alguien y díselo.\n¿Has movido el cuerpo al ritmo de la música en el último día?\nSi no, trota durante lo que dura una canción de EDM a tu ritmo favorito, o simplemente baila por la habitación durante lo que dura una canción animada.\n¿Has abrazado a un ser vivo en los últimos dos días?\nNo temas pedir abrazos a tus amigos o a las mascotas de tus amigos. A la mayoría también les gustan los apapachos; no les estás molestando.\n¿Has sido terapeuta en los últimos días?\nSi no, aguanta hasta tu próxima cita de terapia y habla de las cosas entonces.\n¿Has cambiado alguno de tus medicamentos en las últimas semanas, incluidas dosis omitidas o un cambio en la marca genérica de la receta?\nEso puede estar afectandote la cabeza. Dale unos días a las cosas y luego habla con tu médico si no se calman.\n\nSi es de día: ¿estás vestido?\nSi no, ponte ropa limpia que no sea\npijama. Date permiso para usar\nalgo especial, ya sea una playera chistosa o un vestido bonito.\n\nSi es de noche: ¿tienes sueño y estás fatigado pero\nte niegas a ir a dormir?\nPonte la pijama, ponte cómodo en la cama con un\noso de peluche y el sonido de la lluvia cayendo, y cierra\nlos ojos durante quince minutos, sin pantallas\nelectrónicas permitidas. Si sigues despierto después de eso,\npuedes levantarte de nuevo; sin presión.\n\n¿Te sientes inútil?\nDetente ahora mismo y completa algo pequeño, ya sea responder un correo electrónico, cargar el\nlavavajillas o preparar tu maleta para el gimnasio en el próximo\nviaje. ¡Buen trabajo!\n\n¿Te sientes poco atractivo?\nTómate una maldita selfi. Tus amigos te recordarán\nlo bien que te ves y lucharás\ncontra lo que sabes de tu apariencia. No dejes que\nlas restricciones de la sociedad sobre cómo debe ser la belleza.\n\n¿Te sientes paralizado por la indecisión?\nDate diez minutos para recostarte y pensar en un\nplan de juego para el día. Si una decisión o\nproblema en particular sigue siendo un obstáculo, simplemente déjalo a un lado\npor ahora. Ahora mismo, la parte importante es romper\nel estancamiento a través de tareas pequeñas, incluso si significa hacer algo\ntrivial.\n\n¿Te has esforzado demasiado últimamente —\nfísica, emocionalmente,\nsocialmente o intelectualmente?\nEso puede cobrar factura por días. Date\nun descanso en esa área, ya sea descanso físico,\nun tiempo a solas o relajarte con un poco de entretenimiento tonto.\n\n¿Has esperado una semana?\nA veces nuestra percepción de la vida está distorsionada y\nni siquiera podemos notar que no estamos pensando con claridad,\ny no hay una causa externa obvia. Pasa. Sigue\nadelante durante una semana entera, cueste lo que cueste, y\nve si sigues sintiendo lo mismo para entonces.\n\nHas llegado hasta aquí y saldrás adelante. Eres más fuerte de lo que crees.",
+    "3": "NOTAS DE SESIÓN DEL CAMINO CAÓRDICO\n\n¡Justo la cantidad correcta de Caos!\nSESIÓN 2 DE #EDCAMPBOS\n\n[Diagrama: círculos que representan Camos (Apocalipsis), Caos, Orden, Control sofocante]\n\n[Diagramas: El capricho importa y diagrama de la nave espacial Voyager]",
+    "4": "UNA VEZ QUE EL CAOS TRAE IDEAS, EMPÚJALAS HACIA LA UTILIDAD CON ORDEN\n\nEl universo *siempre* avanza hacia la entropía, y los humanos por naturaleza se oponen a eso. Es parte de lo que hacemos. El caos trae lo nuevo, pero nuestra capacidad para devolver la gema que hemos encontrado a una *forma* es lo que a menudo hace que esa cosa sea útil. Nos guste o no, las estructuras de datos son humanas.",
+    "5": "Está bien...\ndecir \"no lo sé\"\npedir más claridad\ndecir que no entiendes\npreguntar qué significan las siglas\npreguntar por qué y por qué no\nolvidar cosas\npresentarte\ndepender del equipo\npedir ayuda\nno saberlo todo\ntener días ruidosos, hablar, bromear y reír\nponerte los audífonos\ndecir \"No\" cuando estás muy ocupado\ncometer errores\ncantar\nsuspirar\nno revisar tu correo fuera de horario\nno revisar tu correo constantemente durante el horario laboral\nsolo mandarlo por Slack\nir caminando y preguntarle a alguien cara a cara\nir a otro lado a concentrarte\nofrecer comentarios sobre el trabajo de otros\nretar cosas con las que no te sientas cómodo\ndecir que sí cuando alguien va por café\npreferir té\ncomer bocadillos\ntener un escritorio desordenado\ntener un escritorio ordenado\ntrabajar como te gusta trabajar\npedirle a la gerencia que lo arregle\ntener días malos\n\n[Cuadro: EL CUIDADO PERSONAL IMPORTA. NO lo descuides.]\n\n[Diagrama: Herramientas para introducir caos para invitar al pensamiento divergente]",
+    "6": "[Diagrama de flujo: Diagrama de flujo de Getting Things Done]"
+   }
+  },
+  "pt": {
+   "texts": {
+    "1": "[Página de rosto] [desenho de uma cabeça com um buraco] [texto de cabeça para baixo: NOTAS DA REUNIÃO DE ACIONISTAS DA EVIL OMNI MEGA CORP vol 1] [texto: NTHNGFTR] [texto de colagem: bsh / bin / future / Vol. 1]",
+    "2": "[Sumário]\n2. - Notas do grupo do Caminho Caórdico do EdCamp Boston 2017\n3. - Tabela de ferramentas para introduzir caos\n4. - Trazer ordem ao caos\n5. - Faça suas próprias ferramentas\n6. - Kubrick e Fichas\n7. - Bancos de dados relacionais\n8. - As Regras de Werner\n10. - Tecnologia móvel e aprendizado\n13. - GTD: guia para iniciantes\n14. - Autoavaliação nº 1\n15. - O capricho e Biasi no design\n16. - Autoavaliação nº 2\n17. - Um lembrete\n\nIsso foi construído em abril de 2017.\nIsto é uma produção de NTHNGFTR.\ns/n 003.001a\n\n[Caixa: AUTO*AVALIAÇÃO, Parte 2: Está tudo uma merda e eu não estou bem: perguntas a fazer antes de desistir]\nVocê está hidratado?\nSe não, tome um copo de água.\nVocê comeu nas últimas três horas?\nSe não, coma algo — algo com proteína, não apenas carboidratos simples. Quem sabe umas castanhas ou homus?\nVocê tomou banho no último dia?\nSe não, tome um banho agora mesmo.\nVocê esticou as pernas no último dia?\nSe não, faça isso agora mesmo. Se você não tiver energia para correr ou ir à academia, apenas dê uma volta no quarteirão e continue andando pelo tempo que quiser. Se o tempo estiver uma bosta, vá de carro a uma grande loja (ex. Target) e faça uma caminhada rápida pelos corredores que você normalmente pula.\nVocê disse algo legal para alguém no último dia?\nFaça isso, seja online ou pessoalmente.\nTorne isso sincero; espere até ver algo realmente maravilhoso em alguém e conte a essa pessoa.\nVocê moveu o corpo ao som de música no último dia?\nSe não, trote pela duração de uma música de EDM no seu ritmo favorito, ou apenas dance pelo quarto pela duração de uma música animada.\nVocê abraçou um ser vivo nos últimos dois dias?\nNão tenha medo de pedir abraços a amigos ou aos pets dos amigos. A maioria deles também vai curtir os carinhos; você não está incomodando.\nVocê foi terapeuta nos últimos dias?\nSe não, aguente firme até sua próxima consulta de terapia e fale sobre as coisas então.\nVocê mudou algum dos seus remédios nas últimas semanas, incluindo doses esquecidas ou uma mudança na marca genérica da receita?\nIsso pode estar bagunçando a sua cabeça. Dê alguns dias às coisas e fale com seu médico se não acalmar.\n\nSe for de dia: você está vestido?\nSe não, coloque roupas limpas que não sejam\npijama. Dê a si mesmo permissão para usar\nalgo especial, seja uma camiseta engraçada ou um vestido bonito.\n\nSe for de noite: você está com sono e fadigado mas\nestá resistindo a ir dormir?\nColoque o pijama, fique aconchegante na cama com um\nursinho de pelúcia e o som de chuva caindo, e feche\nos olhos por quinze minutos — sem telas eletrônicas\npermitidas. Se você ainda estiver acordado depois disso,\npode levantar de novo; sem pressão.\n\nVocê se sente ineficaz?\nPause agora mesmo e conclua algo pequeno, seja responder a um e-mail, carregar a\nlava-louças ou arrumar sua bolsa de academia para a próxima\nviagem. Bom trabalho!\n\nVocê se sente pouco atraçuvo?\nTire uma foto bem foda de si mesmo. Seus amigos vão te lembrar\ncomo você fica bem, e você vai lutar\ncontra o que sabe sobre sua aparência. Não deixe as\nrestrições da sociedade sobre como a beleza deve ser.\n\nVocê se sente paralisado pela indecisão?\nDê a si mesmo dez minutos para sentar e bolar um\nplano de jogo para o dia. Se uma decisão ou\nproblema específico continuar sendo um obstáculo, simplesmente deixe-o de lado\npor enquanto. Agora, a parte importante é quebrar\no impasse por meio de pequenas tarefas, mesmo que signifique fazer algo\ntrivial.\n\nVocê se esforçou demais ultimamente —\nfisicamente, emocionalmente,\nsocialmente ou intelectualmente?\nIsso pode cobrar um preço que dura dias.\nDê a si mesmo uma folga nessa área, seja descanso físico,\num tempo sozinho ou relaxando com algum entretenimento bobo.\n\nVocê esperou uma semana?\nÀs vezes nossa percepção da vida está distorcida e\nnem percebemos que não estamos pensando com clareza,\ne não há nenhuma causa externa óbvia. Acontece.\nMantenha-se firme por uma semana inteira, faça o que for preciso, e\nveja se ainda se sente da mesma maneira então.\n\nVocê chegou até aqui e vai conseguir passar por isso. Você é mais forte do que pensa.",
+    "3": "NOTAS DA SESSÃO DO CAMINHO CAÓRDICO\n\nExatamente a quantidade certa de Caos!\nSESSÃO 2 DO #EDCAMPBOS\n\n[Diagrama: círculos representando Camos (Destruição), Caos, Ordem, Controle Sufocante]\n\n[Diagramas: O capricho importa e diagrama da espaçonave Voyager]",
+    "4": "UMA VEZ QUE O CAOS TRÁS AS IDEIAS, EMPURRE-AS PARA A UTILIDADE COM ORDEM\n\nO universo *sempre* caminha em direção à entropia, e os humanos naturalmente resistem a isso. É parte do que fazemos. O caos traz o novo, mas nossa capacidade de moldar de volta a gema que encontramos para uma *forma* é o que frequentemente torna essa coisa útil. Gostemos ou não, as estruturas de dados são humanas.",
+    "5": "Tudo bem...\ndizer \"eu não sei\"\npedir mais clareza\ndizer que você não entende\nperguntar o que as siglas significam\nperguntar por que e por que não\nesquecer coisas\nse apresentar\ndepender da equipe\npedir ajuda\nnão saber tudo\nter dias barulhentos, para falar, brincar e rir\ncolocar seus fones de ouvido\ndizer \"Não\" quando estiver muito ocupado\ncometer erros\ncantar\nsuspirar\nnão checar seu e-mail fora do expediente\nnão checar seu e-mail constantemente durante o expediente\napenas mandar no Slack\nir até lá e perguntar a alguém cara a cara\nir para outro lugar para se concentrar\noferecer feedback sobre o trabalho dos outros\ndesafiar coisas com as quais você não se sente confortável\ndizer sim quando alguém for buscar café\npreferir chá\ncomer um lanche\nter uma mesa bagunçada\nter uma mesa arrumada\ntrabalhar do jeito que você gosta de trabalhar\npedir para a gestão consertar isso\nter dias ruins\n\n[Caixa: O CUIDADO PESSOAL IMPORTA. NÃO o negligencie.]\n\n[Diagrama: Ferramentas para introduzir o caos para convidar ao pensamento divergente]",
+    "6": "[Fluxograma: Fluxograma do Getting Things Done]"
+   }
+  },
+  "fr": {
+   "texts": {
+    "1": "[Page de couverture] [dessin d'une tête avec un trou dedans] [texte à l'envers : NOTES DE LA RÉUNION DES ACTIONNAIRES D'EVIL OMNI MEGA CORP vol 1] [texte : NTHNGFTR] [texte de collage : bsh / bin / future / Vol. 1]",
+    "2": "[Table des matières]\n2. - Notes de groupe du Chemin Chaordique d'EdCamp Boston 2017\n3. - Tableau des outils pour introduire le chaos\n4. - Apporter de l'ordre au chaos\n5. - Fabrique tes propres outils\n6. - Kubrick et fiches bristol\n7. - Bases de données relationnelles\n8. - Les règles de Werner\n10. - Tech mobile et apprentissage\n13. - GTD : guide du débutant\n14. - Auto-évaluation n° 1\n15. - La fantaisie et Biasi dans le design\n16. - Auto-évaluation n° 2\n17. - Un rappel\n\nCeci a été conçu en avril 2017.\nCeci est une production NTHNGFTR.\ns/n 003.001a\n\n[Encadré : AUTO*ÉVALUATION, Partie 2 : Tout est naze et je ne vais pas bien : questions à se poser avant de baisser les bras]\nEs-tu hydraté ?\nSinon, bois un verre d'eau.\nManges-tu au cours des trois dernières heures ?\nSinon, procure-toi de la nourriture — quelque chose avec des protéines, pas seulement des glucides simples. Peut-être des noix ou du houmous ?\nAs-tu pris une douche au cours de la dernière journée ?\nSinon, prends une douche tout de suite.\nAs-tu étiré tes jambes au cours de la dernière journée ?\nSinon, fais-le tout de suite. Si tu n'as pas l'énergie pour courir ou aller à la salle de sport, fais simplement le tour du pâté de maisons, puis continue à marcher aussi longtemps que tu veux. Si le temps est foireux, conduis jusqu'à un grand magasin (par ex. Target) et fais une marche rapide dans les allées que tu zappes d'habitude.\nAs-tu dit quelque chose de gentils à quelqu'un au cours de la dernière journée ?\nFais-le, que ce soit en ligne ou en personne.\nFais en sorte que ce soit sincère ; attends de voir quelque chose de vraiment merveilleux chez quelqu'un et dis-le-lui.\nAs-tu bougé ton corps en musique au cours de la dernière journée ?\nSinon, trottine le temps d'une chanson EDM à ton tempo préféré, ou danse simplement dans la pièce le temps d'une chanson entraînante.\nAs-tu câliné un être vivant au cours des deux derniers jours ?\nN'aie pas peur de demander des câlins à des amis ou aux animaux de tes amis. La plupart d'entre eux apprécieront aussi les câlins ; tu ne les déranges pas.\nAs-tu été un thérapeute ces derniers jours ?\nSinon, tiens bon jusqu'à ta prochaine visite chez le thérapeute et discute des choses à ce moment-là.\nAs-tu changé tes médicaments ces dernières semaines, y compris des doses oubliées ou un changement de marque de prescription générique ?\nCela peut perturber ta tête. Laisse passer quelques jours, puis parle-en à ton médecin si ça ne se calme pas.\n\nSi c'est le jour : es-tu habillé ?\nSinon, mets des vêtements propres qui ne sont pas\ndes pyjamas. Donne-toi la permission de porter\nquelque chose de spécial, que ce soit un t-shirt marrant ou une jolie robe.\n\nSi c'est la nuit : as-tu somnolence et fatigue mais\ntu résistes à aller dormir ?\nMets ton pyjama, installe-toi confortablement au lit avec un\nours en peluche et le son de la pluie qui tombe, et ferme\ntes yeux pendant quinze minutes — pas d'écrans électroniques\nautorisés. Si tu es toujours éveillé après ça,\ntu peux te relever ; aucune pression.\n\nTe sens-tu inefficace ?\nFais une pause maintenant et termine quelque chose de petit, qu'il s'agisse de répondre à un e-mail, charger le\nlave-vaisselle ou préparer ton sac de sport pour le prochain\nvoyage. Bon travail !\n\nTe sens-tu moche ?\nPrends un p*tain de selfie. Tes amis te rappelleront\nà quel point tu as l'air super, et tu combattras\nce que tu sais sur ton apparence. Ne laisse pas\nles restrictions de la société sur ce à quoi la beauté peut ressembler.\n\nTe sens-tu paralysé par l'indécision ?\nDonne-toi dix minutes pour t'asseoir et élaborer un\nplan d'attaque pour la journée. Si une décision ou\nun problème particulier continue d'être un obstacle, mets-le simplement de côté\npour l'instant. Pour l'instant, la partie importante est de briser\nle blocage grâce à de petites tâches, même si cela signifie faire quelque chose\nde trivial.\n\nT'es-tu surmené ces derniers temps —\nphysiquement, émotionnellement,\nsocialement ou intellectuellement ?\nCela peut laisser des traces qui persistent pendant des jours.\nDonne-toi une pause dans ce domaine, que ce soit du repos physique,\nun moment seul, ou en te détendant avec un divertissement stupide.\n\nAs-tu attendu une semaine ?\nParfois, notre perception de la vie est biaisée et\nnous ne réalisons même pas que nous ne pensons pas clairement,\net il n'y a pas de cause externe évidente. Ça arrive.\nTiens le coup pendant une semaine entière, quoi qu'il en soit, et\nvois si tu ressens toujours la même chose à ce moment-là.\n\nTu es arrivé jusqu'ici, et tu t'en sortiras. Tu es plus fort que tu ne le penses.",
+    "3": "NOTES DE SESSION DU CHEMIN CHAORDIQUE\n\nJuste la bonne quantité de Chaos !\nSESSION 2 #EDCAMPBOS\n\n[Diagramme : cercles représentant Camos (Doom), le Chaos, l'Ordre, le Contrôle Étouffant]\n\n[Diagrammes : La fantaisie compte et diagramme de la sonde Voyager]",
+    "4": "UNE FOIS QUE LE CHAOS APPORTE DES IDÉES, POUSSE-LES VERS L'UTILITÉ AVEC L'ORDRE\n\nL'univers évolue *toujours* vers l'entropie, et les humains luttent naturellement contre cela. Ça fait partie de ce que nous faisons. Le chaos apporte le nouveau, mais notre capacité à redonner une *forme* au joyau que nous avons trouvé est ce qui rend souvent cette chose utile. Qu'on le veuille ou non, les structures de données sont humaines.",
+    "5": "C'est ok de...\ndire \"je ne sais pas\"\ndemander plus de clarté\ndire que tu ne comprends pas\ndemander ce que signifient les acronymes\ndemander pourquoi et pourquoi pas\noublier des choses\nte présenter\ndépendre de l'équipe\ndemander de l'aide\nne pas tout savoir\navoir des jours bruyants, pour parler, plaisanter et rire\nmettre ton casque\ndire \"Non\" quand tu es trop occupé\nfaire des erreurs\nchanter\nsoupirer\nne pas consulter tes e-mails en dehors des heures de travail\nne pas consulter tes e-mails constamment pendant les heures de travail\njuste l'envoyer sur Slack\naller voir quelqu'un en face à face pour lui demander\naller ailleurs pour se concentrer\noffrir des retours sur le travail des autres\ncontester des choses avec lesquelles tu n'es pas à l'aise\ndire oui quand quelqu'un va chercher du café\npréférer le thé\ngrignoter\navoir un bureau en désordre\navoir un bureau bien rangé\ntravailler comme tu aimes travailler\ndemander au management de régler ça\navoir des jours sans\n\n[Encadré : LE SOIN DE SOI COMPTE. NE le néglige pas.]\n\n[Diagramme : Outils pour introduire le chaos afin d'inviter à la pensée divergente]",
+    "6": "[Organigramme : Organigramme de Getting Things Done]"
+   }
+  },
+  "de": {
+   "texts": {
+    "1": "[Deckblatt] [Zeichnung eines Kopfes mit einem Loch darin] [auf dem Kopf stehender Text: EVIL OMNI MEGA CORP SHAREHOLDERS MEETING NOTES vol 1] [Text: NTHNGFTR] [Collage-Text: bsh / bin / future / Vol. 1]",
+    "2": "[Inhaltsverzeichnis]\n2. - EdCamp Boston 2017 Chaordic Path Gruppennotizen\n3. - Diagramm von Werkzeugen zur Einführung von Chaos\n4. - Bring Ordnung ins Chaos\n5. - Mach deine eigenen Werkzeuge\n6. - Kubrick und Karteikarten\n7. - Relationale Datenbanken\n8. - Werners Regeln\n10. - Mobile Tech & Lernen\n13. - GTD: Ein Anfängerleitfaden\n14. - Selbstcheck #1\n15. - Launenhaftigkeit und Biasi s im Design\n16. - Selbstcheck #2\n17. - Eine Erinnerung\n\nDas wurde im April 2017 erstellt.\nDies ist eine NTHNGFTR-Produktion.\ns/n 003.001a\n\n[Box: SELBST*CHECK, Teil 2: Alles ist beschissen und ich bin nicht okay: Fragen, die man sich stellen sollte, bevor man aufgibt]\nBist du hydriert?\nWenn nicht, trink ein Glas Wasser.\nHast du in den letzten drei Stunden gegessen?\nWenn nicht, besorg dir etwas zu essen – etwas mit Protein, nicht nur einfache Kohlenhydrate. Vielleicht ein paar Nüsse oder Hummus?\nHast du am letzten Tag geduscht?\nWenn nicht, geh sofort duschen.\nHast du deine Beine am letzten Tag gestreckt?\nWenn nicht, mach das jetzt sofort. Wenn du keine Energie für einen Lauf oder den Weg ins Fitnessstudio hast, lauf einfach einmal um den Block, und lauf dann so lange weiter, wie es dir gefällt. Wenn das Wetter schrecklich ist, fahr zu einem Großmarkt (z. B. Target) und mach einen zügigen Spaziergang durch die Gänge, die du normalerweise überspringst.\nHast du jemandem am letzten Tag etwas Nettens gesagt?\nTu es, egal ob online oder persönlich. Mach es ehrlich;\nwarte, bis du etwas wirklich Wunderbares an jemandem siehst, und erzähle es ihm.\nHast du deinen Körper am letzten Tag zu Musik bewegt?\nWenn nicht, jogge für die Länge eines EDM-Songs in deinem Lieblingstempo oder tanz einfach für die Länge eines fröhlichen Songs durch den Raum.\nHast du in den letzten zwei Tagen ein Lebewesen gekuschelt?\nHab keine Angst, Freunde oder die Haustiere von Freunden um Umarmungen zu bitten. Die meisten von ihnen werden die Kuscheleinheiten auch genießen; du fällst ihnen damit nicht zur Last.\nHast du in den letzten Tagen den Therapeuten gespielt?\nWenn nicht, halte durch bis zu deinem nächsten Therapiedermin und besprich die Dinge dann.\nHast du in den letzten Wochen deine Medikamente gewechselt, einschließlich ausgelassener Dosen oder einer Änderung der generischen Verschreibungsmarke?\nDas könnte dein Gehirn durcheinanderbringen. Gib der Sache ein paar Tage Zeit und rede dann mit deinem Arzt, wenn es sich nicht beruhigt.\n\nWenn tagsüber: Bist du angezogen?\nWenn nicht, zieh saubere Kleidung an, die kein\nPyjama ist. Erlaube dir, etwas Besonderes zu tragen,\nsei es ein lustiges T-Shirt oder ein hübsches Kleid.\n\nWenn nachts: Bist du schläfrig und müde, aber\nweigerst dich schlafen zu gehen?\nzieh einen Pyjama an, mach es dir im Bett gemütlich mit einem\nTeddybären und dem Geräusch von fallendem Regen, und schließe\ndeine Augen für fünfzehn Minuten – keine elektronischen Bildschirme\nerlaubt. Wenn du danach immer noch wach bist, kannst du wieder\naufstehen; kein Druck.\n\nFühlst du dich wirkungslos?\nHalt jetzt kurz inne und erledige etwas Kleines,\nseine E-Mail zu beantworten, die\nSpülmaschine einzuräumen oder deine Sporttasche für den nächsten\nAusflug zu packen. Gut gemacht!\n\nFühlst du dich unattraktiv?\nMach ein verdammtes Selfie. Deine Freunde werden dich daran\nerinnern, wie toll du aussiehst, und du wirst das bekämpfen,\nwas du über dein Aussehen weißt. Lass dich nicht von\nder Gesellschafts Einschränkungen darüber einschränken, wie Schönheit aussehen kann.\n\nFühlst du dich von Unentschlossenheit gelähmt?\nGib dir zehn Minuten Zeit, um dich zurückzulehnen und einen\nPlan für den Tag auszuarbeiten. Wenn eine bestimmte Entscheidung oder\nein bestimmtes Problem immer noch ein Hindernis darstellt, leg es einfach\nvorerst beiseite. Im Moment ist das Wichtigste, die\nBlockade durch kleine Aufgaben zu durchbrechen, selbst wenn das bedeutet, etwas\nTriviales zu tun.\n\nHast du dich in letzter Zeit überanstrengt –\nphysisch, emotional, sozial oder\nintellektuell?\nDas kann einen Tribut fordern, der noch Tage nachwirkt.\nGönn dir in diesem Bereich eine Pause, sei es körperliche\nRuhe, etwas Zeit für dich allein oder Entspannung mit alberner\nUnterhaltung.\n\nHast du eine Woche gewartet?\nManchmal ist unsere Wahrnehmung des Lebens verzerrt, und wir\nmerken nicht einmal, dass wir nicht klar denken, und\nes gibt keine offensichtliche äußere Ursache. Das passiert. Halte\ndich eine ganze Woche lang am Laufen, koste es, was es wolle, und\nschaue, ob du dich dann immer noch genauso fühlst.\n\nDu hast es so weit geschafft, und du wirst es durchstehen. Du bist stärker, als du denkst.",
+    "3": "CHAORDIC PATH SITZUNGSNOTIZEN\n\nGenau die richtige Menge Chaos!\n#EDCAMPBOS SITZUNG 2\n\n[Diagramm: Kreise, die Camos (Verdammnis), Chaos, Ordnung, erstickende Kontrolle darstellen]\n\n[Diagramme: Launenhaftigkeit zählt und Voyager-Raumfahrzeug-Diagramm]",
+    "4": "SOBALD CHAOS IDEEN BRINGT, TREIBE ES MIT ORDNUNG ZUR NÜTZLICHKEIT\n\nDas Universum bewegt sich *immer* in Richtung Entropie, und Menschen wehren sich von Natur aus dagegen. Das ist Teil dessen, was wir tun. Chaos bringt das Neue, aber unsere Fähigkeit, den Edelstein, den wir gefunden haben, wieder in eine *Form* zu bringen, macht dieses Ding oft nützlich. Ob es uns gefällt oder nicht, Datenstrukturen sind menschlich.",
+    "5": "Es ist in Ordnung...\n„Ich weiß nicht“ zu sagen\nUm mehr Klarheit zu bitten\nzu sagen, dass man es nicht versteht\nzu fragen, wofür Akronyme stehen\nzu fragen, warum und warum nicht\nDinge zu vergessen\nsich vorzustellen\nsich auf das Team zu verlassen\num Hilfe zu bitten\nnicht alles zu wissen\nlaute Tage zu haben, um zu reden, zu scherzen und zu lachen\ndeine Kopfhörer aufzusetzen\n„Nein“ zu sagen, wenn man zu beschäftigt ist\nFehler zu machen\nzu singen\nzu seufzen\nseine E-Mails außerhalb der Arbeitszeit nicht zu überprüfen\nseine E-Mails während der Arbeitszeit nicht ständig zu überprüfen\nes einfach per Slack zu schicken\nherüberzugehen und jemanden persönlich zu fragen\nirgendwoanders hinzugehen, um sich zu konzentrieren\nFeedback zur Arbeit anderer Leute anzubieten\nSinge Dinge infrage zu stellen, bei denen man sich unwohl fühlt\nja zu sagen, wenn jemand Kaffeebesorgungen macht\nTea zu bevorzugen\nzu snacken\neinen unaufgeräumten Schreibtisch zu haben\neinen aufgeräumten Schreibtisch zu haben\nso zu arbeiten, wie man gerne arbeitet\ndas Management zu bitten, es zu beheben\nschlechte Tage zu haben\n\n[Box: SELBSTFÜRSORGE IST WICHTIG. Vernachlässige sie NICHT.]\n\n[Diagramm: Werkzeuge zur Einführung von Chaos zur Förderung divergenten Denkens]",
+    "6": "[Ablaufdiagramm: Getting Things Done Ablaufdiagramm]"
+   }
+  },
+  "it": {
+   "texts": {
+    "1": "[Copertina] [disegno di una testa con un buco dentro] [testo capovolto: EVIL OMNI MEGA CORP SHAREHOLDERS MEETING NOTES vol 1] [testo: NTHNGFTR] [testo collage: bsh / bin / future / Vol. 1]",
+    "2": "[Sommario]\n2. - EdCamp Boston 2017 Note di gruppo Chaordic Path\n3. - Tabella degli strumenti per introdurre il caos\n4. - Porta ordine nel caos\n5. - Crea i tuoi strumenti\n6. - Kubrick e le schede index\n7. - Database relazionali\n8. - Le regole di Werner\n10. - Mobile Tech & Apprendimento\n13. - GTD: una guida per principianti\n14. - Autoverifica #1\n15. - La stravaganza e i bias nel design\n16. - Autoverifica #2\n17. - Un promemoria\n\nQuesto è stato creato nell'aprile 2017.\nQuesta è una produzione NTHNGFTR.\ns/n 003.001a\n\n[Riquadro: AUTO*VERIFICA, Parte 2: Tutto fa schifo e non sto bene: domande da farsi prima di arrendersi]\nSei idratato?\nIn caso contrario, bevi un bicchiere d'acqua.\nHai mangiato nelle ultime tre ore?\nIn caso contrario, procurati del cibo - qualcosa con proteine, non solo carboidrati semplici. Magari della frutta secca o dell'hummus?\nHai fatto la doccia nell'ultimo giorno?\nIn caso contrario, fai una doccia adesso.\nHai allungato le gambe nell'ultimo giorno?\nIn caso contrario, fallo adesso. Se non hai l'energia per una corsa o una gita in palestra, fai semplicemente un giro dell'isolato, poi continua a camminare quanto ti pare. Se il tempo fa schifo, guida fino a un grande magazzino (ad es. Target) e fai una camminata veloce tra i corridoi che di solito salti.\nHai detto qualcosa di carino a qualcuno nell'ultimo giorno?\nFalloro, online o di persona. Rendilo sincero;\naspetta finché non vedi qualcosa di davvero meraviglioso in qualcuno e diglielo.\nHai mosso il corpo a ritmo di musica nell'ultimo giorno?\nIn caso contrario, fai jogging per la durata di una canzone EDM al tuo tempo preferito, o balla semplicemente per la stanza per la durata di una canzone allegra.\nHai coccolato un essere vivente negli ultimi due giorni?\nNon aver paura di chiedere abbracci agli amici o agli animali domestici degli amici. La maggior parte di loro apprezzerà le coccole; non stai approfittando di loro.\nHai fatto lo psicologo negli ultimi giorni?\nIn caso contrario, tieni duro fino alla tua prossima visita di terapia e parla delle cose allora.\nHai cambiato qualcuno dei tuoi farmaci nelle ultime due settimane, incluse dosi saltate o un cambiamento nella marca di prescrizione generica?\nQuesto potrebbe averti scombussolato la testa. Dai alle cose qualche giorno, poi parla con il tuo medico se non si sistema.\n\nSe di giorno: sei vestito?\nIn caso contrario, indossa abiti puliti che non siano\npigiama. Datti il permesso di indossare\nqualcosa di speciale, che sia una maglietta divertente o un bel vestito.\n\nSe di notte: sei assonnato e affaticato ma\nresisti dall'andare a dormire?\nMetti il pigiama, mettiti comodo a letto con un\norsacchiotto e il suono della pioggia che cade, e chiudi\ngli occhi per quindici minuti - nessuno schermo elettronico\npermesso. Se sei ancora sveglio dopo quello, puoi rialzarti;\nnessuna pressione.\n\nTi senti inefficace?\nPausa adesso e porta a termine qualcosa di piccolo,\nche sia rispondere a un'email, caricare la\nlavastoviglie o preparare la borsa da palestra per il prossimo\nviaggio. Ottimo lavoro!\n\nTi senti poco attraente?\nFatti un cazzo di selfie. I tuoi amici ti ricorderanno\nquanto sei fantastico e combatterai\nquello che sai sul tuo aspetto. Non permettere\nle restrizioni della società su come la bellezza può apparire.\n\nTi senti paralizzato dall'indecisione?\nDatti dieci minuti per sederti e capire un\npiano di gioco per la giornata. Se una particolare decisione o\nproblema sta ancora facendo da blocco stradale, mettilo semplicemente da parte\nper ora. In questo momento, la parte importante è rompere\nlo stallo attraverso piccoli compiti, anche se significa fare qualcosa\ndi banale.\n\nTi sei sforzato troppo ultimamente -\nfisicamente, emotivamente, socialmente o\nintellettualmente?\nQuesto può lasciare il segno per giorni. Datti\nuna tregua in quell'area, che sia riposo fisico,\nun po' di tempo da solo o relax con qualche intrattenimento\nsciocco.\n\nHai aspettato una settimana?\nA volte la nostra percezione della vita è distorta e\nnon riusciamo nemmeno a capire che non stiamo pensando chiaramente, e\nnon c'è una causa esterna ovvia. Succede. Tieni\ndurante un'interezza di settimana, costi quel che costi, e\nvedi se ti senti ancora allo stesso modo allora.\n\nSei arrivato fin qui, e ce la farai. Sei più forte di quanto pensi.",
+    "3": "NOTE DELLA SESSIONE CHAORDIC PATH\n\nProprio la giusta quantità di Caos!\n#EDCAMPBOS SESSIONE 2\n\n[Diagramma: cerchi che rappresentano Camos (Doom), Caos, Ordine, Controllo soffocante]\n\n[Diagrammi: La stravaganza conta e diagramma della navicella spaziale Voyager]",
+    "4": "UNA VOLTA CHE IL CAOS PORTA IDEE, SPINGILO VERSO L'UTILITÀ CON L'ORDINE\n\nL'universo si muove *sempre* verso l'entropia, e gli umani per natura reagiscono contro questo. Fa parte di ciò che facciamo. Il caos porta il nuovo, ma la nostra capacità di spingere la gemma che abbiamo trovato di nuovo in una *forma* è ciò che spesso rende quella cosa utile. Che ci piaccia o no, le strutture dati sono umane.",
+    "5": "Va bene...\ndire \"non lo so\"\nchiedere maggiore chiarezza\ndire che non capisci\nchiedere cosa significano gli acronimi\nchiedere perché e perché no\ndimenticare le cose\npresentarsi\ndipendere dal team\nchiedere aiuto\nnon sapere tutto\navere giorni rumorosi, per parlare, scherzare e ridere\nmettersi le cuffie\ndire \"No\" quando sei troppo occupato\nfare errori\ncantare\nsospirare\nnon controllare la tua email fuori orario\nnon controllare la tua email costantemente durante l'orario\nfarlo semplicemente su Slack\navvicinarsi e chiedere a qualcuno faccia a faccia\nandare altrove per concentrarsi\noffrire feedback sul lavoro degli sfidare cose con cui non sei a tuo agio\ndire di sì quando qualcuno va a prendere il caffè\npreferire il tè\nfare uno spuntino\navere una scrivania disordinata\navere una scrivania ordinata\nlavorare come ti piace lavorare\nchiedere alla direzione di risolverlo\navere giorni no\n\n[Riquadro: LA CURA DI SÉ CONTA. Non trascurarla.]\n\n[Diagramma: Strumenti per introdurre il caos per invitare al pensiero divergente]",
+    "6": "[Diagramma di flusso: Diagramma di flusso Getting Things Done]"
+   }
+  },
+  "ja": {
+   "texts": {
+    "1": "[表紙] [穴の空いた頭の絵] [上下逆さまのテキスト: EVIL OMNI MEGA CORP SHAREHOLDERS MEETING NOTES vol 1] [テキスト: NTHNGFTR] [コラージュテキスト: bsh / bin / future / Vol. 1]",
+    "2": "[目次]\n2. - EdCamp Boston 2017 カオティック・パス グループノート\n3. - カオスを導入するためのツールのチャート\n4. - カオスに秩序をもたらす\n5. - 自分のツールを作る\n6. - キューブリックとインデックスカード\n7. - リレーショナルデータベース\n8. - ウェルナーのルール\n10. - モバイルテックと学習\n13. - GTD：初心者向けガイド\n14. - セルフチェック #1\n15. - デザイナーにおける気まぐれとバイアス\n16. - セルフチェック #2\n17. - リマインダー\n\nこれは2017年4月に作成されました。\nこれはNTHNGFTRの制作物です。\ns/n 003.001a\n\n[ボックス: セルフ*チェック パート2: すべてが最悪で私は大丈夫ではない: 諦める前に自分に問いかけるべき質問]\n水分は摂っていますか？\nもし摂っていなければ、コップ1杯の水を飲みましょう。\n過去3時間以内に何か食べましたか？\nもし食べていなければ、何か食べ物をゲットしましょう - 単なる炭水化物ではなく、タンパク質が含まれているもの。ナッツやフムスなんかどうでしょう？\n過去1日以内にシャワーを浴びましたか？\nもし浴びていなければ、今すぐシャワーを浴びましょう。\n過去1日以内に足をストレッチしましたか？\nもししていなければ、今すぐやりましょう。ランニングやジムに行く元気がないなら、ただブロックの周りを歩いて、好きなだけ歩き続けましょう。天気が最悪なら、大きなボックスストア（例：ターゲット）まで車で行って、普段飛ばしがちな通路を足早に歩きましょう。\n過去1日以内に誰かに何か優しいことを言いましたか？\nオンラインでも対面でも、やりましょう。誠実なものにしましょう；\n誰かの本当に素晴らしいところを見つけるまで待って、それについて伝えてあげましょう。\n過去1日以内に音楽に合わせて体を動かしましたか？\nもし動かしていなければ、お気に入りのテンポのEDMソングの長さだけジョギングするか、アップビートな曲の長さだけ部屋の中で踊りましょう。\n過去2日以内に生き物を抱きしめましたか？\n友達や友達のペットにハグを求めることを恐れないでください。彼らのほとんどもハグを楽しむでしょう；相手の負担にはなっていません。\n過去数日以内にセラピストになっていませんか？\nもしなっていなければ、次のセラピーの訪問まで持ちこたえて、その時にことについて話し合いましょう。\n過去数週間のうちに、薬の変更（スキップした用量やジェネリック処方のブランドの変更を含む）をしましたか？\nそれが頭を混乱させているかもしれません。数日様子を見て、それでも落ち着かない場合は医師に相談してください。\n\n昼の場合：服を着ていますか？\nもし着ていなければ、パジャマではない清潔な服を着ましょう。\n面白いTシャツであれ、綺麗なドレスであれ、\n何か特別なものを着る許可を自分に与えましょう。\n\n夜の場合：眠くて疲れているのに\n寝るのを拒否していませんか？\nパジャマに着替え、テディベアと雨の音を背景に\nベッドで心地よく過ごし、電子画面なしで\n15年間目を閉じましょう。その後もまだ起きていれば、また起きて\n構いません；プレッシャーはありません。\n\n自分が役に立っていないと感じますか？\n今すぐ立ち止まって、メールへの返信、\n食洗機の読み込み、次の旅行のためのジムバッグのパッキングなど、\n何か小さなことを完了させましょう。よくできました！\n\n自分が魅力的ではないと感じますか？\nくそったれなセルフィーを撮りましょう。友達が\nあなたがどれだけ素敵に見えるかを思い出させてくれ、自分の外見について\n知っていることと戦うことができます。美しさとはどうあるべきかについての社会の制限に\n負けないようにしましょう。\n\n優柔不断で動けなくなっていませんか？\n10分間時間を取って座り、その日のゲームプランを\n考え出しましょう。特定決定や問題が\n依然として障害になっている場合は、とりあえず脇に\n置いておきましょう。今重要なのは、些細なことを\nすることであっても、小さなタスクを通じてデッドロックを打破することです。\n\n最近、肉体的、感情的、社会的、または\n知的に自分を酷使しすぎていませんか？\nそれは数日間残る代償を払うことがあります。肉体的な\n休息、一人になる時間、あるいはくだらないエンターテインメントでのリラックスなど、\nその分野で自分に休憩を与えましょう。\n\n1週間待ちましたか？\n時々、私たちの人生の認識が歪んでおり、\n自分たちがはっきりと考えていないことすら気づかず、明白な外的原因が\nないことがあります。そういうこともあります。何をしても、丸1週間自分を\n維持し、その時も同じように感じるかどうか確かめてみましょう。\n\nあなたはここまでやり遂げ、乗り越えることができます。あなたは自分が思っているよりも強いです。",
+    "3": "カオティック・パス セッションノート\n\nちょうどいい量のエントロピー！\n#EDCAMPBOS セッション 2\n\n[図: カモス（破滅）、カオス、秩序、息苦しい統制を表す円]\n\n[図: 気まぐれは重要、およびボイジャー宇宙船の図]",
+    "4": "カオスがアイデアをもたらしたら、秩序を使ってそれを有用なものへと押し進めよ\n\n宇宙は*常に*エントロピーに向かって進んでおり、人間は本質的にそれに逆らいます。それは私たちがすることの一部です。カオスは新しいものをもたらしますが、私たちが発見した宝石を再び*形*へと押し戻す能力こそが、そのものを有用なものにするのです。好むと好まざるにかかわらず、データ構造は人間的なものです。",
+    "5": "次のことは大丈夫...\n「わからない」と言うこと\nより明確さを求めること\n理解していないと言うこと\n頭文字が何を表しているか尋ねること\nなぜ、なぜそうでないのかを尋ねること\n物事を忘れること\n自己紹介をすること\nチームに頼ること\n助けを求めること\nすべてを知っているわけではないこと\n話したり、冗談を言ったり、笑ったりするための騒がしい日を持つこと\nヘッドホンをつけること\n忙しすぎる時に「いいえ」と言うこと\n間違いを犯すこと\n歌うこと\nため息をつくこと\n営業時間外にメールをチェックしないこと\n営業時間中に常にメールをチェックしないこと\nSlackで送るだけにすること\n歩いて行って誰かに直接対面で尋ねること\n集中するために別の場所に行くこと\n他の人の仕事にフィードバックを提供すること\n自分が快適ではないことに挑戦すること\n誰かがコーヒーの買い出しに行く時に「はい」と言うこと\n紅茶を好むこと\nおやつを食べること\n机が散らかっていること\n机が片付いていること\n自分の好きなように働くこと\n経営陣に修正を求めること\n調子の悪い日があること\n\n[ボックス: セルフケアは重要です。それを軽視しないでください。]\n\n[図: 分散的思考を促すためにカオスを導入するツール]",
+    "6": "[フローチャート: ゲット・シングス・ドーンのフローチャート]"
+   }
+  },
+  "zh": {
+   "texts": {
+    "1": "[封面页] [画着一个有洞的脑袋] [倒立文字：邪恶全能巨型公司股东大会记录第一卷] [文字：NTHNGFTR] [拼贴文字：bsh / bin / 未来 / 第1卷]",
+    "2": "[目录]\n2. - 2017年波士顿EdCamp混沌秩序路径小组记录\n3. - 引入混乱的工具图表\n4. - 为混乱带来秩序\n5. - 制作你自己的工具\n6. - 库布里克与索引卡\n7. - 关系型数据库\n8. - 维尔纳法则\n10. - 移动技术与学习\n13. - GTD：初学者指南\n14. - 自我检查 #1\n15. - 设计中的奇思妙想与偏见\n16. - 自我检查 #2\n17. - 提醒\n\n本期制作于2017年4月。\n这是NTHNGFTR出品。\ns/n 003.001a\n\n[方框：自我*检查，第2部分：一切糟透了我感觉不好：在放弃之前要问的问题]\n你补充水分了吗？\n如果没有，喝杯水。\n你在过去三个小时内吃过东西吗？\n如果没有，去吃点东西——含蛋白质的食物，不只是单纯的碳水化合物。也许来点坚果或鹰嘴豆泥？\n你在过去一天里洗过澡吗？\n如果没有，马上洗个澡。\n你在过去一天里伸展过双腿吗？\n如果没有，现在就做。如果你没有精力去跑步或去健身房，就在街区周围走走，然后只要你愿意，一直走下去。如果天气糟糕，开车去一家大型大卖场（例如塔吉特），在你平时会跳过的过道里快步走。\n你在过去一天里对某人说过好听的话吗？\n去做吧，无论是在线还是当面。要真诚；等到你发现某人身上真正美好的地方，然后告诉他们。\n你在过去一天里伴随音乐活动过身体吗J\n如果没有，以你最喜欢的节奏慢跑一首EDM歌曲的时长，或者伴随着一首欢快的歌在房间里跳舞。\n你在过去两天里拥抱过有生命的生物吗？\n不要害怕向朋友或朋友的宠物请求拥抱。他们大多数也会享受拥抱；你没有打扰他们。\n你在过去几天里当过心理医生吗？\n如果没有，撑到你的下一次心理治疗并讨论这些事情。\n你在过去两周内更换过任何药物吗，包括漏服或更改仿制药品牌？\n那可能把你的脑子搞砸了。给几天时间，如果还没有平复，就去咨询你的医生。\n\n如果是白天：你穿好衣服了吗？\n如果没有，穿上不是睡衣的干净衣服。允许自己穿点特别的，无论是搞笑T恤还是漂亮裙子。\n\n如果是夜晚：你又困又累但\n抗拒去睡觉吗？\n穿上睡衣，带着泰迪熊和下雨的声音在床上让自己舒适起来，闭上眼睛十五分钟——禁止使用电子屏幕。如果你在那之后仍然醒着，你可以再次起床；没有压力。\n\n你觉得自己没有效率吗？\n现在停下来，完成一件小事，无论是回复一封电子邮件、装满洗碗机，还是为下一次出行打包健身包。干得好！\n\n你觉得自己没有吸引力吗？\n拍一张该死的自拍照。你的朋友会提醒你你看上去有多棒，你将与你对自身外表的认知作斗争。不要让社会对美应该长什么样的限制束缚。\n\n你是否感到被优柔寡断麻痹了？\n给自己十分钟坐下来，想出一个当天的游戏计划。如果某个特定的决定或问题仍然是个绊脚石，暂时把它放在一边。现在，重要的是通过小任务打破僵局，即使这意味着做一些琐碎的事情。\n——身体上、情感上、社交上或\n智力上？\n那可能会留下持续数天的代价。在该领域给自己放个假，无论是身体休息、独处时间，还是用一些愚蠢的娱乐放松。\n\n你等了一个星期吗？\n有时我们对生活的感知是扭曲的，我们甚至无法分辨我们没有清晰思考，而且没有明显的外部原因。这会发生。无论如何，坚持整整一周，看看到时候你是否还有同感。\n\n你已经走到这一步了，你也会挺过去的。你比你想象的要强大。",
+    "3": "混沌秩序路径会议记录\n\n恰到好处的混乱！\n#EDCAMPBOS 第2场\n\n[图表：代表卡莫斯（毁灭）、混乱、秩序、窒息控制的圆圈]\n\n[图表：奇思妙想很重要与旅行者号航天器图表]",
+    "4": "一旦混乱带来想法，用秩序将其推向实用\n\n宇宙*总是*朝着熵增发展，人类天生就会对此进行反击。这是我们所做事情的一部分。混乱带来了新事物，但我们把找到的宝石推回一个*形状*的能力往往使那东西变得有用。不管你喜不喜欢，数据结构都是人为的。",
+    "5": "你可以……\n说“我不知道”\n要求更多清晰度\n说你不懂\n询问缩写代表什么\n问为什么，以及为什么不\n忘事\n自我介绍\n依赖团队\n寻求帮助\n不是什么都知道\n有吵闹的日子，去聊天、开玩笑和笑\n戴上耳机\n在太忙时说“不”\n犯错\n唱歌\n叹气\n在工作时间之外不查邮件\n在工作时间内不一直查邮件\n直接发Slack吧\n走过去当面问某人\n去别的地方集中注意力\n对别人的工作提出反馈\n挑战让你感到不舒服的事情\n当有人去买咖啡时说好\n更喜欢茶\n吃零食\n有一张凌乱的桌子\n有一张整洁的桌子\n以你喜欢的方式工作\n要求管理层修复它\n有状态不佳的日子\n\n[方框：自我关怀很重要。不要忽视它。]\n\n[图表：引入混乱以激发发散思维的工具]",
+    "6": "[流程图：GTD工作流流程图]"
+   }
+  },
+  "ko": {
+   "texts": {
+    "1": "[표지] [구멍이 뚫린 머리 그림] [거꾸로 된 텍스트: 사악한 옴니 메가 코프 주주총회 노트 vol 1] [텍스트: NTHNGFTR] [콜라주 텍스트: bsh / bin / 미래 / 1권]",
+    "2": "[목차]\n2. - 2017 에드캠프 보스턴 혼돈 경로 그룹 노트\n3. - 혼돈을 도입하는 도구 차트\n4. - 혼돈에 질서 부여하기\n5. - 나만의 도구 만들기\n6. - 큐브릭과 색인 카드\n7. - 관계형 데이터베이스\n8. - 베르너의 규칙\n10. - 모바일 테크 & 러닝\n13. - GTD: 초보자 가이드\n14. - 셀프 체크 #1\n15. - 디자인의 기발함과 편향\n16. - 셀프 체크 #2\n17. - 상기 사항\n\n2017년 4월에 제작되었습니다.\nNTHNGFTR의 제작물입니다.\ns/n 003.001a\n\n[상자: 셀프*체크, 파트 2: 모든 게 엉망이고 난 별로야: 포기하기 전에 던져봐야 할 질문들]\n수분을 섭취했나요?\n아니라면, 물 한 잔 마셔요.\n지난 3시간 동안 무언가를 먹었나요?\n아니라면, 음식을 좀 먹어요 - 단순 탄수화물이 아니라 단백질이 포함된 걸로요. 견과류나 후무스는 어때요?\n지난 하루 동안 샤워를 했나요?\n아니라면, 당장 샤워를 하세요.\n지난 하루 동안 다리를 스트레칭했나요?\n아니라면, 지금 당장 하세요. 달리기를 하거나 헬스장에 갈 에너지가 없다면, 그냥 블록 주변을 산책하고, 원하는 만큼 계속 걸으세요. 날씨가 개판이라면, 대형 마트(예: 타겟)로 차를 몰고 가 평소에는 그냥 지나치던 통로를 빠르게 걸어보세요.\n지난 하루 동안 누군가에게 좋은 말을 건넸나요?\n온라인이든 직접이든 해보세요. 진심을 담아서요;\n누군가에게 정말 멋진 점을 발견할 때까지 기다렸다가, 그들에게 말해줘요.\n지난 하루 동안 음악에 맞춰 몸을 움직였나요?\n아니라면, 좋아하는 템포의 EDM 노래 길이만큼 조깅을 하거나, 신나는 노래 길이만큼 방 안에서 춤을 춰보세요.\n지난 이틀 동안 살아있는 생명체를 껴안았나요?\n친구들이나 친구들의 반려동물에게 안아달라고 부탁하는 걸 부끄러워하지 마세요. 그들 대부분도 포옹을 즐길 거예요; 여러분이 그들에게 짐이 되는 게 아닙니다.\n지난 며칠 동안 치료사 노릇을 했나요?\n아니라면, 다음 상담 치료 날까지 버티고 그때 이야기하세요.\n건너뛴 복제약 브랜드 변경을 포함하여, 지난 몇 주 동안 약물을 변경한 적이 있나요?\n그게 머릿속을 엉망으로 만들고 있을지도 몰라요. 며칠 지켜보고, 진정되지 않으면 의사와 상담하세요.\n\n낮인 경우: 옷을 입었나요?\n아니라면, 잠옷이 아닌 깨끗한 옷을 입으세요. 웃긴 티셔츠든 예쁜 드레스든, 특별한 무언가를 입을 허락을 자신에게 주세요.\n\n밤인 경우: 졸리고 피곤한데\n자는 걸 거부하고 있나요?\n잠옷으로 갈아입고, 테디베어와 빗소리를 들으며 침대에서 아늑하게 누워, 전자 화면 없이 15분 동안 눈을 감고 있으세요. 그 후에도 여전히 깨어 있다면, 다시 일어나도 됩니다; 부담 갖지 마세요.\n\n효과가 없다고 느껴지나요?\n지금 당장 멈추고 이메일 답장, 식기세척기 돌리기, 다음 외출을 위한 짐 챙기기 등 사소한 일 하나를 끝내세요. 잘했어요!\n\n매력 없다고 느껴지나요?\n빌어먹을 셀카를 찍으세요. 친구들이 당신이 얼마나 멋져 보이는지 상기시켜 줄 것이고, 외모에 대한 당신의 생각과 싸우게 될 것입니다. 아름다움이 어때야 한다는 사회의 제약을 받아들이지 마세요.\n\n결정 장애로 마비된 느낌인가요?\n10분 동안 편히 앉아 그날의 행동 계획을 세워보세요. 특정 결정이나 문제가 여전히 걸림돌이라면, 일단 제쳐두세요. 지금 중요한 것은 사소한 일이라도 함으로써 교착 상태를 깨는 것입니다.\n\n최근에 과로했나요 -\n신체적으로, 감정적으로, 사회적으로, 혹은\n지적으로요?\n그것은 며칠 동안 지속되는 대가를 치르게 할 수 있습니다. 신체적 휴식이든, 혼자만의 시간이든, 바보 같은 오락으로 휴식을 취하는 것이든, 그 부분에 대해 휴식을 주세요.\n\n일주일을 기다렸나요?\n때로는 삶에 대한 인식이 왜곡되어 명확하게 생각하지 못하고 있다는 것도 모를 수 있으며, 명백한 외적 원인도 없습니다. 그런 일도 일어납니다. 무슨 수를 써서라도 온전한 일주일을 버텨보고, 그때도 똑같이 느끼는지 확인해보세요.\n\n당신은 여기까지 해냈고, 앞으로도 해낼 것입니다. 당신은 생각보다 강합니다.",
+    "3": "혼돈 경로 세션 노트\n\n딱 알맞은 양의 혼돈!\n#EDCAMPBOS 세션 2\n\n[다이어그램: 카모스(둠), 혼돈, 질서, 억압적 통제를 나타내는 원들]\n\n[다이어그램: 기발함이 중요하다 및 보이저 우주선 다이어그램]",
+    "4": "혼돈이 아이디어를 가져오면, 질서를 이용해 유용하게 만들어라\n\n우주는 *항상* 엔트로피를 향해 나아가며, 인간은 본능적으로 거기에 저항합니다. 그것은 우리가 하는 일의 일부입니다. 혼돈은 새로움을 가져오지만, 우리가 발견한 보석을 다시 *형태*로 밀어 넣는 능력이야말로 그 물건을 유용하게 만드는 것입니다. 좋든 싫든, 데이터 구조는 인간의 것입니다.",
+    "5": "\"모르겠어\"라고 말해도 괜찮아\n더 명확하게 해달라고 요청하기\n이해하지 못했다고 말하기\n약어가 무엇을 의미하는지 묻기\n왜, 그리고 왜 안 되는지 묻기\n깜빡하기\n자기소개하기\n팀에 의존하기\n도움 요청하기\n모든 걸 알지는 못하기\n말하고, 농담하고, 웃는 시끄러운 날 갖기\n헤드폰 끼기\n너무 바쁠 때 \"아니요\"라고 말하기\n실수하기\n노래하기\n한숨 쉬기\n근무 시간 외에 이메일 확인 안 하기\n근무 시간 중에 이메일 계속 확인 안 하기\n그냥 슬랙(Slack)으로 보내기\n걸어가서 직접 사람에게 묻기\n집중하기 위해 다른 곳으로 가기\n다른 사람의 작업에 피드백 제공하기\n불편한 것에 대해 이의 제기하기\n누가 커피 사러 갈 때 1층(예스)이라고 말하기\n차(tea)를 선호하기\n간식 먹기\n책상을 어지럽히기\n책상을 정돈하기\n자신이 좋아하는 방식으로 일하기\n경영진에게 고쳐달라고 요구하기\n슬럼프인 날 갖기\n\n[상자: 자기 관리는 중요하다. 소홀히 하지 마라.]\n\n[다이어그램: 발산적 사고를 유도하기 위해 혼돈을 도입하는 도구들]",
+    "6": "[순서도: 일을 끝내는 방법(Getting Things Done) 순서도]"
+   }
+  },
+  "ar": {
+   "texts": {
+    "1": "[صفحة الغلاف] [رسم لرأس به ثقب] [نص مقلوب: ملاحظات اجتماع مساهمي شركة إيفل أومني ميغا المجلد 1] [نص: NTHNGFTR] [نص مجمع: bsh / bin / المستقبل / المجلد 1]",
+    "2": "[فهرس المحتويات]\n2. - ملاحظات مجموعة مسار تشاوردك إيدكامب بوسطن 2017\n3. - مخطط الأدوات لإدخال الفوضى\n4. - جلب النظام للفوضى\n5. - اصنع أدواتك الخاصة\n6. - كوبربريك والبطاقات المفهرسة\n7. - قواعد البيانات العلائقية\n8. - قواعد فيرنر\n10. - تكنولوجيا الهاتف المحمول والتعلم\n13. - جي تي دي: دليل المبتدئين\n14. - الفحص الذاتي رقم 1\n15. - النزوة والتحيز في التصميم\n16. - الفحص الذاتي رقم 2\n17. - تذكير\n\nتم إنشاء هذا في أبريل 2017.\nهذا إنتاج لـ NTHNGFTR.\ns/n 003.001a\n\n[مربع: الفحص*الذاتي، الجزء 2: كل شيء فظيع ولست بخير: أسئلة يجب طرحها قبل الاستسلام]\nهل أنت رطب (تشرب ماء كافٍ)؟\nإن لم يكن كذلك، فاشرب كوباً من الماء.\nهل أكلت في الساعات الثلاث الماضية؟\nإن لم يكن كذلك، فتناول بعض الطعام - شيئاً يحتوي على بروتين، وليس فقط الكربوهيدرات البسيطة. ربما بعض المكسرات أو الحمص؟\nهل استحممت في اليوم الماضي؟\nإن لم يكن كذلك، فاستحم حالاً.\nهل مددت ساقيك في اليوم الماضي؟\nإن لم يكن كذلك، افعل ذلك الآن. إذا لم تكن تمتلك الطاقة للجري أو الذهاب إلى صالة الألعاب الرياضية، فما عليك سوى المشي حول المبنى، ثم استمر في المشي طالما رغبت. إذا كان الطقس سيئاً، فقم بالقيادة إلى متجر كبير (مثل تارجت) وقم بمشي سريع عبر الممرات التي تتخلف عن ارتيادها عادة.\nهل قلت شيئاً لطيفاً لأحد في اليوم الماضي؟\nافعل ذلك، سواء عبر الإنترنت أو شخصياً. اجعل الأمر صادقاً؛ انتظر حتى ترى شيئاً رائعاً حقاً في شخص ما، وأخبره به.\nهل حركت جسمك على الموسيقى في اليوم الماضي؟\nإن لم يكن كذلك، فقم بالهرولة طول أغنية إي دي إم بالسرعة المفضلة لديك، أو ارقص في الغرفة طول أغنية مبهجة.\nهل عانقت كائناً حياً في اليومين الماضيين؟\nلا تخف من طلب العناق من الأصدقاء أو حيوانات الأصدقاء الأليفة. سيستمتع معظمهم بالعناق أيضاً؛ أنت لا تفرض نفسك عليهم.\nهل كنت معالجاً نفسياً في الأيام القليلة الماضية؟\nإن لم يكن كذلك، فاصبر حتى زيارتك العلاجية التالية وتحدث عن الأمور حينها.\nهل غيرت أي من أديتك في الأسبوعين الماضيين، بما في ذلك الجرعات الفائتة أو تغيير العلامة التجارية للدواء الجنيس؟\nقد يفسد ذلك عقلك. امنح الأمور بضعة أيام، ثم تحدث إلى طبيبك إذا لم تستقر.\n\nإذا كان نهاراً: هل أنت مرتدٍ ملابسك؟\nإن لم يكن كذلك، فارتدِ ملابس نظيفة وليست بيجامات. امنح نفسك الإذن بارتداء شيء مميز، سواء كان تي شيرت مضحكاً أو فستاناً جميلاً.\n\nإذا كان ليلاً: هل أنت نعسان ومتعب ولكنك\nتقاوم الذهاب إلى النوم؟\nارتدِ البيجامة، واجعل نفسك مريحاً في السرير مع دمية دب وصوت المطر المتساقط، وأغلق عينيك لمدة خمس عشرة فاطرة - ممنوع الشاشات الإلكترونية. إذا كنت لا تزال مستيقظاً بعد ذلك، يمكنك النهوض مرة أخرى؛ لا توجد ضغوط.\n\nهل تشعر بعدم الفعالية؟\nتوقف حالاً وأنجز شيئاً صغيراً، سواء كان الرد على بريد إلكتروني، أو تحميل غسالة الأطباق، أو حزم حقيبة الجيم للرحلة القادمة. عمل جيد!\n\nهل تشعر أنك غير جذاب؟\nالتقط صورة سيلفي لعينيك. سيذكرك أصدقاؤك كم تبدو رائعاً، وسوف تحارب ما تعرفه عن مظهرك. لا تدع قيود المجتمع لما يجب أن يبدو عليه الجمال تحكمك.\n\nهل تشعر بالشلل بسبب ترددك؟\nامنح نفسك عشر دقائق للجلوس واكتشاف خطة عمل لهذا اليوم. إذا كان قرار أو مشكلة معينة لا تزال تشكل عقبة، فما عليك سوى تنحيتها جانباً في الوقت الحالي. الآن، الجزء المهم هو كسر الجمود من خلال المهام الصغيرة، حتى لو كان ذلك يعني فعل شيء تافه.\n\nهل أنهكت نفسك مؤخراً -\nجسدياً، عاطفياً، اجتماعياً، أو\nفكرياً؟\nقد يترك ذلك أثراً يستمر لأيام. امنح نفسك استراحة في هذا المجال، سواء كان راحة جسدية، أو بعض الوقت بمفردك، أو الاسترخاء مع بعض الترفيه السخيف.\n\nهل انتظرت أسبوعاً؟\nفي بعض الأحيان يكون إدراكنا للحياة منحرفاً، ولا يمكننا حتى معرفة أننا لا نفكر بوضوح، ولا يوجد سبب خارجي واضح. هذا يحدث. استمر في المضي قدماً لمدة أسبوع كامل، مهما تكلف الأمر، وانظر ما إذا كنت لا تزال تشعر بنفس الشعور حينها.\n\nلقد قطعت كل هذا الشط، وستنجو منه. أنت أقوى مما تعتقد.",
+    "3": "ملاحظات جلسة مسار تشاوردك\n\nالكمية المناسبة تماماً من الفوضى!\nجلسة #EDCAMPBOS رقم 2\n\n[مخطط: دوائر تمثل كاموس (الدمار)، الفوضى، النظام، السيطرة الخانقة]\n\n[مخططات: أهمية النزوة ومخطط مركبة فوييجر الفضائية]",
+    "4": "بمجرد أن تجلب الفوضى الأفكار، ادفعها نحو الفائدة بالنظام\n\nالكون يتحرك *دائماً* نحو الإنتروبيا، والبشر بطبيعتهم يقاومون ذلك. هذا جزء مما نفعله. الفوضى تجلب الجديد، لكن قدرتنا على دفع الجوهرة التي وجدناها إلى *شكل* ما هي غالباً ما تجعل هذا الشيء مفيداً. وسواء أعجبك ذلك أم لا، هياكل البيانات هي بشرية.",
+    "5": "لا بأس في أن...\nتقول \"لا أعرف\"\nتطلب المزيد من الوضوح\nتقول إنك لا تفهم\nتسال عما تعنيه الاختصارات\nتسأل لماذا، ولماذا لا\nتنسى الأشياء\nتقدم نفسك\nتعتمد على الفريق\nتطلب المساعدة\nألا تعرف كل شيء\nيكون لديك أيام صاخبة، للتحدث والمزاح والضحك\nترتدي سماعات الرأس\nتقول \"لا\" عندما تكون مشغولا جداً\nترتكب الأخطاء\nتغني\nتتنهد\nلا تفحص بريدك الإلكتروني خارج ساعات العمل\nلا تفحص بريدك الإلكتروني باستمرار خلال ساعات العمل\nفقط أرسلها عبر سلاك\nتمشي وتسأل شخصاً وجهاً لوجه\nتذهب إلى مكان آخر للتركيز\nتقدم تعليقات على عمل الآخرين\nتتحدى الأمور التي لا تشعر بالراحة تجاهها\nتقول نعم عندما يقوم أي شخص بجلب القهوة\nتفضل الشاي\nتتناول وجبات خفيفة\nيكون لديك مكتب فوضوي\nيكون لديك مكتب مرتب\nتعمل بالطريقة التي تحب العمل بها\nتطلب من الإدارة إصلاح الأمر\nيكون لديك أيام سيئة\n\n[مربع: الاهتمام بالذات مهم. لا تهمله.]\n\n[مخطط: أدوات لإدخال الفوضى لدعوة التفكير المتشعب]",
+    "6": "[مخطط انسيابي: مخطط انسيابي لإنجاز الأمور]"
+   }
+  }
+ },
+ "requests_used": 12,
+ "updated_at": "2026-12-31T02:28:39+00:00",
+ "errors": {
+  "read:1": [
+   "2026-12-31T02:27:03+00:00 ValueError: Gemini blocked the reply (block_reason=None, finish_reason=RECITATION)",
+   "2026-12-31T02:27:11+00:00 ValueError: Gemini blocked the reply (block_reason=None, finish_reason=RECITATION)"
+  ]
+ },
+ "flags": [],
+ "screen": {
+  "hate": {
+   "found": false,
+   "reason": ""
+  },
+  "right_wing": {
+   "found": false,
+   "reason": ""
+  }
+ },
+ "notes": {
+  "es": {
+   "description": "Un fanzine de estilo retro centrado en la educación, el pensamiento divergente y el bienestar.",
+   "about": "Producido en abril de 2017 por NTHNGFTR en Boston, este fanzine surgió de las notas del grupo EdCamp Boston 2017. Creado con papel, una cuchilla, pegamento y una máquina de escribir, explora herramientas para introducir el caos, listas de autocuidado y aprendizaje."
+  },
+  "pt": {
+   "description": "Um fanzine de estilo retrô focado em educação, pensamento divergente e bem-estar.",
+   "about": "Produzido em abril de 2017 por NTHNGFTR em Boston, este fanzine nasceu das notas do grupo EdCamp Boston 2017. Criado com papel, uma lâmina de barbear, cola e uma máquina de escrever, ele explora ferramentas para introduzir o caos, listas de autocuidado e aprendizado."
+  },
+  "fr": {
+   "description": "Un fanzine au style rétro axé sur l'éducation, la pensée divergente et le bien-être.",
+   "about": "Produit en avril 2017 par NTHNGFTR à Boston, ce fanzine est né des notes de groupe d'EdCamp Boston 2017. Créé à l'aide de papier, d'une lame de rasoir, de colle et d'une machine à écrire, il explore des outils pour introduire le chaos, des listes de bien-être et l'apprentissage."
+  },
+  "de": {
+   "description": "Ein im Retro-Stil hergestelltes Zine mit Fokus auf Bildung, querdenken und Wohlbefinden.",
+   "about": "Produziert im April 2017 von NTHNGFTR in Boston, entstand dieses Zine aus den Gruppennotizen des EdCamp Boston 2017. Erstellt mit Papier, einer Rasierklinge, Klebstoff und einer Schreibmaschine, erforscht es Werkzeuge zur Einführung von Chaos, Checklisten zur Selbstfürsorge und Lernen."
+  },
+  "it": {
+   "description": "Una fanzine in stile retrò incentrata sull'educazione, sul pensiero divergente e sul benessere.",
+   "about": "Prodotta nell'aprile 2017 da NTHNGFTR a Boston, questa fanzine è nata dagli appunti del gruppo EdCamp Boston 2017. Creata usando carta, una lametta, colla e una macchina da scrivere, esplora strumenti per introdurre il caos, liste di controllo per la cura di sé e l'apprendimento."
+  },
+  "ja": {
+   "description": "教育、多様な思考、ウェルネスに焦点を当てた、レトロ調のzine。",
+   "about": "2017年4月にボストンのNTHNGFTRによって制作されたこのzineは、EdCamp Boston 2017のグループノートから生まれました。紙、カミソリの刃、糊、タイプライターを使って作られており、カオスを持ち込むためのツール、セルフケアのチェックリスト、学習を探求しています。"
+  },
+  "zh": {
+   "description": "一本聚焦于教育、发散思维和身心健康的复古风格zine。",
+   "about": "由NTHNGFTR于2017年4在波士顿制作，这本zine源自EdCamp Boston 2017的小组笔记。它使用纸张、剃须刀片、胶水和打字机创作，探讨了引入混乱的工具、自我关怀清单以及学习。"
+  },
+  "ko": {
+   "description": "교육, 발산적 사고, 웰빙에 초점을 맞춘 복고풍 스타일의 진.",
+   "about": "2017년 4월 보스턴의 NTHNGFTR가 제작한 이 진은 EdCamp Boston 2017 그룹 노트에서 탄생했습니다. 종이, 면도날, 풀, 타자기만으로 만들어졌으며, 혼돈을 도입하는 도구, 자기 돌봄 체크리스트, 학습을 탐구합니다."
+  },
+  "ar": {
+   "description": "مجلة مستقلة بتصميم قديم تركز على التعليم والتفكير المتشعب والعافية.",
+   "about": "أُنتجت في أبريل 2017 بواسطة NTHNGFTR في بوسطن، ونشأت هذه المجلة من ملاحظات مجموعة EdCamp Boston 2017. صُنعت باستخدام الورق، وشفرة حلاقة، وصمغ، وآلة كاتبة، وهي تستكشف أدوات لإدخال الفوضى، وقوائم المراجعة للعناية بالذات، والتعلم."
+  }
+ }
+}
