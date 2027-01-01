@@ -1,0 +1,1038 @@
+{
+ "id": "Motorbooty41990",
+ "status": "reading",
+ "started_at": "2027-01-01T02:21:59+00:00",
+ "entry": {
+  "id": "Motorbooty41990",
+  "title": "Motorbooty 5 (1990)",
+  "maker": "Motorbooty",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "en",
+  "language_raw": "eng",
+  "year": "1990",
+  "date_raw": "1990-01-01T00:00:00Z",
+  "license": {
+   "url": "http://creativecommons.org/licenses/by/3.0/",
+   "code": "by",
+   "name": "CC BY 3.0",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/Motorbooty41990",
+  "manifest_url": "https://iiif.archive.org/iiif/3/Motorbooty41990/manifest.json",
+  "page_count": 74,
+  "subjects": [
+   "Motorbooty",
+   "rock and roll",
+   "comics",
+   "comix",
+   "Detroit rock",
+   "Stooges",
+   "Iggy Pop",
+   "MC5",
+   "Ron Asheton",
+   "Dave Van Dube",
+   "Harry Crews",
+   "Robert Williams",
+   "Ted Nugent",
+   "Glenn Danzig",
+   "Melvins",
+   "L7"
+  ],
+  "collections": [
+   "zines_inbox",
+   "zines",
+   "fav-joseph_p_larkin",
+   "fav-ashland_books",
+   "fav-0ddrey",
+   "fav-deviouslydeparted",
+   "fav-andrew_lipscomb",
+   "fav-buenasuertesoundsss",
+   "fav-greg_oler",
+   "fav-9thdeath",
+   "fav-mediablitz",
+   "fav-fred1843",
+   "fav-thee_general",
+   "fav-zonked",
+   "fav-inuwaters",
+   "fav-kwest2001",
+   "fav-7374296576992",
+   "fav-a_rebours_666",
+   "fav-diomaligno",
+   "fav-another_day_another_caf_",
+   "fav-captainanimationman",
+   "fav-eraboy",
+   "fav-analogzodiac",
+   "fav-becomingnonman",
+   "fav-cybersperg",
+   "fav-elena_rondelli",
+   "fav-emile_joy",
+   "fav-moonelf",
+   "fav-mark_huddle",
+   "fav-joelssenna",
+   "fav-garage_noise",
+   "fav-dylans77",
+   "fav-lucke133",
+   "fav-yeselliott",
+   "fav-version1992",
+   "fav-motherslug",
+   "fav-hyperboreai",
+   "fav-olivia_stein",
+   "fav-kubamat",
+   "fav-brian_ruggles"
+  ],
+  "description_raw": "Motorbooty 5 (1990)",
+  "flags": [],
+  "collected_at": "2026-12-03T21:15:54+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0000.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0001.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0002.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0003.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0004.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0005.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0006.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0007.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 9,
+   "label": "8",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0008.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 10,
+   "label": "9",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0009.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 11,
+   "label": "10",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0010.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 12,
+   "label": "11",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0011.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 13,
+   "label": "12",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0012.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 14,
+   "label": "13",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0013.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 15,
+   "label": "14",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0014.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 16,
+   "label": "15",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0015.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 17,
+   "label": "16",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0016.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 18,
+   "label": "17",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0017.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 19,
+   "label": "18",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0018.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 20,
+   "label": "19",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0019.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 21,
+   "label": "20",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0020.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 22,
+   "label": "21",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0021.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 23,
+   "label": "22",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0022.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 24,
+   "label": "23",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0023.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 25,
+   "label": "24",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0024.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 26,
+   "label": "25",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0025.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 27,
+   "label": "26",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0026.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 28,
+   "label": "27",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0027.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 29,
+   "label": "28",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0028.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 30,
+   "label": "29",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0029.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 31,
+   "label": "30",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0030.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 32,
+   "label": "31",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0031.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 33,
+   "label": "32",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0032.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 34,
+   "label": "33",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0033.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 35,
+   "label": "34",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0034.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 36,
+   "label": "35",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0035.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 37,
+   "label": "36",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0036.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 38,
+   "label": "37",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0037.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 39,
+   "label": "38",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0038.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 40,
+   "label": "39",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0039.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 41,
+   "label": "40",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0040.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 42,
+   "label": "41",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0041.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 43,
+   "label": "42",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0042.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 44,
+   "label": "43",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0043.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 45,
+   "label": "44",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0044.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 46,
+   "label": "45",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0045.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 47,
+   "label": "46",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0046.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 48,
+   "label": "47",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0047.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 49,
+   "label": "48",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0048.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 50,
+   "label": "49",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0049.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 51,
+   "label": "50",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0050.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 52,
+   "label": "51",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0051.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 53,
+   "label": "52",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0052.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 54,
+   "label": "53",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0053.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 55,
+   "label": "54",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0054.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 56,
+   "label": "55",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0055.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 57,
+   "label": "56",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0056.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 58,
+   "label": "57",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0057.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 59,
+   "label": "58",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0058.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 60,
+   "label": "59",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0059.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 61,
+   "label": "60",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0060.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 62,
+   "label": "61",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0061.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 63,
+   "label": "62",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0062.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 64,
+   "label": "63",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0063.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 65,
+   "label": "64",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0064.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 66,
+   "label": "65",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0065.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 67,
+   "label": "66",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0066.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 68,
+   "label": "67",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0067.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 69,
+   "label": "68",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0068.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 70,
+   "label": "69",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0069.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 71,
+   "label": "70",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0070.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 72,
+   "label": "71",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0071.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 73,
+   "label": "72",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0072.jp2",
+   "width": 1275,
+   "height": 1651
+  },
+  {
+   "n": 74,
+   "label": "73",
+   "image": "https://iiif.archive.org/image/iiif/3/Motorbooty41990%2FMotorbooty%204%20(1990)_jp2.zip%2FMotorbooty%204%20(1990)_jp2%2FMotorbooty%204%20(1990)_0073.jp2",
+   "width": 1275,
+   "height": 1651
+  }
+ ],
+ "batches": {
+  "0": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is an independent music and comics fanzine from 1990."
+   },
+   "topics": [
+    "Art & Comics",
+    "Music & Punk"
+   ],
+   "vibes": [
+    "funny",
+    "gritty",
+    "chaotic"
+   ],
+   "origin": {
+    "publisher": "Clownskull Graphics",
+    "collective": "Motorbooty World-Wide Communications",
+    "city": "Ann Arbor",
+    "country": "",
+    "year": "1990",
+    "evidence": [
+     "page 3: 'published sporadically by Clownskull Graphics'",
+     "page 3: 'MOTORBOOTY #5, Winter 1990'",
+     "page 3: 'MOTORBOOTY WORLD-WIDE COMMUNICATIONS P.O. BOX 7944 ANN ARBOR MI 48107'"
+    ]
+   },
+   "facts": [
+    "Motorbooty #5 was published in Winter 1990 (page 3).",
+    "It is published sporadically by Clownskull Graphics (page 3).",
+    "The publication's headquarters are located at P.O. Box 7944, Ann Arbor, MI 48107 (page 3)."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "1": "[Illustration of a man yelling at a mime with blood splattering from a cane piercing him] STOOGES MC5 IGGY HARRY CREWS $3 CLOWNSKULL GRAPHICS MOTORBOOTY EVERYTHING'S FUNNY!",
+    "2": "Schoolkids Records ANN ARBOR MICHIGAN'S SOURCE FOR INDEPENDENT AND IMPORT ROCK SCHOOLKIDS' IS COMMITTED TO CARRYING THE MOST COMPREHENSIVE SELECTION OF MUSIC IN MICHIGAN 523 E. LIBERTY ANN ARBOR, MI 48104 (313) 994-8031 HOURS: MON - SAT 10AM - 9:30PM SUNDAY Noon - 8PM A Ditch Gang Production (2018)",
+    "3": "MOTORBOOTY NUMBER FIVE WINTER 1990 EIGHTIES STAFF MINISTER OF GRAPHIC VIOLENCE Dancey MINISTER OF ABSPENTIA Plotnick MINISTRY OF DIS-INFORMATION Mike Rubin Barry Henssler Rob Michaels FREE BOOT PEOPLES' PARTY Emil Bacilla Peter Bagge Amy Case Wendy Case Lloyd Dangle Mike Danner Phil Dürr Chris Enright Jeff Green Steven Humbert Terry LaBan Eric Lorey Sue Lott Rick McGinnis Pete Meyer Galidan Nauber William Neff Matt O'Brien Kevin Plamondon Rachel Plecas The Pizz Phil Saunders NINETIES CONTENTS Undie Rock in Review (p.13) Suck-O-Meter Survey Number One (p.34) A Secret History Of Detroit Rock (p.23) Love Letters To Clawhammer (p.40) The Last Temptation Of Dave Van Dube (p.78) A Secret History Of Ron Asheton (p.35) Unshitty Records by Bored!, The God Bullbies, The Cosmic Psychos, Surgery, L7, Booger Sugar, Vertigo, The Melvins and Football Dick (p.80) David Duke's Do The White Thing (p.82) Hardcore '90: Better Never Than Late (p.83) The Naked Truth About The MC5 (p.39) Take A Shower With Jeff (p.45) Harry Crews: Destination Poon (p.50) Wunnerful World of Wig (p.63) The Visual Addictions of Robert \"Bob\" Williams (p.56) Wendler Whizzes With The Nuge (p.67) Danny Digs Bomb And Loop (p.90) The Crack Etiquette Primer (p.44) The Perenially Posing Glenn Danzig (p.66) The Making Of Steel Belted Romeos (p.57) The Edible Page (p.99) Nelson DeLa Rosa: Not Just Another 22-Inch Tall Naturalist Rollerblader (p.3) BACK ISSUES No, no, no. Every last arborcidal issue is completely sold out. MOTORBOOTY WORLD-WIDE COMMUNICATIONS P.O. BOX 7944 ANN ARBOR MI 48107 MOTORBOOTY #5, Winter 1990. MOTORBOOTY Magazine, \"The Bub's Daddy of the Bozo Underground,\" is published sporadically by Clownskull Graphics, in the proud home of Marcel Marceau International Mime Center. Entire contents © 1990 MOTORBOOTY Magazine and respective authors, protected with fanatical zeal by four-eyed attorneys. Any similarity between \"real\" persons or hopelessly date-less undie rock record reviewers and the contents of MOTORBOOTY is purely hallucinatory. Four-issue subscriptions available for twelve dollars. All correspondence and other hilariously mispelled missives should be directed to our Global Headquarters at the address above, but those coveted advertising rate cards and T-shirts are available exclusively from MOTORBOOTY WEST, P.O. Box 460472, San Francisco, CA, 94146.",
+    "4": "THE FURTHER ADVENTURES OF MORT AND MUFFIN... STRUGGLING GAMELY THROUGH THE TRAVAILS OF PUBERTY AND HONORS SCIENCE CLASSES! SCIENCE-FAIR? UH, HI, MORT!...SAY, UH, SINCE YOU ARE SUPPOSED TO BE, LIKE, UH, MY BOYFRIEND THIS TERM, YA WANT TO, MAYBE, GO GET A SODA SOMEWHERE THIS WEEKEND...? SOMEPLACE WHERE NOBODY'LL SEE US!!? ER... BY THE WAY... CAN I BORROW YOUR NOTES FROM CHEMISTRY FROM LAST WEEK--? HEY- WHY THE HELL WOULD \"THE MUFF\" BE SO BUDDY-BUDDY WITH MORT PESTLE WHEN EVERYBODY KNOWS THAT THE CLASS STUD, ELMER BRAUNSCHWEIGER, IS JUST ABOUT BUSTING TO INSERT TAB A INTO SLOT B? I SUSPECT SOME MENTAL MIDGET MACHIAVELLIANISM HERE... UH, SURE, MUFFIN! ANYTHING! ER, WELL... MY DAD'S ALMOST SURE TO HIKE MY ALLOWANCE IF I DO WELL AT THE ST. EGREGIOUS SCIENCE FAIR NEXT WEEK... ...AND THEN I CAN TAKE THIS BABE SOMEWHERE AN' REALLY SHOW HER OFF!! C'MON, LOUISE! THIS IS A HALF-POUND OF THE FINEST CLEVELAND WINDOWBOX! I'M OFFERIN' IT TO YOU FOR NEXT TO NUTHIN'!! OH, BARF.",
+    "5": "SOON: AW GEEZ, MUFFIN! I JUST DON'T UNNERSTAND WHY YOU GOTTA HANG OUT WITH MY GEEKAZOID LAB PARTNER, THAT LITTLE MORT PESTLE, WHEN HERE-- I AM THE CAPTAIN OF THE JAI ALAI FONTON, NOTED B.M.O.C., AND THE ONLY GUY TO TAKE YOU TO NEXT WEEK'S ST. EGREGIOUS SWEETHEART DANCE CLUB INFERNO! WHAT COULD THAT LITTLE PORK RIND HAVE THAT I AIN'T GOT!? OH, ABSOLUTELY NOTHING, MY DELECTABLE STUD PUPPY!!! ...EXCEPT, OF COURSE, ALL THE NOTES FROM CLASS LAST WEEK, WITHOUT WHICH NEITHER YOU NOR I WILL EVER PASS NEXT THURSDAY'S CHEMISTRY EXAM... AH, THE ACRID SMELL OF PERFIDY... HMMM- GOOD POINT. THAT EVENING, DURING HOMEWORK, PROFESSOR PESTLE UPS THE STAKES JUST A BIT.. SON, YOU KNOW I'M COUNTING ON YOUR ENTRY IN THE ST. EGREGIOUS SCIENCE FAIR TO WIN YOU A SCHOLARSHIP IF YOU SERIOUSLY EXPECT TO ATTEND THE NIELS BOHR ACADEMY NEXT FALL... UH-- YES SIR... WHICH MEANS, OF COURSE, THAT SHOULD YOU DISAPPOINT ME, YOU'LL BE FORCED TO GO TO WORK ON THE SHIPPING DOCK AT MY FIRM, WALTER NERNST CHEMICALS INC. WHERE, MAY I SAY, OUR PRODUCTS ARE NOTHING TO SNEEZE AT. SO TO SPEAK. ATTEMPTED INSIDE CHEMICAL JOKE",
+    "6": "THE NEXT DAY, IN THE ST. EGREGIOUS HIGH SCHOOL SCIENCE LABS-- HEY, PARTNER! LOOKS LIKE YOU'RE JUST COOKIN' RIGHT ALONG ON THE DATA FOR OUR SCIENCE FAIR PROJECT SO WHY DON'T I JUST GET OUTTA YOUR HAIR FOR AWHILE--? SURE, ELMER. WHY NOT. WHY NOT INDEED!!... SINCE THIS WHOLE PROJECT HAS BEEN 100% MY WORK AND MY IDEA FROM THE VERY BEGINNING-- AND OF COURSE IF IT FAILS, IT'LL SINK HIM AND HE'LL NEVER HAVE A CLUE AS TO WHAT HAPPENED!! AND IF IT SUCCEEDS, HE'LL GRAB HALF THE GLORY WHEN HERE I'M STUCK HERE DOING THE WORK... BUT HE'S WELCOME TO IT!! I MEAN, I CAN ALMOST FEEL SORRY FOR A GUY LIKE THAT... SURE, HE'S HANDSOME AND POPULAR AND ALL THAT, BUT HE'S GOT NO MOTIVATION... ME? I'VE GOT MY SELF-RESPECT! AND AS A RESULT, I'VE ALSO GOT THE COLDEST GIRLFRIEND IN SCHOOL, WHICH IS MORE THAN \"MR. POPULARITY\" THERE CAN SAY... OHMYGOD. DETRITUS ON SLIDE THEY'RE GROWING. THE SCIENCE PROJECT UPON WHICH OUR EGG-HEADED EGMONT LABORS ACTUALLY CONTAINS A DISCOVERY OF SOME IMPORTANCE. BY APPLYING AN ELECTRIC CURRENT TO AN ELECTROLYTIC COMPOUND OF AMINO ACIDS SUSPENDED IN A SALINE-SILICATE COLLOID, MORT HAS MANAGED TO FORCE THE COMPOUND TO CRYSTALLIZE. THESE CRYSTALS EMIT AN ENERGY OF THEIR OWN -- AND THE EMISSION PATTERN APPEARS TO BE COHERENT. GIVEN ENOUGH TIME AND DEVELOPMENT FUNDS, THIS INNOCUOUS-SEEMING DISCOVERY COULD HAVE FAR-REACHING RAMIFICATIONS IN THE FIELD OF MICROELECTRONICS. THE POSSESSOR OF MORT'S FORMULA COULD VIRTUALLY FORCE SEVERAL LARGE, POWERFUL CORPORATIONS INTO BANKRUPTCY. MORT IS IN A POSITION TO BECOME FABULOUSLY WEALTHY, POWERFUL AND FAMOUS... IF HE CAN JUST HOLD HIS SHIT TOGETHER. I MUST SHARE THIS WITH MUFFIN!"
+   }
+  },
+  "1": {
+   "language": "eng",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "The publication includes alternative comics, music interviews, and a mailing list request for xeroxed sheets and comix."
+   },
+   "topics": [
+    "Art & Comics",
+    "Music & Punk"
+   ],
+   "vibes": [
+    "gritty",
+    "weird",
+    "chaotic"
+   ],
+   "origin": {
+    "publisher": "Victory Graphx",
+    "collective": "",
+    "city": "Aurora",
+    "country": "IL.",
+    "year": "1990",
+    "evidence": [
+     "page 8: 'WILLIAM NEFF VICTORY GRAPHX 916 CHURCH RD. AURORA IL. 60505'",
+     "metadata: '1990'"
+    ]
+   },
+   "facts": [
+    "page 8: William Neff offers a loose bunch of xeroxed sheets and other William Neff comix for a mailing list fee of five dollars at 916 Church Rd. Aurora IL. 60505.",
+    "page 9: Tales of the Uncommitable is by Lloyd Dangle.",
+    "page 10: Sonny Sharrock Verbal Feedback is by Mike Rubin."
+   ],
+   "content": {
+    "explicit": true,
+    "hateful": false,
+    "personal_info": false,
+    "notes": "Page 7 and 8 contain sexually explicit comic illustrations."
+   },
+   "texts": {
+    "7": "[comic strip page]",
+    "8": "[comic strip page with mailing list information at the bottom right]",
+    "9": "TALES OF THE UNCOMMITABLE\nBy Lloyd Dangle",
+    "10": "SONNY SHARROCK VERBAL FEEDBACK\nBY MIKE \"RUBIN\" RUBIN",
+    "11": "[photograph of Sonny Sharrock with interviewer questions below]",
+    "12": "[interview continuation with Sonny Sharrock]"
+   }
+  },
+  "2": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "This is an independent music and culture fanzine featuring interviews, comics, and reviews."
+   },
+   "topics": [
+    "Music & Punk",
+    "Art & Comics"
+   ],
+   "vibes": [
+    "gritty",
+    "funny",
+    "defiant"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "Motorbooty",
+    "city": "",
+    "country": "",
+    "year": "1990",
+    "evidence": [
+     "page 18: 'MOTORBOOTY spoke via telephone'",
+     "metadata: year 1990"
+    ]
+   },
+   "facts": [
+    "Harry Crews teaches English at the University of Florida (page 18).",
+    "Harry Crews published a book called Body through Poseidon Press (page 18)."
+   ],
+   "content": {
+    "explicit": true,
+    "hateful": false,
+    "personal_info": false,
+    "notes": "Pages 16 and 17 contain comic strips with profanity and explicit depictions of violence and drug use."
+   },
+   "texts": {
+    "13": "[PHOTO: RICK MCGINNIS]\nA change for the better: Sharrock with\nhis amp in the 80s (above) and with his\nwife Linda in the 70s (right)\n\n■ No, I never have been a rock player.\nI've been tagged with that, but I don't\nknow anything about rock.\n\nBeing the way I am I've had the\nopportunity to learn a lot from\neverybody. At the time I came up, there\nwas a strict line drawn between \"rock\" and\n\"jazz\" people, and a lot of hate on both\nsides. The rock people thought I was \"too\njazz,\" and the jazz people weren't too\nhappy about me either. I was a little loud\nfor them, so they used to say \"Sharrock-\nrock\" and things like that. But I was\nlistening to rock, in respect to the energy\nthat the rock players were getting, and the\nsound, the very abrasive sound that they\nwere getting, and that was attractive to\nme. So I started using those elements, a\ncombination of the Coltrane and the Ayler\nand the way the guitar was being\napproached by the rock cats.\n\n■ But the sound of your guitar,\nfrom the way it's so amplified\nand abrasive, has much more to\ndo with what is thought of as\n\"rock\" playing than it does with\n\"jazz.\"\n\n■ That part does partially come from the\nrock end, you know, the volume levels,\nbut like Miles said, Coltrane was the\nloudest horn player he ever heard in his\nlife. Those guys played extremely loud,\nit's just that we're used to a different kind\nof volume now because of the electronic\nthing. But for acoustic instruments, those\nsaxophone players back in the '60s were\nplaying so loud people couldn't stand it. I\nsaw Coltrane's band drive people out of\nBirdland one night, 'cause they sat at the\nfront table and that shit just drove them\nright out. You know, I go out onstage,\nand my intention is to make the first four\nrows bleed from their ears.\n\n■ Do you consider Last Exit to\nbe strictly jazz as well?\n\n■ No, Last Exit is something entirely\ndifferent. Last Exit is truly an\namalgamation of things, because\neverybody comes from a different\nbackground in that band. Everybody's got\na different idea of how it should be, and\neverybody's an equal partner. Peter\nBrotzmann comes from the tradition of\nthe German avant-garde, not only in\nmusic but in painting, and I come out of\nthe New York scene of the mid-to-late\n'60s, with Coltrane and Albert and those\npeople being my gods, and Ronald\nShannon Jackson comes out of Texas and\nthe whole Fort Worth scene, you know,\nOrnette Coleman and Don Cherry and all\nthose cats, and Laswell is Detroit.\nLast Exit is a strange band. There's no\nway to put a finger on any one thing and\nsay \"this is Last Exit.\" It could be\nanything at any moment.\n\n■ What do you think of the stuff\nyou did with Herbie Mann now?\nI've never heard it, but a friend\ndescribed him once as just this\nsort of lightweight, whitebread\nflute player.\n\n■ No, Herbie gets rapped for that, and I\ndon't know if that's quite fair. Herbie's a\ngood player, and he's one of the best",
+    "14": "bandleaders in the business. Seriously.\nHe's a good cat. He's got real big musical\nears. He can hear a lot of things that a lot\nof people can't hear. Like, he kept me in\nthat band against the objections of all of\nthe really big people and musicians who\nwere telling him to get rid of me. I do\nbelieve that Herbie lost some gigs\nbecause I was in the band.\n\n■ So outside of New York, your\nguitar sound made you sort of an\noutcast?\n\nThe first time I played London with\nHerbie, we did this festival. Sara Vaughn,\nThelonius Monk's band, and Herbie\nMann. Some of that Monk movie,\nStraight No Chaser, is from that gig. And\nat that gig, people in the audience were\nshouting, \"Get him off! No! No!\" In\nSwitzerland, the first time I played at the\nMontreux festival, a man stormed the\nstage and went banging on the stage,\n\"This is not jazz! This is not jazz!\" You\ngotta realize that there wasn't even a rock\npress back then. There was no such thing\nas an alternative anything, there was just\nthe mainstream of jazz. Coltrane was\nbeing lambasted all over jazz for doing\nwhat he was doing, and the younger cats\nlike myself were catching hell too. And\nthere I was, in the midst of pop-jazz with\nHerbie Mann, \"Memphis Underground,\"\nand I'm doing all this crazy shit. So that\nreally took a lot of heart for Herbie to\nkeep me on the band through that.\n\n■ Have you ever heard some of\nthe guitarists who're big at the\nKnitting Factory that seem to\nhave been influenced by you, say,\npeople like Bill Frisell and Arto\nLindsay?\n\n■ What's to hear? What's to hear?\n\n■ Do you listen to much\ncontemporary stuff, like by the\nother people you play at the\nKnitting Factory with?\n\n■ No. I don't listen to and have never\nreally listened to my contemporaries. I\nnever have. Even on those periods in the\nLower East Side when we were all down\nthere together learning, I never listened to\nanybody. I'm not very Catholic in my\nlistening, I don't listen to everyone, I\ndon't listen to younger cats, and I don't\nlisten to contemporaries. My mind is so\nfull of what I'm hearing that I really don't\nhave time or space to listen to anybody\nelse, except the masters, who can always\nteach me. When I'm listening to a cat\nwho's no better than I am, I'm not\nlearning shit. If I'm listening to the\nmasters, I'm always learning.\n\nI did this interview recently, and\nsomebody asked me, \"Did you see so-and-\nso, did you hear so-and-so?\" and I said\n\"Look, man, he has nothing for me.\" I\nsaw Little Richard at the Apollo in the\n'50s. You don't get any more rock and\nroll than that. There is no way you can.\nThat was the most astounding shit I have\never seen in my life. I saw Coltrane at\nBirdland. I saw Miles Davis at the\nVanguard. I saw Duke Ellington. No put\ndown of anybody else, but when you've\nseen masters, there's very little that\nsomebody else is going to show you.\n\nActually, I listen to a lot of music, but\nit's very selective listening. I listen to\nColtrane every day. I listen to Charlie\nParker every day. I listen to Miles every\nday. I listen to some '50s rhythm-and-\nblues every day. I only listen to what I\nlike. That's a trick I learned a long time\nago: if you listen to what you like you'll\nbe healthier. The brain is a very weird\ninstrument. It never forgets anything that\nit hears, and it stores everything. You\nmay not be able to recall it at will, but\nit's there. So you should only listen to\nthe shit that you like, because if you're\nlistening to a lot of bad shit it'll come\nback on you in the middle of the night\nand you'll be helpless and powerless to\nshut that shit off.\n\nI did some day gigs a few years ago and\nI was working with disturbed children in\nthis school, and there was this one record\nby Carly Simon — I forget the name of\nthe tune, one of her big hits, maybe\n\"Anticipation\" — and this girl used to\nlove this song. To keep her calm, they\nused to play it; it was like an opiate for\nher. All day long they would play it.\nSometimes now I'll be walking along and\nI'll catch myself whistling this song and\nsay, \"Aw shit!\" Really, that's how it\ngoes.\n\n■ I've read in different places\npeople getting hung up on the\nterms “free jazz” versus\n“improvisation.” Is there a\ndifference in your mind?\n\n■ People make these differences in\nmusic. In American music, in all music\nthat is made here in America, rock players\nimprovise and jazz players improvise.\nThere is a segment of players who call\nthemselves “improvising musicians,” and\nto my eyes they're heavily influenced by\nthe European avant-garde and that all\nequates to boring bullshit. These cats who\nsit around and try to give a lot of weight\nto not-very-good solos. None of it means\nshit if it ain't good, whatever it is. If\nyou're a rock player and you're playing\nsomething and the shit ain't happening,\nit just ain't happening, and there's no\nway in the world you can make it sound\nlike something.\n\nAll of these different names for the\nmusic just make it easier for record stores\nto put your album in the back. It doesn't\nreally mean anything. If the music is\ngood, then it's good. Americans\nimprovise in their music. Americans open\nmusic up, whatever they're doing, whether\nthey're a pop singer or a jazz guitarist,\nthey open the music up more than other\npeople. American music is a unique thing.\n\n■ What about the term \"fusion?\"\n■ Somebody called me a \"fusionaire,” and\nI'm not quite sure what they meant by\nthat. What they usually mean by \"fusion\"\nis that you have a pretty hefty contract\nwith CBS, and that you play some kind of\nelectronic keyboard. For about five years\nyou're about as hot as you can get, and\nthen you're never heard from again. As\nmusic, I guess it would tend to mean\nreally fast lines played by guitars and\nkeyboards, with a lot of notes, a lot of\nsweet-picking arpeggios, and very little\nweight to the solos. Once you get past\nthe heads, you listen to the solos, and\nthat's where music is really decided for\nme. If the solos don't outweigh the heads\nof the tune, then not much has happened.\n\n■ Well, I wouldn't call Last Exit\n\"fusion,\" but there's definitely\nrock and jazz going on at the\nsame time.\n\n■ Right, there's a lot of things going on\nin there that have been brought together\nto make one sound. Sometimes it works,\nsometimes it exits. Sometimes Exit can\nbe boring. Anybody can be boring, man.\nI did a solo concert up in Maine a couple\nof weeks ago. No band, just me. And there\nwere points in there where I just looked at\nthe audience and tried to figure out why\nwhy they were still sitting there. The shit was\nboring me, you know, so I know it had to\nbe boring them. And that happens\nanytime I play. I get bored with what I'm\ndoing. If it's not happening, I get bored,\nbut with a band, I can stop playing and\nlet someone else play. I guess the biggest\nsin that you can commit is to bore\npeople.\n\nLast Exit is a band that was formed with\nthe idea that we shall never talk about\nwhat we're going to do, we shall never\npre-plan anything, and that's how it's\nbeen. But when we did the Iron Path\nstudio date, we were never all in the studio\nat the same time. Everybody came in and\nlistened to what was happening and then\nplayed on top of it.\n\n■ What's in the future for Last\nExit?\n\n■ Last Exit will go on until World War\nIII, at least. I'm sure of it. There's no\nreason for Last Exit to break up: we only\nget together when it's comfortable for us.\nThere's no responsibility. When I'm\nleading my own band, I'm have to think\nabout a lot of different things, getting\nmusicians to places and all of that, all\nthose things that a bandleader has to\nthink about, having the music presented\nright. With Last Exit, I walk on stage and\nI don't give a shit about anybody else. I\ndon't have to think about anything, and\nwe have a very good time. Then we all\nsplit and go our separate ways and we\nmight not see each other again for a year.\nWhen the call comes, if everybody's\navailable, we do it and it's fun.\n\nI don't even know the Last Exit songs\nby title, because we usually name the\ntunes in a bar when we're pretty smashed,\nand then we decide without the benefit of\nhearing them what names we'll just put on\nthe record. We make a list and just put\nthem on there.\n\nExit is forever. I think we knew that\nwhen we founded it. ■",
+    "15": "[COMIC STRIP: LAMENESS by P. BAGGE]\n[Panel 1: ONE DAY IN THE SUMMER OF 1976: BORED, RESTLESS AND UNEMPLOYED, I INSTINCTIVELY HEAD FOR THE LOCAL MALL.]\n[Signs: PIZZA, GROOVY HIPPY THREADS, HEAD SHOP]\n[Dialogue: HEY, WHAT ELSE IS THERE TO DO?]\n[Panel 2: I ENTER THE RECORD SHOP TO PURCHESS MY WEEKLY LP, A LONGTIME TRADITION. THE PICKINGS HAVE BEEN GETTING MIGHTY SLIM LATELY, HOWEVER - \"ROCK\" HAD BEEN GOING STEADILY DOWNHILL EVER SINCE PETE HAM HUNG HIMSELF.]\n[Sign: TUNE TOWN]\n[Panel 3: I SEARCH FOR HOURS, BUT CAN'T FIND A SINGLE RECORD WORTH BUYING.]\n[Dialogue: THE SITUATION IS GETTING DESPERATE - A TRADITION IS AT STAKE!]\n[Signs: ROD STEWART, CAPTAIN + TENIELLE, BARBRA STREISAND, ELVIS IN HAWAII VIA SATELLITE, RINGO STARR, NIEL DIAMOND, 20% OFF ON ALL ELTON JOHN L.P.S!]\n[Panel 4: I EVENTUALLY FIND A CUT-OUT COPY OF CHICAGO'S GREATEST HITS IN THE BARGAIN BIN. I BUY IT, FIGURING IT CAN'T BE TOO BAD. AFTER ALL, IT'S THEIR \"GREATEST HITS\"!]\n[Record label: THE NICE $1.98 PRICE, CHICAGO'S GREATEST HITS]\n[Panel 5: I GO HOME, PUT ON THE RECORD, AND LIGHT UP SOME BAD POT THAT A FRIEND GAVE ME, HOPING THAT IT WILL HELP ME \"APPRECIATE\" THE MUSIC TO THE FULLEST POSSIBLE EXTENT. (IT'S THE FIRST + LAST TIME I EVER SMOKE BY MYSELF.)]\n[Dialogue: ...TWENTY-FIVE OR SIX TO FOUR... I REMEMBER THIS SONG. THIS IS, WITHOUT A DOUBT, THE LAMEST MOMENT OF MY LIFE.]\n[Panel 6: I LISTENED TO THE RECORD A FEW MORE TIMES BEFORE I FILED IT AWAY FOR GOOD, AND GAVE WHAT WAS LEFT OF THE POT TO MY BROTHER. THE NEXT DAY I APPLIED FOR A JOB AT READERS DIGEST, AND I WAS HIRED ON THE SPOT.]\n[Sign: OUTGOING MAIL]\n[Dialogue: THANK YOU, PETER. GRUNT.]\n[Footer: ©1989 BY P. BAGGE / THE END]",
+    "16": "[COMIC STRIP: THE LEATHER JACKET A FAIRY TALE BY TERRY 'FETISH FACE' LABAN © 1990]\n[Panel 1: ONCE THERE WAS A LEATHER MOTORCYCLE JACKET OWNED BY A SLIGHTLY REBELLIOUS DEB IN FARMINGTON. ITS LIFE WAS EASY, BUT IT WAS DISSATISFIED. Dialogue: I'M SO BORED.]\n[Panel 2: Dialogue: MY DAD HATES MY HAIR. / YEA.]\n[Panel 3: ONE NIGHT, THE LEATHER JACKET FAIRY APPEARED AS IT HUNG IN THE CLOSET.]\n[Panel 4: Dialogue: I'M A MOTORCYCLE JACKET, DARN IT! I WANT ADVENTURE AND EXCITEMENT! / WELL, FINE!]\n[Panel 5: SUDDENLY, ITS CLOSET SEEMED NEW AND STRANGE... Dialogue: WHERE'S MY FRIEND, THE SUN DRESS?]\n[Panel 6: Dialogue: HEY, BITCH- IT'S A BEAUTIFUL FUCKIN' DAY! / EAT SH... / WHO IS THIS PERSON? HE SMELLS!]\n[Panel 7: ...LET'S SMOKE CRACK AND GO FIND SOME ASS TO KICK! / ZIP! / URF.]\n[Panel 8: MY GOD... THIS'S INSANE! THE SPEED LIMIT'S 35!]\n[Panel 9: OOOOFAH! I'M GETTING ALL SCUFFED!]",
+    "17": "[COMIC STRIP CONTINUATION]\n[Panel 1: HOLD IT RIGHT THERE! / WHEEOOOO! / FUCK YOU, PIG! / WHAT NOW?]\n[Panel 2: WHEEOW!!! / BLAM! BLAM! BLAM! / OUR FATHER WHO ART IN HEAVEN...]\n[Panel 3: BLAM!!! / GASP!]\n[Panel 4: OOOH... OOOH... I'M SCUFFED AND TORN AND BLOODY... I'D GIVE ANYTHING TO BE BACK WITH THAT BORING DEB!]\n[Panel 5: HONESTLY, YOU ARE SO PICKY! / LEATHER JACKET FAIRY! / THANK GOODNESS!]\n[Panel 6: MY DAD SAID THAT IF I DIDN'T CUT MY HAIR HE'D CUT MY ALLOWANCE. / GOD. / BEANS / COFFEE / KOO LA LA / END © T. LABAN '90]",
+    "18": "HARRY CREWS\n[PHOTO OF HARRY CREWS SURROUNDED BY SMALLER HEADSHOTS OVER A FLAG BACKGROUND]\npen-packin' old boy\n\nBY ROB MICHAELS\n\nMr. Harry Crews is one of the grittiest,\nfunniest, and most compassionate writers\never to emerge from the American South,\nand considering the competition, that's no\nmean feat. His roots extend deep into the\nmean and sweat-stained soil of the\nsouthern-Georgia dirt farm where he grew up\nand leaving their own crazy stains on an\nin the wake of the Great Depression, a\nbrutal season of \"wonder years\" stunningly\nchronicled in A Childhood: The\nAutobiography of a Place. After a brief stint\nin the U.S.M.C., a long string of wives,\nand a lengthy bout of hogback wanderlust,\nCrews hooked up with the University of\nFlorida, where he currently teaches English.\nAlong the way, he's left a trail of some of\nthe most side-splitting, tear-jerking, gut-\nwrenching pulp you'll ever read—mad and\nvital tales of Chevy-eating (Car), snake-\nsucking (A Feast Of Snakes), and\nbible/beaver-thumping (The Gospel\nSinger) heels/heros staring down their fates\nalien and unforgiving world. Mr. Crews has\nalso lent his steady and penetrating hand to\nnon-fiction, making numerous appearances\nin the likes of Playboy and Esquire.\n\nMOTORBOOTY spoke via telephone with\nthis deadeye potentiate of weatherbeaten\nwisdom and transcendental profanity.\n\n(Apparently, an ill-advised group of people\nhas formed a tribute band bearing the name\nof the subject of this article. Said ensemble\nhas neither any bearing on this interview,\nnor by the looks of things, on anything\nelse.)\n\n■ MOTORBOOTY: So you've just\npublished a new book?\n■ HARRY CREWS: Yeah. It's called Body,\nand I could have gone to any number of\nplaces to get it published, but I ended up at\nPoseidon Press because they got me laid.\n■ Are your dealings with the\npublishing industry often a source\nof trouble?"
+   }
+  },
+  "3": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is an independent music and counterculture publication featuring alternative interviews and artwork."
+   },
+   "topics": [
+    "Music & Punk",
+    "Poetry & Lit"
+   ],
+   "vibes": [
+    "gritty",
+    "defiant",
+    "weird"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "1990",
+    "evidence": [
+     "metadata: 'Motorbooty 5 (1990)'"
+    ]
+   },
+   "facts": [
+    "The publication includes an interview discussing writing, sports, and literature (page 19)."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "19": "I'm not sure there are any generalities that one could make about the publishing world that'll hold up, except that most of the people involved are assholes. I've been treated pretty well, though. When you have a publisher, many times the only person you know there is the editor, and it's not so much that there's an adversarial situation between writers and editors, but the truth of the matter is this: a writer spends a year, year and a half or whatever it is writing a book and then some editor sits on the toilet for a weekend reading it and tells you what's wrong with it. You learn quickly that they might be right and they might be wrong. I do think a good editor is a good thing to have, but a good editor is nothing more than a good reader, someone simply saying I do believe this, I don't believe that; this is too fast, this transition doesn't work, etc. Editors, like agents, are a necessary evil. I never read a contract-I leave that up to my agent. I just make sure they promise me a lot of pussy whenever I come into town and sign on the dotted line.\nHave you written much non-fiction lately?\nYes. A little while ago I found out that Scan Penn and Madonna are bibliophiles, both of 'em-not only do they buy and collect books, but they read 'em too. After they read The Knockout Artist they asked me to go to the Spinks-Tyson fight with them and I did, and later I wrote a piece on Madonna for a magazine. So yeah, I do some of it, but I started out to be a novelist and that's where my heart is so I do less and less non-fiction. I'm currently writing a screenplay for Sean Penn. He wants to stop acting and direct, which should make everyone happy. We got along real well off the bat. He treated me like blood kin and I'd trust him with life. I don't mind writing screenplays, but it's Sears-Roebuck catalog prose. It doesn't matter how it's written, just so you know what the camera's looking at. It turns me off-it reminds me of writing instructions on how to run a lawn mower.\nA lot of your books involve sports: football, boxing, karate....\nWell my new book is informed by the world of female body building. I trained a girl that won a bunch of titles-she could have won the world if she'd have wanted to get heavier than 124 lbs, but she wouldn't. The girls that win the world now do it at weights like 155 and they look good so long as they're in briefs and under posing lights and at a distance from ya, but put one of 'em in a dress and they don't look so.....well, it depends on the man. I admire them greatly but I've never been to bed with a 155 lb world-beating female body builder (or a male body builder for that matter) and I don't know what it would be like, but it seems like huggin' one of 'em would be like huggin' a guy. But I don't know, fuck it, I don't want to pass judgement on shit like that. You're right, I follow a number of sports, boxing more closely than anything else. And strangely enough I love track and field. I'd just as soon go to a goddamn track\nmeet as just about anything that I can think of going to. Shit, I can remember when the seven-foot high jump was an insuperable barrier. I can remember when the four-minute mile was an insuperable barrier. Let me tell you something about that shit. Everybody knows that Roger Bannister was the first guy to run a sub-four-minute mile, but almost nobody knows how long his record stood. His goddamn record stood seventeen fuckin' days, bud. All them years everybody said no one was going to run a sub-four-minute mile, but once one man showed that it was possible, a whole slew of guys came in and ran a sub-four-minute mile.\nI can tell you in just a heartbeat what my fascination with sports is. It's this: I think all of us are looking for that which does not admit of bullshit. You can't get it in a marriage, you can't get it in a-to use a word I hate-relationship, you can't get it from the church or the government. The government for godsakes, don't get me started on that. Every government in the world is just a tissue of lies, and anybody who doesn't know that just hasn't thought about it very much. But if you tell me you've got 4.4 speed in the 40, hell, we'll just put a watch on you and see if you've got it or not. If you tell me you can bench press 450, hell, we'll load up the bar and put you under it. Either you can do it or you can't do it-you can't bullshit. Ultimately, sports are just about as close to what one could call the truth as it is possible to get in this world.\nDo you think writing cuts through bullshit in a similar way as sports?\nWell I think that, but I also think there's a connection in another way. If you wanna\n[collage of a bulldog]",
+    "20": "stay where he is. And in the jumping, he's got to make certain ethical and moral decisions, and live with 'em.\nAs a rule, I always write about three hours a day, because the degree of concentration it takes to write and have it be any good is such that after three or four hours you feel like you've been beaten with a goddamn baseball bat. But that isn't always true. Playboy recently bought a chapter from my new novel, and it was written in a way that almost nothing that I write is ever written. I wrote the whole chapter in one sitting. I wrote much longer than I usually do, but I was so in love with what I was doing and it was working even though I didn't think I could make it work because it's a fuckin' love story, kind of a sub-story to the rest of\n[photo of runner with number 41: Roger Bannister, looking for 'that which does not admit of bullshit.']\nthe novel. There's this world-beating male body builder, and among other things he's got the greatest back in the world, nobody's ever had a back like that. He falls in love with this young girl who would be pretty if she was about 150 pounds lighter. She's got good bone structure and all that that many guys hit on her in her life, and all the time they ever get down and get close. With her being as fat as she is, she hasn't had that much guys hit on her in her life, and all that shit's alien to her. It's nice. It's real sweet and it's pretty. I don't write that many sweet and pretty, tender things. I don't have anything against them, I've got something for them, but they rarely come to me. The odds are so overwhelming, statistically, against the thing that\nhappens between men and women that it's a wonder anyone ever gets married. But by God, when it works, fuckin' money or where you live and all that other shit don't mean shit, man-you've got somebody. They ain't your blood, but in one way they're more than your blood. Despite the fact that I haven't been married in eighteen years I still hold that shit in great awe.\nYour books also feature a lot of sideshow-attraction-type characters. Aside from the non-fiction piece Carny, there's obviously the very big-footed Foot in The Gospel Singer, Herman in Car, and even Eugene in The Knockout Artist.\nA lot of people like to call them freaks, which is a word I don't use. Very often you see the \"normal\" world better, more clearly, and in a light which you would not otherwise see it if you are seeing it through the perception of \"abnormal\" human beings. You and I can hide all manner of shit. If the word crazy means anything it just means that you can't do for yourself in the world, and that's when they lock you up. As long as you can put your clothes on and you can go to the grocery store and the laundry, it don't matter much what you do, nobody's going to fuck with you. But if you're three feet tall, every goddamn face you meet is a mirror that gives yourself back to you. If you're three feet tall and you go into a restaurant and you want a hamburger you've to climb up on the stool to eat the goddamn thing. Well getting on a stool ain't nothing to you and me but if you're three feet tall it's a motherfucker. I often see people that are special in the consideration of God, they're all twisted and warped and in wheelchairs with motors and they've got two appendages on their one hand that they can sort of push buttons with. A great many things always occur to me. One, these people need to be hugged just as much as you or I do. They need to make that connection with another flesh. Also I want to look at 'em in such as to say \"Hell, man, it ain't nothing, you got fucked up, it was the hand that was dealt you and you're dealing with it, fuck it, I'm with you.\" On the other hand it's difficult for me to look at them because the sympathy-or whatever you want to call what you feel about somebody getting hit with something like that-is bound to show on your fuckin' face. I remember living with a woman who was a sculptor, and a damn good one, and she had a show of all these big things that she'd made. A fuckin' blind boy came in and wanted to tell him about what was there. Everybody else-hippy-dippy types standing around with long-stemmed glasses and shit-was treating him like it seems people always treat blind people. And suddenly it occurred to me, I said wait a minute, fuck, man, give me your hand. I started leading him around, putting his hands on the sculptures and telling him about what he was feeling. You could just see it all over him, he was grateful that",
+    "21": "[collage: portrait of a man with smoke cloud framing a portrait of Madonna]\nMadonna: Crews-ophile.\nsomebody wasn't treating him like a goddamn leper.\nDo you think there's any connection between the performance aspect of a sideshow act and the act of writing-sort of exposing flaws, things that may cause shame?\nWell I never thought about it just that way but since you mention it, there probably is. One of the things I hate is when people get too precious about writing, make it too pristine, too elitist, too \"you've got to have a certain kind of education or perception or elevated consciousness to understand it.\" That's horseshit. All of the literature that I love, read, and re-read I find entertaining. Writing ought to entertain. But then I think if it only entertained it would be like",
+    "22": "television sitcoms. As Flannery O'Connor said along these same lines, the best comedy allows you to see the skull behind the smile. I mean, smiles are fine, but there's a skull back there that of course reminds us of what we all know: we're all going to lie down and die and the worms are going to get our fucking eyes and it's not that one ought to be obsessed with that fact but you ought not to ignore it either.\nTo what extent are your characters based on people you know?\nIt's definitely \"based on.\" I've always thought the imagination makes nothing out of whole cloth. I'm not prepared to make that a categorical statement, maybe it does, but if you're writing about a building, you're probably thinking about a building somewhere, even if it's unconsciously. Then it all gets modified and transformed into something else. I know writers are very fond of saying that they're not in their own books, \"Don't look for me in my book, I'm not in here anywhere.\" Well they probably are not in there in full form. But their prejudices, their sentiments, their biases, their angle of vision on the world-to say that's not in the book is bullshit and they know it. It's impossible for it to be otherwise. What they're trying to say is \"Don't confuse me on some kind of one-to-one basis with somebody inside the book.\" This is particularly true if they're writing a first-person novel. Readers are often inclined to confuse the voice, that \"I,\" with the person that's writing it, but that's a\n[advertisement for Play It Again Records]\ndistinction that writers insist upon, and I think rightly so. I know I sure as hell do.\nMy whole life isn't writing. I might be shootin' pool, or out in the woods, or hunting or fishing. Certainly fishing. But writing is central in my life. I may only work on it two or three hours a day but I do it seven days a week. If I get those hours, it's kind of like an anchor to me in the world, and if you don't like \"anchor\" then it's kind of like a stabilizing influence on me. Particularly if I think I've written something that's not bad, that's half-ass good. Then it doesn't much matter what happens to me the rest of the day, it can't fuck with me.\nThe truth of the matter is that we've all got strong suits and weak suits and there's no such thing as a perfect piece of writing. There's going to be flaws in everything but some people are so damn strong in the things they do well that the flaws can be overlooked. Faulkner comes to mind. Shit, Faulkner could write some of the worst motherfuckin' metaphors that have ever been imagined in the history of letters, and when he just gets purple, when his prose gets out of hand, he's capable of turning a passage into rank, sophomoric bullshit. But he's so goddamn strong in so many other ways that it just doesn't matter. Obviously, Faulkner has been an influence on the whole world and I don't dare go near one of his books when I'm writing something. His voice is so goddamn overwhelming that I just don't.\nYou've got to be at least sixty\nnow. What do you have to say about that?\nWell, there ain't a hell of a lot to be said for getting old. But I'm not as hard on on myself. I've always run on a tight wire. I've got a nervous temperament and if I want to do something, I want to do it at least 100%, full bore, like if I can't have too much of something I don't want anything at all. But in recent years, that's gone away, or been modified. I rather like myself more than I did earlier. I've got a little more patience with myself and with my failings and flaws and the things that I can't do. And a little more patience with other people. There's no goddamn reason to totally go nuts because some poor sonofabitch is doing the best he can and his best just ain't worth a shit. There's no reason to beat on the motherfucker or get upset about it, but I used to do a lot of that. I backed off that pretty good and I'm glad about it.\nThose other people are probably pretty glad about it too.\nOh yeah.\nDo you think that your change in temperament has shown in your writing, or maybe it's because of your writing?\nI don't know if it's shown in my writing, and it's not that I've made peace with my writing, with what I'm capable of doing. It's not as though I've said to myself, \"Well, you're a pretty mediocre motherfucker,\" which I don't believe. Modesty's not my strong suit. I'm not a modest man. It's not that. It's just that for many years I would literally tear my guts out doing the very, very best that I could and then, on top of that, beat on myself because it wasn't better. Well fuck that, man. If you've already opened everything that you could get open, if you've given every fuckin' thing you've got, well then, if you're going to do anything, you ought to say to yourself, \"Well, old son, it ain't Shakespeare and it ain't Dostoevsky but what the fuck, it ain't too bad for an old boy out of south Georgia.\" Have a little forgiveness for yourself. I've always been hard on other people, but harder on himself than I was on them. Nothing was ever good enough and nothing ever is good enough. I've never finished any fuckin' book, including the one that I just finished, where I didn't say, \"Well, son, you blew it again.\" That's what led Graham Greene to say that the artist is doomed to live in an atmosphere of perpetual failure. Conception is pristine and pure and has all manner of hope in it, but between conception and execution, something gets lost. I'm sorry bud but don't let anybody shit you, there's a big gap there. There's always going to be a big gap there and you can drink yourself to death over it or you can shoot yourself in the head over it or you can be an asshole to your family about it. There's a lot of ways you can handle it, and everybody, every man and woman, comes to their peace with that however they do. I got no advice here, everybody works it out for him or herself.",
+    "23": "[illustration of a couple kissing, with speech bubble at top: 'THE ABILITY TO LIE IS A HUMAN ACHIEVEMENT, ONE OF THOSE ABILITIES THAT SETS HUMANITY APART FROM ALL OTHER SPECIES.']\n[bottom banner text: TELL IT LIKE IT AINT]",
+    "24": "BLAST FIRST\n[advertisement for various music and art releases including Robert Williams, Gary Panter, Savage Pencil, Joe Coleman, Ray Pettibon, Lunachicks, Stretch Heads, and others]\nBACK CATALOGUE\n[catalogue list of albums and releases]"
+   }
+  },
+  "4": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "This is an independent music and counterculture fanzine from 1990."
+   },
+   "topics": [
+    "Music & Punk",
+    "Personal & Diary"
+   ],
+   "vibes": [
+    "gritty",
+    "funny",
+    "weird"
+   ],
+   "origin": {
+    "publisher": "Motorbooty",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "1990",
+    "evidence": [
+     "metadata: year '1990'",
+     "metadata: maker 'Motorbooty'"
+    ]
+   },
+   "facts": [
+    "Jeffrey publishes a journal of his music called Jeffer (page 28).",
+    "Jeffrey has a shower installed in his living room (page 29).",
+    "Jeffrey's contact address is PO Box 301, Indiana, PA 15701 (page 29)."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "25": "[photo of Eric] \n PHOTOS BY PHIL D\u0010RR\nEric: \"I'll\npick you up\nat seven!\"\n\nWhat Gone In Sixty Seconds fan\ndoesn't long to hear those words! A\nreal date with Eric Oblander, that\ntroublesome tow-headed troubadour\nfrom GISS, would be sheer heaven,\nand it might go just like this:\n\n6:53 P.M.\nYour doorbell rings—Eric must be a little\nearly! You peek downstairs, but it's just\n\"Ronnie Retardo,\" the special ed. boy who\nscared you when you were little. Your father\ntells him there's going to be a thunderstorm\nso he'll run away.\n\n7:15 P.M.\nStill no Eric! While you're waiting, you\nput your lawn-blue colored copy of GISS's\nSo Far From Good, So Close To God\n(recorded in the nude) on the turntable, and in\nno time that kick-pants beat (courtesy of ex-\nSeduce drummer Chuck Burns) has you\nshimmying around your room, lost in the\nsound of \"rock music.\" Your friends often\nplay \"air guitar\" along with Special K's Hair\nBear Bunch-inspired leads, but you always lip-\nsync Eric's lyrics. Eric has the most perfect\nvoice you've ever heard—so perfect that your\nmother sometimes sings and dances along!\nHer favorite is the Motorhead-colored \"Nitro-\nBurning Funny Girl,\" while you prefer the\nAerosmithsonian riffage of \"Kick In The\nHead.\"\n\n11:10 P.M.\nJust when you're about to give up, the\nphone rings. It's him! He's calling from a pay\nphone and slurring his words just like your\nfather did on New Year's Eve. Eric is in the\nmood to celebrate because he just lost his job!\nHe tells you that those stupid off-the-farm\npolice took away his driver's license, just\nbecause he sideswiped a few Christmas\nshoppers in the parking lot at Southwyck\nMall, and asks you to borrow your parents'\nCutlass Sierra. Even though you don't start\ndriver's training 'til next semester, his voice\nis so confident and reassuring that you know\nit'll be a breeze to start driving tonight!\nFollowing Eric's advice, you quietly open the\ngarage door and push the car out of the\ndriveway and down the block before you start\nit, so as not to disturb your parents' slumber.\n\n12:00 Midnight\nIt's tough getting used to those power\nbrakes and you stall a bunch of times, but in\nno time you arrive at the 7-11 that Eric\nphoned you from. A perfect gentleman, he\noffers to take the wheel and asks you to hold\non to his beer (!) while he lights a cigarette\nwith one hand, turns up a tape of KISS's\nDestroyer with the other and steers with his\nknee. Eric sure is a great driver—and fun too!\n\nYour father never drives over soccer fields or\nmeticulously-tended Japanese shrubs! Eric\nalready has the night's entertainment all\nplanned, too. \"I'm up for sliders,\" he says,\n\"How much money you got?\"\n\n12:15 A.M.\nDenny's is open all night and also happens\nto be Eric's fave munching spot so you decide\nto stop there to eat. Eric orders a \"Brawny\nLad,\" a \"Lanky Franky,\" a heaping bowl of\nMaumee gumbo, an assortment of meat pies\nand half of the breakfast menu, while you\norder a Diet Coke and fries. What an appetite!\nHe finishes his meal before you even touch\nyour fries! \"You gonna finish those?\" he says\nwith a shy smile. \"I hate the french but I love\ntheir fries!\" As he licks your plate clean he\nmakes you giggle by pointing at different\npeople in the restaurant, pretending he knows\ntheir names, and making up little stories\nabout them. \"There's Photo Man Jr.\" he\nlaughs, pointing to a black-garbed, rodent-like\nindividual who's squirming in his seat like he\nhas to go to the bathroom. \"Nobody likes that\nguy. He's got a tattoo of Tattoo from Fantasy\nIsland, hair extensions for his sideburns, and\nhe went to drug re-hab for pot! He borrowed\nsomebody's van for a beer run and ended up\nliving in it!\" You can see why Eric is such a\ngood lyricist—his wit is so spontaneous! On\nyour way out, you're doubled over with\nlaughter as Eric nonchalantly tosses the bill\nto the next table and flicks his lit cigarette at\nthe head of a mohican'd dolt seated nearby.\n\"Christ!\" Eric mutters, \"What fucking year\ndoes that guy think it is, anyway?\"\n\n1:20 A.M.\n\"I'm all pumped up like a little Zeppelin,\"\nEric announces as he discreetly cuts one and\npeels out of the parking lot. It's past your\nbedtime, but the evening's fun is just\nbeginning because the car-lined street ahead\ncan only mean one-thing. \"Party!\" Eric shouts\nover a tape of \"AC/DC\" by Sweet, \"We're in\nthe house!\" When you arrive at the party you\nfind that it's filled with stuck-up people from\nyour school. Everyone recognizes Eric and\ngets out of his way, and the girls are all\nglaring enviously at you! Special K., Steve\n\"House Me\" Smith (the bass player) and\nrhythm guitarist Andy (who used to play with\nthe not-nice Necros) are already there—they've\npicked up someone's Honda Civic and left it\nlying in the street, and now they're egging the\ninside of the house and prank-calling Perth,\nAustralia. \"Get any face?\" Steve asks, leering\ngood-naturedly at you as he elbows Eric in the\nribs. You blush and Eric does a spit-take,\ninadvertently spraying beer all over the few\nremaining partiers. \"I wish they'd just move\naway!\" whines a drenched sissy on his way\nout.\n\n1:35 A.M.\nYour weeping father enters the party.\n\"Where is my little girl?\" he sobs, furious but\nhelpless in the face of the collective girth of\nGISS. Everyone is laughing at him and you\nare so embarrassed that you could just die! But\nEric is a true gentleman. \"There, there, little\nman\" he says, gently putting his arm around\nyour quivering father. \"Your daughter really\nhas some Waylon Jennings, but she's still\ngot her shirt on, so what's with the drama?\"\nAs your father whisks you out the door you\nturn just in time to see Eric wink and mouth\nthose magic words: I'll call you.......",
+    "26": "[ad for babes in toyland - spanking machine, toadstool - the sun highway, agitpop - stick it!]\nnow available on lp cassette and cd- Babes in Toyland TTR89-183, Agitpop TTR89-152 or Toadstool TTR 89-185\n[twin tone records logo]\nTWIN/TONE RECORDS 2541 NICOLLET AVE. S. MINNEAPOLIS, MN 55404\nDISTRIBUTED IN THE US BY ROUGH TRADE INC. 611 BROADWAY, NEW YORK, NY 10012",
+    "27": "[ad for dwarves - blood guts & pussy lp/cassette, astro boy 7\" single]\nFor a free catalog write:\nSub Pop, PO Box 20645\nSeattle, WA 98102\nDistributed by Caroline and Sub Pop\n[sub pop logo]",
+    "28": "TAKE A SHOWER WITH\nJEFF\nLIVE ACTION PHOTOS OF JEFFREY\nBY GALLADIN NAUBER\n\nWRITTEN BY ROB MICHAELS\nINTERVIEW BY MIKE DANNER\n\nSave for the occasional shot in the arm\nfrom Willie Tyler and Lester (or maybe the\nManson chicks gone Kojak), that inscrutable\nquasi-theatrical mishmash called performance\nart has been in the sorriest of inspirational\nslumps ever since that Buddhist monk lit up\nthe streets of Saigon some 25 years ago.\nWhat could've become an unfettered forum for\ncatastrophic feats of mind/body fusion has\ninstead grown into the perhaps the nastiest\nbastion of \"Sprockets\"-istic carrot-waxing in\nall God's creation. On one hand, it's the\n\"artists,\" nothing but a bunch of stilted old\nmimes in clever new bottles and oversized\nsuits, touching each other's monkeys and\nspouting gibberific po-mo profundities as if\nthe world needed a vaudeville Baudrillard any\nmore than grandpa needs a boil on his ass. On\nthe other hand, it's the \"sickos,\" finger-\nflipping bozos of the \"Look ma, I'm naked\nAND I'm bleeding\" school, pimp-walking\nalong an \"edge\" that really hasn't moved for\nabout 20 years and lobbying for a plug in\nRe/Search harder than the guys in Dr. Hook\nwanted to make the cover of the Rolling\nStone. (Word up, Karen Finley: it's not like\nshowgirls in Bangkok and Tijuana haven't\nbeen stuffin' their clams fulla produce for the\nlast 100 years in exchange for little more than\na few plug nickels and an occasional kick in\nthe teeth.)\n\nBut buck up, beefy eyes, cause someone\nhas finally ridden in to save the day. No,\nFlavor Flav hasn't announced a clothes-\noptional solo tour (just keep praying for that\none). We're talking about Jeffrey, the Teena\nMarie of performance art: one part limburger,\ntwo parts balls, and three parts unbridled\nemotional mariah. A dancer/ singer/\ncomposer/ musician/ lip-sync artist who\noutshines any in the Monongahela River\nvalley, or for that matter, the rest of the\nworld.\n\nUnlike his above-maligned competitors,\nJeffrey isn't out to prove how smart, hip or\ntough he is—he's only out to express himself\nand to share that expression with his ever-\nwidening audience. There's no need for self-\naggrandizing nods to boneheaded froggie\ntheorists or big-housed, short-eyed scum (as if\nJ.W. Gacy's roadside clown pics oughta save\nhim from the king-sized lethal hypo he so\nrichly deserves)—Jeff's own experience as a\nvery single white male janitor in Indiana, PA\nprovides a rich and ample frame of reference\nfor his work. And unlike those who brandish\ntheir sexuality as a badge of rebellion,\nreducing their most sacred booty-centric\ndesires to the stuff of a grisly sideshow (like\nthe world needs a death-tripping Ron Jeremy\nany more than grandma needs to relive\nmenopause), Jeffry exudes a Venusian, let-\nyour-hair-hang-down eroticism that is as\nplayful and natural as the artist himself.\n\nSo in a Povich-like quest to get the inside\nscoop on the growing Jeffrey phenomenon\n(the list of recent Jeffrey converts includes\nKim Gordon of Sonic Youth, Lydia Lunch,\nand the guy who can stop a rotary fan with\nhis tongue ) MOTORBOOTY spent over two\nhours on the horn with the man himself,\ndoing all we could to immerse ourselves,\nGanges-style, in the purifying geyser of\nJeffdom.\n\nI GOTTA BE ME\nI enjoy my music very much and I write it\nand play it at home because I enjoy it. It\ncomes from very deep within but I don't want\nit to just stop at my living room; that's why\nI make tapes. The music I make reflects the\ntheology and values of Jeffrey. I would just\ncall it Jeffrey music. It doesn't have any\nspecific style. It has elements of jazz, movie\ntheme music, and ballads, but the vocals are\nstrictly Jeffrey—very unusual, very avant-\ngarde. Every few months I publish Jeffer,\nwhich is the Journal of Jeffrey Music. It lets\npeople know what's tops on the Jeffrey \"Top\n40,\" and keeps them up on new\ndevelopments, such as when I added rap songs\nlike \"Jeff Be Rappin\" to my repetoire. I sell\nmy tapes through mail order (Bring On The\nJeffer and Hey, It's Jeff are big favorites) and\nI also sell off the little towels that I use to\nwipe my sweat off after shows.\n\nSHINGA, BABY, SHINGA\nSome of my main dancing influences were\ndifferent strippers and go-go girls. When I was\ngoing to printing school in Philadelphia some\nof the guys would ask me to go to the bar. I\nwas under 21 at the time and they'd have to\nsneak me in to see the go-go dancers. They\nweren't nude but occasionally they'd slip a\npeek of their breasts as they danced to the\npopular music of the day, which was like\n1973. I'd also go to the Trap Door burlesque\ntheater when I was old enough to get in. I\nwent three times to see the strippers and that\ninfluenced me, because even though their\nmoves were kind of pretentious and a little\noverdone they had a certain comedy to them,\neven though they weren't trying to be\ncomical. I like to mimic things like that and\nexaggerate them. I liked their moves and their\nenergy and that's what inspired my dancing,\nnot the sexual part so much.\n\nWhen pressed, I guess I would agree that\nthere is some sexual aspect to my dancing,",
+    "29": "but that's because I feel freer around a coffee\nhouse-type of crowd and can just be me. It's\nstill mimicry but I feel sex is a part of life\ntoo, and given the rhythms of the music it's\npretty hard not to bump and grind, you know.\nBut I still wouldn't say that its a sexual turn-\non when I dance, just an emotional one.\n\nI'd say my favorite dancer would have to be\nthe fella who danced in that movie Fame. I\nthink his name is Leroy and that's where I got\nthe idea of slapping my rear end, because he\ndid something similar in the movie.\n\n\"I THREW GUMBY OUT THE WINDOW!\"\nWhen I was eight years old I listened to a\nTop 40 station in Philly and when I would\ncome home from school I would turn on my\nradio and listen to it. I enjoyed stuff like the\nOrlons, very good music then. Nothing like\nTop 40 today, which isn't very real or\nbelievable music. As a teenager, I was mostly\ninto soul music and funk, people like Barb\nMason, Doris Duke, and a group called the\nPoliticians who were a psychedelic funk\ngroup sort of like Funkadelic. I dislike a lot\nof the Top 40 music that they're playing\ntoday. I think it's terrible. I dislike Tone-Loc.\nI liked Madonna's older stuff from '83 but\nnow I think she's sounding very bland and\ncommercial, and I don't like her dancing. It's\ntoo suggestive. I think that Paula Abdul's\nstuff is very weak and watered-down and\ndoesn't have any spirit or funk to it. It's all\ndrum machines and doesn't sound real. I mean\ndrum machines are alright but there's a time\nto start using real drums again. I don't care for\nher dancing. I think it's openly suggestive in\nan exploitative way. I think it would be okay\nif she was just having fun or being comical\nbut otherwise it just doesn't seem to be in\ngood taste. I'm upset that a lot of newer soul\nmusic has sold out and that Aretha Franklin\nand Tina Turner have watered down their\nmusic into pop. I mean, it's a bit early for\nAnita Baker imitations, don't you think?\n\nMAKING THE SCENE\nI began by doing telethons in Indiana. I\nvolunteered for a Big Brothers/Big Sisters\ntelethon in 1979. At the time, all I did was\ndance, no singing, and I danced to a Latin\nsong and \"Respect\" by Aretha. I wasn't\nprepared for the fanfare that followed. That\nnight, the phones lit up and the viewers\nwanted me back on. I wasn't aware that I was\ngifted that way. Then, some time later, I\nthink was December 1987, I did a telethon\nfrom Indiana Mall. That set drew a lot of\nattention even though I still didn't sing; I was\ntoo scared to go forward that way at a\nshopping mall so I just did strictly dancing.\nBut in the December 1988 telethon at\nRegency Mall I sang the song \"Red Motor\nBike\" to a tape of an instrumental tune. It\nwent very well. People in the Montgomery\nWards remember seeing me on the televisions\nthere. There were also lip-sync contests at the\nmalls. The last one I entered was in\nSeptember 1989. I picked a song called\n\"Swami\" off of a compact disc called Pebbles,\na compilation of obscure, psychedelic '60s\ngarage bands. They told me that I should\n\nstick with something more acceptable or the\npeople might not even clap for me, but then I\ndecided to go with what was in my heart,\nwhat was right for me.\n\nHAVE YOU EVER BEEN\nEXPERIENCED?\nI tried marijuana a long time ago out of\ncuriosity in the late '70s. I never inhaled it\nproperly, the certain way you're supposed to\nhold it in, although I must have got a little in\nbecause I felt kind of giddy, a little high. But\nI don't think I did it right. Growing up as a\nteenager all I ever heard about was how great\nit was, what a great high it was, but at the\ntime I didn't want to bother with it. I didn't\nthink drugs were right.\n\n[photo of Jeffrey]\nJeffrey tries\n\nI have never taken LSD but I have done\nAllarest. It's an over-the-counter\nantihistamine that turns you into a vegetable.\nI never did it extensively, only when I had\nnasal congestion. Except for once. I was\nunemployed at the time and I figured a nice\nbuzz would be good for the afternoon. I still\nuse it when I have congestion and it does give\nme relief. Now they make a \"no-drowsiness\"\nformula but if I'm going to pay for medicine I\nmight as well get a side effect to go along\nwith it.\n\nCRUEL STORY OF YOUTH\nWhen I was younger I was very much\nturned off by religion. I had to go to Sunday\nSchool and I dreaded it. The kids were very\ncruel and they picked on me. I think it was\njust because I was different and they were very\nmainstream kids. I had a unique personality, I\nstood out. I didn't like baseball and the other\nthings that kids were expected to like. At the\ntime, I liked Archie comic books, going to\nanimal movies, collecting bottle caps, and\nmaking Sony reel-to-reel tape recordings of\nmy relatives when I visited Indiana. Although\nit was mostly recordings of talking, some of\nmy relatives would sing. They'd sing some\nold songs, especially my aunts. Actually, my\naunts were very into entertaining me. Maybe\nthat's where I got this talent from—maybe\nit's in my blood, inherited.\n\nBUST A PRAYER\nOne time a friend of mine convinced me to\naccompany him to a prayer meeting at the\nPentecostal Church. I thought it would be the\nsame as the Catholic prayer meetings with\npeople sitting around in a circle with someone\nplaying the guitar, but one Friday night I\nwalked in and heard a saxophone going with\ndrums and a banjo, and it was totally\nunexpected. I was overwhelmed. I thought I'd\njust hear folk music but it sounded more like\na nightclub band. So I started going to the\nservices at the Pentecostal Church and I was\ngetting closer to God, mostly by moving my\nbody and getting down with the music. But I\nstill didn't accept Jesus as my personal savior\nbecause I was raised Jewish and if figured if He\nwas really the Messiah, then why didn't the\nJews believe in him? I couldn't believe in\nsomething that wasn't really true, I had to be\nsure. But I kept getting closer to God and\nknew that God was real and that He could give\nme answers. Then, around April, 1976, a\npragmatic move led me to accept Christ as\nmy savior: instead of waiting for an\nunknown Messiah to come along, I thought\nwhy not enjoy the one that was already here?\nIt was really just pragmatism. I asked Jesus to\nforgive me for every sin I could think of. I\ndidn't have the correct teaching, all I had to do\nwas just place my trust in him. It wasn't\nhard.\n\nWhat were those sins? Well, when I was a\nlittle boy and went to summer camp me and\nthe kids in the carpool used to pick on this\nother boy. There was also one girl we all used\nto pick on. I think it was because we asked\nthem to sing a song and they wouldn't or they\ndid it reluctantly, so I said \"Let's pick on\nthem, they wouldn't sing when we asked\nthem to.\" So yes, I initiated it and I'm very\nashamed of that. It's one of the worst sins\nI've committed. It wasn't right for me to pick\non him. I guess I felt they were being kind of\nstand-offish by not wanting to sing. Maybe\nthat's why I picked on so bad later—you\nreap what you sow.\n\nIT'S A NEW WORLD OF\nREFRESHMENT\nThe reason I've written so many songs\nabout showers (\"Take A Shower With Jeff,\"\n\"Showerhead,\" \"Soul Shower,\" \"Won't You\nCome Into The Shower With Me,\" \"I Found\nA Girl In My Shower Stall,\" \"Don't You\nWant To Shower With Jeff,\" \"Won't You\nCome Into The Shower With Me,\" and\n\"Gumby'S In The Shower Stall,\" to name but\na few—ed) is that I had a shower installed in\nmy living room, and that's what I see\nshenever I sit down at my keyboards to make\nJeffrey music. These songs use that very\nsensual, cleansing shower imagery to lure\npeople in, because they think they're going to\nbe songs about sex. But I don't go any\nfurther. I only sing about hugs and kisses.\nSomeday I'd like to make a shower video,\nfeaturing simply me and your shower. \n\nJEFFERY\nPO BOX 301\nINDIANA, PA 15701",
+    "30": "HEROES, HOMEBOYS+HASBEENS:\nSECRET HISTORY OF\n[drawing of a saw blade with a cone and instruments]\nDETROIT\nRock"
+   }
+  },
+  "5": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "This is an independent music fanzine focusing on the history of Detroit rock."
+   },
+   "topics": [
+    "Music & Punk",
+    "Personal & Diary"
+   ],
+   "vibes": [
+    "gritty",
+    "defiant",
+    "nostalgic"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "Motorbooty",
+    "city": "",
+    "country": "",
+    "year": "1990",
+    "evidence": [
+     "metadata: year: 1990",
+     "page 36: MOTORBOOTY Dis-Minister-to-be Rob Michaels"
+    ]
+   },
+   "facts": [
+    "page 31: Article 'An Overview' written by Mike Rubin and Rob Michaels.",
+    "page 32: Interview/quotes from Rob Tyner of the MC5 from 1990.",
+    "page 32: Michael Davis was the bassist in the MC5.",
+    "page 34: Ted Nugent packed up and left the MC5 in April 1970.",
+    "page 36: Rob Michaels traded his Get The Knack cassette for Thai stick in 1979."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": "None"
+   },
+   "texts": {
+    "31": "AN OVERVIEW BY MIKE RUBIN AND ROB MICHAELS\n\n[photo of a group of people tangled in a pile on a bed]\n\nDecember 1981. The Rolling Stones Interminable American Tour hits the Pontiac Silverdome, Pontiac, Michigan. After opening act Iggy Pop, né Iggy Stooge from nearby Ypsilanti, MI, is savagely booed off stage after only two-and-a-half songs, Master of Ceremonies/Head of Clean-Up Committee Bobo Brazil takes the microphone and begins reading off a list of items thrown onstage during Mr. Pop's abbreviated and fishnet-stockinged performance: 24 empty bottles of Boone's Farm Apple Wine, 36 unbreakable pocket combs, 62 pairs of men and women's underpants, 4 pairs of Sans-a-belt® slacks, 3 tire irons, 21 aluminum folding chairs, 34 automobile hubcaps (26 from General Motors cars), assorted coins amounting to $73.18, various fragments of an estimated 250 hot dogs, 1 rainbow afro wig, 1 bowling ball, 2 dummy grenades, 186 bottles of Faygo Red Pop...\n\nMore than any other image, the symbol of Iggy Pop being ejected from the stage by his hometown audience at his largest-ever show sums up the schizophrenic state of Michigan music in a nutshell. The idea of showering the figure most responsible (along with Berry Gordy, of course) for putting the area on the regional rock and roll map with garbage instead of accolades might seem more than a tad bit preposterous, but such an action is only in keeping with the bizarre set of paradoxes and hypocrisies that comprise and define that sociocultural entity called Detroit. Why not bombard the foremost progenitor of the post-Motown, post-apocalyptic hard rock sound with assorted household trash and suburban refuse? Certainly it makes as much sense as the local entertainment media spending scads of time, dirt, and money crowing about its storied musical heritage yet remaining steadfastly amesniac about the actual identity of those ancestors, or the aging, expanding, local late '60s warriors revelling in the supposed \"glory\" of the amplified accomplishments of their\n\nyouth, despite the anonymity and marginality of their existence, then and now. Why not peg the Ig in the noggin with a handful of pocket change; who the hell is he anyway? After all the hoopla and hyperbole, all the adjectives and ad campaigns, all the malapropism comparisons and malicious reappropriations, the burning question at hand still remains; exactly what is \"Detroit rock and roll?,\" and more to the point, does it still or did it ever exist?\n\nTo begin an examination of the secret history of Detroit rock and roll one must first look briefly at the city itself, since the music produced in the Motor City from the end of the '60s to the early '70s is, more than the music of almost any other area, tied intrinsically to the collective ethos of its host. Stubborn, tough, butt-ugly and sometimes violent, the nation's sixth largest city has from the mid-60s onward been predominantly black while the surrounding suburbs are overwhelmingly white, suggesting a powdered-doughnut-and-hole that, while not entirely correct, is a not-far-fetched metaphor for the Detroit shakedown/Motor City breakdown of the area's economic investment. Via the tentacular expressways the wealthy and upper-middle class took their homes and businesses and fled, leaving behind bisected working class neighborhoods and the shell of the once-thriving auto industry. Despite some progressive exceptions, no one would confuse Detroit for a cosmopolitan bohemia; simply put, it's a factory town, geared (pardon the pun) around (and primarily responsible for) the American obsession with the car, loyal to the union, decidedly Midwestern in its point of view, and for the most part, satisfied with the little cultural expression provided. It isn't heaven on Earth, but at the same time, it ain't hell.\n\nThe image of Detroit that reaches the living rooms and T.V. eyes across America, however, is not that of a wounded\n\nHIGH LIGHTS AND HIGH JINKS: A DETROIT ROCK CHRONOLOGY\n\n■ 1949: Transplanted Detroiter John Lee Hooker records \"Motor City Is Burning,\" a prime piece of pre-NWA street-beat reportage re: the 1943 Detroit riot.\n\n■ 1955: In the September of his career, Detroit-born Bill Halley finally scores a hit with \"Rock Around The Clock,\" briefly popularizing spit curls among listeners half his age and inadvertently providing the theme music for a bad 70s sitcom.\n\n■ 1964: Young Bob Seger lands a job at the Ford Motor Plant in Ypsilanti, MI. One long week later, Seger drops a Thunderbird carburetor assembly smack on his foot and never returns to the plant again. Upon losing a protracted workman's comp suit, Seger decides to make the best of his brief experience by mythologizing it in countless overwrought odes to \"life on the line.\"\n\n■ 8/65: A promising career is cut short when Steve Pawlukiewicz of Ann Arbor's original garage greats the Cogs is killed on a booby-trapped toilet in Vietnam. Four years later a thinly-veiled version of their show-stopping theme song \"I'm Gonna Be Your Cog,\" resurfaces in the repertoire of a better-remembered local group.\n\n■ 10/65: The Rationals' \"Gave My Love\"/\"Feelin' Lost\" is released on Jeep Holland's A-Square label. Although he's a nice guy, uncoordinated Rationals drummer \"Moose\" Meese is unable to play more than one drum in his kit at a time, so Iguanas percussionist Jim Osterberg is drafted to handle bass drum duties, his first-ever recorded appearance.\n\n■ 7/67: Trapped on the Wayne State campus as riots rage through the city,",
+    "32": "[stylized logo: MC5]\n\npaper revolutionary John Sinclair fears that his dream to become the first hippie president may end up with his premature death. Slapping on a dollop of shoe polish to fashion a crude Aretha Franklin disguise, the minstralized Sinclair flees on foot to Ann Arbor.\n\n■ 10/67: Ersatz bluesmen Cream plod through a show at the Grande Ballroom, guitarist Fred Smith of more-popular opening act the MC5 gives Cream bassist Jack Bruce a less-than-favorable mid-set critique, so incensing the sanctimonious Englishman that he stops immediately and gives up sex altogether.\n\n■ 5/68: Beach Boy Dennis Wilson, eco-pimp Charles \"Chazz\" Manson (a.k.a. Jesus Christ, a.k.a. the God of Fuck, a.k.a. Buddha Sattva) and a few of his prizest hubba-hubba concubinettes (\"Dreamboat Annie\" Wilson) roll through Motortown promoting the Beach Boys' cover of Chuck's \"Cease to Resist\" (formerly \"Cease to Exist\"). After washing down some hash croissants with a few glasses of Mr. Naturalized Hawaiian punch, the easy-going crew joins the MC5 onstage at the Edgewater Park band shell for a spirited rendition of I Wanna Be Your Dog,\" initiating the unfortunate trend of celebrity jamming on said tune. Back at the White Panther house, the\n\n[photo of a person looking down]\nFrom Solution to problem:\nTyner, 1990\n\nThe MC5's Rob Tyner, owner of the most prosperous caucasoid afro since Bernie of \"Room 222,\" on the subject of Mao vs. meat money:\n\nWe weren't hippies—no fuckin' way! Hippies didn't work for a living and we were a working rock and roll band. We worked our asses off! We had constant problems with everybody—the police, the competition, the press—and the politics of the situation eventually got so crazy that we couldn't even get to the music anymore. Something horrible was always happening, like one time in Benton Harbor they passed an ordinance that basically said long-haired rock and roll bands from Detroit couldn't make lewd and lascivious below-the-equator movements onstage and get the girls going nuts, so we weren't allowed to move onstage. We had to sit in folding chairs like idiots, doing songs like \"I Want You Right Now.\" It was pretty ridiculous, but there was nothing we could do! Finally I got so frustrated that I just took my chair and smashed it, and then we went ahead and finished the show. They didn't arrest us that time, anyway. A lot of times promoters would try to take advantage of us, they'd write a clause into the contract stating that if we said any dirty words at all onstage they wouldn't have to pay us. A couple of times we'd play these shows in the middle of the state where they knew that in order to come off as being real to the crowd we would have to say \"Motherfucker,\" but then they wouldn't have to pay us! Then we started finding ways to get around it. We'd play a Catholic high school and say \"Kick out the jams, Mother Superior!\"\n\nThere was a big split between us and the revolution people and Sinclair, 'cause Sinclair's politics were just out to lunch. He had so many self-inflicted problems with the law, and it just got so expensive and crazy that we either had to dump him or go under. The revolution people always said that we were supposed to be living a communal/socialist/communist thing, but we never believed in that because we had to do the work. We were the people out there getting our heads busted onstage, and it wasn't really a political thing for us. It was more of a job. Then we had to talk about all this bullshit rhetoric communist politics and we've seen what's happened to communism. It just doesn't work, lets face it. It ain't ever gonna work.\n\nThere was always this thing about romantic adventurism. The brave fighter for truth and justice against the evil machine and all that shit, standing up and waving Mao's red book, spouting all this fucking rhetoric, taking on the stance of this great big hero, when actually the guy's a college student. When the shit came down the regular people would get their asses beat this guy would turn around and say, \"This is good because the people are being educated to the political situation.\" That's insane! We played at the Belle Isle Love-In riot and the '68 riots in Chicago and I saw what happens when you get into it with the cops. People weren't being educated, they were getting their heads beat in! I couldn't see the sense to it. And when the cops started beating people, the romantic adventurers somehow weren't there anymore. I think that, politically speaking, all of that revolutionary jazz from the old days was mostly bullshit. Sinclair was running the publicity machine at that time and he was trying to look macho to all the others in the underground movement. I'm not trying to discredit the ideals of it, the ideals of it are one thing but the reality of it is another. Okay, so we lived in a commune where everything was supposed to be equally shared by everybody. The band was out on the road kicking ass to make money to support the lifestyle of these hippies. Then you'd come home, and some bare-breasted broad would walk in with the red book spouting Mao's rhetoric, telling you how you should not be so materialistic, and give up the money. Well that didn't last too long, to tell you the truth. We did the work and didn't see the benefits from it. Our money was mis-managed and mis-spent and the management philosophy was just around the bend.\n\nMr. Michael Davis, bassist in the band that led a fervent campaign against underwear and pioneered that inter-gender salute, the \"titshake,\" on the subject of \"revolution\":\n\nWe were the White Panthers! We admired the Black Panthers for their stance. Like them we set up a ten-point program, but it was conceived with a sense of humor. They were out there marching in platoons, they were practicing for something. We were sitting around the dining room table getting really high, and just cracking up. It",
+    "33": "[photo of people on a bed with labels pointing to Dennis Thompson, Michael Davis, Fred Smith]\n\nPHOTO: EMIL BACILLA\n\nRob Tyner: \"Listen, when it comes to carousing, the MC5's entire career doesn't amount to one week-end for Motley Crue.\"\n\nwas kind of like a brotherhood, there was a serious underlying thing, but since it was conceived with a sense of humor I always thought it worked. As long as you were laughing, and everyone was having a good time, everything you were saying was true. Kids just ate it up and it seemed like there was nothing that could stop it. It wasn't until the whole thing became confrontational that it lost its power.\n\nThere was always a big sex scene with us. The White Panthers were the party of dope, rock and roll, and fucking in the streets—but mostly fucking in the streets! That was our crusade—the act. The act was more important than the person you did it with 'cause it represented freedom. Our van was like a rolling fucking mattress. And of course we used \"free love\" as a pickup line. It was like if you wouldn't do anything you were being counter-revolutionary!\n\nFucking was like playing music. In fact, I still look at music like a sex act. The best part of the MC5 was the music, all the talking and shit was part of the party, but when we played, that was revolution. We did more for the revolution in getting arrested for saying \"Motherfucker\" on stage than anybody did throwing dynamite. Kids could relate. When we'd get taken away, they'd be yelling \"Bullshit!\" at the cops, but when it got to the point of blowing up\n\nC.I.A. offices, they were like, \"I don't know about this revolution stuff....\" It wasn't funny anymore.\n\nThere was a lot of pressure on us from all different sides of the population of underground people. There were a lot of facets to it, people into politics, nature, drugs, music. When the whole thing was just, \"the movement,\" it was cool, but when it was separated into factions—like you talked about \"the Weathermen\" or \"the Eastside Motherfuckers\" or \"the Hogfarmers\"—it lost the energy. It became these people and those people. Somewhere in there we got crucified, we got offered up.\n\nWe played a show at the Fillmore East, where Bill Graham had this open dialogue with the Eastside Motherfuckers, who pressured him into letting all the people in for free. Street gangs showed up with knives and bike chains and it turned into a riot, but the worst part was it when the record company sent a limo down to pick us up. We had no other way of getting around New York! So the screaming mob sees the \"revolutionaries\" getting into the limo and starts throwing \"Kick Out The Jams\" singles and yelling, \"You get in those limos and you're dead!\" Suddenly we were the enemy, we didn't stand for what we said we stood for. After that, I don't think we ever felt good about anything we did.\n\n[drawing of a white panther]\n\nFive finds the visiting California Girls to be anything but counter-revolutionary.\n\n■ 6/68: Blue Cheer, the only Bay Area rock band worthy of not being earthquake victims, bring their royal loudness into the Motor City to share a satanically swank triple bill at the Grande Ballroom with the Stooges and the MC5. High school senior Roger Miller (future Mission of Burma guitarist/eventual nobody) sneaks his dad's Super 8mm equipment in and catches the whole show for posterity. The resulting footage still airs periodically throughout the metro area on local access cable.\n\n■ 11/68: White Panther Minister and",
+    "34": "[photo of Iggy Pop on stage]\nPHOTO COURTESY OF MR. KEVIN PLAMONDON\n\nIggy In 1970\n\nall-around good guy Pun Plamondon goes underground after allegedly blowing up the C.I.A. Recruiting Office in Ann Arbor. An ardent environmentalist as well as a peoples' hero, Plamondon is apprehended two years later after being stopped for throwing an empty beer can out the window of his van.\n\n■ 4/70: After an intolerable six months of living with the MC5, Ted Nugent packs up his loin cloths, cross bows, and meat tenderizer and heads for the hills. Says the Nuge \"I couldn't stand their hippie ways and filthy habits. I was always cleaning up after everybody!\"\n\n■ 7/70: After \"poet\" Jim Morrison fails to get out alive, Iggy Stooge is sought as a replacement singer/media event for the Doors, but Elektra execs abort the plan after witnessing the Ig deep-throat a mic and circumcise himself with a broken bottle of Strohs.\n\n■ 6/72: Motown records (the unwitting parent of a generation of mawkishly nostalgic, middle-aged Big Chillers to-be) closes shop on Woodward Avenue and heads west to Los Angeles.\n\n■ 11/72: P-Funk's relations with the Process Church of the Final Judgement take a sharp turn for the worse when queen bee Mary Ann \"Hectate\" DeGrimston catches the Thang in Cleveland and asks aspiring \"Brother\" George Clinton (the first black man she's spoken to since breaking off her engagement with Sugar Ray Robinson) \"What is this 'funk' you speak of, I fear it may be anti-\"Christ\" (an alias of Mary's hubby Bob). Refusing to give up the funk, George soon jumps the \"Joyful Process\" ship.\n\n■ 10/73: Bright-eyed and bushy-tailed on a near-lethal mixture of Vernors and Mr. Clean, Creem Magazine co-editor Lester Bangs streaks across the infield during a heated Tigers-A's playoff game. While spending the night in the Wayne County Jail, Bangs borrows a cellmate's well-worn copy of William Burroughs' nonsense epic The Soft Machine,\n\nmetropolis trying to recover its dignity, but rather an overwhelmingly negative vision of urban violence run amok, a sort of Hobbesian Disneyland of arrestable offenses. Somewhere in the mid-70s Detroit ceased being known as \"Hitsville, U.S.A.\" and started to be referred to as \"Murder City, U.S.A.,\" a tag the city has yet to shake (eventhough Washington D.C. is the new Number One with a bullet.) Ask anyone who isn't from the area what they know about Detroit, and chances are they'll quickly bring up the police car that devoted fans flipped over and torched outside Tiger Stadium after the victorious 1984 World Series. Certainly the city's perpetual p.r. pratfalls (Mayor Coleman Young's hilariously indisputable paternity stink, the annual Devil's Night wienie roast, the erecting of an enormous and symbolically-clumsy black fist in the middle of a downtown boulevard to honor legendary fighter Joe Louis, the post-Pistons b-ball bacchanal that had more to do with Revelations than it did with Isaih, the New York Times Magazine 7/29/90 cover story boldly proclaiming \"The Tragedy Of Detroit,\" etc., etc.) have not helped much either, giving Detroit a media black eye the likes of which only local boxer Thomas Hearns seemed capable of delivering. (Even the mighty Hearns is vulnerable to this Motown Murphy's Law; if \"the Hitman's\" brother was really intent on accidentally blowing his girlfriend's head off, he might indeed have picked a less publicity-conscious moment than on the eve of the boxer's long-awaited rematch with Sugar Ray Leonard).\n\nA similar dilemma of image over-shadowing actuality has plagued the Motor City's musical ventures of the last two decades. In the latter part of the '60s, around the same time the racial tension in the city was boiling towards riot temperatures, underskilled suburban burnouts, following the time-honored tradition of white musicians imitating mo' better black ones, plugged in their amps and created a crass and messy mixture of\n\nMotown's rhythmic heart beat and John Coltrane's holy wail, adding deafening distortion via the pre-pinball Who to arrive at an unprecedentedly-brutal riff rock. In the beginning, it was just a sound: big thick guitars, fast power chords, an ample amount of feedback, and more than enough wah-wah to rearrange the genetic makeup of any healthy listener. Unlike the similarly straightforward, no-frills thud that followed it, however, this music grooved, it swung—not merely heavy metal, but something much funkier; noise, maybe, but noise raised to the level of art. Henceforth, music of such aggressive and oppressive volume, intensity, and attitude became synonymous with the Detroit area, and by all rights, the city can lay claim as the source of pop music's hard rock tributary. But somewhere along the way, somebody forgot to acknowledge the originators of this \"Detroit rock and roll,\" and the accurate identities of its pioneers and primary practitioners have been clouded and obscured. To enter into Detroit radio airspace is to discover that \"Detroit rock\" means not the MC5 and the Stooges, but Bob Seger and Mitch Ryder; that the\n\n[photo of Old Bob Seger]\n\nOld Bob Seger.\n\npinnacle of live energy captured on vinyl isn't Kick Out The Jams but Live Bullet ; and that the quintessential statement of rock music's power and capabilities isn't Fun House but Night Moves. Abused, ignored, and forgotten, Detroit's true musical overlords have been forced underground, desperately gasping for the air and press coverage heaped upon their mainstream cousins, with both camps fighting spike and vein for the rights to tattoo the proper credentials on their spindly arms, bandying about the term \"Detroit rock\" like a tennis ball until it has been totally emptied of meaning.\n\nTo get at the source of the problem, one must lay a good deal of the blame squarely on the sagging shoulders of local radio. To be sure, the ignorance of FM radio stations is a moot point; certainly this kind of willful blandness exists all over this great and tasteless land. No doubt that when Cleveland airmen talk their brand of local rock, they don't mean Pere Ubu or the",
+    "35": "[photo of Mitch Ryder]\nMitch Ryder.\n\n[photo of Mrs. Fred Smith of St. Clair Shores, MI, models an ultra-attractive cardboard barbecue apron.]\n\nMrs. Fred Smith of St. Clair Shores, MI, models an ultra-attractive cardboard barbecue apron.\n\ndoing their duty to \"support local rock and roll.\" By actively honing the narrowest possible definition of that term (read: \"white\"), Motortown air-jockeys completely nixed homegrown cataclysmic skullfucks like \"Papa Was A Rolling Stone,\" \"Superstition\" (though Stevie Ray Vaughn's virtually identical cover suffered from no shortage of air time), \"Higher Ground,\" and the entire Parliament-Funkadelic catalogue from their playlists and set the stage for what had to be the nation's most virulent anti-disco backlash: Detroit Rockers Engaged in the Abolition of Disco, commonly known as D.R.E.A.D.\n\nNow it's pretty easy to see why music like disco, which despite its many and manifest flaws was indeed intended to evoke a physical reaction beyond reloading the one-hit pipe, would intimidate the mid-dial titans of complacency. But when combined with a dose of old-fashioned nellie-phobia, the almost-debilitating fear this music inspired in these people was downright embarrassing: the programming powers-that-be mobilized the mass issuance of Visa-style D.R.E.A.D. cards that allowed concerned Detroit rockers to get 10% discounts on midnight Molly Hatchet laser shows and the latest Head East or Journey albums (the early stuff, before they \"sold out\"). It's obvious that if rock wasn't\n\n[drawing of a face]\n\nalready dead, disco wouldn't have posed such a threat. Let's face it: there's something mighty desperate about having to force-feed the forthysomething Bob Seger's marzipan elegies to-life-on-the-road and fast-fleeting-youth down the ears, noses, and throats of a helpless public (I for one have the verbatim lyrics to no less than 25 Seger gems stamped indelibly on the creases and folds of my gray matter, and it ain't because I slap a copy of Stranger In Town on the platter when company is over.)\n\nWhile the television media concerns itself with focusing on the violence and ugliness of the city, local radio is obsessed with creating a lily-white, antiseptic image, not unlike a rock version of Leave It To Beaver. It's possible (and damn right probable) for an R'n'R consumer to grow from adolescence through to obsolescence without ever hearing a snatch of the Stooges or the Five. Tuning into the FM in the very early a.m. might provide the rare and unexpected discovery of hearing a particularly enlightened d.j. pay late-night\n\nstumbles across the term \"heavy metal kids,\" and soon begins applying it to glitter acts like Mott The Hoople. Later, in an east side restroom, Bangs shares a nutmeg-laced El Producto with Brownsville Station brain trustee Cub Koda, who illustrates the proper (and later widely accepted) definition of \"heavy metal\" by puffing and slapping out an embryonic, human beat-box version of \"Smoking In The Boys' Room\" on his thighs, lips, and forehead.\n\n■ 12/73: God officially approves the\n\nPagans or the Electric Eels; surely Michael Stanley, not John Morton or Crocus Behemoth, sports the equivalent of Seger's rock tsar crown. The operative difference, however, is that in Detroit the local media really, truly believe that Seger, Ryder, et al comprise a meaningful thing called \"Detroit rock and roll\" without the contributions of the Stooges or the Five. Upon the demise of freeform FM formats in favor of corporate memo'd playlists, Detroit radio began to wallow in the boulder-rumped exhortations to boogie of a guy like Ryder and has since continued in the most logical direction, embracing sensationally mediocre/ nationally obscure dullards like the Rockets (who no doubt intended to repay their benefactors with their chestnut \"Turn Up The Radio (I Need A Quick Reaction)\") and the Look (\"We're gonna rahck/how 'bout you-ooh/Don't you sit on your ahss/and don't you be no foo-ooh\"), all in the name of",
+    "36": "Mothership when three beams of solid light strike the fuchsia Mercury Cougar that George C. and Bootsy are driving from Toronto to Detroit.\n\n■ 3/74: Midway through a particularly haywire Stooges gig, Iggy targets constipated Creem co-editor Dave Marsh for a non-consensual golden shampoo and shower. Unable to repair his split ends, the terminally humorless Marsh leaves Detroit in a huff, taking his rigid and cranky baggage to the Big Apple, where he takes over Rolling Stone and dedicates himself to the slavish worship of Bruce Springsteen and the bitter defamation of punk rock.\n\n■ 2/76: Still freaked-out from Suzi \"Oh my God/no time to turn\" Quatro's tipsified on-through-the-off-ramp Bobby Unser imitations, Paul Stanley pens \"Detroit Rock City.\"\n\n■ 4/76: In one last show of post-commune togetherness, overly drug-friendly ex-MC5 van mates Wayne Kramer and Michael Davis wind up in the same federal prison in Lexington, KY.\n\n■ 4/77: Casablanca releases KISS ALIVE!, two LPs worth of everybody's favorite lunchbox heros tearing the roof off of Detroit's Cobo Arena. On the album's back cover, 16-year-old future Meatman Tesco Vee (the blonde guy on the left sans raised fist) proudly displays his felt-tip homage to Gene, Paul, Peter, and Ace.\n\n■ 5/77: Loath to sully the illustrious musical legacy of Grand Funk Railroad, Mark Farner takes a cue from Kansas, Boston and Chicago and names his new rock band after his lovely home town, Flint.\n\n■ 10/78: Fate plays a joker as U of M dance student Madonna Louise Ciccone emerges from behind the counter at Miller's Ice Cream and discovers 11-year-old future MOTORBOOTY softball team member Matt O'Brien barricaded in the crapper, hidden behind a heavy cloud of cheeb smoke. Flustered and offended, the diligent scoop maiden boots him from the parlour and their futures are forever intertwined\n\n■ 11/78: A buzzed and punchy Jad Fair slithers into State Discount and tries to stuff a \"Oh How I Hate Ohio State\" sweatshirt into the neo-Hopi bookbag he bought at the last Dead show, but is caught in the act. After spending a busy night in the city housegow, Jad (who at this point was \"luvin' for a livin'\") never quite regains his magic touch with the ladies, although his new-found loneliness soon proves itself to be rich subject matter for 1/2 Japanese song lyrics.\n\n■ 1979: MOTORBOOTY Dis-Minister-to-be Rob Michaels trades his birthday cassette of Get The Knack for a couple pinpoints of Thai stick, disavowing any regional loyalty to number one Knack man and Oak Park, MI native Doug Fieger.\n\n■ 1980: Remorseful progenitors of the\n\nlip service to the Ig, but the requisite spin of \"Fivie Foot One\" speaks volumes about the reference point they're coming from. Iggy Pop might/might not be God and the Stooges might/might not be godhead; the problem is, if you lived in Detroit, you wouldn't know it either way. The methodical process of marginalization is so utter and complete as to remove most traces of these performers' very existence, and as the mainstream and underground are totally polarized, it's politically difficult/damn near impossible for one person to have feet in both camps. Thus, the situation of the Silverdome stoning is directly attributable to this cruel conundrum: anyone who would have attended the Rolling Stones concert would have had no idea who Iggy Pop was, and anyone who would have known who Iggy Pop was wouldn't have attended a Rolling Stones concert.\n\nNeedless to say, the print media hasn't done much to bridge this great divide; instead it's only helped to make Slow-Motown a city remarkably indifferent to its local music scene. As far as press support goes, \"Detroit Rock City\" is nothing but a KISS song. Obviously, Detroit is not a major media market like New York or Los Angeles, but beyond the perpetual problem of very few progressive performance spaces there is the added obstacle of no well-organized, well-respected alternative media. Taking all the above factors into account, it comes as no surprise that the mainstream dailies herald the middling and the banal, running music coverage that consists wholly of \"in-depth\" profiles of whoever happens to be so huge that you already know all about them from the supermarket checkout line, periodic Romantics status reports, and \"Accent\" or \"Lively Arts\" features on the old folks with their comeback attempts and detox sagas as they try to gain the recognition now for what they did 20 years and 60 pounds ago. These puff pieces glom any ink that younger musicians might aspire to receive, creating yet another insidious snowjob in the climate of ludicrous looking-back that keeps institutions like \"classic rock\" radio and the Stooges War Museum in business.\n\nAt the same time as most of the highly-paid experts are practicing blindness and deafness, there are those local \"scene enthusiast\" scribes for whom anything by the hometown folk is holy and sacred and not to be damned or described unflatter-\n\ningly. This attitude of, \"Yeah, it might not be so original, but come on, these guys are from Flat Rock, give 'em a break\" erodes whatever meager credibility their criticism might have and makes all their praise faint indeed. If something sucks, it sucks, regardless of whether it comes from Southfield or San Diego, Birmingham, England, or Birmingham, MI. Major offenders here are the all-scrub lineup for the Metro Times, long the city's lone \"alternative voice\" and a pretty whispery one at that: cold hard hacks like Kevin Knapp, Lex Kuhne, and Stewart Francke, to name the usual suspects, are spiritual stepchildren to the Detroit Free Press' Gary \"Rap is not music\" Graff, a beige and tepid writer whose love of mediocrity is rivalled only by his hostility to excitement. What binds these wags inexorably together is an utter inability to recognize anything of value, a failing that is so endemic, so pervasive, as to be positively pathological— always, always, they manage to find a way to overlook or omit the truly original, truly creative, truly underground bands and sounds that are being made, in favor of glowing notices for nth-generation pub rock drivel by musicians who only now have discovered safety pins. This lineage of ignorance stretches like a long thin noose from the end of the '60s to the dawn of the happily happening '80s hardcore movement with the (fortunately) Touch and Go-documented Necros, L7, and Negative Approach, on through to the (foolishly) unrecorded p-punk damage of Phobolex, Sleep, Urgent Action, and Tom Gemp. All of these bands, who proved at least that there was something vital and vulgar worth covering, wound up beached in their own back yards, caught between the mainstream's typically icy shoulder and a purported alternative that was no less dim or lazy.\n\nBut lest we wax too long-winded about this whole affair, it's worth remembering that all of this hereditary hubbub is on account of two, count 'em, two bands: the Stooges and the MC5. Forget bill-padders like the Up, the SRC, and the Rationals. Forget the empty-headed, fist-shaking, \"power to the people\" fatulence of folks like the Frost and Grand Funk Railroad, complete with all the sweat and facial hair of a band like the Five but with none of the aforementioned's worldbeating subatomic whomp. Disregard bandwagon-jumper Alice Cooper; he came from places wester and slicker for an Motor City overhaul, but only managed to change license plates. (And besides, Iggy never used Vampire Blood®.) Disqualify Parliament-Funkadelic on a technicality; although they were sometimes just as bottom- heavy as \"the Big Two,\" they took the rock thing to such bodacious afronautic extremes as to be off on their own multi-cultural mothership. Keep Ted Nugent because of \"Cat Scratch Fever\" and \"Stranglehold,\" but forget about the Amboy Dukes and his rest of his solo career (try to forget about the rest of his solo career). Add in the Sonic Rendezvous"
+   }
+  },
+  "6": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is an independently published comic and music fanzine about Detroit punk."
+   },
+   "topics": [
+    "Music & Punk",
+    "Art & Comics"
+   ],
+   "vibes": [
+    "gritty",
+    "funny",
+    "cynical"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "Motorbooty",
+    "city": "",
+    "country": "",
+    "year": "1990",
+    "evidence": [
+     "Metadata: Motorbooty 5 (1990)"
+    ]
+   },
+   "facts": [
+    "Page 37 mentions June, 1990 as the release of Iggy's latest vinyl stab and a homecoming in Royal Oak.",
+    "Page 37 mentions Lloyd Dangle as the creator in 1989."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "37": "[drawing: Yer Pretty Face Is Goin' to Hell, A Detroit Punkography, 1989 by Lloyd Dangle, P.H.D. of R'N'R!!!]",
+    "38": "[drawing: Hell, Hell, Hell, Hell!]",
+    "39": "Band and the early versions of Destroy All Monsters if you insist, but we're still basically talking spin-off bands here. In yet another example of image overshadowing reality, romantic fans thousands of miles outside the Metro area have created a cult of Detroit worship, concocting a mythological rock nirvana where there are free park concerts every day and hippies who don't stink, and inflating \"Detroit Rock\" into a sweeping and majestic term that refers to more than just the sound of two groups. Much to everyone's misfortune, many of these heavily-accented folks form bands and try to live this little fantasy, so that whenever your average late-coming and unimaginative fanzine \"writer\" starts dropping the D-word, one can be certain that he's just trying to say that x-band abjectly mimics the Stooges.\nBut perhaps the strangest thing about all this hoo-ha is how very little of either version of \"Detroit rock\" has had to do with Detroit's post-Pistols musical output. From the word go, the overwhelming majority of Detroit punk/new wave has ranked among the cheesiest yuk-rock ever to pollute the planet: nothing but skinny ties, skinnier sounds, and \"nuts-with-a-'z'\" shenanigans that make an evening of Who's The Boss? reruns look like a Las Vegas getaway with Superfly. Bands like the Mutants (their \"Piece O' Shit\" chronicled the life and times of a turd), the Boners (the lead singer's \"Flying Num\" imitations still strike a raw nerve), and Angry Red Planet (when seeing this otherwise-lively group, few could watch the bassist's mock-epileptic tongue-wagging Jim Nabors-isms without tossing all of last year's lunches) quickly turned Detroit into the Borscht Belt of the Rust Belt, fostering a \"Shecky-Green-with-a-funny-hat-and-a-farfisa-organ\"-type ethic that continues to this day. Try these recent superstars on for size: Elvis Hitler, Art Phag, Walk The Dogma, See Dick Run, Surreal Estate, and the Avant Gardeners, just to name a few (ba-dump-bump). This stuff almost makes San Francisco look happening by comparison. And of course, where would such an ethic be without an unholy host of bargain-basement Cramps knock-offs, guys like Snakeout, the 3-D Invisibles, and the Gories, who, after spending puberty reading nothing but Cracked and goofy monster comix, while away their adulthood balls-deep in other people's shopworn goo-goo-muck.\nEven the music that was momentarily worthwhile, and which by far owed the most to the Stooges and the Five—the testosteronic testiness of hardcore—never consciously acknowledged its debt. By the end of the '70s, the Stooges' primary living proxy, Destroy All Monsters, had regressed from being one of the great local originators to one of the first of the worst retreats. Rock, as played by the Stooges and the Five, had metamorphosed into \"Rock,\" complete with truckstop cliches and biker get-ups. Destroy All Monsters had come to symbolize everything that was wrong with the Michigan\n\"underground\" scene, a subterranean subgroup that hardly pierced the Earth's surface but was stone-hard set in all the wrong ways. In the eyes of local Ritalin-damaged, straight-edged chicken-chokers, the Monsters and co. were no more than Segers and Ryders who had failed to make it big, bathed in a drug-burned \"rock and roll mystique\" that had long become unconvincing. It wasn't until later, after hardcore's first generation had wised up to its limitations and left it behind to costumed clones/clowns, that the local \"Class of '82\" admitted their bloodties and began their current lionization of the \"dynamic duo,\" joining the world's legions of chuzzerai completists in an acquisitive obsession with these fabled two bands' accomplishments (the body of which continues to expand with each bootleg release of Fred Smith tuning an acoustic guitar into a tape recorder.)\nJune, 1990: Gamely heralding the release Iggy's latest vinyl stab at recapturing the decadence lost after Raw Power, Virgin Records executives bankroll a homecoming wingding in Royal Oak, a \"V.I.P. only\" affair for local rock luminaries and media hangers-on to rub elbows with the Wild One himself. Figuring that since they'd ignored him when he was great, there was no reason to start loving him now, the invitees keep to themselves, breathy rumors that the \"guest of honour\"s one-time collaborator, David Bowie, might soon grace the soirée with his regal presence. Suddenly, trumpets sound, a side door opens, a red carpet rolls forth, and Bowie sashays into the room. As everyone lines up to kiss Bowie's thin white ass, Mr. Pop quietly enjoys the munchies by his lonesomeness, the Rodney Dangerfield of rock among his own people, once again.\nSo there you have it. \"Detroit rock,\" initially an specific sound, then a confusing misnomer, has finally evolved into a velcro buzzword that ought to make any prudent consumer proceed avec caution. Detroit itself is still the same old bundle of contradictions that natives have gotten used to, which is to say that most Detroiters have come to accept what it is. The rest just move. ■",
+    "40": "[drawing: Sonic's Rendezvous Band at the Old Armory; I saw them play about forty times... Philadelphia and down in L.A. everybody's talkin' that cit-ti-ti-ti-ti-ti-ti-ti city slang! The good bands like Destroy All Monsters and the Cult Heros were always playing the Silver Bird or Second Chance, sometimes we'd drive down to the New Miami or even the Rainbow Ranch in East Lansing. Frostbite, Bourbon, Overexposure, Eye Balls Freeze. Cobo Hall - The Clash! Tix on sale 8am - Feb 11. \"Ticket outlets\" hadn't been invented yet, so a lot of times we'd have to camp out overnight for tickets - and the good shows always came in the dead of winter!!]",
+    "41": "[drawing: Okay you fucking assholes, this one's called \"Subway Johnny Train\". Thunders moved to Ann Arbor and put together a band with Wayne Kramer called \"Gang Wars\". Clunk. They played at the V.F.W. Hall a lot, but Johnny was a junkie and he'd nod off usually in the first set.... Great!! Six bucks to see Johnny Thunders fall off the stage again! V.F.W.]",
+    "42": "[drawing: Doncha worry honey if I been true - 'cuz I got a little girl back home, ya know and she's just like you! When David Johansen put out the album \"In style\" and played the Punch and Judy Theater in posh Grosse Point, Detroiters said he had sold out. We had no way of knowing that in ten years he would become a popular tee vee star called Buster Poindexter! I got sandwiched against a door jamb for 45 minutes at that show; Afterward I puked on the hedge of a Grosse Point mansion and drove an hour home. Ralph!!]"
+   }
+  },
+  "7": {
+   "language": "eng",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is an independently published rock and roll fanzine."
+   },
+   "topics": [
+    "Music & Punk",
+    "Art & Comics"
+   ],
+   "vibes": [
+    "gritty",
+    "nostalgic",
+    "funny"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "Motorbooty",
+    "city": "",
+    "country": "",
+    "year": "1990",
+    "evidence": [
+     "metadata: 'Motorbooty 5 (1990)'",
+     "metadata: 'year': '1990'"
+    ]
+   },
+   "facts": [
+    "Page 43 features an anecdote about Iggy Pop and a Seagram's bottle in Royal Oak.",
+    "Page 44 introduces the Stooges Wax Museum located at 1520 Hill Street, Ann Arbor, MI.",
+    "Page 46 features an interview with poster artist Gary Grimshaw by Toke.",
+    "Page 48 mentions the MC5 recording their first album at the Grande on Halloween in '68."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": "None"
+   },
+   "texts": {
+    "43": "[drawing of iggy pop screaming and holding a bottle] IGGY POP MADE IT ONTO THE 11 O'CLOCK NEWS ONCE WHEN SOMEBODY AT A GIG IN ROYAL OAK CHUCKED A SEAGRAM'S BOTTLE AT HIS HEAD. THE NEWS USED IT AS AN EXAMPLE OF THE CRUMBLING MORALITY OF DETROIT'S YOUTH. I WAS SO DRUNK I MISSED THAT SHOW ENTIRELY! I EVEN HAD TICKETS!! [drawing of text 'DAWG FOOD WOOF WOOF WOOF'] [drawing of a screaming rocker] IGGY LOOKED OLDER THAN RONALD REAGAN WHEN HE OPENED FOR THE STONES AT PONTIAC SILVERDOME IN 1980. THE WEENIE-ROCKER CROWD BOOED HIM OFF THE STAGE IN FIVE MINUTES; REAGAN BECAME PRESIDENT FOR THE NEXT TEN YEARS; AND THE REST IS ROCK'N ROLL HISTORY... END",
+    "44": "[photo with text: Peanut butter, cremains, and insanely rare records: Curator Woody 'Tim' Stahl and his Stooge Museum] [photo of Jim Osterberg, Pioneer High '65] HOT SPOTS THE STOOGES WAX MUSEUM [photo of a wax figure of Iggy Stooge] The amazingly life-like wax replica of Iggy Stooge is a big favorite among museum vistors. They also enjoy our conveniently-located gift shop and picturesque concession stand! 1520 HILL STREET ANN ARBOR, MI The next time you find yourself stranded in the nostalgic little never-never land of Ann Arbor, Michigan, with time on your hands and flowers in your hair, be sure to take in the 'mind-altering' sights and sounds of the 'World Famous' Stooges Wax Museum. Housed in a well-preserved clown-colored Victorian mansion that was once the headquarters of the White Panther Party, the museum towers majestically over an oak-lined street of Cleaveresque sorority houses, located just off the University of Michigan campus and only a stone's throw from the legendary 'Acid Row' of the '60s. Just follow the steady stream of visiting Frenchmen through the historic doors, where Museum Curator Woody \"Tim\" Stahl will collect the $10 suggested donation and lead you directly to the museum's souvenir shop. As you browse through the copious assortment of Stooges shot glasses and barbecue aprons, Scott Asheton-autographed drumstick fragments,",
+    "45": "and Iggy Stooge salt shakers (the salt pours out of the lacerations in his chest), Stahl will ask you confidentially in his Dexter drawl if you want to buy any \"ar-ab to burn\" (marijuana). Even though Ann Arbor's pot statutes are renowned for their leniency, something about the bouquet and vintage of his apparel will cue you that you should politely decline. Tell him instead that maybe you'll pick up the varnished driftwood wall clock emblazoned with a balls-out nude photo of Iggy that glows in the dark, on your way out. \"The Stooges, they were the tits, man,\" says the always-reverent Stahl, whose blurred face is circled in an over-enlarged photo (from the Stooges' September '68 Michigan Union Ballroom performance) which hangs prominently near the entrance to the \"Hall of Items.\" \"I must've seen them eleven, twelve....hell, twenty times,\" Stahl recalls fondly, \"Iggy even kicked me in the nuts once.\" Entering the hall itself you'll discover such priceless Stooges artifacts as the Hoover Upright that Iggy played at the Psychedelic Stooges' first show in 1967, Ron Asheton's exhaustive collection of Nazi knick-knacks, the jar of peanut butter Iggy spead all over himself at the 1970 Cincinnati Pop Festival, and a small shrine with the ashes of Dave Alexander, the Stooges' original bass player, who drank himself to death in 1975. In an adjoining room is a small screening area, where the many low-budget horror films in which Ron Asheton has appeared are run on a perpetual loop, and a listening booth, where you can choose from the museum's collection of over 250 bootlegs and foreign pressings of the same 23 Stooges songs that are available domestically. Of course, the highlight of the museum is the gallery of \"incredibly life-like\" wax replicas of all the band members, including such extraneous Stooges as Scott Thurston, Billy Cheatham, and James Williamson. Fortunately, the figures are labelled, as it's hard to tell exactly who's supposed to be who. \"I just got sick of people asking me what Joanne Whorley was doing in here,\" complains Stahl, \"I had to keep telling them 'That's Zeke Zettner! Zeke fucking Zettner!'\" After wandering agog through the exhibits, head out back to the \"picturesque\" concession area/snack bar that faces the rusting remains of the actual Airstream trailer home where Iggy was raised, and self-consciously order an \"I Wanna Be Your Chili Dog,\" some \"Real Cool Fries,\" and a frosted \"Shake Appeal\" from a bosomy matron with \"Rock Action\" tattooed on her ample forearm. While you're eating, you can check out one of the many visiting Australian Stooges tribute bands performing live re-creations of unidentifiable Stooges hits on a makeshift facsimile of the West Park band shell. As you leave unreluctantly, the balding Stahl offers an apology for the earnest-but-clueless youngsters on the stage, \"They're okay, but back in the Sixties, we all grew hair like that for real.\" The Stooges Wax Museum, 1520 Hill St., Ann Arbor, Michigan. Open noonish 'til whenever, every day but Tuesday and Friday and Monday.",
+    "46": "[drawing of Robert Grimshaw] [concert poster: MC5] Grimshaw's first art job, 1966. ANOTHER MOTORBOOTY INTERVIEW BY \"TOKE\" Although he'd never say so himself, Gary \"Speak Softly And Carry A .3mm Rapidograph\" Grimshaw's once-ubiquitous concert posters, handbills, and all-purpose revo-hippy propaganda made him the visual architect of the Detroit Sixties. Like many of his contemporaries, the young Grimshaw's midwestern mind was blown by the psychedelic poster art he saw while visiting pre-Summer of Love San Francisco, but upon returning home he quickly developed a tight, balanced style that was much more Hamtramck than it was Haight Street. A consummate pro and self-described \"team player,\" Grimshaw starred for legendary hash-era outfits like the MC5, the Grande Ballroom, and the White Panthers before they all folded and he found himself more Hamtramck-for-bush-leaguers like The Urbations and the declining Creem Magazine. But in due time, nostalgic/investment-minded ex-longhairs started making long green and all things Sixties became collectible, so much that so that Grimshaw's work has gained cash value as well as recognition. Grimshaw himself is now happily back at the old drawing board full-time, designing new poaters and dealing old ones as the art director of ArtRock, a wildly lucrative Frisco-by-way-of-Ann Arbor poster business (necessary plug). We spoke to Grimshaw in Ann Arbor's greasiest greasy spoon before he blew out of town. ■ You're from Detroit? ■ Yeah. Born in Detroit, lived there most of my life. I was living in Boston and San Francisco, New York, L.A. and Ann Arbor at different times, and I was in the service for two years, from 1964 to '66. ■ Right out of high school? ■ Pretty much. I worked for a year at Great Lakes Steel, then joined the Navy because I didn't want to get drafted. ■ If you volunteered your hitch was shorter? ■ Right. They were on a big recruiting drive for the air war in Viet Nam was escalating like crazy, but they hadn't started the ground war yet, so the Air Force and the Navy were just recruiting like mad. I never went to college. I learned the technical end of the art business from my uncle, who printed all the Grande Ballroom posters. He had a shop in Dearborn and I just learned it on the job. I was drawing all the time. There are a lot of artists and people into graphic arts and design in my family. When I was in high school my best friend was Rob Tyner, the lead singer of the MC5. He and I used to do T-shirts, just like Stanley Mouse. We didn't have air brushes so we'd draw them with permanent markers. He would draw them and I'd color them in. He actually did a lot more than I did. We sold some, gave some to friends. It wasn't a business, though. The first art job that I actually got paid for was the first Grande Ballroom poster, for the first Grande Ballroom show, which was with the MC5 in 1966. ■ So the MC5 went to your high school? ■ Yeah, I think they all went to Lincoln Park High, except for Michael Davis, the bass player. He came into the band later. The MC5 got together in 1963. They were",
+    "47": "[concert poster] [concert poster] [concert poster] in high school and they were basically a blues band. I worked a lot in high school and didn't do a lot of hanging out, but when I did I hung out with Rob. I was in the South China Sea on the USS Coral Sea aircraft carrier and were in the warzone for seven months. For the last part of my hitch the ship had to go into dry dock in San Francisco for repairs. The first day I had liberty the headlines in the Hearst papers were \"Peace March Today,\" because it was the day of the second big Berkeley peace march from the campus to Oakland. The first one had ended in a riot where the Hell's Angels were beating up the peaceniks while the Oakland police just stood around watching. After that Allen Ginsberg went over to the Hell's Angels and got them to participate in the next one. I got some civilian clothes, took a bus over to Berkeley, and just marched with the march. It was the first day I was back and it was fascinating. I was aware of the beat culture in the fifties, and I was aware of what the left/hip culture was like, but I'd never seen anything on such a mass scale. There were probably five or six thousand people in the march and the whole circus surrounding it. I went back to Detroit several times from 1966 to '70, but most of that time I lived in the Bay Area. ■ Were the psychedelic posters happening when you arrived in San Francisco? ■ Yes. I started going to the Fillmore and the Avalon. When I came in during the early spring of 1966 the posters were just starting to go. In the Fillmore and Avalon series they were up to number six or seven and you'd see them in all the buses. That's where I'd always see them. And if you walked around anywhere, a third of the storefronts had a poster in them. You went to the hip record stores and they'd have a stack of them on the counter and you'd just take what you wanted, right off the press. The same ones that are selling for twenty dollars apiece now. At that point I worked for an underground newspaper, The San Francisco Oracle, for thirteen issues or so. I got a lot of work in the Oracle, but I didn't do any concert posters. ■ What was the Oracle like? ■ It was a very creative place—a lot of people going in and out all the time. I always thought it was pretty disorganized myself, but I liked working there. I hadn't done newspaper work before that, but I did a lot of work on the Fifth Estate when I was in Detroit during the summer of '67. It was put together by Peter Werbe and Harvey Ovshinsky. They knew me as the Grande Ballroom artist, so I designed Grande ads for them and did some logos, but I didn't do layout. Peter Werbe handled most of that. I wasn't a full-time person there or anything like that. At the time I was more interested in the Grande Ballroom because I did the light show there every weekend. ■ What was the light show like? ■ It was very similar to the light show that they had at the Avalon and Fillmore. Liquid projections, slides, strobes. The liquid projections were done on a regular overhead projector like you see in schools, only with a real high-watt bulb. The glasses we used were actually watch glasses, like clock faces. They were curved and filled with colored liquid, and we'd float different sizes of them inside each other, with different colors inside each of the glasses. There were lots of slides, too. Leni Sinclair was the main photographer who worked on the light show, which was called \"Pisces Eyes.\"",
+    "48": "[concert poster] information I just started working on it and didn't stop until it was done. I'd take it to the printer and come home and crash. It was just panic. I didn't even have time to think about it, which is probably good because the first impulse about a design is usually right. It's just that they weren't executed as well as they could've been. I think I started out at about $25 for a poster design, and by '69 I eventually got up to about $75. $35 or $40 was the average payment for artwork. At that time the Avalon and Fillmore were paying between $200 and $300. The Grande budget was miniscule compared to that. Also, the Avalon and Fillmore would book far enough ahead that they could give the artists two or three weeks to work on the posters. So these were done under a lot more difficult circumstances. John started working with the MC5 more and more as their manager during the time I was involved with the Grande. The place where I had been living evolved into the MC5 house, and I moved out, because I preferred to have my own house. They moved to Ann Arbor and then I moved to Ann Arbor, and then I moved to Boston and later Berkeley, and was gone for 1968 and '69. During that time the MC5 and the White Panthers evolved in Ann Arbor and I wasn't part of the original inception of all that. But I was in constant contact with them over the phone and through letters and I did artwork for them and sent it to them. I was 'Minister Of Art In Exile.' So I was still connected to what was going on in Detroit, but I wasn't doing Grande stuff anymore. Carl Lundgren took over. The MC5 recorded their first album at the Grande on Halloween in '68. I did a design for the cover, but Elektra Records had their own art department and a full-time art director and all their album covers had the same look to them. The same guy who did the Doors covers did the MC5 cover. So they rejected my design on that basis and the MC5 didn't have it in their would get all the underground papers from all over the country. When you'd see them come in every day you'd realize what a big phenomenon it was. Some of them were great, like the East Village Other and the Chicago Seed, just really good papers. The L.A. Free Press and the Berkeley Barb were some of the more original ones, the founders of the whole concept. The Tribe was interesting because at the beginning it was composed of Berkeley Barb staffers who went on strike against Max, the owner. I think it was mainly a matter of political differences—they thought he was more reactionary and aligned with the hip merchants more than anything else. He wouldn't give up any editorial control, so they split. But he hired a whole new staff, so Berkeley had two underground newspapers. It probably could've supported three or four. I don't remember any actual circulation figures on the Tribe, but it was in the hundred thousand range. Hundreds and hundreds of people in the Bay Area depended on the underground press for a living. Papers would come in on Friday morning and there'd be a line of people to buy them, actually waiting for them. Then the staff would sell them on the street all weekend and make enough money to support themselves. Tourism is a big industry in the Bay Area. There are a lot of people on the street all the time, so they could really sell a lot of papers. No freeways. In Detroit if you want to get somebody's attention you have to buy radio time, so they can listen to it when they're driving in their car. ■ But that wasn't how the shows at the Grande were advertised. ■ No, Russ Gibb depended pretty much on the posters. But he had a network of high school students to help with distribution. He built this up so that when the cards came out they would just be distributed in a pyramid system and they'd go through all the high schools in Detroit. The students were pretty organized. They'd get a stack of cards, pass them out in school and then they'd get into the Grande free. ■ Was it mainly handbills instead of posters? ■ They started out doing both. But since posters are good in store fronts and since Plum Street was probably the only place where there was foot traffic, the posters weren't really functional. They did maybe a dozen posters and cards before they switched to cards only. The Grande stuff was all done in one day, tops. As soon as I got the"
+   }
+  },
+  "8": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "This is an independent music and counterculture fanzine."
+   },
+   "topics": [
+    "Art & Comics",
+    "Music & Punk"
+   ],
+   "vibes": [
+    "nostalgic",
+    "defiant",
+    "gritty"
+   ],
+   "origin": {
+    "publisher": "Motorbooty",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "1990",
+    "evidence": [
+     "metadata: 'Motorbooty 5 (1990)'",
+     "metadata: '1990'"
+    ]
+   },
+   "facts": [
+    "Gary Grimshaw worked on the underground newspaper the Berkeley Tribe and drew underground comics in San Francisco (page 49).",
+    "Gary Grimshaw served as art director for the Ann Arbor Blues and Jazz Festivals in 1972 and 1973 (page 50).",
+    "Gary Grimshaw designed the album cover for Iggy Pop's album Instinct (page 53)."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "49": "contract to have artistic control over their covers.\nI was mainly in Boston to study macrobiotics. I was macrobiotic all the time I was there and ate basically grains and vegetables, ate no meat or diary products, and I didn't use any drugs or smoke pot. Well, maybe a little. But macrobiotics was what I was there for. At the end of 1968, before the winter hit, I moved to California. We drove across the country in a van. I lived in Berkeley and San Francisco from late 1968 to early '70, working on the Tribe and doing underground comics. Carl Lundgren was out in San Francisco then, and he and I put out two issues of an underground comic, Tales From The Ozone, and I also contributed some panels to Slow Death. I never felt very comfortable doing comics because it's hard for me to work within a literary frame of reference. A comic is basically an illustrated story. I'd always get bogged down on the pictures and forget the story. I feel a lot more comfortable doing posters than I do comics.\nI went \"underground\" during that time because there was a warrant out for my arrest, for possession with intent to sell marijuana. I think that's what the charge was. Eventually I lined up a good lawyer and figured out what the case was and realized it was something we could beat. Then I came back and surrendered and went through the court proceedings. In 1968 the charge was a ten-year felony. I was basically facing the same charges that John Sinclair had been incarcerated for a couple years for, but by the time my case went to trial, the freedom rally had\n[Image: Poster design for the MC5's Kick Out The Jams featuring an American flag design with an eye graphic and the text MC5]\nReject sleeve art for the MC5's Kick Out The Jams\nhappened at Crisler Arena, and they changed the law—virtually the next day—from a ten-year felony to a six-month misdemeanor. The charge was in Traverse City and they immediately dropped it because it wasn't worth the trouble. So I had it dropped, but it did keep me away from Michigan for two years. During that time, there was so much going on that I figured I'd just get lost in the shuffle. But the FBI did show up at the Tribe office in Berkeley. At that time Pun Plamondon (Gun-totin' White Panther honcho accused of blowing up a recruiting station—ed) was on the ten most wanted list, charged for conspiracy to destroy government property. I think because they were looking for him they were also looking for me. I was in touch with David Sinclair, who was the head of the White Panthers and the John Sinclair Freedom Fund and the whole effort to get him out. So they coordinated my legal problems with his and I came back and worked full-time through all of '70 and most of '71 under David's direction, doing \"Free John Now\" stuff and posters for shows at Crisler and Eastern Michigan. John finally got out in October of '71.\n■ So your involvement with the White Panther Party was pretty heavy?\n■ Oh yeah, I was very sympathetic to it. At the time the war was really going to\n[Image: Photograph of Gary Grimshaw]\nPHOTO: IVOR DAVIDSON\nGary Grimshaw in 1968.\nthe roof, the anti-war movement was really heavy and it didn't seem like we could get anything done or changed through normal democratic channels. And it caused a lot of people to stop and think about having to get organized outside of the system. So that's the kind of attitude that was going around generally, and for me personally, especially when I got out to California, working on the Berkeley Tribe. People into radical politics related more to the Tribe than any other newspaper, and they were very sympathetic to what the White Panthers were doing in Ann Arbor. So the whole mood of everything escalated for me. As I said, I worked full-time for the White Panthers in Ann Arbor. Then the White Panthers evolved into a different kind of organization called the Rainbow People's Party. They started running food co-ops and forming coalitions with other organizations in Ann Arbor to run candidates for City Council and change the local laws. The White Panthers were frightening to people. That was one part of the reason why the name was changed and the general attitude of the people in the White Panther Party changed. They thought it was more effective to have a positive image. To put it in a time frame, now we're talking about late '71, '72, after John was released. John hooked up with Pete Andrews and did two Blues and",
+    "50": "[Image: John Sinclair Freedom Rally poster for Crisler Arena on Friday Dec 10, featuring speakers like Allen Ginsberg, Jerry Rubin, Bobby Seale, John Lennon & Yoko Ono, and others] \n[Image: Poster for Rock & Roll Conspiracy at Palladium Detroit on July 21] \n[Image: Poster for Free John Sinclair marijuana prohibition rally at Crisler Arena] \nThe chronically-incarcerated White Panthers provided Grimshaw with plenty of work.\nJazz Festivals in Ann Arbor in '72 and '73, so the Rainbow People's Party evolved into Rainbow Productions, because we had to organize a business in order to put on the shows. I was the art director of the Blues and Jazz Festivals and I worked full-time, doing all the advertising and press kits and things like that. A lot of the things that the Rainbow People's Party—and before that the White Panther Party—was doing, like publishing a newspaper and running food co-ops and things like that, were turned over to other people in Ann Arbor. Other people got involved, and once the organization was set up, they did it and we didn't have to do it. All the things we set out to do, we more or less accomplished, one by one.\nEventually, things progressed to a point where I was just burned out. It was just really intense all the time. By '74 the organization as a whole wasn't under the gun the way it had been. At that point\nNixon was having to give up the war and Coleman Young got elected Mayor of Detroit. The end of the war put a pin in the big balloon of the Sixties, because it was all pretty much organized around the anti-war movement. Politically, things were turning over really fast. Culturally too, in that the whole generational tension was dissipating because the young people who had pushed it to a head in the sixties were having their own families, and the older generation that had been lined up against them was softening its attitudes. All the tension went out of those situations, and everything changed. Everybody was basically just trying to keep their lives together. At that point I just wanted to get out of Ann Arbor because it was very claustrophobic to me. So in '74 I sort of cut my ties with John and the organization and moved to Detroit, which I always considered my hometown. Later, John moved to Detroit, and we've worked together several times\nsince then. In Detroit I free-lanced, did advertising graphics for Bamboo Productions, who did all the big shows at Cobo Hall, and did lay-up for Creem Magazine.\n■ Robert Williams once said that artists who did rock album covers or posters never got the kind of acclaim for their work that the musicians did.\n■ Well, flat-out I'm a commercial artist. In the music business. If you do make it, the scale of success is so huge that it just unbelievable how big you make it. With graphic arts and visual arts in general, you never get to that point. But although a visual artist's fame grows slowly, it's more secure. When you create a piece of work, the work's still there. It doesn't go away. In that way, being a musician is a lot tougher than being a visual artist, because in music you put out all this energy, and the minute you stop playing, it's gone. And to record it—to",
+    "51": "[Image: Grid of 6 music concert and art posters including Red Hot Chili Peppers, Iggy Pop, The Clash, The Damned, George Clinton, and others] \n[Image: Artrock original rock concert posters advertisement with contact info in San Francisco]",
+    "52": "[Image: Destroy Your Optic Nerves! advertisement for L'Imagerie Rock Graphics in Sherman Oaks, CA featuring underground art and posters]",
+    "53": "make an object out of it that you can hold in your hand—is enormously expensive. Most of what a musician does just dissipates into the air. Whereas everything I do—some of it will get lost or destroyed or something, but most of it still exists somewhere.\n■ Earlier you said the kids of the Sixties became the parents of the Seventies. Now they're nostalgic and they've got money to spend on things like old posters, which makes businesses like ArtRock possible.\n■ Right, and they remember seeing the posters. And they say \"I used to have one of those, I got it down at the record store, or a friend brought it back from San Francisco. Where is it?\" And they go digging around and they realize it got lost or folded up or something, and they see an ad in Rolling Stone that they can get fresh copies. Originals, not reprints. Just like the one they had. There have been other companies that have had these posters available, but they just didn't market them well. It's not really nostalgia, because nostalgia's kind of a dirty word in some people's minds. Both the artwork and the music from that period were very good. When young people today hear it, they like it. It rings a bell. They recognize what an exciting period of time it was and they probably wish that something like that was going on today. Plus young people are like a minority today. Population-wise, they don't have the impact that they did then. There was a bulge in population and the sheer numbers were huge. Now the numbers are very small and young people just don't have any power anymore. Life can be very dull and dismal for a young person growing up today. I'm glad I'm not growing up today, I had more fun then!\nThe past doesn't go away, it's still there. It exists in everybody's mind and in artifacts. The present is just an accumulation of all the past, so it's not gone, it's still here.\n■ Do you see what happened to the psychedelic posters happening with punk flyers and art, seeing that the quality of the punk stuff isn't as high?\n■ Well it couldn't be. As I said, there was a whole change in the economic situation. There was a lot of money floating around in 1966. Everybody was rich. You didn't worry about paying rent or anything. If you wanted to do a three-color poster, you could probably get one printed real cheap. The promoters and the bands could afford to do colorful, extravagant things. When it got to the late '70s and '80s, just putting a black and white flyer together was a big deal. You put as much work, energy and money into that as would go into a three-color poster ten years earlier. I know during the oil crisis, the cost of printing tripled. So things had to change. The artwork that\n[Image: Iggy Pop - Instinct album cover featuring Iggy Pop, with caption: Iggy's Instinct: thanks to Grimshaw, at least it looks good]\nwas done faster and simpler, like the cut-up collage approach to making flyers and the black and white printing, fit the time that it happened in perfectly. It was the only way you could do things. You didn't have the option of taking two or three weeks and doing a full-color poster. Things were happening faster, and the art changed to fit the situation. It was what it had to be at that time. I thought the whole punk thing, starting with the Ramones and the Sex Pistols, was great. It's influenced everything that's gone on since. As far as the punk stuff being worth money, it already is. There are plenty of people who collect that stuff and pay big money for it.\n■ Is there a story behind the cover you did for Iggy Pop's record?\n■ That came about when the poster I did for his week of shows at Bookie's in 1980 appeared in The Art Of Rock. He saw that and remembered me and remembered the first time he'd ever seen the word \"Stooges\" in print was on a poster that I did. He put all that together and thought \"Why don't I find out where this guy is and see if he can do an album cover for me?\" He wanted to do a hard rock album. He'd just finished a tour with an album that had been produced by David Bowie. It was a very studio-oriented album that was more focused on him as a soloist\nand not as a member of a band. It was successful, but he wanted to come back with an album that was band-oriented. He planned to put together a really good band, work out all the tunes with the band, then make the record. So he called me up and was really excited, I got to do an album cover for Iggy. He flew me to New York for a weekend. When I got there, the band played the whole album for me. They played side one, took a break and had chinese food, then played side two. So I immediately knew what my work would be used for. The next day I worked up some sketches and went back and forth to his place and got the basic feel for it down. I came up with the design, but he participated in the design a lot.\n■ You've said that you're a \"team player.\"\n■ Well, flat-out I'm a commercial artist. The work I do is mass art, as opposed to fine art. It's not for display in a gallery, it's for printing. Commercial art is a good medium for what's going on, and it's more democratic than fine art because it isn't exclusive. There are thousands of copies of each work, so anyone can see or even own it. When I do a poster, there's input from the promoter, the band, a lot of people other than me. I am a team player, but I'd like which team I want to be on. ■",
+    "54": "[Image: Fresh tip for '90 advertisement for Unrest! Kustom Karnal Blackxploitation album by Caroline Records]"
+   }
+  }
+ },
+ "synthesis": null,
+ "translations": {},
+ "requests_used": 11,
+ "updated_at": "2027-01-01T02:41:24+00:00",
+ "errors": {
+  "read:2": [
+   "2027-01-01T02:23:27+00:00 ValueError: Gemini blocked the reply (block_reason=None, finish_reason=RECITATION)"
+  ],
+  "read:9": [
+   "2027-01-01T02:41:24+00:00 RemoteProtocolError: Server disconnected without sending a response."
+  ]
+ }
+}
