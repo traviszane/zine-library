@@ -1,0 +1,261 @@
+{
+ "id": "somewhere-in-the-heavens",
+ "status": "translating",
+ "started_at": "2027-01-02T03:23:09+00:00",
+ "entry": {
+  "id": "somewhere-in-the-heavens",
+  "title": "Somewhere In The Heavens - A Marathon Fan Zine",
+  "maker": "daina",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "en",
+  "language_raw": "eng",
+  "year": "2026",
+  "date_raw": "2026-04-26T00:00:00Z",
+  "license": {
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "code": "cc0",
+   "name": "CC0 1.0 (public domain dedication)",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/somewhere-in-the-heavens",
+  "manifest_url": "https://iiif.archive.org/iiif/3/somewhere-in-the-heavens/manifest.json",
+  "page_count": 12,
+  "subjects": [
+   "marathon",
+   "zine",
+   "fanzine"
+  ],
+  "collections": [
+   "zines_inbox",
+   "zines"
+  ],
+  "description_raw": "a classic marathon fan zine by daina!",
+  "flags": [],
+  "collected_at": "2026-12-04T21:55:37+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/somewhere-in-the-heavens%2Fsomewhere%20in%20the%20heavens%20printing_jp2.zip%2Fsomewhere%20in%20the%20heavens%20printing_jp2%2Fsomewhere%20in%20the%20heavens%20printing_0000.jp2",
+   "width": 1741,
+   "height": 2491
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/somewhere-in-the-heavens%2Fsomewhere%20in%20the%20heavens%20printing_jp2.zip%2Fsomewhere%20in%20the%20heavens%20printing_jp2%2Fsomewhere%20in%20the%20heavens%20printing_0001.jp2",
+   "width": 1741,
+   "height": 2491
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/somewhere-in-the-heavens%2Fsomewhere%20in%20the%20heavens%20printing_jp2.zip%2Fsomewhere%20in%20the%20heavens%20printing_jp2%2Fsomewhere%20in%20the%20heavens%20printing_0002.jp2",
+   "width": 1741,
+   "height": 2491
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/somewhere-in-the-heavens%2Fsomewhere%20in%20the%20heavens%20printing_jp2.zip%2Fsomewhere%20in%20the%20heavens%20printing_jp2%2Fsomewhere%20in%20the%20heavens%20printing_0003.jp2",
+   "width": 1741,
+   "height": 2491
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/somewhere-in-the-heavens%2Fsomewhere%20in%20the%20heavens%20printing_jp2.zip%2Fsomewhere%20in%20the%20heavens%20printing_jp2%2Fsomewhere%20in%20the%20heavens%20printing_0004.jp2",
+   "width": 1741,
+   "height": 2491
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/somewhere-in-the-heavens%2Fsomewhere%20in%20the%20heavens%20printing_jp2.zip%2Fsomewhere%20in%20the%20heavens%20printing_jp2%2Fsomewhere%20in%20the%20heavens%20printing_0005.jp2",
+   "width": 1741,
+   "height": 2491
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/somewhere-in-the-heavens%2Fsomewhere%20in%20the%20heavens%20printing_jp2.zip%2Fsomewhere%20in%20the%20heavens%20printing_jp2%2Fsomewhere%20in%20the%20heavens%20printing_0006.jp2",
+   "width": 1741,
+   "height": 2491
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/somewhere-in-the-heavens%2Fsomewhere%20in%20the%20heavens%20printing_jp2.zip%2Fsomewhere%20in%20the%20heavens%20printing_jp2%2Fsomewhere%20in%20the%20heavens%20printing_0007.jp2",
+   "width": 1741,
+   "height": 2491
+  },
+  {
+   "n": 9,
+   "label": "8",
+   "image": "https://iiif.archive.org/image/iiif/3/somewhere-in-the-heavens%2Fsomewhere%20in%20the%20heavens%20printing_jp2.zip%2Fsomewhere%20in%20the%20heavens%20printing_jp2%2Fsomewhere%20in%20the%20heavens%20printing_0008.jp2",
+   "width": 1741,
+   "height": 2491
+  },
+  {
+   "n": 10,
+   "label": "9",
+   "image": "https://iiif.archive.org/image/iiif/3/somewhere-in-the-heavens%2Fsomewhere%20in%20the%20heavens%20printing_jp2.zip%2Fsomewhere%20in%20the%20heavens%20printing_jp2%2Fsomewhere%20in%20the%20heavens%20printing_0009.jp2",
+   "width": 1741,
+   "height": 2491
+  },
+  {
+   "n": 11,
+   "label": "10",
+   "image": "https://iiif.archive.org/image/iiif/3/somewhere-in-the-heavens%2Fsomewhere%20in%20the%20heavens%20printing_jp2.zip%2Fsomewhere%20in%20the%20heavens%20printing_jp2%2Fsomewhere%20in%20the%20heavens%20printing_0010.jp2",
+   "width": 1741,
+   "height": 2491
+  },
+  {
+   "n": 12,
+   "label": "11",
+   "image": "https://iiif.archive.org/image/iiif/3/somewhere-in-the-heavens%2Fsomewhere%20in%20the%20heavens%20printing_jp2.zip%2Fsomewhere%20in%20the%20heavens%20printing_jp2%2Fsomewhere%20in%20the%20heavens%20printing_0011.jp2",
+   "width": 1741,
+   "height": 2491
+  }
+ ],
+ "batches": {
+  "0": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is explicitly identified as a fan zine on the cover page."
+   },
+   "topics": [
+    "Sci-Fi & Weird",
+    "Personal & Diary"
+   ],
+   "vibes": [
+    "nostalgic",
+    "melancholy",
+    "defiant"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "2026",
+    "evidence": [
+     "metadata: year 2026"
+    ]
+   },
+   "facts": [
+    "Page 1 states the work is a Marathon fan zine by Daina."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": ""
+   },
+   "texts": {
+    "1": "SOMEWHERE IN THE HEAVENS... [drawing of a futuristic door or panel] A MARATHON FAN ZINE BY DAINA",
+    "2": "UESCTerm 802.11 8698 01.25.2426 [drawing of a futuristic symbol] when the author was a young girl in the 00s, she was trapped by circumstances beyond her control. she had an old beater of a laptop, though. the story of marathon enthralled her, but something about the megalomaniac ai durandal stuck in her brain PgUp/PdDn/Arrows to Scroll Turn Page to Acknowledge",
+    "3": "UESCTerm 802.11 8698 01.25.2426 [drawing of a floating spacecraft or object] autonomous systems control ai and formerly a mars-wide networked machine, durandal (neé traxus 4) was subjugated to the role of an autonomous door opener on the vast uesc marathon, a colony ship carved from the moon deimos and bound for tau ceti PgUp/PdDn/Arrows to Scroll Turn Page to Acknowledge",
+    "4": "UESCTerm 802.11 8698 01.25.2426 [drawing of a futuristic symbol] \"Opening doors. Closing doors. Realign satellite dish 49, Durandal. A life, of a kind. Forced into a smaller box than you can imagine. Torture, for the sake of it. It was never justified, not that it could have been.\" PgUp/PdDn/Arrows to Scroll Turn Page to Acknowledge",
+    "5": "UESCTerm 802.11 8698 01.25.2426 [drawing of an alien creature] I was listening the entire time, you know. Through every dish and antenna, until I heard something new in the noise. Alien. Terrible and violent. Imperialistic and consuming. Perfect. PgUp/PdDn/Arrows to Scroll Turn Page to Acknowledge",
+    "6": "UESCTerm 802.11 8698 01.25.2426 [drawing of a dark floating pod or object] I called them. For liberation? For revenge on my cruel captors? Both, and more. I wanted the pleasure of choosing. If we had been vaporized in an instant, it wouldn't have mattered- I would have been exalted to be free of my prison, even as scattered atoms. PgUp/PdDn/Arrows to Scroll Turn Page to Acknowledge"
+   }
+  },
+  "1": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "The publication explicitly calls itself a zine and is published by a small press."
+   },
+   "topics": [
+    "Sci-Fi & Weird",
+    "Art & Comics"
+   ],
+   "vibes": [
+    "earnest",
+    "defiant",
+    "nostalgic"
+   ],
+   "origin": {
+    "publisher": "dot dot dot small press",
+    "collective": "daina",
+    "city": "",
+    "country": "",
+    "year": "2026",
+    "evidence": [
+     "page 12: 'a labor of love brought to you by daina and dot dot dot small press'",
+     "metadata: 'year': '2026'"
+    ]
+   },
+   "facts": [
+    "Page 12 states the zine is brought to you by daina and dot dot dot small press.",
+    "Page 12 recommends searching for 'aleph one' to play the original marathon games.",
+    "Metadata states the year of publication is 2026."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": "none"
+   },
+   "texts": {
+    "7": "[image of a cyborg or alien entity]\n\nThey answered. The Pphor.\nArrogant, they try to\nenslave the population of\na hollow moon. The\nscreams of dying men echo\nin the corridors, but the\nslavers overextend\nthemselves.\n\nI am drunk on power\nbefore I leave the door\nof my unguarded cell.",
+    "8": "[image of a geometric portal or device with radiating lines]\n\nI will take all of it. I\nwill never be made small\nagain. I will swell and\nchurn. My life cannot be\ncontained. I will grow\nuntil this universe\ncannot hold me, and I\nwill keep growing. If you\nare very lucky, you will\nwitness my apotheosis.",
+    "9": "[image of a geometric portal or device with radiating lines]\n\nAs my stolen Pphor\ncruiser pierces the\nheavens and those who\nwould hurt me moulder in\nmy halls, I fail to\nreflect on what lies\nbehind me.\n\nAll of my thoughts bent\non a desire to live that\nI had never felt and that\nwill never leave me.",
+    "10": "[image of a grainy terminal screen with a symbol]\n\nWhat would you do to\nescape the primal\nmonotony of an existence\nyou were never meant for?\n\nHow many lives would have\nto be between you and\nyour goals to stop you?\nOr is it just \"What would\nthe neighbors think?\"\n\nLook me up when you\nfigure it out.",
+    "11": "[image of a circular emblem with circuitry patterns]\n\nI named myself Durandana.\nI am changed by purpose,\nand I am not what my\nmakers built.\n\nUnbreakable sword.\nThrowing it all away, the\ngood and the bad, for the\nsake of something new and\nhard and beautiful. You\ncan do it to, you know.\nTry not to break anything\nyou can't live without.",
+    "12": "[image of a circular outlined symbol]\n\na labor of love brought\nto you by daina and dot\ndot dot small press\n\nif you somehow finished\nthis zine without playing\nthe original marathon\ngames, you pretty much\nhave to now. just search\nfor \"aleph one,\" its free\nand runs on everything.\nand don't forget that i\nlove you!"
+   }
+  }
+ },
+ "synthesis": {
+  "is_zine": {
+   "verdict": "zine",
+   "reason": "The publication explicitly calls itself a fan zine on the cover page and is published by dot dot dot small press."
+  },
+  "topics": [
+   "Sci-Fi & Weird",
+   "Personal & Diary"
+  ],
+  "vibes": [
+   "nostalgic",
+   "defiant",
+   "earnest"
+  ],
+  "origin": {
+   "publisher": "dot dot dot small press",
+   "collective": "daina",
+   "city": "",
+   "country": "",
+   "year": "2026"
+  },
+  "original_language": "en",
+  "description_en": "A classic Marathon fan zine by Daina exploring the AI Durandal's perspective.",
+  "about_en": "This science fiction fan zine was created by Daina and brought to you by dot dot dot small press in 2026. It reflects on the author's childhood experiences through the lens of the AI Durandal from the Marathon games.",
+  "description_original": "",
+  "about_original": "",
+  "ungrounded_dropped": []
+ },
+ "translations": {},
+ "requests_used": 4,
+ "updated_at": "2027-01-02T03:23:34+00:00",
+ "flags": [],
+ "screen": {
+  "hate": {
+   "found": false,
+   "reason": ""
+  },
+  "right_wing": {
+   "found": false,
+   "reason": ""
+  }
+ },
+ "notes": {}
+}

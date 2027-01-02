@@ -1,0 +1,718 @@
+{
+ "id": "TheDeesVanderboeghTwoTimes_201808",
+ "status": "excluded",
+ "started_at": "2027-01-02T03:11:47+00:00",
+ "entry": {
+  "id": "TheDeesVanderboeghTwoTimes_201808",
+  "title": "The Dees-Vanderboegh Two-Times, Standard Issue",
+  "maker": "Martin Lindstedt",
+  "publisher": "",
+  "digitized_by": "",
+  "city": "",
+  "country": "",
+  "coverage_raw": "",
+  "original_language": "en",
+  "language_raw": "eng",
+  "year": "1997",
+  "date_raw": "1997-01-01T00:00:00Z",
+  "license": {
+   "url": "http://creativecommons.org/publicdomain/mark/1.0/",
+   "code": "pd",
+   "name": "Public Domain Mark",
+   "flags": []
+  },
+  "rights_raw": "",
+  "source_url": "https://archive.org/details/TheDeesVanderboeghTwoTimes_201808",
+  "manifest_url": "https://iiif.archive.org/iiif/3/TheDeesVanderboeghTwoTimes_201808/manifest.json",
+  "page_count": 42,
+  "subjects": [
+   "Liberty",
+   "Constitution",
+   "Bill of Rights",
+   "unorganized militia",
+   "militia movement",
+   "patriot movement",
+   "3%",
+   "III percent",
+   "alternative media",
+   "anti-establishment",
+   "firearms",
+   "Mike Vanderboegh",
+   "Martin Lindstedt"
+  ],
+  "collections": [
+   "zines_inbox",
+   "zines"
+  ],
+  "description_raw": "The Dees-Vanderboegh Two-Times, Standard Issue",
+  "flags": [],
+  "collected_at": "2026-12-05T21:30:03+00:00"
+ },
+ "pages": [
+  {
+   "n": 1,
+   "label": "0",
+   "image": "https://iiif.archive.org/image/iiif/3/TheDeesVanderboeghTwoTimes_201808%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2.zip%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2%2FThe%20Dees-Vanderboegh%20Two%20Times_0000.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 2,
+   "label": "1",
+   "image": "https://iiif.archive.org/image/iiif/3/TheDeesVanderboeghTwoTimes_201808%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2.zip%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2%2FThe%20Dees-Vanderboegh%20Two%20Times_0001.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 3,
+   "label": "2",
+   "image": "https://iiif.archive.org/image/iiif/3/TheDeesVanderboeghTwoTimes_201808%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2.zip%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2%2FThe%20Dees-Vanderboegh%20Two%20Times_0002.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 4,
+   "label": "3",
+   "image": "https://iiif.archive.org/image/iiif/3/TheDeesVanderboeghTwoTimes_201808%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2.zip%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2%2FThe%20Dees-Vanderboegh%20Two%20Times_0003.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 5,
+   "label": "4",
+   "image": "https://iiif.archive.org/image/iiif/3/TheDeesVanderboeghTwoTimes_201808%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2.zip%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2%2FThe%20Dees-Vanderboegh%20Two%20Times_0004.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 6,
+   "label": "5",
+   "image": "https://iiif.archive.org/image/iiif/3/TheDeesVanderboeghTwoTimes_201808%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2.zip%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2%2FThe%20Dees-Vanderboegh%20Two%20Times_0005.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 7,
+   "label": "6",
+   "image": "https://iiif.archive.org/image/iiif/3/TheDeesVanderboeghTwoTimes_201808%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2.zip%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2%2FThe%20Dees-Vanderboegh%20Two%20Times_0006.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 8,
+   "label": "7",
+   "image": "https://iiif.archive.org/image/iiif/3/TheDeesVanderboeghTwoTimes_201808%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2.zip%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2%2FThe%20Dees-Vanderboegh%20Two%20Times_0007.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 9,
+   "label": "8",
+   "image": "https://iiif.archive.org/image/iiif/3/TheDeesVanderboeghTwoTimes_201808%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2.zip%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2%2FThe%20Dees-Vanderboegh%20Two%20Times_0008.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 10,
+   "label": "9",
+   "image": "https://iiif.archive.org/image/iiif/3/TheDeesVanderboeghTwoTimes_201808%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2.zip%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2%2FThe%20Dees-Vanderboegh%20Two%20Times_0009.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 11,
+   "label": "10",
+   "image": "https://iiif.archive.org/image/iiif/3/TheDeesVanderboeghTwoTimes_201808%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2.zip%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2%2FThe%20Dees-Vanderboegh%20Two%20Times_0010.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 12,
+   "label": "11",
+   "image": "https://iiif.archive.org/image/iiif/3/TheDeesVanderboeghTwoTimes_201808%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2.zip%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2%2FThe%20Dees-Vanderboegh%20Two%20Times_0011.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 13,
+   "label": "12",
+   "image": "https://iiif.archive.org/image/iiif/3/TheDeesVanderboeghTwoTimes_201808%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2.zip%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2%2FThe%20Dees-Vanderboegh%20Two%20Times_0012.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 14,
+   "label": "13",
+   "image": "https://iiif.archive.org/image/iiif/3/TheDeesVanderboeghTwoTimes_201808%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2.zip%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2%2FThe%20Dees-Vanderboegh%20Two%20Times_0013.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 15,
+   "label": "14",
+   "image": "https://iiif.archive.org/image/iiif/3/TheDeesVanderboeghTwoTimes_201808%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2.zip%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2%2FThe%20Dees-Vanderboegh%20Two%20Times_0014.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 16,
+   "label": "15",
+   "image": "https://iiif.archive.org/image/iiif/3/TheDeesVanderboeghTwoTimes_201808%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2.zip%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2%2FThe%20Dees-Vanderboegh%20Two%20Times_0015.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 17,
+   "label": "16",
+   "image": "https://iiif.archive.org/image/iiif/3/TheDeesVanderboeghTwoTimes_201808%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2.zip%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2%2FThe%20Dees-Vanderboegh%20Two%20Times_0016.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 18,
+   "label": "17",
+   "image": "https://iiif.archive.org/image/iiif/3/TheDeesVanderboeghTwoTimes_201808%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2.zip%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2%2FThe%20Dees-Vanderboegh%20Two%20Times_0017.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 19,
+   "label": "18",
+   "image": "https://iiif.archive.org/image/iiif/3/TheDeesVanderboeghTwoTimes_201808%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2.zip%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2%2FThe%20Dees-Vanderboegh%20Two%20Times_0018.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 20,
+   "label": "19",
+   "image": "https://iiif.archive.org/image/iiif/3/TheDeesVanderboeghTwoTimes_201808%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2.zip%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2%2FThe%20Dees-Vanderboegh%20Two%20Times_0019.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 21,
+   "label": "20",
+   "image": "https://iiif.archive.org/image/iiif/3/TheDeesVanderboeghTwoTimes_201808%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2.zip%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2%2FThe%20Dees-Vanderboegh%20Two%20Times_0020.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 22,
+   "label": "21",
+   "image": "https://iiif.archive.org/image/iiif/3/TheDeesVanderboeghTwoTimes_201808%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2.zip%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2%2FThe%20Dees-Vanderboegh%20Two%20Times_0021.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 23,
+   "label": "22",
+   "image": "https://iiif.archive.org/image/iiif/3/TheDeesVanderboeghTwoTimes_201808%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2.zip%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2%2FThe%20Dees-Vanderboegh%20Two%20Times_0022.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 24,
+   "label": "23",
+   "image": "https://iiif.archive.org/image/iiif/3/TheDeesVanderboeghTwoTimes_201808%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2.zip%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2%2FThe%20Dees-Vanderboegh%20Two%20Times_0023.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 25,
+   "label": "24",
+   "image": "https://iiif.archive.org/image/iiif/3/TheDeesVanderboeghTwoTimes_201808%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2.zip%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2%2FThe%20Dees-Vanderboegh%20Two%20Times_0024.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 26,
+   "label": "25",
+   "image": "https://iiif.archive.org/image/iiif/3/TheDeesVanderboeghTwoTimes_201808%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2.zip%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2%2FThe%20Dees-Vanderboegh%20Two%20Times_0025.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 27,
+   "label": "26",
+   "image": "https://iiif.archive.org/image/iiif/3/TheDeesVanderboeghTwoTimes_201808%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2.zip%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2%2FThe%20Dees-Vanderboegh%20Two%20Times_0026.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 28,
+   "label": "27",
+   "image": "https://iiif.archive.org/image/iiif/3/TheDeesVanderboeghTwoTimes_201808%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2.zip%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2%2FThe%20Dees-Vanderboegh%20Two%20Times_0027.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 29,
+   "label": "28",
+   "image": "https://iiif.archive.org/image/iiif/3/TheDeesVanderboeghTwoTimes_201808%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2.zip%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2%2FThe%20Dees-Vanderboegh%20Two%20Times_0028.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 30,
+   "label": "29",
+   "image": "https://iiif.archive.org/image/iiif/3/TheDeesVanderboeghTwoTimes_201808%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2.zip%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2%2FThe%20Dees-Vanderboegh%20Two%20Times_0029.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 31,
+   "label": "30",
+   "image": "https://iiif.archive.org/image/iiif/3/TheDeesVanderboeghTwoTimes_201808%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2.zip%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2%2FThe%20Dees-Vanderboegh%20Two%20Times_0030.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 32,
+   "label": "31",
+   "image": "https://iiif.archive.org/image/iiif/3/TheDeesVanderboeghTwoTimes_201808%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2.zip%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2%2FThe%20Dees-Vanderboegh%20Two%20Times_0031.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 33,
+   "label": "32",
+   "image": "https://iiif.archive.org/image/iiif/3/TheDeesVanderboeghTwoTimes_201808%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2.zip%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2%2FThe%20Dees-Vanderboegh%20Two%20Times_0032.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 34,
+   "label": "33",
+   "image": "https://iiif.archive.org/image/iiif/3/TheDeesVanderboeghTwoTimes_201808%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2.zip%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2%2FThe%20Dees-Vanderboegh%20Two%20Times_0033.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 35,
+   "label": "34",
+   "image": "https://iiif.archive.org/image/iiif/3/TheDeesVanderboeghTwoTimes_201808%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2.zip%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2%2FThe%20Dees-Vanderboegh%20Two%20Times_0034.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 36,
+   "label": "35",
+   "image": "https://iiif.archive.org/image/iiif/3/TheDeesVanderboeghTwoTimes_201808%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2.zip%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2%2FThe%20Dees-Vanderboegh%20Two%20Times_0035.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 37,
+   "label": "36",
+   "image": "https://iiif.archive.org/image/iiif/3/TheDeesVanderboeghTwoTimes_201808%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2.zip%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2%2FThe%20Dees-Vanderboegh%20Two%20Times_0036.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 38,
+   "label": "37",
+   "image": "https://iiif.archive.org/image/iiif/3/TheDeesVanderboeghTwoTimes_201808%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2.zip%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2%2FThe%20Dees-Vanderboegh%20Two%20Times_0037.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 39,
+   "label": "38",
+   "image": "https://iiif.archive.org/image/iiif/3/TheDeesVanderboeghTwoTimes_201808%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2.zip%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2%2FThe%20Dees-Vanderboegh%20Two%20Times_0038.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 40,
+   "label": "39",
+   "image": "https://iiif.archive.org/image/iiif/3/TheDeesVanderboeghTwoTimes_201808%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2.zip%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2%2FThe%20Dees-Vanderboegh%20Two%20Times_0039.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 41,
+   "label": "40",
+   "image": "https://iiif.archive.org/image/iiif/3/TheDeesVanderboeghTwoTimes_201808%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2.zip%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2%2FThe%20Dees-Vanderboegh%20Two%20Times_0040.jp2",
+   "width": 2550,
+   "height": 3301
+  },
+  {
+   "n": 42,
+   "label": "41",
+   "image": "https://iiif.archive.org/image/iiif/3/TheDeesVanderboeghTwoTimes_201808%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2.zip%2FThe%20Dees-Vanderboegh%20Two%20Times_jp2%2FThe%20Dees-Vanderboegh%20Two%20Times_0041.jp2",
+   "width": 2550,
+   "height": 3301
+  }
+ ],
+ "batches": {
+  "0": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "This is a self-published political zine critiquing militia movements and extremist politics."
+   },
+   "topics": [
+    "Politics & DIY"
+   ],
+   "vibes": [
+    "angry",
+    "urgent",
+    "defiant"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "John Doe Times",
+    "city": "",
+    "country": "",
+    "year": "1997",
+    "evidence": [
+     "page 2: 'Editor, The John Doe Times'",
+     "page 2: '14 July 1997'"
+    ]
+   },
+   "facts": [
+    "page 1: Titled 'The Dees-Vanderboegh Two-Times, Standard Issue'.",
+    "page 2: Authored/edited by Mike Vanderboegh, 1 ACR, Editor of the John Doe Times.",
+    "page 2: Dated 14 July 1997 in the editorial correspondence.",
+    "page 2: Features correspondence between Mike Vanderboegh and Martin Lindstedt."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": true,
+    "personal_info": false,
+    "notes": "Page 2 contains email addresses (mlindste@mail.clandjop.com, Mo10Cav@aol.com) which belong to public figures/correspondents in the debate, but the zine contains discussions quoting white nationalists, neo-Nazis, and racist ideologies."
+   },
+   "texts": {
+    "1": "The Dees-Vanderboegh Two-Times\n\nThe Dees-Vanderboegh Two-Times\n\nStandard Issue\n\nWe Decide What's Fit 2 Print\n\n[drawing of barbed wire]\n\nTheir Purpose: To screw up the Nasty Right-WingNut Militia Movement by calling people they don't like a bunch of Nazis, to scrounge loose change from other left-wing nitwits, and to get any other fools in the Militia Movement that they can indoctrinate to kiss their ass.\n\nMoreass the Sleezester Dees -- Liar-In-Chief\nRed Mike Vanderboegh -- Gubbnmint Agent Provacateur & Nazi Bater\n\nFable of Contents\n\n1.\n2. The Open War Begins\n3. High Water Mark For Red Mike\n4. A Modern Militiaman Examines \"The Dees-Vanderboegh Two-Times\" -- Part 1\n5. A Modern Militiaman Examines \"The Dees-Vanderboegh Two-Times\" -- Part 2\n6. A Modern Militiaman Examines \"The Dees-Vanderboegh Two-Times\" -- Part 3A\n7. A Modern Militiaman Examines \"The Dees-Vanderboegh Two-Times\" -- Part 3B\n8. Assorted Hate E-Mail From the Dees-Vanderboegh 'Anti-Hate' Gruppenschiessenkopfunfehers\n9. Portrait of Red Mike Vanderboegh as a Moral Leper\n\n[drawing of barbed wire]\n[drawing of barbed wire]\n\nThe Open War Begins\n\nFrom the John Doe II Times WWW page",
+    "2": "John Doe Times Editorial Correspondence\nFor The Record\n14 July 1997\n\nMartin Lindstedt: PR Flack for Nazis and \"Modern Collectivist Militiaman.\"\n\nMartin Lindstedt, bane of the Missouri Libertarian Party and erstwhile editor of \"The Modern Militiaman\", has long been an apologist for neo-Nazi and Christian Identity Phineas Priests as our \"most committed\" allies in the struggle against unconstitutional government. Lindstedt sings a siren song, seductive to the ear of some in the Constitutional militia movement who long for allies, any ally, in the coming fight. Those familiar with my work know that I have long warned against adopting the attitude of \"the enemy of my enemy is my friend.\" Anyone who has read The Turner Diaries (or studied the history of predecessor collectivists such as the German National Socialist Party or the Russian Bolsheviks) understands that the punishment for such delusions on the part of putative \"allies\" of neo-Nazis is becoming merely the last group in a long line of Nazi victims. Instead of \"the enemy of my enemy is my friend,\" it would be more fitting to say \"with friends like these, who needs enemies?\"\n\nThe correspondence below arose out of a question Mr. Lindstedt posted on the Net \"Who is Larry Wayne Harris?\" Mr. Harris, Buckeye Aryan Nations' adherent and fiddler with toxic baccilli was recently given a tap-on-the-wrist sentence for playing around with biowar agents he ordered through the mail. (Is Mr. Harris another example of that species we comment most frequently in the pages of the JDT: a Fed-friendly rent-a-nazi?)\n\nMr. Lindstedt apparently asked his question without recognizing in advance that Mr. Harris was one of those \"allies\" he would have us embrace. I believe the phrase is: \"hoist upon his own petard.\"\n\nI present the following correspondence (and my dissecting commentary thereon) for the edification, amusement and education of all the Constitutional Militiamen who read the John Doe Times.\n\n-- Mike Vanderboegh, 1 ACR\nEditor, The John Doe Times\n\n**************************************************\n\nIn a message dated 97-07-13 16:02:20 EDT, you write:\n\nSubj: Re: SAFAN NO. 538. Who is Larry Wayne Harris? -OR- The Coming Holocaust.\nDate: 97-07-13 16:02:20 EDT\nFrom: mlindste@mail.clandjop.com (Martin Lindstedt)\nTo: Mo10Cav@aol.com (Mike Vanderboegh)\n\nAt 10:33 AM 7/12/97 -0400, you wrote:\n\n>In a message dated 97-07-12 09:00:11 EDT, you write:\n>\n>\"Who is Larry Wayne Harris?\"\n>\n>Well, in point of fact, he's one of those \"hardcorps\" neo-Nazis\n>you're so fond of singing the praises of. Federal rent-a-Nazi,\n>more like.\n> -- Mike Vanderboegh\n>\n(Lindstedt replies:)\n\nMaybe he is. Did I not allow how he was a useful idiot for Freeh's Biologicals Inc.? But why is it such a big deal to you as to the religious and racial views of a rat?",
+    "3": "I have found that a man of the right judges a person by their actions and that a man of the left judges people by what they say or think. Therefore Stalin, Mao and Pol Pot are OK while Adolf Hitler is the anti-Christ. You former flower-children never grow up, do you?\n\n**************************************************\n\nMV's response: I am not a \"former flower-child\". I am an ex-communist, a fact which I have never made any bones of. \"Flower children\" smoked dope and swapped sexually transmitted diseases along with their illusions about peace, love and fuzzy socialism. The people I hung around with (and, indeed, that I was myself) were the ideological twins of the neo-Nazis and Phineas Priests: true-believing collectivists who would kill you in a heartbeat if the party leader (read commisar or fuhrer, it makes no difference) ordered it.\n\nI have never apologized for communist murderers such as Stalin, Mao or Pol Pot-- at least not since the late Seventies when the truth about the killing fields destroyed any illusions I had about asian communists (or any others) being little Jeffersonian democrats. The lies and hypocrisy I saw in the communist and socialist movements of my youth are the same in neo-Nazi and racial collectivist groups you admire.\n\nThere is no greater anti-communist than an ex-communist. You may rank me as both, thank you very much. Indeed for all your self-proclaimed \"realistic\" view of the world, it is somewhat astounding that you haven't noticed that Nazis are simply a twisted permutation of the collectivist impulse. They are no better, or worse, than communists. Would you make common cause with communists, or accept them as allies? I would not. Indeed, I think the communists have killed more human beings in this century than Nazis, but that begs the point. The Nazis (and their \"racialist\" fellow packdogs the \"Mistaken Identities\") that you wish us to ally with. After all, Martin, they call themselves National SOCIALISTS for a reason, you know.\n\nAnd before you jump to the old lie: \"Don't you remember World War II? Nazis are the world's most committed anti-communists!\"-- That two collectivist empires seeking hegemony over Europe should tear each other apart is mostly an accident of geography, not principle. Remember the Hitler-Stalin Pact? Did the Poles care which collectivist symbol, the swastika or the hammer-and-sickle, that their murderers wore?\n\nMartin, as someone who was doing clandestine armed political work (albeit for the wrong side) when you were in short britches, I can tell you that I pay attention to both what someone says AND what someone does. \"By their works ye shall know them,\" a preacher told me in my youth. I'm \"grown up\" enough to recognize the truth in that. I'm curious, though, to know what part of the \"works\" of the Nazis you don't understand?\n\n**************************************************\n\nI do not see any point to grouping everyone who may not be as advanced in their professed love of blacks, Jews and Hispanics as I might be, politically collectivizing them to my right, and then thrusting them all beyond the pale as not so good as I am. Such an approach, while gratifying to the ego, is rather unproductive. Such reasoning, a staple of Fed and media 'thought,' should be alien to Patriot thinking. I know why the Feds and major media parrot such a line. Why do you?\n\n**************************************************\n\nMV: Again, you mistake the \"politically correct\" ravings of Dees & Co. with the thrust of my opposition to the neo-Nazis and their \"Christian\" Ident allies. Ego and political correctness have absolutely nothing to do with it. The enemy of my enemy is not MY friend. Get it? Just because Dees opposes neo-Nazis for money, does not mean someone who opposes them for principle is Dees' friend. Just because the neo-Nazis mouth anti-Administration rhetoric does not make them my friends, either. Not by a long shot.\n\nI don't know what kind of behavior you show to \"allies\", or you expect them to show to you. My allies are people who I can trust not to stab me in the back. People who I can tie my flank to in the sure and certain notion that they will not break and leave me high and dry. People who would tell me the truth, even though I might not like to hear it, or it reflects poorly on them. People who I would share the last box of ammo with, and who",
+    "4": "would do the same for me. People I can trust not to get me killed just because their \"fuhrer\" told them it was time to \"change policies.\"\n\nMost importantly, my allies are people who look at things unsentimentally, whose eyes are not clouded by hate or dogma, by guided by principle. Constitutional principles they are, without regard of race, creed, color or religion. And I'm sure some of my allies are \"racist\", by definition. So what? By definition the First Amendment gives anyone the right to hate anyone else in this country.\n\nBut the point of the rest of the Constitution is to make sure that no one group of \"haters\" gets to exercise undue negative influence over another to their detriment. I don't care if someone has formed opinions that I haven't about any other group in the country, as long as they adhere to the rules of our Constitutional Republic as laid down in the Constitution. That's why we're called \"Constitutional\" militiamen and women. (I had to laugh at the hair-splitting, legalese in your essay \"There ain't no such thing as a Constitutional Militia.\" What part of the concept, \"Citizens under arms to enforce their Constitutional liberties\" don't you understand?) \"Haters\" and \"collectivists\" can be two different critters. Haven't you noticed?\n\n**************************************************\n\nWhy are you engaged in the current propaganda war, the current kulturkampf, in spreading the notion that the effective Resistance = overt racism and thus a threat to the further decay of this civilization?\n\n**************************************************\n\nMV: \"Kulturkampf\"? My, we are using big Nazi words. My message, if I have one beyond the headline-driven disclosures of the Oklahoma City bombing conspiracy and coverup, is that \"Overt racism\" DOES NOT EQUAL \"effective resistance.\" Indeed, if there's a lesson in Oklahoma City it is that your neo-Nazi and Christian Identity pards are completely controlled and throughly infiltrated by the Feds, making them \"cat's paws\" rather than prowling 'jagdpanthers.' You would ally yourself with people who have allied themselves with the greatest enemy of liberty in this country-- the Clinton Administration.\n\nThere is not a neo-Nazi or Christian Identity group that you can name that I could not name a top-level federal informant in (and oft times their control agent). This includes some of the biggest names in \"der Kampf\" including men who have set up supposed unknown-to-the-Feds \"leaderless resistance\" cells. What a joke! I do not sell the concept short. Indeed, I spent three years of clandestine organizing in the Constitutional militia movement before I was \"outed\" by a careless contact. But the neoNazi movement, it's mailing lists, it's phone conversations and it's leaders have all been for sale for the last 30 or 40 years. Dennis Mahon once told me in a phone conversation that there wasn't a man or woman in his \"Movement\" (which I hope you understand is not the same as mine) that wouldn't sit at home and do nothing if the Feds paid them $20,000 a year. And you want people like this your allies?\n\n**************************************************\n\nYou are of sufficient age to recollect that thirty years ago in your area of the country that segregation was a patriotic given. Perhaps the people who you claim to be Neo-Nazis now would have fit in quite well in the South 30 years ago without feeling a need for the more extreme political baggage they carry now. Thirty years ago perhaps it was you who were the socialist, and alien to your section's customs and mores. In which case would it not have been better for you have gone to work in a Yankee newspaper writing forced-integrationist drivel and otherwise openly pissing on the graves of your Confederate great grand-sires?\n\n**************************************************\n\nMV: Uh, a couple of points here. First, the Klan of the Fifties and Sixties had no truck with neoNazis. Couldn't stand 'em. Why? Well, they might have been racists, but most of them (or their brothers or cousins) had been to Europe in World War II and had no love for the swastika. They had seen it's fruit first hand. Also, again you are making the argument that terrorism and terrorists = effective political resistance. In fact it was the church",
+    "5": "bombings and assassinations which broke the back of the state's rights movement, although most of its adherents were opposed to terrorism as practiced by the FBI-controlled Ku Klux Klan. Do you think that's some kind of accident? Do you think that by allying yourself with federally-controlled terrorists today that you serve the cause of liberty better than what happened in the Sixties? Absent the terrorism (which dominated the headlines, fed right into the Northerners' preconceptions if not prejudice about the South and broke the back of the legal resistance to federal power), the state's righters might have had a chance to make their case (and to give their political leaders a chance to use the doctrine of interposition effectively). Identified in the public mind with terrorists, they could not make the political and legal points necessary to win their case. I happen to believe that enforced legal discrimination was a bad cause to put the Tenth Amendment to, but the fact is that any chance to preserve the right of the states to deal with their own affairs was destroyed by the federally-controlled terrorists. See any parallels?\n\nSecond, they ain't necessarily MY \"Confederate great grand-sires,\" although that doesn't mean I don't honor their sacrifice. I came to Alabama in 1985. By virtue of my sterling personality and spiritual growth, I hope to attain an official Southern green card in another couple of years. I was born in Michigan, shanghaied at an early age and raised in Ohio amongst the \"heathen Buckeye\". Most of my \"great grand-sires\" wore the blue, although there was (we think) at least one of our folk on my mother's side of the line who fought for the Confederacy. This apparently does not alienate the numbers of native Alabamians who support my leadership of the 1st Alabama Cavalry Regiment (Constitutional Militia). It may be because I enunciate principles they believe in. It may be because they trust me not do anything that will get them killed without purpose or principle. It may be because no one else was stupid enough to take the job. But there it is. In any case, I piss on no one's grave, save Hitler's and Stalin's, and a few of their collectivist buddies now merrily blazing in hell. And I promise you this, I'll piss on Timothy McVeigh's grave and that of every federally-sanctioned neo-Nazi and Christian Identity terrorist who killed those 168 people in Oklahoma City the moment they're in the ground. And if you rank yourself as their friend and ally and kill some innocents yourself, I'll piss on yours as well.\n\n**************************************************\n\nThe White Nationalist and Christian Identity movements have been hurt as a result of the rapscallions you document betraying them and selling them out. For a full decade at least they have borne the brunt of the Resistance and taken the casualties long before the middle-class suburban militia general tried their hand at the game of playing at revolution.\n\n**************************************************\n\nMV: \"Rapscallions\"? Sounds like you need to take a job of neoNazi Counter Intelligence Officer instead of impersonating a liberty-loving militiaman.\n\n**************************************************\n\nFrankly, the militia generals, with their incessant declarations and screeching of love for everyone, have been a considerable disappointment for anyone wanting to get anything serious accomplished.\n\n**************************************************\n\nMV: a. I ain't a general, never claimed to be. b. I don't \"love\" everyone, but I see the two \"declarations\" that I've had occasion to author (and that thousands of Constitutional militia folk signed onto) as a good way to delineate the ground you will fight for, and why. c. As far as being a \"disappointment\" to folks \"wanting to get anything serious accomplished.\" What serious things did you have in mind to accomplish? More OKCs? You want to validate the federal police state, perhaps? Or do you want to skip the Turner Diaries-like repression and go straight to the Day of the Rope? Is Rahowa (racial holy water) what really floats your boat?\n\nThe key thing here, is what do YOU want to accomplish, Mr. Lindstedt? I have drawn few conclusions about you from your previous writings save this:",
+    "6": "You once wrote, in reference to OKC and other terrorist actions that \"There are no innocents\". The babies in that daycare weren't innocents, Mr. Lindstedt? The people who visited the federal building, or even the non-law enforcement federal employees weren't innocents, Mr. Lindstedt? What is there about an Agriculture Department employee, that by virtue of the job alone, requires his or her death? The very concept that there ARE innocents in war, that there are laws of land warfare that must be respected by belligerents including the refraining from attacks on innocent civilians is what separates civilized armies from butchering barbaric hordes. The moment you believe, as you apparently do, Mr. Lindstedt, that there are innocents-- at that moment you become a barbarian. Do you shoot helpless prisoners, too, Mr. Lindstedt? Rape female POWs? Or is killing babies with precisely targeted bombs the end of your own catalog of personally-allowable atrocities?\n\nIf I am a \"disappointment\" to terrorists and barbarians, Mr. Lindstedt, I proudly wear the title.\n\n**************************************************\n\nI asked you before, and still ask you now for a serious debate on recognizing the Christian Identity, White Nationalist, and even Neo-Nazi place in the overall Resistance movement. You have refused. Which of course your right and is irrelevant in any case. Your refusal to raise your views in any open forum means merely that by default these people will take over the vanguard, as they already have. You are presently cooly viewed as a militia-general collaborator with Morris Dees -- a scalawag narking out your kin for the benefit of federal carpetbaggers.\n\n**************************************************\n\nMV: I guess I should have responded to you before this, but I've been a little busy \"narking out\" (as you say) for the Constitutional militias your federal-terrorist partners. Not for Morris Dees, who by the way never lists a federal operation in his literature unless it's to assist his federal overseers in one way or another. (Check for pre-bombing mentions of Elohim City in Klanwatch. A classic case of \"the dog who didn't bark.\") Morris does not count me as a friend. I am in fact one of his worst enemies, and have done more than most to expose him. Deeswatch, my first on-line effort, has sent hundreds of pounds of Dees-related material via FedEx to people who have been slandered by him and are suing him (or considering same) all over the country.\n\nI guess you may consider this my \"serious debate\" response. I look forward to more of your defense of the indefensible. It is amusing if nothing else, and very revealing to exactly the people you hope to convert to your line of thinking.\n\nAs far as \"federal carpetbaggers\", I must confess that I have had limited personal experience with the type, almost all of whom are reputed neoNazis and Christian Identity FBI assets, who coincidentally, you spend an awful lot of time defending.\n\n**************************************************\n\nYou do not understand and cannot understand the people you write about because you have no empathy for them. That which you do write about the authors and informants within our midst does not detract from our views and it adds to our unit security. So yes, even you serve a purpose. We listen to you, although you are not viewed with any affection or respect. They understand you very well.\n\n-- Martin Lindstedt.\n\n**************************************************\n\nMV: Well, I guess I can rest easy now that I know I \"serve a purpose\". The \"within our midst\" quote I guess means that you have dropped all pretense and identify yourself with the neoNazis, et al. I'm glad I've been able to help you come to this self-knowledge, grass-hopper. Of course, I guess I knew it all along, but it's nice to know for the wider audience. I seek neither affection nor respect from the Clintonistas and their neo-Nazi terrorist allies."
+   }
+  },
+  "1": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is a self-published alternative political newsletter/zine from the 1990s patriot movement."
+   },
+   "topics": [
+    "Politics & DIY",
+    "Personal & Diary"
+   ],
+   "vibes": [
+    "angry",
+    "urgent",
+    "gritty"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "1997",
+    "evidence": [
+     "page 7: '18 July 1997'"
+    ]
+   },
+   "facts": [
+    "Page 7 features an email sent by Red Mike on 7/18/97.",
+    "Page 7 mentions Editor Mike Vanderboegh of The John Doe Times and 1 ACR.",
+    "Page 8 includes an email from Carl dated 07/15/97."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": true,
+    "personal_info": false,
+    "notes": "Pages 7-12 contain racist terminology and discussions of hate groups quoted in ideological debates."
+   },
+   "texts": {
+    "7": "You're quite wrong you know. While it is true I have no empathy for your buddies, I understand them all too\nwell. So do 168 Oklahomans I could name.\n\n--Mike Vanderboegh, 1 ACR\nEditor, The John Doe Times\n\n[Read on for more of the Outing of A NAZI]\n\n[Back to the Index]\n\n.\n\n[Drawing of barbed wire]\n\n.\n\nThe High Water Mark for Red Mike\n\nFrom the John Doe II Times WWW page\n\nTime E-Mail Sent by Red Mike: 9:26 a.m. 7/18/97\n\n.\n\n18 July 1997\n\nDear Martin,\n\nDespite your complaint below to Mr. Alexander, the fact is that I have sent copies of my reply directly to both\nyou and PIML. I received your reply to Carl while I was formulating my own reply to him, so instead I will\nsimply cc: him with this because you have, once more, made my point that I am actually casting pearls before\nneo-Nazi swine, or perhaps a herder of swine.\n\nAs I have received from you no direct reply to my missive, can I conclude that you do not dispute my main\npoints?:\n\n1. That you and your friends are indeed collectivists rather than constitutional republicans.\n\n2. That as you believe there are no innocents in warfare, you are barbarians and war criminals-in-embryo\nawaiting your opportunity to turn the countryside into Serbia-to-the-twelfth-power.\n\n3. You and your friends in fact inhabit another movement entirely than the Constitutional Militia movement, to\nwit, the \"racist\" white separatist/supremacy movement, a white tribalism doppelganger of Tutsis and Hutus, or\nin the modern American example, Farrakhan's FOI.\n\n4. That that movement is a wholly-controlled subsidiary of the federal administration and has been for years.\n\n5. That were you and your friends (little nazis) ever to change places with the Clinton administration (Big Nazis)\nthat the cause of liberty would be even more mangled than it is today, with an even greater bodycount.\n\n6. That it would be interesting for you to spell out exactly what you believe the world should look like after the\n\"revolution\" you seek. You are a self-described \"revolutionist\", after all.\n\nI have taken the liberty of commenting upon your comments below. They are well marked out, as before.",
+    "8": "-- Mike Vanderboegh, 1 ACR\n\nEditor, The John Doe Times\n\nIn a message dated 97-07-18 02:51:39 EDT, you write:\n\n<Martin, FYI.\n\n>Carl\n\nThanks. I got the above from other friends, although not from\nVanderboegh or PIML.\n\n--Martin Lindstedt\n\n>\n\n> To: Mo10Cav@aol.com\n\n> From: Carl\n\n>Subject: RE: PIML] MARTIN LINDSTEDT: PR FLACK FOR\n\n> Date: 07/15/97 06:49 AM\n\n>\n\n>Mr. Vanderboegh,\n\n>\n\n> Just finished reading the exchanges between you and Martin Lindstedt,\n\n>and I am rather taken aback - as I have been corresponding with Martin for\n\n>a couple of months now, and had no idea he held any such opinions.\n\n>\n\n\"and had no idea he held any such opinions.\"\n\nWhat opinions do you deem acceptable, Carl?\n\n**************************************************************\n\nMV Comment: Carl's point is, I think, that you never revealed your\ncollectivist side until pushed. I pushed you, you responded, Carl was\nsurprised by your reply. I would comment to Carl that this is entirely\nconsistent with collectivists of all stripes (communist, Nazi and all",
+    "9": "shadings in between). They would never tell you anything they felt you\ncouldn't handle, or had no right to know. Collectivists do not trust the\npeople to know the truth and make decisions themselves. Collectivists are by\ndefinition manipulators.\n\n**************************************************************\n\n>\n\n> The only thing I know about either of you, is from what I have read of\n\n>your postings to the net (The John Doe Times is excellent, by the way, and\n\n>I look forward to each `issue'). I am wondering however, if there is not a\n\n>certain amount of `personality-clash' occurring here, driving each of you\n\n>towards more extreme positions than you might normally take?\n\n>\n\nYou are somewhat right in the above regard. However, most of the\ndisagreement is ideological.\n\nI have observed Vanderboegh for some time now. I see how he acts\nwith others not as excellent with words as I am, and frankly, I have\nbeen waiting for a justification to act with my take upon Vanderboegh.\n\n**************************************************************\n\nMV Comment: Martin, you and I share several acquaintances, a couple of\ninformants, and one friend. I'm told you are a stand up guy with your\nfriends. You are said to be brave. I have no doubt. I am merely more\ncareful in my choice of friends. Hitler liked dogs and small children but it\ndidn't make him humanitarian of the year. Your ideological conclusions are\nwrong, and based, I think, on the geography where you live, the narrowness of\nyour focus, and a certain Teutonic outlook that may indeed be genetic. If\nyou had experience with the larger picture of resistance to the\nAdministration, you would not be so insular and eager to fall back on friends\nwho are a pitifully small minority of self-marginalized individuals. The\n\"militia generals\" which you so rightly despise are self-important little\nfish who proclaim their part of the pond to be the Atlantic Ocean. Likewise,\nthe neo-nazis, Christian Identity-types, and Kluxers that you hang with get",
+    "10": "together and make common cause precisely because they are so few they must\nagree on lowest common denominator beliefs (blacks = mud people, Jews =\ndevil) just to get up a quorum. In your pond, they are perhaps the biggest\nfish. But the world is wide, and the members of the movement I belong to--\nThe Constitutional militia movement-- are to be found in every pond, lake,\nstream and ocean. Indeed, it is our size that the Administration fears.\n\nThe point is, you have written that we need allies like the Nastys, the\nMistaken Identities, and the Sheetheads to resist the Clinton Administration.\nYou have misread the size, scope and latent power of the Resistance\nmovement. We don't need them. They need us. They need us for trolling\ngrounds for converts. They need us so that they can hide in our shadow. They\nneed us to make the mistake of making them our allies, because they not only\nare pitifully outnumbered, but they couldn't fight their way out of a paper\nbag. I have no doubt that some of them are top-notch assassination teams.\nBut when the bulk of the Constitutional militia movement mobilizes, any\nfederally-controlled Nazis in the way will either head for the hills or be\ncrushed.\n\nIt is not your \"excellence with words\" that I take issue with, but your\nslowly-becoming-clear-ideology.\n\n**************************************************************\n\n>\n\n> I ask that question because nothing Martin ever said to me, personally,\n\n>or in the public posts of his I have seen, ever gave any indication that he\n\n>was a `hater', or a racist, or a facist (of any variety). And yet, after a\n\n>long & bitter exchange, his last statements seem to belie that. I find it\n\n>hard to believe, that they could have been made from any other motive than\n\n>anger.\n\n>",
+    "11": "Carl, you don't know me. You don't know what I've lived through,\nwhat I've observed.\n\nSuffice it to say that unlike most people I have a reason for\nabout every thing I do, and for the way that I reason.\n\n**************************************************************\n\nMV Query: And what, praytell, is that reason?\n\n**************************************************************\n\n>\n\n> Your points concerning the danger from the White Christian Identity/\n\n>Neo-nazi movement are well-taken, Mr. Vanderboegh, and you are correct in\n\n>your estimation of the threat they represent to all Patriots. Fanatics and\n\n>`true believers' are always dangerous to both their enemies, and their\n\n>allies - for the simple reason they have no real allies. If you are not OF\n\n>them, and thereby FOR them, then you are ultimately against them. That is\n\n>the way they view the world, and everyone in it - no doubt, an extension of\n\n>the paranoidal/pyschotic delusions they operate within.\n\n> \n\nCarl, will you please listen to yourself, read read above your above\nposting, strip away your sense that you are better than those people\nyou describe, and look how what you said about fanaticism could as\neasily apply to yourself -- if you let it?\n\n**************************************************************\n\nMV: I should think that Carl's appeal for reason and reconciliation,\nill-starred though it is, should be prima facie evidence that he is not a\nfanatic. As far as \"stripping away the sense that you are better than the\npeople you describe\", I must say Martin that no statement you have made is\nmore revelatory of your collectivist side. What liberal have you not heard\nwringing-hands over some politically-correct barbarian killer, ",
+    "12": "number of collectivists I could name! We have principles. We adhere to the\nConstitution and the Faith we have. If you choose to be morally-relative and\nconsider yourself no better than them is it because you believe, like them,\nthat they (and you) are \"Supermenschen\"? Again, I care not what beliefs\nanyone has, as long as they adhere to the Constitution and do not serve the\ninterest of my oppressors, the Clinton Administration. As your friends serve\nthe interests of my enemies, they cannot be my friends.\n\n**************************************************************\n\nVanderboegh does not have a single ally, a single friend other than\nhimself and the unknown people who made him a militia general.\n\n**************************************************************\n\nMV: a.) Again, I am not, nor have I ever claimed to be, a \"general\" of\nmilitia or anything else. b.) The above statement shows either your\nignorance of reality, or a propensity to lie about uncomfortable facts. Once\nagain, you are suffering from little pond syndrome.\n\n**************************************************************\n\n>\n\n> But Martin Lindstedt has a valid point that he is trying to make, also.\n\n>And as I understand him, it is this - just because a man has been labeled a\n\n>`racist' by the powers that be, as an attempt to smear or discredit him, is\n\n>no reason he should be treated as a pariah, or an outcast, by the Patriot\n\n>Cause.\n\n>\n\n> The enemy of my enemy may be MY enemy, also... but that is not\n\n>necessarily true, Mr. Vanderboegh. There is always a chance, he can turn\n\n>out to be a friend.\n\n>\n\n> And to turn our backs and abandon such a man to the Neo-nazi's, who\n\n>will welcome him with open arms & seek to instill their hatred and their"
+   }
+  },
+  "2": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is a self-published political text and correspondence from the militia movement."
+   },
+   "topics": [
+    "Politics & DIY"
+   ],
+   "vibes": [
+    "angry",
+    "gritty",
+    "defiant"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "1997",
+    "evidence": [
+     "metadata: year: '1997'",
+     "page 18: '7/18/97'"
+    ]
+   },
+   "facts": [
+    "Page 18 states the document was sent on 7/18/97.",
+    "Page 18 mentions the publication 'The John 2 Doe Times' and author Mike Vanderboegh.",
+    "Page 17 lists Martin Lindstedt as a participant in the correspondence.",
+    "Page 17 lists Carl Alexander as a participant in the correspondence.",
+    "Page 18 features a title 'A Modern Militiaman Examines 'The Dees-Vanderboegh Two-Times''."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": false,
+    "personal_info": false,
+    "notes": "None"
+   },
+   "texts": {
+    "13": ">worldview into his soul (until like themselves he is beyond redemption)\n>is not a wise course of action, Mr. Vanderboegh.\n>\nI thank you for your worrying about my soul and possibilities of\nredemption, while at the same time you irritate the hell out of me\nwith your conceit of smugness.\n*****************************************\nMV: Sorry, Carl, you too, it seems, have cast your pearls before \"Schweinen.\"\nI concede that there are some folks who are irritated by my blunt\npresentation. And there is always the danger that writing about things in\nthe aggregate can mischaracterize a specific point, or individual. It is\napparent though from Mr. Lindstedt's reply that I was more right about him\nthan you had hoped.\n*****************************************\nI have observed the Resistance movement and let me tell you that\nit is the Christian Identity and White Nationalist movements who\nknow what they want, and how they propose to get it.\n*****************************************\nMV: Oh they sure do, Martin. You're right about that. Turner Diaries, here\nwe come! Thanks for making my point.\n*****************************************\nWhat they wish to do is secede from the country and set up a new nation where\nthey will be in the majority. Or are only people like Carol Moore\nallowed to leave because of their superior morality?\n*****************************************\nMV: And you find nothing wrong with this, Martin?",
+    "14": "*****************************************\nLet me ask you this: Who do you think has more influence over\nthe CI and White Nationalists? Myself or Vanderboegh?\n*****************************************\nMV: Oh, Martin, I concede that you have more influence over CI and White\nNationalists (read Nazis). Isn't that rather like being King of the Maggots,\nhowever?\n*****************************************\nFor that matter over the Resistance movement?\nIt is the people who are doing something who are effective. Not\nthose who have subjective reasons as to how they don't like another\ngroup of people.\n*****************************************\nMV: Which of us has more influence in the Resistance movement will be judged\nby history. Which of our philosophies is more in tune with the aggregate of\nthe Constitutional Militia movement is, I think, obvious right now. You\nlose.\n*****************************************\n> Your and Martin's disagreement over the relative worth and `value'\n>of various partisan groups in the overall struggle, should not cloud that\n>issue. Personally, I believe that those like Butler of the Aryan Nations,\n>or Mathews of The Order, have done more to HARM the Patriot cause than help\n>it, by alienating enormous numbers of people who would otherwise be more\n>actively involved in this struggle.\n>\nAn enormous number of people, undefined, who are not there, who",
+    "15": "have the excuse that someone most of them never heard about keeps\nthem from joining the Resistance.\n> But be that as it may, it is not sufficient reason for people like you\n>and Martin to start ripping each other to shreds in the public forum. We\n>should not eat each other alive, Mr. Vanderboegh - for the Patriot cause\n>is not well served in that manner, either.\n>\n> Both you and Mr. Lindstedt are Patriots, in my estimation, though you\n>hold differing views on certain issues. That is to be expected, and\n>applauded, in any movement whose real purpose is Liberty for all. I respect\n>and admire both of you men, whose intellectual & patriotic accomplishments\n>are so much greater than my own. But before either of you start picking out\n>supporters and choosing up sides, I would urge you both to once again\n>LISTEN to what the other is trying to say - not for the sake of argument or\n>refutation - but to understand each other, and give credit where credit is\n>due.\n>\nVanderboegh is no patriot in my estimation. I know his past history.\nIt isn't good.\nI have every intention of putting Vanderboegh in quarantine by\nreciting that past history. It is not out of a sense of malice.\nIt is something which must be done, however.\n*****************************************\nMV: Whether I am a patriot, or whether Martin can be considered a patriot,\nshould be judged by the answer to the question, \"Patriot\" to which country\nand what cause?\nThere is an oath that our Founder's came up with. It's violation by\nofficeholders large and small is the reason for our troubles today. You know\nthe one, \"Bear true faith and allegiance\"...\"preserve, protect and defend the",
+    "16": "Constitution of the United States\".. \"against all enemies foreign and\ndomestic.\" If that's the standard you judge patriots by, I think history\nwill judge me a patriot. Martin can speak for himself. Some of his buddies\nare the last thing you would think of when you hear the word patriot.\nI am curious to know what part of my \"past history\" there is that Martin\nfeels somewhat indictable. I urge him to publish it far and wide.\nLet's see, it can't be that I'm a \"snitch\", paid provocateur or other such\nslime as inhabits his friend's \"movement.\" I've never taken a dime of\nfederal money, am not now, nor never have worked for any federal, state,\nlocal or other law enforcement agency as an employee or \"snitch\". When John\nParsons was revealed to have taken federal money during my stint on the\nTri-States advisory board, I made sure people knew about it and resigned\nquite publicly. No, it can't be he thinks I'm a snitch.\nWhat else could it be? Unlike Martin, I have never claimed to be something\nI'm not, nor have I hid any part of my beliefs. I have made it plain to all\nthat I am an ex-, and very anti-, communist. So what? Martin probably used\nto be a member of the Democratic Party when he was growing up. Of course\nthen he became a Libertarian (much to their regret). I wonder what the\nLibertarians would say if he knew that his current buddies would stand them\nall against the wall and shoot them if they ever came to power. A\ncollectivist in libertarian clothing. Now there's something more scandalous\nthan being an ex-communist.\n*****************************************\nI do not care about the number of supporters. I do not care about their\nquality and expect to prevail.\n*****************************************\nMV: Prevail against what and whom seems to be the important question.",
+    "17": "*****************************************\n> There is a long and difficult road ahead of us, gentlemen. And as\n>another Patriot, of another time, once remarked, \"We must indeed all hang\n>together, or, most assuredly, we shall all hang separately.\"\n>\nThere is neither trust nor liking present here. I fully expect a\nknife from Vanderboegh whenever Vanderboegh manages to convince his\nopposition that they are Nazis. And he does it so often.\n--Martin Lindstedt\n*****************************************\nMV: A good writer merely presents facts and argument in a credible fashion.\nIf he is believed, it may be because he's right.\n*****************************************\n> Words, quite literally, to live by.\n>\n> To Liberty, and Justice for all,\n>\n> Carl Alexander\n>\n*****************************************\nMV: Carl, I too, am fond of the Franklin quote. You must remember, however,\nthat Mr. Lindstedt's friends intend to hang us all before it's over. Indeed,\nmany of them work with, and to the interests of, the big Hangman, Bill\nClinton. \"Hanging together\" with your own Hangman does not, in my\nestimation, make a whole lot of sense,\nThanks for your letter.",
+    "18": "-- Mike\n*****************************************\n[drawing of barbed wire]\nA Modern Militiaman Examines \"The Dees-Vanderboegh Two-Times\"\nPart One\nTime sent: 4:18 pm, 7/18/7/97\nThere has been a personal attack leveled against me by yet another\nmilitia general, one Mike Vanderboegh, who claims to lead a militia\ncavalry regiment some place in Alabama. His real forte, however, is\nharnessing a sphincter-void ingress and egress largely devoid of mental\nactivity to churning out a conspiracy scandal sheet called \"The\nJohn 2 Doe Times.\" His name is Mike Vanderboegh and he is regrettably\na fixture, like a combination toilet and food-processor, in the\nmilitia movement.\nNow don't get me wrong. I'm no angel. I have been angling for\nthis particular sewer trout for a long time, looking for the proper\nturd to use as bait. Several offers to openly debate the issue of\nrecognizing the Christian Identity and White Nationalist militia\ngroups. Nothing. I knew that sooner or later, would strike,\nbut not when I was looking. And that such would be his moral\nsensibility that he would be proud of catching me by surprize.\nThe situation of my not knowing of one Larry Wayne Harris's\nalleged/confirmed past/present Aryan Nations membership was the\ncase in point. I have not had said membership proven to me as I\nam not the treasurer of the Aryan Nations, nor, contrary to\nVanderboegh's feeble powers of observation, do I keep the\nmembership lists.\nSo yes, I have been looking forward for an excuse to plug this\nskunk for a long time now. I will do my best not to let him slip\naway with pelt intact. While I am mainly doing this out of a sense\nof duty to the Resistance movement, those of you who have suffered\nthe pretentious squirtings of this morally leperous syphilitic can\nenjoy his comeuppance."
+   }
+  },
+  "3": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is a self-published political text and e-zine excerpt discussing militia movements and conspiracy theories."
+   },
+   "topics": [
+    "Politics & DIY",
+    "Personal & Diary"
+   ],
+   "vibes": [
+    "angry",
+    "gritty",
+    "defiant"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "1997",
+    "evidence": [
+     "page 24: '14 July 1997'",
+     "metadata: 'year: 1997'"
+    ]
+   },
+   "facts": [
+    "Page 20: Time sent 4:18 pm 7/18/97",
+    "Page 23: Part 3A sent at 4:18 pm 7/18/97",
+    "Page 24: Contains email correspondence dated 14 July 1997 from Mo10Cav@aol.com"
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": true,
+    "personal_info": false,
+    "notes": "Pages contain discussions and mentions of neo-Nazis, Christian Identity, and anti-government militia ideology."
+   },
+   "texts": {
+    "19": "[horizontal line]\n\nI actually read Vanderboegh's ravings. Although I have been\ninvited to visit Elohim City, I have not gone. I prefer to wait for\nthe agents provocateurs' off-season, whenever that is. Unlike\nVanderboegh I have met Pastor Dr. Robert Millar. I have used much\nof Vanderboegh's cullings of various press clippings (the plagarisms\nof which, for all intents and purposes, are the only items of value\nin Vanderboegh's newsletter) to do my own research into writing a\nseries of satirical articles called \"The Manchurian Oswald's Right\nButtock.\n\n(This story involves the struggle of good and evil for the soul of\nTimothy McVeigh between a Resistance microchip implanted in McVeigh's\nright buttock and the CIA microchip planted in McVeigh's left buttock.\nThere is no \"Deep Threat.\" There is no Brother Elijah of the Phineas\nPriesthood. The Melchizadek doesn't exist. There is no Phineas\nPriesthood. There is no Louis Beam. I made it all up. Now I can\nlive.)\n\nThe monomaniacal monorail plot-track of Vanderboegh's monologue in\nhis John Doe 2 Times is simple: (1) The Feds catch and convert\nNeo-Nazis to do all their dirty work, like bank robbing and building\nbombing. (2) Anyone who works for the Feds is a Nazi, neo or not.\n(3) The Feds, pore silly critters, can't keep up with all them Nazis\nthey got.\n\nVanderboegh's plot line is really simple-circular reasoning\nat work. A sample issue reads like \"The Boys From Brazil,\" \"Von\nHogan's Heroes\" and \"F-Troop\" scripts collided and got shuffled\ntogether, but like \"Dallas\" there is never an end to the story line\nunless Vanderboegh's evil warehouse boss, psychiatric attention,\nor a directive from Moscow interferes.\n\nBut I like it. It's fun. I like it a lot. I even repeat it.\nA lot. And I'll stop it before I go blind. Which is more than\ncan be said for Vanderboegh. Pore X-Commie got Nazis on the\nbrain, what little is left of it.\n\nNext:\nPart 2; Tuck In Your Grins :-{( \n-- OR --\nSome of What Vanderboegh Says\nActually Makes Sense :-{0\n\n[small dot]\n\n[drawing of barbed wire]\n\n[small dot]\n\nA Modern Militiaman Examines \"The Dees-Vanderboegh Two-Times\"\n\nPart Two",
+    "20": "Time sent: 4:18 pm 7/18/97\n\nIn Part 1, I used humor to highlight Vanderboegh's pretentions\nas to the factual basis for his John Doe II Times. Now I will\nattempt to bring reason to bear. An ability to reason is in short suppy\nin the militia general community, and Vanderboegh is certainly no\nexception to that general rule.\n\nThe premises of every John Doe 2 Times are as follows:\n1) The Feds catch and convert Neo-Nazis to do all their dirty\nwork, like bank robbing and building bombing.\n2) Anyone who works for the Feds is a Nazi, neo or not.\n3) The Feds, pore silly critters, can't keep up with all them\nNazis they got on the payroll.\n\nWhen you believe in above premises, any fact can be twisted and\nshaped to fit to justify a conclusion. The resulting reasoning is\ncircular, with the circle growing tighter and tighter as all cognitive\nreasoning ability is wrung out of the mix. The end process can be\ncompared to a blood-thirsty weasel chasing, and then catching its\ntail, chewing it down to the nub and getting to the goody-box in a\nrabid fury for its own sake.\n\nYou see, every true Resistance fighter already knows full well\nthat it was the government that bombed its own building in OKC.\nMcVeigh may have well blown up a Ryder truck, but it was the Fed's\ndemolition charges on the building columns which destroyed the\nbuilding and led to a massive loss of life. We truly know who,\nhow, and why an Amerikan Reichstag was staged.\n\nSo the attraction for Vanderboegh's John Doe II Times within the\nmilitia movement is confirmation that yes, the government was behind\nthe work of terrorists all along. Every terrorist attack is the work of\nthe government, which hires criminals to do it. Nazi criminals.\n\nSo with great fanfare and monomaniacal zeal, Vanderboegh collects\ninformation from major newspapers concerning his conspiracy theories.\nAnd we read it. It is gratifying to read in one place all these\narticles confirming what we knew all along. Thank God for Vanderboegh!\nYes, he must be right in everything he says inserted within all this\nmass media information. What a great selfless patriot Vanderboegh is,\ndistributing this stuff! How sweet it is!\n\nBut understand this: Strip away the mass media articles and get to\nVanderboegh's commentary by itself, and all we have left in the sample\njar is Vanderboegh's X-Communist hatred of anyone who destroys government\nbuildings and government workers or is an effective rebel against\nthe government. They are all Nazis. They are all National Socialists,\na competing brand of socialism from his allegedly former doxology.\nHence my term for him as being an X-Communist. X marks the Spot.\n\nSaying the gubbnmint hired all these agents provocateur to commit\nterrorist activities is Vanderboegh's ticket of admission to the\nmilitia movement. Once you discount the ticket, Vanderboegh sounds a\nlot like a fellow Alabaman: A militia movement composed altogether of\nNazis and other right-wing hate groups are plotting to overthrow \"our\"\ngovernment, from which all good benefits flow. Sound familiar? These\npremises are the same advanced in Morris Dees' morally flatulent\nemissions. The main difference (other than admitting the gubbnmint\nhad a hand in things, the dime admission to the militia general's\nexecutive port-a-potty) between the X-Commie Vanderboegh's message\nand Moreass the Sleezester's ravings is that at least Moreass doesn't\nclaim to be an ex-socialist and gubbnmint hater.",
+    "21": "But as I have previously mentioned in another post, to socialists\nand other creatures of the left what a person THINKS, as opposed to\nhis actions, is all important. If Timothy McVeigh, a loner who was\nwound up setting off our Amerikan Reichstag, had only whimpered something\nabout the \"Equality of Man\" when he lit the fuse, then perhaps he would\nbe recognized by the Dees-Vanderboegh Two-Times as a great freedom\nfighter instead of mere Nazi offal. If Little Timmy Tuttle had only\nbrushed up on his Mao and Che Guevara and trashed the William Pierce,\nthen perhaps all would have been well, sort of like the Unabomber\nManifesto. In any case, it is never too late for McVeigh to \"grow\"\nif he will only renounce Brand Y, National Socialism, in favor of\nThe D-V2 Times's Brand X socialist doxology.\n\nIs the difference between heroism and villany merely what the actor\nthinks? Is bombing a government building and having a part in killing\n19 children an act of terrorism if you have a mental process devoted\nto the advance of German National Socialism but burning down a private\nchurch with 25 or 26 children in it an act of heroism which went wrong\nif you believe in an Amerikan version of socialism?\n\nExactly such are the beliefs and moral values of a sizable proportion\nof the American public. Such are the beliefs in a moral vaccuum of the\nDees-Vanderboegh Two Times. Declare somebody in the militia movement\na Nazi and you can declare open season on them in this country. But\nthans to the D-V2T, the gubbnmint can get the militia movement to turn\nin their own, once demonized.\n\nNow normally, a former professing X-Communist would have a hard time\ninfiltrating an organization of what really are men and women of the\nright. But such are the internal weaknesses of the open militia\nmovement that agents provocateur and useful egotistical idiots can\nslip right on in and have a field day. There is and there has been no\nradar available to detect such. Let me review some past internal\nsecurity lapses that I have seen first hand.\n\n* Back in May, 1995, I was asked by two very crazy women to turn\nmyself in to the FBI as John Doe #2. I politely refused, even\nin the face of what they thought was a very compelling conspiracy\ntheory. I later find out that I was the second person and first\nmale they asked.\nThree weeks later, they show up to the Wichita Common-Law Grand\nJury and the most crazy of the two worms her way into being declared\nCourt Reporter on the basis of her \"militia credentials.\" She had\ninfiltrated a fax network and was in charge of a conference call\nnetwork. Me and a gentleman who knew her very well tried to warn\nthe grand jurors and I threatened the woman with exposure if she\npersisted in infiltration. But none of those grand jurors would\nlisten, until after a day of putting up with her incompetence and\nobstructionism. Then they were more willing to listen and they\ngot rid of her in favor of somebody from Kansas. As it was, I\ngot myself appointed as a bailiff in order to keep an eye on her\nand to buttonhole every neutral juror with the info, but it wasn't\nuntil she and her friend self-destructed the second day that I was\nable to get anyone to listen.\n\nThis matter taught me critical weaknesses of an American Resistance\nMovement are the modern Amerikan's willingness to take anyone's word\nfor what they are without skepticism, a willingness to listen to\n\"experts\" as opposed to thinking for themselves, an inability to set\nup simple precautions to ensure secure systems as opposed to sheer\ndumb luck hoping that they will somehow muddle through.\n\n* Another time in November 1995, I went with a friend to Kansas City\nto meet with the Missouri 51st Militia over the Laura Kuriatnyk\nsituation. It isn't until I am in the car and too far to walk\nback home that I am informed that no, we will not be visiting",
+    "22": "the 51st Militia, but no! instead we will visit Pam Beesley's\nmilitia.\nThere I get to meet Colonel John Parsons and some militia general\nfrom Texas. Parsons gives a 45 minute rant as to how the FBI is\na 'constitutional' agency, not all bad, and how the major media\ndidn't give him enough coverage for his narking out Crazy Willie\nLampley as an alleged mad bomber. Plus a whole lot more idiotic\nnotions. I sit there and I suppose I seem ready to explode.\nAfterwards, I grill the Texas militia general, his supposed\nsuperior, as to whether the Tri-States Militia organization really\nbelieved that nonsense spouted off by Parsons.\nLater on I hear that Parsons took money from the FBI and Beesley\nabandoned her daughters and husband to run off with Parsons.\nOther than the husband, I don't know of anyone who benefited\nfrom that deal.\n\n* I'm at the Gadsden Minuteman Rally in May of 1996, and am setting\nnext to someone prominent in the militia movement and talking about\nmilitia topics one night. Then the word comes that none other than\nMike Vanderboegh is at the gate and Jeff Randall is wondering\nwhether to let him on the property.\n\"I sure hope Jeff keeps him down at the gate,\" the militia person\nsays.\n\"How come?\" I ask.\n\"Because he is such an asshole that if he is let up here he will\nimmediately start a fight.\"\nWell, they gets their wish. I don't get to see Mike Vanderboegh in\nperson. The next day, this person is showing me their Christian\nIdentity Phineas Priesthood hardbound book with several hundred\npages. I immediately start counting noses and figure out that the\nCI, White Nationalists and Freemen types made up over a third to\n40 percent of the attendees.\n\nThis incident set me to thinking about the true numbers of CI and\nWhite Nationalist leaders and their part in Resistance movement. The\nother incidents set me to thinking about the future of the so-called\nConstitutional militia movement, their survivability and their\nactivities -- or the lack of such. Other elements that occurred\nsince the high-water mark for the open Constitutional militia\nmovement, already in decline though we did not know it then, have\nstrengthened my conclusions that the CI and White Nationalist\nResistance cells have their place in our Patriot Coalition as well.\n\nIn Modern Militiaman #5, I set out my line of reasoning for the\n'Constitutional Militias' to recognize the legitimacy of the\nChristian Identity and White Nationalist Resistance organizations,\nand vice versa. Not as part of a plan to bring all groups together\ncollectivised under one fueher or great leader, but as part of a\ncall for toleration and to prevent any civil war arising between\nsuch organizations after the current regime collapses and brings\ndown the civilization with it. I suspected that the open public\nmilitias had less military power to bring to the table, but the\ngreater amount of public opinion. I had no actual operation to\nset in motion to accomplish my suggestion, as how can one set up\nasking people to tolerate and respect the rights of others if they\ndon't have such inherent qualities to call upon themselves?\n\nI knew full well that my proposal would be attacked by petulant\negotists on both sides; tawdry militia generals who would fear losing\ncontol over their 4 or 5 militiamen or fear losing prestige and\nsupport for their views. I was not wrong on either count. I was\nattacked by a revisionist historian on the White Nationalist side.\nI have of course been attacked by a number of militia generals\non the 'Constitutional militia' side. However, these pinpricks\nfrom pricks do not matter: I feel that my message hit home to\nwhat I call the people who matter and that these people of quality",
+    "23": "are mulling the issue over. The Resistance is growing, and it\nis as it should be that even I do not know their location.\n\n   A side issue concerns some very silly and idiic people who\ncannot get over their indoctrination inserted into them by the\ncurrent regime's propaganda machine. They read what I write and\nuse that opportunity to engage their always-present\nself-righteousness generators. I make no bones about how we are\nin a war and how the Resistance has so far bourne all the casualties.\nHow we must prosecute this current war to destroy absolutely those\nwho would destroy our weakened civilization. Such a policy will\ninvolve the deaths of those who would kill us in order to advance\ntheir course to a new Dark Age for mankind. I have no problem\nwith doing that which must be done for our survival and I have no\npatience with the weak sisters and their self-righteous vapors.\nGet your ass out of the road and get to the rear or you will be\ncaught in a cross-fire between good and evil.\n\n   The top story of the militia movement in the past year is the\ndissolution of the open, Constitutional militia movement in favor of\nunderground cells, leaving militia generals like Vanderboegh without\nmuch of a command. This must be hell for a self-absorbed foolish\negotist, especially when he is the only socialist (Ok, Ok,\nX-socialist) in the entire movement. What is Vanderboegh going to\ndo, who is he going to give orders to, with a Movement which has\ngone underground, beyond his vilification?\n\n   Let him stay with his \"regiment.\" Let him run them around. The\npurpose of this set of articles is to make sure he is identified\nand quarantined from carrying out any further mischief with the\npeople who matter in the modern Resistance movement.\n\nPart Three:\n\n   On The Record with The Dees-Vanderboegh Two-Times\n\n[small dot]\n\n[drawing of barbed wire]\n\n[small dot]\n\nA Modern Militiaman Examines \"The Dees-Vanderboegh Two-Times\"\n\nPart 3A\n\nTime sent: 4:18 pm 7/18/97",
+    "24": "On The Record with The Dees-Vanderboegh Two-Times: A Record of Evasions,\nHalf-Truths and Outright Lies.\n\nNow the record of Vanderboegh's ravings considering myself was over\n20K, and untying that knot of of evasions, half-truths, and outright lies\nwould be like plumbing a cesspool. So I will just cut the knot to\nreveal the more glaring of the lies.\n   Of course it is to be expected that I am of course a Nazi. It is the\nterm which the left always attaches first thing to any opposition\nit might face. So Vanderboegh, the X-socialist could be expected to\ndo exactly that when regarding myself. I slipped my publik skule\nindoctrination, I dare think for myself and not hate the same people\nhe hates. So his fury is quite real. To him I am indeed a Nazi.\n\n>Date: Mon, 14 Jul 1997 09:50:53 -0400 (EDT)\n>From: Mo10Cav@aol.com\n>To: Mo10Cav@aol.com\n>Subject: Martin Lindstedt:\n\nJohn Doe Times Editorial Correspondence\nFor The Record\n14 July 1997\n>Martin Lindstedt: PR Flack for Nazis and \"Modern Collectivist Militiaman.\"\n\n   Looking at above message, one can see it was deemed a good move\nfor the brave Nazi-Hunter to not address his missive concerning myself\ndirectly to me.\n\n   But he calls me a \"Modern Collectivist Militiaman.\" Doubtless the\npore sneaking rascal has been called a \"collectivist\" because of his\nX-Communist ways, but I wonder how, if he has any regard for the truth,\nhe can apply it to me.\n   If he read my \"Modern Militiaman\" e-zine, he should know that I have\nadvocated a doctrine of \"Leaderless Resistance\" which is the exact\nopposite of collectivization of militia units. Small, hard to\ninfiltrate 3-5 man cells of ideologues fighting the current regime.\n(Some of whom even I might agree are Nazis if I knew of their existance.)\n   So why does pore Vanderboegh call me a collectivist? I think it\nhas gone beyond the customary terms of endearment for his Nazis-on-\nthe-brain mentality to where it is a character problem: Vanderboegh\nis a liar.\n\n>   Martin Lindstedt, bane of the Missouri Libertarian Party and\nerstwhile editor of \"The Modern Militiaman\", has long been an\napologist for neo-Nazi and Christian Identity Phineas Priests\nas our \"most committed\" allies in the struggle against unconstitutional\n>government.\n\n   You see, Vanderboegh can read someone else's WWW page when he wants\nto dig up dirt on what they are supposed to have said. Yes, of course\nI have been a scourge to the Missouri Libertarian Party. I have been\ncastigating them for behavior pretty much like that of Vanderboegh.\nSince I do my best to make the world uncomfortable for liars and\nphonies, yes, I suppose I could indeed be called \"the bane\" of the\nMoLP and of Vanderboegh too, for that matter.\n   Strip off the last phrase, and the sentence above concerning myself\nwould be out of place on Moreass the Sleezester's Klanwatch or\nDocturd Mark Pitsavages' Militia Lapdog WWW pages.\n\n>   Lindstedt sings a siren song, seductive to the ear of some in the\nConstitutional militia movement who long for allies, any ally, in\nthe coming fight. Those familiar with my work know that I have"
+   }
+  },
+  "4": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is an independently produced political commentary zine from the 1990s militia movement."
+   },
+   "topics": [
+    "Politics & DIY"
+   ],
+   "vibes": [
+    "angry",
+    "gritty",
+    "defiant"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "1997",
+    "evidence": [
+     "year: '1997'"
+    ]
+   },
+   "facts": [
+    "The publication is titled 'The Dees-Vanderboegh Two-Times, Standard Issue' (page 25 metadata).",
+    "It features a debate between Martin Lindstedt and Mike Vanderboegh (page 25).",
+    "Part 3B is dated July 18, 1997 (page 29)."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": true,
+    "personal_info": false,
+    "notes": "Pages 25-30 contain discussions involving hate groups, neo-Nazis, and racist ideologies in a political polemic context."
+   },
+   "texts": {
+    "25": "long warned against adopting the attitude of \"the enemy of my\nenemy is my friend.\"  Anyone who has read The Turner Diaries (or\nstudied the history of predecessor collectivists such as the\nGerman National Socialist Party or the Russian Bolsheviks)\nunderstands that the punishment for such delusions on the part\nof putative \"allies\" of neo-Nazis is becoming merely the last\ngroup in a long line of Nazi victims.  Instead of \"the enemy of\nmy enemy is my friend\", it would be more fitting to say \"with\n>friends like these, who needs enemies?\"\n\n   Again, like Pitcavage and the Sleezester, a web of innuendo\nis weaved out of Vanderboegh's bottomless capacity to lie.  But we\nare beginning to see the first iteration of the nonsense which\nis the mainstay of Vanderboegh's drivel:\n   The Nazis are not my friends.  They are bad people.  They disagree\nwith my version of socialism.  Therefore they can't be your friends\nbecause I am your friend and they ain't my friend.  I don't have too\nmany friends.  Don't you and them Nazis be friends or I'll be pissed\nand very put out with you.\n   Once you understand Vanderboegh's internal dialectic, the rest of\nVanderboegh's drivel should become clear.  Little 'ol Nazi me proposes\nto break up Vanderboegh's collective, his audience, and leave him\nall alone in the dark with Comrades Moreass the Sleezester and\nDr. Mark bewailing the doubtless Nazi-inspired revolt of the militia\nlumpenproletariate.\n\n>  Mr. Lindstedt apparently asked his question without recognizing\n>in advance that Mr. Harris was one of those \"allies\" he would\n>have us embrace.  I believe the phrase is:  \"hoist upon his own petard.\"\n\n   Well, as mentioned before, that night I forgot to dig up the fruit\njar with the Nazi Party mailing list.  How very foolish of me.\n\n>I present the following correspondence (and my dissecting commentary\n>thereon) for the edification, amusement and education of all the\n>Constitutional Militiamen who read the John Doe Times.\n>-- Mike Vanderboegh, 1 ACR\n>Editor, The John Doe Times\n\n   It's dialectic time.\n\n>******************************************************\nIn a message dated 97-07-13 16:02:20 EDT, you write:\n\nSubj:  Re: SAFAN NO. 538.  Who is Larry Wayne Harris?  -OR-  The Coming\nHolocaust.\nDate:  97-07-13 16:02:20 EDT\nFrom:  mlindste@mail.clandjop.com (Martin Lindstedt)\nTo:  Mo10Cav@aol.com (Mike Vanderboegh)\n\nAt 10:33 AM 7/12/97 -0400, you wrote:\nIn a message dated 97-07-12 09:00:11 EDT, you write:\n>\n>\"Who is Larry Wayne Harris?\"\n>\n>Well, in point of fact, he's one of those \"hardcorps\" neo-Nazis you're so\n>fond of singing the praises of.  Federal rent-a-Nazi, more like.  -- Mike\n>Vanderboegh\n\n> (Lindstedt replies:)\n\n   Maybe he is.  Did I not allow how he was a useful idiot for\nFreeh's Biologicals Inc.?  But why is it such a big deal to\nyou as to the religious and racial views of a rat?\n   I have found that a man of the right judges a person by their",
+    "26": "actions and that a man of the left judges people by what they say\nor think.  Therefore Stalin, Mao and Pol Pot are OK while Adolf\nHitler is the anti-Christ.  You former flower-children never grow\nup, do you?\n>******************************************************\n>MV's response:  I am not a \"former flower-child\".  I am an ex-communist,\n>a fact which I have never made any bones of.  \"Flower children\" smoked\n>dope and swapped sexually transmitted diseases along with their\n>illusions about peace, love and fuzzy socialism.  The people I hung around\n>with (and, indeed, that I was myself) were the ideological twins of the\n>neo-Nazis and Phineas Priests: true-believing collectivists who would\n>kill you in a heartbeat if the party leader (read commisar or fuhrer,\n>it makes no difference) ordered it.\n\n   Yes, pore Mikey was the not exactly the life of the Party.\nThe more things change, the more they remain the same.\n\n>  I have never apologized for communist murderers such as Stalin,\n>Mao or Pol Pot-- at least not since the late Seventies . . .\n\n   Let's get the story right, Mikey.  Never apologised for communist\nmurderers . . . -- at least not since the late Seventies . . .?\nOr at least maybe not since last night sometime around 7:30 p.m.?\n\n\n>. . . when the truth about the killing fields destroyed any illusions\nI had about asian communists (or any others) being little Jeffersonian\ndemocrats.  The lies and hypocrisy I saw in the communist and socialist\nmovements of my youth are the same in neo-Nazi and racial collectivist\n>groups you admire.\n\n   Oh well, the truth has an uncomfortable way of coming out and biting\nyou liars.  Maybe you would have had a more fun time and been a little\nbit better human being if you would have drank a little more beer and\ngot a little more nookie rather than laying the groundwork for being\na doctrinnaire Communist.  And like the whore who got religion, why\nmust you assume that I am suffering from the same disease you willingly\ncontracted?\n\n>There is no greater anti-communist than an ex-communist.  You may rank\n>me as both, thank you very much.  Indeed for all your self-proclaimed\n>\"realistic\" view of the world, it is somewhat astounding that you\n>haven't noticed that Nazis are simply a twisted permutation of the\n>collectivist impulse.  They are no better, or worse, than communists.\n\n   You still ain't got over imposing your views on others, have you\nVanderboegh?  The same very traits which you developed in being a\nCommunist you use in being an X-Communist.  In your present view,\nanyone who disagrees with you is a Nazi.  Well, I refuse to take your\nlittle mark in return for a marker to name you as you would wish.\nI will not exchange my gold for your slag metal in any exchange of\nviews or labels.\n\n   (Here a paragraph or two of the Great Patriotic War's political\nhistory lesson was deleted.)\n\n>Martin, as someone who was doing clandestine armed political work\n>(albeit for the wrong side) when you were in short britches, . . .\n\n   Yes, yes.  Age is a claim for \"expertise.\"  Far be it for people\nto think for themselves if they can pay an expert to do it for them.\n\n>I can tell you that I pay attention to both what someone says AND\n>what someone does.  \"By their works ye shall know them,\" a preacher",
+    "27": "told me in my youth.  I'm \"grown up\" enough to recognize the truth\nin that.  I'm curious, though, to know what part of the \"works\" of\nthe Nazis you don't understand?\n\n   A look at your works was sufficient.  And knowing those works I\nam supposed to take your word on anything?  Need I satisfy your\nrhetorical curiosity?\n\n>>>******************************************************\n>>>  I do not see any point to grouping everyone who may not be as\n>>> advanced in their professed love of blacks, Jews and Hispanics\n>>> as I might be, politically collectivizing them to my right, and\n>>> then thrusting them all beyond the pale as not so good as I am.\n>>> Such an approach, while gratifying to the ego, is rather\n>>> unproductive.  Such reasoning, a staple of Fed and media 'thought,'\n>>> should be alien to Patriot thinking.  I know why the Feds and major\n>>> media parrot such a line.  Why do you?\n>>>******************************************************\n>>>MV: Again, you mistake the \"politically correct\" ravings of Dees & Co. with\n>>>the thrust of my opposition to the neo-Nazis and their \"Christian\" Ident\n>>>allies.  Ego and political correctness have absolutely nothing to do with\n>it.\n\n   Is that right?\n\n>>> The enemy of my enemy is not MY friend.  Get it?  Just because Dees\n>>>opposes neo-Nazis for money, does not mean someone who opposes them for\n>>>principle is Dees' friend.  Just because the neo-Nazis mouth\n>>>anti-Administration rhetoric does not make them my friends, either.\n>>>Not by a long shot.\n\n   Tell you what.  Why don't you arrange the partnership of\nThe Dees-Vanderboegh Two-Times so that Moreass the Sleezester\ngets all the money and you get all the love?\n\n>>>I don't know what kind of behavior you show to \"allies\", or you\n>>>expect them to show to you.  My allies are people who I can trust\n>>>not to stab me in the back.  People who I can tie my flank to in\n>>>the sure and certain notion that they will not break and leave me\n>>>high and dry.  People who would tell me the truth, even though I\n>>>might not like to hear it, or it reflects poorly on them.  People\n>>>who I would share the last box of ammo with, and who would do\n>>>the same for me.  People I can trust not to get me killed just\n>>>because their \"fuhrer\" told them it was time to \"change policies.\"\n\n   I was unaware you had any friends in the militia movement.\n\n>>>Most importantly, my allies are people who look at things\n>>>unsentimentally, whose eyes are not clouded by hate or dogma, by\n>>>guided by principle.\n>>>   Constitutional principles they are, without regard of race,\n>>>creed, color or religion.  And I'm sure some of my allies are\n>>>\"racist\", by definition.  So what?  By definition the First Amendment\n>>>gives anyone the right to hate anyone else in this country.\n\n   And you get down on me for allegedly saying a few nice things about\nNazis?  What a very confused hypocrite you are, Vanderboegh.\n\n>>>But the point of the rest of the Constitution is to make sure that\n>>>no one group of \"haters\" gets to exercise undue negative influence\n>>>over another to their detriment.  I don't care if someone has formed\n>>>opinions that I haven't about any other group in the country, as\n>>>long as they adhere to the rules of our Constitutional Republic as",
+    "28": "laid down in the Constitution.  That's why we're called \"Constitutional\"\nmilitiamen and women.  (I had to laugh at the hair-splitting, legalese\nin your essay \"There ain't no such thing as a Constitutional Militia.\"\nWhat part of the concept, \"Citizens under arms to enforce their\n>>>Constitutional liberties\" don't you understand?)\n\n   Mike Vanderboegh, Constitutional scholar.  Where exactly is the\nVanderbaugh clause mentioned in the Constitution?  I know the Supremes\nthink the Constitution says what they think it says, but I was unaware\nof a clause in it giving you the power to add or detract from it.\n\n   Article 1, Section 8 of the U.S. Constitution says\n   The Congress shall have the power To . . .\n   . . . To provide for organizing, arming, and disciplining, the\nMilitia , and for governing such Part of them as may be employed\nin the Service of the United States, reserving to the States\nrespectively, the Appointment of the Officers, and the Authority\nof training the Militia according to the discipline prescribed\nby Congress.\n\n   So is your little private army recognized by the Congress or the\nstate of Alabama?  No?  Then why must you call it a 'Constitutional\nmilitia' when it really is no such thing?\n   Obviously, you have no respect for the Constitution if it says\nsomething you disagree with.  But you use that tattered scrap of\npaper to justify anything you want to do, just like the government\ndoes.\n\n   Nobody has been able to legitimately challenge the basis of\nmy article.  Between a third or a fourth of it was directly from\nthe Virginia ratifying convention, where Anti-Federalists like\nPatrick Henry and George Mason urged the Virginians to not ratify\ngiving up their militias to the U.S. gubbnmint.\n\n>>>******************************************************\n>>>   Why are you engaged in the current propaganda war, the current\n>>> kulturkampf, in spreading the notion that the effective\n>>> Resistance = overt racism and thus a threat to the further decay of\n>>> this civilization?\n>>>******************************************************\n>>>MV: \"Kulturkampf\"?  My, we are using big Nazi words.\n\n   Every big German word is a Nazi word?  No grammar existed for the\nGerman language before 1933?\n\n   You have Nazis on the brain, Vanderboegh.\n\n>There is not a neo-Nazi or Christian Identity group that you can name\n>that I could not name a top-level federal informant in (and oft times\n>their control agent).  This includes some of the biggest names in \"der\n>Kampf\" including men who have set up supposed unknown-to-the-Feds\n>\t\"leaderless resistance\" cells.\n\n   OK, I note your friendliness with the feds.  You and Moreass the\nSleezester are have access to the gubbnmint's enemies list.  I sure\nhope my name is on it.\n\n>>> What a joke!  I do not sell the concept short.  Indeed, I spent\n>>>three years of clandestine organizing in the Constitutional militia\n>>>movement before I was \"outed\" by a careless contact.\n\n   OK, I'll grant that you are incompetent to run a Resistance cell.\n\n>But the neoNazi movement, it's mailing lists, it's phone conversations",
+    "29": ">and it's leaders have all been for sale for the last 30 or 40 years.\n>Dennis Mahon once told me in a phone conversation that there wasn't a\n>man or woman in his \"Movement\" (which I hope you understand is not\n>the same as mine) that wouldn't sit at home and do nothing if the\n>Feds paid them $20,000 a year.  And you want to make people like this\n>your allies?\n\n   Sounds to me like I'd rise pretty far pretty fast in the Nazi\nmovement if their leadership is stupid enough to talk to you.\nSounds to me like they are suffering from ineffective leadership.\nSo I'll continue to fight for the fun of it and have them pay me\noff in heads when we win.\n\n[drawing of barbed wire]\n\n\nA Modern Militiaman Examines \"The Dees-Vanderboegh Two-Times\"\n\n\nPart 3B\n\n\nTime sent: 4:18 pm  7/18/97\n\n\nOn The Record with The Dees-Vanderboegh Two-Times: A Record of Evasions,\nHalf-Truths and Outright Lies.\n\n\n>>******************************************************\n>>You are of sufficient age to recollect that\n>> thirty years ago in your area of the country that segregation was\n>> a patriotic given.  Perhaps the people who you claim to be Neo-Nazis\n>> now would have fit in quite well in the South 30 years ago without\n>> feeling a need for the more extreme political baggage they carry now.\n>> Thirty years ago perhaps it was you who were the socialist, and\n>> alien to your section's customs and mores.  In which case would it not\n>> have been better for you to have gone to work in a Yankee newspaper\n>> writing forced-integrationist drivel and otherwise openly pissing on\n>> the graves of your Confederate great grand-sires?\n>> ******************************************************\n>>MV: Uh, a couple of points here.  First, the Klan of the Fifties and\n>>Sixties had no truck with neoNazis.  Couldn't stand 'em.  Why?  Well,\nthey might have been racists, but most of them (or their brothers or\ncousins) had been to Europe in World War II and had no love for the",
+    "30": ">swastika.  Had seen it's fruit first hand.\n\n   Yes, and it is thanks to your lying tongue and that of your ally\nMorris the Sleezester that modern-day Kluckers have become affiliated\nwith the Nazis.  Perhaps not at all, other than in you and the\nSleezester's wishful imagination.\n\n>>Also, again you are making the argument that terrorism and\n>>terrorists = effective political resistance.\n\n   Now where did you get that argument that I allegedly said?  You\njust made it up, didn't you?  That's what you do with anyone that\ndisagrees with you.  You put your own words in their mouth and\nthen attack them for what you said they said.  It is a rather\ncontemptible trick of long usage with you and your fellow\nleftists, isn't it?\n\n>>In fact it was the church bombings and assassinations which broke\n>>the back of the state's rights movement, although most of its\nadherents were opposed to terrorism as practiced by the FBI-\ncontrolled Ku Klux Klan.  Do you think that's some kind\nof accident?  Do you think that by allying yourself with\nfederally-controlled terrorists today that you serve the cause\n>of liberty any better than what happened in the Sixties?\n\n   You seem to be on better speaking terms with the fedrals, and\nthe federally-controlled terrorists than I am.  I don't speak to\nFBI plants or agents provacateur.  In fact, I advocate a policy\nof decentralization for the Resistance movement.  If those cells\nwere to engage themselves in what you, the Feds, and Morris the\nSleezester call a 'terroristic' activity, then I would might indeed\neither condone or keep silent concerning it.\n\n>>Absent the terrorism (which dominated the headlines, fed right into\n>>the Northerner's preconceptions if not prejudice about the South and\n>>broke the back of the legal resistance to federal power), the state's\n>>righters might have had a chance to make their case (or at least\ngive their political leaders a chance to use the doctrine of\ninterposition effectively).  Identified in the public mind with\nterrorists, they could not make the political and legal points\nnecessary to win their case.  I happen to believe that enforced legal\ndiscrimination was a bad case to put the Tenth Amendment to, but\nthe fact is that any chance to preserve the right of the states to\ndeal with their own affairs was destroyed by the federally-controlled\n>terrorists.  See any parallels?\n\n   You concede way too much ground to the feds by default.  They\nrun the Klan.  The Klan runs wild.  This lets the feds increase their\npower over the states \"legally\".\n\n   When all this hopped, by prior admission, you were an open\nCommunist, not a X-Communist.  You thought it was just fine.  No\nwonder you are such a fixture in the FBI-Klan axis.\n\n>>Second, they ain't necessarily MY \"Confederate great grand-sires,\"\n>>although that doesn't mean I don't honor their sacrifice.  I came\n>>to Alabama in 1985.  By virtue of my sterling personality and\n>>spiritual growth, I hope to attain an official Southern green card\n>>in another couple of years.  I was born in Michigan, shanghaied at\n>>an early age and raised in Ohio amongst the \"heathen Buckeye\".  Most\n>>of my \"great grand-sires\" wore the blue, although there was\n>>(we think) at least one of our folk on my mother's side of the\n>>line who fought for the Confederacy.\n\n   OK, OK, my mistake.  You are a carpetbagger instead of a\nscalawag."
+   }
+  },
+  "5": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is a self-published political zine featuring correspondence and polemics between militia members."
+   },
+   "topics": [
+    "Politics & DIY"
+   ],
+   "vibes": [
+    "angry",
+    "defiant",
+    "gritty"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "1997",
+    "evidence": [
+     "page 35: 'Date: Fri, 18 Jul 1997 18:01:16 -0500'"
+    ]
+   },
+   "facts": [
+    "Martin Lindstedt is the editor of The Modern Militiaman (page 34).",
+    "Mike Vanderboegh is the editor of The John Doe Times and 1 ACR (page 34).",
+    "The emails shown are dated July 18 and July 19, 1997 (pages 35-36)."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": true,
+    "personal_info": true,
+    "notes": "Pages 31-36 contain hate speech references (Nazis, white nationalists) and personal email addresses."
+   },
+   "texts": {
+    "31": ">>This apparently does not alienate the numbers of native Alabamians\nwho support my leadership of the 1st Alabama Cavalry Regiment\n>>(Constitutional Militia).\n\n    Let's see. It is neither the \"First\" nor an \"Alabama\" nor a \"Calvary\"\nnor a \"Regiment\" nor a \"Constitutional Militia.\"  First presupposes the\nexistence of a \"Second.\" It is not a militia recognized or officered by\nthe State of Alabama. I doubt you have any war horses. Nor do you have\na regimental-sized unit, although you might muster up a half squad.\nAnd we have already covered how you are not a Constitutional Militia.\n    But if some fools want to make you a militia general over whatever\nit is, then it is fine by me.\n\n>>It may be because I enunciate principles they believe in.  It may be\nbecause they trust me not to do anything that will get them killed without\npurpose or principle.  It may be because no one else was stupid enough\n>>to take the job.\n\n    Bingo.\n\n>But there it is.  In any case, I piss on no one's grave, save Hitler's\nand Stalin's, and a few of their collectivist buddies now merrily\nblazing in hell.  And I promise you this, I'll piss on Timothy\nMcVeigh's grave and that of every federally-sanctioned neo-Nazi\nand Christian Identity terrorist who killed those 168 people in\n>Oklahoma City the moment they're in the ground.\n\n    See how quickly federal activity in this matter is forgotten.\nTimothy McVeigh and Nazis are solely responsible for 168 deaths.\nYou forgot your ticket to the militia movement, Vanderboegh.\nAttach it to your neck if you are going to lose it. Stop putting\nall the blame on your Nazis and put more on the feds.\n    Doesn't any of them fed Okies wish you would stop exploiting them\nVanderboegh.\n\n>And if you rank yourself as their friend and ally and kill some\n>innocents yourself, I'll piss on yours as well.\n\n    Since you have all the characteristics of a dog save fidelity,\nperhaps you had best learn to keep some urine in reserve.\n\n>>**********************************************************\n>>     The White Nationalist and Christian Identity movements have been\n>> hurt as a result of the rapscallions you document betraying them and\n>> selling them out.  For a full decade at least they have borne the\n>> brunt of the Resistance and taken the casualties long before the\n>> middle-class suburban militia general tried their hand at the game of\n>> playing at revolution.\n>>**********************************************************\n>>MV: \"Rapscallions\"?  Sounds like you need to take a job of neoNazi\n>>Counter Intelligence Officer instead of impersonating a liberty-loving\n>>militiaman.\n\n    You were asking a question?  Yes, as a matter of fact I still\nbeat my wife.\n\n>>**********************************************************\n>>     Frankly, the militia generals, with their incessant declarations\n>> and screeching of love for everyone, have been a considerable\n>> disappointment for anyone wanting to get anything serious accomplished.\n>>**********************************************************\n>>MV:  a. I ain't a general, never claimed to be.\n\n    Well you do claim to be the CO of the \"First\" \"Alabama\" \"Cavalry\"",
+    "32": "\"Regiment.\"  A regiment's Table of Organization and Equipment calls\nfor a brigadier or major general because a regiment is larger than\na brigade but smaller than a division.\n    Of course if you went by the actual TO&E;, you would be a militia\ncorporal.\n    But as even you could have guessed, I use the term 'militia general'\nas pejorative one to denote meglomaniacs leading small bands of open\neasily infiltrated, ineffective 'Constitutional militiamen.'\n    You might have forgotten, but you used much the same logic in your\nattack on the hapless militia generals of the U.S. Theatre Command.\nBut consistency and honor are not your strong suits, are they\nVanderboegh.\n\n>> b. I don't \"love\" everyone, but I see the two \"declarations\" that\n>>I've had occasion to author (and that thousands of Constitutional\n>>militia folk signed onto) as a good way to delineate the ground\n>>you will fight for, and why.\n\n    Yes, I remember your gas-bag \"declarations.\" They consisted in\nstripping everyone you considered not as good as you to political\nperdition.  I found them self-indulgent and foolish. So no, I did\nnot sign them.\n\n>> c. As far as being a \"disappointment\" to folks \"wanting to get\n>>anything serious accomplished.\"\n\n    What have you accomplished, except the vilification of everyone\nwho won't kiss your ass? You plagiarize major press reports and\ninterspace them with your petty hatreds of others. You report on\nFederal informants and then put the emphasis on the informant's\nand provacateur's activities and downplay the gubbnmint's.\n    When it comes down to it you act more like an agent provacateur\nand gubbnmint provacateur.  That's why I call your rag The\nDees-Vanderboegh Two Times.  For all practical purposes, that is\nexactly what it is.\n\n>> What serious things did you have in mind to accomplish?  More OKCs?\n>>You want to validate the federal police state, perhaps?  Or do you\n>>want to skip the Turner Diaries-like repression and go straight to\n>>the Day of the Rope?\n>> Is Rahowa (racial holy war) what really floats your boat?\n>>\n>>The key thing here, what do YOU want to accomplish, Mr. Lindstedt?\n>>I have drawn few conclusions about you from your previous writings\n>>save this:\n\n    So you are hard pressed to show what you have ever done that amounts\nto getting anything serious accomplished.  Having nothing to show for\nit, you immediately go back to vilifying others to conceal your own\nshortcomings. You accuse me of a whole bunch of things which 'float\nyour boat' and then dishonestly claim you \"have drawn few conclusions\nabout [me] from [my] previous writings.\" You obviously have no\nappreciation for honor or the truth save as a rat appreciates a rat\ntrap.\n\n>>\n>>You once wrote, in reference to OKC and other terrorist actions that\n>>\"There are no innocents\".  The babies in that daycare weren't\n>>innocents, Mr. Lindstedt?  The people who visited the federal\n>>building, or even the non-law enforcement federal employees weren't\n>>innocents, Mr. Lindstedt?  What is there about an Agriculture\n>>Department employee, that by virtue of the job alone, requires his\n>>or her death?  The very concept that there ARE innocents in war, that",
+    "33": ">>there are laws of land warfare that must be respected by belligerents\n>>including the refraining from attacks on innocent civilians is\n>>what separates civilized armies from butchering barbaric hordes.  The\n>>moment you believe, as you apparently do, Mr. Lindstedt, that there\n>>are no innocents-- at that moment you become a barbarian.  Do you\n>>shoot helpless prisoners, too, Mr. Lindstedt?  Rape female POWs?  Or\n>>is killing babies with precisely targeted bombs the end of your own\n>>catalog of personally-allowable atrocities?\n\n>>If I am a \"disappointment\" to terrorists and barbarians, Mr. Lindstedt, I\n>>proudly wear the title.\n\n    I will answer the more honest of your allegations at a later period.\nSome of them are valid questions, and the truth should come out by\nexactly what I mean by the phrase \"There are no innocents.\"  I\nadmit that I can and probably will indeed have to exercise the hard\nand ruthless side of my nature to effectively win the coming Great\nCivil War.\n    However, most of above laundry list of atrocities are probably\nwhat you would do if you were placed in a position of authority.\nI have not detected any honorable or decent streak in your nature,\nVanderboegh.\n\n>>**********************************************************\n>>\n>> I asked you before, and still ask you now for a serious debate on\n>> recognizing the Christian Identity, White Nationalist, and even Neo-Nazi\n>> place in the overall Resistance movement.  You have refused.  Which is\n>> of course your right and is irrelevant in any case.  Your refusal to\n>> raise your views in any open forum means merely that by default these\n>> people will take over the vanguard, as they have already.  You are\n>> presently cooly viewed as a militia-general collaborator with Morris\n>> Dees -- a scalawag narking out your kin for the benefit of federal\n>> carpetbaggers.\n>>**********************************************************\n>>MV: I guess I should have responded to you before, but I've been a\n>>little busy \"narking out\" (as you say) for the Constitutional militias\n>>your federal-terrorist partners.  Not for Morris Dees, who by the way\n>>never lists a federal operation in his literature unless it's to assist\n>>his federal overseers in one way or another.  (Check for pre-bombing\n>>mentions of Elohim City in Klanwatch.  A classic case of \"the dog who\n>>didn't bark.\")  Morris does not count me as a friend.  I am in fact\n>>one of his worst enemies, and have done more than most to expose him.\n>>Deeswatch, my first on-line effort, has sent hundreds of pounds of\n>>Dees-related material via FedEx to people who have been slandered by\n>>him and are suing him (or considering same) all over the country.\n\n    I'm quite sure that you have been indeed narking out somebody for\nyour own benefit.\n\n    As regarding you and Morris the Sleezester, yes, you have had a\nnumber of lover's quarrels.  But that's all they are.  Strip you of\nyour waving around your price of admission to the militia movement,\nthe federal paymasters and then downplaying federal involvement to\nblame Nazis, and you are a Morris the Sleezester klone.  Nothing\nmore.  Nothing less.\n\n>>I guess you may consider this my \"serious debate\" response.  I look\n>>forward to more of your defense of the indefensible.  It is amusing\n>>if nothing else, and very revealing to exactly the people you hope\n>>to convert to your line of thinking.\n\n    Invective is indeed your only debating skill.  Logic and reason are\nbeyond your ken.",
+    "34": ">>\n>>As far as \"federal carpetbaggers\", I must confess that I have had\n>>limited personal experience with the type, almost all of whom are\n>>reputed neoNazis and Christian Identity FBI assets, who coincidentally,\n>>you spend an awful lot of time defending.\n\n    More guilt by association.  Sure you are really an ex-socialist?\n\n\n>>**********************************************************\n>>\n>>   You do not understand and cannot understand the people you write\n>>about because you have no empathy for them.  That which you do write\n>>about the traitors and informants within our midst does not detract\n>>from our views and it adds to our unit security.  So yes, even you\n>>serve a purpose.  We listen to you, although you are not viewed with\n>>any affection or respect.  They understand you very well.\n>>\n>>-- Martin Lindstedt.\n>>\n>>**********************************************************\n>>MV: Well, I guess I can rest easy now that I know I \"serve a purpose\".  The\n>>\"within our midst\" quote I guess means that you have dropped all\n>>pretense and identify yourself with the neoNazis, et al.  I'm glad\n>>I've been able to help you come to this self-knowledge, grass-hopper.\n>>Of course, I guess I knew it all along, but it's nice to know for the\n>>wider audience.  I seek neither affection nor respect from the\n>>Clintonistas and their neo-Nazi terrorist allies.\n\n    Anyone who disagrees with you is a Nazi.  That is the sole sum\nof your contribution to the Movement.\n\n>>\n>>You're quite wrong you know.  While it is true I have no empathy for\n>>your buddies, I understand them all too well.  So do 168 Oklahomans I\n>>could name.\n\n    I have no idea as to why they would need burial, with a moral vulture\nlike you ready to gobble them down for your own self-advancement.  You\nwill never stop exploiting their deaths for your own purposes, just like\nClinton, and Dees.  Three buzzards sitting on the same limb, in communion,\nwith the ground below stained with the dung from a feast of their victims.\n\n\n    --Martin Lindstedt,\n    Editor, The Modern Militiaman.\n\n\n    >--Mike Vanderboegh, 1 ACR\n    >Editor, The John Doe Times\n\n[drawing of barbed wire]",
+    "35": "Hate Mail From Red Mike's Gruppenschiessenkopffuerhers\n\nTime Sent: 6:43 a.m. 7/19/97\n\n\nReturn-Path: (tdarby@bham.net)\nDate: Fri, 18 Jul 1997 18:01:16 -0500\nX-Sender: tdarby@bham.net\nTo: mlindste@clandjop.com (Martin Lindstedt)\nFrom: Ted (tdarby@bham.net)\nSubject: Re: A Modern Militiaman Examines \"The Dees-Vanderboegh Two\nTimes\" Part 2\n\nnazis are the scum that needs to be flushed....\n\nAt 04:16 PM 7/18/97 +0100, you wrote:\n>     A Modern Militiaman Examines \"The Dees-Vanderboegh Two-Times\" Part 2\n>\n>     In a Part 1, I used humor to highlight Vanderboegh's pretentions\n>as to the factual basis for his John Doe II Times.  Now I will\n>attempt to bring reason to bear.  An ability to reason is in short suppy\n>in the militia general community, and Vanderboegh is certainly no\n>exception to that general rule.\n>(snip)\n-------------------------------------------------------------------------\n\nReturn-Path: (tdarby@bham.net)\nDate: Fri, 18 Jul 1997 18:01:29 -0500\nX-Sender: tdarby@bham.net\nTo: mlindste@clandjop.com (Martin Lindstedt)\nFrom: Ted (tdarby@bham.net)\nSubject: Re: A Modern Militiaman Examines The Dees-Vanderboegh\nTwo-Times, Part 3A\n\nbaby killing bastard......ie. nazi\n\nAt 04:17 PM 7/18/97 +0100, you wrote:\n> On the Record with The Dees-Vanderboegh Two-Times: A Record of Evasions,\n> Half-Truths and Outright Lies.\n>\n>\n>     Now the record of Vanderboegh's ravings considering myself was over\n>>20K, and untying that knot of of evasions, half-truths, and outright lies\n>>would be like plumbing a cesspool.  So I will just cut the knot to\n>>reveal the more glaring of the lies.\n>     Of course it is to be expected that I am of course a Nazi.  It is the\n>term which the left always attaches first thing to any opposition\n>it might face.  So Vanderboegh, the X-socialist could be expected to\n>do exactly that when regarding myself.  I slipped my publik skule\n>indoctrination, I dare think for myself and not hate the same people\n>he hates.  So his fury is quite real.  To him I am indeed a Nazi.\n>(snip)\n-------------------------------------------------------------------------\n\nReturn-Path: (tdarby@bham.net)\nDate: Fri, 18 Jul 1997 18:01:42 -0500",
+    "36": "X-Sender: tdarby@bham.net\nTo: mlindste@clandjop.com (Martin Lindstedt)\nFrom: Ted (tdarby@bham.net)\nSubject: Re: A Modern Militiaman Examines \"The Dees-Vanderboegh Two\nTimes\" Part 3B\n\nhurts when you lose face and can't pretend to be something that you never\nwill be....nazi bastard\n\nAt 04:17 PM 7/18/97 +0100, you wrote:\n>On the Record with The Dees-Vanderboegh Two-Times: A Record of Evasions,\n>Half-Truths and Outright Lies.\n>\n>\n>**********************************************************\n>>>>You are of sufficient age to recollect that\n>>>>thirty years ago in your area of the country that segregation was\n>>>>a patriotic given.  Perhaps the people who you claim to be Neo-Nazis\n>>>>now would have fit in quite well in the South 30 years ago without\n>>>>feeling a need for the more extreme political baggage they carry now.\n>>>>Thirty years ago perhaps it was you who were the socialist, and\n>>>>alien to your section's customs and mores.  In which case would it not\n>>>>have been better for you to have gone to work in a Yankee newspaper\n>>>>writing forced-integrationist drivel and otherwise openly pissing on\n>>>>the graves of your Confederate great grand-sires?\n>>>>**********************************************************\n>>>>MV: Uh, a couple of points here.  First, the Klan of the Fifties and\n>Sixties had no truck with neoNazis. Couldn't stand 'em. Why?  Well,\n>>they might have been racists, but most of them (or their brothers or\n>>cousins) had been to Europe in World War II and had no love for the\n>>swastika.  They had seen it's fruit first hand.\n>\n>    Yes, and it is thanks to your lying tongue and that of your ally\n>Morris the Sleezester that modern-day Kluckers have become affiliated\n>with the Nazis.  Perhaps not at all, other than in you and the\n>Sleezester's wishful imagination.\n>\n>(snip)\n-------------------------------------------------------------------------\n\nMr. Darby:\n\n    I would like to pay homage for you sticking by your friend.\nIt is a good thing that Mr. Vanderboegh has friends who will stick\nby him when times get rough. Your messages above confirm that I\nhave indeed hurt Mr. Vanderboegh's standing in the militia movement.\nI will not deny that I planned this course of action, nor that I\nintend to finish Mr. Vanderboegh off as a force on the left to be\nreckoned with in the Constitutional militia movement.  But I hope\nthat if ever my enemies get me in a similar position that I will\nhave good friends like yourself with Mr. Vanderboegh to support me\n-- right or wrong.\n\n    I hope you will believe me when I say I have nothing personal\nagainst Mr. Vanderboegh.  Let me tell you why I pursued this\ncourse of action, suckering Mr. Vanderboegh into acting like\nhimself:\n\n    1. As proved by your exchange of letters, and by his previous\nwritings, Mr. Vanderboegh is not an ex-communist.  He retains\nall the characteristics and symptoms of his former condition.\nWhile he is in a state of denial concerning this matter, it is\nself-evident that has in no way changed from being a communist.\nHe will have to re-educate himself, and there are no chapters nor"
+   }
+  },
+  "6": {
+   "language": "en",
+   "is_zine": {
+    "verdict": "zine",
+    "reason": "It is a self-published political and movement critique zine from the 1990s militia scene."
+   },
+   "topics": [
+    "Politics & DIY"
+   ],
+   "vibes": [
+    "angry",
+    "gritty"
+   ],
+   "origin": {
+    "publisher": "",
+    "collective": "",
+    "city": "",
+    "country": "",
+    "year": "1997",
+    "evidence": [
+     "page 41: 'Copyright 1997. Dees-Vanderboegh Two-Times'"
+    ]
+   },
+   "facts": [
+    "page 41: Copyright 1997 by Dees-Vanderboegh Two-Times.",
+    "page 41: Web address listed as http://www.mo-net.com/~mlindste/dv2t.html."
+   ],
+   "content": {
+    "explicit": false,
+    "hateful": true,
+    "personal_info": true,
+    "notes": "Pages 38, 39, 41 contain email headers with email addresses and users exchanging hostility and insults."
+   },
+   "texts": {
+    "37": "12-step programme for Communists Anonymous.  I hope that both you\nand him will seek treatment together.\n\n    2. He just wouldn't stop fighting with the other militia generals\nand bullying and tormenting people verbally and intellectually\nsmaller than him, or more honest about their ideology.  So I had\nto pull one fang, remove his spray glands, declaw him, and remove\none testicle.  But I did leave him his cunning little black coat\nwith the white stripe down the tail.\n    But seriously: He does not really have any true ideological\nallies in a movement populated by the right.  He has called\neverybody in the Movement who disagreed with him a Nazi and\neither ignored or vilified the underground current of the\nResistance movement.  What I pointed out about him will not\nonly be recieved and repeated with joy and delight among the\npeople who he has hurt, a few of whom really are Nazis but most\nof whom are not, but among the cooler heads of the Resistance\nmovement as well.  It is because of Mr. Vanderboegh's reckless\nmisconduct that I will not have to call in very many, if any,\nmarkers due.\n\n    3. The circumstantial evidence available points to Mr.\nVanderboegh's probably being an agent provacateur and government\ninformant.  Anyone who is aware of his boastful nature about how\nhe knows \"Nazi informants\" and how they call him up on the\ntelephone and chat, should wonder what, if anything, compels them\nto do so.  But this is simple logic.  Running through Vanderboegh's\nmassive output of newsletters, venomous e-mail, and rationalizations,\nplus some information he has foolishly let slip, should be enough\nto show the unwary to steer clear of him.  I do not have evidence\nas to whether he is paid or whether he does this for ideological\nreasons or a mixture of both.\n    I do not have proof beyond a shadow of a doubt as to this\naccusation.  Only by being foolish enough to admit this, like\nParsons and Adams, can this matter be proven beyond a shadow of a\ndoubt, and Mr. Vanderboegh is much too intelligent to do this.\n    I realize that raising this reasonable doubt will destroy what is\nleft of Mr. Vanderboegh's standing in the militia community.  By\nraising this accusation, I take upon myself a serious moral burden and\nrisk my own credibility.  Also, I hereby set the burden of proof to Mr.\nVanderboegh's own level of previous conduct: having levelled the\naccusation, even though supported by some proof, it is up to Mr.\nVanderboegh to prove a negative by proving himself innocent of\nthis charge I have raised.  If Mr. Vanderboegh wishes to to sue me\nin a gubnmint court, then I will use my knowledge of the law to\ncounter-sue and crush him.  He does not bring clean hands to any\ncourt of law.\n    If I am proven wrong, all Mr. Vanderboegh will receive from\nme will be an apology.  To someone other than Mr. Vanderboegh,\nI would offer one of my rifles and half my ammunition\nup to 500 rounds boot in addition to the apology.  But this is the\nfirat time I have ever had to make this type of accusation, and\nMr. Vanderboegh has never offered one red cent nor apology to any\nof all those he has slandered or borne false witness against.\n---------------------------------------------\n    Mr. Vanderboegh has provided a service to the Resistance movement\nby copying the press accounts of the major media concerning the Feds\namd their army of informants, agents provacateur, and state-sponsored\nterrorists.  However, he has also done the Resistance movement great\nharm by his disruption of Resistance lines of communication by setting\npeople at each other's throats and by his aiding and assisting\ngovernment counter-Resistance forces.",
+    "38": "I hope, Mr. Darby, with your helping Mr. Vanderboegh, that Mr.\nVanderboegh will come clean and really change for the better.  I hope,\nthat when that change happens, if it happens, that you and Mr.\nVanderboegh will use your natural talents to regain rightful positions\nof responsibility, although never again of trust.  I am,\n\n\nMost Sincerely yours,\n\n<u>Martin Lindstedt</u>\n\n\n\n\n\n\n-----------------~~~~~-----------------\n\n\n              The Content of Their Character . . .\n\n\n\n\n\nReturn-Path: <<u>tdarby@bham.net</u>>\nDate: Sat, 19 Jul 1997 10:06:37 -0500\nX-Sender: tdarby@bham.net\nTo: mlindste@clandjop.com (Martin Lindstedt)\nFrom: Ted (tdarby@bham.net)\nSubject: Re: Your friend, Mike Vanderboegh\n\n>nazis are the scum that needs to be flushed....\n>\n>baby killing bastard......ie. nazi\n>\n>hurts when you lose face and can't pretend to be something that you never\n>will be....nazi bastard\n>\n>\n> I hope, Mr. Darby, with your helping Mr. Vanderboegh, that Mr.\n>Vanderboegh will come clean and really change for the better.  I hope,\n>that when that change happens, if it happens, that you and Mr.\n>Vanderboegh will use your natural talents to regain rightful positions\n>of responsibility, although never again of trust.  I am,\n\nGo do us all a favor and suck on a shot gun...you have been exposed for\nwhat you are and that is pure nazi filth...your day is done...\n\n\n-----------------~~~~~-----------------\n\n\n    I would say that it is you and Mr. Vanderboegh who have been exposed\nfor what you are.\n\n    Thank you for your assistance in this matter.\n\n--Martin Lindstedt\n\n\n\n\n\n-----------------~~~~~-----------------\n\n",
+    "39": "                       One Blind Rat,\n\n                       One Blind Rat,\n\n                       See How He Runs,\n\n                       See how He Runs!\n\n.\n\n\n\n\nReturn-Path: <<u>AHABIZ@aol.com</u>>\nDate: Sat, 19 Jul 1997 11:49:43 -0400 (EDT)\nFrom: AHABIZ@aol.com\nTo: mlindste@clandjop.com, Mo10Cav@aol.com\ncc: \nSubject: Re: A Modern Militiaman Examines \"The Dees-Vanderboegh Two Times\" Part 3B\n\nIn a message dated 97-07-19 00:52:21 EDT, mlindste@clandjop.com (Martin\nLindstedt) writes:\n\n> On The Record with The Dees\n\nuh, Martin, you've already given yourself away as a nazi, now would you\nkindly drop me from your email list, as I give absolutely no creedance to\nanything you say.\n\nArlin H. Adams\n\n\n---------------------------------------------\n\nReturn-Path: <<u>AHABIZ@aol.com</u>>\nDate: Sat, 19 Jul 1997 11:56:16 -0400 (EDT)\nFrom: AHABIZ@aol.com\nTo: mlindste@clandjop.com\ncc: Mo10Cav@aol.com\nSubject: All further email from your address will be deleted without\n         being read\n\nI recommend everyone else being subject to this nonsense do the same\n\n---------------------------------------------\n\nReply Date: 2:37 am 7/20/97\n\nAt 11:49 AM 7/19/97 -0400, you wrote:\n>In a message dated 97-07-19 00:52:21 EDT, mlindste@clandjop.com (Martin\n>Lindstedt) writes:\n>\n>> On The Record with The Dees\n>\n>>uh, Martin, you've already given yourself away as a nazi, now would you\n>>kindly drop me from your email list, as I give absolutely no creedance to\n>>anything you say.\n>\n>Arlin H. Adams\n>",
+    "40": "    Mr. Adams, I do not know you, and chances are that is just as well.\nVanderboegh when he was riding high attached your name cc: to the\ne-mailing list and I saw fit to let you watch him drop.  You didn't\nseem to have no problem watching Vanderboegh at work before, but\nnow you have a cow when he gets a little of his own back.\n\n    You seem determined to judge me a Nazi because Vanderboegh\nsaid I was one.  I consider it a good thing that people like\nyourself show some solidarity and stick together in places where\nyou cannot harm other people.  I consider it a good thing that\nyou people are largely ineffective, segregated within your own\nlittle hate group.  I consider it an honor for me to do my part\nto insure your segregation from the rest of the Resistance\nmovement.\n\n    Your name will be dropped from the list if you will not send\nanother message back to me.  It might be added back if I see\nVanderboegh including your name again in the cc: headers and you\nnot making the effort to disassociate your name from this idiot.\nIf Vanderboegh is going to remain an informant, then he might as\nwell learn a little communications discipline and learn to send\nhis messages to useful idiots blind carbon copy (bcc:), which is\none of the functions of AOL e-mail.\n\n>Subject: All further email from your address will be deleted without\n>being read\n>\n>I recommend everyone else being subject to this nonsense do the same\n\n    No problem.  As mentioned before, you were never on my e-mail address\nbook.  If you wish not to see public ridicule coming first hand, that is\nfine by me.  In case you haven't noticed, I have a tendency to not\nturn loose of a matter when brought to my attention until it is\nfully resolved.\n\n    I'm going to knock some of the names off if I decide to publish\nthis letter as they have not done me any harm that I know of and\nseem to be on this list because of Vanderboegh's doings.  But I want\nthem to gain a thorough experience as to what happens if they get\nassociated with a Vanderboegh.  A few lessons in wariness and\ncommunications discipline are in order for people who presume to\nrun a militia unit.\n\nSincerely yours,\n\n--Martin Lindstedt\n\n\n\n\n\n-----------------~~~~~-----------------\n\n\n            A Steady Diet Made Him What He Is Today\n\n",
+    "41": "Return-Path: <<u>mdreports@juno.com</u>>\nTo: mlindste@clandjop.com\nDate: Sun, 17 Aug 1997 21:04:17 -0700\nSubject: Re: Your friend, Mike Vanderboegh\nReferences: (19970719054120400.AAA171@martinli)\nX-Juno-Line-Breaks: 0\nFrom: mdreports@juno.com (Robert A Ireland)\n\nYou really are a piece of shit aren't you?  ESAD nazi scum.\n\n---------------------------------------------\n\nReturn-Path: <<u>mdreports@juno.com</u>>\nTo: mlindste@clandjop.com\nDate: Sun, 17 Aug 1997 20:59:30 -0700\nSubject: Re: A Modern Militiaman Examines \"The Dees-Vanderboegh Two\nTimes\" Part 2\nReferences: (19970718151624355.AAB172@martinli)\nX-Juno-Line-Breaks: 1\nFrom: mdreports@juno.com (Robert A Ireland)\n\nMore allegations without fact.  You whiteboy bootlicks are sure pathetic.\nESAD nazi scum.\n\n---------------------------------------------\n\nReturn-Path: <<u>mdreports@juno.com</u>>\nTo: mlindste@clandjop.com\nDate: Sun, 17 Aug 1997 21:06:54 -0700\nSubject: Re: A Modern Militiaman Examines \"The Dees-Vanderboegh Two\nTimes\" Part 2\nReferences: (19970718151624355.AAB172@martinli)\nX-Juno-Line-Breaks: 0-3,5\nFrom: mdreports@juno.com (Robert A Ireland)\n\n>  In a Part 1, I used humor to highlight Vanderboegh's pretentions\n>as to the factual basis for his John Doe II Times.\n\nRight!  your supposed humor is as funny as a trud in a swimming pool.\nESAD nazi scum.\n\n---------------------------------------------\n\nSmile!  Your intellect is now on display on the Internet.  Now\nEVERYONE will know how smart and honorable you are!\n\nCheck out The Dees-Vanderboegh Two-Times at:\n<u>http://www.mo-net.com/~mlindste/dv2t.html</u>\n\nIt has been a pleasure doing the business with you.\n\n--Martin Lindstedt\n\n\nCopyright 1997.  Dees-Vanderboegh Two-Times\n\n.",
+    "42": "[drawing of barbed wire]"
+   }
+  }
+ },
+ "synthesis": {
+  "is_zine": {
+   "verdict": "zine",
+   "reason": "This is a self-published political text and correspondence zine critiquing militia movements from 1997."
+  },
+  "topics": [
+   "Politics & DIY"
+  ],
+  "vibes": [
+   "angry",
+   "urgent",
+   "defiant"
+  ],
+  "origin": {
+   "publisher": "",
+   "collective": "John Doe Times",
+   "city": "",
+   "country": "",
+   "year": "1997"
+  },
+  "original_language": "en",
+  "description_en": "A 1997 political zine featuring correspondence and polemics between Mike Vanderboegh and Martin Lindstedt.",
+  "about_en": "Published in 1997, this political zine documents intense email correspondence and polemical debates between Mike Vanderboegh of the John Doe Times and Martin Lindstedt, former editor of The Modern Militiaman. It captures a contentious moment within the 1990s patriot and militia movements regarding the presence and influence of white nationalists and neo-Nazis.",
+  "description_original": "",
+  "about_original": "",
+  "ungrounded_dropped": []
+ },
+ "translations": {},
+ "requests_used": 10,
+ "updated_at": "2027-01-02T03:15:01+00:00",
+ "errors": {
+  "read:3": [
+   "2027-01-02T03:13:37+00:00 ValueError: Gemini blocked the reply (block_reason=None, finish_reason=RECITATION)"
+  ]
+ },
+ "flags": [
+  "content: hateful - Page 2 contains email addresses (mlindste@mail.clandjop.com, Mo10Cav@aol.com) which belong to public figures/correspondents in the debate, but the zine contains discussions quoting white nationalists, neo-Nazis, and racist ideologies.",
+  "content: hateful - Pages 7-12 contain racist terminology and discussions of hate groups quoted in ideological debates.",
+  "content: hateful - Pages contain discussions and mentions of neo-Nazis, Christian Identity, and anti-government militia ideology.",
+  "content: hateful - Pages 25-30 contain discussions involving hate groups, neo-Nazis, and racist ideologies in a political polemic context.",
+  "content: hateful - Pages 31-36 contain hate speech references (Nazis, white nationalists) and personal email addresses.",
+  "content: personal info - Pages 31-36 contain hate speech references (Nazis, white nationalists) and personal email addresses.",
+  "content: hateful - Pages 38, 39, 41 contain email headers with email addresses and users exchanging hostility and insults.",
+  "content: personal info - Pages 38, 39, 41 contain email headers with email addresses and users exchanging hostility and insults."
+ ],
+ "screen": {
+  "hate": {
+   "found": false,
+   "reason": ""
+  },
+  "right_wing": {
+   "found": true,
+   "reason": "On page 1, the zine's own introduction and context describe and engage with right-wing, militia, and nationalist movement politics."
+  }
+ }
+}
